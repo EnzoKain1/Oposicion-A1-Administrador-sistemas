@@ -33,6 +33,7 @@ El progreso se guarda en el `localStorage` del navegador (clave `gsi-a2-v1`), as
 | `data/oficial.json` | Preguntas oficiales del INAP, con las respuestas corregidas. |
 | `data/gen/*.txt` | Preguntas de práctica, en formato `pregunta \|\| correcta \|\| mal1 \|\| mal2 \|\| mal3 \|\| explicación`, agrupadas bajo `# N` (número de tema). |
 | `data/full/{tema}[a-z].txt` | Teoría en Markdown por tema y por partes. Las letras finales (`z`) son ampliaciones y profundizaciones. |
+| `videos/` | Vídeos narrados (tema IV.1), que se ven desde la teoría del tema en la app. |
 | `tools/` | Scripts con los que se generaron los vídeos narrados del tema IV.1 (guion, diapositivas y voz con Piper). |
 
 ## Regenerar las preguntas y la teoría

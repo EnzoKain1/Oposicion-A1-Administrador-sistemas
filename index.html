@@ -124,6 +124,7 @@ pre{background:var(--panel);padding:12px;border-radius:10px;font-size:13px;overf
 @media(max-width:600px){.slab{grid-template-columns:1fr;gap:10px}.row{padding:12px 2px}}
 @media(prefers-reduced-motion:reduce){.track i{transition:none}}
 #thx code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;background:rgba(127,127,127,.14);padding:.08em .32em;border-radius:4px;overflow-wrap:anywhere}
+.vids{margin:1.2rem 0 1.6rem}.vids h3{margin:0 0 .6rem}.vids figure{margin:0 0 1rem}.vids figcaption{font-size:.95rem;margin-bottom:.35rem}.vids video{width:100%;border-radius:10px;background:#000;display:block}
 </style>
 </head>
 <body>
@@ -180,11 +181,13 @@ function renderTx(x){return x.map(s=>`<h3>${esc(s.h)}</h3>${s.b.map(b=>b.p?`<p>$
 function loadTema(c){const put=x=>{const el=document.getElementById('thx');if(el&&thTopic===c)el.innerHTML=renderTx(x)};
  if(TXC[c])return put(TXC[c]);
  fetch('temario/'+encodeURIComponent(c)+'.json').then(r=>r.json()).then(x=>{TXC[c]=x;put(x)}).catch(()=>{const el=document.getElementById('thx');if(el)el.innerHTML='<p class="note">No se pudo cargar el tema. Comprueba la conexión y vuelve a abrirlo.</p>'})}
+const VIDEOS={'IV.1':[['Parte 1: SO, arranque, usuarios, permisos y almacenamiento (32 min)','videos/IV.1_Parte1.mp4'],['Parte 2: paquetes, procesos, scripts, Active Directory y bastionado (30 min)','videos/IV.1_Parte2.mp4']]};
+function vidsOf(c){const v=VIDEOS[c];if(!v)return '';return `<section class="vids"><h3>Vídeos narrados del tema</h3>${v.map(([n,u])=>`<figure><figcaption>${esc(n)}</figcaption><video controls preload="none" playsinline src="${u}"></video></figure>`).join('')}</section>`}
 function renderTeoria(){
  const TM=DB.temario||[],R=['I','II','III','IV'];
  if(thTopic!=null){const i=TM.findIndex(x=>x.c===thTopic),t=TM[i],nx=TM[i+1],tp=DB.topics.find(x=>x.id===t.t);
   app.innerHTML=`<div class="qtop"><button id="thback">← Todos los temas</button><a class="jump" href="#keys">Ir a puntos clave</a></div>
-  <article class="th"><p class="qtheme">Bloque ${esc(t.c.split('.')[0])} · Tema ${esc(t.c.split('.')[1])} del programa oficial · ${Math.max(1,Math.round((t.w||0)/150))} min de lectura</p><h2 class="tht">${esc(t.n)}</h2><div id="thx"><p class="note">Cargando el tema…</p></div></article>
+  <article class="th"><p class="qtheme">Bloque ${esc(t.c.split('.')[0])} · Tema ${esc(t.c.split('.')[1])} del programa oficial · ${Math.max(1,Math.round((t.w||0)/150))} min de lectura</p><h2 class="tht">${esc(t.n)}</h2>${vidsOf(t.c)}<div id="thx"><p class="note">Cargando el tema…</p></div></article>
   <section class="keys" id="keys"><h2>Puntos clave para repasar</h2>${t.s.map(s=>`<h3>${esc(s.h)}</h3><ul>${s.i.map(x=>`<li>${md(x)}</li>`).join('')}</ul>`).join('')}</section>
   <div class="bar"><button class="btn" data-tm="${t.t}">Tests: ${esc(tp?tp.n:'')}</button>${nx?`<button class="btn alt" data-th="${esc(nx.c)}">Siguiente: tema ${esc(nx.c)}</button>`:''}</div>`;loadTema(t.c);return}
  app.innerHTML=`<p class="note">Los 58 temas del programa oficial de la GSI (BOE de 26/11/2026), con un resumen de cada uno. Al final de cada tema puedes hacer el test relacionado.</p>`+
