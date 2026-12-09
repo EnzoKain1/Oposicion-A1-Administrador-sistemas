@@ -1,0 +1,36 @@
+## III.11
+### 8. Ampliación: detalles que suelen preguntarse
+- **NuGet:** **gestor de paquetes** de .NET para instalar y administrar bibliotecas y dependencias.
+- **Recolector de basura en .NET:** en la mayoría de los casos **no hay que llamar a ningún método**, porque libera automáticamente la memoria de los objetos sin referencias. Para recursos no gestionados se implementa **IDisposable** y se usa `using`; `GC.Collect()` fuerza una recolección pero no se recomienda.
+- **Clrver.exe:** herramienta de Visual Studio que muestra las **versiones del CLR** instaladas.
+- **CLI (*Common Language Infrastructure*):** estándar ECMA-335/ISO que deben cumplir los lenguajes y entornos de .NET. Incluye el **CTS**, la **CLS**, los metadatos y el **CIL**.
+- **ASP.NET Web Forms:** la página maestra se declara con la directiva **`<%@ Master %>`** y las páginas de contenido la referencian con `MasterPageFile`.
+- **LINQ:** permite escribir **consultas integradas en el propio lenguaje** (C#, VB) sobre colecciones, XML y bases de datos (LINQ to SQL, LINQ to Entities).
+- **SQL Server Reporting Services:** `rsconfig` configura la conexión del servidor de informes.
+- **Adobe AIR:** entorno de ejecución **multiplataforma** de Adobe para aplicaciones RIA de escritorio y móvil con Flash/Flex y HTML.
+- **Prolog** es un lenguaje **lógico**, no orientado a objetos.
+
+### 9. Profundización: .NET
+- **Evolución de .NET:**
+  - **.NET Framework** (2002, solo Windows, último 4.8.1);
+  - **.NET Core** (2016, multiplataforma y de código abierto);
+  - **.NET 5** (2020) unificó la plataforma;
+  - las versiones **LTS** son las pares (.NET 6, 8 y 10, esta última en noviembre de 2025); las impares tienen soporte estándar.
+- **Arquitectura:**
+  - el **CLR** (entorno de ejecución común), con compilador **JIT**, recolector de basura, seguridad y excepciones;
+  - **CIL/MSIL** (lenguaje intermedio) y metadatos;
+  - **CTS** (sistema común de tipos), **CLS** (especificación común de lenguajes) y la **BCL** (biblioteca de clases base);
+  - estándar **CLI** (ECMA-335, ISO/IEC 23271);
+  - la compilación AOT nativa se llama **Native AOT**.
+- **Ensamblados:** son ficheros .dll o .exe con el **manifiesto** y los metadatos. Pueden ser privados o compartidos; los compartidos se instalaban en la GAC del .NET Framework con **nombre seguro** (*strong name*).
+- **Tipos en C#:** **por valor** (`struct`, `enum`, tipos primitivos), que van en la pila, y **por referencia** (`class`, `interface`, `delegate`, `string`), que van en el montón. Las conversiones entre ambos se llaman **boxing** y unboxing.
+- **Características de C#:** propiedades, **delegados** y **eventos**, expresiones lambda, **LINQ**, genéricos, `async`/`await`, `using` e `IDisposable`, *records*, coincidencia de patrones, tipos que admiten nulos (`int?`) y métodos de extensión.
+- **Tecnologías de aplicación:**
+  - web: **ASP.NET Core** (MVC, Razor Pages, Minimal API, **Blazor** en servidor y en WebAssembly, SignalR);
+  - escritorio: **WinForms** y **WPF** (XAML);
+  - multiplataforma y móvil: **.NET MAUI** (sucesor de Xamarin);
+  - servicios: **gRPC**, WCF (heredado, continuado por CoreWCF) y Worker Services;
+  - **Azure Functions**.
+- **Acceso a datos:** **ADO.NET**, con modo **conectado** (Connection, Command, DataReader) y **desconectado** (DataSet, DataAdapter); **Entity Framework Core** (*code first* y *database first*, migraciones y LINQ to Entities); y **Dapper** (micro-ORM).
+- **Herramientas:** **Visual Studio**, VS Code, dotnet CLI, **NuGet**, MSBuild y Rider. El ensamblado se puede inspeccionar con ILDasm o ILSpy.
+- **Seguridad en ASP.NET Core:** **ASP.NET Core Identity**, autenticación por *cookies*, JWT, OAuth2/OIDC (Microsoft Entra ID, antes Azure AD), autorización por **roles**, **claims** y **políticas**, protección anti-CSRF (*antiforgery*), Data Protection API y HTTPS/HSTS.

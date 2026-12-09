@@ -1,0 +1,53 @@
+## IV.14
+### 6. Ampliación: detalles que suelen preguntarse
+- **Escala MOS:**
+  - 5, excelente: imperceptible.
+  - **4, buena: se perciben imperfecciones pero el sonido es claro**.
+  - 3, aceptable: algo molesto.
+  - 2, pobre.
+  - 1, mala.
+
+  En VoIP, un MOS de 4 o más se considera calidad de operador (*toll quality*).
+- **Jitter:** variación del tiempo de llegada de los paquetes, causada por la congestión, los cambios de ruta o las colas.
+- **Modelo de referencia ATM:** tiene **tres planos**: **usuario**, **control** (señalización) y **gestión**.
+- **Protocolos de VoIP:** SIP, H.323, MGCP, Megaco/H.248, RTP/RTCP e IAX. **TDM** (multiplexación por división en el tiempo) es la técnica de la telefonía tradicional, no un protocolo de VoIP.
+
+### 7. Profundización: voz sobre IP y comunicaciones unificadas
+#### SIP (RFC 3261)
+- **elementos:** agente de usuario (cliente UAC y servidor UAS), **proxy**, **registrador**, servidor de **redirección** y B2BUA;
+- **métodos:** **INVITE**, **ACK**, **BYE**, **CANCEL**, **REGISTER**, OPTIONS, más INFO, MESSAGE, SUBSCRIBE, NOTIFY, REFER, UPDATE y PRACK;
+- **respuestas:**
+  - 1xx provisionales: 100 Trying y **180 Ringing**;
+  - 2xx éxito: **200 OK**;
+  - 3xx redirección;
+  - 4xx error del cliente: **401** o 407 (autenticación), **404**, **486 Busy Here**;
+  - 5xx error del servidor;
+  - 6xx error global: 603 Decline;
+- **puertos:** 5060 (UDP o TCP) y **5061 con TLS**.
+#### Otros protocolos, códecs y calidad
+- **SDP:** describe los códecs y los puertos y se negocia con el modelo oferta/respuesta. Los medios viajan por **RTP**, con **RTCP** para el control de la calidad y **SRTP** para el cifrado, en puertos UDP pares y dinámicos.
+- **H.323 (UIT-T):**
+  - **elementos:** terminales, ***gatekeeper*** (control de admisión y traducción de direcciones), ***gateway*** (pasarela a la red telefónica conmutada) y **MCU**;
+  - **protocolos:** **H.225** (señalización y RAS) y **H.245** (control de los medios).
+- **Otros protocolos de VoIP:** **MGCP** y **H.248/Megaco** (control de pasarelas de medios, con arquitectura de maestro y esclavo) e **IAX2** (de Asterisk).
+- **Códecs de voz:**
+  - **G.711** (PCM a 64 kbit/s, con ley A en Europa y ley µ en EE. UU.);
+  - **G.729** (8 kbit/s);
+  - **G.722** (banda ancha a 64 kbit/s, HD Voice);
+  - G.723.1 (5,3 y 6,3 kbit/s);
+  - G.726 (ADPCM);
+  - **Opus** (variable, de 6 a 510 kbit/s, usado en WebRTC);
+  - **AMR-WB** (móvil).
+- **Calidad de la voz:**
+  - **MOS** (de 1 a 5) y **factor R** del modelo E (G.107);
+  - **retardo** recomendable en un sentido de menos de **150 ms** (G.114);
+  - ***jitter*** compensado con el *buffer* de jitter;
+  - **pérdida de paquetes** de menos del 1 %, compensada con el **PLC**;
+  - **eco**, que se elimina con canceladores.
+- **Paso a través de NAT:** STUN, **TURN** e **ICE**; los **SBC** (controladores de frontera de sesión) en el perímetro.
+- **Redes de nueva generación e IMS:**
+  - la **NGN** es una red de paquetes con los servicios separados del transporte;
+  - en el **IMS** (3GPP), los elementos son **P-CSCF**, **I-CSCF** y **S-CSCF**, más el **HSS** (base de datos de abonados) y los servidores de aplicación;
+  - se basa en SIP y permite **VoLTE**, **VoNR** (voz sobre 5G) y **VoWiFi**.
+- **Comunicaciones unificadas:** integran voz, vídeo, mensajería, presencia, correo, conferencias y colaboración (Microsoft Teams, Webex, Zoom). **WebRTC** permite la comunicación en tiempo real en el navegador. La **convergencia fijo-móvil** usa una sola identidad y número en los dos tipos de red, como ocurre con la extensión móvil de la centralita.
+- **Telefonía en la AGE:** el **servicio unificado de telecomunicaciones** (declarado servicio transversal) y la migración a la telefonía IP.

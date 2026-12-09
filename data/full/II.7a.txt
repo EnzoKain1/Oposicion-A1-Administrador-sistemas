@@ -1,0 +1,98 @@
+## II.7
+### 1. De la aplicación monolítica a los microservicios
+#### 1.1. La arquitectura monolítica
+Una **aplicación monolítica** se construye y despliega como **una única unidad**: toda la funcionalidad (interfaz, lógica de negocio, acceso a datos) se empaqueta en un mismo artefacto (por ejemplo, un fichero WAR o EAR de Java) que se ejecuta en un único proceso y suele compartir una única base de datos.
+
+- **Ventajas**: sencillez de desarrollo, pruebas, despliegue y depuración en las primeras fases; comunicación interna rápida (llamadas en memoria); transacciones ACID locales; menos complejidad operativa.
+- **Inconvenientes** a medida que crece: **base de código grande y acoplada**, difícil de entender y modificar; cualquier cambio obliga a **reconstruir y desplegar toda la aplicación**, lo que ralentiza las entregas; **escalado** solo del conjunto completo, aunque solo una parte necesite más recursos; un fallo puede afectar a toda la aplicación; dificultad para adoptar nuevas tecnologías (**bloqueo tecnológico**); equipos grandes que se coordinan con dificultad.
+
+#### 1.2. Concepto de microservicios
+Según la definición de **James Lewis y Martin Fowler** (2014), el **estilo de arquitectura de microservicios** es un enfoque para desarrollar una aplicación como un **conjunto de pequeños servicios**, cada uno de los cuales **se ejecuta en su propio proceso** y se comunica mediante **mecanismos ligeros**, a menudo una API HTTP. Estos servicios se construyen en torno a las **capacidades de negocio** y se pueden **desplegar de forma independiente** mediante procesos de despliegue totalmente automatizados. Hay un mínimo de gestión centralizada de estos servicios, que pueden escribirse en distintos lenguajes y usar distintas tecnologías de almacenamiento de datos.
+
+**Características** (Lewis y Fowler):
+- **Componentización mediante servicios**: los componentes son servicios desplegables de forma independiente, no bibliotecas.
+- **Organizados en torno a capacidades de negocio** (no por capas técnicas), con **equipos multifuncionales** responsables de cada servicio. Se relaciona con la **ley de Conway**: la arquitectura de un sistema refleja la estructura de comunicación de la organización que lo diseña (de ahí la "maniobra inversa de Conway": organizar los equipos según la arquitectura deseada).
+- **Productos, no proyectos**: el equipo es responsable del servicio durante todo su ciclo de vida ("*you build it, you run it*", Amazon).
+- **Extremos inteligentes y tuberías tontas** (*smart endpoints and dumb pipes*): la lógica está en los servicios, no en el middleware de comunicación (a diferencia del ESB de SOA).
+- **Gobierno descentralizado**: cada equipo elige las tecnologías más adecuadas (**políglota**).
+- **Gestión descentralizada de los datos**: cada servicio es dueño de **su propia base de datos** (*database per service*), y solo se accede a sus datos a través de su API.
+- **Automatización de la infraestructura**: integración y entrega continuas.
+- **Diseño para el fallo**: los servicios deben tolerar la caída de otros servicios.
+- **Diseño evolutivo**.
+
+#### 1.3. Microservicios frente a SOA
+Ambos se basan en servicios, pero difieren:
+- **Granularidad**: los microservicios son **más pequeños** y de responsabilidad acotada; los servicios SOA suelen ser más grandes y de ámbito empresarial.
+- **Comunicación**: SOA usa a menudo un **ESB** centralizado con lógica de integración; los microservicios usan **protocolos ligeros** (REST, gRPC, mensajería) sin lógica en el canal.
+- **Datos**: en SOA suele compartirse la base de datos; en microservicios, **cada servicio tiene la suya**.
+- **Estándares**: SOA se asocia a SOAP y WS-*; los microservicios, a REST, JSON y eventos.
+- **Despliegue**: los microservicios se despliegan de forma **independiente**, normalmente en **contenedores**.
+- **Gobierno**: SOA tiende a un gobierno centralizado; los microservicios, descentralizado.
+Se suele decir que los microservicios son "**SOA bien hecha**" o una especialización de SOA.
+
+#### 1.4. Ventajas e inconvenientes de los microservicios
+**Ventajas**:
+- **Despliegue independiente** y frecuente de cada servicio, que acelera la entrega de valor.
+- **Escalado independiente**: solo se escalan los servicios que lo necesitan.
+- **Aislamiento de fallos** (resiliencia): un fallo en un servicio no tiene por qué afectar a todos.
+- **Libertad tecnológica**: cada servicio puede usar el lenguaje y la base de datos más adecuados.
+- **Equipos pequeños y autónomos**, con una base de código manejable.
+- **Mantenibilidad** y evolución más sencilla de cada servicio; facilidad para sustituir o reescribir servicios.
+- **Reutilización** de servicios por distintas aplicaciones y canales.
+
+**Inconvenientes**:
+- **Complejidad de los sistemas distribuidos**: latencia de red, fallos parciales, comunicación entre servicios, depuración más difícil.
+- **Consistencia de los datos**: al tener cada servicio su base de datos, no hay transacciones ACID entre servicios; se requiere **consistencia eventual** y patrones como **Saga**.
+- **Complejidad operativa**: muchos servicios que desplegar, configurar, monitorizar y asegurar; exige una alta **automatización** (CI/CD, contenedores, orquestación) y madurez **DevOps**.
+- **Pruebas** de integración y de extremo a extremo más complejas.
+- **Sobrecarga** de rendimiento por la comunicación en red y la serialización.
+- **Dificultad para delimitar** correctamente los servicios; un mal diseño produce un "**monolito distribuido**" (servicios fuertemente acoplados que deben desplegarse juntos), que reúne los inconvenientes de ambos modelos.
+- Mayor **coste** de infraestructura y necesidad de equipos cualificados.
+
+**Cuándo usarlos**: aplicaciones grandes y complejas, con varios equipos, necesidad de escalado diferenciado y entregas frecuentes. Para aplicaciones pequeñas o equipos reducidos suele ser preferible un **monolito modular**, que puede evolucionar después a microservicios (enfoque "*monolith first*").
+
+### 2. Diseño de microservicios
+#### 2.1. Descomposición
+- **Por capacidades de negocio**: un servicio por cada función del negocio (gestión de expedientes, notificaciones, pagos, usuarios).
+- **Por subdominios** según el **Diseño Guiado por el Dominio (DDD)**: cada **contexto delimitado** (*bounded context*), con su propio modelo y lenguaje ubicuo, es candidato a ser un microservicio. Los **agregados** de DDD marcan los límites de consistencia transaccional.
+- **Principios**: **alta cohesión** (cada servicio tiene una responsabilidad única), **bajo acoplamiento** (los servicios pueden cambiar de forma independiente), **ocultación de la información** y tamaño adecuado para que un equipo pequeño pueda gestionarlo.
+- **Migración desde un monolito**: el patrón **estrangulador** (*strangler fig*, Fowler) extrae progresivamente funcionalidades del monolito a nuevos servicios, enrutando hacia ellos el tráfico correspondiente, hasta que el monolito desaparece. Se apoya en una **capa anticorrupción** (*anti-corruption layer*) que traduce entre los modelos antiguo y nuevo.
+
+#### 2.2. Comunicación entre servicios
+- **Síncrona** (petición-respuesta): **REST** sobre HTTP con JSON, **gRPC** (HTTP/2 y Protocol Buffers, más eficiente para la comunicación interna) o **GraphQL**. Es sencilla, pero crea **acoplamiento temporal**: el servicio que llama depende de la disponibilidad del llamado.
+- **Asíncrona** (basada en mensajes o eventos): mediante un ***broker* de mensajes** (**Apache Kafka**, **RabbitMQ**, NATS, Amazon SQS/SNS, Azure Service Bus). Los servicios publican **eventos** ("expediente registrado") a los que otros se suscriben, lo que **desacopla** los servicios, mejora la resiliencia y permite la escalabilidad. Modelos **punto a punto** (colas) y **publicación/suscripción** (temas).
+- **Coreografía** (cada servicio reacciona a los eventos de los demás) frente a **orquestación** (un servicio coordinador dirige el proceso; motores de flujo de trabajo como Camunda o Temporal).
+
+#### 2.3. Patrones de microservicios
+**Patrones de acceso y API**:
+- **Pasarela de API** (*API Gateway*): **punto de entrada único** para los clientes, que enruta las peticiones a los servicios, agrega respuestas, gestiona la **autenticación**, la **limitación de tráfico**, la terminación TLS y la monitorización (Kong, NGINX, Spring Cloud Gateway, pasarelas de la nube).
+- **Backend For Frontend (BFF)**: una pasarela específica para cada tipo de cliente.
+
+**Patrones de descubrimiento**:
+- **Registro y descubrimiento de servicios**: las instancias de los servicios se registran en un **registro** (Consul, Eureka, etcd) y los clientes lo consultan para localizarlas, ya que sus direcciones cambian dinámicamente. Puede ser **en el cliente** o **en el servidor** (a través de un balanceador). En Kubernetes, el descubrimiento lo proporcionan los objetos **Service** y el **DNS** interno.
+
+**Patrones de datos**:
+- **Base de datos por servicio**: cada servicio es dueño de sus datos (persistencia **políglota**: cada servicio usa el tipo de base de datos más adecuado).
+- **Saga**: secuencia de **transacciones locales** en distintos servicios; si una falla, se ejecutan **transacciones compensatorias** para deshacer las anteriores. Puede coordinarse por **coreografía** (eventos) u **orquestación** (un coordinador).
+- **CQRS** y **abastecimiento de eventos** (*event sourcing*).
+- **Composición de API** (consultas que combinan datos de varios servicios).
+- **Bandeja de salida transaccional** (*transactional outbox*): para publicar eventos de forma fiable, el servicio guarda el evento en una tabla de su base de datos en la misma transacción que el cambio de negocio, y un proceso lo publica después en el *broker* (o mediante **captura de cambios**, CDC, con Debezium).
+
+**Patrones de resiliencia**:
+- **Interruptor de circuito** (*circuit breaker*, Michael Nygard): si un servicio falla repetidamente, se "abre el circuito" y las llamadas fallan inmediatamente (o devuelven una respuesta alternativa) sin esperar, evitando la propagación de fallos en cascada; tras un tiempo pasa a estado **semiabierto** para comprobar si el servicio se ha recuperado. Implementaciones: Resilience4j, Polly (.NET), Hystrix (ya obsoleto), o la malla de servicios.
+- **Reintentos** con **espera exponencial** (*exponential backoff*) y variación aleatoria (*jitter*).
+- **Tiempos de espera** (*timeouts*).
+- **Mamparo** (*bulkhead*): aislar los recursos (hilos, conexiones) asignados a cada dependencia para que el fallo de una no agote los de las demás.
+- **Respuesta alternativa** (*fallback*) y **degradación controlada**.
+- **Limitación de tráfico** (*rate limiting*) y desconexión de carga (*load shedding*).
+- **Idempotencia** de las operaciones, para que los reintentos no dupliquen efectos.
+
+**Patrones de configuración y despliegue**:
+- **Configuración externalizada**: la configuración no se incluye en el código sino que se inyecta desde el entorno o un servidor de configuración (Spring Cloud Config, ConfigMaps y Secrets de Kubernetes, gestores de secretos como HashiCorp Vault).
+- **Sidecar**: un contenedor auxiliar desplegado junto al del servicio que le aporta funciones transversales (proxy de red, registros, seguridad) sin modificar su código; es la base de la malla de servicios.
+- **Embajador** (*ambassador*) y **adaptador**.
+
+**Malla de servicios** (*service mesh*): capa de infraestructura dedicada a gestionar la **comunicación entre servicios** de forma transparente, mediante **proxies** (normalmente **Envoy**) desplegados como *sidecar* junto a cada servicio (o en modo sin *sidecar*, como el modo *ambient* de Istio), controlados por un **plano de control**. Proporciona **cifrado y autenticación mutua (mTLS)** entre servicios, **gestión del tráfico** (enrutamiento, balanceo, reintentos, interruptores de circuito, despliegues canario), **observabilidad** (métricas, trazas) y **políticas** de acceso. Productos: **Istio**, **Linkerd**, Consul Connect, Cilium Service Mesh.
+
+#### 2.4. La aplicación de doce factores
+Metodología (**Twelve-Factor App**, Heroku, 2011) para construir aplicaciones en la nube y microservicios: (I) una **base de código** en control de versiones y muchos despliegues; (II) **dependencias** declaradas y aisladas explícitamente; (III) **configuración** almacenada en el entorno; (IV) **servicios de respaldo** (bases de datos, colas) tratados como recursos conectables; (V) separación estricta de las etapas de **construcción, publicación y ejecución**; (VI) **procesos sin estado**; (VII) servicios expuestos mediante **asignación de puertos**; (VIII) **concurrencia** mediante el escalado de procesos; (IX) **desechabilidad**: arranque rápido y parada ordenada; (X) **paridad** entre los entornos de desarrollo, pruebas y producción; (XI) **registros** tratados como flujos de eventos; y (XII) tareas de **administración** ejecutadas como procesos puntuales.

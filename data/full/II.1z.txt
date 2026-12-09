@@ -1,0 +1,48 @@
+## II.1
+### 6. Ampliación: detalles que suelen preguntarse
+- **CISC frente a RISC:** se distinguen por el **número y la complejidad de las instrucciones**. CISC tiene muchas instrucciones complejas, de longitud variable y con muchos modos de direccionamiento. RISC tiene pocas instrucciones sencillas, de longitud fija, arquitectura de carga/almacenamiento y muchos registros.
+- **Overclocking:** aumentar la frecuencia de reloj de un componente (CPU, GPU o memoria) por encima de la nominal del fabricante. Gana rendimiento, pero aumenta el calor, el consumo y el riesgo de inestabilidad. El *underclocking* es lo contrario.
+- **Clasificación de Johnson (1988) de las arquitecturas MIMD:** combina el tipo de memoria, **global (GM)** o **distribuida (DM)**, con el mecanismo de comunicación, **variables compartidas (SV)** o **paso de mensajes (MP)**. Resultan GMSV (multiprocesadores de memoria compartida), GMMP, DMSV (memoria compartida distribuida) y DMMP (multicomputadores y **clusters**).
+- Taxonomía de Flynn: SISD, SIMD (procesadores vectoriales y GPU), MISD (casi sin uso práctico) y MIMD (multiprocesadores, multicomputadores y clusters).
+
+### 7. Profundización: hardware y nube
+- **Unidades de medida:** los prefijos decimales (kB, MB, GB, TB) son potencias de 10 y los binarios (**KiB, MiB, GiB, TiB**) potencias de 2, según la IEC. Un GiB son 1.073.741.824 bytes.
+- **Rendimiento de la CPU:** tiempo de CPU = instrucciones × **CPI** (ciclos por instrucción) / frecuencia de reloj. Otras medidas son **MIPS**, **FLOPS** (la lista **Top500** usa el *benchmark* **LINPACK**) y **SPEC**.
+- **Jerarquía de memoria**, de más rápida y cara a más lenta y barata: registros, caché L1, L2 y L3, RAM, SSD, HDD y cinta.
+- **Asociatividad de la caché:** de correspondencia directa, totalmente asociativa o **asociativa por conjuntos** de N vías. Las políticas de escritura son **write-through** y **write-back**, y los fallos se clasifican en obligatorios, de capacidad y de conflicto.
+- **Buses e interfaces:**
+  - **PCIe:** cada generación duplica el ancho de banda (la 4.0 da unos 2 GB/s por carril y la 5.0 unos 4 GB/s).
+  - **USB:** 2.0 a 480 Mbit/s; 3.2 Gen 1 a 5 Gbit/s; Gen 2 a 10 Gbit/s; USB4 a 40-80 Gbit/s.
+  - **Thunderbolt 4:** 40 Gbit/s.
+  - **Memorias:** DDR4 y DDR5.
+- **Arranque:** la **BIOS** con MBR (hasta 2 TB y 4 particiones primarias) ha dado paso a **UEFI** con GPT (128 particiones y *Secure Boot*).
+- **Tipos de ordenadores:** superordenadores, *mainframes* (IBM z), servidores (de torre, en rack o *blade*), estaciones de trabajo, PC, portátiles, móviles, dispositivos embebidos e IoT. **MareNostrum 5** (BSC, Barcelona) es uno de los superordenadores europeos de EuroHPC.
+- **Computación cuántica:** trabaja con **cúbits** que aprovechan la **superposición** y el **entrelazamiento**. El algoritmo de **Shor** rompe RSA y ECC, de ahí la criptografía poscuántica. El de **Grover** acelera las búsquedas.
+- **Modelos de servicio en la nube:** IaaS, PaaS, SaaS y también **FaaS** o *serverless*, **CaaS** (contenedores) y DaaS. El reparto de responsabilidades cambia en cada modelo.
+- **En la Administración española:** la **nube SARA** y la estrategia de nube híbrida de la AGE, la guía de seguridad en la nube del CCN (**CCN-STIC-823**) y la **certificación ENS** exigible a los proveedores de nube.
+
+### 8. Repaso de preguntas oficiales: memorias, ciclo de máquina, benchmarks y migración
+- **Tipos de memoria RAM dinámica**, por orden histórico:
+  - **FPM DRAM** (*Fast Page Mode*);
+  - **EDO DRAM** (*Extended Data Out*), que solapa la lectura de un dato con el inicio de la siguiente;
+  - **BEDO DRAM**;
+  - **SDRAM**, síncrona con el reloj del bus;
+  - **DDR, DDR2, DDR3, DDR4 y DDR5**, que transfieren en los dos flancos del reloj;
+  - **RDRAM** (Rambus);
+  - la **SRAM** (estática, sin refresco) se usa para las **cachés**.
+- **Ciclos de máquina:** el ciclo de **búsqueda** (*fetch* u *opcode fetch*) **lee de memoria el código de la instrucción**. En la unidad de control microprogramada, cada paso corresponde a la lectura de una **microinstrucción** de la memoria de control. Los demás ciclos son la lectura y la escritura de datos en memoria y la lectura y la escritura en dispositivos de E/S.
+- **Herramientas de *benchmarking*:**
+  - **SPEC CPU** (2006, 2017), SPECpower y SPECweb;
+  - **TPC** (TPC-C para transacciones, TPC-H para consultas de apoyo a la decisión, TPC-E);
+  - **LINPACK** (base del TOP500);
+  - **Dhrystone** (enteros) y **Whetstone** (coma flotante);
+  - **3DMark** (gráficos), **Cinebench** (CPU con renderizado), **Geekbench**, **PassMark**, **PCMark** y **SYSmark**.
+- **Modalidades de migración de aplicaciones heredadas:**
+  - **rehosting** (*lift and shift*: se lleva la aplicación tal cual a otra plataforma);
+  - **refronting** (se sustituye solo la interfaz de usuario y se mantiene la lógica);
+  - **replatforming**;
+  - **refactoring** o **rearchitecting**;
+  - **rebuilding** o reescritura;
+  - **replacement** (sustitución por un producto de mercado o SaaS).
+  - En la nube se habla de las **«7 R» de AWS**: *retire, retain, rehost, relocate, replatform, repurchase* y *refactor*.
+  - «*Reconsidering*» no es una modalidad de migración.

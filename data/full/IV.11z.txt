@@ -1,0 +1,57 @@
+## IV.11
+### 5. Ampliación: detalles que suelen preguntarse
+- **Grupos IEEE de redes inalámbricas:**
+  - 802.11: WLAN.
+  - 802.15: WPAN, que incluye Bluetooth (802.15.1) y Zigbee (802.15.4).
+  - 802.16: **WiMAX**; **WiMAX 2** es la **802.16m**.
+  - 802.20: MBWA.
+  - **802.22: WRAN**, redes regionales en los espacios blancos de la TV.
+- **Modulación Bluetooth:** **GFSK** en la velocidad básica, y π/4-DQPSK y 8DPSK en EDR.
+- **NFC:** sus modos de comunicación son **activo y pasivo**. Sus modos de funcionamiento son lectura/escritura, entre pares (P2P) y emulación de tarjeta.
+- **PoE (802.3af)** se usa mucho para alimentar **teléfonos IP** y puntos de acceso por el mismo cable de datos.
+- **Hyperledger:** proyecto de **cadena de bloques (blockchain)** de la Linux Foundation, del que forma parte Hyperledger Fabric.
+
+### 6. Profundización: redes inalámbricas
+- **Generaciones de Wi-Fi:**
+  - **802.11b:** 2,4 GHz, 11 Mbit/s, DSSS.
+  - **802.11a:** 5 GHz, 54 Mbit/s, OFDM.
+  - **802.11g:** 2,4 GHz, 54 Mbit/s.
+  - **Wi-Fi 4 (802.11n):** 2,4 y 5 GHz, hasta 600 Mbit/s, **MIMO** y canales de 40 MHz.
+  - **Wi-Fi 5 (802.11ac):** 5 GHz, MU-MIMO de bajada, canales de 80 y 160 MHz y 256-QAM.
+  - **Wi-Fi 6 y 6E (802.11ax):** **OFDMA**, MU-MIMO en ambos sentidos, 1024-QAM, **TWT** (ahorro de energía), *BSS coloring* y la banda de 6 GHz en el 6E.
+  - **Wi-Fi 7 (802.11be):** canales de **320 MHz**, **4096-QAM**, **MLO** (operación multienlace) y *preamble puncturing*.
+- **Técnicas de espectro ensanchado:** **FHSS** (salto de frecuencia, como Bluetooth), **DSSS** (secuencia directa, como 802.11b) y OFDM.
+- **Acceso al medio:**
+  - **CSMA/CA** con la función de coordinación distribuida (DCF), retroceso aleatorio, ACK y **RTS/CTS** opcional (contra el problema del nodo oculto);
+  - **PCF** y la mejora de calidad de servicio **802.11e** (EDCA, WMM).
+- **Arquitectura de una red Wi-Fi:**
+  - modo **infraestructura** (BSS con un punto de acceso, que se identifica por el **BSSID**) y **ad hoc** (IBSS);
+  - **ESS** (varios BSS con el mismo **SSID**);
+  - sistema de distribución e **itinerancia** (*roaming*, con 802.11r/k/v);
+  - **malla** (802.11s);
+  - controladora (WLC) frente a puntos de acceso autónomos;
+  - tramas **baliza** (*beacon*), de sondeo (*probe*), de autenticación y de asociación.
+- **Seguridad Wi-Fi:**
+  - **WEP** (RC4, roto);
+  - **WPA** (TKIP, transitorio);
+  - **WPA2** (**AES-CCMP**, 802.11i), en modo **personal** (clave compartida, PSK, vulnerable al ataque de diccionario sobre el *handshake* de cuatro vías y al ataque KRACK) y **empresarial** (802.1X con EAP-TLS, PEAP o EAP-TTLS y RADIUS);
+  - **WPA3**, con **SAE** (que evita el ataque de diccionario fuera de línea y aporta secreto hacia adelante), cifrado de 192 bits en el modo empresarial, **PMF** (802.11w) obligatorio, y **OWE** (*Enhanced Open*) para las redes abiertas.
+- **Amenazas en Wi-Fi:** **punto de acceso falso** (*rogue*) y **gemelo malvado** (*evil twin*), desautenticación, interferencias e inhibidores, escucha y *wardriving*. Se defienden con un **WIPS**.
+- **Otras tecnologías inalámbricas:**
+  - **Bluetooth** (802.15.1): 2,4 GHz y FHSS; las versiones 4.0 y posteriores incluyen **BLE** (bajo consumo); la 5 tiene más alcance y velocidad;
+  - **Zigbee** (802.15.4, redes en malla domóticas);
+  - **NFC** (13,56 MHz, unos 4 cm);
+  - **RFID** (LF, HF, UHF);
+  - **LoRaWAN** y Sigfox (LPWAN);
+  - **WiMAX** (802.16);
+  - **Li-Fi** (luz);
+  - **UWB** (localización precisa).
+- **Normativa:** la banda de **2,4 GHz** y parte de la de **5 GHz** son de **uso común** (sin licencia), sometidas a **límites de potencia** (PIRE de 100 mW en 2,4 GHz) según el **CNAF**. El **5 GHz** exige **DFS** y **TPC** en algunos canales para proteger los radares. La de **6 GHz** está abierta al Wi-Fi en la UE (5945-6425 MHz).
+
+### 7. Repaso de preguntas oficiales: NFC
+- **NFC (Near Field Communication):**
+  - norma **ISO/IEC 18092** (NFCIP-1);
+  - opera en **13,56 MHz**, a menos de unos **10 cm**;
+  - velocidades de **106, 212 y 424 kbit/s**.
+- **Modos de comunicación:** **activo** (los dos dispositivos generan su propio campo) y **pasivo** (el iniciador genera el campo y el destino responde modulándolo).
+- **Modos de funcionamiento:** **lectura/escritura** de etiquetas, ***peer-to-peer*** y **emulación de tarjeta**, que es la base de los pagos móviles.

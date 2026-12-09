@@ -1,0 +1,53 @@
+## I.5
+### 7. Profundización: normas y cifras clave
+#### Igualdad entre mujeres y hombres
+- **LO 3/2007**, para la igualdad efectiva, que define:
+  - la **igualdad de trato** y de oportunidades;
+  - la discriminación **directa** e **indirecta**;
+  - el **acoso sexual** y el **acoso por razón de sexo**;
+  - las **acciones positivas**;
+  - la **composición equilibrada**: cada sexo entre el **40 % y el 60 %**;
+  - el **principio de transversalidad**;
+  - los **informes de impacto de género**;
+  - los **planes de igualdad**.
+- **Planes de igualdad en las empresas:** son obligatorios con **50 o más personas trabajadoras** desde marzo de 2022 (RDL 6/2019). Se registran en el REGCON e incluyen un **diagnóstico** y una **auditoría retributiva** (RD 901/2020 y RD 902/2020).
+- **En la AGE:** **III Plan para la igualdad de género en la AGE** y sus organismos públicos (2020). Hay **unidades de igualdad** en cada ministerio.
+- **LO 2/2024, de representación paritaria y presencia equilibrada:** exige la paridad (entre el **40 % y el 60 %**) en las **listas electorales** con **cremallera**, en el **Consejo de Ministros** y en los consejos de administración de las grandes **sociedades cotizadas** y las entidades de interés público.
+- Organismos: el **Ministerio de Igualdad** y el **Instituto de las Mujeres**.
+#### Violencia de género
+- **LO 1/2004**, de medidas de protección integral:
+  - **Juzgados de Violencia sobre la Mujer**, **Fiscal contra la Violencia sobre la Mujer** y Delegación del Gobierno;
+  - derechos de las víctimas: información, **asistencia social integral**, **asistencia jurídica gratuita** y derechos laborales y funcionariales (reducción de jornada, movilidad, excedencia);
+  - el **016**, teléfono que no deja rastro en la factura.
+- **LO 10/2022**, de garantía integral de la libertad sexual («**solo sí es sí**»): el consentimiento como eje, reformada por la LO 4/2023.
+- **LO 8/2021**, de protección integral a la infancia y la adolescencia frente a la violencia (**LOPIVI**).
+- **Pacto de Estado contra la Violencia de Género** (2017, renovado en **2025**).
+#### Igualdad de trato y no discriminación
+- **Ley 15/2022:**
+  - causas protegidas, entre ellas el nacimiento, el **origen racial o étnico**, el sexo, la religión, la convicción u opinión, la edad, la discapacidad, la **orientación o identidad sexual**, la expresión de género, la **enfermedad o condición de salud**, la situación serológica, la predisposición genética, la lengua y la **situación socioeconómica**;
+  - discriminación **por asociación**, **por error**, **múltiple** e **interseccional**;
+  - inversión de la **carga de la prueba**;
+  - crea la **Autoridad Independiente para la Igualdad de Trato y la No Discriminación**.
+- **Ley 4/2023**, para la igualdad real y efectiva de las **personas trans** y la garantía de los derechos de las **personas LGTBI**:
+  - **rectificación registral del sexo** por libre determinación: desde los **16 años** por sí mismos; de **14 a 16** con asistencia de sus representantes; de **12 a 14** con aprobación judicial;
+  - prohíbe las **terapias de conversión**;
+  - exige **planes LGTBI** en las empresas de más de **50 trabajadores**.
+#### Discapacidad
+- **Convención de la ONU** sobre los derechos de las personas con discapacidad (2006; España la ratificó en 2007 y está en vigor desde el 3 de mayo de 2008);
+- **RDL 1/2013**, Ley General de derechos de las personas con discapacidad y de su inclusión social;
+- se reconoce la **discapacidad** a partir de un grado igual o superior al **33 %**;
+- la **reforma del art. 49 CE (2024)**;
+- la **Ley 8/2021**, que sustituye la **incapacitación** y la tutela por **medidas de apoyo** al ejercicio de la capacidad jurídica;
+- el **RD 888/2022**, que regula el procedimiento para reconocer el **grado de discapacidad**;
+- el **cupo de reserva del 2 %** en las empresas de 50 o más trabajadores (con medidas alternativas);
+- el **7 %** de las plazas en el empleo público;
+- **accesibilidad universal** y **ajustes razonables**.
+#### Dependencia
+- **Ley 39/2006**, de promoción de la autonomía personal y atención a las personas en situación de dependencia;
+- **Sistema para la Autonomía y Atención a la Dependencia (SAAD)**;
+- **grados**: **I**, dependencia moderada; **II**, severa; y **III**, gran dependencia;
+- **titulares**: los españoles residentes en España que se encuentren en situación de dependencia en alguno de los grados;
+- **prestaciones**: **servicios** (prevención, **teleasistencia**, ayuda a domicilio, centros de día y de noche, atención residencial) y **económicas** (vinculada al servicio, para cuidados en el entorno familiar y de asistencia personal);
+- el reconocimiento lo hacen las **comunidades autónomas**, con un **Programa Individual de Atención (PIA)**;
+- financiación: nivel mínimo del Estado, nivel acordado y aportación del beneficiario (copago);
+- el **IMSERSO** gestiona el nivel estatal y el Consejo Territorial coordina.

@@ -1,0 +1,31 @@
+## II.16
+### 8. Ampliación: detalles que suelen preguntarse
+- **Lectores de RSS:** Feedly, Inoreader, NetNewsWire y el antiguo Google Reader. **Mephisto** era un motor de blogs (Ruby on Rails), no un lector de feeds.
+- **Formato OpenDocument** (ISO/IEC 26300): **.odt** (texto), **.ods** (hoja de cálculo), **.odp** (presentación) y **.odg** (gráficos).
+- **Twitter (X):** sus conceptos son tuit, retuit, mención (@), *hashtag* (#), seguidores, cronología (*timeline*) y mensajes directos.
+
+### 9. Profundización: gestión documental, contenidos y buscadores
+- **ECM** (gestión de contenidos empresariales): captura, gestión, almacenamiento, conservación y entrega. Productos: OpenText, Alfresco, Nuxeo, SharePoint y M-Files.
+- **CMS** (gestión de contenidos web): WordPress, Drupal (muy usado en la Administración), Joomla, Liferay (portal Java) y Magnolia. Los ***headless* CMS** ofrecen el contenido por API (Strapi, Contentful). **Moodle** es un sistema de gestión del aprendizaje (LMS) educativo.
+- **Normas documentales:** **ISO 15489** (gestión de documentos), la serie **ISO 30300** (sistemas de gestión para los documentos), **ISO 16175** (requisitos de las aplicaciones), **MoReq2010** (requisitos de la UE), **CMIS** (estándar OASIS de interoperabilidad entre repositorios) y **OAIS** (ISO 14721).
+- **Clasificación documental:** el **cuadro de clasificación** refleja las funciones y actividades. La **serie documental** es el conjunto de documentos producidos en una misma actividad. El **expediente** es la unidad documental compuesta.
+- **Sindicación de contenidos:**
+  - **RSS** (2.0, *Really Simple Syndication*) y **Atom** (RFC 4287);
+  - lectores como Feedly;
+  - **podcasts** sobre RSS.
+- **Flujos de trabajo y procesos de negocio (BPM):**
+  - notación **BPMN 2.0** (OMG): eventos, actividades, compuertas, flujos, piscinas y calles;
+  - lenguaje de ejecución **BPEL**;
+  - motores como **Camunda**, **jBPM**, Activiti y Bonita;
+  - el estándar de casos **CMMN** y el de decisiones **DMN**.
+- **Recuperación de información:**
+  - **índice invertido** y relevancia por **TF-IDF** y **BM25**;
+  - **precisión** (relevantes entre los recuperados) y **exhaustividad** (*recall*: recuperados entre los relevantes);
+  - **búsqueda semántica** con *embeddings*;
+  - motores: Elasticsearch/OpenSearch, Solr y Lucene.
+- **Posicionamiento en buscadores (SEO):** factores *on-page* (título, encabezados, URL amigables, metadatos, datos estructurados de **schema.org**, velocidad, **Core Web Vitals**, adaptación a móviles) y *off-page* (enlaces entrantes). Usa **sitemap.xml** y **robots.txt**. El **SEM** es el posicionamiento de pago.
+- **Herramientas colaborativas:** correo, agenda, mensajería, videoconferencia, **wikis**, espacios compartidos (SharePoint, Nextcloud), ofimática en la nube y redes sociales corporativas.
+
+### 10. Repaso de preguntas oficiales: lectores de feeds
+- **Lectores de RSS/Atom:** **Feedly**, **Netvibes**, Inoreader, NewsBlur, The Old Reader y el desaparecido **Google Reader** (cerró en 2013). **Digg**, conocido como agregador social de noticias, tuvo también su **Digg Reader** (2013-2018).
+- **Mephisto** no es un lector de feeds: es un motor de blogs en Ruby on Rails.

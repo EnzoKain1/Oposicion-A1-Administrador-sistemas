@@ -1,0 +1,96 @@
+## I.3
+### 6. Las funciones del Gobierno
+#### 6.1. El art. 97 de la Constitución
+El **art. 97** enumera las funciones del Gobierno: "El Gobierno **dirige la política interior y exterior**, la **Administración civil y militar** y la **defensa del Estado**. Ejerce la **función ejecutiva** y la **potestad reglamentaria** de acuerdo con la Constitución y las leyes". De aquí se deducen las siguientes funciones:
+
+**a) Función de dirección política.** El Gobierno es el órgano de impulso y dirección de la política nacional: fija los objetivos y los medios para alcanzarlos, tanto en el ámbito interior como en el exterior. Se manifiesta en la elaboración del programa de gobierno, en la iniciativa legislativa (proyectos de ley), en la elaboración de los Presupuestos, en la dirección de las relaciones internacionales y en la planificación.
+
+**b) Función ejecutiva.** Consiste en ejecutar las leyes y hacerlas cumplir, adoptando las medidas y resoluciones necesarias. Se ejerce sobre todo a través de la Administración.
+
+**c) Potestad reglamentaria.** Es la facultad de dictar **reglamentos**, normas jurídicas de rango inferior a la ley. La Constitución atribuye la potestad reglamentaria originaria al Gobierno, que la ejerce mediante **Reales Decretos**; los Ministros la ejercen en las materias propias de su Departamento mediante **Órdenes Ministeriales**.
+
+**d) Dirección de la Administración civil y militar.** El Gobierno está al frente de la Administración General del Estado, que **sirve con objetividad los intereses generales** y actúa de acuerdo con los principios de **eficacia, jerarquía, descentralización, desconcentración y coordinación**, con **sometimiento pleno a la ley y al Derecho** (art. 103.1). Los órganos de la Administración del Estado son creados, regidos y coordinados de acuerdo con la ley (art. 103.2).
+
+**e) Defensa del Estado.** El Gobierno dirige la política de defensa y la Administración militar, sin perjuicio del mando supremo de las Fuerzas Armadas, que corresponde al Rey (art. 62.h). La **Ley Orgánica 5/2005, de la Defensa Nacional**, concreta estas competencias.
+
+#### 6.2. Otras funciones constitucionales
+Además, la Constitución atribuye al Gobierno otras funciones dispersas:
+- **Iniciativa legislativa** mediante proyectos de ley (arts. 87 y 88).
+- **Legislación delegada** (decretos legislativos, arts. 82 a 85) y **legislación de urgencia** (decretos-leyes, art. 86).
+- **Elaboración de los Presupuestos Generales del Estado** (art. 134).
+- **Dirección de la política exterior** y negociación de los tratados.
+- **Declaración del estado de alarma**, y del de excepción previa autorización del Congreso (art. 116).
+- Proposición de **dos magistrados del Tribunal Constitucional** (art. 159) y del **Fiscal General del Estado**, oído el CGPJ (art. 124.4).
+- **Interposición del recurso de inconstitucionalidad** y **impugnación de disposiciones de las comunidades autónomas** (arts. 161 y 162).
+- **Control de las comunidades autónomas** en los supuestos del **art. 155** (previa aprobación del Senado) y nombramiento del **Delegado del Gobierno** en cada comunidad autónoma, que dirige la Administración del Estado en su territorio y la coordina, cuando proceda, con la administración propia de la comunidad (art. 154).
+
+#### 6.3. La forma de las disposiciones y resoluciones del Gobierno
+Según el art. 24 de la Ley 50/1997, las decisiones de los órganos del Gobierno adoptan las siguientes formas:
+- **Reales Decretos Legislativos** y **Reales Decretos-leyes**: las decisiones que aprueban, respectivamente, las normas previstas en los arts. 82 y 86 de la Constitución.
+- **Reales Decretos del Presidente del Gobierno**: las disposiciones y actos cuya adopción venga atribuida al Presidente (por ejemplo, la creación y supresión de Ministerios).
+- **Reales Decretos acordados en Consejo de Ministros**: las decisiones que aprueben normas reglamentarias de la competencia de este y las resoluciones que deban adoptar dicha forma jurídica.
+- **Acuerdos del Consejo de Ministros**: las decisiones de dicho órgano colegiado que no deban adoptar la forma de Real Decreto.
+- **Acuerdos adoptados en Comisiones Delegadas del Gobierno**: las disposiciones y resoluciones de tales órganos colegiados, que revisten la forma de **Orden del Ministro competente** o del Ministro de la Presidencia cuando la competencia corresponda a distintos Ministros.
+- **Órdenes Ministeriales**: las disposiciones y resoluciones de los Ministros. Cuando la disposición o resolución afecte a varios Departamentos, revestirá la forma de Orden del Ministro de la Presidencia, dictada a propuesta de los Ministros interesados.
+
+El **orden de jerarquía** de los reglamentos es el siguiente: 1.º disposiciones aprobadas por **Real Decreto del Presidente del Gobierno o acordadas en el Consejo de Ministros**; 2.º disposiciones aprobadas por **Orden Ministerial**. Ningún reglamento puede vulnerar preceptos de otro de jerarquía superior.
+
+#### 6.4. Límites y procedimiento de la potestad reglamentaria
+Los reglamentos **no pueden regular materias objeto de reserva de ley**, ni infringir normas con dicho rango. Además, sin perjuicio de su función de desarrollo o colaboración con respecto a la ley, **no pueden tipificar delitos, faltas o infracciones administrativas, establecer penas o sanciones**, así como **tributos**, exacciones parafiscales u otras cargas o prestaciones personales o patrimoniales de carácter público. Las disposiciones administrativas que vulneren estos límites son **nulas de pleno derecho**.
+
+La **elaboración de los reglamentos** (art. 26 Ley 50/1997) incluye, entre otros trámites: una **consulta pública previa** a través del portal web del Departamento; la redacción de una **Memoria del Análisis de Impacto Normativo**, que incluye el impacto económico y presupuestario, el impacto por razón de género, en la infancia y la adolescencia y en la familia, entre otros; los trámites de **audiencia e información pública** a los ciudadanos afectados (con un plazo mínimo, con carácter general, de quince días hábiles); los **informes y dictámenes** preceptivos, como el del **Consejo de Estado** en los reglamentos ejecutivos de las leyes; y el informe de la Secretaría General Técnica. El Gobierno aprueba anualmente un **Plan Anual Normativo** con las iniciativas legales y reglamentarias que vayan a elevarse para su aprobación en el año siguiente. Los reglamentos deben **publicarse en el BOE** para entrar en vigor.
+
+### 7. El Consejo de Estado
+El **art. 107** dispone que el **Consejo de Estado es el supremo órgano consultivo del Gobierno**, y que una ley orgánica regulará su composición y competencia: la **Ley Orgánica 3/1980, del Consejo de Estado**. Ejerce la función consultiva con **autonomía orgánica y funcional** para garantizar su objetividad e independencia. Sus dictámenes son, por regla general, **no vinculantes**, salvo que la ley disponga lo contrario. Actúa en **Pleno**, en **Comisión Permanente** y en **Secciones**, y su Presidente es nombrado por Real Decreto acordado en Consejo de Ministros. Su dictamen es preceptivo, entre otros casos, en los anteproyectos de reforma constitucional cuando la propuesta no haya sido elaborada por el propio Consejo, en los proyectos de reglamentos que se dicten en ejecución de las leyes, en la revisión de oficio de los actos administrativos nulos y en las reclamaciones de responsabilidad patrimonial de cuantía superior a la que fija la ley.
+
+### 8. La responsabilidad del Gobierno
+#### 8.1. Responsabilidad política
+El **art. 108** establece que "el Gobierno **responde solidariamente** en su gestión política **ante el Congreso de los Diputados**". La responsabilidad es **solidaria** (del Gobierno en su conjunto, no de cada ministro individualmente ante el Congreso) y se exige **solo ante el Congreso**, a través de la cuestión de confianza y de la moción de censura. Los ministros responden individualmente ante el Presidente, que puede separarlos. El Senado puede controlar al Gobierno con preguntas e interpelaciones, pero no puede hacerlo caer.
+
+#### 8.2. Responsabilidad penal (art. 102)
+- La **responsabilidad criminal** del Presidente y los demás miembros del Gobierno es exigible, en su caso, ante la **Sala de lo Penal del Tribunal Supremo** (aforamiento).
+- Si la acusación fuere por **traición** o por **cualquier delito contra la seguridad del Estado** en el ejercicio de sus funciones, solo podrá ser planteada por **iniciativa de la cuarta parte de los miembros del Congreso**, y con la **aprobación de la mayoría absoluta** del mismo.
+- La **prerrogativa real de gracia** (indulto) **no será aplicable** a ninguno de los supuestos del presente artículo.
+
+#### 8.3. Responsabilidad civil y control judicial
+La responsabilidad civil de los miembros del Gobierno se exige ante la Sala de lo Civil del Tribunal Supremo. Además, los **Tribunales controlan la potestad reglamentaria y la legalidad de la actuación administrativa**, así como el sometimiento de esta a los fines que la justifican (art. 106.1). La Ley 50/1997 (art. 29) establece que los actos del Gobierno y de los órganos y autoridades regulados en ella son impugnables ante la **jurisdicción contencioso-administrativa**, de conformidad con su Ley reguladora; y la actuación del Gobierno es impugnable ante el **Tribunal Constitucional** en los términos de su Ley Orgánica. La Sala de lo Contencioso-Administrativo del Tribunal Supremo conoce de los recursos contra los actos y disposiciones del Consejo de Ministros.
+
+### 9. Relaciones entre el Gobierno y las Cortes Generales
+El **Título V** de la Constitución (arts. 108 a 116) regula las relaciones entre el Gobierno y las Cortes, que son la esencia del sistema parlamentario.
+
+#### 9.1. Información y presencia (arts. 109 y 110)
+- **Art. 109**: las Cámaras y sus Comisiones pueden **recabar, a través de los Presidentes de aquellas, la información y ayuda que precisen** del Gobierno y de sus Departamentos y de cualesquiera autoridades del Estado y de las comunidades autónomas.
+- **Art. 110**: las Cámaras y sus Comisiones pueden **reclamar la presencia de los miembros del Gobierno**. Los miembros del Gobierno tienen **acceso a las sesiones** y la **facultad de hacerse oír en ellas**, y pueden solicitar que informen ante las mismas funcionarios de sus Departamentos.
+
+#### 9.2. Preguntas e interpelaciones (art. 111)
+El Gobierno y cada uno de sus miembros están sometidos a las **interpelaciones y preguntas** que se les formulen en las Cámaras. Para esta clase de debate, los Reglamentos establecerán un **tiempo mínimo semanal**. Las **preguntas** se refieren a cuestiones concretas y pueden formularse para respuesta oral (en Pleno o en Comisión) o por escrito. Las **interpelaciones** versan sobre los motivos o propósitos de la conducta del Ejecutivo en cuestiones de política general, y **toda interpelación podrá dar lugar a una moción** en la que la Cámara manifieste su posición. Las mociones aprobadas no tienen efectos jurídicos vinculantes, pero sí políticos.
+
+#### 9.3. La cuestión de confianza (art. 112)
+El **Presidente del Gobierno**, **previa deliberación del Consejo de Ministros**, puede plantear ante el **Congreso de los Diputados** la **cuestión de confianza** sobre su **programa** o sobre una **declaración de política general**. La confianza se entenderá otorgada cuando vote a favor de la misma la **mayoría simple** de los diputados. Es un instrumento de iniciativa del Presidente para reforzar su posición o comprobar el apoyo parlamentario.
+
+#### 9.4. La moción de censura (art. 113)
+Mediante la moción de censura, el Congreso exige la **responsabilidad política del Gobierno**. Sus requisitos son:
+- Debe ser **propuesta al menos por la décima parte de los diputados** (35).
+- Debe **incluir un candidato a la Presidencia del Gobierno** (moción de censura **constructiva**, inspirada en la Ley Fundamental de Bonn).
+- Se adopta por **mayoría absoluta** del Congreso (176 votos).
+- **No puede ser votada hasta que transcurran cinco días** desde su presentación. En los **dos primeros días** de dicho plazo pueden presentarse **mociones alternativas**.
+- Si la moción de censura no fuere aprobada por el Congreso, sus signatarios **no podrán presentar otra durante el mismo periodo de sesiones**.
+
+Ha prosperado una vez, en **2018**, cuando Pedro Sánchez fue investido Presidente tras censurar al Gobierno de Mariano Rajoy.
+
+#### 9.5. Efectos de la pérdida de confianza (art. 114)
+- Si el Congreso **niega su confianza** al Gobierno, este presentará su **dimisión al Rey**, procediéndose a continuación a la designación de Presidente del Gobierno según lo dispuesto en el art. 99.
+- Si el Congreso **adopta una moción de censura**, el Gobierno presentará su **dimisión al Rey** y el **candidato incluido en aquella se entenderá investido de la confianza de la Cámara** a los efectos previstos en el art. 99. El Rey le nombrará Presidente del Gobierno.
+
+#### 9.6. La disolución anticipada (art. 115)
+- El **Presidente del Gobierno**, **previa deliberación del Consejo de Ministros**, y **bajo su exclusiva responsabilidad**, puede proponer la **disolución del Congreso, del Senado o de las Cortes Generales**, que será decretada por el Rey. El decreto de disolución fijará la fecha de las elecciones.
+- La propuesta de disolución **no podrá presentarse cuando esté en trámite una moción de censura**.
+- **No procederá nueva disolución antes de que transcurra un año desde la anterior**, salvo lo dispuesto en el art. 99.5 (disolución automática por fracaso de la investidura).
+
+La disolución es el contrapeso del Gobierno frente a la responsabilidad política ante el Congreso: si el Parlamento puede derribar al Gobierno, el Presidente puede disolver el Parlamento y apelar al electorado.
+
+#### 9.7. Los estados excepcionales (art. 116)
+Por último, el art. 116 regula la intervención del Gobierno y del Congreso en los **estados de alarma** (declarado por el Gobierno por un máximo de quince días, dando cuenta al Congreso, que autoriza su prórroga), **excepción** (declarado por el Gobierno previa autorización del Congreso, por un máximo de treinta días prorrogables por otros treinta) y **sitio** (declarado por la mayoría absoluta del Congreso a propuesta exclusiva del Gobierno). Durante su vigencia no puede disolverse el Congreso, y la declaración no modifica el principio de responsabilidad del Gobierno y de sus agentes.
+
+### 10. Recapitulación
+El Gobierno, compuesto por el Presidente, los Vicepresidentes en su caso y los Ministros, dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado, y ejerce la función ejecutiva y la potestad reglamentaria. Su Presidente, investido por el Congreso por mayoría absoluta o, en segunda votación, simple, dirige y coordina la acción del Gobierno y nombra y separa libremente a los ministros. El Gobierno actúa colegiadamente en el Consejo de Ministros y en las Comisiones Delegadas, apoyado por la Comisión General de Secretarios de Estado y Subsecretarios. Cesa tras las elecciones, por pérdida de la confianza parlamentaria o por dimisión o fallecimiento del Presidente, y continúa en funciones con facultades limitadas. Responde solidariamente ante el Congreso, que puede exigirle la responsabilidad política mediante la moción de censura constructiva o negarle la confianza, mientras que el Presidente puede, a su vez, proponer la disolución anticipada de las Cortes.

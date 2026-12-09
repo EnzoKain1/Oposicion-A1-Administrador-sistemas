@@ -1,0 +1,41 @@
+## IV.12
+### 7. Ampliación: detalles que suelen preguntarse
+- **CCN-STIC-807 (criptología de empleo en el ENS):** los esquemas de **cifrado autenticado** aceptados son **GCM, CCM y EAX**. La guía fija también los algoritmos, tamaños de clave y funciones resumen admitidos para cada nivel.
+- **Firma digital:** para garantizar la **autenticidad y el no repudio en origen**, el emisor firma **con su clave privada**. Para la **confidencialidad**, se cifra con la **clave pública del destinatario**.
+- **GPG (GnuPG):** implementación libre de **OpenPGP**. Cifra con pares de **claves asimétricas** generadas por los usuarios, usa una clave de sesión simétrica para los datos, y se basa en el **anillo de confianza** (*web of trust*) en lugar de autoridades de certificación.
+
+### 8. Profundización: criptografía y seguridad de red
+- **Algoritmos simétricos:**
+  - **AES** (Rijndael): bloque de 128 bits y claves de 128, 192 o 256 bits; 10, 12 o 14 rondas;
+  - **DES**: 56 bits efectivos, inseguro; **3DES** está retirado por el NIST;
+  - **ChaCha20** (de flujo).
+- **Modos de operación:** **ECB** (inseguro, revela patrones), **CBC** (necesita vector de inicialización), **CTR**, y modos de cifrado autenticado (**AEAD**): **GCM**, CCM, EAX y ChaCha20-Poly1305.
+- **Algoritmos asimétricos:**
+  - **RSA**: se basa en la dificultad de factorizar; se recomiendan claves de 3072 bits o más;
+  - **Diffie-Hellman** y **ECDH**: acuerdo de claves;
+  - **DSA** y **ECDSA**, firma; **EdDSA** (Ed25519), firma;
+  - **ECC** ofrece la misma seguridad con claves mucho más cortas: 256 bits de ECC equivalen aproximadamente a 3072 de RSA.
+- **Funciones resumen (*hash*):** **MD5** y **SHA-1** están rotas frente a colisiones. Se usan la familia **SHA-2** (SHA-256, SHA-384, SHA-512) y **SHA-3** (Keccak). Con clave, **HMAC**. Para contraseñas: **Argon2**, bcrypt, scrypt y PBKDF2.
+- **Criptografía poscuántica (NIST, agosto de 2024):** **FIPS 203 ML-KEM** (Kyber, encapsulado de claves), **FIPS 204 ML-DSA** (Dilithium, firma) y **FIPS 205 SLH-DSA** (SPHINCS+, firma basada en *hash*). Después se seleccionó **HQC** como algoritmo de reserva. Se recomienda la migración **híbrida**, que combina algoritmos clásicos y poscuánticos.
+- **Infraestructura de clave pública (PKI):**
+  - autoridad de **certificación (CA)**, de **registro (RA)** y de **validación (VA)**;
+  - certificados **X.509 v3**, con sujeto, emisor, validez, clave pública y extensiones (*key usage*, SAN);
+  - **cadena de confianza** hasta una CA raíz;
+  - estado de los certificados por **CRL** u **OCSP**, este último con *OCSP stapling*.
+- **TLS:**
+  - el **1.2** admite varias suites;
+  - el **1.3** (RFC 8446) completa el *handshake* en **1 RTT** (y permite 0-RTT), solo usa intercambio de claves **(EC)DHE** con secreto perfecto hacia adelante y cifrados AEAD, y elimina RSA estático, CBC, RC4 y SHA-1;
+  - SSL 3.0, TLS 1.0 y TLS 1.1 están **obsoletos**.
+- **Protocolos seguros:**
+  - **SSH**: puerto 22, autenticación por clave, túneles;
+  - **IPsec**: AH y ESP, modos transporte y túnel, IKEv2;
+  - **HTTPS**, **SFTP** (sobre SSH), FTPS, **S/MIME** y PGP;
+  - **DNSSEC**, **SNMPv3** y LDAPS.
+- **Seguridad perimetral:**
+  - **cortafuegos** de filtrado de paquetes, con estado (*stateful*), de **aplicación** o *proxy* y **de nueva generación** (NGFW);
+  - **DMZ** (con uno o dos cortafuegos y **host bastión**);
+  - **IDS e IPS** (de red o de equipo; por **firmas** o por **anomalías**);
+  - **WAF**, *proxy* web y *sandboxing*;
+  - **UTM**.
+- **Firma electrónica:** se calcula el *hash* del documento y se **cifra con la clave privada** del firmante. Se verifica con su clave pública y garantiza **autenticidad, integridad y no repudio**. Formatos: **CAdES**, **XAdES**, **PAdES** y **JAdES** (JSON), con los niveles **B, T, LT y LTA** (firma longeva).
+- **Seguridad del puesto de trabajo:** EDR, **cifrado de disco** (BitLocker, LUKS), bastionado, control de aplicaciones (listas blancas) y de dispositivos USB, gestión de parches, **mínimo privilegio** (sin administrador local), **MFA** y VPN o ZTNA para el acceso remoto.

@@ -1,0 +1,152 @@
+# 17
+El expediente electrónico se define en la Ley 39/2015 en el artículo: || 70 || 26 || 17 || 16 || Art. 70 Ley 39/2015.
+Los metadatos mínimos obligatorios de un documento electrónico los fija la: || NTI de Documento Electrónico || NTI de Digitalización || NTI de Copiado Auténtico || Ley 19/2013 || Esquema de metadatos e-EMGDE complementa.
+El índice electrónico de un expediente se firma para garantizar: || La integridad del expediente || La confidencialidad || La disponibilidad || La accesibilidad || NTI de Expediente Electrónico.
+El esquema de metadatos para la gestión del documento electrónico es: || e-EMGDE || ISAD(G) || Dublin Core exclusivamente || EAD || Esquema de Metadatos para la Gestión del Documento Electrónico.
+La NTI de Digitalización exige una resolución mínima de: || 200 píxeles por pulgada || 100 ppp || 300 ppp siempre || 600 ppp || Tanto en blanco y negro como en color.
+El formato de los ficheros de una imagen digitalizada según la NTI es, preferentemente: || PDF o PDF/A, JPEG, PNG o TIFF según el catálogo de estándares || Solo BMP || Solo GIF || DOCX || Según la NTI de Catálogo de Estándares.
+La aplicación de la AGE para el registro electrónico en las oficinas de asistencia es: || GEISER || FACe || Notific@ || Cl@ve || Gestión Integrada de Servicios de Registro.
+La aplicación para el intercambio registral entre oficinas de distintas Administraciones es: || ORVE || DIR3 || VALIDe || Portafirmas || Oficina de Registro Virtual, conectada al SIR.
+El archivo electrónico de la AGE para los documentos de procedimientos finalizados es: || Archive || InSide || GEISER || Acceda || Archive, de la SGAD.
+InSide es la solución de la SGAD para: || La gestión de documentos y expedientes electrónicos conforme al ENI || El registro electrónico || La firma en la nube || El pago de tasas || Infraestructura y sistemas de documentación electrónica.
+La norma internacional de descripción archivística general es: || ISAD(G) || ISO 9001 || ISO 27001 || ISO 20000 || Del Consejo Internacional de Archivos.
+La norma ISO para los sistemas de gestión de documentos es la: || ISO 30301 || ISO 9001 || ISO 22301 || ISO 27001 || Serie ISO 30300; ISO 15489 para la gestión de documentos.
+Las fases del ciclo de vida de los documentos según la archivística tradicional son: || Archivo de gestión, central, intermedio e histórico || Creación, edición y borrado || Borrador, final y publicado || Activo e inactivo solamente || Teoría de las tres edades.
+La valoración documental determina: || Los plazos de conservación y el destino de las series documentales || El precio de los documentos || La calidad de la digitalización || La firma de los documentos || Calificación de documentos.
+Un documento electrónico es copia auténtica cuando: || Lo expide un órgano competente garantizando la identidad y el contenido del original || Es una fotocopia || Se escanea en cualquier equipo || Lo aporta el interesado sin más || Art. 27 Ley 39/2015.
+La Dirección Electrónica Habilitada única (DEHú) sirve para: || La puesta a disposición de notificaciones electrónicas || El pago de tasas || El registro de entrada || La firma de documentos || Punto único de notificaciones.
+El sistema PDF/A está pensado para: || La conservación a largo plazo de documentos || La edición colaborativa || La compresión de vídeo || La firma de código || ISO 19005.
+El Sistema de Interconexión de Registros (SIR) permite: || Intercambiar asientos registrales electrónicos entre Administraciones || Firmar documentos || Notificar a ciudadanos || Pagar tasas || Elimina el papel entre oficinas de registro.
+# 18
+La inteligencia artificial débil o estrecha es la que: || Resuelve tareas específicas || Iguala la inteligencia humana general || Tiene consciencia || No usa datos || Narrow AI.
+Un árbol de decisión es un algoritmo de: || Aprendizaje supervisado || Aprendizaje no supervisado exclusivamente || Aprendizaje por refuerzo || Búsqueda en grafos sin datos || Clasificación y regresión.
+La regresión lineal predice: || Un valor numérico continuo || Una clase discreta || Grupos sin etiquetas || Una acción de un agente || Aprendizaje supervisado.
+La regresión logística se usa principalmente para: || Clasificación || Regresión de valores continuos || Clustering || Reducción de dimensionalidad || Predice probabilidades de clase.
+La reducción de dimensionalidad con PCA es: || Aprendizaje no supervisado || Aprendizaje supervisado || Aprendizaje por refuerzo || Un tipo de red neuronal recurrente || Análisis de componentes principales.
+Una red neuronal convolucional (CNN) es especialmente adecuada para: || Imágenes || Datos tabulares pequeños || Reglas lógicas || Bases de datos relacionales || Capas de convolución.
+Las redes neuronales recurrentes (RNN) se usan para: || Datos secuenciales || Imágenes estáticas || Clustering || Ordenación || Texto, series temporales; LSTM y GRU.
+La precisión (precision) de un clasificador mide: || La proporción de predicciones positivas que son correctas || La proporción de positivos reales detectados || El total de aciertos || El error cuadrático || VP / (VP + FP).
+La matriz de confusión muestra: || Verdaderos y falsos positivos y negativos || La arquitectura de una red || Los hiperparámetros || El tiempo de entrenamiento || Evaluación de clasificadores.
+La regularización sirve para: || Reducir el sobreajuste || Aumentar el sesgo intencionadamente sin motivo || Acelerar el hardware || Etiquetar datos || L1, L2, dropout.
+El conjunto de datos de prueba (test) se usa para: || Evaluar el modelo final con datos no vistos || Entrenar el modelo || Ajustar los pesos || Etiquetar datos || Separado del de entrenamiento y validación.
+Un modelo de lenguaje grande (LLM) se basa normalmente en la arquitectura: || Transformer || Perceptrón simple || Árbol de decisión || K-means || Atención.
+El ajuste fino (fine-tuning) consiste en: || Reentrenar un modelo preentrenado con datos específicos de una tarea || Entrenar desde cero || Borrar capas del modelo || Etiquetar datos manualmente || Transfer learning.
+La ingeniería de prompts consiste en: || Diseñar las instrucciones de entrada para obtener mejores respuestas de un modelo generativo || Programar el hardware || Entrenar redes desde cero || Diseñar bases de datos || Prompt engineering.
+Un embedding es: || Una representación vectorial de datos en un espacio continuo || Un tipo de base de datos relacional || Un algoritmo de ordenación || Una licencia de software || Base de la búsqueda semántica.
+Un sistema experto se basa en: || Una base de conocimiento y un motor de inferencia || Redes neuronales profundas || Aprendizaje por refuerzo || Clustering || IA simbólica.
+El término "inteligencia artificial" se acuñó en: || La conferencia de Dartmouth de 1956 || 1936 con Turing || 1997 con Deep Blue || 2012 con AlexNet || McCarthy, Minsky, Shannon y Rochester.
+El algoritmo k-NN clasifica un elemento según: || La clase mayoritaria de sus k vecinos más cercanos || Un árbol de reglas || Un hiperplano óptimo siempre || Los centroides de k grupos sin etiquetas || Aprendizaje perezoso.
+# 19
+En Métrica v3, el proceso de Estudio de Viabilidad del Sistema es: || EVS || ASI || DSI || CSI || Planificación (PSI), EVS, ASI, DSI, CSI, IAS y MSI.
+El proceso de Métrica v3 de Construcción del Sistema de Información es: || CSI || DSI || IAS || MSI || Construcción.
+El proceso de Mantenimiento en Métrica v3 es: || MSI || IAS || CSI || PSI || Mantenimiento de Sistemas de Información.
+¿Cuál es una interfaz de Métrica v3? || Gestión de Proyectos || Análisis del Sistema || Construcción || Implantación || Las interfaces son GP, Seguridad, Aseguramiento de la Calidad y Gestión de la Configuración.
+Los roles de Scrum son: || Product Owner, Scrum Master y Developers || Jefe de proyecto, analista y programador || Cliente, proveedor y usuario || Tester, diseñador y arquitecto || Scrum Guide 2020.
+El evento de Scrum en el que se inspecciona el incremento con los interesados es: || Sprint Review || Sprint Retrospective || Daily Scrum || Sprint Planning || Revisión del sprint.
+La Sprint Retrospective tiene como objetivo: || Mejorar la calidad y eficacia del equipo || Presentar el incremento al cliente || Planificar el siguiente sprint || Estimar la pila del producto || Mejora continua.
+Los artefactos de Scrum son: || Product Backlog, Sprint Backlog e Incremento || Gantt, PERT y EDT || Casos de uso y diagramas UML || Plan de proyecto y presupuesto || Con sus compromisos: objetivo del producto, del sprint y definición de terminado.
+El límite WIP en Kanban sirve para: || Limitar el trabajo en curso en cada fase || Fijar la duración de los sprints || Estimar puntos de historia || Asignar roles || Work In Progress.
+Extreme Programming (XP) fue creado por: || Kent Beck || Ken Schwaber || Barry Boehm || Winston Royce || Finales de los 90.
+El modelo en cascada se atribuye a un artículo de: || Winston Royce, 1970 || Barry Boehm, 1986 || Kent Beck, 1999 || Ivar Jacobson, 1992 || Royce lo presentó con matices.
+El Proceso Unificado (RUP) es: || Iterativo e incremental, dirigido por casos de uso y centrado en la arquitectura || Secuencial estricto || Una metodología solo de pruebas || Un modelo de calidad || Fases: inicio, elaboración, construcción y transición.
+La fase de RUP en la que se establece la arquitectura base es: || Elaboración || Inicio || Construcción || Transición || Elaboration.
+Una historia de usuario sigue habitualmente el formato: || Como [rol] quiero [funcionalidad] para [beneficio] || Si [condición] entonces [acción] || Dado, cuando, entonces exclusivamente || Entrada, proceso, salida || Los criterios de aceptación pueden usar Dado-Cuando-Entonces.
+El acrónimo INVEST describe: || Las características de una buena historia de usuario || Un modelo de costes || Una técnica de pruebas || Los roles de Scrum || Independiente, Negociable, Valiosa, Estimable, Pequeña, Testeable.
+La velocidad del equipo en Scrum es: || La cantidad de trabajo completado por sprint || El número de horas trabajadas || La duración del sprint || El número de desarrolladores || Suele medirse en puntos de historia.
+DevOps busca principalmente: || Integrar desarrollo y operaciones para entregar software más rápido y fiable || Eliminar las pruebas || Separar estrictamente desarrollo y sistemas || Sustituir la gestión de proyectos || Cultura y automatización.
+El prototipado evolutivo consiste en: || Refinar el prototipo hasta convertirlo en el sistema final || Desechar el prototipo tras validarlo || No hacer prototipos || Prototipar solo la base de datos || Frente al prototipo desechable.
+# 20
+El método del camino crítico se conoce por las siglas: || CPM || PERT || EVM || WBS || Critical Path Method.
+En PERT, la desviación típica de una actividad es: || (b - a) / 6 || (a + 4m + b) / 6 || (b - a) / 2 || m - a || a optimista, b pesimista.
+La holgura total de una actividad es: || El tiempo que puede retrasarse sin retrasar el proyecto || El tiempo que dura la actividad || El tiempo entre dos hitos || El coste de la actividad || Total float.
+En la gestión del valor ganado, el valor ganado (EV) es: || El coste presupuestado del trabajo realizado || El coste real del trabajo || El presupuesto total || El coste planificado a la fecha || Earned Value.
+El CV (variación del coste) se calcula como: || EV - AC || PV - EV || AC - EV || EV / AC || Negativo indica sobrecoste.
+La estimación a la conclusión (EAC) típica con CPI constante es: || BAC / CPI || BAC × CPI || AC + PV || EV / SPI || Presupuesto a la conclusión dividido por el CPI.
+COCOMO II fue propuesto por: || Barry Boehm || Allan Albrecht || Frederick Brooks || Tom DeMarco || Evolución del COCOMO de 1981.
+Los puntos de función miden: || La funcionalidad que el software entrega al usuario || Las líneas de código || El tiempo de ejecución || El número de errores || Independientes de la tecnología.
+En el análisis de puntos de función, los elementos funcionales son: || Entradas, salidas, consultas, ficheros lógicos internos y de interfaz externos || Clases, métodos y atributos || Tablas, vistas e índices || Líneas, módulos y funciones || EI, EO, EQ, ILF, EIF.
+Un hito es: || Un evento significativo sin duración || Una actividad larga || Un recurso del proyecto || Un riesgo || Milestone.
+La EDT se descompone hasta el nivel de: || Paquetes de trabajo || Líneas de código || Recursos individuales || Días || Work packages.
+En la gestión de riesgos, la estrategia de transferir un riesgo consiste en: || Trasladar su impacto a un tercero, como un seguro o un contrato || Eliminarlo cambiando el plan || Aceptarlo sin acción || Reducir su probabilidad || Estrategias: evitar, transferir, mitigar, aceptar.
+PRINCE2 es una metodología de gestión de proyectos de origen: || Británico || Estadounidense || Japonés || Alemán || Projects IN Controlled Environments.
+La séptima edición del PMBOK se organiza en torno a: || Principios y dominios de desempeño || 10 áreas de conocimiento y 49 procesos || Solo metodologías ágiles || Casos de uso || Publicada en 2021.
+El diagrama de red con las actividades en los nodos se denomina: || AON (actividad en el nodo) o método de precedencias || AOA || Gantt || Histograma || PDM.
+La relación de precedencia más habitual entre actividades es: || Fin a comienzo || Comienzo a comienzo || Fin a fin || Comienzo a fin || FS.
+El presupuesto a la conclusión se representa como: || BAC || EAC || ETC || VAC || Budget At Completion.
+La técnica de estimación Planning Poker se usa en: || Equipos ágiles para estimar historias de usuario || Gestión de riesgos || Contratos públicos || Diseño de bases de datos || Basada en Delphi de banda ancha.
+# 21
+Un requisito funcional describe: || Lo que el sistema debe hacer || Cómo de rápido debe responder || La plataforma tecnológica || El coste del sistema || Los no funcionales describen atributos de calidad.
+La norma de ingeniería de requisitos ISO/IEC/IEEE es la: || 29148 || 12207 || 25010 || 830 || Sustituye a la IEEE 830.
+La trazabilidad de requisitos permite: || Seguir cada requisito desde su origen hasta su implementación y pruebas || Cifrar los requisitos || Estimar costes || Eliminar requisitos || Matriz de trazabilidad.
+En casos de uso, la relación «extend» indica: || Un comportamiento opcional que amplía el caso base en ciertas condiciones || Un comportamiento obligatorio incluido || Herencia entre actores || Una asociación con un actor || La flecha va del caso que extiende al base.
+Un actor en UML es: || Un rol que interactúa con el sistema desde fuera || Una clase interna || Un método || Un componente del sistema || Puede ser persona o sistema.
+El diagrama de estados representa: || Los estados de un objeto y las transiciones entre ellos || La estructura de clases || El despliegue físico || La secuencia temporal de mensajes || Máquina de estados.
+El diagrama de actividades es similar a: || Un diagrama de flujo || Un diagrama de clases || Un diagrama de componentes || Un diagrama E/R || Comportamiento.
+El diagrama de componentes es un diagrama: || Estructural || De comportamiento || De interacción || De estados || Muestra componentes e interfaces.
+En UML, la visibilidad pública se indica con: || + || - || # || ~ || El - es privado, # protegido, ~ de paquete.
+La dependencia en UML se representa con: || Línea discontinua con flecha abierta || Línea continua con triángulo || Rombo relleno || Rombo vacío || Relación de uso.
+La realización de una interfaz se representa con: || Línea discontinua con triángulo vacío || Línea continua con triángulo || Rombo relleno || Flecha simple || Una clase implementa una interfaz.
+El diagrama de comunicación muestra: || Los objetos y los mensajes numerados que intercambian || Los nodos físicos || Los estados || Los paquetes || Antes llamado diagrama de colaboración.
+El lenguaje formal de restricciones asociado a UML es: || OCL || BPMN || SysML || XMI || Object Constraint Language.
+UML está estandarizado por: || El OMG || El W3C || El IETF || La ISO exclusivamente || Object Management Group; también ISO/IEC 19505.
+Las técnicas de obtención de requisitos incluyen: || Entrevistas, talleres, cuestionarios y observación || Compilación y depuración || Normalización y desnormalización || Pruebas de carga || Elicitación.
+La priorización de requisitos de Kano clasifica las características en: || Básicas, de desempeño y de entusiasmo || Must, Should, Could, Won't || Alta, media y baja || Funcionales y no funcionales || Modelo de Kano.
+BPMN es una notación para modelar: || Procesos de negocio || Bases de datos || Redes || Código fuente || Business Process Model and Notation.
+Un diagrama de paquetes sirve para: || Organizar los elementos del modelo en grupos y mostrar sus dependencias || Representar el despliegue || Mostrar la secuencia de mensajes || Modelar estados || Diagrama estructural.
+# 22
+Una entidad débil en el modelo E/R es: || Una entidad que depende de otra para identificarse || Una entidad sin atributos || Una entidad con pocos registros || Una relación N:M || Se representa con doble rectángulo.
+La cardinalidad de una relación indica: || El número de ocurrencias de una entidad asociadas a otra || El número de atributos || El tipo de datos || El tamaño de la tabla || 1:1, 1:N, N:M.
+Una dependencia funcional X → Y significa que: || Cada valor de X determina un único valor de Y || Y determina X || X e Y son independientes || X es clave ajena de Y || Base de la normalización.
+La 4FN elimina: || Las dependencias multivaloradas no triviales || Las dependencias transitivas || Los grupos repetitivos || Las dependencias parciales || Cuarta forma normal.
+La desnormalización se aplica para: || Mejorar el rendimiento de las consultas a costa de redundancia || Eliminar redundancia || Cumplir la 3FN || Cifrar datos || Habitual en data warehouses.
+Una cola sigue la política: || FIFO || LIFO || Prioridad aleatoria || Por tamaño || Primero en entrar, primero en salir.
+La complejidad de buscar en una tabla hash en el caso medio es: || O(1) || O(n) || O(log n) || O(n log n) || Con buena función hash.
+La complejidad de la ordenación por burbuja en el peor caso es: || O(n²) || O(n log n) || O(n) || O(log n) || Bubble sort.
+Heapsort tiene complejidad en el peor caso: || O(n log n) || O(n²) || O(n) || O(log n) || Usa un montículo.
+Un montículo (heap) binario se implementa habitualmente sobre: || Un array || Una lista enlazada doble || Una tabla hash || Un grafo completo || Árbol binario completo.
+Un árbol B se usa sobre todo en: || Índices de bases de datos y sistemas de ficheros || Pilas de llamadas || Colas de impresión || Grafos dirigidos || Árbol equilibrado multivía.
+El recorrido en preorden de un árbol visita: || Raíz, subárbol izquierdo y subárbol derecho || Izquierdo, raíz y derecho || Izquierdo, derecho y raíz || Por niveles || Preorden.
+El recorrido en anchura de un grafo usa: || Una cola || Una pila || Un montículo || Una tabla hash || BFS; el DFS usa pila.
+El algoritmo de Kruskal calcula: || El árbol de recubrimiento mínimo || Caminos mínimos desde un origen || El flujo máximo || La ordenación topológica || También Prim.
+La técnica de "divide y vencerás" la usan: || Mergesort y Quicksort || Burbuja e inserción || Búsqueda secuencial || Kruskal || Dividir, resolver y combinar.
+La programación dinámica se basa en: || Resolver subproblemas solapados guardando sus resultados || Elegir siempre la opción local óptima || Probar todas las combinaciones sin memoria || Dividir sin solapamiento || Memorización.
+Un algoritmo voraz (greedy): || Elige en cada paso la opción localmente óptima || Explora todas las soluciones || Guarda resultados de subproblemas || Siempre da el óptimo global || Por ejemplo, Dijkstra o Kruskal.
+La complejidad de la búsqueda secuencial es: || O(n) || O(1) || O(log n) || O(n²) || Recorre los elementos uno a uno.
+# 23
+Las pruebas unitarias verifican: || Componentes individuales de forma aislada || El sistema completo || La integración entre sistemas externos || La aceptación del usuario || Por ejemplo, con JUnit.
+Las pruebas de integración verifican: || La interacción entre componentes || Un método aislado || La usabilidad || El rendimiento solo || Ascendente, descendente o big bang.
+Las pruebas de carga evalúan: || El comportamiento del sistema bajo la carga esperada || Errores de sintaxis || La cobertura de código || La accesibilidad || Pruebas de rendimiento; las de estrés superan la carga prevista.
+El análisis de valores límite consiste en: || Probar los valores en los bordes de las clases de equivalencia || Probar todos los caminos del código || Revisar el código sin ejecutarlo || Probar con usuarios reales || Caja negra.
+Las pruebas alfa se realizan: || Por usuarios en el entorno del desarrollador || Por usuarios en su propio entorno || Solo por desarrolladores con código || En producción || Las beta en el entorno del usuario.
+Un mock en pruebas es: || Un objeto simulado que reemplaza una dependencia real || Un error del sistema || Un caso de prueba manual || Una herramienta de despliegue || Dobles de prueba.
+La cobertura de sentencias mide: || El porcentaje de instrucciones ejecutadas por las pruebas || El número de errores encontrados || El tiempo de las pruebas || El número de casos de prueba || Métrica de caja blanca.
+La norma ISO/IEC/IEEE 29119 trata de: || Pruebas de software || Calidad de producto || Requisitos || Ciclo de vida || Software testing.
+BDD (Behavior-Driven Development) usa escenarios en lenguaje: || Gherkin (Dado, Cuando, Entonces) || SQL || UML || XML || Por ejemplo, con Cucumber.
+CMMI tiene en la representación por etapas: || Cinco niveles de madurez || Tres niveles || Siete niveles || Diez niveles || Inicial, gestionado, definido, gestionado cuantitativamente y en optimización.
+La característica de ISO/IEC 25010 que incluye la confidencialidad y la integridad es: || Seguridad || Fiabilidad || Usabilidad || Portabilidad || Security.
+La deuda técnica es: || El coste futuro de las soluciones rápidas o deficientes adoptadas hoy || Una deuda económica con el proveedor || El presupuesto de pruebas || Las licencias pendientes || Término de Ward Cunningham.
+La integración continua consiste en: || Integrar y verificar automáticamente el código en el repositorio con frecuencia || Desplegar a producción sin pruebas || Integrar solo al final del proyecto || Unir equipos de desarrollo y sistemas || Con compilación y pruebas automáticas.
+En Git, el comando que crea una copia local de un repositorio remoto es: || git clone || git init || git pull || git fork || git pull actualiza una copia existente.
+En Git, una rama (branch) es: || Un puntero móvil a un commit que permite líneas de desarrollo paralelas || Una copia completa del repositorio || Un servidor remoto || Una etiqueta inmutable || Las etiquetas (tags) son fijas.
+La infraestructura como código consiste en: || Gestionar y aprovisionar la infraestructura mediante ficheros de definición versionados || Programar el firmware || Escribir código en servidores || Documentar la red en papel || Terraform, Ansible.
+Las métricas DORA incluyen: || Frecuencia de despliegue, tiempo de entrega, tasa de fallos de cambios y tiempo de recuperación || Líneas de código y número de clases || Puntos de función y COCOMO || Cobertura y complejidad || DevOps Research and Assessment.
+La revisión de código sin ejecutarlo es: || Una prueba estática || Una prueba dinámica || Una prueba de carga || Una prueba de aceptación || Inspecciones, revisiones y análisis estático.
+# 24
+El código HTTP 404 indica: || Recurso no encontrado || Error interno del servidor || No autorizado || Redirección permanente || Not Found.
+El código HTTP 500 indica: || Error interno del servidor || Recurso no encontrado || Petición incorrecta || Servicio disponible || Internal Server Error.
+El código HTTP 301 indica: || Redirección permanente || Redirección temporal || No modificado || Prohibido || Moved Permanently.
+El código HTTP 401 indica: || Que se requiere autenticación || Que el acceso está prohibido para el usuario autenticado || Recurso no encontrado || Error del servidor || Unauthorized.
+El método HTTP para actualizar parcialmente un recurso es: || PATCH || PUT || POST || OPTIONS || PUT sustituye el recurso completo.
+JSON significa: || JavaScript Object Notation || Java Standard Object Notation || JavaScript Online Network || Java Serialized Object Name || Formato ligero de intercambio.
+El formato de token firmado usado en OAuth 2.0 y OpenID Connect es habitualmente: || JWT || SAML || XML-DSig || CSV || JSON Web Token.
+OpenAPI (antes Swagger) sirve para: || Describir API REST || Describir servicios SOAP || Cifrar comunicaciones || Gestionar bases de datos || Especificación de API.
+GraphQL permite: || Que el cliente pida exactamente los datos que necesita en una consulta || Solo operaciones de lectura con XML || Sustituir HTTP || Gestionar transacciones distribuidas || Desarrollado por Facebook.
+La política del mismo origen de los navegadores se relaja de forma controlada con: || CORS || CSRF || XSS || CSP || Cross-Origin Resource Sharing.
+Un ataque CSRF consiste en: || Inducir al navegador de un usuario autenticado a realizar peticiones no deseadas || Inyectar scripts en una página || Inyectar SQL || Desbordar un búfer || Se mitiga con tokens anti-CSRF y SameSite.
+En Jakarta EE, la API para servicios web REST es: || Jakarta RESTful Web Services (JAX-RS) || JPA || JMS || JSF || JAX-WS es para SOAP.
+En Jakarta EE, la especificación de mensajería es: || Jakarta Messaging (JMS) || JPA || CDI || EJB || Java Message Service.
+Spring Boot es: || Un framework para crear aplicaciones Java autoconfiguradas || Un servidor de bases de datos || Un lenguaje de programación || Un sistema operativo || Del ecosistema Spring.
+ASP.NET Core es: || Un framework web multiplataforma de Microsoft || Un lenguaje de consultas || Un servidor de correo || Un sistema de control de versiones || Parte de .NET.
+El patrón de diseño que proporciona una interfaz simplificada a un subsistema complejo es: || Facade || Adapter || Singleton || Observer || Estructural.
+El patrón Observer: || Notifica automáticamente a los objetos suscritos los cambios de estado de otro || Crea una única instancia || Adapta interfaces incompatibles || Construye objetos complejos || De comportamiento.
+Los patrones de diseño GoF se clasifican en: || Creacionales, estructurales y de comportamiento || Simples y compuestos || Web y escritorio || Funcionales y no funcionales || Gang of Four, 1994.

@@ -1,0 +1,36 @@
+## IV.9
+### 5. Ampliación: detalles que suelen preguntarse
+- **Jitter:** **variación del retardo** de los paquetes. Se compensa con búferes en el receptor.
+- **Modelos de QoS:** **best effort** (sin garantías), **IntServ** (reserva por flujo con RSVP) y **DiffServ** (clases de tráfico marcadas con DSCP).
+- **Buena práctica ante la congestión con tráfico mixto** (datos, voz y vídeo): **clasificar y marcar el tráfico, usar colas con prioridad** (LLQ/CBWFQ) y aplicar **conformado (*shaping*)** o **vigilancia (*policing*)** donde proceda.
+- **Token bucket frente a leaky bucket:** el **token bucket** **permite ráfagas** mientras haya *tokens* acumulados. El **leaky bucket** **suaviza** la salida a un ritmo constante.
+- **SNMPv3, USM (RFC 3414):** autentica con **HMAC-MD5-96** y **HMAC-SHA-96** y cifra con CBC-DES; después se añadieron AES y SHA-2.
+- **GetBulkRequest** (desde SNMPv2): obtiene **grandes cantidades de datos** en una sola petición, por ejemplo tablas completas.
+
+### 6. Profundización: administración y gestión de redes
+- **Modelo de gestión de red de la ISO, FCAPS:** gestión de **fallos** (*Fault*), de **configuración**, de **contabilidad** (*Accounting*), de **prestaciones** (*Performance*) y de **seguridad**.
+- **Arquitectura SNMP:**
+  - **gestor** (NMS), **agentes** en los dispositivos y la **MIB** (base de información de gestión);
+  - los objetos de la MIB se identifican con **OID** en un árbol jerárquico (1.3.6.1.2.1 es la MIB-II) y se definen con **SMI** en ASN.1;
+  - **RMON** permite monitorizar en remoto.
+- **Operaciones de SNMP:**
+  - **Get**, **GetNext** y **Set**;
+  - **GetBulk** (desde v2c), **Trap** (notificación no confirmada) e **Inform** (notificación confirmada, desde v2c);
+  - **Response**.
+
+  Usa **UDP 161** para las consultas al agente y **UDP 162** para los *traps*.
+- **Versiones de SNMP:**
+  - **v1** y **v2c**, con **comunidades en claro** (por defecto, «public» para leer y «private» para escribir);
+  - **v3**, con el **USM** (modelo de seguridad basado en usuarios: autenticación HMAC y privacidad DES/AES) y el **VACM** (control de acceso basado en vistas);
+  - niveles de seguridad de v3: **noAuthNoPriv**, **authNoPriv** y **authPriv**.
+- **Análisis de tráfico:**
+  - **NetFlow** (Cisco), **IPFIX** (estándar del IETF) y **sFlow** (muestreo), que exportan estadísticas de flujos;
+  - **puertos espejo** (SPAN) y *TAP*;
+  - capturas con **Wireshark** y tcpdump.
+- **Otros protocolos de gestión:** **syslog** (con niveles de severidad de 0, emergencia, a 7, depuración), **NETCONF** (con modelos **YANG**, sobre SSH) y RESTCONF, **SSH** para la gestión por línea de órdenes (nunca Telnet) y **LLDP** y CDP para descubrir vecinos.
+- **Calidad de servicio:**
+  - **parámetros:** ancho de banda, **retardo** (latencia), ***jitter*** (variación del retardo) y **pérdida de paquetes**;
+  - **modelos:** *best effort*, **IntServ** (con RSVP) y **DiffServ** (con DSCP y comportamientos por salto: **EF** para voz, **AF** en cuatro clases y tres niveles de descarte, y CS);
+  - **mecanismos:** clasificación y marcado, **colas** (FIFO, PQ, WFQ, CBWFQ, **LLQ**), **conformado** (*shaping*, que retiene el exceso) y **vigilancia** (*policing*, que lo descarta o lo remarca), y prevención de la congestión (**RED** y WRED).
+- **Gestión de usuarios y dispositivos:** **NAC** (control de acceso a la red), **802.1X** y RADIUS, **inventario** y gestión de la configuración de los equipos de red, el **modelo AAA** (autenticación, autorización y contabilidad) y TACACS+ para el acceso administrativo.
+- **Redes definidas por software (SDN):** separan el **plano de control** (en un controlador centralizado) del **plano de datos**. La interfaz hacia el sur es **OpenFlow** y hacia el norte se usan API REST. La **NFV** (virtualización de funciones de red) ejecuta funciones como cortafuegos o *routers* en software.

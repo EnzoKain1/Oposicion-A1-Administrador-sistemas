@@ -1,0 +1,73 @@
+## II.10
+### 1. Conceptos básicos
+#### 1.1. La seguridad de los sistemas de información
+La **seguridad de la información** tiene por objeto proteger la información y los sistemas que la tratan frente a las amenazas, para garantizar la continuidad de las operaciones, minimizar los daños y cumplir la normativa. Se articula en torno a las **dimensiones de seguridad**:
+- **Confidencialidad** [C]: la información solo es accesible para las personas, entidades o procesos autorizados.
+- **Integridad** [I]: la información es exacta y completa y no ha sido alterada sin autorización.
+- **Disponibilidad** [D]: los usuarios autorizados tienen acceso a la información y a los servicios cuando lo necesitan.
+- **Autenticidad** [A]: una entidad es quien dice ser, y la información procede de la fuente que se afirma.
+- **Trazabilidad** [T]: las actuaciones de una entidad pueden imputarse exclusivamente a ella.
+
+Las tres primeras forman la tríada clásica **CIA** (*Confidentiality, Integrity, Availability*); el **Esquema Nacional de Seguridad** y la metodología **MAGERIT** trabajan con las cinco.
+
+#### 1.2. El riesgo y sus componentes
+**Riesgo**: estimación del grado de exposición a que una **amenaza** se materialice sobre uno o más **activos** causando **daños o perjuicios** a la organización (definición de MAGERIT). La norma **ISO 31000** lo define de forma general como el **efecto de la incertidumbre sobre los objetivos**. Se suele expresar como una combinación de la **probabilidad** (o frecuencia) de que ocurra un suceso y de sus **consecuencias** (impacto):
+
+**Riesgo = Probabilidad × Impacto**
+
+**Elementos**:
+- **Activo**: componente o funcionalidad de un sistema de información susceptible de ser atacado deliberada o accidentalmente con consecuencias para la organización. Incluye la información, los servicios, las aplicaciones, los equipos, las comunicaciones, los soportes, las instalaciones y las personas.
+- **Amenaza**: causa potencial de un incidente que puede causar daños a un sistema de información o a la organización (un incendio, un fallo eléctrico, un error humano, un ataque de *ransomware*).
+- **Vulnerabilidad**: debilidad de un activo o de un control que puede ser explotada por una o más amenazas (una contraseña débil, un sistema sin actualizar, la ausencia de copias de seguridad, un CPD en zona inundable).
+- **Impacto**: medida del **daño** sobre el activo derivado de la materialización de una amenaza.
+- **Degradación**: cuán perjudicado resultaría el valor de un activo si una amenaza se materializa (porcentaje del valor perdido).
+- **Probabilidad o frecuencia**: estimación de la ocurrencia de la amenaza.
+- **Salvaguarda**, **control** o **contramedida**: procedimiento o mecanismo tecnológico que reduce el riesgo.
+- **Riesgo potencial** (o **inherente**): el riesgo al que está expuesto el sistema **sin tener en cuenta las salvaguardas**.
+- **Riesgo residual**: el riesgo que **queda después de aplicar las salvaguardas**. Nunca es cero; la organización debe **aceptarlo** formalmente.
+- **Apetito de riesgo**: nivel de riesgo que la organización está dispuesta a aceptar en la búsqueda de sus objetivos. **Tolerancia** al riesgo: desviación aceptable respecto al apetito.
+
+**Relación entre los conceptos** (modelo de MAGERIT): los **activos** tienen un **valor** para la organización y están expuestos a **amenazas**, que, aprovechando sus **vulnerabilidades**, causan una **degradación** del valor; el **impacto** es el valor por la degradación; y el **riesgo** es el impacto por la **probabilidad**. Las **salvaguardas** reducen la degradación (las que limitan el impacto) o la probabilidad (las preventivas), dando lugar al impacto y riesgo **residuales**.
+
+#### 1.3. Análisis y gestión de riesgos
+- **Análisis de riesgos**: proceso sistemático para **estimar la magnitud de los riesgos** a que está expuesta una organización. Responde a qué activos hay, cuánto valen, a qué amenazas están expuestos, qué salvaguardas hay y cuál es el riesgo resultante.
+- **Evaluación de riesgos** (*risk evaluation*): comparación de los riesgos estimados con los **criterios de aceptación** de la organización para decidir cuáles requieren tratamiento y con qué prioridad. (La ISO 27005 llama **apreciación del riesgo**, *risk assessment*, al conjunto de identificación, análisis y evaluación).
+- **Tratamiento de los riesgos**: selección y aplicación de las medidas para modificar el riesgo.
+- **Gestión de riesgos**: actividades coordinadas para **dirigir y controlar una organización con respecto al riesgo**: incluye el análisis, la evaluación, el tratamiento, la aceptación, la comunicación y el seguimiento continuo.
+
+**Opciones de tratamiento del riesgo** (ISO 27005 e ISO 31000):
+- **Mitigar o reducir**: implantar salvaguardas que disminuyan la probabilidad o el impacto.
+- **Evitar o eliminar**: suprimir la actividad o el activo que origina el riesgo.
+- **Transferir o compartir**: trasladar el riesgo (o parte de él) a un tercero, mediante **seguros** o la externalización de servicios (aunque la **responsabilidad** sobre el cumplimiento no se transfiere).
+- **Aceptar o asumir**: aceptar el riesgo de forma consciente y documentada, cuando está dentro del apetito de riesgo o el coste de reducirlo es superior al beneficio.
+
+#### 1.4. Enfoques del análisis de riesgos
+- **Cuantitativo**: asigna **valores numéricos** (normalmente **económicos**) a los activos, impactos y probabilidades, lo que permite calcular el riesgo en euros y comparar directamente con el coste de las salvaguardas. Fórmulas clásicas:
+  - **SLE** (*Single Loss Expectancy*, pérdida esperada por un incidente) = **valor del activo × factor de exposición** (EF, porcentaje del valor que se pierde).
+  - **ARO** (*Annualized Rate of Occurrence*, frecuencia anual de ocurrencia).
+  - **ALE** (*Annualized Loss Expectancy*, pérdida anual esperada) = **SLE × ARO**.
+  - Una salvaguarda está justificada económicamente si la reducción del ALE que consigue es mayor que su coste anual.
+  - **Ventajas**: resultados objetivos y comparables, útiles para justificar inversiones. **Inconvenientes**: es difícil disponer de datos fiables sobre frecuencias e impactos (especialmente intangibles, como la reputación), y es laborioso. Métodos más avanzados usan simulaciones de **Montecarlo** o el modelo **FAIR** (*Factor Analysis of Information Risk*).
+- **Cualitativo**: utiliza **escalas de niveles** (por ejemplo, muy bajo, bajo, medio, alto, muy alto) para el valor, la probabilidad, el impacto y el riesgo, combinados mediante **matrices de riesgo** (mapas de calor). **Ventajas**: más rápido, sencillo y comprensible; no requiere datos económicos precisos. **Inconvenientes**: más subjetivo y menos preciso para comparar salvaguardas.
+- **Semicuantitativo** o **mixto**: asigna valores numéricos a las escalas cualitativas.
+- MAGERIT y su herramienta PILAR admiten ambos enfoques (análisis **cualitativo** y **cuantitativo**).
+
+### 2. Marco normativo y estándares
+#### 2.1. Normativa española
+- **Esquema Nacional de Seguridad** (**Real Decreto 311/2022**, de 3 de mayo): obliga a todo el **sector público** (y a sus proveedores) a gestionar la seguridad con un **enfoque basado en el riesgo**. Entre sus **principios básicos** figura la **"gestión de la seguridad basada en los riesgos"** (art. 7): el **análisis y la gestión de los riesgos** es parte esencial del proceso de seguridad y debe mantenerse permanentemente actualizado, para mantener un entorno controlado minimizando los riesgos hasta niveles aceptables. Entre los **requisitos mínimos** figura el **análisis y gestión de los riesgos** (art. 14), que debe realizarse utilizando alguna **metodología reconocida internacionalmente**, y las medidas de seguridad deben ser **proporcionales** a los riesgos. En el **anexo II**, la medida **op.pl.1 "Análisis de riesgos"** exige: en categoría **BÁSICA**, un **análisis de riesgos informal**, realizado en lenguaje natural (identificar los activos valiosos, las amenazas posibles, las salvaguardas existentes y los principales riesgos residuales); en categoría **MEDIA**, un **análisis de riesgos semiformal**, usando un lenguaje específico con un catálogo básico de amenazas y una semántica definida; y en categoría **ALTA**, un **análisis de riesgos formal**, con un fundamento matemático reconocido internacionalmente. La gestión de riesgos debe ser conocida y aceptada por los responsables, y el **riesgo residual** debe ser **aceptado** formalmente por el **responsable de la información o del servicio**. El análisis debe **revisarse** regularmente y, en todo caso, cuando cambien la información, los servicios, las amenazas o se produzcan incidentes graves.
+- **Reglamento General de Protección de Datos** y **LOPDGDD**: la protección de datos sigue un **enfoque basado en el riesgo**: el responsable debe analizar el riesgo para los **derechos y libertades de las personas** de cada tratamiento y aplicar medidas proporcionales, y realizar una **evaluación de impacto relativa a la protección de datos (EIPD)** cuando el riesgo sea alto (ver tema I.7). La AEPD publica guías y la herramienta **Gestiona EIPD**.
+- **Directiva (UE) 2022/2555 (NIS2)** sobre medidas para un elevado nivel común de ciberseguridad, que exige a las entidades esenciales e importantes adoptar **medidas de gestión de riesgos de ciberseguridad** basadas en un enfoque "**todos los peligros**" (*all-hazards*), incluida la seguridad de la **cadena de suministro**, y hace **responsables** a sus órganos de dirección. Sustituye a la Directiva NIS de 2016 (transpuesta en España por el **Real Decreto-ley 12/2018** y el RD 43/2021) y su transposición se lleva a cabo mediante la futura **Ley de Coordinación y Gobernanza de la Ciberseguridad**.
+- **Reglamento DORA** (*Digital Operational Resilience Act*, Reglamento (UE) 2022/2554), aplicable desde enero de 2025 al **sector financiero**, con un marco de gestión del riesgo de las TIC.
+- **Reglamento de Ciberresiliencia** (*Cyber Resilience Act*, Reglamento (UE) 2024/2847): requisitos de ciberseguridad basados en el riesgo para los **productos con elementos digitales**.
+- **Ley 8/2011 de protección de las infraestructuras críticas** (con sus **planes de seguridad del operador**, basados en el análisis de riesgos) y la **Directiva (UE) 2022/2557** sobre la **resiliencia de las entidades críticas** (CER).
+- **Reglamento de IA**: sistema de gestión de riesgos obligatorio para los sistemas de alto riesgo.
+
+#### 2.2. Normas internacionales
+- **ISO 31000:2018** (Gestión del riesgo – Directrices): norma **genérica**, aplicable a cualquier tipo de riesgo y organización. Establece **principios** (la gestión del riesgo crea y protege el valor; es integrada, estructurada y exhaustiva, adaptada, inclusiva, dinámica; utiliza la mejor información disponible; considera los factores humanos y culturales; y facilita la mejora continua), un **marco de referencia** (liderazgo y compromiso, integración, diseño, implementación, valoración y mejora) y un **proceso**: comunicación y consulta; alcance, contexto y criterios; **apreciación del riesgo** (identificación, análisis y evaluación); **tratamiento**; seguimiento y revisión; y registro e informe. La norma **ISO 31010** (IEC 31010) recoge **técnicas** de apreciación del riesgo (más de 40: lluvia de ideas, Delphi, listas de verificación, **HAZOP**, **FMEA/AMFE**, **árboles de fallos** y de sucesos, **análisis de pajarita** —*bow-tie*—, análisis de impacto en el negocio, Montecarlo, matrices de consecuencia y probabilidad…).
+- **ISO/IEC 27005:2022** (Seguridad de la información, ciberseguridad y protección de la privacidad – Orientaciones para la gestión de los riesgos de seguridad de la información): desarrolla el proceso de gestión de riesgos de la **ISO/IEC 27001** siguiendo el modelo de la ISO 31000. Admite dos enfoques de identificación de riesgos: **basado en sucesos** (escenarios estratégicos de alto nivel) y **basado en activos** (activos, amenazas y vulnerabilidades).
+- **ISO/IEC 27001:2022** (Sistemas de gestión de la seguridad de la información, **SGSI**): **certificable**; exige definir una metodología de apreciación del riesgo, apreciar los riesgos, **tratarlos**, elaborar la **declaración de aplicabilidad** (*SoA*, que justifica la inclusión o exclusión de cada control del **anexo A**, con **93 controles** organizados en cuatro temas: organizativos, de personas, físicos y tecnológicos) y obtener la aprobación del **plan de tratamiento** y la aceptación del riesgo residual por los **propietarios del riesgo**. La **ISO/IEC 27002:2022** desarrolla los controles. Desde 2024, la ISO 27001 incluye también la consideración del **cambio climático** en el contexto de la organización.
+- **ISO 22301:2019**: **sistemas de gestión de la continuidad del negocio**, que incluye el **análisis de impacto en el negocio (BIA)** y la apreciación del riesgo de interrupción.
+- **NIST** (EE. UU.): **SP 800-30** (Guía para la realización de evaluaciones de riesgos), **SP 800-37** (**Marco de gestión de riesgos**, RMF, para los sistemas federales), **SP 800-39** (gestión del riesgo de seguridad de la información a escala de la organización) y el **Marco de Ciberseguridad** (**CSF 2.0**, 2024), con seis funciones: **Gobernar** (*Govern*, añadida en la versión 2.0), **Identificar**, **Proteger**, **Detectar**, **Responder** y **Recuperar**.
+- **COSO ERM** (*Enterprise Risk Management*, 2017): marco de **gestión de riesgos corporativos** integrado con la estrategia y el rendimiento; **COSO** también define el marco de **control interno**.
+- **COBIT 2019** (ISACA): marco de **gobierno y gestión de las TI**, con objetivos específicos de gestión del riesgo (APO12 *Gestionar el riesgo* y EDM03 *Asegurar la optimización del riesgo*). ISACA publica también el marco **Risk IT**.
+- **ENISA** (Agencia de la Unión Europea para la Ciberseguridad) publica inventarios de métodos de gestión de riesgos y panoramas de amenazas anuales (*Threat Landscape*).

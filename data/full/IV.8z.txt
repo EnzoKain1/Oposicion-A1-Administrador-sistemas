@@ -1,0 +1,53 @@
+## IV.8
+### 7. Ampliación: detalles que suelen preguntarse
+- **CSMA/CD frente a CSMA/CA:** **CSMA/CD** (detección de colisiones) se usa en **Ethernet cableada** semidúplex. **CSMA/CA** (evitación de colisiones, con RTS/CTS opcional) se usa en **redes inalámbricas** 802.11.
+- **Topología de bus:** es sencilla y barata, pero un corte deja sin servicio el segmento, la **señal se atenúa con la distancia**, hay muchas colisiones y es difícil localizar averías.
+- **Power over Ethernet:**
+
+- **802.3af**: PoE; hasta 15,4 W
+- **802.3at**: **PoE+**; hasta 30 W
+- **802.3bt**: PoE++ (tipos 3 y 4); hasta 60 W (tipo 3) y 90 W (tipo 4) entregados por el equipo de alimentación
+
+### 8. Profundización: redes locales
+- **Topologías:** **bus**, **anillo** (Token Ring, FDDI), **estrella** (la actual, con un conmutador), **árbol**, **malla** e híbridas. Lógica frente a física.
+- **Subcapas de la capa de enlace (IEEE 802):** **LLC** (802.2) y **MAC**. Estándares: 802.1 (puentes, VLAN, STP, 802.1X), **802.3** (Ethernet), **802.11** (Wi-Fi), 802.15 (WPAN) y 802.16 (WiMAX).
+- **Trama Ethernet II:**
+  - preámbulo (7 bytes) y delimitador de inicio de trama (1 byte);
+  - **MAC de destino y de origen** (6 bytes cada una);
+  - **EtherType** (2 bytes: 0x0800 para IPv4, 0x86DD para IPv6, 0x0806 para ARP, 0x8100 para la etiqueta 802.1Q);
+  - datos (de **46 a 1500 bytes**) y **FCS** (CRC de 4 bytes).
+
+  Las tramas miden entre 64 y 1518 bytes, o 1522 con la etiqueta VLAN. Las ***jumbo frames*** llegan hasta unos 9000 bytes.
+- **Estándares Ethernet:**
+  - 10BASE-T;
+  - Fast Ethernet **100BASE-TX**;
+  - **1000BASE-T** (sobre cuatro pares de Cat 5e), 1000BASE-SX y LX (fibra);
+  - **10GBASE-T** (Cat 6A), SR y LR;
+  - 25G, 40G y **100G**, y 400G y 800G en los CPD.
+
+  La nomenclatura es velocidad, BASE (banda base) y medio.
+- **Dispositivos y dominios:**
+  - **repetidor** y **concentrador** (capa 1: un solo dominio de colisión);
+  - **puente** y **conmutador** (capa 2: cada puerto es un dominio de colisión);
+  - **router** y conmutador de capa 3 (capa 3: separan los dominios de **difusión**);
+  - **pasarela** (*gateway*), que traduce entre protocolos de capas superiores.
+- **Modos de conmutación:** **almacenar y reenviar** (*store-and-forward*, que comprueba el CRC), **corte** (*cut-through*, reenvía al leer la MAC de destino) y ***fragment-free*** (lee los primeros 64 bytes).
+- **VLAN:** pueden ser por puerto (estáticas), por MAC o por protocolo. Se etiquetan con **802.1Q** (4 bytes, VID de 12 bits, prioridad 802.1p de 3 bits). **QinQ** (802.1ad) apila dos etiquetas. **VTP** es propietario de Cisco y **VXLAN** extiende la capa 2 sobre redes IP en los CPD.
+- **STP (802.1D) y sus variantes:**
+  - en STP, los puertos pasan por los estados bloqueo, escucha, aprendizaje y reenvío, con una convergencia de unos 30-50 s;
+  - **RSTP (802.1w)** converge en unos segundos y define los roles de puerto raíz, designado, alternativo y de respaldo;
+  - **MSTP (802.1s)** permite un árbol por grupo de VLAN.
+- **Seguridad en la LAN:**
+  - **802.1X**, con suplicante, autenticador y servidor RADIUS, y EAP;
+  - **seguridad de puerto** y **DHCP snooping**;
+  - **inspección ARP dinámica** (DAI) y **protección de la fuente IP**;
+  - BPDU Guard;
+  - **VLAN privadas**;
+  - **MACsec** (802.1AE, cifrado en capa 2).
+
+  **Ataques en la LAN:** inundación de la tabla CAM, salto de VLAN (*VLAN hopping*), envenenamiento ARP, servidor DHCP falso y ataques a STP.
+- **Normativa:**
+  - estándares **IEEE 802** y **ISO/IEC 8802**;
+  - cableado ISO/IEC 11801;
+  - **ENS**: medidas mp.com sobre las comunicaciones;
+  - **guías CCN-STIC** para la configuración de los equipos de red.

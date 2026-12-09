@@ -1,0 +1,50 @@
+## I.2
+### 11. Ampliación: detalles que suelen preguntarse
+#### 11.1. Leyes del art. 150 CE
+- **Leyes marco (art. 150.1):** las Cortes atribuyen a las comunidades autónomas la facultad de dictar normas legislativas en materias de competencia estatal, dentro de los principios, bases y directrices que fija la ley estatal.
+- **Leyes de transferencia o delegación (art. 150.2):** el Estado transfiere o delega a las comunidades, mediante **ley orgánica**, facultades de competencia estatal que por su naturaleza sean susceptibles de ello.
+- **Leyes de armonización (art. 150.3):** armonizan las disposiciones de las comunidades autónomas cuando lo exija el interés general; las Cortes aprecian su necesidad por **mayoría absoluta de cada Cámara**.
+#### 11.2. Presupuestos Generales del Estado (art. 134)
+- Corresponde al **Gobierno** elaborarlos y a las **Cortes** examinarlos, enmendarlos y aprobarlos.
+- El Gobierno debe presentarlos al Congreso al menos **tres meses antes** de que expiren los del año anterior.
+- Si la ley de presupuestos no se aprueba antes del primer día del ejercicio, **se prorrogan automáticamente** los del ejercicio anterior hasta que se aprueben los nuevos.
+- La ley de presupuestos **no puede crear tributos**; puede modificarlos cuando una ley tributaria sustantiva así lo prevea.
+- Toda proposición o enmienda que suponga aumento de créditos o disminución de ingresos requiere la **conformidad del Gobierno** para su tramitación.
+
+### 12. Profundización: Cortes, Tribunal Constitucional y Defensor del Pueblo
+- **Mayorías que exige la Constitución:**
+  - **leyes orgánicas:** mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto (art. 81);
+  - **investidura:** mayoría absoluta en la primera votación y simple en la segunda, 48 horas después (art. 99);
+  - **moción de censura:** la proponen al menos **la décima parte** de los diputados, con un candidato, y se aprueba por **mayoría absoluta**; no puede votarse hasta pasados **cinco días** y, si no prospera, sus firmantes no pueden presentar otra en el mismo periodo de sesiones (art. 113);
+  - **cuestión de confianza:** mayoría **simple** (art. 112);
+  - **veto del Senado:** mayoría absoluta; el Congreso lo levanta por mayoría absoluta o, pasados dos meses, por mayoría simple. El Senado tiene **dos meses**, o **veinte días naturales** si el proyecto es urgente (art. 90);
+  - **reforma ordinaria** (art. 167): **tres quintos** de cada Cámara; si no hay acuerdo, comisión mixta; si no, mayoría absoluta del Senado y **dos tercios** del Congreso; habrá **referéndum** si lo pide una **décima parte** de los miembros de cualquier Cámara en **quince días**;
+  - **reforma agravada** (art. 168: revisión total, Título Preliminar, la Sección 1.ª del Capítulo II del Título I y el Título II): **dos tercios** de cada Cámara, **disolución** de las Cortes, ratificación por las nuevas Cámaras por dos tercios y **referéndum obligatorio**;
+  - no se puede iniciar la reforma en tiempo de **guerra** ni durante los estados de alarma, excepción o sitio (art. 169).
+- **Funcionamiento de las Cortes:**
+  - **dos periodos de sesiones** ordinarios: **septiembre a diciembre** y **febrero a junio** (art. 73);
+  - **sesiones extraordinarias** a petición del Gobierno, de la Diputación Permanente o de la mayoría absoluta de los miembros;
+  - **Diputación Permanente** de al menos **21 miembros** (art. 78);
+  - las comisiones de investigación las crea el Congreso, el Senado o ambos juntos (art. 76);
+  - estatuto de los parlamentarios: **inviolabilidad** por las opiniones, **inmunidad** (solo pueden ser detenidos en caso de **flagrante delito**, y procesados con autorización de la Cámara, el **suplicatorio**) y fuero ante la **Sala de lo Penal del Tribunal Supremo** (art. 71).
+- **Iniciativa legislativa** (art. 87): corresponde al Gobierno (proyectos de ley), al Congreso y al Senado (proposiciones), a las asambleas de las comunidades autónomas y a los ciudadanos, con **500.000 firmas** y excluidas las materias de ley orgánica, tributarias, de carácter internacional y la prerrogativa de gracia. Los **decretos-leyes** se convalidan en **30 días** (art. 86) y los **decretos legislativos** requieren una **ley de bases** (textos articulados) o una ley ordinaria (textos refundidos) (art. 82).
+- **Tratados internacionales:**
+  - el **art. 93** permite atribuir competencias a una organización internacional mediante **ley orgánica**;
+  - el **art. 94.1** exige autorización previa de las Cortes para los tratados políticos, militares, que afecten a los derechos, que impliquen obligaciones financieras o que modifiquen leyes;
+  - si un tratado es contrario a la Constitución, hay que **reformarla antes** (art. 95), con **requerimiento previo al TC**.
+- **Tribunal Constitucional** (arts. 159-165 y LO 2/1979):
+  - **12 magistrados** nombrados por el Rey: **4 a propuesta del Congreso** y **4 del Senado** (por **tres quintos**), **2 del Gobierno** y **2 del CGPJ**;
+  - son juristas de reconocida competencia con más de **quince años** de ejercicio profesional;
+  - mandato de **nueve años**, con renovación por **terceras partes cada tres años**;
+  - el **Presidente** lo nombra el Rey a propuesta del Pleno, por **tres años**;
+  - **competencias**: **recurso de inconstitucionalidad** (legitimados el Presidente del Gobierno, el Defensor del Pueblo, **50 diputados**, **50 senadores** y los órganos de las comunidades autónomas; plazo de **tres meses**), **cuestión de inconstitucionalidad** (la plantean los jueces), **recurso de amparo**, **conflictos de competencia**, control previo de tratados y de estatutos de autonomía (desde la reforma de 2015), conflictos en defensa de la autonomía local e impugnación de disposiciones autonómicas (art. 161.2, con **suspensión automática** que se revisa en cinco meses).
+- **Defensor del Pueblo:**
+  - **LO 3/1981**;
+  - **alto comisionado de las Cortes Generales** para la defensa de los derechos del Título I, que supervisa la actividad de la Administración;
+  - lo eligen las Cortes: **tres quintos del Congreso** y ratificación por la misma mayoría del **Senado** en veinte días (en sucesivas propuestas basta la mayoría absoluta del Senado), para **cinco años**;
+  - tiene dos **adjuntos**;
+  - es independiente e inviolable;
+  - está legitimado para los recursos de **inconstitucionalidad** y de **amparo**;
+  - es el **Mecanismo Nacional de Prevención de la Tortura**;
+  - presenta un **informe anual** a las Cortes;
+  - no puede actuar en los asuntos pendientes de resolución judicial.

@@ -1,0 +1,45 @@
+## IV.6
+### 6. Ampliación: detalles que suelen preguntarse
+- **Clases de fuego** (norma UNE-EN 2):
+  - **A:** sólidos (papel, madera).
+  - **B:** líquidos inflamables.
+  - **C:** gases.
+  - **D:** **metales** (magnesio, sodio, potasio).
+  - **F:** aceites de cocina.
+
+  Antiguamente se hablaba de «clase E» para los fuegos con equipos eléctricos en tensión.
+- En la sala de ordenadores **no se debe extinguir con agua ni con polvo**, que dañan los equipos. Se usan **gases inertes o agentes limpios** (FM-200, Novec 1230, IG-541), además de detección temprana por aspiración.
+- **Equipos de refrigeración (CRAC/CRAH):** se dimensionan con la carga térmica (vatios de TI más pérdidas) y teniendo en cuenta su **posible expansión** (escalabilidad) y la redundancia N+1.
+
+### 7. Profundización: CPD, virtualización y continuidad
+- **Normas de CPD:**
+  - **TIA-942** (topología y niveles Rated 1-4);
+  - **Uptime Institute**, con los niveles **Tier I a IV**: Tier I, básico (99,671 % de disponibilidad, unas 28,8 h de parada al año); Tier II, con componentes redundantes (99,741 %); Tier III, de **mantenimiento concurrente** (99,982 %, unas 1,6 h al año); y Tier IV, **tolerante a fallos** (99,995 %, unos 26 minutos al año);
+  - **EN 50600** (europea).
+- **Infraestructura de un CPD:**
+  - **suelo técnico** y falso techo;
+  - **pasillos fríos y calientes** con confinamiento;
+  - refrigeración **CRAC/CRAH**, en fila (*in-row*), por **enfriamiento libre** (*free cooling*) y **líquida**, necesaria en los racks de IA de alta densidad;
+  - **temperatura recomendada por ASHRAE** para la entrada de aire: 18-27 °C;
+  - **SAI** de doble conversión y **grupos electrógenos**;
+  - **PDU** y doble alimentación;
+  - **detección precoz por aspiración** (VESDA) y **extinción por gas** (gases inertes, FM-200, Novec 1230);
+  - control de accesos, CCTV y sensores de humedad e inundación.
+- **Eficiencia energética:** **PUE** = energía total / energía de TI (1 es el ideal; un buen CPD moderno está por debajo de 1,3); **DCiE** = 1/PUE; WUE (agua); CUE (carbono). La **Directiva (UE) 2023/1791 de eficiencia energética** obliga a los centros de datos de más de 500 kW a informar de sus indicadores.
+- **Consolidación y virtualización:**
+  - **consolidación de servidores** y CPD (en la AGE, la consolidación es un servicio transversal);
+  - vSphere/ESXi con vCenter, **vMotion**, **HA**, **DRS** y **FT** (tolerancia a fallos con una VM espejo);
+  - Hyper-V con Live Migration;
+  - KVM y Proxmox;
+  - **VDI** (escritorios virtuales);
+  - **HCI** (Nutanix, vSAN).
+- **Alta disponibilidad:**
+  - **redundancia N+1, 2N y 2N+1**;
+  - **clústeres** activo-activo y activo-pasivo, con un **latido** (*heartbeat*) entre nodos y **quórum** o testigo para evitar el *split brain*;
+  - **balanceo de carga** en capa 4 (IP y puerto) o capa 7 (HTTP), con algoritmos de turnos (ponderados o no), menos conexiones, *hash* de IP y tiempo de respuesta;
+  - persistencia de sesión;
+  - **GSLB**, el balanceo global por DNS.
+- **Recuperación ante desastres:**
+  - **centros de respaldo**: **caliente** (*hot site*, réplica en línea), **templado** (*warm*), **frío** (*cold*, solo espacio e infraestructura) y móvil;
+  - **DRaaS** (recuperación como servicio en la nube);
+  - **plan de continuidad** (BCP) según la **ISO 22301**, con el **BIA**, las estrategias, los planes, las **pruebas y ejercicios** (de mesa o *tabletop*, simulacros y pruebas completas) y la mejora continua.

@@ -1,0 +1,141 @@
+## III.2
+### 1. Gestión y planificación del proceso de desarrollo
+#### 1.1. Conceptos básicos
+- **Proyecto** (PMBOK): **esfuerzo temporal** que se lleva a cabo para crear un **producto, servicio o resultado único**. Características: **temporalidad** (inicio y fin definidos), **unicidad** del resultado, **elaboración progresiva**, recursos limitados, y que es impulsado por un objetivo que aporta **valor**.
+- **Gestión de proyectos**: aplicación de **conocimientos, habilidades, herramientas y técnicas** a las actividades del proyecto para cumplir con sus requisitos.
+- **Triple restricción** (o triángulo de hierro): **alcance**, **tiempo** (plazo) y **coste**, con la **calidad** en el centro; modificar uno afecta a los demás. Ediciones posteriores del PMBOK la amplían con los riesgos, los recursos y la satisfacción del cliente.
+- **Programa**: conjunto de proyectos relacionados gestionados de forma coordinada para obtener beneficios no alcanzables gestionándolos por separado. **Cartera** (*portfolio*): conjunto de proyectos, programas y operaciones gestionados como grupo para alcanzar los objetivos estratégicos. **Oficina de gestión de proyectos (PMO)**: estructura que estandariza los procesos de gobierno y facilita el intercambio de recursos, metodologías y técnicas.
+- **Particularidades de los proyectos software**: el producto es **intangible**; los requisitos son a menudo **imprecisos y cambiantes**; dificultad de **estimación**; gran dependencia de las **personas**; los errores se detectan tarde; rápida **evolución tecnológica**. **Ley de Brooks** (*The Mythical Man-Month*, Frederick Brooks, 1975): "**añadir personal a un proyecto de software retrasado lo retrasa aún más**" (por el tiempo de incorporación y el aumento de los canales de comunicación, que crecen como **n(n−1)/2**).
+
+#### 1.2. Fases de la gestión de un proyecto
+Según el PMBOK, los **grupos de procesos** de la dirección de proyectos son cinco:
+1. **Inicio**: definir y autorizar el proyecto o una fase (**acta de constitución**, *project charter*), identificar a los **interesados** (*stakeholders*).
+2. **Planificación**: establecer el **alcance**, refinar los objetivos y definir las acciones (**plan para la dirección del proyecto**: alcance, cronograma, costes, calidad, recursos, comunicaciones, riesgos, adquisiciones e interesados).
+3. **Ejecución**: completar el trabajo definido en el plan (dirigir el trabajo, gestionar el equipo y las comunicaciones, realizar las adquisiciones, gestionar la calidad).
+4. **Seguimiento y control** (*monitoring and controlling*): rastrear, revisar y regular el progreso y el desempeño, identificar las áreas que requieren cambios e iniciarlos (**control integrado de cambios**, control del alcance, cronograma, costes, calidad, riesgos).
+5. **Cierre**: finalizar formalmente el proyecto o la fase (aceptación de los entregables, cierre de contratos, **lecciones aprendidas**, liberación de recursos).
+
+#### 1.3. Marcos y estándares de gestión de proyectos
+- **PMBOK** (*A Guide to the Project Management Body of Knowledge*), del **Project Management Institute (PMI)**, norma **ANSI**:
+  - Hasta la **6.ª edición (2017)**: enfoque basado en **procesos** (49 procesos), organizados en **5 grupos de procesos** y **10 áreas de conocimiento**: **integración**, **alcance**, **cronograma** (tiempo), **costes**, **calidad**, **recursos** (recursos humanos), **comunicaciones**, **riesgos**, **adquisiciones** e **interesados** (*stakeholders*, añadida en la 5.ª edición).
+  - **7.ª edición (2021)**: cambia a un enfoque basado en **principios** (12 principios de la dirección de proyectos: administración diligente, equipo, interesados, valor, pensamiento sistémico, liderazgo, adaptación, calidad, complejidad, riesgo, adaptabilidad y resiliencia, y cambio) y **8 dominios de desempeño** (interesados, equipo, enfoque de desarrollo y ciclo de vida, planificación, trabajo del proyecto, entrega, medición e incertidumbre), integrando los enfoques **predictivos, ágiles e híbridos**. La **8.ª edición** vuelve a incorporar los procesos junto a los principios.
+  - Certificaciones: **PMP**, **CAPM**, **PMI-ACP** (ágil).
+- **PRINCE2** (*PRojects IN Controlled Environments*), del gobierno británico (hoy de **PeopleCert/AXELOS**): metodología basada en **7 principios** (justificación comercial continua, aprender de la experiencia, roles y responsabilidades definidos, gestión por fases, gestión por excepción, orientación a productos y adaptación al entorno del proyecto), **7 temas** (prácticas en la 7.ª edición: caso de negocio, organización, calidad, planes, riesgo, cambio y progreso) y **7 procesos** (puesta en marcha, dirección, inicio, control de una fase, gestión de la entrega de productos, gestión de los límites de fase y cierre). Su estructura organizativa incluye el **Comité de Dirección del Proyecto** (ejecutivo, usuario principal y proveedor principal), el jefe de proyecto y los jefes de equipo. Variante ágil: **PRINCE2 Agile**.
+- **ISO 21500** (*Directrices para la dirección y gestión de proyectos*, 2012, revisada en 2021 como ISO 21500 e ISO 21502): norma internacional alineada con el PMBOK (5 grupos de procesos y 10 grupos de materias en la versión de 2012).
+- **IPMA ICB** (*International Competence Baseline*, del International Project Management Association): modelo basado en las **competencias** del director de proyectos (en España, representado por **AEIPRO**).
+- **Métrica v3**: interfaz de **Gestión de Proyectos (GP)** (ver apartado 4).
+- **Marcos ágiles** (Scrum, Kanban) y de escalado (SAFe, LeSS) (ver apartado 5).
+
+#### 1.4. Estructura organizativa y roles
+- **Tipos de organización** (PMBOK): **funcional** (el jefe de proyecto tiene poca autoridad; los recursos dependen de los departamentos), **matricial** (débil, equilibrada o fuerte, según la autoridad relativa del jefe de proyecto y del jefe funcional) y **orientada a proyectos** (el jefe de proyecto tiene plena autoridad).
+- **Roles habituales**: **patrocinador** (*sponsor*), **comité de dirección** o de seguimiento, **jefe de proyecto** (planifica, coordina, controla y comunica), **equipo de proyecto** (analistas, diseñadores, programadores, técnicos de pruebas, de sistemas), **usuarios** (expertos, responsables), y **grupos de calidad, seguridad y configuración**.
+- **Matriz de asignación de responsabilidades** (**RAM**), en particular la **matriz RACI**: para cada actividad indica quién es **R**esponsable (*Responsible*, la realiza), quién **A**prueba (*Accountable*, rinde cuentas; solo **uno** por actividad), quién es **C**onsultado (*Consulted*, comunicación bidireccional) y quién es **I**nformado (*Informed*, unidireccional).
+
+### 2. Técnicas de planificación de proyectos
+#### 2.1. Definición del alcance: la EDT
+- **Estructura de Desglose del Trabajo (EDT)** (*Work Breakdown Structure*, **WBS**): **descomposición jerárquica** del **trabajo total** que debe realizar el equipo para cumplir los objetivos y crear los entregables. Se descompone en niveles hasta los **paquetes de trabajo** (el nivel más bajo, en el que se puede estimar y gestionar el coste y la duración).
+- **Regla del 100 %**: la EDT incluye el **100 % del trabajo** definido por el alcance del proyecto (y nada más); la suma del trabajo de los elementos hijos es igual al del padre.
+- Puede orientarse a **entregables** (productos) o a **fases**. Se acompaña del **diccionario de la EDT** (descripción de cada elemento). La **línea base del alcance** está formada por el enunciado del alcance, la EDT y su diccionario.
+- **Regla 8/80** (orientativa): un paquete de trabajo no debería durar menos de 8 horas ni más de 80.
+
+#### 2.2. Diagramas de Gantt
+- **Diagrama de Gantt** (Henry **Gantt**, hacia **1910-1917**): representación gráfica del **cronograma** en la que cada **actividad** es una **barra horizontal** sobre un eje temporal, cuya longitud representa su **duración** y cuya posición indica las fechas de inicio y fin. Puede mostrar **dependencias**, **hitos** (rombos), el **progreso** real frente al planificado y los recursos asignados.
+- **Ventajas**: muy **intuitivo** y fácil de comunicar; útil para el **seguimiento**.
+- **Inconvenientes**: en su forma básica no refleja bien las **dependencias** entre actividades ni el **camino crítico**; difícil de manejar con muchas actividades.
+
+#### 2.3. Técnicas de redes: PERT y CPM
+**Diagramas de red**: representan las actividades y sus **relaciones de precedencia**. Dos convenciones:
+- **Actividad en el nodo** (**AON**, *Activity on Node*), o **método de diagramación por precedencia (PDM)**: los **nodos** son las actividades y las **flechas** las dependencias. Es el más usado hoy (por ejemplo, en MS Project). Admite los cuatro **tipos de dependencia**:
+  - **Fin a comienzo** (**FC**, *finish-to-start*): B no puede empezar hasta que termine A (la más común).
+  - **Comienzo a comienzo** (**CC**): B no puede empezar hasta que empiece A.
+  - **Fin a fin** (**FF**): B no puede terminar hasta que termine A.
+  - **Comienzo a fin** (**CF**): B no puede terminar hasta que empiece A (la menos común).
+  - Con **adelantos** (*lead*) y **retrasos** (*lag*).
+- **Actividad en la flecha** (**AOA**, *Activity on Arrow*), usado en el **PERT** clásico: las **flechas** son las actividades y los **nodos** los **sucesos** (eventos de inicio o fin); solo admite dependencias FC y puede requerir **actividades ficticias** (de duración cero, representadas con línea discontinua) para representar correctamente las precedencias.
+
+**CPM** (*Critical Path Method*, **método del camino crítico**, desarrollado por **DuPont** y **Remington Rand** en **1957**): método **determinista** (duraciones conocidas) que calcula la duración mínima del proyecto e identifica el **camino crítico**:
+- **Pase hacia delante**: cálculo de las fechas **más tempranas** de inicio (**ES**, *early start*) y de fin (**EF** = ES + duración) de cada actividad; el ES de una actividad es el **máximo** de los EF de sus predecesoras.
+- **Pase hacia atrás**: cálculo de las fechas **más tardías** de fin (**LF**, *late finish*) y de inicio (**LS** = LF − duración); el LF de una actividad es el **mínimo** de los LS de sus sucesoras.
+- **Holgura total** (*total float/slack*) = **LS − ES** = **LF − EF**: tiempo que puede retrasarse una actividad **sin retrasar la fecha de fin del proyecto**.
+- **Holgura libre** (*free float*): tiempo que puede retrasarse una actividad **sin retrasar el inicio temprano de ninguna sucesora**.
+- **Camino crítico**: secuencia de actividades con **holgura total cero** (en un proyecto sin restricciones de fecha impuestas), que constituye el **camino más largo** de la red y determina la **duración mínima del proyecto**. Cualquier retraso en una actividad crítica retrasa el proyecto. Puede haber **varios caminos críticos**.
+- **Técnicas de compresión del cronograma**: **intensificación** (*crashing*: añadir recursos a actividades críticas, con mayor coste) y **ejecución rápida** (*fast tracking*: realizar en **paralelo** actividades que normalmente serían secuenciales, con mayor riesgo).
+- **Nivelación de recursos**: ajustar las fechas para equilibrar la demanda de recursos con su disponibilidad (puede alargar el camino crítico); **método de la cadena crítica** (Goldratt, 2007): incorpora **colchones** (*buffers*) de proyecto y de alimentación, teniendo en cuenta los recursos.
+
+**PERT** (*Program Evaluation and Review Technique*, desarrollado por la **Marina de EE. UU.** con Booz Allen Hamilton y Lockheed para el programa de misiles **Polaris** en **1958**): método **probabilístico** que considera la **incertidumbre** en las duraciones, mediante **tres estimaciones** para cada actividad:
+- **Optimista** (**o** o a): duración mínima si todo va bien.
+- **Más probable** (**m**): duración más realista.
+- **Pesimista** (**p** o b): duración máxima si todo va mal.
+- **Tiempo esperado** (media, según una **distribución beta**): **te = (o + 4m + p) / 6**.
+- **Desviación típica**: **σ = (p − o) / 6**; **varianza**: σ² = ((p − o) / 6)².
+- La duración del proyecto es la suma de los tiempos esperados de las actividades del **camino crítico**; su **varianza** es la **suma de las varianzas** de dichas actividades, y, por el **teorema central del límite**, se aproxima a una **distribución normal**, lo que permite calcular la **probabilidad** de terminar en una fecha determinada (z = (fecha objetivo − duración esperada) / σ del camino).
+- **Estimación triangular** (alternativa): te = (o + m + p) / 3.
+
+#### 2.4. Estimación de proyectos software
+**Problema**: estimar el **tamaño**, el **esfuerzo** (personas-mes), la **duración** y el **coste** del proyecto, con la incertidumbre inherente (el **cono de la incertidumbre**: la estimación al inicio puede variar entre 0,25x y 4x, y se va estrechando a medida que avanza el proyecto).
+
+**Técnicas de estimación**:
+- **Juicio de expertos**: basado en la experiencia; técnica **Delphi** (y **Delphi de banda ancha**, *Wideband Delphi*, de Boehm): varios expertos estiman de forma **anónima e independiente**, se comparten y discuten los resultados, y se repite hasta alcanzar el consenso.
+- **Por analogía**: comparación con proyectos similares ya terminados (datos históricos).
+- **Descendente** (*top-down*): se estima el total y se reparte entre las partes. **Ascendente** (*bottom-up*): se estima cada paquete de trabajo y se suman.
+- **Paramétrica** (modelos algorítmicos): relación estadística entre variables (tamaño y esfuerzo).
+- **Estimación por tres valores** (PERT).
+- **Ágiles**: **puntos de historia** (*story points*, estimación **relativa** del esfuerzo, complejidad e incertidumbre), **Planning Poker** (cartas con la **serie de Fibonacci** modificada: 0, 1, 2, 3, 5, 8, 13, 20, 40, 100), **tallas de camiseta** (S, M, L, XL) y la **velocidad** del equipo (puntos completados por sprint) para estimar plazos.
+
+**Métricas de tamaño**:
+- **Líneas de código** (**LOC/KLOC**, *thousands of lines of code*): fácil de medir **a posteriori**, pero dependen del **lenguaje** y del estilo, no son conocidas al principio del proyecto y penalizan a los lenguajes de alto nivel.
+- **Puntos de función** (**Allan Albrecht**, **IBM**, **1979**): miden el tamaño **funcional** del software desde el punto de vista del **usuario**, de forma **independiente de la tecnología** y del lenguaje. Mantenidos por el **IFPUG** (*International Function Point Users Group*; norma ISO/IEC 20926). Procedimiento:
+- **Paso 1**: Identificar y contar los **componentes funcionales**, cada uno con su **complejidad** (baja, media o alta) según el número de tipos de elementos de datos (**DET**) y de registros (**RET**) o de ficheros referenciados (**FTR**):
+  - **Funciones de datos**: **ficheros lógicos internos** (**ILF**, mantenidos por la aplicación; pesos 7, 10, 15) y **ficheros de interfaz externos** (**EIF**, mantenidos por otra aplicación y solo referenciados; pesos 5, 7, 10).
+  - **Funciones transaccionales**: **entradas externas** (**EI**, datos que entran y mantienen ILF; pesos 3, 4, 6), **salidas externas** (**EO**, datos que salen con cálculos o datos derivados; pesos 4, 5, 7) y **consultas externas** (**EQ**, recuperación de datos sin cálculos; pesos 3, 4, 6).
+- **Paso 2**: Sumar los pesos: **puntos de función no ajustados** (**PFNA**, UFP).
+- **Paso 3**: Calcular el **factor de ajuste** a partir de las **14 características generales del sistema** (comunicaciones de datos, funciones distribuidas, rendimiento, configuración muy usada, tasa de transacciones, entrada de datos en línea, eficiencia del usuario final, actualización en línea, procesamiento complejo, reutilización, facilidad de instalación, facilidad de operación, múltiples ubicaciones y facilidad de cambio), cada una valorada de **0 a 5** (grado de influencia total, **TDI**, de 0 a 70): **VAF = 0,65 + 0,01 × TDI** (entre **0,65 y 1,35**).
+- **Paso 4**: **Puntos de función ajustados** = PFNA × VAF. (El factor de ajuste es **opcional** en las versiones recientes del IFPUG y no forma parte de la norma ISO).
+- Otros métodos de medida funcional normalizados ISO: **COSMIC** (ISO/IEC 19761, que mide **movimientos de datos**: entradas, salidas, lecturas y escrituras; en **CFP**), **NESMA** (ISO/IEC 24570, con variantes de estimación indicativa y estimada) y **Mark II** (ISO/IEC 20968). Variante para tiempo real y otros: **puntos de función completos**.
+- **Puntos de casos de uso** (**Gustav Karner**, **1993**): estiman el tamaño a partir de los **actores** (simples, medios y complejos) y los **casos de uso** (según el número de transacciones), ajustados por **factores técnicos** (13) y **de entorno** (8).
+- **Puntos de objeto** (*object points*): basados en el número de pantallas, informes y módulos (usado en COCOMO II en las primeras fases).
+
+**Modelos de estimación del esfuerzo**:
+- **COCOMO** (*COnstructive COst MOdel*, **Barry Boehm**, **1981**): modelo **paramétrico** que estima el esfuerzo en **personas-mes** a partir del tamaño en **KLOC**: **E = a × (KLOC)^b × FAE**.
+  - **Modos** de desarrollo: **orgánico** (proyectos pequeños, equipos experimentados, requisitos poco rígidos; a = 2,4 y b = 1,05 en el modelo básico), **semiacoplado** o semiencajado (intermedio; a = 3,0 y b = 1,12) y **empotrado** (restricciones estrictas de hardware, software u operación; a = 3,6 y b = 1,20).
+  - **Niveles**: **básico** (solo el tamaño), **intermedio** (aplica un **factor de ajuste del esfuerzo** a partir de **15 atributos** o **conductores de coste** —del producto, del ordenador, del personal y del proyecto—) y **detallado** (por fase y por módulo).
+  - **Duración**: T = c × E^d (por ejemplo, en el básico orgánico, T = 2,5 × E^0,38 meses).
+- **COCOMO II** (Boehm, **2000**): adaptado a los procesos modernos (reutilización, desarrollo iterativo, orientación a objetos); tres submodelos: **composición de aplicaciones** (con puntos de objeto, para prototipado), **diseño temprano** (con puntos de función, 7 multiplicadores) y **post-arquitectura** (17 multiplicadores de esfuerzo); el exponente se calcula a partir de **5 factores de escala** (precedentes, flexibilidad del desarrollo, resolución de arquitectura y riesgos, cohesión del equipo y madurez del proceso).
+- **Modelo de Putnam** (**SLIM**, 1978): basado en la **curva de Rayleigh-Norden** de distribución del esfuerzo a lo largo del tiempo; la ecuación del software relaciona el tamaño con el esfuerzo y el tiempo, con un **factor de productividad**; muestra que **reducir la duración** aumenta **mucho** el esfuerzo.
+- Otros: modelos de **Walston-Felix**, **Halstead**, herramientas comerciales (SEER-SEM, Price-S).
+
+#### 2.5. Seguimiento y control: la gestión del valor ganado
+**Gestión del valor ganado** (*Earned Value Management*, **EVM**): técnica que **integra el alcance, el cronograma y el coste** para medir el desempeño y el avance del proyecto. Variables (en unidades monetarias):
+- **Valor planificado** (**PV**, *Planned Value*; antes **BCWS**, coste presupuestado del trabajo programado): presupuesto asignado al trabajo que **debería haberse completado** a una fecha.
+- **Valor ganado** (**EV**, *Earned Value*; antes **BCWP**, coste presupuestado del trabajo realizado): valor presupuestado del trabajo **realmente completado** a una fecha.
+- **Coste real** (**AC**, *Actual Cost*; antes **ACWP**, coste real del trabajo realizado): coste **realmente incurrido** en el trabajo completado.
+- **Presupuesto hasta la conclusión** (**BAC**, *Budget at Completion*): presupuesto total del proyecto.
+**Indicadores**:
+- **Variación del coste** (**CV**) = **EV − AC** (negativa: **sobrecoste**; positiva: ahorro).
+- **Variación del cronograma** (**SV**) = **EV − PV** (negativa: **retraso**; positiva: adelanto).
+- **Índice de desempeño del coste** (**CPI**) = **EV / AC** (< 1: sobrecoste, se obtiene menos valor por cada euro gastado; > 1: por debajo del presupuesto).
+- **Índice de desempeño del cronograma** (**SPI**) = **EV / PV** (< 1: retraso; > 1: adelanto).
+**Previsiones**:
+- **Estimación a la conclusión** (**EAC**): si se espera que el desempeño de costes actual continúe, **EAC = BAC / CPI**; si las variaciones fueron atípicas, EAC = AC + (BAC − EV); si influyen tanto el CPI como el SPI, EAC = AC + (BAC − EV) / (CPI × SPI).
+- **Estimación hasta la conclusión** (**ETC**) = EAC − AC.
+- **Variación a la conclusión** (**VAC**) = BAC − EAC.
+- **Índice de desempeño del trabajo por completar** (**TCPI**) = (BAC − EV) / (BAC − AC): eficiencia que habría que alcanzar en el trabajo restante para terminar con el presupuesto.
+**Ejemplo**: BAC = 100.000 €; a mitad del plazo, PV = 50.000 €, EV = 40.000 € y AC = 45.000 €. Entonces CV = −5.000 € (sobrecoste), SV = −10.000 € (retraso), CPI ≈ 0,89, SPI = 0,8 y EAC = 100.000 / 0,89 ≈ 112.500 €.
+
+**Otras técnicas de seguimiento**: **informes de estado** y de avance, **reuniones de seguimiento**, **hitos**, **diagrama de hitos**, **curva S** (coste acumulado frente al tiempo), **gráficos de quemado** (*burndown*: trabajo pendiente frente al tiempo; *burnup*: trabajo completado y alcance total) y **diagramas de flujo acumulado** en entornos ágiles, **cuadros de mando** e indicadores (KPI).
+
+#### 2.6. Gestión de riesgos
+- **Riesgo**: evento o condición **incierta** que, si se produce, tiene un **efecto positivo** (oportunidad) **o negativo** (amenaza) sobre al menos un objetivo del proyecto.
+- **Procesos** (PMBOK): **planificar** la gestión de los riesgos; **identificar** los riesgos (tormenta de ideas, Delphi, listas de verificación, análisis **DAFO**, diagramas causa-efecto, registro de riesgos); **análisis cualitativo** (priorización según **probabilidad e impacto**, **matriz de probabilidad e impacto**); **análisis cuantitativo** (análisis numérico: **valor monetario esperado** = probabilidad × impacto, **árboles de decisión**, **simulación de Monte Carlo**, análisis de sensibilidad o diagrama de tornado); **planificar la respuesta**; **implementar la respuesta**; y **monitorizar** los riesgos.
+- **Estrategias de respuesta a las amenazas**: **evitar** (eliminar la causa, cambiando el plan), **transferir** (trasladar el impacto a un tercero: seguros, contratos a precio cerrado, externalización), **mitigar** (reducir la probabilidad o el impacto), **aceptar** (activa, con reservas para contingencias, o pasiva) y **escalar** (a un nivel superior, cuando la amenaza excede el ámbito del proyecto).
+- **Estrategias para las oportunidades**: **explotar**, **compartir**, **mejorar**, **aceptar** y **escalar**.
+- **Riesgos típicos en proyectos software** (Boehm, "top 10"): falta de personal, cronogramas y presupuestos irreales, desarrollo de funciones erróneas, interfaz de usuario errónea, adornos innecesarios (*gold plating*), cambios continuos de requisitos, deficiencias en los componentes externos o en las tareas realizadas externamente, problemas de rendimiento en tiempo real y exigencias superiores a las capacidades técnicas.
+- **Reservas**: **reserva para contingencias** (para riesgos identificados, parte de la línea base de costes) y **reserva de gestión** (para riesgos no identificados, fuera de la línea base).
+
+#### 2.7. Otros aspectos de la gestión
+- **Gestión de la calidad**: **planificar**, **gestionar** (aseguramiento) y **controlar** la calidad; costes de la calidad (prevención, evaluación y fallos internos y externos); herramientas (diagramas de Ishikawa, Pareto, histogramas, gráficos de control, hojas de verificación) (ver tema III.13).
+- **Gestión de la configuración** (ver tema III.6) y **control integrado de cambios** (solicitud de cambio, análisis de impacto, aprobación por el **comité de control de cambios**, CCB, actualización de las líneas base).
+- **Gestión de las comunicaciones**: plan de comunicaciones (quién necesita qué información, cuándo y cómo), informes, canales de comunicación n(n−1)/2.
+- **Gestión de los interesados**: identificación, **matriz de poder e interés**, plan de involucramiento.
+- **Gestión de las adquisiciones**: tipos de contratos (**precio fijo**, **costes reembolsables**, **tiempo y materiales**); en el sector público, la **Ley 9/2017 de Contratos del Sector Público**.
+- **Gestión del equipo**: modelo de desarrollo de equipos de **Tuckman** (formación, conflicto o tormenta, normalización, desempeño y disolución), motivación, resolución de conflictos.

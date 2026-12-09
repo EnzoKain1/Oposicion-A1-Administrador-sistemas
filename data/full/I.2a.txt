@@ -1,0 +1,153 @@
+## I.2
+### 1. Las Cortes Generales: naturaleza y caracteres
+El Título III de la Constitución (arts. 66 a 96) regula las **Cortes Generales**, el órgano que encarna el poder legislativo del Estado. Según el art. 66:
+- Las Cortes Generales **representan al pueblo español** y están formadas por el **Congreso de los Diputados** y el **Senado** (66.1).
+- **Ejercen la potestad legislativa del Estado**, **aprueban sus Presupuestos**, **controlan la acción del Gobierno** y tienen las demás competencias que les atribuya la Constitución (66.2).
+- Son **inviolables** (66.3): ninguna autoridad puede perturbar su funcionamiento, y sus edificios y deliberaciones están protegidos.
+
+Sus rasgos esenciales son:
+- **Órgano representativo**: representan al pueblo español, titular de la soberanía nacional (art. 1.2).
+- **Bicameral imperfecto o asimétrico**: hay dos cámaras, pero el Congreso tiene una posición preponderante, porque solo él otorga y retira la confianza al Gobierno y tiene la última palabra en el procedimiento legislativo.
+- **Órgano deliberante, permanente y autónomo**: funciona de forma continuada (con la Diputación Permanente fuera de los periodos de sesiones) y goza de autonomía reglamentaria, presupuestaria, administrativa y de gobierno interior.
+- **Prohibición del mandato imperativo** (art. 67.2): los miembros de las Cortes no están ligados por mandato imperativo, representan a todo el pueblo y no a sus electores o a su partido.
+- **Incompatibilidad de ser miembro de ambas cámaras a la vez** y de acumular el acta de una asamblea autonómica con la de diputado al Congreso (art. 67.1).
+
+### 2. Composición y elección
+#### 2.1. El Congreso de los Diputados (art. 68)
+- Se compone de un **mínimo de 300 y un máximo de 400 diputados**, elegidos por **sufragio universal, libre, igual, directo y secreto** en los términos que establezca la ley. La **Ley Orgánica 5/1985, del Régimen Electoral General (LOREG)**, fija el número en **350**.
+- La **circunscripción electoral es la provincia**. Las poblaciones de **Ceuta y Melilla** están representadas cada una por **un diputado**. La ley distribuye el número total de diputados asignando una **representación mínima inicial a cada circunscripción** (la LOREG fija **2 por provincia**) y distribuyendo los demás en proporción a la población.
+- La elección se verifica en cada circunscripción atendiendo a **criterios de representación proporcional**. La LOREG aplica la **fórmula D'Hondt** con listas cerradas y bloqueadas y una **barrera electoral del 3%** de los votos válidos en la circunscripción.
+- El Congreso es elegido por **cuatro años**. El mandato termina cuatro años después de su elección o el día de la disolución de la Cámara.
+- Son **electores y elegibles** todos los españoles que estén en pleno uso de sus derechos políticos. La ley reconoce y el Estado facilita el ejercicio del derecho de sufragio a los españoles que se encuentren fuera del territorio de España.
+- Las elecciones tienen lugar entre los **30 y 60 días** desde la terminación del mandato. El Congreso electo debe ser convocado dentro de los **25 días** siguientes a la celebración de las elecciones.
+
+#### 2.2. El Senado (art. 69)
+- El Senado es la **Cámara de representación territorial**.
+- En cada **provincia** se eligen **cuatro senadores** por sufragio universal, libre, igual, directo y secreto por los votantes de cada una de ellas. El sistema es **mayoritario con voto limitado**: cada elector puede votar a un máximo de tres candidatos, de modo que normalmente la lista más votada obtiene tres escaños y la segunda uno.
+- En las provincias **insulares**, cada isla o agrupación de ellas con Cabildo o Consejo Insular es una circunscripción: corresponden **tres senadores a cada una de las islas mayores** (**Gran Canaria, Mallorca y Tenerife**) y **uno** a cada una de las siguientes islas o agrupaciones: **Ibiza-Formentera, Menorca, Fuerteventura, La Gomera, El Hierro, Lanzarote y La Palma**.
+- **Ceuta y Melilla** eligen cada una **dos senadores**.
+- Las **comunidades autónomas designan** además **un senador** y **otro más por cada millón de habitantes** de su territorio. La designación corresponde a la Asamblea legislativa autonómica, de acuerdo con su Estatuto, que asegurará la adecuada representación proporcional.
+- El Senado es elegido por **cuatro años**. El mandato de los senadores termina cuatro años después de su elección o el día de la disolución de la Cámara.
+
+Por tanto, el número total de senadores no es fijo: depende de la población de las comunidades autónomas, y ronda los 265 (208 de elección directa y en torno a 57 designados).
+
+#### 2.3. Causas de inelegibilidad e incompatibilidad (art. 70)
+La ley electoral determina las causas de **inelegibilidad e incompatibilidad** de diputados y senadores, que comprenderán en todo caso:
+- a) A los componentes del **Tribunal Constitucional**.
+- b) A los **altos cargos de la Administración del Estado** que determine la ley, con la excepción de los miembros del Gobierno.
+- c) Al **Defensor del Pueblo**.
+- d) A los **Magistrados, Jueces y Fiscales en activo**.
+- e) A los **militares profesionales y miembros de las Fuerzas y Cuerpos de Seguridad y Policía en activo**.
+- f) A los miembros de las **Juntas Electorales**.
+
+La validez de las actas y credenciales de los miembros de ambas Cámaras está sometida al **control judicial**, en los términos que establezca la ley electoral (recurso contencioso-electoral).
+
+### 3. El Estatuto de los parlamentarios (art. 71)
+Para garantizar la libertad e independencia de los parlamentarios, la Constitución les otorga unas **prerrogativas**:
+- **Inviolabilidad** (71.1): diputados y senadores gozan de inviolabilidad por las **opiniones manifestadas en el ejercicio de sus funciones**. Es una protección absoluta y permanente, incluso después de terminar el mandato.
+- **Inmunidad** (71.2): durante el periodo de su mandato, diputados y senadores **solo podrán ser detenidos en caso de flagrante delito**. **No podrán ser inculpados ni procesados sin la previa autorización** de la Cámara respectiva, que se solicita mediante el llamado **suplicatorio**.
+- **Aforamiento** (71.3): en las causas contra diputados y senadores será competente la **Sala de lo Penal del Tribunal Supremo**.
+- **Asignación económica** (71.4): perciben una asignación que fijan las respectivas Cámaras.
+
+### 4. Organización y funcionamiento
+#### 4.1. Autonomía de las Cámaras (art. 72)
+Las Cámaras **establecen sus propios Reglamentos**, **aprueban autónomamente sus presupuestos** y, de común acuerdo, regulan el **Estatuto del Personal de las Cortes Generales**. Los Reglamentos y su reforma se someten a una **votación final sobre su totalidad**, que requiere la **mayoría absoluta**. Las Cámaras **eligen sus respectivos Presidentes y los demás miembros de sus Mesas**. Las **sesiones conjuntas** son presididas por el **Presidente del Congreso** y se rigen por un **Reglamento de las Cortes Generales** aprobado por mayoría absoluta de cada Cámara. Los Presidentes de las Cámaras ejercen en nombre de las mismas todos los poderes administrativos y facultades de policía en el interior de sus respectivas sedes.
+
+#### 4.2. Órganos
+- **Órganos de gobierno**: el **Presidente** (dirige los debates, mantiene el orden, interpreta el Reglamento y representa a la Cámara), la **Mesa** (órgano rector colegiado: en el Congreso, el Presidente, cuatro Vicepresidentes y cuatro Secretarios) y la **Junta de Portavoces** (los portavoces de los grupos parlamentarios, que intervienen en la fijación del orden del día; votan con voto ponderado según el número de miembros de su grupo).
+- **Órganos de funcionamiento**: el **Pleno**; las **Comisiones** (permanentes, legislativas o no, y no permanentes, como las de investigación); las **Ponencias**; y la **Diputación Permanente**.
+- **Grupos parlamentarios**: agrupaciones de parlamentarios por afinidad política, que son la base de la organización y funcionamiento de las Cámaras.
+
+#### 4.3. Periodos de sesiones (art. 73)
+Las Cámaras se reúnen anualmente en **dos periodos ordinarios de sesiones**: el primero de **septiembre a diciembre** y el segundo de **febrero a junio**. Pueden reunirse en **sesiones extraordinarias** a petición del **Gobierno**, de la **Diputación Permanente** o de la **mayoría absoluta de los miembros** de cualquiera de las Cámaras. Las sesiones extraordinarias se convocan sobre un orden del día determinado y se clausuran una vez que este haya sido agotado.
+
+#### 4.4. Sesiones conjuntas (art. 74)
+Las Cámaras se reúnen en **sesión conjunta** para ejercer las competencias **no legislativas** que el Título II atribuye expresamente a las Cortes Generales (por ejemplo, proclamación del Rey, juramento del Príncipe heredero, inhabilitación del Rey, nombramiento de la Regencia o del tutor).
+
+Las decisiones de las Cortes previstas en los **arts. 94.1** (autorización de tratados), **145.2** (acuerdos de cooperación entre comunidades autónomas) y **158.2** (distribución del Fondo de Compensación Interterritorial) se adoptan **por mayoría de cada una de las Cámaras**. En el primer caso, el procedimiento se inicia por el **Congreso**, y en los otros dos, por el **Senado**. Si no hay acuerdo entre Senado y Congreso, se intenta obtener por una **Comisión Mixta** compuesta de igual número de diputados y senadores, que presenta un texto votado por ambas Cámaras. Si no se aprueba en la forma establecida, **decide el Congreso por mayoría absoluta**.
+
+#### 4.5. Pleno y Comisiones (art. 75)
+Las Cámaras funcionan en **Pleno** y por **Comisiones**. Pueden **delegar en las Comisiones Legislativas Permanentes la aprobación de proyectos o proposiciones de ley**. El Pleno puede, no obstante, recabar en cualquier momento el debate y votación de cualquier proyecto o proposición de ley que haya sido objeto de esta delegación. **Quedan exceptuados** de la delegación la **reforma constitucional**, las **cuestiones internacionales**, las **leyes orgánicas y de bases** y los **Presupuestos Generales del Estado**.
+
+#### 4.6. Comisiones de investigación (art. 76)
+El Congreso y el Senado, y en su caso ambas Cámaras conjuntamente, pueden nombrar **Comisiones de investigación sobre cualquier asunto de interés público**. Sus **conclusiones no son vinculantes para los Tribunales** ni afectan a las resoluciones judiciales, sin perjuicio de que el resultado de la investigación sea comunicado al Ministerio Fiscal para el ejercicio, cuando proceda, de las acciones oportunas. Es **obligatorio comparecer** a requerimiento de las Cámaras (la ley regula las sanciones por incumplimiento).
+
+#### 4.7. Peticiones (art. 77)
+Las Cámaras pueden recibir **peticiones individuales y colectivas, siempre por escrito**, quedando prohibida la presentación directa por manifestaciones ciudadanas. Las Cámaras pueden remitir al Gobierno las peticiones que reciban, y el Gobierno está obligado a explicarse sobre su contenido siempre que las Cámaras lo exijan.
+
+#### 4.8. La Diputación Permanente (art. 78)
+En cada Cámara hay una **Diputación Permanente** compuesta por un **mínimo de 21 miembros**, que representan a los grupos parlamentarios en proporción a su importancia numérica. Está **presidida por el Presidente de la Cámara** respectiva. Sus funciones son:
+- Asumir las facultades de los arts. 86 (**convalidación de decretos-leyes**) y 116 (**estados de alarma, excepción y sitio**) en caso de que las Cámaras hubieran sido **disueltas o hubiera expirado su mandato**.
+- Asumir la de **velar por los poderes de las Cámaras cuando estas no estén reunidas**.
+- Solicitar la convocatoria de sesiones extraordinarias.
+
+Expirado el mandato o en caso de disolución, las Diputaciones Permanentes siguen ejerciendo sus funciones **hasta la constitución de las nuevas Cortes Generales**. Reunida la Cámara correspondiente, la Diputación Permanente le dará cuenta de los asuntos tratados y de sus decisiones.
+
+#### 4.9. Adopción de acuerdos (arts. 79 y 80)
+Para adoptar acuerdos, las Cámaras deben estar reunidas **reglamentariamente y con asistencia de la mayoría de sus miembros**. Dichos acuerdos, para ser válidos, deben ser aprobados por la **mayoría de los miembros presentes** (mayoría simple), sin perjuicio de las mayorías especiales que establezcan la Constitución, las leyes orgánicas y los Reglamentos. **El voto de senadores y diputados es personal e indelegable** (los Reglamentos admiten el voto telemático en determinados supuestos). Las **sesiones plenarias son públicas**, salvo acuerdo en contrario de cada Cámara, adoptado por mayoría absoluta o con arreglo al Reglamento.
+
+### 5. La elaboración de las leyes
+#### 5.1. Clases de leyes
+**Leyes orgánicas (art. 81).** Son leyes orgánicas las relativas al **desarrollo de los derechos fundamentales y de las libertades públicas**, las que aprueben los **Estatutos de Autonomía** y el **régimen electoral general** y las demás previstas en la Constitución (por ejemplo, las que regulan el Defensor del Pueblo, el Tribunal Constitucional, el Poder Judicial o los estados de alarma, excepción y sitio). Su aprobación, modificación o derogación exige **mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto**.
+
+**Leyes ordinarias.** Regulan todas las materias no reservadas a ley orgánica y se aprueban por mayoría simple.
+
+#### 5.2. La delegación legislativa (arts. 82 a 85)
+Las Cortes pueden **delegar en el Gobierno** la potestad de dictar normas con rango de ley sobre materias determinadas **no incluidas en el art. 81** (no cabe sobre materias de ley orgánica). La delegación debe otorgarse:
+- Mediante una **ley de bases** cuando su objeto sea la **formación de textos articulados**. La ley de bases delimita con precisión el objeto y alcance de la delegación y los principios y criterios a seguir. **No puede autorizar la modificación de la propia ley de bases ni facultar para dictar normas con carácter retroactivo**.
+- Mediante una **ley ordinaria** cuando se trate de **refundir varios textos legales en uno solo**. Debe determinar el ámbito normativo del contenido de la delegación, especificando si se circunscribe a la mera formulación de un texto único o si incluye la de **regularizar, aclarar y armonizar** los textos legales que han de ser refundidos.
+
+La delegación debe otorgarse **de forma expresa, para materia concreta y con fijación del plazo** para su ejercicio. **Se agota por el uso** que de ella haga el Gobierno mediante la publicación de la norma correspondiente. **No puede entenderse concedida de modo implícito o por tiempo indeterminado**, ni permite la **subdelegación** a autoridades distintas del propio Gobierno. Las normas resultantes reciben el nombre de **Decretos Legislativos**. Sin perjuicio de la competencia propia de los Tribunales, las leyes de delegación pueden establecer fórmulas adicionales de control. Cuando una proposición de ley o una enmienda sea contraria a una delegación legislativa en vigor, el Gobierno está facultado para oponerse a su tramitación.
+
+#### 5.3. Los decretos-leyes (art. 86)
+En caso de **extraordinaria y urgente necesidad**, el Gobierno puede dictar disposiciones legislativas provisionales en forma de **decretos-leyes**, que **no podrán afectar** al ordenamiento de las **instituciones básicas del Estado**, a los **derechos, deberes y libertades del Título I**, al **régimen de las comunidades autónomas** ni al **Derecho electoral general**. Deben ser sometidos inmediatamente a debate y votación de totalidad al Congreso, convocado al efecto si no estuviere reunido, en el plazo de los **30 días** siguientes a su promulgación. El Congreso se pronuncia expresamente sobre su **convalidación o derogación**. Durante ese plazo, las Cortes pueden **tramitarlos como proyectos de ley por el procedimiento de urgencia**.
+
+#### 5.4. La iniciativa legislativa (art. 87)
+La iniciativa legislativa corresponde:
+- Al **Gobierno**, mediante **proyectos de ley**, aprobados en Consejo de Ministros, que los somete al Congreso acompañados de una exposición de motivos y de los antecedentes necesarios para pronunciarse sobre ellos (art. 88).
+- Al **Congreso** y al **Senado**, mediante **proposiciones de ley**, de acuerdo con la Constitución y los Reglamentos. Los proyectos de ley tienen **prioridad** en su tramitación (art. 89).
+- A las **Asambleas de las comunidades autónomas**, que pueden solicitar del Gobierno la adopción de un proyecto de ley o remitir a la Mesa del Congreso una proposición de ley, delegando ante dicha Cámara un **máximo de tres miembros** de la Asamblea encargados de su defensa.
+- A los ciudadanos, mediante la **iniciativa legislativa popular**, regulada por la **LO 3/1984**. Se exigen **no menos de 500.000 firmas acreditadas**, y **no procede** en materias propias de **ley orgánica**, **tributarias** o de **carácter internacional**, ni en lo relativo a la **prerrogativa de gracia**.
+
+Las proposiciones de ley que, de acuerdo con el art. 87, tome en consideración el Senado se remiten al Congreso para su trámite como tales proposiciones.
+
+#### 5.5. Tramitación y papel del Senado (art. 90)
+Aprobado un proyecto de ley ordinaria u orgánica por el Congreso, su Presidente da inmediata cuenta al Presidente del Senado, que lo somete a la deliberación de este. El Senado, en el plazo de **dos meses** a partir del día de la recepción del texto, puede, mediante mensaje motivado:
+- Oponer su **veto**, que debe ser aprobado por **mayoría absoluta**.
+- Introducir **enmiendas**, aprobadas por **mayoría simple**.
+
+El proyecto no puede ser sometido al Rey para sanción sin que el **Congreso ratifique por mayoría absoluta**, en caso de veto, el texto inicial, o **por mayoría simple, una vez transcurridos dos meses** desde la interposición del mismo, o se pronuncie sobre las enmiendas, aceptándolas o no por mayoría simple.
+
+El plazo de dos meses de que dispone el Senado se reduce al de **veinte días naturales** en los proyectos declarados **urgentes** por el Gobierno o por el Congreso.
+
+#### 5.6. Sanción, promulgación y publicación (art. 91)
+El **Rey sancionará en el plazo de quince días** las leyes aprobadas por las Cortes Generales, y las **promulgará y ordenará su inmediata publicación**. La publicación se produce en el **Boletín Oficial del Estado**.
+
+#### 5.7. El referéndum consultivo (art. 92)
+Las **decisiones políticas de especial trascendencia** pueden ser sometidas a **referéndum consultivo** de todos los ciudadanos. El referéndum es **convocado por el Rey**, mediante propuesta del **Presidente del Gobierno**, previamente **autorizada por el Congreso** de los Diputados. Una ley orgánica (la **LO 2/1980**) regula las condiciones y el procedimiento de las distintas modalidades de referéndum previstas en la Constitución.
+
+### 6. Los Tratados Internacionales (arts. 93 a 96)
+- **Art. 93**: mediante **ley orgánica** se puede autorizar la celebración de tratados por los que se **atribuya a una organización o institución internacional el ejercicio de competencias derivadas de la Constitución**. Es la vía por la que España se incorporó a las Comunidades Europeas (hoy Unión Europea). Corresponde a las Cortes o al Gobierno, según los casos, la garantía del cumplimiento de estos tratados.
+- **Art. 94.1**: la prestación del consentimiento del Estado para obligarse por medio de tratados o convenios requiere la **previa autorización de las Cortes Generales** en los siguientes casos: a) tratados de **carácter político**; b) tratados o convenios de **carácter militar**; c) tratados que afecten a la **integridad territorial** del Estado o a los **derechos y deberes fundamentales del Título I**; d) tratados que impliquen **obligaciones financieras para la Hacienda Pública**; e) tratados que supongan **modificación o derogación de alguna ley** o exijan medidas legislativas para su ejecución.
+- **Art. 94.2**: el Congreso y el Senado deben ser **inmediatamente informados** de la conclusión de los restantes tratados o convenios.
+- **Art. 95**: la celebración de un tratado internacional que contenga **estipulaciones contrarias a la Constitución** exige la **previa revisión constitucional**. El Gobierno o cualquiera de las Cámaras puede **requerir al Tribunal Constitucional** para que declare si existe o no esa contradicción (así ocurrió en 1992 con el Tratado de Maastricht).
+- **Art. 96**: los tratados internacionales válidamente celebrados, una vez **publicados oficialmente en España**, **forman parte del ordenamiento interno**. Sus disposiciones solo pueden ser derogadas, modificadas o suspendidas en la forma prevista en los propios tratados o de acuerdo con las normas generales del Derecho internacional. Para la **denuncia** de los tratados del art. 94 se utiliza el mismo procedimiento previsto para su aprobación.
+
+### 7. Atribuciones del Congreso y del Senado
+#### 7.1. Atribuciones comunes
+Ambas Cámaras participan en la **función legislativa** (con preponderancia del Congreso), en la **aprobación de los Presupuestos Generales del Estado** (que el Gobierno presenta ante el Congreso al menos **tres meses antes** de la expiración de los del año anterior; si no se aprueban antes del primer día del ejercicio, se **prorrogan automáticamente** los anteriores, art. 134), en el **control del Gobierno** mediante preguntas, interpelaciones, mociones y comisiones de investigación, en la **autorización de tratados** y en la **reforma constitucional**. También eligen a cuatro magistrados del Tribunal Constitucional cada una y participan en la elección del Defensor del Pueblo y de los vocales del Consejo General del Poder Judicial.
+
+#### 7.2. Atribuciones exclusivas o preferentes del Congreso
+- **Investidura** del Presidente del Gobierno (art. 99).
+- **Cuestión de confianza** (art. 112) y **moción de censura** (art. 113): solo ante el Congreso se exige la responsabilidad política del Gobierno.
+- **Convalidación o derogación de los decretos-leyes** (art. 86).
+- **Autorización del estado de excepción** y prórroga del de alarma, y **declaración del estado de sitio** (art. 116).
+- **Autorización de la convocatoria del referéndum consultivo** (art. 92).
+- **Levantar el veto** del Senado y decidir sobre sus enmiendas (art. 90).
+- Inicio de la tramitación de los proyectos de ley y de la autorización de tratados.
+
+#### 7.3. Atribuciones exclusivas o preferentes del Senado
+- **Aprobar, por mayoría absoluta**, las medidas que el Gobierno proponga para obligar a una **comunidad autónoma** a cumplir sus obligaciones constitucionales o legales o para proteger el interés general (**art. 155**), previo requerimiento al Presidente de la comunidad.
+- Iniciar el procedimiento de autorización de los **acuerdos de cooperación entre comunidades autónomas** (art. 145.2) y de la **distribución del Fondo de Compensación Interterritorial** (art. 158.2).
+- Apreciar la **necesidad de leyes de armonización** de las disposiciones normativas de las comunidades autónomas, por mayoría absoluta de cada Cámara (art. 150.3, junto con el Congreso).
+- Contiene la **Comisión General de las Comunidades Autónomas**, que refuerza su papel de cámara territorial.

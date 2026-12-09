@@ -1,0 +1,155 @@
+## I.4
+### 1. Introducción: transparencia y gobierno abierto
+La **transparencia**, el **acceso a la información pública** y las **normas de buen gobierno** son, según el preámbulo de la Ley 19/2013, los "ejes fundamentales de toda acción política". Permiten a los ciudadanos conocer cómo se toman las decisiones que les afectan, cómo se manejan los fondos públicos y bajo qué criterios actúan las instituciones. Solo así puede hablarse de una **rendición de cuentas** efectiva y de una sociedad crítica y participativa.
+
+España fue de los últimos grandes países europeos en contar con una ley general de transparencia. Hasta 2013 existían solo regulaciones sectoriales:
+- el **art. 105.b) de la Constitución**, que remite a la ley la regulación del acceso de los ciudadanos a los archivos y registros administrativos, salvo en lo que afecte a la seguridad y defensa del Estado, la averiguación de los delitos y la intimidad de las personas;
+- el antiguo art. 37 de la Ley 30/1992;
+- la **Ley 27/2006**, de acceso a la información en materia de **medio ambiente** (Convenio de Aarhus);
+- la **Ley 37/2007**, sobre **reutilización** de la información del sector público.
+
+La **Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno** (LTAIBG) tiene un triple alcance, recogido en su **art. 1**:
+- **incrementa y refuerza la transparencia** de la actividad pública mediante obligaciones de **publicidad activa**;
+- **reconoce y garantiza el derecho de acceso** a la información (**publicidad pasiva**);
+- establece las **obligaciones de buen gobierno** que deben cumplir los responsables públicos y las **consecuencias** de su incumplimiento.
+
+La transparencia forma parte del concepto más amplio de **Gobierno Abierto**, que descansa en tres pilares: **transparencia**, **participación** y **colaboración**, a los que hoy se suma la **rendición de cuentas** y la **integridad**. España se adhirió en 2011 a la **Alianza para el Gobierno Abierto** (Open Government Partnership, OGP) y desde entonces aprueba **Planes de Gobierno Abierto** sucesivos, coordinados por el Foro de Gobierno Abierto.
+
+#### 1.1. Estructura de la Ley 19/2013
+- **Título preliminar** (art. 1): objeto.
+- **Título I. Transparencia de la actividad pública** (arts. 2 a 24):
+  - Capítulo I: ámbito subjetivo de aplicación (arts. 2 a 4).
+  - Capítulo II: publicidad activa (arts. 5 a 11).
+  - Capítulo III: derecho de acceso a la información pública (arts. 12 a 24).
+- **Título II. Buen gobierno** (arts. 25 a 32).
+- **Título III. Consejo de Transparencia y Buen Gobierno** (arts. 33 a 40).
+- Disposiciones adicionales, transitorias y finales.
+
+#### 1.2. Entrada en vigor
+Según la disposición final novena:
+- el **Título II (buen gobierno)** entró en vigor **al día siguiente** de su publicación en el BOE (11 de diciembre de 2013);
+- los **Títulos preliminar, I y III** entraron en vigor **al año** de su publicación (10 de diciembre de 2014);
+- los **órganos de las Comunidades Autónomas y Entidades Locales** dispusieron de un plazo máximo de **dos años** para adaptarse.
+
+La Ley tiene **carácter básico** en la mayor parte de su articulado (art. 149.1.1ª, 13ª y 18ª CE), de modo que las Comunidades Autónomas han aprobado sus propias leyes de transparencia, que la complementan y en ocasiones amplían.
+
+### 2. Ámbito subjetivo de aplicación
+#### 2.1. Sujetos del art. 2
+Las disposiciones del Título I se aplican a:
+- a) La **Administración General del Estado**, las administraciones de las **Comunidades Autónomas** y de las **Ciudades de Ceuta y Melilla** y las entidades que integran la **Administración Local**.
+- b) Las **entidades gestoras y los servicios comunes de la Seguridad Social** y las **mutuas colaboradoras** con la Seguridad Social.
+- c) Los **organismos autónomos**, las **agencias estatales**, las **entidades públicas empresariales** y las entidades de Derecho Público que, con independencia funcional o con una especial autonomía reconocida por la Ley, tengan atribuidas funciones de regulación o supervisión de carácter externo sobre un determinado sector o actividad (autoridades administrativas independientes).
+- d) Las **entidades de Derecho Público** con personalidad jurídica propia, vinculadas a cualquiera de las Administraciones Públicas o dependientes de ellas, incluidas las **Universidades públicas**.
+- e) Las **corporaciones de Derecho Público** (colegios profesionales, cámaras de comercio…), **en lo relativo a sus actividades sujetas a Derecho Administrativo**.
+- f) La **Casa de Su Majestad el Rey**, el **Congreso de los Diputados**, el **Senado**, el **Tribunal Constitucional** y el **Consejo General del Poder Judicial**, así como el **Banco de España**, el **Consejo de Estado**, el **Defensor del Pueblo**, el **Tribunal de Cuentas**, el **Consejo Económico y Social** y las instituciones autonómicas análogas, **en relación con sus actividades sujetas a Derecho Administrativo**.
+- g) Las **sociedades mercantiles** en cuyo capital social la participación, directa o indirecta, de las entidades anteriores sea **superior al 50 %**.
+- h) Las **fundaciones del sector público** previstas en la legislación en materia de fundaciones.
+- i) Las **asociaciones constituidas por las Administraciones**, organismos y entidades anteriores, incluidos los órganos de cooperación.
+
+A efectos del Título I, se entiende por **Administraciones Públicas** los organismos y entidades de las letras a) a d).
+
+#### 2.2. Otros sujetos obligados (art. 3)
+Las obligaciones de **publicidad activa** (Capítulo II) se aplican también a:
+- a) los **partidos políticos**, las **organizaciones sindicales** y las **organizaciones empresariales**;
+- b) las **entidades privadas que perciban ayudas o subvenciones públicas**:
+  - durante el período de un año, en una cuantía **superior a 100.000 euros**; o
+  - cuando al menos el **40 %** del total de sus ingresos anuales tenga carácter de ayuda o subvención pública, siempre que alcancen como mínimo la cantidad de **5.000 euros**.
+
+#### 2.3. Obligación de suministrar información (art. 4)
+Las **personas físicas y jurídicas** distintas de las anteriores que **presten servicios públicos o ejerzan potestades administrativas** están obligadas a suministrar a la Administración, organismo o entidad a la que se encuentren vinculadas, previo requerimiento, **toda la información necesaria** para el cumplimiento de las obligaciones de la Ley. Esta obligación se extiende a los **adjudicatarios de contratos del sector público** en los términos previstos en el contrato.
+
+### 3. Publicidad activa
+#### 3.1. Principios generales (art. 5)
+- Los sujetos obligados publicarán **de forma periódica y actualizada** la información cuyo conocimiento sea relevante para garantizar la transparencia de su actividad.
+- Las obligaciones de la Ley son **mínimas**: pueden ampliarse por normativa autonómica o por los propios sujetos.
+- Se aplican los **límites del art. 14** y los de **protección de datos del art. 15**. Cuando la información contenga datos especialmente protegidos, la publicación solo se llevará a cabo **previa disociación** de los mismos.
+- La información se publicará en las **sedes electrónicas o páginas web** correspondientes, de manera **clara, estructurada y entendible** para los interesados y, preferiblemente, en **formatos reutilizables**.
+- Se establecerán los mecanismos adecuados para facilitar la **accesibilidad**, la **interoperabilidad**, la **calidad** y la **reutilización** de la información publicada, así como su identificación y localización.
+- Toda la información será **comprensible**, de **acceso fácil y gratuito**, y estará a disposición de las **personas con discapacidad** en una modalidad suministrada por medios o en formatos adecuados (accesibilidad universal y diseño para todos).
+- Las entidades sin ánimo de lucro que persigan exclusivamente fines de interés social o cultural y cuyo presupuesto sea inferior a 50.000 euros podrán cumplir sus obligaciones utilizando los medios electrónicos de la Administración de la que provenga la mayor parte de sus ayudas.
+
+#### 3.2. Información institucional, organizativa y de planificación (art. 6)
+- Información relativa a las **funciones** que desarrollan, la **normativa** que les sea de aplicación y su **estructura organizativa**.
+- Un **organigrama actualizado** que identifique a los **responsables** de los diferentes órganos y su **perfil y trayectoria profesional**.
+- Las Administraciones Públicas publicarán los **planes y programas anuales y plurianuales** en los que se fijen objetivos concretos, así como las actividades, medios y tiempo previsto para su consecución. Su **grado de cumplimiento y resultados** deberán ser objeto de evaluación y publicación periódica junto con los **indicadores de medida y valoración**.
+- La AGE publicará también los **Planes Anuales Normativos**.
+
+El **art. 6 bis**, añadido por la LO 3/2018 de protección de datos, obliga a publicar el **inventario de actividades de tratamiento** de datos personales (art. 31 LOPDGDD).
+
+#### 3.3. Información de relevancia jurídica (art. 7)
+- Las **directrices, instrucciones, acuerdos, circulares o respuestas a consultas** planteadas por particulares u otros órganos en la medida en que supongan una interpretación del Derecho o tengan efectos jurídicos.
+- Los **anteproyectos de ley** y los proyectos de decretos legislativos cuya iniciativa les corresponda, cuando se soliciten los dictámenes a los órganos consultivos correspondientes (o en el momento de su aprobación si no son preceptivos).
+- Los **proyectos de reglamentos** cuya iniciativa les corresponda, cuando se sometan a información pública, sin que ello suponga necesariamente la apertura de un trámite de audiencia pública.
+- Las **memorias e informes** que conformen los expedientes de elaboración de los textos normativos (en particular, la **Memoria del Análisis de Impacto Normativo**).
+- Los documentos que, conforme a la legislación sectorial vigente, deban ser sometidos a un período de **información pública** durante su tramitación.
+
+#### 3.4. Información económica, presupuestaria y estadística (art. 8)
+Los sujetos del art. 2 deberán publicar, como mínimo, la información relativa a los actos de gestión administrativa con repercusión económica o presupuestaria:
+- a) **Contratos**: objeto, duración, importe de licitación y de adjudicación, procedimiento utilizado, instrumentos de publicidad, número de licitadores participantes, identidad del adjudicatario, modificaciones, decisiones de desistimiento y renuncia. Los **contratos menores** podrán publicarse **trimestralmente**. También datos estadísticos sobre el porcentaje en volumen presupuestario adjudicado por cada procedimiento.
+- b) **Convenios** suscritos (partes, objeto, plazo, modificaciones, obligados y obligaciones económicas) y **encomiendas de gestión** (objeto, presupuesto, duración, obligaciones económicas y subcontrataciones).
+- c) **Subvenciones y ayudas públicas** concedidas, con indicación de importe, objetivo o finalidad y beneficiarios.
+- d) **Presupuestos**, con descripción de las principales partidas e información actualizada y comprensible sobre su **estado de ejecución** y el cumplimiento de los objetivos de estabilidad presupuestaria y sostenibilidad financiera.
+- e) **Cuentas anuales** que deban rendirse y los **informes de auditoría de cuentas y de fiscalización** por parte de los órganos de control externo.
+- f) **Retribuciones percibidas anualmente** por los **altos cargos** y máximos responsables, y las **indemnizaciones** percibidas con ocasión del abandono del cargo.
+- g) **Resoluciones de autorización o reconocimiento de compatibilidad** que afecten a los empleados públicos, así como las que autoricen el ejercicio de **actividad privada al cese** de los altos cargos.
+- h) Las **declaraciones anuales de bienes y actividades** de los **representantes locales** (en los términos de la Ley de Bases de Régimen Local); en el caso de miembros del Gobierno y altos cargos de la AGE, se publican en el BOE conforme a la Ley 3/2015, omitiendo datos de localización y salvaguardando privacidad y seguridad.
+- i) **Información estadística** necesaria para valorar el grado de cumplimiento y calidad de los **servicios públicos**.
+- j) La **relación de bienes inmuebles** que sean de su propiedad o sobre los que ostenten algún derecho real.
+
+Los sujetos del art. 3 (partidos, sindicatos, entidades subvencionadas) deben publicar la información de las letras a) y b) cuando se trate de contratos o convenios celebrados con una Administración, y la de la letra c) respecto de las subvenciones que reciban. Además, deberán publicar las retribuciones de sus máximos responsables en ciertos casos.
+
+#### 3.5. Control del cumplimiento (art. 9)
+- El cumplimiento de las obligaciones de publicidad activa por parte de la AGE será objeto de control por parte del **Consejo de Transparencia y Buen Gobierno**, que podrá dictar **resoluciones** estableciendo las medidas a adoptar para el cese del incumplimiento y el inicio de las actuaciones disciplinarias que procedan.
+- El **incumplimiento reiterado** de las obligaciones de publicidad activa tendrá la consideración de **infracción grave** a los efectos de aplicación a sus responsables del régimen disciplinario.
+
+#### 3.6. Portal de la Transparencia (art. 10)
+- La **Administración General del Estado** desarrollará un **Portal de la Transparencia**, dependiente del **Ministerio de la Presidencia**, que facilitará el acceso de los ciudadanos a toda la información de los arts. 6 a 8 relativa a su ámbito de actuación.
+- El Portal incluirá también la información de la AGE cuyo acceso se solicite con mayor frecuencia.
+- Las CCAA y EELL podrán adoptar medidas de colaboración con la AGE para utilizarlo.
+
+#### 3.7. Principios técnicos (art. 11)
+El Portal de la Transparencia se rige por los principios de:
+- **Accesibilidad**: se proporcionará información estructurada sobre los documentos y recursos de información con vistas a facilitar la identificación y búsqueda de la información.
+- **Interoperabilidad**: la información publicada será conforme al **Esquema Nacional de Interoperabilidad** (RD 4/2010) y a sus normas técnicas.
+- **Reutilización**: se fomentará que la información sea publicada en formatos que permitan su reutilización, de acuerdo con la **Ley 37/2007** y su normativa de desarrollo (catálogo **datos.gob.es**).
+
+### 4. Derecho de acceso a la información pública
+#### 4.1. Titularidad y concepto (arts. 12 y 13)
+- **Todas las personas** tienen derecho a acceder a la información pública, en los términos del **art. 105.b) de la Constitución**, desarrollados por esta Ley. No se exige ser español, ni ser interesado, ni justificar ningún interés.
+- Se entiende por **información pública** "los **contenidos o documentos**, cualquiera que sea su **formato o soporte**, que obren en poder de alguno de los sujetos incluidos en el ámbito de aplicación de este título y que hayan sido **elaborados o adquiridos en el ejercicio de sus funciones**".
+- El Tribunal Supremo ha calificado el derecho de acceso como un **derecho de configuración legal** de amplio alcance (no es un derecho fundamental del art. 20 CE según la jurisprudencia mayoritaria), cuyos límites deben interpretarse de forma **estricta y restrictiva**.
+
+#### 4.2. Límites (art. 14)
+El derecho de acceso podrá ser limitado cuando acceder a la información suponga un **perjuicio** para:
+- a) La **seguridad nacional**.
+- b) La **defensa**.
+- c) Las **relaciones exteriores**.
+- d) La **seguridad pública**.
+- e) La **prevención, investigación y sanción de los ilícitos penales, administrativos o disciplinarios**.
+- f) La **igualdad de las partes en los procesos judiciales** y la tutela judicial efectiva.
+- g) Las funciones administrativas de **vigilancia, inspección y control**.
+- h) Los **intereses económicos y comerciales**.
+- i) La **política económica y monetaria**.
+- j) El **secreto profesional** y la **propiedad intelectual e industrial**.
+- k) La garantía de la **confidencialidad o el secreto requerido en procesos de toma de decisión**.
+- l) La **protección del medio ambiente**.
+
+La aplicación de los límites será **justificada y proporcionada** a su objeto y finalidad de protección, y atenderá a las circunstancias del caso concreto, especialmente a la concurrencia de un **interés público o privado superior** que justifique el acceso. Es lo que se conoce como **test del daño** (el perjuicio debe ser real, no hipotético) y **test del interés público** (ponderación).
+
+Las resoluciones dictadas en aplicación de los límites serán objeto de **publicidad previa disociación** de los datos personales, una vez notificadas a los interesados.
+
+#### 4.3. Protección de datos personales (art. 15)
+La Ley establece un régimen escalonado según el tipo de datos:
+- **Datos que revelen ideología, afiliación sindical, religión o creencias**: el acceso únicamente se podrá autorizar con el **consentimiento expreso y por escrito** del afectado, salvo que este hubiera hecho **manifiestamente públicos** los datos con anterioridad a la solicitud.
+- **Datos relativos al origen racial, a la salud, a la vida sexual, datos genéticos o biométricos**, o relativos a la comisión de **infracciones penales o administrativas** que no conllevaran la amonestación pública al infractor: el acceso solo se podrá autorizar con el **consentimiento expreso** del afectado o si está amparado por una **norma con rango de ley**.
+- **Datos meramente identificativos** relacionados con la organización, funcionamiento o actividad pública del órgano: con carácter general, se **concederá el acceso**, salvo que en el caso concreto prevalezca la protección de datos u otros derechos.
+- **Resto de datos**: el órgano realizará una **ponderación suficientemente razonada** del interés público en la divulgación y los derechos de los afectados, teniendo en cuenta, entre otros criterios:
+  - el **menor perjuicio** a los afectados derivado del transcurso de los plazos del art. 57 de la Ley 16/1985 del Patrimonio Histórico;
+  - la **justificación** por los solicitantes de su petición en el ejercicio de un derecho o el hecho de que tengan la condición de **investigadores** y motiven el acceso en fines históricos, científicos o estadísticos;
+  - el **menor perjuicio** de los derechos de los afectados en caso de que los documentos únicamente contuviesen datos de carácter meramente identificativo;
+  - la **mayor garantía** de los derechos de los afectados cuando los datos pudieran afectar a su intimidad o seguridad, o se refieran a **menores de edad**.
+- No es aplicable lo anterior si el acceso se efectúa **previa disociación** de los datos de modo que se impida la identificación de las personas afectadas (anonimización).
+- La normativa de protección de datos será de aplicación al **tratamiento posterior** de los datos obtenidos a través del ejercicio del derecho de acceso.
+
+#### 4.4. Acceso parcial (art. 16)
+En los casos en que la aplicación de alguno de los límites no afecte a la totalidad de la información, se concederá el **acceso parcial** previa omisión de la información afectada por el límite, salvo que de ello resulte una información **distorsionada o que carezca de sentido**. En este caso, deberá indicarse al solicitante qué parte de la información ha sido omitida.

@@ -1,0 +1,28 @@
+## II.11
+### 8. Ampliación: detalles que suelen preguntarse
+- **Objetivo de la auditoría informática:** **supervisar los controles efectivamente implantados** en la organización y determinar si son adecuados para proteger los activos, mantener la integridad de los datos y lograr los objetivos con eficacia y eficiencia.
+- **Auditoría de la seguridad lógica:** revisa la gestión de identidades y contraseñas, los **controles de acceso a las bibliotecas de programas** (jerarquía de permisos y privilegios), la segregación de funciones, los registros de actividad y la separación entre los entornos de desarrollo y producción.
+- **Auditoría de copias de seguridad:** revisa la política, la periodicidad, los soportes, la custodia fuera del centro, las pruebas de restauración y el inventario. La carga de datos en sistemas OLAP no forma parte de la gestión de copias.
+- **CCN-STIC-802 (auditoría del ENS):** los sistemas de categoría **BÁSICA** solo necesitan **autoevaluación**, pero **pueden someterse voluntariamente a una auditoría formal** de certificación. Los de categoría MEDIA y ALTA requieren **auditoría formal** al menos cada dos años.
+- La guía **CCN-STIC-884A** es la de configuración segura para **Microsoft Azure**.
+
+### 9. Profundización: auditoría informática
+- **Tipos de auditoría:** interna o externa; financiera, operativa o de **sistemas de información**; de **cumplimiento** (por ejemplo, del ENS o del RGPD); de seguridad (física y lógica); de desarrollo; de explotación; y de comunicaciones.
+- **Fases:**
+  - 1. **planificación** (alcance, objetivos, programa y recursos);
+  - 2. **trabajo de campo** (obtener y evaluar evidencias);
+  - 3. **informe** (hallazgos, recomendaciones y alegaciones del auditado);
+  - 4. **seguimiento** de las recomendaciones.
+- **Técnicas y herramientas:**
+  - entrevistas, cuestionarios y listas de comprobación, observación, revisión de documentación y **muestreo** (estadístico o no);
+  - **CAAT**, técnicas de auditoría asistidas por ordenador, como ACL o IDEA;
+  - datos de prueba, **simulación paralela**, *software* auditor, **pistas de auditoría** (logs) y análisis de vulnerabilidades.
+- **Clases de controles:** **preventivos**, **detectivos** y **correctivos**; generales o de aplicación; manuales o automáticos.
+- **Las evidencias** deben ser **suficientes**, **pertinentes**, **fiables** y relevantes.
+- **Normas y marcos:**
+  - **ISACA**, con las normas ITAF, la certificación **CISA** y **COBIT 2019**, el marco de gobierno de TI;
+  - **ISO 19011** (auditoría de sistemas de gestión) e **ISO/IEC 27007** (auditoría de un SGSI);
+  - **ISO/IEC 38500** (gobernanza de TI);
+  - las Normas Técnicas de Auditoría del Sector Público y la **IGAE**.
+- **COBIT 2019:** separa **gobierno** y **gestión**, con 40 objetivos de gobierno y gestión. El dominio de gobierno es EDM (evaluar, orientar y supervisar); los de gestión son APO, BAI, DSS y MEA.
+- **Auditoría del ENS:** en los sistemas de categoría MEDIA y ALTA es **formal y al menos cada dos años**, y también cuando hay cambios sustanciales. La hacen auditores independientes y su resultado es un **informe de auditoría** con la **declaración de aplicabilidad**. Guía de referencia: **CCN-STIC-802**.

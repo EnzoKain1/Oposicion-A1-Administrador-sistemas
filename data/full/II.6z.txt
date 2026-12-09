@@ -1,0 +1,54 @@
+## II.6
+### 8. Ampliación: detalles que suelen preguntarse
+#### 8.1. Sistemas distribuidos y arquitecturas
+- **Middleware:** capa de software entre el sistema operativo y las aplicaciones distribuidas. **Unifica la interfaz y abstrae las diferencias** entre los nodos (heterogeneidad, localización y comunicación). Ejemplos: CORBA, RMI, colas de mensajes y servidores de aplicaciones.
+- **Sistemas operativos distribuidos:** se presentan como un sistema único y se caracterizan por la transparencia, la **concurrencia global**, la gestión global de recursos y la tolerancia a fallos.
+- **Arquitecturas multicapa:** **reducen el acoplamiento** y facilitan el mantenimiento, la escalabilidad y la reutilización. En Java EE de tres niveles, los **EJB se ejecutan en el servidor de aplicaciones** (contenedor EJB), la presentación en el contenedor web o en el cliente, y los datos en el SGBD.
+- **Arquitectura stateful:** el servidor guarda el estado de la sesión, así que se le exige **persistencia del estado** para no perder datos ante fallos. Las **stateless** escalan mejor.
+- **Modo passthrough en un balanceador:** reparte el tráfico solo con información de red (**IP y puerto, capa 4**), sin terminar TLS ni inspeccionar el contenido.
+- **Single Sign-On (SSO):** autenticarse una vez para acceder a varios sistemas.
+#### 8.2. Servicios web
+- La **pila de protocolos de servicios web** (*Web Service Protocol Stack*) incluye transporte (HTTP, SMTP), mensajería (SOAP), descripción (WSDL) y descubrimiento (UDDI).
+- **SOAP** es independiente del lenguaje y del transporte: los mensajes pueden viajar por **HTTP, SMTP, JMS** u otros medios. Las aplicaciones que se comunican no tienen que estar escritas en el mismo lenguaje.
+- **WS-Security:** firma con **XML Signature** y cifra con **XML Encryption**. Sus *tokens* de seguridad son:
+  - **UsernameToken**, con usuario y contraseña;
+  - **BinarySecurityToken**, para certificados X.509 o tickets Kerberos;
+  - tokens **SAML**.
+- **XMLHttpRequest:** métodos `open`, `send`, `abort`, `setRequestHeader`, `getResponseHeader` y `getAllResponseHeaders`. No existe `stop`.
+#### 8.3. Otras herramientas y conceptos
+- **WebSphere, cargador de clases PARENT_LAST:** busca las clases **primero en el propio módulo o aplicación** y después en el cargador padre (servidor). PARENT_FIRST hace lo contrario y es el comportamiento por defecto.
+- **RMAN (Recovery Manager):** herramienta de **Oracle** para copias de seguridad, incluso **en caliente**, y recuperación de bases de datos.
+- **JavaFX:** plataforma basada en Java para crear **aplicaciones de Internet enriquecidas** (RIA) y de escritorio.
+- **Jenkins:** servidor de automatización de código abierto escrito en Java para la **integración continua**.
+- **rsync:** utilidad para **sincronizar y transferir ficheros y directorios**, enviando solo las diferencias.
+- **/etc** en Linux contiene los **ficheros de configuración** del sistema.
+- **Confusión y difusión (Shannon):** la **confusión** oculta la relación entre la clave y el texto cifrado. La **difusión** reparte la influencia de cada bit del mensaje original sobre muchos bits del cifrado.
+- **WAP:** sus capas son WAE (aplicación), WSP (sesión), WTP (transacción), WTLS (seguridad) y WDP (datagramas). No existe una capa de presentación «WPP».
+- **Hand-over (handoff):** mantener una conexión móvil cuando el terminal cambia de celda.
+- Los **puntos de notificación** (*notification dots*) aparecieron en **Android 8.0 Oreo**.
+- **APIs XML de Java:** **JAXB** **mapea XML desde y hacia clases Java**. **JAXP** procesa XML con DOM, SAX y StAX. **JAX-WS** se usa para servicios SOAP y **JAX-RS** para servicios REST.
+
+### 9. Profundización: componentes, integración y patrones
+- **Modelos de componentes distribuidos clásicos:**
+  - **CORBA** (OMG): interfaces en **IDL**, un **ORB** que intermedia las llamadas y el protocolo **IIOP**;
+  - **Java RMI**, con *stubs* y *skeletons* y el registro rmiregistry;
+  - **DCOM/COM+** (Microsoft), después sustituido por .NET Remoting y WCF;
+  - **EJB** en Java EE.
+- **Integración de aplicaciones (EAI):**
+  - **punto a punto**;
+  - ***hub-and-spoke*** (concentrador central);
+  - **bus de servicios empresarial (ESB)**: enrutamiento, transformación, orquestación y mediación de protocolos; por ejemplo, Mule o WSO2.
+- **Orquestación frente a coreografía:** en la **orquestación**, un coordinador central dirige los servicios (WS-BPEL). En la **coreografía**, cada servicio reacciona a eventos sin coordinador (WS-CDL o eventos).
+- **Mensajería:**
+  - modelos **punto a punto (colas)** y **publicación/suscripción (temas)**;
+  - estándares **JMS** (API Java), **AMQP** (RabbitMQ), **MQTT** e IBM MQ;
+  - **Kafka** como plataforma de *streaming* de eventos.
+- **UDDI:** registro de servicios web, en desuso. **WS-I Basic Profile:** garantiza la interoperabilidad entre implementaciones SOAP.
+- **Patrones de arquitectura:**
+  - **capas**, **MVC**, **MVVM** y **MVP**;
+  - **cliente-servidor** e **igual a igual (P2P)**;
+  - **arquitectura dirigida por eventos**;
+  - **hexagonal** (puertos y adaptadores);
+  - ***backend for frontend* (BFF)**: un servicio de apoyo por tipo de cliente, útil en arquitecturas multidispositivo;
+  - **pasarela de API (*API gateway*)**.
+- **Ventajas del cliente-servidor:** centralización de datos y seguridad, escalabilidad, reparto de carga y mantenimiento más sencillo de la lógica central. **Inconvenientes:** el servidor puede ser un **punto único de fallo** y un cuello de botella, tiene más complejidad de red y depende de las comunicaciones.

@@ -1,0 +1,84 @@
+## III.1
+### 1. El ciclo de vida de los sistemas
+#### 1.1. Concepto
+- **Ciclo de vida de un sistema de información**: conjunto de **etapas o fases** por las que pasa un sistema desde que se **concibe** la necesidad hasta que se **retira** de servicio, incluyendo su desarrollo, explotación y mantenimiento.
+- **Ciclo de vida del software** (**ISO/IEC/IEEE 12207**): marco de referencia que contiene los **procesos, actividades y tareas** involucrados en el desarrollo, la explotación y el mantenimiento de un producto software, abarcando la vida del sistema desde la definición de los requisitos hasta la finalización de su uso.
+- **Modelo de ciclo de vida**: **abstracción** que define el **orden** en que se realizan las fases, los **criterios de transición** entre ellas (cuándo se pasa de una a otra), las **entradas y salidas** (productos o entregables) de cada fase, y la forma de afrontar las **iteraciones** y los **cambios**. No describe en detalle cómo realizar cada actividad (eso es propio de la **metodología**).
+- **Diferencia entre modelo de ciclo de vida, metodología y proceso**:
+  - El **modelo de ciclo de vida** indica **qué fases** hay y en qué **orden**.
+  - La **metodología** indica **cómo** se realizan: técnicas, procedimientos, productos, roles y herramientas (por ejemplo, **Métrica v3**, RUP, Scrum).
+  - El **proceso** es el conjunto de actividades interrelacionadas que transforman entradas en salidas; las normas de procesos (ISO 12207, ISO 15288) describen **qué** hay que hacer sin imponer un modelo ni una metodología.
+- **Objetivos** de definir un ciclo de vida: **planificar** y **controlar** el proyecto (hitos, entregables, puntos de revisión); asignar **recursos** y **responsabilidades**; detectar **errores** cuanto antes (el coste de corrección crece exponencialmente con la fase en que se detectan, según **Boehm**); gestionar los **riesgos**; y garantizar la **calidad** y la **mantenibilidad** del producto.
+- **Ingeniería del software** (IEEE 610.12): aplicación de un enfoque **sistemático, disciplinado y cuantificable** al desarrollo, operación y mantenimiento del software. Surgió a raíz de la **crisis del software** (conferencias de la OTAN de 1968 y 1969), caracterizada por proyectos que excedían plazos y presupuestos, con baja calidad y difícil mantenimiento.
+
+#### 1.2. Normas de referencia
+- **ISO/IEC/IEEE 12207:2017** (*Systems and software engineering — Software life cycle processes*), que en España se adoptó como **UNE-ISO/IEC 12207**: define los **procesos del ciclo de vida del software**. En su versión de 2017 se alinea con la ISO/IEC/IEEE 15288 y organiza los procesos en **cuatro grupos**:
+  - **Procesos de acuerdo** (*agreement*): **adquisición** y **suministro**.
+  - **Procesos organizativos habilitadores** (*organizational project-enabling*): gestión del modelo de ciclo de vida, gestión de la infraestructura, gestión de la cartera, gestión de los recursos humanos, gestión de la calidad y gestión del conocimiento.
+  - **Procesos de gestión técnica** (*technical management*): planificación del proyecto, evaluación y control, gestión de decisiones, gestión de riesgos, gestión de la configuración, gestión de la información, medición y aseguramiento de la calidad.
+  - **Procesos técnicos** (*technical*): análisis de la misión del negocio, definición de las necesidades y requisitos de las partes interesadas, definición de los requisitos del sistema/software, definición de la arquitectura, definición del diseño, análisis del sistema, **implementación**, **integración**, **verificación**, **transición**, **validación**, **operación**, **mantenimiento** y **retirada** (*disposal*).
+  - La versión anterior (**ISO/IEC 12207:2008**, y la original de **1995**) distinguía entre procesos **principales** (adquisición, suministro, desarrollo, operación y mantenimiento), procesos **de soporte** (documentación, gestión de la configuración, aseguramiento de la calidad, verificación, validación, revisión conjunta, auditoría y resolución de problemas) y procesos **organizativos** (gestión, infraestructura, mejora y formación).
+- **ISO/IEC/IEEE 15288** (*System life cycle processes*): procesos del ciclo de vida de los **sistemas** (hardware, software, personas, procedimientos), con la misma estructura de cuatro grupos.
+- **ISO/IEC 15504** (**SPICE**), hoy sustituida por la familia **ISO/IEC 33000**: evaluación de la **capacidad de los procesos** (niveles 0 a 5), tomando como modelo de referencia de procesos la ISO 12207.
+- **CMMI** (*Capability Maturity Model Integration*, del SEI de Carnegie Mellon, hoy del CMMI Institute/ISACA): modelo de **madurez** de los procesos de desarrollo (niveles 1 inicial, 2 gestionado, 3 definido, 4 gestionado cuantitativamente y 5 en optimización).
+- **ISO/IEC 14764** (**mantenimiento** del software, con sus tipos), **ISO/IEC/IEEE 29148** (ingeniería de **requisitos**), **ISO/IEC/IEEE 29119** (**pruebas**), **ISO/IEC 25000** (**SQuaRE**, calidad del producto software), **ISO/IEC/IEEE 42010** (descripción de **arquitecturas**), **ISO/IEC/IEEE 15289** (contenido de los productos de información del ciclo de vida, la **documentación**), y **ISO/IEC 29110** (perfiles de ciclo de vida para **entidades muy pequeñas**).
+- **Métrica versión 3**: metodología de planificación, desarrollo y mantenimiento de sistemas de información promovida por el antiguo **Consejo Superior de Administración Electrónica** (hoy en el ámbito de la SGAD); toma como referencia el modelo de procesos del ciclo de vida de la **ISO 12207** e incorpora las normas ISO/IEC 15504 e IEEE 610, 1074 y 1220 (ver tema III.2).
+
+### 2. Fases del ciclo de vida
+Aunque cada modelo y metodología las denomina y agrupa de forma distinta, las **fases genéricas** del ciclo de vida de un sistema de información son:
+
+#### 2.1. Planificación y estudio de viabilidad
+- **Planificación estratégica** (en Métrica v3, **PSI**, *Planificación de Sistemas de Información*): definición del marco estratégico de los sistemas de información de la organización (necesidades, prioridades, arquitectura de información, plan de proyectos), en coherencia con los objetivos del negocio.
+- **Estudio de viabilidad** (en Métrica v3, **EVS**): análisis de un conjunto concreto de necesidades para proponer una **solución a corto plazo**, teniendo en cuenta las restricciones **económicas** (análisis coste/beneficio, VAN, TIR, periodo de recuperación), **técnicas** (tecnología disponible), **legales**, **operativas** (aceptación por los usuarios) y **temporales**. Se estudian **alternativas** (desarrollo a medida, adquisición de un producto comercial, reutilización de soluciones, externalización) y se selecciona una.
+- **Productos**: alcance del proyecto, catálogo de objetivos, requisitos generales, valoración de alternativas, **plan de proyecto** inicial.
+
+#### 2.2. Análisis (especificación de requisitos)
+- **Objetivo**: determinar **qué** debe hacer el sistema, sin entrar en cómo (independiente de la tecnología), obteniendo una **especificación de requisitos** detallada y validada por los usuarios.
+- **Actividades**: **obtención** (*elicitación*) de requisitos (entrevistas, JAD, talleres, cuestionarios, observación, análisis de documentos y sistemas existentes, prototipos), **análisis** y **modelado** (casos de uso, modelos de datos, modelos de procesos o DFD, modelos de clases), **especificación** (documento **ERS/SRS**, según IEEE 830/ISO 29148), **validación** (revisiones, prototipos) y **gestión** de los requisitos (trazabilidad, cambios).
+- **Tipos de requisitos**: **funcionales** (qué servicios ofrece el sistema), **no funcionales** (rendimiento, seguridad, usabilidad, disponibilidad, mantenibilidad, portabilidad…), de **información** (datos), de **interfaz** y **restricciones** (de diseño, normativas).
+- **Productos**: **especificación de requisitos del software**, modelo de datos lógico, modelo de procesos/casos de uso, especificación de interfaces, **plan de pruebas de aceptación**.
+- Es la fase **más crítica**: los errores de requisitos son los más frecuentes y los más costosos de corregir si se detectan tarde (ver tema III.3).
+
+#### 2.3. Diseño
+- **Objetivo**: determinar **cómo** se va a construir el sistema para cumplir los requisitos, definiendo la **arquitectura** y los **componentes**, teniendo ya en cuenta el **entorno tecnológico**.
+- **Diseño arquitectónico** (de alto nivel): descomposición del sistema en **subsistemas** y **componentes**, sus **interfaces** y relaciones, el **estilo arquitectónico** (capas, cliente/servidor, microservicios, orientado a eventos, MVC), la arquitectura **física** (nodos, comunicaciones) y la selección de la **infraestructura** tecnológica.
+- **Diseño detallado**: estructura interna de cada componente (**algoritmos**, **estructuras de datos**, clases y métodos), **diseño físico de datos** (tablas, índices, particiones), **diseño de las interfaces de usuario**, de la **seguridad**, de la **migración y carga inicial de datos** y de las **pruebas** (unitarias, de integración y de sistema).
+- **Principios de diseño**: **abstracción**, **modularidad** con **alta cohesión** y **bajo acoplamiento**, **ocultación de la información** (encapsulamiento), **separación de responsabilidades**, reutilización, principios **SOLID** en orientación a objetos.
+- **Productos**: documento de arquitectura, **especificación de diseño** (de componentes, de interfaces, de datos), **plan de pruebas** de integración y del sistema, plan de migración.
+
+#### 2.4. Construcción (implementación o codificación)
+- **Objetivo**: **generar el código** de los componentes, las bases de datos y los procedimientos de operación, a partir del diseño.
+- **Actividades**: preparación del **entorno de construcción** (herramientas, repositorios, integración continua), **codificación** conforme a los **estándares de programación**, generación de las **bases de datos**, **pruebas unitarias** de cada componente, **pruebas de integración**, **revisiones de código**, elaboración de los **manuales de usuario** y de explotación, y definición de la **formación** (ver tema III.6).
+- **Productos**: código fuente y ejecutables, scripts de bases de datos, resultados de las pruebas unitarias y de integración, manuales.
+
+#### 2.5. Pruebas
+- **Objetivo**: **verificar** (¿se ha construido correctamente el producto? —conforme a la especificación) y **validar** (¿se ha construido el producto correcto? —satisface las necesidades del usuario) el sistema, **detectando defectos** antes de su puesta en producción.
+- **Niveles de prueba**: **unitarias** (componentes aislados), de **integración** (interfaces entre componentes), de **sistema** (el sistema completo frente a los requisitos funcionales y no funcionales: rendimiento, carga, estrés, seguridad, usabilidad, recuperación) y de **aceptación** (por los usuarios, en un entorno lo más parecido posible al real). Además, pruebas de **regresión** tras cada cambio.
+- **Técnicas**: de **caja blanca** (estructurales: cobertura de sentencias, decisiones, caminos) y de **caja negra** (funcionales: clases de equivalencia, valores límite, tablas de decisión), **estáticas** (revisiones, inspecciones, análisis estático de código) y **dinámicas** (ejecución) (ver tema III.7).
+- En muchos modelos las pruebas no son una fase separada, sino actividades **distribuidas** a lo largo del ciclo (modelo en V, ágiles con TDD).
+
+#### 2.6. Implantación (instalación y aceptación)
+- **Objetivo**: **poner en producción** el sistema y conseguir su **aceptación formal** por el usuario.
+- **Actividades**: **formación** de los usuarios y del personal técnico, **instalación** en el entorno de producción, **migración y carga inicial de datos**, **pruebas de implantación** (en el entorno de operación) y de **aceptación**, definición del **nivel de servicio** y del **mantenimiento**, y el **paso a producción** según la **estrategia de sustitución** elegida (directa, en paralelo, piloto o por fases) (ver tema III.8).
+- En Métrica v3, **IAS** (*Implantación y Aceptación del Sistema*).
+
+#### 2.7. Explotación y mantenimiento
+- **Explotación** (operación): uso del sistema en producción, con su **administración**, monitorización, gestión de incidencias, copias de seguridad y soporte a los usuarios (procesos de **ITIL**).
+- **Mantenimiento** (en Métrica v3, **MSI**): modificación del producto software tras su entrega. Tipos (**ISO/IEC 14764** y Métrica v3):
+  - **Correctivo**: corrección de los **defectos** detectados.
+  - **Adaptativo**: adaptación a **cambios en el entorno** (sistema operativo, hardware, normativa, interfaces con otros sistemas).
+  - **Perfectivo**: incorporación de **mejoras** o **nuevas funcionalidades** solicitadas por los usuarios, o mejora del rendimiento o la mantenibilidad.
+  - **Preventivo**: modificaciones para **prevenir problemas** futuros o mejorar la mantenibilidad (reestructuración, refactorización, documentación). En Métrica v3 solo se consideran el correctivo y el evolutivo dentro del MSI.
+- El mantenimiento suele suponer la **mayor parte del coste total** del ciclo de vida (habitualmente se cita entre el **60 % y el 80 %**). Leyes de **Lehman** sobre la evolución del software: el software que se usa en un entorno real **debe cambiar** o se vuelve progresivamente menos útil (**cambio continuo**), y su **complejidad aumenta** salvo que se trabaje para reducirla.
+- **Reingeniería** y **retroingeniería** (ingeniería inversa) para sistemas heredados (*legacy*).
+
+#### 2.8. Retirada
+- **Fin de la vida útil** del sistema: planificación de la retirada, **migración** de los datos y funciones al sistema sustituto, **conservación** y **archivo** de la información (conforme a la normativa de archivos y de protección de datos), **borrado seguro** de los soportes y **comunicación** a los usuarios. La ISO 12207 incluye expresamente el proceso de **retirada** (*disposal*).
+
+#### 2.9. Procesos o actividades transversales (de soporte)
+A lo largo de todas las fases se realizan actividades de soporte (en Métrica v3, las **interfaces**):
+- **Gestión del proyecto**: planificación, seguimiento y control, estimación, gestión de riesgos.
+- **Gestión de la configuración**: identificación de los elementos de configuración, **control de versiones** y de cambios, auditoría de la configuración, gestión de las líneas base y de las entregas.
+- **Aseguramiento de la calidad**: revisiones, auditorías, verificación del cumplimiento de los estándares y planes.
+- **Seguridad**: análisis de riesgos, requisitos y medidas de seguridad en cada fase (**seguridad desde el diseño**, ENS, RGPD).
+- **Documentación**, **verificación y validación**, **formación**.

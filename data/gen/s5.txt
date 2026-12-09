@@ -1,0 +1,127 @@
+# 1
+La Comisión General de Secretarios de Estado y Subsecretarios: || Prepara las reuniones del Consejo de Ministros sin capacidad decisoria || Aprueba reales decretos || Sustituye al Consejo de Ministros en agosto || Controla al Gobierno || Art. 8 Ley 50/1997.
+# 3
+La tramitación de urgencia reduce los plazos a la mitad salvo los relativos a: || La presentación de solicitudes y recursos || Las notificaciones || Las alegaciones || La prueba || Art. 33 Ley 39/2015.
+Contra la resolución de un recurso de alzada: || No cabe otro recurso administrativo salvo el extraordinario de revisión || Cabe recurso de reposición || Cabe nueva alzada || Cabe reclamación económico-administrativa siempre || Art. 122.3 Ley 39/2015.
+# 4
+El derecho a la portabilidad se regula en el artículo: || 20 RGPD || 15 RGPD || 17 RGPD || 22 RGPD || Datos en formato estructurado, de uso común y lectura mecánica.
+El derecho a no ser objeto de decisiones basadas únicamente en tratamiento automatizado se recoge en el artículo: || 22 RGPD || 21 RGPD || 18 RGPD || 35 RGPD || Incluida la elaboración de perfiles.
+# 7
+El Ómnibus Digital amplió las competencias de la Oficina de IA sobre: || Los sistemas basados en modelos de uso general del mismo proveedor y los integrados en plataformas de muy gran tamaño || Los sistemas militares || Las bases de datos nacionales de salud || Los registros mercantiles || Con facultades de inspección y sanción.
+Los responsables del despliegue de sistemas de IA de alto riesgo deben, entre otras cosas: || Garantizar la supervisión humana y conservar los registros generados || Publicar el código fuente || Obtener autorización judicial || Registrarse en la AEPD || Art. 26 RIA.
+# 8
+La ley de Moore se refiere a: || La duplicación aproximada del número de transistores cada dos años || El límite de la paralelización || El consumo energético de los CPD || La latencia de la memoria || Gordon Moore, 1965.
+La jerarquía de memoria ordena de más rápida y cara a más lenta y barata: || Registros, caché, RAM y almacenamiento secundario || Disco, RAM, caché y registros || RAM, registros, disco y caché || Caché, disco, registros y RAM || Aprovecha la localidad.
+# 9
+Una interrupción hardware provoca que la CPU: || Suspenda el proceso actual y ejecute la rutina de servicio correspondiente || Se apague || Reinicie el sistema || Ignore el dispositivo || Se guarda el contexto.
+Un hilo (thread) frente a un proceso: || Comparte el espacio de direcciones con otros hilos del mismo proceso || Tiene siempre su propia memoria aislada || No puede ejecutarse en paralelo || No tiene pila propia || Cambio de contexto más ligero.
+En Linux, el comando que cambia el propietario de un fichero es: || chown || chmod || chgrp || umask || chmod cambia permisos.
+# 10
+La sobrescritura (override) de un método consiste en: || Redefinir en una subclase un método heredado con la misma firma || Definir varios métodos con el mismo nombre y distintos parámetros || Ocultar un atributo || Crear un constructor || Base del polimorfismo dinámico.
+La JVM ejecuta: || Bytecode independiente de la plataforma || Código fuente Java directamente || Código máquina de x86 exclusivamente || Scripts de shell || Con compilación JIT.
+Un lenguaje compilado a diferencia de uno interpretado: || Traduce el programa completo a código objeto antes de ejecutarlo || Ejecuta instrucción a instrucción sin traducir || No necesita traductor || Solo funciona en servidores || Ejemplos: C, C++, Go.
+# 11
+La cláusula EXISTS en SQL: || Devuelve verdadero si la subconsulta devuelve al menos una fila || Cuenta filas || Ordena resultados || Elimina duplicados || Suele usarse con subconsultas correlacionadas.
+El operador UNION en SQL: || Combina resultados eliminando duplicados || Combina resultados manteniendo duplicados || Calcula la intersección || Hace un producto cartesiano || UNION ALL mantiene duplicados.
+Una superclave es: || Un conjunto de atributos que identifica unívocamente cada tupla, aunque no sea mínimo || Una clave ajena || Un índice || Una vista || La clave candidata es una superclave mínima.
+# 12
+La granularidad de una tabla de hechos indica: || El nivel de detalle de cada fila || El número de dimensiones || El tamaño en disco || La frecuencia de carga || Se define al diseñar el modelo dimensional.
+Una dimensión conformada es: || Una dimensión compartida con el mismo significado por varios data marts || Una dimensión normalizada || Una dimensión sin atributos || Una tabla de hechos || Clave del bus de Kimball.
+Una dimensión «basura» (junk dimension) agrupa: || Indicadores y atributos de baja cardinalidad sin dimensión propia || Datos erróneos || Las claves ajenas de la tabla de hechos || El calendario || Evita ensuciar la tabla de hechos.
+El drill-through en OLAP permite: || Acceder desde el cubo al detalle de los datos origen || Agregar datos || Rotar el cubo || Borrar dimensiones || Llega hasta las filas de detalle.
+La operación OLAP roll-up consiste en: || Agregar datos subiendo en la jerarquía de una dimensión || Bajar al detalle || Fijar un valor de una dimensión || Rotar los ejes || Por ejemplo, de meses a años.
+HOLAP: || Combina almacenamiento relacional y multidimensional || Usa solo tablas relacionales || Usa solo cubos || Es una base de datos de grafos || Agregados en MOLAP y detalle en ROLAP.
+El análisis descriptivo responde a la pregunta: || ¿Qué ha pasado? || ¿Qué pasará? || ¿Qué debo hacer? || ¿Por qué ha pasado? || El diagnóstico responde al porqué.
+La carga incremental en un proceso ETL: || Solo incorpora los datos nuevos o modificados desde la última carga || Recarga todo el almacén || Borra el histórico || No usa transformaciones || Suele apoyarse en CDC.
+El CDC (Change Data Capture) sirve para: || Detectar y capturar los cambios en las fuentes || Cifrar datos || Crear cubos || Generar informes || Útil para cargas incrementales y en tiempo casi real.
+# 13
+La instrucción de Dockerfile que define el proceso por defecto del contenedor es: || CMD (o ENTRYPOINT) || RUN || FROM || COPY || RUN se ejecuta al construir la imagen.
+Un registro de imágenes de contenedores es, por ejemplo: || Docker Hub o Harbor || etcd || kubelet || Helm || Almacena y distribuye imágenes.
+El kube-apiserver en Kubernetes: || Expone la API del plano de control por la que pasan todas las operaciones || Ejecuta los contenedores || Almacena el estado en disco || Balancea el tráfico externo || kubectl se comunica con él.
+Un Namespace de Kubernetes sirve para: || Dividir lógicamente los recursos del clúster || Aislar el núcleo del sistema || Almacenar imágenes || Cifrar secretos || Útil para equipos o entornos.
+El componente de Kubernetes que decide en qué nodo se ejecuta cada pod es: || kube-scheduler || kubelet || etcd || kube-proxy || Según recursos y restricciones.
+# 14
+Una dirección IPv6 de 128 bits se escribe normalmente en: || Ocho grupos de cuatro dígitos hexadecimales || Cuatro octetos decimales || Seis grupos binarios || Base64 || Se pueden abreviar ceros con ::.
+El registro DNS PTR se usa para: || La resolución inversa de una IP a un nombre || Indicar el servidor de correo || Definir un alias || Delegar una zona || Zonas in-addr.arpa e ip6.arpa.
+El registro DNS CNAME define: || Un alias de otro nombre || Una dirección IPv4 || El servidor de nombres autoritativo || Un texto libre || No puede coexistir con otros registros del mismo nombre.
+# 15
+La criptografía de curva elíptica (ECC) ofrece frente a RSA: || Seguridad equivalente con claves más cortas || Menor seguridad siempre || Cifrado simétrico || Resistencia cuántica garantizada || Una clave ECC de 256 bits equivale a RSA de unos 3072.
+El algoritmo de firma poscuántico estandarizado por el NIST en FIPS 204 es: || ML-DSA (Dilithium) || ML-KEM || RSA-PSS || DSA || FIPS 205 es SLH-DSA.
+La técnica de ingeniería social por SMS se denomina: || Smishing || Vishing || Pharming || Spoofing ARP || Vishing es por voz.
+El pharming consiste en: || Redirigir al usuario a una web falsa manipulando DNS o el fichero hosts || Enviar SMS fraudulentos || Llamar por teléfono || Inundar con paquetes || Aunque se escriba bien la URL.
+# 16
+La licencia BSD es: || Permisiva || Copyleft fuerte || Privativa || Exclusiva de la UE || Similar a MIT, con variantes de 2 y 3 cláusulas.
+Para que un programa de ordenador esté protegido por la LPI debe ser: || Original, como creación intelectual propia de su autor || Registrado obligatoriamente || Patentado || Publicado en el BOE || El registro es voluntario.
+El software de dominio público: || No tiene titular de derechos de explotación y puede usarse libremente || Siempre tiene copyleft || Pertenece a la Administración || Requiere licencia comercial || Distinto del software libre con licencia.
+# 17
+Un esquema de metadatos para la gestión de documentos electrónicos en la AGE es el: || e-EMGDE || MARC 21 || EXIF || ID3 || Esquema de metadatos para la gestión del documento electrónico.
+El calendario de conservación establece: || Plazos de conservación, transferencia y eliminación de las series documentales || El horario del archivo || El calendario laboral || La rotación de copias de seguridad || Resultado de la valoración.
+# 18
+El aprendizaje no supervisado trabaja con: || Datos sin etiquetar para descubrir estructura || Datos etiquetados || Recompensas || Reglas escritas por expertos || Clustering, reducción de dimensionalidad.
+La regresión logística se usa para: || Clasificación binaria || Predecir valores continuos sin límite || Agrupar datos || Reducir la dimensión || Estima probabilidades con la función sigmoide.
+Un modelo de lenguaje grande genera texto: || Prediciendo el siguiente token según el contexto || Copiando documentos completos de una base de datos || Mediante reglas gramaticales fijas || Sin entrenamiento previo || Basado en arquitectura Transformer.
+# 19
+El ciclo de vida en V relaciona: || Cada fase de desarrollo con su nivel de pruebas || Solo el análisis con el diseño || Los sprints con las revisiones || Los riesgos con los costes || Pruebas unitarias, de integración, de sistema y de aceptación.
+# 20
+Una actividad ficticia en una red PERT con flechas: || Representa una dependencia sin duración ni recursos || Tiene la mayor duración || Es la última del proyecto || Indica un riesgo || Se dibuja con línea discontinua.
+El fast tracking consiste en: || Ejecutar en paralelo actividades previstas en secuencia || Añadir recursos || Reducir el alcance || Ampliar el plazo || Aumenta el riesgo de retrabajo.
+Una diagrama de red de precedencias (PDM) representa las actividades en: || Los nodos || Las flechas || Las filas de una tabla || Un calendario || Relaciones FS, SS, FF y SF.
+La línea base del alcance incluye: || El enunciado del alcance, la EDT y su diccionario || El presupuesto y el cronograma || Solo los requisitos || El registro de riesgos || PMBOK.
+# 21
+La relación de dependencia en UML se representa con: || Una línea discontinua con punta de flecha abierta || Un rombo relleno || Una línea continua con triángulo || Un rombo vacío || Un cambio en el proveedor puede afectar al cliente.
+La realización de una interfaz en UML se representa con: || Una línea discontinua con triángulo vacío || Un rombo relleno || Una línea continua con flecha abierta || Un círculo relleno || La clase implementa la interfaz.
+Un diagrama de actividad de UML es adecuado para modelar: || Flujos de trabajo y procesos con decisiones y paralelismo || La estructura de clases || El despliegue físico || Las colaboraciones de objetos en el tiempo || Nodos de decisión, bifurcación y unión.
+Un estereotipo en UML sirve para: || Extender el vocabulario de UML con nuevos tipos de elementos || Definir una base de datos || Ejecutar el modelo || Ocultar clases || Se representa entre «comillas angulares».
+El diagrama de componentes UML muestra: || La organización y dependencias entre componentes software || Los estados de un objeto || La secuencia temporal de mensajes || Los nodos hardware || Con interfaces proporcionadas y requeridas.
+# 22
+La primera forma normal exige: || Que todos los atributos sean atómicos, sin grupos repetitivos || Que no haya dependencias transitivas || Que todo determinante sea clave || Que no haya dependencias multivaluadas || Base del resto de formas normales.
+Una cola (queue) sigue la política: || FIFO || LIFO || Por prioridad siempre || Aleatoria || Operaciones encolar y desencolar.
+Un montículo binario de máximos cumple que: || Cada nodo es mayor o igual que sus hijos || Está siempre ordenado en inorden || Es un árbol de búsqueda || Todos los nodos tienen dos hijos || Se representa eficientemente en un vector.
+El algoritmo de Bellman-Ford permite, a diferencia de Dijkstra: || Pesos negativos y detectar ciclos negativos || Solo grafos no dirigidos || Calcular árboles de expansión || Ordenar vectores || Coste O(V·E).
+La búsqueda en profundidad (DFS) puede implementarse con: || Una pila o recursión || Una cola || Un montículo || Una tabla hash obligatoria || BFS usa una cola.
+Un algoritmo voraz: || Elige en cada paso la opción localmente óptima || Explora todas las combinaciones || Divide el problema en mitades || Guarda soluciones de subproblemas || No siempre garantiza el óptimo global.
+# 23
+Las pruebas beta se realizan: || Por usuarios reales en su propio entorno || En las instalaciones del desarrollador || Solo por el equipo de QA || Antes de las unitarias || Las alfa, en el entorno del desarrollador.
+El análisis de valores límite prueba: || Los valores en los bordes de las clases de equivalencia || Solo valores medios || Todos los caminos del código || El rendimiento máximo || Los errores suelen concentrarse en los límites.
+Las pruebas de humo (smoke testing) comprueban: || Que las funciones básicas funcionan tras una nueva versión || El rendimiento extremo || La seguridad completa || La accesibilidad || Pruebas rápidas de verificación.
+Las pruebas de estrés someten el sistema a: || Cargas superiores a las previstas para ver cómo falla || Cargas normales || Ningún usuario || Pruebas de usabilidad || Las de carga usan cargas esperadas.
+Un stub en pruebas: || Sustituye a un módulo llamado aún no disponible, devolviendo respuestas predefinidas || Llama al módulo bajo prueba || Es un caso de prueba real || Mide la cobertura || El driver es el que llama.
+La cobertura de sentencias exige: || Que cada sentencia se ejecute al menos una vez || Que cada decisión sea verdadera y falsa || Que se recorran todos los caminos || Que se prueben todos los datos posibles || Es el criterio más débil.
+El despliegue continuo se diferencia de la entrega continua en que: || Pone en producción automáticamente cada cambio que supera las pruebas || Requiere aprobación manual de cada paso || No usa pruebas automáticas || Solo genera documentación || En la entrega continua el paso a producción es manual.
+# 24
+El encabezado HTTP que indica el tipo de contenido de la respuesta es: || Content-Type || Accept || Host || Authorization || Por ejemplo, application/json.
+El código de estado HTTP 301 indica: || Redirección permanente || Redirección temporal || No modificado || Recurso creado || 302 y 307 son temporales.
+# 25
+El nivel de conformidad WCAG exigido al sector público es: || AA || A || AAA || Ninguno || A través de la EN 301 549.
+La tecnología de apoyo que lee en voz alta el contenido de la pantalla es: || Un lector de pantalla || Un magnificador || Un conmutador || Una línea braille exclusivamente || Ejemplos: NVDA, JAWS, VoiceOver.
+Los subtítulos para contenido de vídeo pregrabado son un criterio WCAG de nivel: || A || AA || AAA || No obligatorio || Criterio 1.2.2.
+La audiodescripción del vídeo pregrabado es obligatoria en el nivel: || AA (criterio 1.2.5) || A exclusivamente || AAA únicamente || No existe ese criterio || En nivel A se admite alternativa o audiodescripción.
+# 26
+Un sistema que prioriza consistencia y tolerancia a particiones (CP) sacrifica ante una partición: || La disponibilidad || La consistencia || La tolerancia a particiones || La durabilidad || Ejemplo: HBase.
+HBase es una base de datos: || Columnar sobre HDFS || Documental || De grafos || Relacional || Inspirada en Bigtable de Google.
+Apache Iceberg y Delta Lake son: || Formatos de tabla abiertos para lakehouse con transacciones ACID || SGBD relacionales || Motores de búsqueda || Brokers de mensajes || Permiten versiones y viaje en el tiempo.
+Un grafo de propiedades almacena: || Nodos y relaciones, ambos con propiedades || Solo tablas || Documentos JSON sin relaciones || Pares clave-valor sin estructura || Modelo de Neo4j y otros.
+El nivel de consistencia QUORUM en Cassandra exige: || Respuesta de la mayoría de las réplicas || Respuesta de una sola réplica || Respuesta de todas las réplicas || Ninguna confirmación || Consistencia ajustable.
+# 27
+El fichero de configuración de sudo en Linux es: || /etc/sudoers || /etc/shadow || /etc/hosts || /etc/fstab || Se edita con visudo.
+La gestión de cambios en ITIL 4 se denomina práctica de: || Habilitación de cambios (change enablement) || Gestión de incidentes || Centro de servicio || Gestión de activos || Autoriza y planifica los cambios.
+# 28
+El RTO es: || El tiempo máximo aceptable para recuperar un servicio tras una interrupción || La pérdida máxima de datos || El tiempo entre fallos || El número de réplicas || Recovery Time Objective.
+NFS usa por defecto el puerto: || 2049 || 445 || 3260 || 111 exclusivamente || SMB usa el 445.
+# 29
+El estándar 802.11ac corresponde a: || Wi-Fi 5 || Wi-Fi 4 || Wi-Fi 6 || Wi-Fi 7 || Solo en 5 GHz.
+STP evita en las redes conmutadas: || Los bucles de capa 2 || Las colisiones || Los ataques de suplantación || La fragmentación IP || Bloquea enlaces redundantes.
+Un hub opera en la capa: || Física (1) || Enlace (2) || Red (3) || Transporte (4) || Repite la señal a todos los puertos.
+Cuando un switch recibe una trama con MAC de destino desconocida: || La inunda por todos los puertos salvo el de entrada || La descarta || La devuelve al origen || La envía al router || Unknown unicast flooding.
+# 30
+EIGRP tiene una distancia administrativa interna por defecto de: || 90 || 110 || 120 || 170 || 170 es EIGRP externo.
+Un sistema autónomo en Internet es: || Un conjunto de redes bajo una política de enrutamiento común || Un router aislado || Un servidor DNS || Una VLAN || Se identifica con un número ASN.
+# 31
+Un análisis de vulnerabilidades se diferencia de una prueba de penetración en que: || Identifica vulnerabilidades sin explotarlas || Explota activamente los fallos || Solo se hace en producción || No usa herramientas || El pentest intenta explotarlas.
+La lista de revocación de certificados se denomina: || CRL || CSR || OCSP stapling || CA || El CSR es la solicitud de certificado.
+El mensaje que envía un usuario a una CA para pedir un certificado es: || CSR (Certificate Signing Request) || CRL || OCSP || PEM || Incluye la clave pública.
+Un proxy directo (forward proxy) se usa para: || Que los clientes internos accedan a Internet a través de él || Proteger servidores web expuestos || Balancear tráfico entrante || Resolver nombres DNS || Filtrado y caché de navegación.
+Un sistema que crea trampas de red para detectar intrusos se denomina: || Honeynet || Firewall stateful || Proxy inverso || VPN || Red de honeypots.
+La tecnología que inspecciona el tráfico cifrado descifrándolo en un punto intermedio es: || La inspección TLS (SSL inspection) || NAT || DHCP Snooping || STP || Requiere instalar la CA del proxy en los equipos.
+# 32
+5G NR significa: || New Radio || Network Router || Next Release || Node Relay || Interfaz radio de 5G.

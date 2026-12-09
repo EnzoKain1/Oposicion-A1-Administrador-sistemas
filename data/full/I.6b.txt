@@ -1,0 +1,195 @@
+## I.6
+### 3. Identidad y firma electrónica: conceptos
+#### 3.1. Identificación, autenticación y firma
+- **Identificación electrónica**: proceso de utilizar los **datos de identificación de una persona** en formato electrónico que representan de manera única a una persona física o jurídica o a una persona física que representa a una persona jurídica.
+- **Autenticación**: proceso electrónico que posibilita **confirmar** la identificación electrónica de una persona física o jurídica, o el **origen y la integridad** de datos en formato electrónico.
+- **Firma electrónica**: además de identificar, vincula a la persona con el contenido de un documento y manifiesta su **voluntad o consentimiento** respecto de él. Sus funciones son garantizar la **autenticidad** (identidad del firmante), la **integridad** (el documento no se ha alterado) y el **no repudio** (el firmante no puede negar haber firmado).
+
+#### 3.2. Fundamento técnico
+La firma electrónica avanzada se basa en la **criptografía de clave pública o asimétrica**:
+- Cada usuario dispone de un **par de claves**: una **clave privada**, que conserva bajo su control exclusivo, y una **clave pública**, que puede difundirse libremente.
+- Para firmar se calcula un **resumen (hash)** del documento (SHA-256 u otro algoritmo de la familia SHA-2) y se **cifra con la clave privada** (algoritmos RSA o de curva elíptica, ECDSA). El resultado es la firma.
+- Quien verifica **descifra la firma con la clave pública**, calcula de nuevo el hash del documento y compara ambos: si coinciden, queda acreditado que el documento no ha sido alterado y que lo firmó el titular de la clave privada.
+- Un **certificado electrónico** es la **declaración electrónica que vincula los datos de validación de una firma con una persona** y confirma, al menos, su nombre o seudónimo. Lo emite un **prestador de servicios de confianza** (autoridad de certificación), que firma el certificado. El formato más extendido es **X.509 v3**.
+- La **infraestructura de clave pública (PKI)** comprende las autoridades de certificación (CA), las autoridades de registro (RA), que verifican la identidad de los solicitantes, los repositorios y los servicios de **validación** del estado de los certificados, mediante **listas de revocación (CRL)** o el protocolo **OCSP** (consulta en línea).
+
+### 4. Régimen jurídico europeo: el Reglamento eIDAS
+#### 4.1. Origen, naturaleza y objetivos
+El **Reglamento (UE) n.º 910/2014 del Parlamento Europeo y del Consejo, de 23 de julio de 2014, relativo a la identificación electrónica y los servicios de confianza para las transacciones electrónicas en el mercado interior** (Reglamento **eIDAS**, *electronic IDentification, Authentication and trust Services*) **derogó la Directiva 1999/93/CE** sobre firma electrónica. Al ser un **reglamento**, es **directamente aplicable** en todos los Estados miembros sin necesidad de transposición, lo que garantiza un marco jurídico uniforme. Se aplica, con carácter general, desde el **1 de julio de 2016**.
+
+**Objetivos**: reforzar la **confianza** en las transacciones electrónicas en el mercado interior, proporcionando una base común para la interacción electrónica segura entre ciudadanos, empresas y Administraciones, e incrementar la eficacia de los servicios en línea públicos y privados.
+
+**Contenido** (art. 1):
+- fija las condiciones en que los Estados miembros deberán **reconocer los medios de identificación electrónica** de las personas físicas y jurídicas pertenecientes a un sistema de identificación electrónica **notificado** de otro Estado miembro;
+- establece normas para los **servicios de confianza**, en particular para las transacciones electrónicas;
+- establece un **marco jurídico** para las firmas electrónicas, los sellos electrónicos, los sellos de tiempo electrónicos, los documentos electrónicos, los servicios de entrega electrónica certificada y los servicios de certificados para la autenticación de sitios web.
+
+#### 4.2. La reforma de 2024: eIDAS 2 y la Cartera Europea de Identidad Digital
+El **Reglamento (UE) 2024/1183, de 11 de abril de 2024**, modificó profundamente el Reglamento 910/2014 (conocido como **eIDAS 2**), en vigor desde el **20 de mayo de 2024**. Sus principales novedades son:
+- **Cartera Europea de Identidad Digital** (*European Digital Identity Wallet*, **EUDI Wallet**): cada Estado miembro deberá ofrecer al menos una cartera a sus ciudadanos y residentes en un plazo de **veinticuatro meses** desde la adopción de los actos de ejecución (es decir, a finales de **2026**). La cartera, de **uso voluntario y gratuito** para las personas físicas, permitirá identificarse en línea y fuera de línea, almacenar y presentar de forma selectiva **atributos** (titulaciones, permiso de conducir, datos bancarios, recetas…), y **firmar con firma electrónica cualificada** de forma gratuita. Los usuarios tendrán un **cuadro de mando** de las transacciones y podrán denunciar solicitudes de datos ilegítimas. Las grandes plataformas en línea y los servicios que exijan autenticación reforzada estarán obligados a aceptarla.
+- **Nuevos servicios de confianza**: la **declaración electrónica de atributos** (y su modalidad **cualificada**, así como la emitida por o en nombre de un organismo del sector público responsable de una fuente auténtica), el **archivo electrónico** (cualificado), los **libros mayores electrónicos** (*electronic ledgers*, cualificados, que dan cobertura a tecnologías de registro distribuido como *blockchain*) y la **gestión de dispositivos cualificados de creación de firma o sello a distancia**.
+- **Identificador único** para garantizar la correspondencia inequívoca de identidad en las relaciones transfronterizas.
+- Refuerzo de los **certificados cualificados de autenticación de sitios web (QWAC)**, que los navegadores deberán reconocer.
+
+#### 4.3. Identificación electrónica (Capítulo II)
+- **Reconocimiento mutuo** (art. 6): cuando una norma nacional exija una identificación electrónica para acceder a un servicio prestado por un organismo del sector público en línea, se reconocerá el medio de identificación electrónica expedido en otro Estado miembro siempre que pertenezca a un **sistema notificado** a la Comisión e incluido en la lista que esta publica, y que su **nivel de seguridad** sea igual o superior al exigido.
+- **Niveles de seguridad** (art. 8):
+  - **Bajo**: proporciona un grado limitado de confianza en la identidad pretendida; su objetivo es reducir el riesgo de uso indebido o alteración de la identidad.
+  - **Sustancial**: proporciona un grado **sustancial** de confianza; reduce **sustancialmente** el riesgo.
+  - **Alto**: proporciona un grado de confianza **mayor** que el sustancial; su objetivo es **impedir** el uso indebido o la alteración de la identidad.
+- El reconocimiento obligatorio alcanza a los niveles **sustancial y alto**; el de nivel bajo es potestativo.
+- **Interoperabilidad**: los sistemas notificados se conectan a través de la red de **nodos eIDAS** de cada Estado. En España, el **nodo eIDAS** está integrado con **Cl@ve**, de modo que un ciudadano europeo puede acceder a servicios españoles con su identificación nacional y un ciudadano español puede usar Cl@ve (o el DNIe) en servicios de otros Estados.
+- España notificó el **DNI electrónico** (nivel alto) y posteriormente el sistema **Cl@ve**.
+
+#### 4.4. Servicios de confianza (Capítulo III): disposiciones generales
+**Servicio de confianza** (art. 3.16): servicio electrónico prestado habitualmente a cambio de una remuneración, consistente en la creación, verificación y validación de firmas electrónicas, sellos electrónicos o sellos de tiempo electrónicos, servicios de entrega electrónica certificada y certificados relativos a estos servicios; la creación, verificación y validación de certificados para la autenticación de sitios web; o la preservación de firmas, sellos o certificados electrónicos relativos a estos servicios (más los nuevos servicios de eIDAS 2).
+
+**Servicio de confianza cualificado**: el que cumple los requisitos aplicables del Reglamento. Lo presta un **prestador cualificado**, al que el **organismo de supervisión** ha concedido esa cualificación.
+
+**Régimen de los prestadores**:
+- **Responsabilidad** (art. 13): los prestadores serán responsables de los perjuicios causados de forma **deliberada o por negligencia** a cualquier persona física o jurídica debido al incumplimiento de las obligaciones del Reglamento. En el caso de los **prestadores cualificados**, se **presume la intencionalidad o la negligencia**, salvo que demuestren lo contrario (**inversión de la carga de la prueba**). En los no cualificados, la carga de la prueba corresponde a quien alega el daño.
+- **Supervisión** (art. 17): cada Estado designa un **organismo de supervisión**. En España es el ministerio competente en transformación digital (a través de la **Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales**).
+- **Auditoría**: los prestadores cualificados serán auditados, al menos **cada veinticuatro meses**, por un **organismo de evaluación de la conformidad** acreditado, a su propia costa (art. 20).
+- **Inicio de un servicio cualificado** (art. 21): el prestador notifica al organismo de supervisión su intención, junto con el informe de evaluación de conformidad; si se verifica el cumplimiento, se le concede la cualificación y se le incluye en la **lista de confianza**.
+- **Listas de confianza** (*Trusted Service Lists*, TSL) (art. 22): cada Estado miembro establece, mantiene y publica una lista con información sobre los prestadores cualificados y los servicios que prestan. La Comisión publica la lista de las listas de confianza.
+- **Etiqueta de confianza «UE»** (art. 23): pueden utilizarla los prestadores cualificados para indicar de manera simple, reconocible y clara los servicios cualificados que prestan.
+- **Requisitos de los prestadores cualificados** (art. 24): verificar la **identidad** del solicitante de un certificado cualificado (por presencia física, a distancia mediante medios de identificación electrónica de nivel sustancial o alto, mediante un certificado de firma o sello cualificado, o por otros métodos reconocidos a escala nacional que aporten una seguridad equivalente); informar al organismo de supervisión de cualquier cambio; emplear personal con conocimientos técnicos; disponer de **recursos financieros** suficientes o de un **seguro de responsabilidad**; registrar y mantener accesible toda la información relativa a los datos expedidos y recibidos; disponer de un **plan de cese** actualizado; y mantener una **base de datos de certificados** y un servicio de **consulta del estado de revocación**.
+
+#### 4.5. Firmas electrónicas
+**Tipos** (art. 3):
+- **Firma electrónica**: los datos en formato electrónico **anejos a otros datos electrónicos o asociados de manera lógica con ellos** que utiliza el firmante para firmar. Solo puede ser firmante una **persona física**.
+- **Firma electrónica avanzada** (art. 26): la que cumple los requisitos siguientes:
+  - a) estar **vinculada al firmante de manera única**;
+  - b) permitir la **identificación del firmante**;
+  - c) haber sido creada utilizando datos de creación de la firma que el firmante puede utilizar, con un alto nivel de confianza, **bajo su control exclusivo**;
+  - d) estar vinculada con los datos firmados de modo tal que **cualquier modificación ulterior de los mismos sea detectable**.
+- **Firma electrónica cualificada**: firma electrónica **avanzada** que se crea mediante un **dispositivo cualificado de creación de firmas electrónicas (QSCD)** y que se basa en un **certificado cualificado** de firma electrónica.
+
+**Efectos jurídicos** (art. 25):
+- **No se denegarán efectos jurídicos ni admisibilidad como prueba** en procedimientos judiciales a una firma electrónica por el mero hecho de ser una firma electrónica o porque no cumpla los requisitos de la firma electrónica cualificada (**principio de no discriminación** de la firma electrónica).
+- Una **firma electrónica cualificada** tendrá un efecto jurídico **equivalente al de una firma manuscrita**.
+- Una firma electrónica cualificada basada en un certificado cualificado emitido en un Estado miembro será **reconocida como firma electrónica cualificada en todos los demás Estados miembros**.
+
+**Certificados cualificados de firma electrónica** (art. 28 y anexo I): deben contener, entre otros datos, una indicación de que el certificado se ha expedido como cualificado; la identificación del prestador que lo expide y el Estado en que está establecido; el nombre del firmante o un seudónimo (identificado como tal); los datos de validación de la firma; el **periodo de validez**; el código de identidad único del certificado; la firma o sello electrónico avanzado del prestador; y el lugar donde está disponible el certificado que respalda esa firma y la ubicación de los servicios que pueden consultarse para conocer la validez del certificado.
+
+**Revocación y suspensión**: si un certificado cualificado ha sido revocado tras su activación inicial, **perderá su validez desde el momento de su revocación** y su estado no podrá revertirse en ninguna circunstancia. Si un certificado se **suspende** temporalmente, perderá su validez durante el periodo de suspensión.
+
+**Dispositivos cualificados de creación de firma** (art. 29 y anexo II): garantizan la confidencialidad de los datos de creación de firma, que estos solo aparezcan una vez, que no puedan derivarse de otros datos, que estén protegidos contra la falsificación y que el firmante legítimo pueda protegerlos de forma fiable contra su uso por otros. La generación o gestión de los datos de creación de firma **en nombre del firmante** solo puede hacerla un **prestador cualificado** (base de la **firma centralizada o en la nube**). Su conformidad se certifica por organismos designados por los Estados (en España, el **Centro Criptológico Nacional**).
+
+**Validación y conservación** (arts. 32 a 34): el proceso de validación de una firma cualificada confirma su validez siempre que el certificado fuera cualificado y válido en el momento de la firma, que los datos de validación correspondan a los proporcionados a la parte usuaria, que se haya utilizado un QSCD, etc. Existen **servicios cualificados de validación** y de **conservación** de firmas cualificadas (que permiten ampliar la fiabilidad de las firmas más allá del periodo de validez tecnológica).
+
+#### 4.6. Sellos electrónicos
+- **Sello electrónico**: datos en formato electrónico anejos a otros datos o asociados con ellos para **garantizar el origen y la integridad** de estos últimos. A diferencia de la firma, su titular (**creador del sello**) es una **persona jurídica**.
+- Existen también el **sello electrónico avanzado** y el **sello electrónico cualificado**, con requisitos paralelos a los de la firma.
+- **Efectos** (art. 35): no se denegarán efectos jurídicos ni admisibilidad como prueba a un sello electrónico por el hecho de serlo. Un **sello cualificado** disfrutará de la **presunción de integridad de los datos y de la corrección del origen** de los datos a los que esté vinculado.
+- Las Administraciones utilizan sellos electrónicos para la **actuación administrativa automatizada** (art. 42 de la Ley 40/2015).
+
+#### 4.7. Otros servicios de confianza
+- **Sello de tiempo electrónico**: datos en formato electrónico que vinculan otros datos con un instante concreto, aportando la prueba de que estos datos **existían en ese instante**. El **sello de tiempo cualificado** disfruta de una **presunción de exactitud de la fecha y hora** que indica y de la **integridad de los datos** a los que la fecha y hora estén vinculadas (art. 41). Debe estar vinculado a una fuente de tiempo exacta conectada al **Tiempo Universal Coordinado (UTC)**. En España, la hora oficial la custodia el **Real Instituto y Observatorio de la Armada**.
+- **Servicio de entrega electrónica certificada**: servicio que permite transmitir datos entre terceros por medios electrónicos y aporta **pruebas relacionadas con la gestión de los datos transmitidos**, incluida la prueba del envío y la recepción, y que protege los datos transmitidos frente a los riesgos de pérdida, robo, deterioro o alteración no autorizada. En su versión **cualificada**, los datos disfrutan de la **presunción de integridad**, del **envío por el remitente identificado**, de la **recepción por el destinatario identificado** y de la **exactitud de la fecha y hora** de envío y recepción (art. 43).
+- **Certificados de autenticación de sitios web**: permiten autenticar un sitio web y vinculan el sitio web con la persona física o jurídica a quien se ha expedido el certificado. Los **cualificados (QWAC)** deben cumplir el anexo IV del Reglamento.
+- **Documentos electrónicos** (art. 46): no se denegarán efectos jurídicos ni admisibilidad como prueba a un documento electrónico por el mero hecho de estar en formato electrónico.
+
+### 5. Régimen jurídico español
+#### 5.1. La Ley 6/2020, de servicios electrónicos de confianza
+La **Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza**, **derogó la Ley 59/2003, de firma electrónica**, y se limita a **complementar** el Reglamento eIDAS en los aspectos que este deja a los Estados miembros (no reproduce su contenido, que es directamente aplicable).
+
+**Aspectos principales**:
+- **Efectos jurídicos de los documentos electrónicos** (art. 3): los documentos electrónicos públicos, administrativos y privados tienen el **valor y la eficacia jurídica que corresponda a su respectiva naturaleza**, de conformidad con la legislación que les resulte aplicable. La prueba de los documentos electrónicos privados en los que se hubiese utilizado un **servicio de confianza no cualificado** se rige por la Ley de Enjuiciamiento Civil; si se ha utilizado un **servicio cualificado**, se presume que el documento reúne la característica cuestionada y que el servicio se prestó correctamente si figuraba en la **lista de confianza** en el momento de su prestación. Si se impugnara la autenticidad, integridad o fecha y hora, la carga de realizar las comprobaciones corresponde a quien haya presentado la impugnación.
+- **Vigencia de los certificados cualificados** (art. 4): **no podrá ser superior a cinco años**. Los certificados se extinguen por expiración de su periodo de vigencia o por **revocación** (solicitud del titular, violación o puesta en peligro de los datos de creación, resolución judicial o administrativa, fallecimiento o extinción de la persona jurídica, cese de actividad del prestador sin transferencia, inexactitudes graves, etc.). La **suspensión** se produce, entre otras causas, por solicitud del titular o por resolución judicial o administrativa.
+- **Comprobación de la identidad y otras circunstancias** (art. 7): la identificación de la persona física que solicite un certificado cualificado exigirá su **personación ante los encargados de verificarla** y se acreditará mediante el DNI, pasaporte u otros medios admitidos en Derecho. Podrá prescindirse de la personación si su firma en la solicitud ha sido legitimada en presencia notarial, o mediante otros **métodos de identificación a distancia** que aporten una seguridad equivalente en términos de fiabilidad a la presencia física, conforme a lo que determine el Ministerio (la **Orden ETD/465/2021** regula los métodos de **identificación remota por vídeo**). Los certificados de **personas jurídicas** se emiten a favor de estas, sin perjuicio de la identificación de sus representantes.
+- **Obligaciones de los prestadores** (arts. 8 a 10): publicar las **declaraciones de prácticas y políticas**; conservar la información relativa a los servicios prestados durante **quince años** desde la extinción del certificado o la finalización del servicio; y, en el caso de los **cualificados**, constituir una **garantía** (seguro de responsabilidad civil o aval) de al menos **1.500.000 euros**, más **500.000 euros** adicionales por cada tipo de servicio cualificado que presten.
+- **Supervisión y control**: el órgano de supervisión es el ministerio competente en materia de transformación digital, que puede realizar inspecciones, requerir información y adoptar medidas cautelares.
+- **Régimen sancionador**: infracciones **muy graves** (multa de **150.001 a 300.000 euros**), **graves** (de **50.001 a 150.000 euros**) y **leves** (hasta **50.000 euros**).
+- **El DNI electrónico**: se reconoce su eficacia para acreditar la identidad y para firmar electrónicamente, y se establece que la **Dirección General de la Policía** actúa como prestador de servicios de confianza en relación con sus certificados.
+
+#### 5.2. Identificación y firma en las Leyes 39/2015 y 40/2015
+**Identificación de los interesados** (art. 9 Ley 39/2015): las Administraciones están obligadas a **verificar la identidad** de los interesados en el procedimiento administrativo, mediante la comprobación de su nombre y apellidos o denominación o razón social. Los interesados podrán identificarse electrónicamente a través de cualquier sistema que cuente con un **registro previo como usuario** que permita garantizar su identidad, y en particular:
+- a) sistemas basados en **certificados electrónicos cualificados de firma electrónica** expedidos por prestadores incluidos en la lista de confianza;
+- b) sistemas basados en **certificados electrónicos cualificados de sello electrónico**;
+- c) sistemas de **clave concertada** y cualquier otro sistema que las Administraciones consideren válido, en los términos y condiciones que se establezcan, siempre que cuenten con registro previo como usuario. Desde el **Real Decreto-ley 14/2019**, estos sistemas requieren **autorización previa** de la Secretaría General de Administración Digital, que solo puede denegarla por motivos de seguridad pública, y los **recursos técnicos** necesarios para la recogida, almacenamiento, tratamiento y gestión de dichos sistemas deben encontrarse **situados en territorio de la Unión Europea** (y, en caso de categorías especiales de datos, en territorio español).
+
+En todo caso, la aceptación de alguno de estos sistemas por la AGE servirá para acreditar frente a todas las Administraciones, salvo prueba en contrario, la identificación electrónica de los interesados.
+
+**Sistemas de firma admitidos** (art. 10): los interesados podrán firmar a través de cualquier medio que permita acreditar la **autenticidad de la expresión de su voluntad y consentimiento**, así como la **integridad e inalterabilidad del documento**. Se admiten los **certificados electrónicos cualificados de firma** y **de sello**, y cualquier otro sistema que las Administraciones consideren válido. Las Administraciones podrán admitir los **sistemas de identificación** como **sistema de firma** cuando permitan acreditar la autenticidad de la expresión de la voluntad y consentimiento.
+
+**Uso de la firma** (art. 11): con carácter general, para realizar cualquier actuación en un procedimiento **bastará con que los interesados acrediten previamente su identidad**. Las Administraciones solo requerirán **obligatoriamente la firma** para:
+- a) **formular solicitudes**;
+- b) presentar **declaraciones responsables o comunicaciones**;
+- c) interponer **recursos**;
+- d) **desistir** de acciones;
+- e) **renunciar** a derechos.
+
+**Asistencia** (art. 12): si alguno de los interesados no obligados a relacionarse electrónicamente no dispone de los medios necesarios, su identificación o firma electrónica podrá ser válidamente realizada por un **funcionario público habilitado** mediante el uso del sistema de firma electrónica del que esté dotado, previo consentimiento expreso del interesado. Las Administraciones mantendrán un **registro de funcionarios habilitados**.
+
+**Actuación de las Administraciones** (Ley 40/2015):
+- **Sede electrónica** (arts. 38 y 39) y **portal de internet**.
+- **Sistemas de identificación de las Administraciones** (art. 40): certificados cualificados de **sede electrónica** o de autenticación de sitio web.
+- **Actuación administrativa automatizada** (art. 41) y **sistemas de firma** para ella (art. 42): **sello electrónico** de Administración Pública, órgano, organismo público o entidad de derecho público, basado en certificado cualificado, y **código seguro de verificación (CSV)** vinculado a la Administración, que permite comprobar la integridad del documento mediante el acceso a la sede electrónica.
+- **Firma electrónica del personal** al servicio de las Administraciones (art. 43): certificados cualificados que podrán identificar de forma conjunta al titular del puesto o cargo y a la Administración u órgano en la que presta servicios (**certificados de empleado público**). Por razones de seguridad pública podrán usar **seudónimo**.
+- **Intercambio electrónico de datos en entornos cerrados de comunicación** (art. 44).
+- **Aseguramiento e interoperabilidad de la firma electrónica** (art. 45): las Administraciones podrán determinar los trámites e informes que incluyan firma electrónica reconocida o cualificada y avanzada basada en certificados electrónicos reconocidos o cualificados de firma electrónica; los formatos deberán ajustarse al **Esquema Nacional de Interoperabilidad** y a la **Política de firma electrónica y de certificados**.
+- Desarrollo reglamentario: **Real Decreto 203/2021**, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos.
+
+#### 5.3. Servicios comunes de identificación y firma en la AGE
+- **Cl@ve**: plataforma común del sector público administrativo estatal para la **identificación, autenticación y firma** de los ciudadanos, basada en **claves concertadas**, aprobada por **Acuerdo del Consejo de Ministros de 19 de septiembre de 2014**. Modalidades:
+  - **Cl@ve PIN**: contraseña de **validez muy limitada en el tiempo**, orientada a usuarios que acceden esporádicamente; se obtiene a través de la app Cl@ve PIN o por SMS.
+  - **Cl@ve Permanente**: usuario (DNI/NIE) y contraseña de **validez duradera**, reforzada con un código de un solo uso (OTP) enviado por SMS para servicios de nivel de seguridad sustancial.
+  - **Cl@ve Móvil**: autenticación mediante la **app Cl@ve** en el teléfono del usuario, sin necesidad de contraseña.
+  - **Cl@ve Firma**: **firma centralizada** con certificados electrónicos emitidos por la Dirección General de la Policía y custodiados en la nube, sin necesidad de que el usuario instale nada.
+  - El registro en Cl@ve puede hacerse **presencialmente** (oficinas de la AEAT, Seguridad Social, etc.), **por Internet** con certificado o DNIe, con **carta de invitación** o mediante **videollamada**. Cl@ve integra además el acceso con **certificado electrónico/DNIe** y el acceso de **ciudadanos de la UE** a través del nodo eIDAS.
+- **@firma**: plataforma de **validación y firma electrónica** de la AGE, que valida certificados de los prestadores de la lista de confianza y firmas en distintos formatos. **VALIDe** es su servicio en línea para que ciudadanos y Administraciones validen firmas y certificados.
+- **TS@**: plataforma de **sellado de tiempo** de la AGE.
+- **AutoFirma**: aplicación de escritorio de firma electrónica de la AGE, que permite firmar desde el navegador en las sedes electrónicas; tiene una versión para móviles (**Cliente @firma móvil**).
+- **FNMT-RCM (CERES)**: la **Fábrica Nacional de Moneda y Timbre – Real Casa de la Moneda** es el principal prestador público de servicios de confianza: emite **certificados de persona física**, **de representante**, **de componente**, **de empleado público** y **de sede electrónica**, entre otros.
+- **Formatos de firma**: **CAdES** (basado en CMS, para cualquier tipo de fichero), **XAdES** (XML), **PAdES** (PDF) y contenedores **ASiC**. Los perfiles **AdES baseline** (B, T, LT, LTA) permiten añadir sello de tiempo e información de validación para la **firma longeva**. La **Norma Técnica de Interoperabilidad de Política de Firma y Sello Electrónicos y de Certificados de la Administración** fija los formatos admitidos en la AGE.
+
+### 6. El DNI electrónico
+#### 6.1. Regulación y naturaleza
+El **Documento Nacional de Identidad** es un documento **personal e intransferible**, emitido por el **Ministerio del Interior** (expedido por la **Dirección General de la Policía**), que tiene **suficiente valor por sí solo para acreditar la identidad y los datos personales de su titular**, así como la **nacionalidad española** del mismo. Se regula en la **Ley Orgánica 4/2015, de 30 de marzo, de protección de la seguridad ciudadana** (arts. 8 a 10) y en el **Real Decreto 255/2025, de 1 de abril, por el que se regula el Documento Nacional de Identidad**, en vigor desde el **2 de abril de 2025**. Este real decreto regula por primera vez el DNI **en sus versiones física y digital**, **deroga el Real Decreto 1553/2005**, que regulaba la expedición del DNI y sus certificados de firma (aparece en exámenes anteriores), y adapta el DNI al Reglamento (UE) 2019/1157. Además, convierte el DNI en el identificador único para generar identidades en los certificados cualificados.
+
+El **DNI electrónico (DNIe)** se empezó a expedir en **2006** e incorpora un **chip criptográfico** que permite, además de la identificación física, **acreditar electrónicamente la identidad** de su titular y **firmar electrónicamente** documentos.
+
+**Obligatoriedad**: todos los españoles tienen derecho a que se les expida el DNI y están **obligados a obtenerlo** a partir de los **catorce años** de edad (con carácter voluntario antes). Los titulares están obligados a custodiarlo y conservarlo, y a exhibirlo cuando fueran requeridos por la autoridad o sus agentes.
+
+#### 6.2. Evolución
+- **DNIe 1.0** (2006): tarjeta de **policarbonato** con chip de contacto.
+- **DNI 3.0** (2015, regulado por el **Real Decreto 414/2015**): incorpora tecnología **NFC** (lectura sin contacto) para su uso con teléfonos móviles y tabletas; el acceso al chip por NFC se protege con un **número CAN** (*Card Access Number*) impreso en el anverso; certificados con claves de mayor longitud y nuevas medidas de seguridad física.
+- **DNI 4.0** (2021): se adapta al **Reglamento (UE) 2019/1157** sobre el refuerzo de la seguridad de los documentos de identidad de los ciudadanos de la Unión; incluye el formato y las medidas de seguridad comunes europeas (bandera de la UE con el código de país "ES") y **datos biométricos** (imagen facial y dos huellas dactilares) en el chip.
+- **MiDNI** (2025): **versión digital del DNI** regulada por el RD 255/2025. Es una aplicación móvil oficial con la **misma validez que el formato físico** en la identificación presencial.
+  - **Requisitos:** tener el DNI físico vigente y sus certificados activos.
+  - **Funcionamiento:** no guarda los datos en el teléfono, sino que los consulta en tiempo real a la Policía Nacional. Genera un **código QR firmado de validez limitada** que otro dispositivo con MiDNI puede leer, con distintos niveles de información: mínima, verificación de mayoría de edad o completa.
+  - **Aceptación obligatoria:** las entidades públicas y privadas deben aceptarlo desde **abril de 2026**, tras el periodo transitorio de doce meses.
+
+#### 6.3. Contenido del chip
+El chip del DNIe almacena:
+- **datos de filiación** del titular (los mismos impresos en la tarjeta);
+- **imagen digitalizada de la fotografía**;
+- **imagen digitalizada de la firma manuscrita**;
+- **plantilla de las impresiones dactilares** (accesibles solo por las autoridades autorizadas);
+- **certificados electrónicos**:
+  - **certificado de autenticación**: garantiza electrónicamente la identidad del ciudadano al realizar una transacción telemática; **no se utiliza para firmar**;
+  - **certificado de firma**: permite la firma de trámites o documentos con **firma electrónica cualificada**, que sustituye a la firma manuscrita;
+  - **certificado de componente**: autentica el propio chip (no es personal);
+- las **claves privadas** asociadas a los certificados, que **se generan en el propio chip y nunca salen de él**, protegidas por un **PIN** que solo conoce su titular. El chip actúa como **dispositivo cualificado de creación de firma**.
+
+El uso de los certificados de firma está pensado para titulares con **capacidad para obligarse** (con carácter general, mayores de edad); el titular debe custodiar el PIN y no comunicarlo a nadie.
+
+#### 6.4. Validez
+- **Documento**: el periodo de validez es de **dos años** cuando el titular no haya cumplido los **cinco años**; de **cinco años** cuando haya cumplido los cinco y no haya alcanzado los **treinta**; de **diez años** cuando haya cumplido los treinta y no haya alcanzado los **setenta**; y **permanente** cuando el titular haya cumplido los setenta (o sea mayor de treinta y acredite la condición de gran inválido).
+- **Certificados**: tienen un periodo de validez propio, **inferior al del documento**, y pueden **renovarse** sin renovar la tarjeta. La renovación de los certificados y el desbloqueo o cambio de PIN se realizan en las **comisarías de expedición** o en los **Puntos de Actualización del DNIe (PAD)**, terminales automáticos instalados en las oficinas de expedición. También es posible renovar los certificados en línea en determinados supuestos.
+- Si el DNI se **pierde o es sustraído**, el titular debe comunicarlo para que se **revoquen** los certificados.
+
+#### 6.5. Prestadores y validación
+- La **Dirección General de la Policía** (Ministerio del Interior) es la **autoridad de certificación** que emite los certificados del DNIe y está incluida en la **lista de confianza** española como prestador cualificado.
+- Los servicios de **validación** del estado de los certificados (**OCSP**) los prestan la propia Dirección General de la Policía y otros prestadores, como la **FNMT-RCM**; la plataforma **@firma** de la AGE también valida los certificados del DNIe.
+- Para usar el DNIe en un ordenador se necesita un **lector de tarjetas inteligentes** (o un móvil con **NFC**) y el **software** correspondiente (módulo criptográfico PKCS#11 o CSP para Windows), disponible en el portal oficial **www.dnielectronico.es**.
+- El DNIe fue notificado por España a la Comisión Europea como sistema de identificación electrónica de **nivel de seguridad alto**, por lo que debe ser aceptado por los servicios públicos de los demás Estados miembros.
+
+#### 6.6. Usos
+El DNIe permite:
+- **identificación presencial** del titular (documento físico);
+- **autenticación** en servicios electrónicos de las Administraciones y de entidades privadas (sedes electrónicas, Carpeta Ciudadana, banca);
+- **firma electrónica cualificada** de documentos, con efectos equivalentes a la firma manuscrita;
+- acreditación del titular en **viajes** dentro de la UE y en los países con los que existen acuerdos;
+- uso como medio de **identificación para registrarse** en otros sistemas, como **Cl@ve**, o para obtener otros certificados.

@@ -1,0 +1,113 @@
+## II.12
+### 1. La gestión de la atención a clientes y usuarios
+#### 1.1. Concepto e importancia
+La **gestión de la atención a clientes y usuarios** comprende el conjunto de **estrategias, procesos, personas y tecnologías** con las que una organización se relaciona con sus clientes (en el sector privado) o con los **ciudadanos y usuarios** de los servicios públicos, para **informarles, atender sus solicitudes, resolver sus incidencias y reclamaciones** y conocer sus necesidades, con el objetivo de ofrecer una **experiencia** satisfactoria y crear relaciones duraderas.
+
+Se distinguen:
+- **Atención a clientes o ciudadanos** (*customer service*): información, tramitación, quejas y sugerencias de los destinatarios externos de los servicios.
+- **Atención a usuarios internos** (soporte técnico o *help desk*): asistencia a los empleados en el uso de los sistemas de información, gestionada con prácticas de **gestión de servicios de TI** (ITIL).
+
+Tendencias: del enfoque centrado en el **producto** al centrado en el **cliente** (*customer centric*); de la atención **reactiva** a la **proactiva** y **predictiva**; de la gestión por canales aislados a la **omnicanalidad**; el **autoservicio** y la **automatización** con inteligencia artificial; y la medición de la **experiencia del cliente** (*Customer Experience*, **CX**) y del empleado.
+
+#### 1.2. Marco normativo en la Administración
+- **Ley 39/2015**: reconoce el derecho de los interesados a ser **asistidos en el uso de los medios electrónicos** (art. 13 b), a obtener **información y orientación** (art. 53) y a **elegir el canal** de relación (art. 14), salvo para los obligados a relacionarse electrónicamente.
+- **Real Decreto 203/2021** (Reglamento de actuación y funcionamiento del sector público por medios electrónicos): regula los **canales de asistencia** para el acceso a los servicios electrónicos: **presencial** (oficinas de asistencia en materia de registros), **portales de internet y sedes electrónicas**, **redes sociales**, **telefónico**, **correo electrónico** y cualquier otro que pueda establecerse. Promueve que la información y los servicios sean coherentes en todos los canales.
+- **Real Decreto 951/2005**, por el que se establece el **marco general para la mejora de la calidad en la AGE**: regula las **cartas de servicios** (compromisos de calidad y derechos de los usuarios), el **programa de quejas y sugerencias** (con un plazo de respuesta de **20 días hábiles**), los estudios de **análisis de la demanda y evaluación de la satisfacción** de los usuarios, la evaluación de la calidad y los premios y reconocimientos.
+- **Real Decreto 208/1996**, por el que se regulan los **servicios de información administrativa y atención al ciudadano** en la AGE (información general y particular, recepción y acogida, orientación, gestión de quejas y sugerencias), modificado por normas posteriores.
+- **Ley 19/2013** de transparencia y el derecho de acceso a la información pública.
+- **Accesibilidad**: los canales deben ser **accesibles** para las personas con discapacidad (RD 1112/2018 en web y apps; RD 1494/2007 de condiciones básicas de acceso a la sociedad de la información; servicios de atención con intérpretes de lengua de signos o videointerpretación).
+- **Normas de calidad**: la familia **ISO 10001**, **10002** (tratamiento de las **quejas**) y **10003** (resolución de conflictos), la **ISO 18295** (**centros de contacto con clientes**: requisitos para el centro de contacto y para los clientes que usan sus servicios), la **UNE-ISO 23592** (excelencia en el servicio), y los modelos **EFQM** y **CAF**.
+- En el ámbito privado, la normativa de consumo, y en particular la **ley de servicios de atención a la clientela** aprobada a finales de 2025, que impone a las grandes empresas y a las que prestan servicios básicos de interés general requisitos como la gratuidad, plazos máximos de respuesta, la atención personalizada por una persona si se solicita y limitaciones al uso exclusivo de sistemas automatizados.
+
+#### 1.3. Ejemplos en la Administración española
+- **Punto de Acceso General** (**PAG**, administracion.gob.es) y **Carpeta Ciudadana**, como puerta de entrada única a la información, los trámites y las notificaciones.
+- **Teléfono 060**: servicio telefónico de información administrativa de la AGE, y la **red 060** de oficinas.
+- **Oficinas de Asistencia en Materia de Registros (OAMR)** y **oficinas de información y atención al ciudadano** de los ministerios y Delegaciones del Gobierno.
+- **Centros de atención telefónica** de grandes organismos: **Agencia Tributaria** (asistencia en la campaña de la renta con citas previas y "Le llamamos"), **Seguridad Social** e INSS, **SEPE**, **DGT**, el **016**, el **112** (emergencias, gestionado por las CCAA).
+- **Asistentes virtuales** y *chatbots* en las sedes electrónicas (por ejemplo, los asistentes de la AEAT para el IVA o la Seguridad Social, o el asistente de la sede del SEPE), y **sistemas de cita previa** multicanal.
+- **Centros de atención a usuarios (CAU)** internos de los ministerios para el soporte TIC a los empleados públicos.
+
+### 2. Centros de contacto
+#### 2.1. Del centro de llamadas al centro de contacto
+- **Centro de llamadas** (*call center*): unidad que gestiona de forma centralizada un gran volumen de **llamadas telefónicas** con un grupo de **agentes** (operadores), con el apoyo de sistemas de telefonía e informáticos. Las llamadas pueden ser **entrantes** (*inbound*: atención al cliente, información, soporte, recepción de pedidos o reclamaciones) o **salientes** (*outbound*: televenta, encuestas, recordatorios, recobro, campañas proactivas). Los centros que combinan ambos tipos se denominan **mixtos** o *blended*.
+- **Centro de contacto** (*contact center*): evolución del centro de llamadas que gestiona las interacciones a través de **múltiples canales**: teléfono, **correo electrónico**, **chat** web, **mensajería instantánea** (WhatsApp, Telegram, RCS), **redes sociales**, **SMS**, **videollamada**, formularios web y aplicaciones móviles, **asistentes virtuales** y *chatbots*.
+- **Centro de interacción** o **centro de experiencia del cliente**: concepto actual que pone el foco en gestionar de forma unificada la experiencia completa del cliente a través de todos los canales y puntos de contacto, con analítica e inteligencia artificial.
+- **Centro de atención a usuarios (CAU)** o **service desk**: centro de contacto **interno** para el soporte técnico, que actúa como **punto único de contacto** (*SPOC*, *Single Point Of Contact*) entre los usuarios y el departamento de TI.
+
+**Modelos de gestión**:
+- **Propio** (*in-house*): gestionado por la propia organización.
+- **Externalizado** (*outsourcing*): prestado por una empresa especializada (en España, grandes grupos como Konecta, Atento, Teleperformance o Majorel/TP); en la Administración, mediante **contratos de servicios** con acuerdos de nivel de servicio. Variantes **nearshore** (en un país próximo) y **offshore** (en un país lejano).
+- **Mixto**: combinación de ambos.
+- **Centralizado** (un único centro), **distribuido** o **virtual** (agentes en distintas ubicaciones o en **teletrabajo**, conectados mediante plataformas en la nube, que aparecen como un único centro).
+
+#### 2.2. Organización y niveles de soporte
+La atención suele estructurarse en **niveles** o escalones de soporte:
+- **Nivel 0** (**autoservicio**): el usuario resuelve por sí mismo mediante el portal web, la **base de conocimiento**, las preguntas frecuentes, la IVR automatizada o el *chatbot*.
+- **Nivel 1** (**primera línea** o *front office*): agentes que **registran** todas las solicitudes, las **clasifican**, dan información, resuelven las consultas e incidencias **sencillas** y frecuentes con la ayuda de procedimientos y bases de conocimiento, y **escalan** las que no pueden resolver. El objetivo es maximizar la **resolución en el primer contacto**.
+- **Nivel 2** (**segunda línea** o *back office*): técnicos especializados que resuelven las incidencias más **complejas**, que requieren conocimientos o permisos específicos o la intervención sobre los sistemas.
+- **Nivel 3**: **especialistas** o expertos (desarrolladores, administradores de sistemas, fabricantes y proveedores externos) para los problemas más difíciles.
+- El **escalado** puede ser **funcional** (a un grupo con más conocimientos) o **jerárquico** (a un responsable de mayor nivel, por la gravedad o el incumplimiento de los plazos).
+
+**Roles**: **agentes** u operadores (especializados por *skills*: idiomas, materias, canales), **coordinadores** o supervisores (que supervisan la actividad en tiempo real, escuchan llamadas, asisten a los agentes), **responsable de formación** y de **calidad**, **analistas** de planificación (*workforce management*), **gestores de la plataforma** tecnológica y el **jefe de servicio** o director del centro.
+
+#### 2.3. Indicadores de gestión (KPI)
+- **Nivel de servicio** (*service level*): porcentaje de llamadas atendidas en un tiempo determinado (por ejemplo, el **80/20**: el 80 % de las llamadas contestadas en menos de 20 segundos).
+- **Tiempo medio de respuesta** (**ASA**, *Average Speed of Answer*): tiempo medio que el usuario espera hasta ser atendido.
+- **Tasa de abandono**: porcentaje de llamadas que el usuario cuelga antes de ser atendido.
+- **Tiempo medio de operación** (**TMO** o **AHT**, *Average Handling Time*): duración media de la atención, incluidos la conversación, el tiempo en espera y el trabajo posterior (*after-call work*).
+- **Resolución en el primer contacto** (**FCR**, *First Contact Resolution*): porcentaje de solicitudes resueltas sin necesidad de nuevos contactos o escalados; está muy relacionado con la satisfacción.
+- **Tasa de ocupación** y de **adherencia** de los agentes a su planificación; **rotación** y **absentismo** del personal.
+- **Satisfacción del cliente**: **CSAT** (*Customer Satisfaction*, satisfacción con la interacción, normalmente en una escala de 1 a 5), **NPS** (*Net Promoter Score*: a la pregunta "¿recomendaría…?" en una escala de 0 a 10, el porcentaje de **promotores** —9 y 10— menos el de **detractores** —0 a 6—) y **CES** (*Customer Effort Score*, esfuerzo que tuvo que hacer el cliente).
+- **Calidad**: evaluación de las interacciones mediante escuchas o monitorización según una ficha de calidad, y cumplimiento de los **acuerdos de nivel de servicio (ANS/SLA)** pactados en el contrato.
+- **Coste por contacto** y productividad.
+- **Fórmula de Erlang C**: modelo matemático (de la teoría de colas) que se usa para **dimensionar** el número de agentes necesarios en función del volumen de llamadas previsto, la duración media y el nivel de servicio deseado; la planificación de la plantilla y de los turnos se apoya en herramientas de **gestión de la fuerza de trabajo** (*Workforce Management*, WFM).
+
+#### 2.4. La gestión del servicio según ITIL
+**ITIL** (*Information Technology Infrastructure Library*), el marco de buenas prácticas de **gestión de servicios de TI** de AXELOS (hoy PeopleCert), en su versión **ITIL 4** (2019), define entre sus 34 **prácticas** las relativas a la atención:
+- **Service desk** (mesa de servicio): punto de contacto con los usuarios para gestionar todas las incidencias y solicitudes de servicio.
+- **Gestión de incidencias**: restablecer el funcionamiento normal del servicio lo antes posible y minimizar el impacto. Una **incidencia** es una interrupción no planificada o una reducción de la calidad de un servicio. Su **prioridad** se determina combinando el **impacto** y la **urgencia**.
+- **Gestión de solicitudes de servicio**: peticiones de los usuarios predefinidas y de bajo riesgo (alta de un usuario, instalación de software, restablecimiento de una contraseña, información), a menudo mediante un **catálogo de servicios** y el autoservicio.
+- **Gestión de problemas**: identificar y gestionar las **causas raíz** de las incidencias para evitar su repetición; los problemas con causa identificada y solución temporal (*workaround*) se registran como **errores conocidos**.
+- **Gestión del conocimiento**, **gestión de niveles de servicio** (acuerdos de nivel de servicio, **SLA**, con los clientes; acuerdos de nivel operativo, **OLA**, internos; y **contratos de soporte**, UC, con los proveedores), **gestión de la relación** y **medición e informes**.
+- **Gestión de cambios** (*habilitación de cambios*) y **gestión de la configuración** (con la base de datos de gestión de la configuración, **CMDB**).
+- La norma **ISO/IEC 20000-1** establece los requisitos certificables de un sistema de gestión de servicios de TI.
+- **Herramientas de *service desk*** o ITSM: **ServiceNow**, Jira Service Management, BMC Helix/Remedy, Ivanti, **GLPI** y OTRS/**Znuny** (de código abierto, muy usados en la Administración), Freshservice; e integración con el control remoto de los puestos y el inventario.
+
+### 3. Sistemas CRM
+#### 3.1. Concepto
+**CRM** (*Customer Relationship Management*, **gestión de las relaciones con los clientes**) designa tanto una **estrategia de negocio** centrada en el cliente como los **sistemas de información** que la soportan. Su objetivo es **conocer mejor a los clientes**, centralizando toda la información sobre ellos y sus interacciones con la organización, para **personalizar** la relación, mejorar la **atención**, aumentar la **satisfacción** y la **fidelización**, y optimizar las acciones comerciales y de marketing.
+
+El principio fundamental es disponer de una **visión única de 360 grados del cliente**: todos los datos y el **historial completo de interacciones** (llamadas, correos, compras, incidencias, reclamaciones, visitas a la web) accesibles para cualquier persona de la organización que atienda al cliente, por cualquier canal.
+
+En el sector público se habla de **CzRM** (*Citizen Relationship Management*, gestión de las relaciones con los ciudadanos), orientada a mejorar la atención, la información y la prestación de servicios, sin finalidad comercial.
+
+#### 3.2. Tipos de CRM
+- **CRM operacional** (u operativo): automatiza y gestiona los **procesos de contacto** con el cliente (*front office*). Comprende:
+  - **Automatización de la fuerza de ventas** (*Sales Force Automation*, **SFA**): gestión de contactos, oportunidades, previsiones, presupuestos y pedidos, agenda comercial.
+  - **Automatización del marketing**: gestión de campañas multicanal, segmentación, gestión de clientes potenciales (*leads*), correo masivo, seguimiento de resultados.
+  - **Servicio y atención al cliente**: gestión de casos e incidencias, base de conocimiento, gestión de las peticiones y reclamaciones, integración con el centro de contacto.
+- **CRM analítico**: analiza los datos de los clientes (con técnicas de **inteligencia de negocio** y **minería de datos**, a partir de un almacén de datos) para obtener **conocimiento**: **segmentación** de los clientes, **valor del ciclo de vida del cliente** (*Customer Lifetime Value*, CLV), predicción del **abandono** (*churn*), análisis de rentabilidad, **venta cruzada** (*cross-selling*) y **venta adicional** (*up-selling*), análisis de la satisfacción y del sentimiento.
+- **CRM colaborativo**: facilita la **interacción y la comunicación** entre la organización y sus clientes a través de los distintos **canales** (portales, correo, redes sociales, centro de contacto), y la **colaboración entre los departamentos** que atienden al cliente, compartiendo la información.
+- **CRM social**: integra las **redes sociales** en la gestión de la relación (escucha activa, atención por redes sociales, análisis de la reputación).
+- **CRM móvil** y **CRM en la nube** (SaaS).
+
+#### 3.3. Funcionalidades y arquitectura
+**Funcionalidades habituales**:
+- **Gestión de contactos y cuentas**: ficha única del cliente o ciudadano con sus datos y relaciones.
+- **Historial de interacciones** por todos los canales.
+- **Gestión de casos** (incidencias, consultas, quejas y reclamaciones), con **flujos de trabajo**, asignación automática, escalado y control de los plazos (SLA).
+- **Base de conocimiento** para los agentes y para el autoservicio de los usuarios.
+- **Gestión de campañas** y comunicaciones.
+- **Portales de autoservicio** para los clientes (consulta del estado de sus solicitudes).
+- **Informes y cuadros de mando**.
+- **Integración** con el centro de contacto (**CTI**), el correo, las redes sociales, los sistemas de gestión (ERP, sistemas de tramitación) y las herramientas de análisis.
+- **Inteligencia artificial**: recomendación de la siguiente mejor acción, clasificación automática de los casos, análisis de sentimiento, asistentes para los agentes y generación de respuestas con IA generativa.
+
+**Arquitectura**: una **base de datos de clientes** central, una **capa de lógica** con los procesos y flujos de trabajo, una **capa de integración** (API, bus de servicios) con los sistemas internos y los canales, y una **capa de presentación** para los agentes, comerciales y clientes (web, móvil). Despliegue **local** (*on-premise*) o, cada vez más, **en la nube** (SaaS).
+
+**Productos**: **Salesforce** (Sales Cloud, Service Cloud, líder del mercado), **Microsoft Dynamics 365**, **SAP Customer Experience**, **Oracle CX**, HubSpot, Zoho CRM, Zendesk y Freshdesk (atención al cliente); de código abierto, **SuiteCRM**, **SugarCRM** (versión comunitaria histórica), Odoo, Vtiger.
+
+#### 3.4. Implantación de un CRM
+- **Factores de éxito**: la implantación de un CRM es sobre todo un **proyecto de cambio organizativo y de estrategia**, no solo tecnológico; requiere el **apoyo de la dirección**, la **definición de los procesos** centrados en el cliente, la **calidad e integración de los datos** (eliminación de duplicados, gestión de datos maestros), la **formación y la implicación de los usuarios** y una implantación **progresiva** con objetivos medibles.
+- **Riesgos**: baja adopción por los usuarios, datos de mala calidad, falta de integración con otros sistemas, costes elevados de personalización.
+- **Protección de datos**: el CRM trata gran cantidad de **datos personales**, por lo que debe cumplir el **RGPD** y la **LOPDGDD**: **base jurídica** para cada finalidad (especialmente para las comunicaciones comerciales, que requieren **consentimiento** según la **LSSI** salvo relación contractual previa), **minimización**, **plazos de conservación**, atención de los **derechos**, información a los interesados, medidas de seguridad, contratos con los **encargados del tratamiento** (el proveedor del servicio en la nube) y control de las **transferencias internacionales**; puede requerir una **evaluación de impacto** si se elaboran perfiles a gran escala.

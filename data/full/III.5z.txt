@@ -1,0 +1,41 @@
+## III.5
+### 8. Profundización: estructuras de datos y algoritmos
+- **Complejidades de referencia:**
+  - **búsqueda secuencial:** O(n);
+  - **búsqueda binaria:** O(log n), sobre datos ordenados;
+  - **tabla hash:** O(1) de media y O(n) en el peor caso;
+  - **árbol binario de búsqueda equilibrado** (AVL, rojo-negro): O(log n) en búsqueda, inserción y borrado; sin equilibrar puede degenerar a O(n);
+  - **montículo binario:** O(log n) para insertar y extraer el mínimo o el máximo, y O(1) para consultarlo.
+- **Ordenación:**
+  - **burbuja**, **selección** e **inserción**: O(n²); la inserción es O(n) si los datos ya están casi ordenados;
+  - **mergesort**: O(n log n) siempre, estable y con memoria extra O(n);
+  - **quicksort**: O(n log n) de media y O(n²) en el peor caso, *in situ*;
+  - **heapsort**: O(n log n) siempre, *in situ* y no estable;
+  - **shellsort**: inserción con incrementos;
+  - **counting sort**, **radix sort** y **bucket sort**: lineales, sin comparaciones.
+
+  Son **estables** la burbuja, la inserción, mergesort, counting y radix.
+- **Grafos:**
+  - representación con **matriz de adyacencia** (O(V²) de espacio) o **listas de adyacencia** (O(V+E));
+  - **recorridos:** en anchura (BFS, con una cola) y en profundidad (DFS, con una pila o recursión);
+  - **caminos mínimos:** **Dijkstra** (pesos no negativos), **Bellman-Ford** (admite pesos negativos), **Floyd-Warshall** (todos los pares, O(V³)) y **A\***;
+  - **árbol de recubrimiento mínimo:** **Kruskal** (ordena las aristas y usa *union-find*) y **Prim**;
+  - **ordenación topológica** (en grafos dirigidos acíclicos), **componentes fuertemente conexas** (Tarjan, Kosaraju) y **flujo máximo** (Ford-Fulkerson).
+- **Tablas hash:**
+  - la **función hash** debe ser uniforme;
+  - el **factor de carga** es n/m;
+  - las colisiones se resuelven por **encadenamiento** o por **direccionamiento abierto**, con sondeo lineal (que produce agrupamiento primario), cuadrático o doble *hash*;
+  - cuando el factor de carga es alto, se hace **rehashing**.
+- **Árboles:**
+  - **árbol B** de orden m: nodos con entre ⌈m/2⌉ y m hijos, todas las hojas al mismo nivel;
+  - **árbol B+**: los datos están solo en las hojas, que van **enlazadas**, por lo que es ideal para rangos e índices;
+  - **trie** (prefijos), **montículo** (*heap*) y **árbol de segmentos**.
+- **Organizaciones de ficheros:** **secuencial**, **secuencial indexada** (ISAM, con área de índices y de desbordamiento), **directa o aleatoria** (por *hash*) e **indexada** con árboles B o B+.
+- **Estrategias de diseño de algoritmos:**
+  - **divide y vencerás:** mergesort, quicksort y búsqueda binaria;
+  - **voraz:** Dijkstra, Kruskal, Prim y Huffman;
+  - **programación dinámica:** subproblemas solapados con memoización; por ejemplo, la mochila 0/1, Floyd y la distancia de edición;
+  - **vuelta atrás:** n reinas, sudoku;
+  - **ramificación y poda.**
+- **Teorema maestro** para recurrencias T(n) = aT(n/b) + f(n). Por ejemplo, mergesort es T(n) = 2T(n/2) + n, que da O(n log n).
+- **Clases de complejidad:** **P** (resolubles en tiempo polinómico), **NP** (verificables en tiempo polinómico), **NP-completos** (SAT, viajante en su versión de decisión, mochila) y **NP-difíciles**. La pregunta abierta es si P = NP.

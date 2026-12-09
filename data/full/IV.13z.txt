@@ -1,0 +1,41 @@
+## IV.13
+### 6. Ampliación: detalles que suelen preguntarse
+- **CoAP:** protocolo para **dispositivos y redes con recursos limitados**, de baja potencia y con pérdidas. Funciona sobre **UDP**, sigue un modelo REST (GET, POST, PUT, DELETE), usa el puerto 5683 (5684 con DTLS) y admite observación de recursos y multidifusión. No está pensado para redes de alta potencia sin pérdidas.
+- **Ámbitos de una ciudad inteligente:** movilidad (*smart mobility*), medio ambiente y energía (*smart environment*), gobierno (*smart governance*), economía (*smart economy*), ciudadanía (*smart people*) y calidad de vida (*smart living*).
+
+### 7. Profundización: Internet y su gobernanza
+- **Historia de Internet:**
+  - **ARPANET** (1969);
+  - **TCP/IP** (Cerf y Kahn, 1974), que ARPANET adoptó el **1 de enero de 1983**;
+  - **DNS** (1983-1984);
+  - **World Wide Web** (Tim Berners-Lee, CERN, 1989-1991);
+  - Mosaic (1993);
+  - agotamiento de las direcciones IPv4 en la IANA en **2011**.
+- **Gobernanza de Internet:**
+  - **ICANN**, que coordina los nombres y números y ejerce la función **IANA**;
+  - los cinco **RIR**: **RIPE NCC** (Europa, Oriente Medio y Asia Central), ARIN, APNIC, LACNIC y AFRINIC;
+  - el **IETF** (estándares, RFC), el **IAB**, la **ISOC** y el **W3C** (web);
+  - el **IGF** (foro de gobernanza de Internet de la ONU);
+  - el dominio **.es** lo gestiona **Red.es** (ESNIC).
+- **DNS:**
+  - **13 identidades de servidores raíz** (de la A a la M), replicadas con **anycast**;
+  - **TLD** genéricos (gTLD) y de país (ccTLD);
+  - registradores y registros;
+  - **WHOIS** y su sucesor **RDAP**.
+- **Neutralidad de la red:** el **Reglamento (UE) 2015/2120** obliga a tratar todo el tráfico por igual, con excepciones razonables de gestión del tráfico.
+- **Servicios de Internet:** web (HTTP), correo (SMTP, IMAP, POP3), transferencia de ficheros (FTP, SFTP), DNS, mensajería instantánea (XMPP, protocolos propietarios), VoIP, *streaming* (HLS y DASH, que adaptan la tasa de bits), **CDN** (redes de distribución de contenidos) y P2P.
+- **Futuro de Internet:**
+  - el despliegue de **IPv6**;
+  - **HTTP/3** y **QUIC**;
+  - la **web semántica** y la Web3 descentralizada (*blockchain*);
+  - el **edge computing**;
+  - Internet por **satélites LEO** (Starlink, la constelación europea IRIS²);
+  - la **Internet táctil** (con 5G y 6G);
+  - el **metaverso**;
+  - la **Internet cuántica**.
+- **Internet de las cosas:**
+  - **capas de la arquitectura:** de **percepción** (sensores y actuadores), de **red** (comunicaciones), de **middleware** o plataforma y de **aplicación**;
+  - **protocolos:** **MQTT** (publicación/suscripción con *broker* y niveles de calidad de servicio QoS 0, 1 y 2), **CoAP** (REST sobre UDP), AMQP, **LwM2M** (gestión de dispositivos), **6LoWPAN** (IPv6 en redes de bajo consumo) y Thread/Matter (domótica);
+  - **conectividad:** Zigbee, BLE, LoRaWAN, Sigfox, **NB-IoT** y **LTE-M** (IoT celular), y 5G mMTC;
+  - **plataformas:** FIWARE (impulsada por la UE, con el gestor de contexto Orion y NGSI-LD, usada en ciudades inteligentes), AWS IoT y Azure IoT;
+  - **seguridad:** contraseñas por defecto, falta de actualizaciones y botnets como Mirai. La norma **ETSI EN 303 645** fija la ciberseguridad de los dispositivos de consumo y el **Reglamento de Ciberresiliencia (UE) 2024/2847** exigirá seguridad a los productos con elementos digitales, con obligaciones aplicables desde 2026-2027.

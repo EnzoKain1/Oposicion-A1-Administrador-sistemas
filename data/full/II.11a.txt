@@ -1,0 +1,148 @@
+## II.11
+### 1. La auditoría informática: concepto y objetivos
+#### 1.1. Concepto
+La **auditoría informática** (o **auditoría de sistemas de información**) es el **proceso sistemático, independiente y documentado** de recogida y evaluación de **evidencias** para determinar si los sistemas de información de una organización **salvaguardan los activos**, mantienen la **integridad de los datos**, contribuyen eficazmente a los **objetivos** de la organización, usan **eficientemente** los recursos y **cumplen** las leyes, normas y políticas aplicables (definición basada en Ron Weber). La norma **ISO 19011** define de forma general la auditoría como un "proceso sistemático, independiente y documentado para obtener evidencias objetivas y evaluarlas de manera objetiva con el fin de determinar el grado en que se cumplen los **criterios de auditoría**".
+
+**Conceptos básicos** (ISO 19011):
+- **Criterios de auditoría**: conjunto de requisitos usados como **referencia** frente a la cual se compara la evidencia (políticas, procedimientos, normas, leyes, contratos).
+- **Evidencia de auditoría**: registros, declaraciones de hechos u otra información **verificable** y pertinente para los criterios.
+- **Hallazgos de auditoría**: resultados de evaluar la evidencia recopilada frente a los criterios; pueden indicar **conformidad** o **no conformidad** y oportunidades de mejora.
+- **Conclusiones de auditoría**: resultado de la auditoría, tras considerar los objetivos y todos los hallazgos.
+- **Programa de auditoría**: conjunto de una o más auditorías planificadas para un periodo de tiempo y dirigidas hacia un propósito específico.
+- **Plan de auditoría**: descripción de las actividades y de los detalles acordados de una auditoría concreta.
+- **Alcance de la auditoría**: extensión y límites de una auditoría (ubicaciones, unidades, actividades, procesos, periodo).
+- **Auditor**: persona que lleva a cabo la auditoría; **equipo auditor**, con un **auditor jefe**; **auditado**: la organización o parte que es auditada; **cliente de la auditoría**: quien la solicita.
+
+#### 1.2. Diferencia con el control interno
+- **Control interno informático**: función **permanente** realizada **dentro** de la organización (por la propia dirección y las unidades) que verifica **diariamente** que las actividades se realizan según los procedimientos, normas y estándares establecidos. Es una actividad de **supervisión continua** y **preventiva**.
+- **Auditoría informática**: función de revisión **periódica** e **independiente**, que **evalúa** el sistema de control interno y emite una **opinión** con **recomendaciones**. El auditor no forma parte de las actividades que audita.
+- Ambas comparten objetivos y se complementan: el auditor evalúa la eficacia de los controles internos.
+- **Modelo de las tres líneas** (IIA, 2020): la **primera línea** (la dirección operativa, propietaria de los riesgos y controles), la **segunda línea** (funciones de gestión de riesgos, cumplimiento y seguridad, como el responsable de seguridad del ENS) y la **tercera línea** (**auditoría interna**, que ofrece un aseguramiento independiente), con los **auditores externos** y los reguladores como aseguramiento adicional.
+
+#### 1.3. Objetivos
+Los **objetivos generales** de la auditoría informática son:
+- Evaluar la **eficacia** (cumplimiento de los objetivos) y la **eficiencia** (uso óptimo de los recursos) de los sistemas de información y de la organización de las TIC.
+- Verificar la **seguridad** de los sistemas: **confidencialidad, integridad, disponibilidad, autenticidad y trazabilidad** de la información.
+- Comprobar la **fiabilidad e integridad** de los datos y de la información.
+- Evaluar el **cumplimiento** de la **normativa** legal (ENS, protección de datos, propiedad intelectual) y de las políticas, normas y procedimientos internos.
+- Evaluar los **controles internos** y su eficacia.
+- Verificar la **alineación de las TIC con la estrategia** y los objetivos de la organización (gobierno de las TI).
+- Evaluar la **economía** y la gestión de los recursos informáticos (hardware, software, personal, contratos).
+- Evaluar los procesos de **desarrollo y mantenimiento** de los sistemas.
+- Evaluar la **continuidad** del negocio y la capacidad de recuperación.
+- Emitir **recomendaciones** para **mejorar** el control, la seguridad y la gestión.
+
+Las **tres "E"** de la auditoría de gestión: **economía**, **eficiencia** y **eficacia** (a las que se añaden a veces la **equidad** y la **ética**, y el **entorno**).
+
+#### 1.4. Tipos de auditoría informática
+**Según quién la realiza**:
+- **Interna**: realizada por personal de la **propia organización** (un departamento de auditoría interna, que debe depender de la **alta dirección** o de un **comité de auditoría** para garantizar su independencia respecto de las áreas auditadas). Es más **continua** y conoce mejor la organización, pero puede tener menos independencia.
+- **Externa**: realizada por **profesionales o entidades independientes** ajenos a la organización. Aporta **mayor independencia y objetividad** y experiencia comparada; es la exigida para las **certificaciones** y algunas obligaciones legales. En el sector público, son externos los **órganos de control** (Intervención General, Tribunal de Cuentas).
+
+**Según su finalidad o alcance**:
+- **De cumplimiento** o **de conformidad** (*compliance*): verifica el cumplimiento de normas, leyes, políticas o estándares (ENS, RGPD, ISO 27001).
+- **Operativa** o **de gestión**: evalúa la **eficacia, eficiencia y economía** de los procesos y de la organización de las TIC.
+- **Financiera**: los auditores de cuentas revisan los controles generales y de aplicación de los sistemas que soportan la información financiera.
+- **De seguridad**: evalúa la seguridad **física** y **lógica**, la gestión de la seguridad y la protección frente a las amenazas. Incluye auditorías técnicas como las **pruebas de intrusión**.
+- **De protección de datos**: verifica el cumplimiento del RGPD y la LOPDGDD.
+- **De sistemas y aplicaciones**: revisa una aplicación concreta (controles de entrada, proceso y salida, integridad de los datos, seguridad).
+- **Del desarrollo** de sistemas y proyectos: evalúa el ciclo de vida, las metodologías y la gestión de proyectos.
+- **De la explotación**: revisa las operaciones del centro de proceso de datos (planificación de trabajos, copias de seguridad, gestión de incidencias y cambios).
+- **De comunicaciones y redes**, **de bases de datos**, **de la dirección** (planificación estratégica, organización, gobierno de las TI), **de calidad**, **de continuidad**, **de la nube** y de proveedores.
+- **De sistemas de inteligencia artificial** (*AI audit*): sesgos, transparencia, explicabilidad y cumplimiento del Reglamento de IA.
+- **Forense**: investigación de incidentes, fraudes o delitos para obtener evidencias con valor legal (ver tema II.13).
+
+**Según el momento**: **periódica** (planificada), **extraordinaria** o **especial** (ante un incidente o un cambio), **previa** (antes de la implantación de un sistema) y **continua** (*continuous auditing*, mediante herramientas automatizadas que analizan permanentemente las transacciones).
+
+#### 1.5. El auditor informático
+**Cualidades y principios** (ISO 19011 y códigos de ética):
+- **Integridad**: base de la profesionalidad; honestidad, diligencia y responsabilidad.
+- **Presentación ecuánime**: obligación de informar con **veracidad** y **exactitud**.
+- **Debido cuidado profesional**: diligencia y juicio en la auditoría.
+- **Confidencialidad**: seguridad de la información obtenida.
+- **Independencia**: base de la **imparcialidad** y la **objetividad** de las conclusiones; el auditor no debe auditar su propio trabajo ni áreas de las que es responsable, y debe estar libre de **conflictos de intereses**.
+- **Enfoque basado en la evidencia**: método racional para alcanzar conclusiones **fiables** y **reproducibles**.
+- **Enfoque basado en riesgos**: considerar los riesgos y oportunidades en la planificación, ejecución e informe.
+- **Competencia**: conocimientos técnicos (TIC, seguridad, normativa) y de las técnicas de auditoría, habilidades de comunicación y **escepticismo profesional**.
+
+**Certificaciones profesionales**: **CISA** (*Certified Information Systems Auditor*, de **ISACA**, la certificación de referencia en auditoría de sistemas de información), CISM (gestión de la seguridad), CRISC (riesgos), CGEIT (gobierno de las TI), **auditor jefe ISO 27001** (*Lead Auditor*), CIA (*Certified Internal Auditor*, del IIA), **certificaciones del CCN** y **auditor ENS** acreditado. **ISACA** (*Information Systems Audit and Control Association*) publica el **Código de Ética Profesional** y los **Estándares de Auditoría de SI** (**ITAF**, *Information Technology Assurance Framework*).
+
+### 2. Alcance de la auditoría
+#### 2.1. Delimitación del alcance
+El **alcance** define **qué se va a auditar**, con qué **profundidad** y en qué **periodo**: las áreas, sistemas, procesos, aplicaciones, instalaciones y ubicaciones incluidos, y **también los excluidos** (que deben indicarse expresamente en el informe, junto con las **limitaciones** que se hayan producido). Debe fijarse en la **carta de encargo** o en el plan de auditoría, de acuerdo con el cliente, y depende de los **objetivos**, de los **riesgos**, de los recursos y del tiempo disponibles.
+
+#### 2.2. Áreas de la auditoría informática
+Las áreas que puede abarcar una auditoría informática general son:
+- **Dirección y organización de las TIC**: planificación estratégica, estructura organizativa, **segregación de funciones** (separar el desarrollo, la explotación, la administración de la seguridad y el control), políticas y procedimientos, gestión de los recursos humanos, presupuestos, gobierno de las TI.
+- **Desarrollo y adquisición de sistemas**: metodología del ciclo de vida, gestión de proyectos, análisis de requisitos, pruebas, gestión de la configuración y de los cambios, documentación, aceptación por los usuarios, paso a producción.
+- **Explotación y operaciones**: planificación de los trabajos, control de entradas y salidas, gestión de soportes, **copias de seguridad** y recuperación, gestión de incidencias, problemas y cambios (ITIL), monitorización, gestión de la capacidad.
+- **Sistemas y software de base**: sistemas operativos, bases de datos, middleware, virtualización, configuración segura, actualizaciones.
+- **Comunicaciones y redes**: arquitectura, seguridad perimetral, segmentación, accesos remotos, cifrado, monitorización.
+- **Seguridad física y ambiental** (ver apartado 7).
+- **Seguridad lógica**: gestión de identidades y accesos, autenticación, autorización, privilegios, registros de actividad, protección frente a *malware*, gestión de vulnerabilidades, cifrado.
+- **Aplicaciones**: controles de **entrada** (validación de datos, autorización), de **proceso** (exactitud y completitud, totales de control), de **salida** (distribución, conciliación) y de **interfaces**; pistas de auditoría.
+- **Datos**: calidad, integridad, propiedad, clasificación, protección de los datos personales.
+- **Continuidad del negocio** y recuperación ante desastres.
+- **Gestión de proveedores** y servicios externalizados, incluida la **nube**.
+- **Cumplimiento normativo**.
+
+#### 2.3. Tipos de controles a evaluar
+- **Según su función**: **preventivos** (evitan que se produzcan errores o incidentes: control de accesos, segregación de funciones, validación de datos), **detectivos** (descubren los errores o incidentes producidos: registros de auditoría, sistemas de detección de intrusiones, conciliaciones, revisiones) y **correctivos** (corrigen los efectos: copias de seguridad, planes de recuperación, procedimientos de respuesta). Algunos autores añaden los **disuasorios**, los de **recuperación** y los **compensatorios** (que suplen la falta de otro control).
+- **Según su naturaleza**: **administrativos u organizativos** (políticas, procedimientos, formación), **técnicos o lógicos** (cortafuegos, cifrado, autenticación) y **físicos** (cerraduras, vigilancia, extinción de incendios).
+- **Según su ámbito**: **controles generales de las TI** (*IT General Controls*, **ITGC**), que afectan a todos los sistemas (acceso, cambios, operaciones, desarrollo), y **controles de aplicación**, específicos de cada aplicación.
+- **Según su ejecución**: **manuales**, **automáticos** y **semiautomáticos**.
+
+### 3. Metodología de la auditoría
+#### 3.1. Fases de la auditoría
+Aunque existen distintas metodologías, una auditoría informática sigue en general las siguientes **fases** (inspiradas en la **ISO 19011** y en los estándares de ISACA):
+
+**1. Planificación y preparación**:
+- **Toma de contacto** y **definición de los objetivos y del alcance** con el cliente; **carta de encargo** o de compromiso, que fija los objetivos, el alcance, las responsabilidades, el calendario, los recursos, la confidencialidad y el formato del informe.
+- **Estudio preliminar**: conocimiento de la organización, de su entorno, de los sistemas y de la normativa aplicable; revisión de la documentación (organigramas, políticas, procedimientos, inventarios, informes de auditorías anteriores).
+- **Análisis de riesgos** para orientar la auditoría hacia las áreas de **mayor riesgo** (enfoque basado en riesgos) y determinar la naturaleza, el alcance y la oportunidad de las pruebas. El **riesgo de auditoría** es el riesgo de que el auditor emita una opinión inadecuada; se compone del **riesgo inherente** (de que existan errores significativos sin tener en cuenta los controles), el **riesgo de control** (de que los controles no los prevengan ni detecten) y el **riesgo de detección** (de que las pruebas del auditor no los descubran).
+- **Plan de auditoría**: objetivos, alcance, criterios, áreas y procesos a revisar, **programa de trabajo** con las pruebas a realizar, calendario, asignación del **equipo auditor** y de recursos, logística, y personas a entrevistar.
+- Preparación de las **listas de verificación** (*checklists*), cuestionarios y herramientas.
+
+**2. Ejecución o trabajo de campo**:
+- **Reunión de apertura** con los responsables del auditado: presentación del equipo, confirmación del plan, del alcance y de la metodología, y canales de comunicación.
+- **Recopilación de evidencias** mediante las técnicas de auditoría (entrevistas, cuestionarios, observación, revisión documental, pruebas técnicas, muestreo, herramientas automatizadas). Las evidencias deben ser **suficientes** (en cantidad), **adecuadas** o **pertinentes** (relevantes y fiables), **competentes** y **útiles**.
+- **Evaluación del control interno**, normalmente en dos niveles de pruebas:
+  - **Pruebas de cumplimiento** (o **de controles**): verifican que los controles **existen y funcionan** según lo previsto (por ejemplo, comprobar que se revisan los accesos periódicamente).
+  - **Pruebas sustantivas** (o **de detalle**): verifican la **exactitud, integridad y validez** de los datos y transacciones procesados, para detectar errores o irregularidades materiales (por ejemplo, recalcular, comparar con los datos de origen). Si los controles son fiables, se reduce la extensión de las pruebas sustantivas.
+- **Documentación** de las evidencias en los **papeles de trabajo** (*working papers*), que respaldan los hallazgos y las conclusiones y deben permitir que otro auditor llegue a las mismas conclusiones.
+- **Identificación de los hallazgos** y comunicación de las **no conformidades** a los auditados durante la auditoría.
+
+**3. Análisis y evaluación de los resultados**:
+- **Evaluación de las evidencias** frente a los criterios para determinar los **hallazgos**.
+- **Clasificación** de las deficiencias o **no conformidades**: según la ISO, **mayores** (incumplimiento total de un requisito o que afecta a la capacidad del sistema de gestión para lograr sus resultados) y **menores** (incumplimiento parcial o puntual); además, **observaciones** y **oportunidades de mejora**. Otras clasificaciones atienden a su **criticidad** (alta, media, baja) según el riesgo.
+- Análisis de las **causas** y de los **efectos** de las deficiencias.
+- Formulación de **recomendaciones** concretas, realistas y priorizadas.
+
+**4. Elaboración y presentación del informe**:
+- **Reunión de cierre** con la dirección del auditado: presentación de los hallazgos y las conclusiones, aclaración de discrepancias.
+- **Borrador del informe** y **alegaciones** del auditado.
+- **Informe final** (ver apartado 3.3).
+
+**5. Seguimiento**:
+- El auditado elabora un **plan de acción** (o de **acciones correctivas**) con las medidas, responsables y plazos para corregir las deficiencias.
+- El auditor (o la función de auditoría interna) realiza el **seguimiento** de la implantación de las recomendaciones, que puede requerir una **auditoría de seguimiento**.
+
+#### 3.2. Metodologías y enfoques
+- **Metodologías de análisis de riesgos** (basadas en el riesgo): la auditoría se centra en las áreas con mayor riesgo.
+- **Metodologías basadas en listas de control** (*checklists*): cuestionarios estructurados según una norma de referencia (ISO 27002, ENS, COBIT).
+- **Metodologías cuantitativas** (basadas en la estadística y el muestreo) y **cualitativas** (basadas en el juicio y la experiencia del auditor).
+- **Auditoría de procesos** según los modelos de **madurez** (COBIT, CMMI) y de **capacidad**.
+- **Auditoría continua** apoyada en la analítica de datos y la automatización.
+
+#### 3.3. El informe de auditoría
+El **informe** es el **producto final** de la auditoría y debe ser **claro, conciso, objetivo, preciso, constructivo, completo y oportuno**. Contenido habitual:
+- **Identificación**: título, destinatarios, auditores, fechas y periodo auditado.
+- **Resumen ejecutivo** dirigido a la dirección, con la opinión general y los aspectos más relevantes.
+- **Objetivos**, **alcance** (incluidas las **exclusiones** y **limitaciones**), **criterios** y **metodología**.
+- **Hallazgos** o **deficiencias** detectadas, cada uno con la **condición** (lo que se ha encontrado), el **criterio** (lo que debería ser), la **causa**, el **efecto** o riesgo y la **recomendación** (estructura de los "cuatro o cinco atributos" del hallazgo), así como las **evidencias** que los soportan.
+- **Conclusiones** y, en su caso, **opinión** o **dictamen** del auditor. En las auditorías de cumplimiento, el dictamen puede ser **favorable** (o sin salvedades: cumple), **favorable con salvedades** (cumple salvo determinadas deficiencias), **desfavorable** (no cumple) o **denegado** (el auditor no puede emitir una opinión por limitaciones al alcance).
+- **Recomendaciones** priorizadas y **plan de acción** propuesto.
+- **Alegaciones** del auditado, en su caso.
+- **Anexos**: detalle de las pruebas, listas de verificación, documentación revisada, personas entrevistadas.
+- Firma y fecha.
+El informe es **confidencial** y se distribuye solo a los destinatarios autorizados.

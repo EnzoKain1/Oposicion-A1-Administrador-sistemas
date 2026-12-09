@@ -1,0 +1,132 @@
+8|En la arquitectura de Von Neumann:|Datos e instrucciones se guardan en memorias separadas|Datos e instrucciones comparten la misma memoria|No existe unidad de control|La CPU no tiene registros|B|La arquitectura Harvard separa memorias de datos e instrucciones.
+8|La memoria caché mejora el rendimiento aprovechando:|La localidad temporal y espacial|La fragmentación|El paralelismo de discos|La compresión de datos|A|Los accesos recientes y cercanos tienden a repetirse.
+8|¿Cuál NO es una característica esencial de la nube según el NIST?|Autoservicio bajo demanda|Elasticidad rápida|Servicio medido|Contrato de permanencia mínima|D|Las cinco: autoservicio, amplio acceso de red, pool de recursos, elasticidad rápida y servicio medido.
+8|Un servicio de correo web listo para usar es un ejemplo de:|IaaS|PaaS|SaaS|DaaS|C|El cliente usa la aplicación sin gestionar plataforma ni infraestructura.
+8|En IaaS, el cliente gestiona:|Solo los datos|El sistema operativo y las aplicaciones sobre la infraestructura virtual|Nada|El hardware físico|B|El proveedor da cómputo, red y almacenamiento virtualizados.
+8|¿Cuál NO es un modelo de despliegue de la nube según el NIST?|Pública|Privada|Híbrida|Distribuida|D|Los modelos son pública, privada, comunitaria e híbrida.
+8|Las arquitecturas RISC se caracterizan por:|Instrucciones complejas y de longitud variable|Un juego de instrucciones reducido y simple|No usar registros|No tener segmentación|B|Reduced Instruction Set Computer.
+8|La ley de Amdahl indica que:|El número de transistores se duplica cada dos años|La mejora global está limitada por la fracción del sistema que no se mejora|La memoria es siempre el cuello de botella|El paralelismo es ilimitado|B|Ley de Amdahl sobre la aceleración.
+8|El contador de programa (PC) contiene:|El resultado de la última operación|La dirección de la siguiente instrucción a ejecutar|El número de procesos|La dirección de la pila|B|Registro de la unidad de control.
+8|El DMA permite:|Transferencias entre memoria y periféricos sin intervención continua de la CPU|Aumentar la frecuencia de reloj|Cifrar la memoria|Paginar la memoria|A|Acceso Directo a Memoria.
+8|Añadir más servidores a un sistema para repartir la carga es:|Escalado vertical|Escalado horizontal|Virtualización anidada|Overclocking|B|Escalado vertical sería ampliar la capacidad de un mismo servidor.
+8|La dependencia excesiva de un proveedor cloud que dificulta cambiar de proveedor se llama:|Vendor lock-in|Multitenancy|Bursting|Shadow IT|A|Se mitiga con estándares abiertos y estrategias multicloud.
+9|¿Cuál NO es una de las condiciones de Coffman para el interbloqueo?|Exclusión mutua|Retención y espera|No expropiación|Planificación por prioridades|D|Las cuatro: exclusión mutua, retención y espera, no expropiación y espera circular.
+9|El algoritmo de planificación Round Robin asigna la CPU:|Al proceso más corto|Por turnos con un quantum de tiempo|Al proceso de mayor prioridad sin expropiación|Por orden de llegada sin expropiación|B|Al agotar el quantum, el proceso vuelve a la cola.
+9|¿Qué algoritmo minimiza el tiempo medio de espera si se conocen las ráfagas?|FCFS|SJF|Round Robin|LIFO|B|Shortest Job First es óptimo en tiempo medio de espera.
+9|La hiperpaginación (thrashing) ocurre cuando:|El disco está lleno|El sistema pasa más tiempo paginando que ejecutando|Hay demasiados núcleos|La caché es grande|B|Faltan marcos para los conjuntos de trabajo de los procesos.
+9|La paginación produce principalmente:|Fragmentación externa|Fragmentación interna|Ninguna fragmentación|Interbloqueos|B|La última página de un proceso puede quedar parcialmente vacía.
+9|chmod 750 sobre un fichero otorga:|rwxr-x---|rwxrwx---|rw-r-x---|rwxr--r--|A|7=rwx propietario, 5=r-x grupo, 0=--- otros.
+9|¿Quién propuso los semáforos como mecanismo de sincronización?|Knuth|Dijkstra|Tanenbaum|Hoare|B|Los monitores son de Hoare y Brinch Hansen.
+9|Los hilos de un mismo proceso comparten:|La pila|El contador de programa|El espacio de direcciones|Los registros|C|Cada hilo tiene su propia pila, PC y registros.
+9|Un proceso bloqueado esperando E/S, cuando esta termina, pasa a:|Ejecución|Listo|Terminado|Suspendido|B|El planificador lo elegirá después desde la cola de listos.
+9|En un sistema de ficheros Unix, el inodo NO almacena:|Los permisos|El tamaño|El nombre del fichero|Los punteros a bloques|C|El nombre está en la entrada de directorio.
+9|La llamada al sistema fork() en Unix:|Termina un proceso|Crea un proceso hijo duplicando al padre|Carga un nuevo programa|Crea un hilo|B|exec() es la que carga un programa nuevo.
+9|La anomalía de Belady puede darse con el algoritmo de reemplazo:|LRU|Óptimo|FIFO|LFU con pila|C|Con FIFO, más marcos pueden producir más fallos de página.
+10|Prolog es un lenguaje del paradigma:|Imperativo|Funcional|Lógico|Orientado a objetos|C|Se basa en hechos, reglas y unificación.
+10|Haskell es un lenguaje:|Funcional puro|Lógico|Ensamblador|De marcado|A|Evaluación perezosa y sin efectos laterales.
+10|En Java, el código fuente se compila a:|Código máquina nativo|Bytecode ejecutado por la JVM|JavaScript|Código intermedio CIL|B|CIL es el intermedio de .NET.
+10|Python es un lenguaje de tipado:|Estático y débil|Dinámico y fuerte|Estático y fuerte|Sin tipos|B|Los tipos se comprueban en ejecución y no hay conversiones implícitas arbitrarias.
+10|Ocultar el estado interno de un objeto y exponer solo una interfaz es:|Herencia|Polimorfismo|Encapsulación|Sobrecarga|C|Principio básico de la orientación a objetos.
+10|En Java, la herencia múltiple:|Se permite entre clases|No se permite entre clases, pero una clase puede implementar varias interfaces|No existe de ninguna forma|Solo en clases abstractas|B|Evita el problema del diamante en clases.
+10|Una clase abstracta:|Puede instanciarse directamente|No puede instanciarse directamente|No puede tener métodos implementados|No puede heredarse|B|Se usa como base para subclases.
+10|Definir en una subclase un método con la misma firma que en la superclase es:|Sobrecarga|Sobrescritura (override)|Encapsulación|Composición|B|Sobrecarga es mismo nombre con distintos parámetros.
+10|Una función que recibe o devuelve otras funciones es:|Recursiva|De orden superior|Pura|Anónima obligatoriamente|B|Típica del paradigma funcional (map, filter, reduce).
+10|En C, la memoria dinámica se gestiona con:|new y delete|malloc y free|Recolector de basura|alloc y release|B|C no tiene recolector de basura.
+10|La diferencia principal entre compilador e intérprete es que el compilador:|Ejecuta línea a línea|Traduce todo el programa antes de ejecutarlo|No detecta errores|Solo funciona con Java|B|El intérprete traduce y ejecuta sobre la marcha.
+10|¿Cuál de estos NO es un lenguaje de programación?|Rust|Go|HTML|Kotlin|C|HTML es un lenguaje de marcado.
+11|¿Qué propiedad ACID garantiza que una transacción confirmada persiste aunque falle el sistema?|Atomicidad|Consistencia|Aislamiento|Durabilidad|D|Atomicidad: todo o nada; Aislamiento: no interferencia.
+11|En SQL, para filtrar los resultados después de un GROUP BY se usa:|WHERE|HAVING|ORDER BY|FILTER BY|B|WHERE filtra filas antes de agrupar.
+11|Un LEFT JOIN devuelve:|Solo las filas coincidentes|Todas las filas de la tabla izquierda y las coincidentes de la derecha|Todas las filas de ambas tablas|El producto cartesiano|B|Las no coincidentes de la derecha aparecen con NULL.
+11|COUNT(columna) en SQL:|Cuenta todas las filas|Cuenta las filas donde la columna no es NULL|Suma los valores|Cuenta valores distintos|B|COUNT(*) cuenta todas las filas.
+11|GRANT y REVOKE pertenecen a:|DDL|DML|DCL|TCL|C|DCL: control de permisos. COMMIT y ROLLBACK son TCL.
+11|Una clave foránea garantiza:|Que no haya valores repetidos|La integridad referencial|El cifrado de la columna|El orden de las filas|B|Sus valores deben existir en la clave referenciada.
+11|Una vista en SQL es:|Una copia física de una tabla|Una tabla virtual definida por una consulta|Un índice|Un procedimiento almacenado|B|Salvo las vistas materializadas.
+11|¿Qué nivel de aislamiento permite lecturas sucias?|READ UNCOMMITTED|READ COMMITTED|REPEATABLE READ|SERIALIZABLE|A|SERIALIZABLE evita también las lecturas fantasma.
+11|La diferencia entre UNION y UNION ALL es que UNION:|Elimina duplicados|Mantiene duplicados|Ordena siempre por la primera columna|Solo une dos tablas|A|UNION ALL es más rápido porque no elimina duplicados.
+11|Para comprobar si una columna no tiene valor se usa:|= NULL|IS NULL|== NULL|EQUALS NULL|B|Cualquier comparación con = NULL da desconocido.
+11|Un disparador (trigger) es:|Un índice especial|Código que se ejecuta automáticamente ante un evento sobre una tabla|Un tipo de clave|Una vista materializada|B|Por ejemplo, antes o después de un INSERT.
+11|La estructura más habitual para los índices de las bases de datos relacionales es:|Lista enlazada|Árbol B o B+|Pila|Grafo dirigido|B|Permite búsquedas, inserciones y rangos en tiempo logarítmico.
+12|Los sistemas OLTP están orientados a:|Análisis histórico|Transacciones operativas del día a día|Minería de datos|Informes ejecutivos|B|OLAP está orientado al análisis.
+12|Según Inmon, un data warehouse es orientado a temas, integrado, no volátil y:|Normalizado al máximo|Variante en el tiempo|En tiempo real|Distribuido|B|Definición clásica de W. H. Inmon.
+12|El enfoque de Kimball para el data warehouse es:|Descendente, empezando por un almacén corporativo normalizado|Ascendente, mediante data marts con modelado dimensional|Sin modelado|Basado en NoSQL|B|Inmon propone el enfoque descendente.
+12|En un esquema en estrella, la tabla central es:|La tabla de dimensiones|La tabla de hechos|La tabla de metadatos|La tabla de auditoría|B|Rodeada por tablas de dimensiones.
+12|El esquema en copo de nieve se diferencia del de estrella en que:|No tiene tabla de hechos|Normaliza las dimensiones|No admite agregaciones|Solo tiene una dimensión|B|Las dimensiones se descomponen en varias tablas.
+12|La operación OLAP de bajar a un nivel de mayor detalle es:|Roll-up|Drill-down|Slice|Pivot|B|Roll-up agrega a un nivel superior.
+12|¿Cuál NO es una perspectiva del Cuadro de Mando Integral de Kaplan y Norton?|Financiera|Clientes|Procesos internos|Competencia|D|La cuarta es aprendizaje y crecimiento.
+12|ETL significa:|Extraer, transformar y cargar|Evaluar, testear y lanzar|Exportar, traducir y listar|Encriptar, transmitir y leer|A|Proceso de carga del almacén de datos.
+12|Una dimensión lentamente cambiante de tipo 2 conserva el histórico:|Sobrescribiendo el valor|Añadiendo una fila nueva por cada cambio|Añadiendo una columna con el valor anterior|Borrando el registro|B|El tipo 1 sobrescribe; el tipo 3 añade columna.
+12|ROLAP almacena los datos multidimensionales en:|Cubos propietarios|Bases de datos relacionales|Ficheros planos|Memoria caché exclusivamente|B|MOLAP usa cubos multidimensionales.
+12|La técnica de minería de datos que agrupa elementos similares sin etiquetas previas es:|Clasificación|Clustering|Regresión|Reglas de asociación|B|Por ejemplo, k-means.
+12|Un sistema de información ejecutiva (EIS) se dirige a:|Técnicos de sistemas|La alta dirección|Los ciudadanos|Los desarrolladores|B|Ofrece indicadores agregados para la toma de decisiones.
+13|Frente a una máquina virtual, un contenedor:|Incluye su propio kernel|Comparte el kernel del sistema anfitrión|Necesita un hipervisor de tipo 1|Es siempre más grande|B|Por eso arranca más rápido y ocupa menos.
+13|El fichero que describe cómo construir una imagen Docker es:|docker-compose.yml|Dockerfile|Makefile|manifest.json|B|Docker Compose define aplicaciones de varios contenedores.
+13|La unidad mínima de despliegue en Kubernetes es:|El contenedor|El pod|El nodo|El namespace|B|Un pod agrupa uno o varios contenedores.
+13|El almacén clave-valor donde Kubernetes guarda el estado del clúster es:|Redis|etcd|ZooKeeper|Consul|B|Forma parte del plano de control.
+13|En Kubernetes, el objeto que expone un conjunto de pods con una dirección estable es:|Deployment|Service|ConfigMap|Volume|B|El Deployment gestiona réplicas y actualizaciones.
+13|Una característica de los microservicios es:|Un único despliegue para toda la aplicación|El despliegue independiente de cada servicio|Una base de datos compartida obligatoria|No usar APIs|B|Cada servicio es autónomo.
+13|El componente que actúa como punto de entrada único para las peticiones a los microservicios es:|API Gateway|Load Balancer de capa 2|Service Registry|Message Broker|A|Gestiona enrutado, autenticación y limitación.
+13|El patrón que deja de llamar temporalmente a un servicio que está fallando es:|Saga|Circuit Breaker|Sidecar|Strangler|B|Evita fallos en cascada.
+13|Istio o Linkerd son ejemplos de:|Orquestadores|Service mesh|Registros de imágenes|Sistemas de ficheros|B|Gestionan la comunicación entre servicios.
+13|El escalado automático de pods por uso de CPU en Kubernetes lo hace:|HPA|PV|Ingress|kubelet|A|Horizontal Pod Autoscaler.
+13|La iniciativa que estandariza formatos de imagen y runtimes de contenedores es:|OCI|CNCF|W3C|IETF|A|Open Container Initiative.
+13|El patrón Strangler Fig se usa para:|Escalar bases de datos|Migrar gradualmente un monolito a microservicios|Cifrar comunicaciones|Hacer pruebas de carga|B|Se va sustituyendo el sistema antiguo por partes.
+14|¿Cuántas capas tiene el modelo OSI?|4|5|7|9|C|Física, enlace, red, transporte, sesión, presentación y aplicación.
+14|El establecimiento de una conexión TCP usa:|SYN, ACK|SYN, SYN-ACK, ACK|HELLO, ACK|SYN, FIN, ACK|B|Three-way handshake.
+14|UDP es un protocolo:|Orientado a conexión y fiable|No orientado a conexión y sin garantía de entrega|De capa de red|De enrutamiento|B|Útil para DNS, VoIP o streaming.
+14|El puerto estándar de DNS es:|21|25|53|110|C|Usa UDP y también TCP.
+14|Una dirección IPv6 tiene:|32 bits|64 bits|128 bits|256 bits|C|IPv4 tiene 32 bits.
+14|¿Cuántos hosts utilizables tiene una subred /26?|30|62|64|126|B|2^6 − 2 = 62.
+14|¿Cuál de estas direcciones NO es privada?|10.20.30.40|172.20.1.1|192.168.1.1|172.32.0.1|D|El rango privado es 172.16.0.0 a 172.31.255.255.
+14|ARP sirve para:|Obtener la MAC a partir de una IP|Obtener la IP a partir de un nombre|Asignar IP automáticamente|Enrutar paquetes|A|DNS resuelve nombres; DHCP asigna IP.
+14|Los mensajes de DHCP, en orden, son:|Discover, Offer, Request, Acknowledge|Request, Offer, Discover, Acknowledge|Hello, Offer, Accept, Done|Discover, Request, Offer, Acknowledge|A|DORA.
+14|La herramienta ping usa el protocolo:|TCP|UDP|ICMP|ARP|C|Mensajes echo request y echo reply.
+14|El campo TTL de un paquete IP sirve para:|Medir el ancho de banda|Evitar que un paquete circule indefinidamente|Cifrar el paquete|Indicar la prioridad|B|Cada router lo decrementa; a 0 se descarta.
+14|HTTP/3 funciona sobre:|TCP|QUIC sobre UDP|SCTP|ICMP|B|QUIC integra el cifrado TLS 1.3.
+15|AES es un algoritmo de cifrado:|Asimétrico|Simétrico por bloques|De hash|De firma|B|Bloques de 128 bits y claves de 128, 192 o 256 bits.
+15|La seguridad de RSA se basa en la dificultad de:|Calcular logaritmos discretos en curvas elípticas|Factorizar números grandes|Invertir funciones hash|Romper AES|B|ECC se basa en el logaritmo discreto en curvas elípticas.
+15|Para firmar digitalmente un documento, el firmante usa:|La clave pública del destinatario|Su propia clave privada sobre el hash del documento|Su clave pública|Una clave simétrica compartida|B|Cualquiera puede verificarla con la clave pública del firmante.
+15|Para enviar un mensaje que solo pueda leer el destinatario se cifra con:|La clave privada del emisor|La clave pública del destinatario|La clave privada del destinatario|Un hash|B|Solo el destinatario tiene la privada correspondiente.
+15|SHA-256 produce un resumen de:|128 bits|160 bits|256 bits|512 bits|C|SHA-1 produce 160 bits y MD5 128.
+15|El algoritmo Diffie-Hellman se usa para:|Firmar documentos|Acordar una clave secreta sobre un canal inseguro|Calcular hashes|Comprimir datos|B|Intercambio de claves.
+15|La inyección SQL se previene principalmente con:|Cifrado del disco|Consultas parametrizadas|Contraseñas largas|Copias de seguridad|B|Separan código y datos.
+15|XSS (Cross-Site Scripting) consiste en:|Inyectar scripts que se ejecutan en el navegador de otros usuarios|Saturar un servidor de peticiones|Interceptar tráfico Wi-Fi|Adivinar contraseñas|A|Se previene escapando la salida y con CSP.
+15|El principio de mínimo privilegio establece que:|Todos los usuarios son administradores|Cada usuario tiene solo los permisos imprescindibles|Los permisos se dan por antigüedad|No hay cuentas de servicio|B|Reduce el impacto de una cuenta comprometida.
+15|La norma que establece los requisitos de un Sistema de Gestión de Seguridad de la Información certificable es:|ISO/IEC 27001|ISO/IEC 27002|ISO 9001|ISO/IEC 20000|A|La 27002 es el código de buenas prácticas de controles.
+15|El malware que cifra los datos y pide un rescate es:|Spyware|Ransomware|Adware|Rootkit|B|Mitigación clave: copias de seguridad aisladas.
+15|MD5 se considera inseguro porque:|Es demasiado lento|Se pueden generar colisiones|Usa claves cortas|Es asimétrico|B|No debe usarse para firmas ni integridad.
+16|La libertad 0 del software libre, según la FSF, es la de:|Estudiar el código|Ejecutar el programa con cualquier propósito|Redistribuir copias|Distribuir versiones modificadas|B|Libertades 0 a 3: usar, estudiar y modificar, redistribuir, distribuir modificaciones.
+16|La licencia GPL se caracteriza por:|Ser permisiva sin condiciones|El copyleft: las obras derivadas deben distribuirse con la misma licencia|Prohibir el uso comercial|No permitir modificaciones|B|Licencia de la Free Software Foundation.
+16|La licencia MIT es:|Copyleft fuerte|Permisiva|Propietaria|De dominio público obligatorio|B|Permite incluso integrarla en software privativo.
+16|La licencia de software libre creada por la Comisión Europea es:|EUPL|GPL|MPL|BSD|A|European Union Public Licence.
+16|El Centro de Transferencia de Tecnología (CTT) sirve para:|Formar a funcionarios|Facilitar la reutilización de aplicaciones entre Administraciones|Registrar patentes|Certificar firmas|B|Previsto en el art. 158 de la Ley 40/2015.
+16|En España, los programas de ordenador se protegen mediante:|Patentes exclusivamente|Propiedad intelectual (derechos de autor)|Marcas registradas|Secreto industrial únicamente|B|Texto refundido de la Ley de Propiedad Intelectual (RDL 1/1996).
+16|Según la LPI, las ideas y principios en los que se basa un programa:|Están protegidos|No están protegidos|Se protegen 10 años|Solo se protegen si se registran|B|Se protege la expresión, no la idea.
+16|El usuario legítimo de un programa tiene derecho a:|Distribuir copias|Hacer una copia de seguridad|Venderlo|Modificarlo y comercializarlo|B|Art. 100 LPI.
+16|La licencia LGPL se diferencia de la GPL en que:|Prohíbe el uso comercial|Permite enlazar la biblioteca desde software no libre|No es copyleft en absoluto|Solo vale para documentación|B|Copyleft débil para bibliotecas.
+16|Una licencia que incluye una concesión explícita de patentes es:|MIT|Apache 2.0|BSD de 2 cláusulas|Creative Commons BY|B|Apache 2.0 concede licencia sobre las patentes del contribuyente.
+16|DRM se refiere a:|Un tipo de memoria|Tecnologías de gestión de derechos digitales|Un protocolo de red|Un estándar de firma|B|Controlan el uso de contenidos digitales.
+16|La duración general de los derechos de explotación de un autor persona física es:|Vida del autor y 50 años|Vida del autor y 70 años|100 años desde la creación|25 años|B|Regla general de la LPI.
+17|Según la NTI de Documento Electrónico, sus componentes son:|Contenido, firma y metadatos|Título, autor y fecha|Cuerpo, anexos e índice|Contenido y sello de tiempo|A|Norma Técnica de Interoperabilidad de Documento Electrónico.
+17|La integridad del expediente electrónico se garantiza mediante:|Una copia en papel|El índice electrónico firmado|Un CSV por documento|El registro de entrada|B|Art. 70 Ley 39/2015.
+17|La Ley 39/2015 prevé que cada Administración mantenga:|Un archivo electrónico único|Un archivo en papel por órgano|Un archivo en la nube privada|Un archivo por cada ministerio|A|Art. 17 Ley 39/2015.
+17|Un formato recomendado para la conservación a largo plazo de documentos es:|DOCX|PDF/A|HTML|ODT con macros|B|PDF/A es la norma ISO para archivo.
+17|Una solicitud presentada en el registro electrónico en día inhábil se entiende presentada:|Ese mismo día|A la primera hora del primer día hábil siguiente|Al último día hábil anterior|A las 00:00 del lunes siempre|B|Art. 31.2.b Ley 39/2015.
+17|El sistema que permite intercambiar asientos registrales entre Administraciones es:|SIR|SIA|DIR3|REA|A|Sistema de Interconexión de Registros.
+17|Las copias auténticas de documentos se regulan en la Ley 39/2015 en el artículo:|16|27|53|70|B|Validez y eficacia de las copias.
+17|La técnica que convierte una imagen de texto escaneado en texto editable es:|OCR|DMS|BPM|EDI|A|Reconocimiento óptico de caracteres.
+17|La fase del ciclo de vida documental en que se decide conservar o eliminar documentos es:|Captura|Valoración|Indexación|Digitalización|B|Determina plazos de conservación y acceso.
+17|El directorio común de unidades orgánicas y oficinas de las Administraciones es:|DIR3|SIR|SIA|Red SARA|A|Codifica unidades y oficinas.
+17|El registro electrónico general de cada Administración se regula en la Ley 39/2015 en el artículo:|14|16|21|43|B|Art. 16: registros.
+17|Un sistema ECM sirve para:|Gestionar contenidos y documentos de la organización|Monitorizar servidores|Cifrar comunicaciones|Gestionar nóminas|A|Enterprise Content Management.
+18|El aprendizaje supervisado se caracteriza por:|Usar datos etiquetados|No usar datos|Aprender solo por recompensas|Agrupar datos sin etiquetas|A|Por ejemplo, clasificación y regresión.
+18|K-means es un algoritmo de:|Clasificación supervisada|Clustering no supervisado|Aprendizaje por refuerzo|Regresión lineal|B|Agrupa en k clústeres por distancia a centroides.
+18|El aprendizaje por refuerzo se basa en:|Etiquetas manuales|Recompensas y penalizaciones según las acciones de un agente|Reglas fijas|Copiar datos de entrenamiento|B|El agente aprende una política interactuando con el entorno.
+18|El sobreajuste (overfitting) ocurre cuando un modelo:|Generaliza muy bien|Se ajusta demasiado a los datos de entrenamiento y generaliza mal|Tiene pocos parámetros|No ha sido entrenado|B|Se combate con regularización, más datos y validación.
+18|El algoritmo para entrenar redes neuronales propagando el error hacia atrás es:|Backpropagation|K-NN|Apriori|PageRank|A|Calcula gradientes para ajustar los pesos.
+18|La arquitectura Transformer se basa en:|Redes recurrentes|El mecanismo de atención|Árboles de decisión|Máquinas de soporte vectorial|B|Es la base de los grandes modelos de lenguaje.
+18|Que un modelo de lenguaje genere información falsa con apariencia verosímil se llama:|Sesgo|Alucinación|Sobreajuste|Deriva|B|Se mitiga, entre otros, con RAG.
+18|RAG (Retrieval-Augmented Generation) consiste en:|Entrenar desde cero|Recuperar documentos relevantes y aportarlos al modelo para generar la respuesta|Comprimir el modelo|Traducir código|B|Mejora la exactitud con fuentes propias.
+18|La exhaustividad (recall) mide:|De los predichos positivos, cuántos son correctos|De los positivos reales, cuántos detecta el modelo|El total de aciertos|El tiempo de respuesta|B|La precisión es la primera definición.
+18|La validación cruzada sirve para:|Acelerar el entrenamiento|Estimar cómo generaliza un modelo usando varias particiones de los datos|Etiquetar datos|Reducir dimensiones|B|Por ejemplo, k-fold.
+18|ReLU es:|Un optimizador|Una función de activación|Un tipo de red recurrente|Una métrica|B|f(x) = max(0, x).
+18|El test de Turing evalúa:|La velocidad de un ordenador|Si una máquina puede mostrar un comportamiento conversacional indistinguible del humano|La seguridad de un algoritmo|La complejidad de un programa|B|Propuesto por Alan Turing en 1950.

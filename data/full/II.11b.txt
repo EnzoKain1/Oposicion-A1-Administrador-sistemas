@@ -1,0 +1,180 @@
+## II.11
+### 4. Técnicas y herramientas de auditoría
+#### 4.1. Técnicas de obtención de evidencias
+- **Entrevistas**: con los responsables y usuarios de las áreas auditadas, para conocer el funcionamiento real de los procesos y controles; deben prepararse, documentarse y contrastarse con otras evidencias.
+- **Cuestionarios** y **listas de verificación** (*checklists*): baterías de preguntas estructuradas, normalmente basadas en una norma de referencia. Pueden ser **cerradas** o binarias (sí/no), **de rango** (puntuación de 1 a 5) o **abiertas**. Facilitan la sistematicidad y la comparación, pero deben completarse con otras pruebas.
+- **Observación directa** (inspección física): visitar las instalaciones, observar los procesos y la actuación del personal (por ejemplo, el control de accesos al CPD o la realización de las copias de seguridad).
+- **Revisión documental**: análisis de las políticas, normas, procedimientos, contratos, registros, actas, manuales, configuraciones y planes.
+- **Inspección y análisis de los registros** (*logs*) y de las **pistas de auditoría**.
+- **Revisión de las configuraciones** de los sistemas, bases de datos y dispositivos de red, comparándolas con las guías de bastionado (CCN-STIC, CIS Benchmarks).
+- **Reejecución** (*reperformance*): el auditor repite de forma independiente un control o un proceso para comprobar su resultado.
+- **Recálculo** y **conciliación** de datos.
+- **Confirmación externa**: obtener información directamente de terceros (proveedores).
+- **Muestreo**: selección de una **muestra** representativa de la población (transacciones, usuarios, cambios) para extraer conclusiones sobre el conjunto. Puede ser **estadístico** (aleatorio, sistemático, estratificado, por unidades monetarias; permite cuantificar el riesgo de muestreo) o **no estadístico** (de juicio, basado en el criterio del auditor).
+- **Análisis de flujos** y **diagramas** de los procesos y de los datos.
+- **Pruebas técnicas de seguridad** (ver 4.3).
+
+#### 4.2. Técnicas de auditoría asistidas por ordenador (TAAO)
+Las **técnicas de auditoría asistidas por ordenador** (**TAAO**, en inglés **CAAT**, *Computer-Assisted Audit Techniques*) son técnicas que utilizan el ordenador como herramienta para obtener y analizar las evidencias. Permiten analizar **el 100 % de las transacciones** en lugar de muestras, aumentan la eficiencia y la cobertura, y detectan anomalías y patrones.
+- **Software de auditoría generalizado** (GAS) y de **análisis de datos**: extracción, filtrado, estratificación, ordenación, detección de **duplicados** y **omisiones** (huecos en secuencias numéricas), cálculos estadísticos, **ley de Benford** (para detectar anomalías en la distribución de los dígitos de cifras financieras), cruces de ficheros y comparaciones. Herramientas: **ACL** (hoy **Diligent/HighBond**), **IDEA** (CaseWare), **TeamMate Analytics**, Arbutus; y, de forma general, SQL, **Python** (pandas), R, **Excel** y herramientas de BI (Power BI).
+- **Datos de prueba** (*test data*): el auditor introduce **transacciones ficticias** (correctas e incorrectas) en el sistema para verificar que los controles de la aplicación funcionan (que aceptan las válidas y rechazan las erróneas).
+- **Instalación de prueba integrada** (*Integrated Test Facility*, **ITF**): se crea una **entidad ficticia** (un departamento o cliente ficticio) en el sistema de producción y se procesan transacciones de prueba junto con las reales.
+- **Simulación paralela**: el auditor procesa los datos reales con un **programa propio** que simula la lógica de la aplicación y compara los resultados con los obtenidos por el sistema.
+- **Reprocesamiento** controlado: volver a procesar los datos con una versión controlada del programa.
+- **Módulos de auditoría integrados** (*Embedded Audit Modules*) y **SCARF** (*System Control Audit Review File*): rutinas incluidas en las aplicaciones que registran continuamente las transacciones que cumplen determinados criterios para su revisión por el auditor (base de la **auditoría continua**).
+- **Instantáneas** (*snapshot*): captura de imágenes de las transacciones en distintos puntos del proceso.
+- **Trazado** (*tracing*) y **mapeo** (*mapping*) de los programas: seguimiento de la ejecución de las instrucciones y de las partes del código que se ejecutan.
+- **Revisión del código fuente** y comparación de versiones de los programas (para comprobar que el código en producción es el autorizado).
+- **Software de análisis de registros** y correlación de eventos (**SIEM**).
+
+#### 4.3. Herramientas y pruebas técnicas de auditoría de seguridad
+- **Escáneres de vulnerabilidades**: identifican vulnerabilidades conocidas y configuraciones inseguras en sistemas, redes y aplicaciones: **Nessus**, **OpenVAS/Greenbone**, **Qualys**, Rapid7, y para aplicaciones web **OWASP ZAP**, **Burp Suite**, Acunetix, Nikto.
+- **Exploración de redes y puertos**: **Nmap**, Masscan.
+- **Análisis de tráfico**: **Wireshark**, tcpdump.
+- **Pruebas de intrusión** (*penetration testing*, *pentesting*): **simulación controlada de ataques reales** para identificar y **explotar** vulnerabilidades, evaluando el impacto real. Requieren **autorización expresa por escrito** y unas **reglas de enfrentamiento** (alcance, horarios, técnicas permitidas). Tipos según la información de partida: **caja negra** (sin información previa, como un atacante externo), **caja blanca** (con información completa: arquitectura, código, credenciales) y **caja gris** (información parcial). Según el origen: **externas** (desde Internet) e **internas** (desde la red interna, simulando a un empleado o a un atacante que ya ha entrado). Fases (según **PTES**): acuerdos previos, recopilación de información (**reconocimiento**, OSINT), modelado de amenazas, **análisis de vulnerabilidades**, **explotación**, **postexplotación** (escalada de privilegios, movimiento lateral, persistencia) e **informe**. Herramientas: **Metasploit**, Kali Linux, Burp Suite, BloodHound (Active Directory), Hashcat y John the Ripper (contraseñas).
+- **Ejercicios de equipo rojo** (*red team*): simulación de un adversario real con objetivos concretos, de forma sigilosa, para evaluar también la **capacidad de detección y respuesta** del **equipo azul** (*blue team*); ejercicios **purple team** de colaboración entre ambos. En el sector financiero, el marco **TIBER-EU** y las pruebas de penetración basadas en amenazas de **DORA**.
+- **Auditoría de aplicaciones**: revisión de código seguro con **análisis estático** (**SAST**: SonarQube, Checkmarx, Semgrep), **dinámico** (**DAST**), **interactivo** (IAST) y de **composición** del software (**SCA**: dependencias vulnerables); metodologías **OWASP**: **OWASP Top 10** (riesgos más críticos de las aplicaciones web: control de acceso roto, fallos criptográficos, inyección, diseño inseguro, configuración incorrecta…), **OWASP ASVS** (estándar de verificación de la seguridad de las aplicaciones) y la **guía de pruebas OWASP** (WSTG).
+- **Revisión de la configuración** de Active Directory (PingCastle, Purple Knight), de la nube (herramientas **CSPM**, Prowler, ScoutSuite) y de los sistemas (**CLARA** del CCN, **CIS-CAT**, Lynis).
+- **Ingeniería social**: campañas de *phishing* simulado para evaluar la concienciación del personal.
+- **Herramientas de gestión de la auditoría**: planificación, papeles de trabajo electrónicos, seguimiento de las recomendaciones (TeamMate+, AuditBoard, módulos de las plataformas **GRC**); y, para el ENS, las herramientas del CCN (**INES**, **AMPARO**, **PILAR**).
+- **Herramientas forenses**: para la adquisición y el análisis de evidencias digitales con garantía de la **cadena de custodia** (FTK, EnCase, Autopsy, Volatility) (ver tema II.13).
+
+### 5. Normas y estándares
+#### 5.1. Normas de auditoría
+- **ISO 19011:2018** (*Directrices para la auditoría de los sistemas de gestión*): norma de referencia para auditar **cualquier sistema de gestión** (calidad, medio ambiente, seguridad de la información). Establece los **principios** de la auditoría, la **gestión de un programa de auditoría**, la **realización** de las auditorías (inicio, preparación, realización, preparación del informe, finalización y seguimiento) y la **competencia y evaluación de los auditores**. Distingue las auditorías de **primera parte** (internas), de **segunda parte** (de un cliente a su proveedor) y de **tercera parte** (por organismos independientes, como las de certificación).
+- **ISO/IEC 17021-1**: requisitos para los **organismos que realizan la auditoría y la certificación** de los sistemas de gestión. **ISO/IEC 27006** la particulariza para los organismos que certifican SGSI.
+- **ISO/IEC 27007**: directrices para la **auditoría de los sistemas de gestión de la seguridad de la información (SGSI)** (complementa la ISO 19011).
+- **ISO/IEC TS 27008**: directrices para la **evaluación de los controles** de seguridad de la información (auditoría técnica de los controles).
+- **Estándares de ISACA**: el marco **ITAF** (*Information Technology Assurance Framework*), con **estándares generales**, **de desempeño** y **de información**, y **directrices** para la auditoría y el aseguramiento de los sistemas de información; el **Código de Ética Profesional** de ISACA.
+- **Normas del Instituto de Auditores Internos (IIA)**: las **Normas Globales de Auditoría Interna** (*Global Internal Audit Standards*, vigentes desde enero de 2025) y las guías **GTAG** (*Global Technology Audit Guides*) sobre auditoría de las TI.
+- **Informes de aseguramiento de servicios externalizados**: **ISAE 3402** (norma internacional del IAASB para los informes sobre los **controles de una organización de servicios** relevantes para la información financiera de sus clientes) y su equivalente estadounidense **SSAE 18**, con los informes **SOC 1**, **SOC 2** (controles de **seguridad, disponibilidad, integridad del procesamiento, confidencialidad y privacidad**, según los criterios de servicios de confianza del AICPA) y **SOC 3** (versión pública de SOC 2). Los informes **tipo I** evalúan el diseño de los controles en una fecha y los **tipo II**, su eficacia operativa durante un periodo. **ISAE 3000** regula los encargos de aseguramiento distintos de la auditoría financiera.
+- **Normas de auditoría del sector público**: las **ISSAI** (*International Standards of Supreme Audit Institutions*) de la **INTOSAI**, con guías específicas de auditoría de las TI; en España, las **Normas de Auditoría del Sector Público** de la **Intervención General de la Administración del Estado (IGAE)**, las **Normas de Fiscalización** del **Tribunal de Cuentas** y las **Normas Técnicas de Auditoría** del ICAC para la auditoría de cuentas (adaptación de las NIA).
+
+#### 5.2. Marcos de referencia (criterios)
+- **COBIT 2019** (ISACA): **marco de gobierno y gestión de la información y la tecnología** de la empresa. Distingue entre **gobierno** (evaluar, orientar y supervisar, responsabilidad del consejo) y **gestión** (planificar, construir, ejecutar y supervisar). Define **40 objetivos de gobierno y gestión** agrupados en cinco dominios: **EDM** (*Evaluar, Orientar y Supervisar*), **APO** (*Alinear, Planificar y Organizar*), **BAI** (*Construir, Adquirir e Implementar*), **DSS** (*Entregar, dar Servicio y Soporte*) y **MEA** (*Supervisar, Evaluar y Valorar*), y un modelo de **capacidad** de los procesos (niveles 0 a 5) basado en **CMMI**. Es el marco de referencia por excelencia para la **auditoría de sistemas de información**.
+- **ISO/IEC 38500**: norma de **gobierno corporativo de las TI**, con seis principios (responsabilidad, estrategia, adquisición, rendimiento, conformidad y comportamiento humano) y el modelo **evaluar-dirigir-supervisar**.
+- **ISO/IEC 27001 y 27002**: requisitos y controles de los **SGSI**; la **ISO/IEC 27001** es **certificable** y exige realizar **auditorías internas** periódicas y **revisiones por la dirección**.
+- **ISO/IEC 27701**: extensión de la 27001 para los **sistemas de gestión de la privacidad de la información** (PIMS), certificable; su edición de 2025 puede implantarse de forma independiente.
+- **ISO/IEC 20000-1**: **gestión de los servicios de TI**, certificable, alineada con **ITIL** (*Information Technology Infrastructure Library*, versión **ITIL 4**), que recoge las buenas prácticas de gestión de los servicios (gestión de incidencias, problemas, cambios, configuración, niveles de servicio, capacidad, disponibilidad, continuidad).
+- **ISO 22301** (continuidad del negocio), **ISO 9001** (calidad), **ISO/IEC 25000** (**SQuaRE**, calidad del producto software) y **CMMI** (madurez de los procesos de desarrollo).
+- **NIST**: el **Marco de Ciberseguridad (CSF 2.0)** y el catálogo de controles **SP 800-53**, con la guía de evaluación de controles **SP 800-53A**.
+- **CIS Controls** (18 controles críticos de seguridad priorizados) y **CIS Benchmarks** (guías de configuración segura).
+- **PCI DSS** (seguridad de los datos de tarjetas de pago), **COSO** (control interno), **OWASP** (seguridad de las aplicaciones).
+- **Normativa española**: **Esquema Nacional de Seguridad**, **Esquema Nacional de Interoperabilidad**, **RGPD** y **LOPDGDD**, y las guías **CCN-STIC** de la serie 800.
+
+### 6. Auditoría del ENS y de protección de datos
+#### 6.1. La auditoría del Esquema Nacional de Seguridad
+**Marco normativo**:
+- El **Real Decreto 311/2022**, de 3 de mayo, por el que se regula el **Esquema Nacional de Seguridad** (que sustituyó al RD 3/2010), establece en su **artículo 31** (*Auditoría de la seguridad*) y en el **anexo III** (*Auditoría de la seguridad*) el régimen de la auditoría.
+- **Resolución de 27 de marzo de 2018**, de la Secretaría de Estado de Función Pública, por la que se aprueba la **Instrucción Técnica de Seguridad (ITS) de Auditoría de la Seguridad de los Sistemas de Información**.
+- **Resolución de 13 de octubre de 2016** por la que se aprueba la **ITS de conformidad con el ENS**, que regula la **declaración** y la **certificación de conformidad** y el uso de los **distintivos**.
+- **Guías del CCN**: **CCN-STIC 802** (*Auditoría del ENS*), **CCN-STIC 808** (*Verificación del cumplimiento del ENS*, con listas de comprobación de las medidas), **CCN-STIC 809** (*Declaración y certificación de conformidad con el ENS y distintivos de cumplimiento*), CCN-STIC 804 (guía de implantación) y CCN-STIC 803 (valoración de los sistemas).
+
+**Obligación de auditar** (art. 31 RD 311/2022):
+- Los sistemas de información comprendidos en el ámbito del ENS deben ser objeto de una **auditoría regular ordinaria**, **al menos cada dos años**, que verifique el **cumplimiento de los requisitos del ENS**.
+- Con carácter **extraordinario**, debe realizarse una auditoría siempre que se produzcan **modificaciones sustanciales** en el sistema que puedan repercutir en las medidas de seguridad requeridas. Esta auditoría extraordinaria **determina la fecha de cómputo** para el cálculo de los dos años de la siguiente auditoría ordinaria.
+- El plazo de dos años podrá **extenderse durante tres meses** cuando concurran impedimentos de fuerza mayor no imputables a la entidad.
+
+**Conformidad según la categoría del sistema** (anexo III y art. 38):
+- **Categoría BÁSICA**: solo requiere una **autoevaluación** para su **declaración de conformidad**, realizada por el mismo personal que administra el sistema o en quien se delegue, aunque **puede someterse a auditoría formal** de forma voluntaria (y debe hacerlo si es un proveedor del sector público que lo exige).
+- **Categorías MEDIA y ALTA**: requieren una **auditoría formal** para obtener la **certificación de conformidad**, realizada por **entidades de certificación acreditadas** por la **Entidad Nacional de Acreditación (ENAC)** conforme a la norma ISO/IEC 17065 o, en el caso de las Administraciones, por **órganos de auditoría técnica** del propio sector público con la independencia y competencia necesarias.
+- Las entidades del sector público deben **publicar** en sus sedes electrónicas las **declaraciones y certificaciones de conformidad**, y pueden exhibir los **distintivos de conformidad** con el ENS. Los **proveedores** del sector público (incluidos los de servicios en la nube) deben estar certificados en la categoría que corresponda al sistema al que dan servicio.
+
+**Contenido y requisitos de la auditoría** (anexo III):
+- La auditoría se realizará en función de la **categoría** del sistema y, en su caso, del **perfil de cumplimiento específico**, y verificará:
+  - que la **política de seguridad** define los roles y funciones de los responsables de la información, los servicios, los activos y la seguridad del sistema de información;
+  - que existen **procedimientos para la resolución de conflictos** entre dichos responsables;
+  - que se han designado las personas para dichos roles con la debida **segregación de funciones**;
+  - que se ha realizado un **análisis de riesgos**, con revisión y aprobación periódica;
+  - que se cumplen las recomendaciones de protección descritas en el **anexo II** (**medidas de seguridad**), en función de las condiciones de aplicación en cada caso;
+  - que existe un **sistema de gestión de la seguridad de la información**, documentado y con un proceso regular aprobado por la dirección.
+- La auditoría se basará en la existencia de **evidencias** que permitan sustentar objetivamente el cumplimiento de los puntos anteriores, y se realizará conforme a una **metodología reconocida**.
+- **Requisitos del auditor**: independencia, competencia técnica y conocimiento del ENS.
+- **Informe de auditoría**: dictaminará sobre el **grado de cumplimiento** del ENS, identificará los **hallazgos** de cumplimiento e incumplimiento detectados, e incluirá los **criterios metodológicos** de auditoría utilizados, el **alcance** y el **objetivo** de la auditoría, y los datos, hechos y observaciones en que se basen las conclusiones formuladas. Las **no conformidades** se clasifican en **mayores** y **menores**, y se recogen **observaciones**. El dictamen puede ser **favorable**, **favorable con no conformidades** (que obliga a presentar un **plan de acciones correctivas** en un plazo determinado) o **desfavorable**.
+- **Destinatarios**: los informes de auditoría serán presentados al **responsable del sistema** y al **responsable de la seguridad**, que los **analizarán** y presentarán sus **conclusiones** al **responsable de la información y del servicio**, para que **adopten las medidas correctoras** adecuadas.
+- En el caso de los sistemas de categoría **ALTA**, visto el dictamen de auditoría y atendiendo a una eventual **gravedad de las deficiencias** encontradas, el responsable del sistema podrá **suspender temporalmente** el tratamiento de informaciones, la prestación de servicios o la total operación del sistema, hasta su adecuada subsanación o mitigación.
+- Los informes de auditoría podrán ser requeridos por los responsables de cada organización y por el **CCN**.
+- Las entidades deben, además, informar del estado de su seguridad a través de la herramienta **INES** (art. 32) y notificar los **incidentes** que tengan un impacto significativo al **CCN-CERT** (art. 33).
+
+**Proceso de auditoría ENS** (CCN-STIC 802): planificación (alcance, categoría, declaración de aplicabilidad, perfil de cumplimiento), revisión de la documentación (política de seguridad, normativa, procedimientos, análisis de riesgos, declaración de aplicabilidad), trabajo de campo (verificación de las medidas del **marco organizativo** [org], **marco operacional** [op] y **medidas de protección** [mp] mediante entrevistas, inspección y pruebas técnicas), y elaboración del informe con el dictamen.
+
+#### 6.2. La auditoría de protección de datos
+**Fundamento normativo**:
+- El **RGPD** no impone con carácter general una auditoría periódica obligatoria, pero el principio de **responsabilidad proactiva** (art. 5.2 y art. 24) exige al responsable **poder demostrar** el cumplimiento, y las auditorías son el medio natural para ello.
+- El **art. 32.1.d) RGPD** incluye entre las medidas de seguridad "un **proceso de verificación, evaluación y valoración regulares de la eficacia** de las medidas técnicas y organizativas para garantizar la seguridad del tratamiento".
+- El **art. 28.3.h) RGPD** obliga al **encargado del tratamiento** a poner a disposición del responsable la información necesaria para demostrar el cumplimiento y a **permitir y contribuir a la realización de auditorías, incluidas inspecciones**, por parte del responsable o de otro auditor autorizado por él.
+- El **art. 39 RGPD** atribuye al **delegado de protección de datos** la función de **supervisar el cumplimiento**, incluida la asignación de responsabilidades, la concienciación y formación del personal y las **auditorías correspondientes**.
+- Las **autoridades de control** (la **AEPD**) tienen poderes de investigación que incluyen llevar a cabo **investigaciones en forma de auditorías de protección de datos** (art. 58.1.b RGPD), y la AEPD realiza **planes de auditoría preventiva** de oficio sobre sectores determinados.
+- Los **mecanismos de certificación**, sellos y marcas (arts. 42 y 43 RGPD), otorgados por organismos de certificación acreditados, sirven para demostrar el cumplimiento, y los **códigos de conducta** (art. 40) prevén mecanismos de supervisión.
+- En el **sector público**, las medidas de seguridad aplicables a los tratamientos de datos personales son las del **ENS** (disposición adicional primera de la LOPDGDD), por lo que la auditoría del ENS cubre la seguridad de los tratamientos.
+
+**Objetivos y contenido** de una auditoría de protección de datos (guías de la AEPD, como la *Guía de auditoría de protección de datos* y las listas de verificación para el cumplimiento):
+- **Gobierno y organización**: designación y posición del **DPD**, asignación de responsabilidades, políticas de protección de datos, formación y concienciación del personal.
+- **Registro de actividades de tratamiento** (o, en el sector público, el **inventario público**): existencia, completitud y actualización.
+- **Licitud**: base jurídica de cada tratamiento, gestión del **consentimiento**, tratamiento de las **categorías especiales**.
+- **Principios**: limitación de la finalidad, **minimización**, exactitud, **plazos de conservación** y supresión.
+- **Transparencia**: contenido y forma de la **información** a los interesados (cláusulas, información por capas).
+- **Derechos de los interesados**: procedimientos para atender el **acceso, rectificación, supresión, oposición, limitación y portabilidad**, y cumplimiento de los plazos.
+- **Encargados del tratamiento**: existencia de **contratos** conformes al art. 28 y supervisión de los encargados.
+- **Transferencias internacionales**: identificación y garantías aplicadas.
+- **Análisis de riesgos** de los tratamientos y **evaluaciones de impacto (EIPD)** cuando sean obligatorias; consulta previa.
+- **Protección de datos desde el diseño y por defecto**.
+- **Medidas de seguridad** técnicas y organizativas (control de accesos, cifrado, copias de seguridad, registro de accesos, seudonimización).
+- **Gestión de las brechas de seguridad**: procedimiento, registro y notificación a la AEPD en **72 horas** y a los interesados cuando proceda.
+- **Tratamientos específicos**: videovigilancia, control laboral, sistemas de denuncias internas.
+- El resultado es un **informe** con el **grado de cumplimiento**, las deficiencias y un **plan de adecuación** priorizado.
+
+**Normas y herramientas**: la **ISO/IEC 27701** (gestión de la privacidad), la **ISO/IEC 29100** (marco de privacidad), la **ISO/IEC 29134** (evaluación de impacto en la privacidad), las herramientas de la AEPD (**Facilita RGPD**, **Gestiona EIPD**, Evalúa_Riesgo RGPD) y el **Esquema de Certificación de Delegados de Protección de Datos de la AEPD** (**AEPD-DPD**), que acredita la competencia de los DPD a través de entidades certificadoras acreditadas por ENAC.
+
+### 7. Auditoría de la seguridad física
+#### 7.1. Objetivos y alcance
+La **auditoría de la seguridad física** evalúa las medidas destinadas a **proteger las instalaciones, los equipos, los soportes y las personas** frente a las amenazas **físicas y ambientales**: accesos no autorizados, robo, sabotaje, incendio, inundación, fallos del suministro eléctrico y de la climatización, desastres naturales, interferencias electromagnéticas. Su objetivo es garantizar la **disponibilidad**, la **integridad** y la **confidencialidad** de los sistemas mediante una protección adecuada del entorno físico, especialmente de los **centros de proceso de datos (CPD)**.
+
+**Normativa y referencias**: las medidas de **protección de las instalaciones e infraestructuras** del **ENS** (**mp.if**: áreas separadas y con control de acceso, identificación de las personas, acondicionamiento de los locales, energía eléctrica, protección frente a incendios, protección frente a inundaciones, registro de entrada y salida de equipamiento), los controles **físicos** del **anexo A de la ISO/IEC 27001** (tema 7, con 14 controles: perímetros de seguridad física, entrada física, seguridad de oficinas, despachos e instalaciones, **supervisión de la seguridad física**, protección contra las amenazas físicas y ambientales, trabajo en áreas seguras, puesto de trabajo despejado y pantalla limpia, ubicación y protección de los equipos, seguridad de los activos fuera de las instalaciones, soportes de almacenamiento, servicios de suministro, seguridad del cableado, mantenimiento de los equipos y eliminación o reutilización segura de los equipos), las normas **ANSI/TIA-942** y **EN 50600** (diseño de centros de datos) y la clasificación **Tier** del **Uptime Institute**, las normas de protección contra incendios (**Reglamento de instalaciones de protección contra incendios**, **RD 513/2017**), la norma **UNE-EN 1047** (cámaras y armarios resistentes al fuego para soportes de datos) y la normativa de **seguridad privada**.
+
+#### 7.2. Aspectos que se revisan
+**Ubicación y construcción del CPD**:
+- **Emplazamiento**: alejado de zonas con riesgo de **inundación** (no en sótanos ni bajo instalaciones de agua), de **riesgos industriales**, de vías de tráfico intenso y de fuentes de **interferencias electromagnéticas**; preferiblemente sin ventanas exteriores ni señalización que revele su función.
+- **Construcción**: materiales **resistentes e ignífugos**, sectorización frente a incendios, puertas de seguridad, **suelo técnico** elevado (para el cableado y la distribución del aire) y **falso techo**, capacidad de carga del suelo, protección frente a vibraciones, estanqueidad.
+
+**Control de accesos físicos**:
+- **Perímetros de seguridad** concéntricos (edificio, planta, sala, armario) y **zonas de seguridad** según la sensibilidad.
+- **Sistemas de control de acceso**: tarjetas, códigos, **biometría**, **doble factor**, esclusas o *mantraps* (que impiden el paso de más de una persona, *tailgating*).
+- **Registro de accesos** (quién, cuándo y por qué), revisado periódicamente; **lista de personas autorizadas** actualizada y revisión de las bajas.
+- **Visitantes** y personal externo: identificación, registro, **acompañamiento** permanente.
+- **Vigilancia**: personal de seguridad, **videovigilancia** (CCTV) con grabación y conservación conforme a la normativa de protección de datos, **detección de intrusión** y alarmas conectadas a una central.
+- **Control de entrada y salida** de equipos y soportes.
+- **Política de puesto despejado y pantalla limpia** en las oficinas.
+
+**Suministro eléctrico**:
+- **Sistemas de alimentación ininterrumpida (SAI/UPS)** dimensionados para la carga, con baterías revisadas y autonomía suficiente para el arranque del grupo electrógeno o la parada ordenada.
+- **Grupos electrógenos** con combustible para un periodo determinado, probados periódicamente con carga.
+- **Redundancia** (alimentación por dos acometidas o compañías, configuraciones N+1 o 2N), **cuadros eléctricos** independientes, **protección frente a sobretensiones** y **tomas de tierra**.
+
+**Climatización y condiciones ambientales**:
+- **Sistemas de climatización** redundantes, con control de **temperatura** (rangos recomendados por **ASHRAE**, en torno a 18-27 °C a la entrada de los equipos) y de **humedad**.
+- Organización en **pasillos fríos y calientes**, contención de pasillos.
+- **Sensores** de temperatura, humedad y fugas de agua, con alarmas.
+- Monitorización mediante sistemas **DCIM** (*Data Center Infrastructure Management*).
+
+**Protección contra incendios**:
+- **Detección temprana**: detectores de humo y temperatura, sistemas de **detección por aspiración** (VESDA) de alta sensibilidad.
+- **Extinción**: sistemas **automáticos** por **gases** que no dañan los equipos ni dejan residuos: **gases inertes** (IG-541/Inergen, IG-55, argón, nitrógeno, que reducen el oxígeno) o **agentes químicos** (**FK-5-1-12/Novec 1230**, HFC-227ea/FM-200); el **halón** está prohibido por dañar la capa de ozono. **Agua nebulizada** (*water mist*). **Extintores manuales** de CO₂ adecuados para equipos eléctricos. Los sistemas de rociadores de agua convencionales no se recomiendan en las salas de equipos.
+- **Pulsadores** de disparo y paro, alarmas, señalización, **planes de evacuación**, formación del personal y **mantenimiento** periódico según la normativa.
+- **Almacenamiento ignífugo** de los soportes (armarios ignífugos) y **materiales combustibles** fuera de la sala.
+
+**Protección frente al agua**: ubicación adecuada, **sensores de inundación**, drenajes, ausencia de tuberías de agua sobre los equipos.
+
+**Cableado**: **cableado estructurado** ordenado, etiquetado y documentado, **canalizaciones** protegidas, separación entre los cables de datos y de energía, protección frente a la **interceptación** y el daño (cajas cerradas, conductos), redundancia de las acometidas de comunicaciones por caminos físicos distintos.
+
+**Equipos y soportes**:
+- **Inventario** de los equipos y su ubicación.
+- **Mantenimiento** preventivo de los equipos y de las instalaciones, con registro de las intervenciones.
+- **Protección de los equipos fuera de las instalaciones** (portátiles, teletrabajo).
+- **Gestión de los soportes** de información: etiquetado, almacenamiento seguro, transporte con protección, y **borrado seguro o destrucción** certificada al final de su vida útil (desmagnetización, trituración), según las guías del CCN (**CCN-STIC 305**, destrucción y sanitización de soportes).
+- **Protección frente a las emanaciones** electromagnéticas (**TEMPEST**) para los sistemas que manejan información clasificada.
+
+**Continuidad**: existencia de un **centro de respaldo** alejado geográficamente, **copias de seguridad** custodiadas en una ubicación externa segura, y **pruebas** periódicas de los planes de contingencia y recuperación.
+
+#### 7.3. Técnicas específicas
+La auditoría de la seguridad física se basa especialmente en la **inspección visual** de las instalaciones, la **revisión de la documentación** (planos, contratos de mantenimiento, certificados de las instalaciones, registros de acceso y de las pruebas de los SAI, grupos electrógenos y sistemas de extinción), las **entrevistas** con el personal de seguridad y de mantenimiento, las **pruebas** de los controles (intentos de acceso, comprobación de las alarmas, revisión de las grabaciones) y las **listas de verificación** basadas en las medidas del ENS, la ISO 27002 y la TIA-942.

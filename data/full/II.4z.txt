@@ -1,0 +1,40 @@
+## II.4
+### 8. Ampliación: detalles que suelen preguntarse
+- **Tipos de OLAP:**
+  - **ROLAP:** sobre base de datos relacional.
+  - **MOLAP:** multidimensional.
+  - **HOLAP:** híbrido; a veces se cita como MROLAP, porque almacena en relacional y en multidimensional.
+  - **DOLAP:** de escritorio.
+  - **WOLAP:** web.
+  - **SOLAP:** espacial.
+  - **RTOLAP:** en tiempo real.
+
+  No existe el «BOLAP».
+- **Servidores OLAP** conocidos: Microsoft SQL Server Analysis Services, Oracle Essbase y Oracle OLAP, Mondrian (Pentaho), icCube, SAP BW y Apache Kylin.
+- **ETL:** herramientas para **extraer** datos de diversos orígenes, **transformarlos** (limpieza, homogeneización, agregación) y **cargarlos** en un destino, normalmente un almacén de datos. Ejemplos: Pentaho Data Integration (Kettle), Talend, Informatica PowerCenter, SSIS y Apache NiFi.
+- **Herramientas de minería de datos:** emplean búsqueda de **asociaciones**, **patrones secuenciales**, **agrupamiento** (clustering), **clasificación** y **predicción**. Ejemplos: Weka, KNIME, RapidMiner, R y Python (scikit-learn).
+- **Databricks Lakehouse Platform:** plataforma colaborativa en la nube basada en **Apache Spark** para analítica de big data e IA, con cuadernos compartidos y la arquitectura **lakehouse** (Delta Lake).
+- **Diagramas de flujo de datos (DFD):** sus elementos son procesos, flujos, almacenes y entidades externas. Todo flujo debe **pasar por un proceso**, así que **no son posibles** los flujos almacén-almacén, entidad externa-almacén ni entidad externa-entidad externa.
+
+### 9. Profundización: inteligencia de negocio
+- **Arquitectura de BI:**
+  - 1. fuentes (OLTP, ficheros, externas);
+  - 2. **ETL/ELT** y área de *staging*;
+  - 3. **almacén de datos** (y ODS);
+  - 4. **data marts**;
+  - 5. **cubos OLAP**;
+  - 6. capa de presentación: **informes**, **cuadros de mando**, análisis *ad hoc* y minería de datos.
+
+  Todo ello se apoya en los **metadatos** y la gobernanza del dato.
+- **Inmon frente a Kimball:** **Inmon** es *top-down*: un **almacén corporativo normalizado (3FN)** del que se derivan *data marts* dependientes. **Kimball** es *bottom-up*: **modelos dimensionales** (estrella) en *data marts* integrados mediante el **bus de dimensiones conformadas**.
+- **Las 12 reglas de Codd para OLAP** (1993): vista conceptual multidimensional, transparencia, accesibilidad, rendimiento consistente, arquitectura cliente-servidor, dimensionalidad genérica, manejo de matrices dispersas, soporte multiusuario, operaciones entre dimensiones sin restricciones, manipulación intuitiva, informes flexibles y dimensiones y niveles de agregación ilimitados.
+- **FASMI (Pendse):** OLAP es *Fast Analysis of Shared Multidimensional Information*.
+- **Cuadro de Mando Integral (Kaplan y Norton, 1992):**
+  - cuatro perspectivas: **financiera**, **del cliente**, **de procesos internos** y **de aprendizaje y crecimiento**;
+  - **mapa estratégico** con relaciones causa-efecto;
+  - para cada objetivo, indicadores de **resultado** (*lagging*) y de **actuación** (*leading*), metas e iniciativas.
+
+  En el sector público se adapta poniendo al **ciudadano** y la misión en la cima.
+- **Tipos de cuadros de mando:** **estratégico** (alta dirección), **táctico** (mandos intermedios) y **operativo** (seguimiento diario).
+- **DSS (sistemas de soporte a las decisiones):** ayudan a decisiones semiestructuradas con modelos y simulación (análisis *what-if*). **EIS (sistemas de información ejecutiva):** información resumida y gráfica para la alta dirección, con capacidad de profundizar (*drill-down*). Otros sistemas: **GDSS** (decisiones en grupo) y **sistemas expertos**.
+- **Herramientas de BI:** Power BI, Tableau, Qlik, Oracle Analytics, SAP BusinessObjects, Pentaho, Metabase y Apache Superset.

@@ -1,0 +1,430 @@
+## 1
+### Constitución Española de 1978
+- Aprobada por las Cortes el 31/10/1978, ratificada en **referéndum el 6/12/1978**, sancionada el 27/12 y publicada y en vigor el **29/12/1978**.
+- Estructura: Preámbulo, **Título Preliminar + 10 títulos**, 169 artículos, disposiciones adicionales, transitorias, derogatoria y final.
+- Derechos con recurso de **amparo**: art. 14, Sección 1ª del Capítulo II (arts. 15-29) y objeción de conciencia (30.2) (art. 53.2).
+- Reforma: arts. 166-169. El procedimiento agravado (art. 168) protege el Título Preliminar, la Sección 1ª del Cap. II del Título I y el Título II.
+### Cortes Generales
+- **Congreso**: entre 300 y 400 diputados (art. 68); la LOREG fija 350. Mandato de 4 años.
+- **Senado**: cámara de representación territorial (art. 69).
+- Leyes orgánicas: **mayoría absoluta del Congreso** en votación final sobre el conjunto (art. 81).
+- Iniciativa legislativa popular: **500.000 firmas**; excluidas materias de ley orgánica, tributarias, internacionales y prerrogativa de gracia (art. 87.3).
+- Real Decreto-ley: convalidación o derogación por el Congreso en **30 días** (art. 86).
+### Gobierno y control
+- Composición: Presidente, Vicepresidentes en su caso, Ministros y demás miembros que establezca la ley (art. 98).
+- **Cuestión de confianza** (art. 112): la plantea el Presidente; se otorga por **mayoría simple**.
+- **Moción de censura** (art. 113): la propone al menos **1/10 de los diputados** con candidato; se aprueba por **mayoría absoluta**.
+- **Tribunal Constitucional**: 12 magistrados, 9 años, renovación por tercios cada 3 años (art. 159).
+- Defensor del Pueblo: alto comisionado de las Cortes, elegido por 5 años (art. 54).
+
+## 2
+### Transparencia (Ley 19/2013)
+- Tres ejes: **publicidad activa**, **derecho de acceso** a la información pública y **buen gobierno**.
+- La solicitud de acceso **no necesita motivarse** (art. 17.3).
+- Plazo para resolver: **1 mes**, ampliable otro mes (art. 20.1). Silencio: **desestimatorio** (art. 20.4).
+- Límites del art. 14: seguridad nacional, defensa, relaciones exteriores, seguridad pública, investigación de ilícitos, intereses económicos y comerciales, secreto profesional, propiedad intelectual, etc. Además, protección de datos (art. 15).
+- Reclamación ante el **Consejo de Transparencia y Buen Gobierno**: potestativa y previa al contencioso, en 1 mes (art. 24).
+### Igualdad y no discriminación
+- **LO 3/2007**, igualdad efectiva de mujeres y hombres. Composición equilibrada: ningún sexo **por encima del 60% ni por debajo del 40%**. Informe de impacto de género en proyectos normativos (art. 19).
+- **LO 1/2004**: medidas de protección integral contra la violencia de género.
+- **Ley 15/2022**: igualdad de trato y no discriminación; crea la **Autoridad Independiente para la Igualdad de Trato y la No Discriminación**.
+- **Ley 4/2023**: igualdad real y efectiva de las personas trans y derechos de las personas LGTBI.
+
+## 3
+### Ley 39/2015 (Procedimiento Administrativo Común)
+- Obligados a relacionarse electrónicamente (art. 14.2): **personas jurídicas**, entidades sin personalidad, profesionales colegiados en su actividad, representantes de los anteriores y empleados públicos en sus trámites como tales.
+- Plazos por días: **hábiles**, excluidos sábados, domingos y festivos (art. 30.2).
+- Plazo máximo para resolver: el de la norma, que **no puede superar 6 meses** salvo ley o Derecho de la UE; si no se fija, **3 meses** (art. 21).
+- Silencio en procedimientos a solicitud: **estimatorio como regla** (art. 24), con excepciones (derecho de petición, dominio público, impugnación de actos, etc.).
+- Subsanación: **10 días** (art. 68). Audiencia: **10-15 días** (art. 82). Información pública: **mínimo 20 días** (art. 83).
+- Notificación electrónica rechazada si no se accede en **10 días naturales** (art. 43.2).
+- Nulidad de pleno derecho (art. 47) frente a anulabilidad (art. 48).
+### Recursos administrativos
+- **Alzada**: contra actos que no ponen fin a la vía; plazo **1 mes** (acto expreso); se resuelve en 3 meses.
+- **Reposición** (potestativo): ante el **mismo órgano**, contra actos que ponen fin a la vía; plazo 1 mes; se resuelve en 1 mes.
+- **Extraordinario de revisión**: contra actos firmes, por causas tasadas (art. 125).
+### Ley 40/2015 (Régimen Jurídico del Sector Público)
+- Regula órganos administrativos y colegiados, competencia, abstención y recusación, **convenios**, actuación administrativa automatizada, sector público institucional y relaciones entre Administraciones.
+
+## 4
+### RGPD y LOPDGDD
+- **Reglamento (UE) 2016/679** (RGPD), aplicable desde el 25/05/2018. En España, **LO 3/2018** (LOPDGDD).
+- Principios (art. 5): licitud, lealtad y transparencia; limitación de la finalidad; **minimización**; exactitud; limitación del plazo de conservación; integridad y confidencialidad; **responsabilidad proactiva**.
+- Categorías especiales (art. 9): origen étnico, opiniones políticas, religión, afiliación sindical, genéticos, **biométricos** para identificar, salud, vida y orientación sexual.
+- Edad de consentimiento de menores en España: **14 años** (art. 7 LOPDGDD).
+### Derechos y obligaciones
+- Derechos: acceso, rectificación, supresión, limitación, **portabilidad** (art. 20), oposición y a no ser objeto de decisiones automatizadas.
+- Respuesta al interesado: **1 mes**, prorrogable 2 meses más (art. 12.3).
+- Brecha de seguridad: notificar a la autoridad en **72 horas** (art. 33).
+- **DPD** obligatorio para autoridades y organismos públicos (art. 37). **EIPD** cuando haya probable alto riesgo (art. 35). Registro de actividades de tratamiento (art. 30).
+- Multas de hasta **20 M€ o el 4%** del volumen de negocio global. Autoridad estatal: **AEPD**.
+
+## 5
+### eIDAS y servicios de confianza
+- **Reglamento (UE) 910/2014** (eIDAS), modificado por el **2024/1183** (cartera europea de identidad digital). En España, **Ley 6/2020** de servicios electrónicos de confianza.
+- Tipos de firma: simple, **avanzada** y **cualificada**. Solo la cualificada equivale a la manuscrita (art. 25.2).
+- Cualificada = avanzada + **certificado cualificado** + **dispositivo cualificado** de creación de firma.
+- **Sello electrónico**: lo usan las **personas jurídicas**. **Sello de tiempo**: prueba que unos datos existían en un momento dado.
+### Certificados y formatos
+- Formato de certificado: **X.509**. Revocación: **CRL** (lista periódica) y **OCSP** (consulta en línea).
+- Formatos de firma: **XAdES** (XML), **PAdES** (PDF), **CAdES** (CMS/binario), JAdES (JSON).
+- Herramientas de la Administración: **AutoFirma**, **Cl@ve** (Cl@ve PIN, Cl@ve permanente, certificado y DNIe).
+- Actuación automatizada (art. 42 Ley 40/2015): sello electrónico de órgano o **Código Seguro de Verificación (CSV)**.
+
+## 6
+### Esquema Nacional de Seguridad (RD 311/2022)
+- Sustituyó al RD 3/2010.
+- **Dimensiones**: confidencialidad, integridad, **trazabilidad**, autenticidad y disponibilidad.
+- **Categorías** del sistema: **BÁSICA, MEDIA y ALTA**. La marca la dimensión de mayor nivel.
+- Conformidad: BÁSICA, **autoevaluación**; MEDIA y ALTA, **auditoría formal**. Auditoría ordinaria al menos **cada 2 años**.
+- **CCN** (adscrito al CNI): guías CCN-STIC y herramientas como PILAR (análisis de riesgos) y LUCIA (gestión de incidentes). **CCN-CERT** atiende al sector público; INCIBE-CERT, a ciudadanos y empresas.
+- **MAGERIT**: metodología de análisis y gestión de riesgos.
+### Esquema Nacional de Interoperabilidad (RD 4/2010)
+- Dimensiones: organizativa, semántica y técnica.
+- Se desarrolla mediante **Normas Técnicas de Interoperabilidad**: documento electrónico, expediente, digitalización, firma, copiado auténtico, etc.
+- **Red SARA**: red que interconecta las Administraciones españolas, enlazada con la red europea TESTA.
+
+## 7
+### Reglamento (UE) 2024/1689 de Inteligencia Artificial
+- En vigor desde el **1/08/2024**, con aplicación escalonada: prohibiciones desde el **2/02/2025**.
+- Enfoque basado en el **riesgo**:
+- **Inaceptable** (prohibido): puntuación social, manipulación subliminal dañina, explotación de vulnerabilidades, ciertos usos de identificación biométrica remota en tiempo real.
+- **Alto riesgo**: evaluación de conformidad, gestión de riesgos, calidad de datos, documentación, registros, **supervisión humana** y marcado CE. Ejemplos: empleo, educación, servicios esenciales, crédito, infraestructuras críticas.
+- **Riesgo limitado**: obligaciones de **transparencia** (chatbots, contenidos generados, deep fakes).
+- **Riesgo mínimo**: sin obligaciones específicas (videojuegos, filtros antispam).
+### Gobernanza y sanciones
+- Modelos de IA de uso general: obligaciones propias, supervisadas por la **Oficina Europea de IA**.
+- En España, la **AESIA** (A Coruña).
+- Espacios controlados de pruebas (sandboxes).
+- Multas de hasta **35 M€ o el 7%** por prácticas prohibidas.
+
+## 8
+### Arquitectura
+- **Von Neumann**: datos e instrucciones en la misma memoria. **Harvard**: memorias separadas.
+- Registros clave: **PC** (siguiente instrucción), IR (instrucción actual), MAR/MDR.
+- **Caché**: aprovecha la localidad **temporal** y **espacial**.
+- **DMA**: transfiere datos entre memoria y periféricos sin ocupar continuamente la CPU.
+- **RISC** (instrucciones simples, longitud fija) frente a **CISC**.
+- **Ley de Amdahl**: la mejora global está limitada por la parte que no se mejora.
+### Cloud (definición del NIST)
+- Características: autoservicio bajo demanda, amplio acceso de red, pool de recursos, **elasticidad rápida** y **servicio medido**.
+- Servicios: **IaaS** (el cliente gestiona SO y aplicaciones), **PaaS** (plataforma para desplegar código), **SaaS** (aplicación lista, como el correo web).
+- Despliegue: público, privado, comunitario e híbrido.
+- Escalado **horizontal** (más nodos) frente a **vertical** (más recursos en un nodo). Riesgo de **vendor lock-in**.
+
+## 9
+### Procesos y planificación
+- Estados: nuevo, listo, ejecución, bloqueado y terminado. Al acabar la E/S, un proceso bloqueado pasa a **listo**.
+- Los **hilos** comparten el espacio de direcciones; cada uno tiene su pila, PC y registros.
+- Planificación: **FCFS**; **SJF** (óptimo en tiempo medio de espera); **Round Robin** (quantum); prioridades.
+- En Unix, **fork()** crea un hijo y **exec()** carga un programa nuevo.
+### Sincronización e interbloqueo
+- **Semáforos** (Dijkstra) y monitores (Hoare).
+- Condiciones de Coffman: **exclusión mutua, retención y espera, no expropiación y espera circular**. Si se rompe una, no hay interbloqueo.
+### Memoria y ficheros
+- **Paginación**: fragmentación **interna**. Segmentación: fragmentación externa.
+- **Hiperpaginación** (thrashing): el sistema pasa más tiempo paginando que ejecutando.
+- Reemplazo de páginas: FIFO (sufre la **anomalía de Belady**), LRU y Óptimo.
+- El **inodo** guarda permisos, tamaño, fechas y punteros a bloques, **no el nombre**.
+- Permisos en octal: r=4, w=2, x=1. Por ejemplo, 750 = rwxr-x---.
+
+## 10
+### Paradigmas
+- **Imperativo/estructurado**: C, Pascal. **Orientado a objetos**: Java, C#, C++. **Funcional**: Haskell (puro), Lisp, Erlang. **Lógico**: Prolog.
+- Compilado (se traduce todo antes de ejecutar) frente a interpretado (se traduce sobre la marcha). Java compila a **bytecode** para la JVM; .NET, a **CIL** para el CLR.
+- Tipado: estático o dinámico, fuerte o débil. Python es **dinámico y fuerte**.
+### Orientación a objetos
+- Pilares: **encapsulación**, herencia, **polimorfismo** y abstracción.
+- **Sobrecarga**: mismo nombre con distintos parámetros. **Sobrescritura**: redefinir en la subclase un método con la misma firma.
+- Una **clase abstracta** no se instancia. Java no permite herencia múltiple de clases, pero sí implementar varias interfaces.
+- Funciones de **orden superior** (reciben o devuelven funciones): map, filter, reduce.
+- C gestiona la memoria a mano con **malloc/free**. Java y C# usan recolector de basura.
+
+## 11
+### Modelo relacional y transacciones
+- **ACID**: Atomicidad, Consistencia, Aislamiento, **Durabilidad**.
+- Niveles de aislamiento, de menor a mayor: READ UNCOMMITTED (permite lecturas sucias), READ COMMITTED, REPEATABLE READ y **SERIALIZABLE** (evita las lecturas fantasma).
+- Clave primaria, **clave foránea** (integridad referencial) e índices, normalmente en **árbol B+**.
+### SQL
+- **DDL**: CREATE, ALTER, DROP. **DML**: SELECT, INSERT, UPDATE, DELETE. **DCL**: GRANT, REVOKE. **TCL**: COMMIT, ROLLBACK.
+- **WHERE** filtra filas antes de agrupar; **HAVING** filtra grupos.
+- JOIN: INNER (coincidentes), **LEFT** (todas las de la izquierda), RIGHT, FULL.
+- **COUNT(*)** cuenta filas; **COUNT(col)** ignora los NULL. Para buscar valores vacíos: **IS NULL**.
+- **UNION** elimina duplicados; **UNION ALL** no.
+- **Vista**: tabla virtual. **Trigger**: código que se ejecuta automáticamente ante un evento.
+
+## 12
+### Almacenes de datos
+- **OLTP**: operaciones del día a día. **OLAP**: análisis.
+- Data warehouse según **Inmon**: orientado a temas, integrado, no volátil y **variante en el tiempo**; enfoque descendente.
+- **Kimball**: ascendente, con data marts y modelado dimensional.
+- **Estrella**: tabla de hechos central con dimensiones alrededor. **Copo de nieve**: dimensiones normalizadas.
+- Proceso **ETL**: extraer, transformar y cargar.
+- Dimensiones lentamente cambiantes: tipo 1 sobrescribe; **tipo 2 añade una fila nueva**; tipo 3 añade una columna.
+### OLAP y análisis
+- Operaciones: **drill-down** (más detalle), roll-up (agregar), slice, dice y pivot.
+- Almacenamiento: MOLAP (cubos), **ROLAP** (relacional), HOLAP (híbrido).
+- Minería de datos: clasificación, **clustering**, regresión y reglas de asociación.
+- **Cuadro de Mando Integral** (Kaplan y Norton): perspectivas financiera, de clientes, de procesos internos y de aprendizaje y crecimiento.
+- **EIS**: sistemas de información para la alta dirección. **DSS**: sistemas de apoyo a la decisión.
+
+## 13
+### Contenedores
+- Un contenedor **comparte el kernel** del anfitrión, así que es más ligero que una VM.
+- **Dockerfile**: construye la imagen. **Docker Compose**: aplicaciones de varios contenedores. Estándar abierto: **OCI**.
+### Kubernetes
+- **Pod**: unidad mínima, con uno o varios contenedores.
+- **Deployment**: réplicas y actualizaciones. **Service**: acceso estable a un conjunto de pods. Ingress: entrada HTTP.
+- **etcd** guarda el estado del clúster. kubelet es el agente de cada nodo.
+- **HPA**: escalado horizontal automático según CPU o métricas.
+### Microservicios
+- Servicios pequeños con **despliegue independiente**, normalmente cada uno con sus propios datos.
+- **API Gateway** como punto de entrada único. **Service mesh** (Istio, Linkerd) para la comunicación entre servicios.
+- Patrones: **Circuit Breaker** (evita fallos en cascada), Saga (transacciones distribuidas), Sidecar y **Strangler Fig** (migración gradual de un monolito).
+
+## 14
+### Modelos y protocolos
+- **OSI** (7 capas): física, enlace, red, transporte, sesión, presentación y aplicación. TCP/IP usa 4 capas.
+- **TCP**: orientado a conexión y fiable; se establece con **SYN, SYN-ACK, ACK**. **UDP**: sin conexión ni garantía de entrega.
+- **ARP**: de IP a MAC. **DNS**: de nombre a IP (puerto 53). **DHCP**: asigna IP con Discover, Offer, Request y Ack. **ICMP**: ping.
+- **TTL**: se decrementa en cada router; a 0 se descarta el paquete.
+- **HTTP/3** funciona sobre **QUIC** (UDP).
+### Direccionamiento
+- IPv4: 32 bits. **IPv6: 128 bits**.
+- Rangos privados: **10.0.0.0/8**, **172.16.0.0/12** (172.16 a 172.31) y **192.168.0.0/16**.
+- Hosts por subred: 2^(32−prefijo) − 2. Por ejemplo, /24 da 254, /26 da 62 y /30 da 2.
+- **NAT** traduce direcciones privadas a públicas.
+- Puertos: 22 SSH, 25 SMTP, 53 DNS, 80 HTTP, 443 HTTPS, 3389 RDP.
+
+## 15
+### Criptografía
+- **Simétrica**: misma clave para cifrar y descifrar (AES, con bloques de 128 bits). **Asimétrica**: par de claves (RSA basado en la factorización; ECC en curvas elípticas).
+- **Confidencialidad**: se cifra con la **clave pública del destinatario**.
+- **Firma**: se cifra el hash con la **clave privada del firmante**.
+- **Hash**: SHA-256 (256 bits). MD5 y SHA-1 están rotos por colisiones.
+- **Diffie-Hellman**: acuerdo de clave sobre un canal inseguro.
+### Seguridad y ataques
+- Tríada CIA: confidencialidad, integridad y disponibilidad.
+- **Inyección SQL**: se previene con consultas parametrizadas. **XSS**: escapando la salida y con CSP. CSRF: tokens y SameSite.
+- Malware: **ransomware**, troyanos, gusanos, spyware y rootkits. **Phishing**: engaño para robar credenciales.
+- Buenas prácticas: **mínimo privilegio**, MFA, parches y copias aisladas.
+- **ISO/IEC 27001**: SGSI certificable. **27002**: guía de controles.
+
+## 16
+### Software libre
+- Cuatro libertades de la FSF: **0 usar**, 1 estudiar y modificar, 2 redistribuir, 3 distribuir versiones modificadas.
+- **Copyleft**: **GPL** (fuerte), **LGPL** (débil, permite enlazar desde software propietario), MPL.
+- **Permisivas**: **MIT**, BSD y **Apache 2.0**, que además concede licencia de patentes.
+- **EUPL**: licencia libre de la Comisión Europea.
+- Reutilización en la Administración: arts. 157-158 de la Ley 40/2015 y el **Centro de Transferencia de Tecnología (CTT)**.
+### Propiedad intelectual
+- Los programas se protegen por **derechos de autor** (TRLPI, RDL 1/1996), no por patente en general.
+- Se protege la expresión, **no las ideas ni los principios**.
+- El usuario legítimo puede hacer **copia de seguridad**.
+- Duración general: **vida del autor más 70 años**.
+- **DRM**: tecnologías de gestión de derechos digitales.
+
+## 17
+### Documento y expediente electrónico
+- Documento electrónico (NTI): **contenido, firma y metadatos**.
+- Expediente electrónico: índice electrónico **firmado** que garantiza su integridad (art. 70 Ley 39/2015).
+- **Archivo electrónico único** de cada Administración (art. 17). Copias auténticas (art. 27).
+- Formato de conservación: **PDF/A**. Digitalización con **OCR** para obtener texto.
+### Registro e interoperabilidad
+- Registro electrónico general (art. 16). Presentado en día inhábil: se entiende presentado a **la primera hora del primer día hábil siguiente** (art. 31).
+- **SIR**: intercambio de asientos registrales entre Administraciones. **DIR3**: directorio de unidades y oficinas.
+### Gestión documental
+- Ciclo de vida: captura, registro, clasificación, **valoración** (conservar o eliminar), conservación y eliminación o transferencia.
+- Archivos: de oficina, central, intermedio e histórico. Sistemas **ECM** para gestionar contenidos corporativos.
+
+## 18
+### Aprendizaje automático
+- **Supervisado**: datos etiquetados (clasificación y regresión). **No supervisado**: sin etiquetas (clustering como k-means, reducción de dimensiones). **Por refuerzo**: un agente aprende con recompensas.
+- **Sobreajuste**: el modelo memoriza el entrenamiento y generaliza mal. Se combate con más datos, regularización y **validación cruzada**.
+- Métricas: matriz de confusión, exactitud, **precisión** (de los predichos positivos, cuántos aciertan) y **exhaustividad o recall** (de los positivos reales, cuántos detecta).
+### Redes neuronales y LLM
+- Neurona: suma ponderada más **función de activación** (ReLU, sigmoide). Se entrena con **backpropagation** y descenso de gradiente.
+- **Transformer**: mecanismo de **atención**; es la base de los LLM.
+- **Alucinación**: respuesta falsa que parece verosímil. **RAG**: recuperar documentos y dárselos al modelo.
+- **Test de Turing** (1950).
+
+## 19
+### Modelos de ciclo de vida
+- **Cascada**: secuencial; adecuado con requisitos estables. **Modelo en V**: cada fase tiene su prueba correspondiente.
+- **Espiral** (Boehm): iterativo con **análisis de riesgos** en cada ciclo. También incremental, prototipado y RAD.
+### Métrica v3
+- Procesos: **PSI** (planificación), **EVS** (estudio de viabilidad), **ASI** (análisis), **DSI** (diseño), **CSI** (construcción), **IAS** (implantación y aceptación) y **MSI** (mantenimiento).
+- Interfaces: **Gestión de Proyectos, Seguridad, Aseguramiento de la Calidad y Gestión de la Configuración**.
+### Ágiles
+- Manifiesto: individuos e interacciones, software funcionando, colaboración con el cliente y **responder ante el cambio**.
+- **Scrum**: Product Owner (valor y backlog), Scrum Master (facilita) y Developers. Sprint de **1 mes o menos**; Daily de **15 minutos**; planificación, revisión y retrospectiva.
+- **Kanban**: visualizar el flujo y **limitar el WIP**. **XP**: programación en parejas, TDD e integración continua.
+
+## 20
+### Planificación
+- **EDT/WBS**: descomposición jerárquica del trabajo.
+- **Gantt**: actividades sobre el calendario. **PERT/CPM**: red de actividades.
+- **Camino crítico**: actividades con **holgura cero**.
+- PERT, tiempo esperado: **(o + 4m + p) / 6**.
+### Estimación y seguimiento
+- **Puntos de función** (Albrecht): tamaño funcional. **COCOMO** (Boehm): esfuerzo y coste.
+- Valor ganado: **CPI = EV/AC** (coste) y **SPI = EV/PV** (plazo). Un valor menor que 1 es desfavorable.
+- **Ley de Brooks**: añadir personas a un proyecto retrasado lo retrasa más.
+- **RACI**: Responsable, Aprobador, Consultado e Informado.
+- Triple restricción: **alcance, tiempo y coste**.
+- Marcos de referencia: **PMBOK** (PMI) y PRINCE2.
+
+## 21
+### Requisitos
+- **Funcionales**: qué hace el sistema. **No funcionales**: rendimiento, seguridad, usabilidad, disponibilidad.
+- Técnicas de obtención: entrevistas, **JAD**, prototipos y casos de uso.
+- Priorización **MoSCoW**: Must, Should, Could y Won't.
+### UML 2.5 (14 diagramas)
+- **Estructura**: clases, objetos, componentes, **despliegue**, paquetes, estructura compuesta y perfiles.
+- **Comportamiento**: casos de uso, actividad, estados, y de interacción (**secuencia**, comunicación, tiempos y visión global).
+- Casos de uso: **«include»** siempre se ejecuta; **«extend»** es opcional.
+- Relaciones: **composición** (rombo relleno; la parte no vive sin el todo), **agregación** (rombo vacío), generalización (triángulo hueco) y realización (línea discontinua con triángulo).
+- Visibilidad: + público, − privado, **# protegido**, ~ paquete. Multiplicidad: 1, 0..1, **0..***, 1..*.
+
+## 22
+### Normalización
+- **1FN**: valores atómicos. **2FN**: sin dependencias **parciales** de la clave. **3FN**: sin dependencias **transitivas**. **FNBC**: todo determinante es clave candidata.
+- Paso del E/R al relacional: 1:N con clave foránea en el lado N; **N:M con tabla intermedia**.
+### Estructuras de datos
+- **Pila**: LIFO. **Cola**: FIFO. Tabla hash: acceso medio O(1), con colisiones.
+- Árbol binario de búsqueda: el recorrido **inorden** sale ordenado. **AVL**: autoequilibrado.
+- Grafos: **Dijkstra** (sin pesos negativos), Bellman-Ford (con negativos), recorridos BFS y DFS.
+### Algoritmos
+- **Búsqueda binaria**: O(log n), sobre datos ordenados.
+- **Quicksort**: O(n log n) de media y **O(n²) en el peor caso**. **Mergesort**: O(n log n) siempre y estable. Burbuja: O(n²).
+
+## 23
+### Pruebas
+- **Caja blanca**: estructura interna (cobertura, caminos). Complejidad ciclomática: **V(G) = E − N + 2**.
+- **Caja negra**: entradas y salidas (**clases de equivalencia**, valores límite).
+- Niveles: unitarias, integración, sistema y **aceptación** (la valida el usuario). **Regresión**: lo que funcionaba sigue funcionando.
+- **TDD**: rojo, verde y refactorizar.
+### Calidad
+- **ISO/IEC 25010**: adecuación funcional, eficiencia de desempeño, compatibilidad, usabilidad, fiabilidad, seguridad, mantenibilidad y portabilidad.
+- **CMMI**: 1 Inicial, 2 Gestionado, 3 Definido, 4 Gestionado cuantitativamente, 5 En optimización.
+- Análisis estático: **SonarQube**.
+### DevOps
+- **Integración continua**: integrar y probar cada cambio automáticamente (Jenkins, GitLab CI).
+- **Entrega continua**: siempre listo, con paso a producción manual. **Despliegue continuo**: el paso a producción es automático.
+- Git: **merge** crea un commit de fusión; **rebase** reescribe el historial para dejarlo lineal.
+
+## 24
+### HTTP y servicios
+- Métodos idempotentes: GET, PUT y DELETE. **POST no lo es**.
+- Códigos: 200 OK, **201 Created**, 301 Moved Permanently, 401 no autenticado, **403 prohibido**, 404 no encontrado, 500 error interno.
+- **REST**: sin estado, recursos y verbos HTTP, normalmente con JSON y descrito con OpenAPI. **SOAP**: XML y **WSDL**.
+- Cookies: **HttpOnly** (no accesible desde JavaScript), Secure (solo HTTPS) y SameSite.
+### Plataformas
+- **Jakarta EE** (antes Java EE, en la Eclipse Foundation): Servlets, **JPA** (persistencia), JAX-RS (REST), CDI y JSF.
+- **.NET**: CLR, C# y ASP.NET Core.
+### Diseño
+- **MVC**: Modelo, Vista y Controlador.
+- Patrones GoF: creacionales (**Singleton**, Factory), estructurales (Adapter) y de comportamiento (Observer).
+- **SOLID**: Responsabilidad única, Abierto/cerrado, Sustitución de Liskov, Segregación de interfaces e Inversión de dependencias.
+
+## 25
+### Accesibilidad
+- **RD 1112/2018**: accesibilidad de sitios web y apps móviles del sector público; transpone la Directiva (UE) 2016/2102.
+- Norma técnica: **UNE-EN 301 549**, que remite a WCAG 2.1 nivel **AA**.
+- Principios WCAG: **perceptible, operable, comprensible y robusto**. Niveles A, AA y AAA.
+- Contraste AA: **4,5:1** en texto normal y **3:1** en texto grande. Texto alternativo en las imágenes. **WAI-ARIA** para componentes dinámicos.
+### Usabilidad
+- Las **10 heurísticas de Nielsen**. Con unos **5 usuarios** se detecta la mayoría de los problemas.
+- **Ley de Fitts**: el tiempo para alcanzar un objetivo depende de su distancia y su tamaño.
+- **ISO 9241-210**: diseño centrado en el ser humano.
+- Técnicas: **card sorting**, tests con usuarios, A/B y eye tracking.
+
+## 26
+### Big Data
+- Las **3 V**: volumen, velocidad y variedad, más veracidad y valor.
+- Hadoop: **HDFS** (sistema de ficheros distribuido) y MapReduce. **Spark**: procesamiento en memoria. **Kafka**: streaming de eventos.
+- **Data lake**: datos en bruto de cualquier formato, con esquema en la lectura.
+### NoSQL
+- **Teorema CAP**: no se pueden garantizar a la vez consistencia, disponibilidad y tolerancia a particiones.
+- **BASE**: consistencia eventual, frente a ACID.
+- Tipos: **clave-valor** (Redis), **documental** (MongoDB), **familias de columnas** (Cassandra) y **grafos** (Neo4j).
+- **Sharding**: particionado horizontal. Replicación para la disponibilidad.
+
+## 27
+### ITIL
+- **Incidente**: interrupción del servicio. **Problema**: su causa. Cambio **estándar**: preautorizado y de bajo riesgo.
+- **SLA** (con el cliente), OLA (interno) y UC (con proveedores). **CMDB**: elementos de configuración y sus relaciones.
+### Copias y continuidad
+- Copia completa, **incremental** (desde la última copia de cualquier tipo) y diferencial (desde la última completa).
+- **RPO**: pérdida máxima de datos. **RTO**: tiempo máximo de recuperación.
+- **Regla 3-2-1**: 3 copias, en 2 soportes distintos, 1 fuera de las instalaciones.
+### Operación
+- Monitorización: **SNMP** (UDP 161, traps en el 162), Nagios y Zabbix. Logs centralizados con **syslog** (UDP 514).
+- Directorio: **Active Directory**, con LDAP (389) y Kerberos. Tareas programadas con **cron**.
+
+## 28
+### Almacenamiento
+- **RAID 0**: bandas sin redundancia. **RAID 1**: espejo. **RAID 5**: paridad distribuida, mínimo 3 discos, tolera 1 fallo. **RAID 6**: doble paridad, tolera 2. RAID 10: espejo más bandas.
+- **SAN**: acceso por bloques (Fibre Channel, **iSCSI**). **NAS**: acceso a ficheros (NFS, SMB).
+- **Deduplicación**: guarda una sola copia de los bloques repetidos.
+### CPD y alta disponibilidad
+- Tiers del Uptime Institute: I básico, II con redundancia de componentes, III mantenible de forma concurrente, **IV tolerante a fallos**.
+- **PUE** = energía total del CPD / energía TI. Lo ideal es acercarse a 1.
+- Disponibilidad: 99,9% son unas 8,8 h de parada al año; 99,99%, unos 53 min; **99,999%, unos 5 min**.
+- Clúster **activo-pasivo** (failover) o activo-activo.
+### Virtualización
+- Hipervisor **tipo 1** sobre el hardware (ESXi, Hyper-V, KVM); **tipo 2** sobre un SO anfitrión (VirtualBox).
+- **VDI**: virtualización de escritorios.
+
+## 29
+### LAN cableada
+- **Ethernet, IEEE 802.3**; método de acceso CSMA/CD. **MAC de 48 bits**, con OUI de 24 bits.
+- **Switch** de capa 2: reenvía por MAC. **VLAN: 802.1Q**. **STP (802.1D)**: evita bucles.
+- **802.1X** con RADIUS: control de acceso por puerto. **PoE**: 802.3af, at y bt.
+- Cableado: **Cat 6A, 10 Gbps a 100 m**. Fibra **monomodo** para larga distancia y multimodo para corta.
+### Inalámbricas
+- **IEEE 802.11**; método de acceso **CSMA/CA**.
+- Wi-Fi 4 = 802.11n, Wi-Fi 5 = 802.11ac, **Wi-Fi 6 = 802.11ax**.
+- Seguridad: **WPA3** con **SAE**, frente a la PSK de WPA2. WEP está obsoleto.
+
+## 30
+### Enrutamiento
+- **IGP** (dentro de un sistema autónomo): RIP, OSPF, IS-IS. **EGP** (entre sistemas autónomos): **BGP**.
+- **RIP**: vector distancia, métrica de saltos; con **16 saltos el destino es inalcanzable**.
+- **OSPF**: estado de enlace, algoritmo de Dijkstra, métrica de **coste** basada en el ancho de banda.
+- Elección de ruta: **prefijo más largo**. Ruta por defecto: **0.0.0.0/0**.
+- Redundancia de la puerta de enlace: **HSRP** y VRRP.
+### WAN
+- Conmutación de **circuitos** (camino dedicado) frente a conmutación de **paquetes**.
+- **MPLS**: reenvío por **etiquetas**; permite VPN de nivel 2 y 3 e ingeniería de tráfico.
+- **SD-WAN**: control centralizado por software y uso de varios enlaces (MPLS, Internet, 4G/5G) según políticas.
+- Acceso: **FTTH** (fibra hasta el hogar), 4G/5G.
+
+## 31
+### Perímetro
+- Cortafuegos de filtrado de paquetes, **stateful** (con estado de las conexiones) y **NGFW** (inspección de aplicación).
+- **DMZ**: zona para los servicios expuestos a Internet.
+- **IDS** detecta y alerta; **IPS** bloquea en línea. **WAF**: protege aplicaciones web (SQLi, XSS).
+- **Proxy inverso**: delante de los servidores (balanceo, caché, TLS).
+- **SIEM**: correlaciona eventos. **Honeypot**: señuelo para atacantes.
+### VPN e IPsec
+- IPsec: **AH** (integridad y autenticación, sin cifrado) y **ESP** (con cifrado). Negociación con **IKE**.
+- Modo **transporte** (protege la carga útil) frente a modo **túnel** (encapsula el paquete entero; típico entre sedes).
+- VPN SSL/TLS para el acceso remoto de usuarios.
+### Enfoques y ataques
+- **Zero Trust**: nunca confiar por defecto y verificar cada acceso.
+- **DDoS**: agotar los recursos de un servicio desde muchos orígenes.
+
+## 32
+### Correo
+- **SMTP**: puerto 25 entre servidores; **587** para el envío de clientes autenticados (submission); 465 con TLS implícito.
+- **IMAP** 143 / **993** (TLS). **POP3** 110 / 995 (TLS).
+- DNS: registro **MX**. Antisuplantación: **SPF** (servidores autorizados), **DKIM** (firma) y **DMARC** (política).
+### VoIP y videoconferencia
+- **SIP**: señalización (5060, o 5061 con TLS). **RTP**: transporte de audio y vídeo.
+- Códecs: **G.711, 64 kbps**; G.729, unos 8 kbps.
+- **H.323** (ITU-T) y **WebRTC** (en el navegador, sin plugins).
+### Movilidad e IoT
+- **MDM/EMM/UEM**: gestión de dispositivos móviles. **BYOD**: los empleados usan sus propios dispositivos.
+- 5G: más ancho de banda, baja latencia y gran densidad de dispositivos.
+- **MQTT**: publicación/suscripción ligera con broker, muy usado en IoT.

@@ -1,0 +1,173 @@
+## II.2
+### 1. Conceptos y fundamentos de los sistemas operativos
+#### 1.1. Concepto y funciones
+Un **sistema operativo (SO)** es el conjunto de programas que **gestiona los recursos hardware** de un ordenador y **proporciona servicios** a los programas de aplicación, actuando como **intermediario** entre el usuario y el hardware. Tiene dos visiones complementarias:
+- **Máquina extendida o virtual**: oculta la complejidad del hardware y ofrece abstracciones más cómodas (ficheros en lugar de sectores, procesos en lugar de ciclos de CPU).
+- **Gestor de recursos**: reparte de forma eficiente, segura y equitativa los recursos (CPU, memoria, dispositivos, ficheros) entre los procesos y usuarios que compiten por ellos.
+
+**Funciones principales**:
+- **Gestión de procesos e hilos**: creación, planificación, sincronización y comunicación.
+- **Gestión de memoria**: asignación, protección y memoria virtual.
+- **Gestión de la entrada/salida** y de los dispositivos mediante **controladores** (*drivers*).
+- **Gestión de ficheros** y del almacenamiento.
+- **Protección y seguridad**: control de acceso, autenticación, aislamiento entre procesos y usuarios.
+- **Interfaz de usuario**: intérprete de órdenes (*shell*) o interfaz gráfica (GUI).
+- **Gestión de red** y comunicaciones.
+- **Contabilidad** y registro del uso de recursos.
+
+#### 1.2. Evolución histórica
+- **Primera generación** (1945-1955): sin sistema operativo; programación directa en lenguaje máquina.
+- **Segunda generación** (1955-1965): **procesamiento por lotes** (*batch*) con monitores residentes que encadenaban trabajos.
+- **Tercera generación** (1965-1980): **multiprogramación** (varios programas en memoria para aprovechar los tiempos de espera de E/S), **tiempo compartido** (*time sharing*, interacción simultánea de varios usuarios mediante terminales: CTSS, **MULTICS**), *spooling*. Aparecen **UNIX** (1969, Bell Labs, Ken Thompson y Dennis Ritchie, reescrito en lenguaje C en 1973) y **OS/360** de IBM.
+- **Cuarta generación** (1980-): ordenadores personales (MS-DOS, Mac OS, Windows), sistemas **de red** y **distribuidos**, Linux (1991, Linus Torvalds).
+- **Quinta generación**: dispositivos móviles (Android, iOS), virtualización, nube y sistemas embebidos e IoT.
+
+#### 1.3. Tipos de sistemas operativos
+- **Según el número de usuarios**: **monousuario** (MS-DOS) y **multiusuario** (UNIX, Linux, Windows Server).
+- **Según el número de tareas**: **monotarea** y **multitarea**. La multitarea puede ser **cooperativa** (el proceso cede voluntariamente la CPU, como en Windows 3.x o el Mac OS clásico) o **apropiativa** (*preemptive*: el SO retira la CPU al proceso, como en todos los SO modernos).
+- **Según el número de procesadores**: **monoprocesador** y **multiprocesador** (asimétrico, en el que un procesador maestro controla a los demás, o **simétrico (SMP)**, en el que todos los procesadores son iguales y ejecutan el núcleo).
+- **Según el tiempo de respuesta**: de **procesamiento por lotes**, **interactivos** y de **tiempo real**. Los de tiempo real garantizan la respuesta dentro de un plazo: **críticos** (*hard real-time*: incumplir un plazo es un fallo del sistema, como en aviónica o frenos ABS) o **no críticos** (*soft real-time*: multimedia). Ejemplos: **VxWorks**, **QNX**, **FreeRTOS**, **Zephyr**, **PREEMPT_RT** (ya integrado en el núcleo Linux desde la versión 6.12).
+- **Según su distribución**: **centralizados**, **en red** (cada equipo tiene su SO y comparte recursos) y **distribuidos** (un conjunto de ordenadores aparece ante el usuario como un único sistema).
+- **Según su uso**: de **servidor**, de **escritorio**, **móviles**, **embebidos**, para **mainframe** (z/OS) y para **supercomputadores**.
+
+#### 1.4. Estructura del sistema operativo
+**Modos de ejecución**: el procesador distingue al menos dos modos:
+- **Modo núcleo** (*kernel mode*, supervisor o privilegiado): acceso completo al hardware y a todas las instrucciones.
+- **Modo usuario**: acceso restringido; los programas de aplicación solicitan servicios al núcleo mediante **llamadas al sistema** (*system calls*), que provocan un cambio controlado a modo núcleo (mediante una interrupción software o instrucciones específicas como `syscall`). En x86 existen cuatro **anillos de protección** (ring 0 a 3), de los que se usan habitualmente el 0 (núcleo) y el 3 (usuario).
+
+**Arquitecturas del núcleo**:
+- **Monolítica**: todo el núcleo (planificación, memoria, ficheros, controladores, red) se ejecuta en un único espacio en modo privilegiado. Es **eficiente** pero un fallo en un componente puede afectar a todo el sistema. Ejemplos: **Linux** (monolítico **modular**: los controladores y otros componentes se cargan y descargan como **módulos** en tiempo de ejecución), los UNIX tradicionales y MS-DOS.
+- **Por capas**: el SO se organiza en niveles jerárquicos, cada uno de los cuales solo usa los servicios del inferior (THE de Dijkstra, MULTICS con anillos).
+- **Micronúcleo** (*microkernel*): el núcleo se reduce al mínimo (gestión básica de memoria, planificación y **comunicación entre procesos** mediante paso de mensajes), y el resto de servicios (sistemas de ficheros, controladores, red) se ejecutan como **servidores en modo usuario**. Es más **fiable, seguro y modular**, pero tiene la penalización del paso de mensajes. Ejemplos: **Mach**, **MINIX 3**, **QNX**, **L4/seL4** (verificado formalmente), Fuchsia (Zircon).
+- **Híbrida**: combina ambos enfoques, ejecutando en modo núcleo algunos servicios por rendimiento. Ejemplos: **Windows NT** (y todos sus sucesores) y **XNU** de macOS/iOS (Mach más componentes BSD).
+- **Exonúcleo** y **unikernels**: el núcleo se limita a multiplexar el hardware y las aplicaciones se enlazan con la biblioteca del SO que necesitan, generando una imagen mínima especializada (MirageOS, Unikraft), útil en la nube.
+
+**Otros conceptos**:
+- **Arranque** (*boot*): el firmware (UEFI/BIOS) ejecuta el **cargador de arranque** (*bootloader*: GRUB, Windows Boot Manager), que carga el núcleo en memoria; este inicializa el hardware, monta el sistema de ficheros raíz y lanza el primer proceso de usuario (**systemd** o init en Linux, `smss.exe`/`wininit.exe` en Windows).
+- **Interrupciones**: señales que obligan a la CPU a suspender su ejecución para atender un evento; pueden ser **hardware** (de dispositivos, del reloj), **excepciones** (división por cero, fallo de página) o **software** (llamadas al sistema). Se atienden mediante rutinas de servicio a través de la **tabla de vectores de interrupción**.
+
+### 2. Gestión de procesos
+#### 2.1. Procesos e hilos
+- **Proceso**: **programa en ejecución**, con su propio **espacio de direcciones** (código, datos, pila, montículo o *heap*), recursos asignados (ficheros abiertos, señales) y contexto de ejecución. El SO lo representa mediante el **bloque de control de proceso (PCB)**, que contiene el identificador (**PID**), el estado, el contador de programa, los registros, la información de planificación, de memoria y de E/S.
+- **Estados de un proceso** (modelo de cinco estados): **nuevo**, **listo** (preparado, esperando CPU), **en ejecución**, **bloqueado** (en espera de un evento, como una E/S) y **terminado**. Con memoria virtual se añaden los estados **suspendidos** (listo/suspendido y bloqueado/suspendido), cuando el proceso se lleva al área de intercambio. En UNIX existe el estado **zombi**: proceso terminado cuyo padre aún no ha recogido su estado de salida.
+- **Cambio de contexto** (*context switch*): guardar el estado del proceso que abandona la CPU y restaurar el del que entra; es sobrecarga pura.
+- **Creación de procesos**: en UNIX/Linux, mediante **`fork()`** (crea una copia del proceso padre, optimizada con **copia en escritura**, *copy-on-write*) y **`exec()`** (sustituye la imagen por otro programa); en Windows, mediante `CreateProcess()`. Los procesos forman una **jerarquía** padre-hijo.
+- **Hilo** (*thread*): **unidad básica de utilización de la CPU** dentro de un proceso. Los hilos de un mismo proceso **comparten** el código, los datos, el *heap* y los ficheros abiertos, pero cada uno tiene su propio contador de programa, registros y **pila**. Su creación y cambio de contexto son más baratos que los de los procesos, y permiten aprovechar los multinúcleo. Pueden ser **hilos de usuario** (gestionados por una biblioteca, invisibles para el núcleo) o **hilos de núcleo**; modelos de correspondencia **muchos a uno**, **uno a uno** (Linux, Windows) y **muchos a muchos**. Las **corrutinas**, hilos virtuales (Java 21) y *goroutines* (Go) son hilos ligeros gestionados por el entorno de ejecución.
+
+#### 2.2. Planificación de la CPU
+**Niveles de planificación**:
+- **A largo plazo**: decide qué trabajos se admiten en el sistema (grado de multiprogramación).
+- **A medio plazo**: decide qué procesos se suspenden o reanudan (intercambio o *swapping*).
+- **A corto plazo** (*dispatcher*): decide qué proceso listo pasa a ejecutarse; se ejecuta con mucha frecuencia.
+
+**Criterios**: **utilización de la CPU** y **productividad** (*throughput*, procesos terminados por unidad de tiempo), que se maximizan; **tiempo de retorno** (desde la llegada hasta la terminación), **tiempo de espera** (tiempo en la cola de listos) y **tiempo de respuesta** (hasta la primera respuesta), que se minimizan; y **equidad**.
+
+**Algoritmos**:
+- **FCFS/FIFO** (*First Come, First Served*): por orden de llegada; **no apropiativo**; sencillo, pero sufre el **efecto convoy** (los procesos cortos esperan tras uno largo).
+- **SJF** (*Shortest Job First*): el trabajo más corto primero; **óptimo** en tiempo medio de espera, pero requiere conocer la duración de la ráfaga (se estima con medias exponenciales) y puede producir **inanición** de los largos. Su versión apropiativa es **SRTF** (*Shortest Remaining Time First*).
+- **Por prioridades**: se ejecuta el proceso de mayor prioridad; puede ser apropiativo o no. Sufre **inanición**, que se resuelve con el **envejecimiento** (*aging*: aumentar la prioridad de los procesos que llevan mucho esperando).
+- **Round Robin (RR)** o turno rotatorio: cada proceso recibe un **cuanto** (*quantum*) de tiempo; al agotarlo, pasa al final de la cola. Es **apropiativo** y adecuado para sistemas de tiempo compartido. Si el cuanto es muy grande, degenera en FCFS; si es muy pequeño, la sobrecarga por cambios de contexto es excesiva.
+- **Colas multinivel**: varias colas con distintas prioridades y algoritmos (por ejemplo, procesos interactivos con RR y procesos por lotes con FCFS).
+- **Colas multinivel realimentadas** (*multilevel feedback queue*): los procesos pueden **cambiar de cola** según su comportamiento (los que consumen mucha CPU bajan de prioridad; los interactivos suben). Es la base de los planificadores de propósito general (Windows, el antiguo planificador de UNIX).
+- **Planificación por lotería** y de **reparto equitativo** (*fair share*).
+- **Planificadores de Linux**: el **CFS** (*Completely Fair Scheduler*, 2007), basado en un árbol rojo-negro ordenado por el tiempo virtual de ejecución, fue sustituido en la versión **6.6** (2023) por el **EEVDF** (*Earliest Eligible Virtual Deadline First*). Linux también dispone de políticas de tiempo real (**SCHED_FIFO**, **SCHED_RR**, **SCHED_DEADLINE**) y, desde la versión 6.12, del marco **sched_ext** para cargar planificadores mediante eBPF.
+- **Tiempo real**: **Rate Monotonic** (prioridad estática inversamente proporcional al periodo) y **EDF** (*Earliest Deadline First*, prioridad dinámica al plazo más próximo).
+- **Multiprocesador**: afinidad de procesador (mantener un proceso en el mismo núcleo para aprovechar la caché), balanceo de carga entre colas por núcleo y conciencia de NUMA.
+
+#### 2.3. Concurrencia y sincronización
+- **Condición de carrera**: situación en la que el resultado depende del orden de ejecución de procesos o hilos que acceden concurrentemente a datos compartidos.
+- **Sección crítica**: fragmento de código que accede a recursos compartidos. Una solución correcta debe garantizar **exclusión mutua**, **progreso** y **espera limitada**.
+- **Mecanismos de sincronización**:
+  - **Soluciones software**: algoritmos de **Dekker** y **Peterson**.
+  - **Soporte hardware**: instrucciones atómicas **test-and-set**, **compare-and-swap** (CAS) y deshabilitación de interrupciones (solo en monoprocesador).
+  - **Cerrojos** (*locks*, *mutex*) y **cerrojos de espera activa** (*spinlocks*), útiles en multiprocesador para esperas muy cortas.
+  - **Semáforos** (Dijkstra, 1965): variable entera con dos operaciones atómicas, **wait (P)** y **signal (V)**. Los **binarios** (0/1) sirven para la exclusión mutua; los **contadores**, para gestionar recursos con varias instancias.
+  - **Monitores** (Hoare, Brinch Hansen): construcción de alto nivel que encapsula los datos compartidos y los procedimientos que los manipulan, garantizando que solo un proceso esté activo dentro a la vez; usa **variables de condición** (wait/signal). En Java, los métodos `synchronized` implementan un monitor.
+  - **Paso de mensajes**: primitivas send/receive, síncronas o asíncronas, directas o mediante buzones.
+- **Problemas clásicos**: **productor-consumidor** (búfer limitado), **lectores-escritores** y **filósofos comensales**.
+- **Comunicación entre procesos (IPC)**: memoria compartida, **tuberías** (*pipes*) anónimas y con nombre (FIFO), **colas de mensajes**, **señales** (en UNIX: SIGKILL, SIGTERM, SIGINT, SIGHUP…), **sockets** (locales y de red) y llamadas a procedimiento remoto (RPC).
+
+#### 2.4. Interbloqueos
+Un **interbloqueo** (*deadlock*) es una situación en la que un conjunto de procesos queda bloqueado permanentemente porque cada uno espera un recurso retenido por otro del conjunto.
+
+**Condiciones de Coffman** (necesarias y simultáneas):
+1. **Exclusión mutua**: al menos un recurso no es compartible.
+2. **Retención y espera** (*hold and wait*): un proceso retiene recursos mientras espera otros.
+3. **No apropiación** (*no preemption*): los recursos no pueden retirarse por la fuerza.
+4. **Espera circular**: existe una cadena circular de procesos, cada uno esperando un recurso retenido por el siguiente.
+
+**Estrategias**:
+- **Prevención**: impedir que se dé alguna de las cuatro condiciones (por ejemplo, solicitar todos los recursos a la vez, o imponer un **orden total** en la petición de recursos para evitar la espera circular).
+- **Evitación**: conceder los recursos solo si el sistema permanece en un **estado seguro**; el algoritmo clásico es el **algoritmo del banquero** de Dijkstra, que exige conocer de antemano las necesidades máximas.
+- **Detección y recuperación**: permitir los interbloqueos, detectarlos (mediante grafos de asignación de recursos o de espera) y recuperarse (terminando procesos o expropiando recursos).
+- **Ignorarlos** (algoritmo del avestruz): la opción adoptada en la práctica por la mayoría de los SO de propósito general, dejando el problema a las aplicaciones.
+
+Relacionados: la **inanición** (un proceso nunca obtiene el recurso) y el **bloqueo activo** (*livelock*: los procesos cambian de estado continuamente sin progresar).
+
+### 3. Gestión de memoria
+#### 3.1. Conceptos
+- **Espacio de direcciones lógico** (generado por el programa) frente a **físico** (direcciones reales de la memoria). La traducción la realiza la **MMU**.
+- **Reubicación**: ajustar las direcciones del programa según su posición en memoria; puede hacerse en compilación, carga o, en los sistemas modernos, en **ejecución** (dinámica).
+- **Protección**: impedir que un proceso acceda a la memoria de otro o del núcleo.
+- **Compartición**: permitir que varios procesos compartan código (bibliotecas dinámicas) o datos.
+
+#### 3.2. Técnicas de asignación
+- **Particiones fijas**: memoria dividida en particiones de tamaño fijo; provoca **fragmentación interna** (espacio desperdiciado dentro de una partición).
+- **Particiones variables**: cada proceso recibe exactamente lo que necesita; provoca **fragmentación externa** (huecos libres dispersos demasiado pequeños), que se resuelve con **compactación**. Algoritmos de ubicación: **primer ajuste** (*first fit*), **siguiente ajuste**, **mejor ajuste** (*best fit*) y **peor ajuste** (*worst fit*).
+- **Sistema de colegas** (*buddy system*): bloques de tamaño potencia de dos que se dividen y fusionan; lo usa Linux para la memoria física.
+- **Paginación**: la memoria física se divide en **marcos** de tamaño fijo (típicamente **4 KB**, con páginas grandes de 2 MB o 1 GB) y el espacio lógico en **páginas** del mismo tamaño. Una **tabla de páginas** por proceso traduce el número de página al marco. Elimina la fragmentación externa (solo hay fragmentación interna en la última página). Para reducir el tamaño de las tablas se usan **tablas multinivel** (x86-64 usa 4 o 5 niveles), tablas **invertidas** o *hash*. La **TLB** (*Translation Lookaside Buffer*) cachea las traducciones recientes.
+- **Segmentación**: el espacio lógico se divide en **segmentos** de tamaño variable que corresponden a unidades lógicas del programa (código, datos, pila); cada dirección es un par (segmento, desplazamiento). Facilita la protección y compartición, pero provoca fragmentación externa.
+- **Segmentación paginada**: combina ambas (cada segmento se pagina); la usaba x86 de 32 bits. En x86-64 la segmentación está prácticamente desactivada y se usa paginación pura.
+
+#### 3.3. Memoria virtual
+Permite ejecutar procesos que **no están completamente en memoria principal**, dando a cada proceso un espacio de direcciones mayor que la memoria física disponible. Se basa en el principio de **localidad**.
+- **Paginación bajo demanda**: las páginas solo se cargan cuando se referencian. Si una página no está en memoria (**bit de validez** a 0), se produce un **fallo de página** (*page fault*): el SO localiza la página en el almacenamiento secundario (área de intercambio o *swap*, o fichero de paginación), busca un marco libre (o elige una **víctima** que reemplazar) y la carga.
+- **Algoritmos de reemplazo de páginas**:
+  - **Óptimo** (OPT o de Belady): reemplaza la página que tardará más en usarse; no implementable, sirve de referencia.
+  - **FIFO**: reemplaza la más antigua en memoria; sufre la **anomalía de Belady** (más marcos pueden producir más fallos).
+  - **LRU** (*Least Recently Used*): reemplaza la menos usada recientemente; buen comportamiento, pero costoso de implementar exactamente.
+  - **Aproximaciones a LRU**: **segunda oportunidad** o **algoritmo del reloj** (usa el bit de referencia), NRU (no usada recientemente, con bits de referencia y modificación), LFU y MFU.
+- **Hiperpaginación** (*thrashing*): situación en la que el sistema pasa más tiempo paginando que ejecutando, porque los procesos no disponen de marcos suficientes para su **conjunto de trabajo** (*working set*). Se combate reduciendo el grado de multiprogramación o con el control de la **frecuencia de fallos de página**.
+- **Otras técnicas**: **copia en escritura**, **ficheros proyectados en memoria** (*memory-mapped files*, `mmap`), compresión de memoria (zswap en Linux, memoria comprimida en Windows y macOS) y **ASLR** (*Address Space Layout Randomization*: aleatorización de las direcciones para dificultar la explotación de vulnerabilidades), junto con el bit **NX/DEP** (memoria no ejecutable).
+
+### 4. Gestión de la entrada/salida y de ficheros
+#### 4.1. Entrada/salida
+- **Estructura en capas**: software de E/S independiente del dispositivo, **controladores de dispositivo** (*drivers*), manejadores de interrupciones y hardware.
+- **Tipos de dispositivos**: **de bloque** (discos, acceso aleatorio por bloques), **de carácter** (teclados, puertos serie, flujo de bytes) y **de red**.
+- **Técnicas**: E/S programada, por interrupciones y **DMA** (ver tema II.1); *buffering* (almacenamiento intermedio), **caché de disco** (*page cache*) y *spooling* (para dispositivos no compartibles como las impresoras).
+- **Planificación de disco** (relevante en HDD, por el tiempo de búsqueda): **FCFS**, **SSTF** (*Shortest Seek Time First*, el más cercano primero; puede producir inanición), **SCAN** (algoritmo del ascensor: recorre el disco en un sentido y luego en el otro), **C-SCAN** (circular, solo atiende en un sentido), **LOOK** y **C-LOOK**. En los SSD y NVMe la planificación es mínima (planificadores `none` o `mq-deadline` en Linux).
+
+#### 4.2. Sistemas de ficheros
+- **Fichero**: unidad lógica de almacenamiento con nombre y **atributos** (tipo, tamaño, propietario, permisos, fechas de creación, modificación y acceso).
+- **Métodos de acceso**: secuencial, directo (aleatorio) e indexado.
+- **Directorios**: estructura de un nivel, de dos niveles, **jerárquica en árbol** y en **grafo acíclico** (con enlaces). En UNIX existen **enlaces duros** (*hard links*: varias entradas de directorio apuntan al mismo inodo; no pueden cruzar sistemas de ficheros ni apuntar a directorios) y **enlaces simbólicos** (*soft links*: fichero especial que contiene la ruta de otro).
+- **Métodos de asignación de espacio**:
+  - **Contigua**: cada fichero ocupa bloques consecutivos; acceso rápido, pero fragmentación externa y dificultad para crecer (CD-ROM, ISO 9660).
+  - **Enlazada**: cada bloque apunta al siguiente; sin fragmentación externa, pero acceso directo lento. La **FAT** (*File Allocation Table*) es una variante en la que los enlaces se guardan en una tabla.
+  - **Indexada**: cada fichero tiene un **bloque de índices** con los punteros a sus bloques. Los **inodos** de UNIX combinan punteros **directos** y punteros **indirectos simples, dobles y triples**.
+  - **Por extensiones** (*extents*): rangos de bloques contiguos (ext4, NTFS, XFS, APFS).
+- **Gestión del espacio libre**: mapa de bits, lista enlazada, agrupación y recuento.
+- **Journaling** (registro por diario): antes de modificar las estructuras, el sistema de ficheros anota la operación en un **diario**, lo que permite recuperar la **consistencia** rápidamente tras un fallo sin revisar todo el disco. Modos: solo metadatos o metadatos y datos.
+- **Copia en escritura** (*copy-on-write*, CoW): los datos modificados se escriben en un lugar nuevo, sin sobrescribir los antiguos; permite **instantáneas** baratas, sumas de verificación e integridad (ZFS, Btrfs, APFS, ReFS).
+- **Principales sistemas de ficheros**:
+  - **Windows**: **FAT32** (límite de 4 GB por fichero), **exFAT** (para memorias extraíbles), **NTFS** (*journaling*, permisos ACL, cifrado EFS, compresión, cuotas, flujos alternativos de datos) y **ReFS** (*Resilient File System*, orientado a la integridad y a grandes volúmenes en servidores).
+  - **Linux**: **ext4** (el más extendido, *journaling*, *extents*), **XFS** (alto rendimiento con ficheros grandes, por defecto en Red Hat Enterprise Linux), **Btrfs** (CoW, instantáneas, subvolúmenes, por defecto en SUSE y Fedora), **ZFS** (CoW, gestión integrada de volúmenes y RAID, integridad mediante sumas de verificación; origen en Solaris, hoy OpenZFS).
+  - **macOS/iOS**: **APFS** (*Apple File System*, CoW, cifrado nativo, instantáneas, optimizado para SSD).
+  - **De red**: **NFS** (UNIX/Linux), **SMB/CIFS** (Windows, implementado en Linux por **Samba**).
+  - **Distribuidos y en clúster**: CephFS, GlusterFS, HDFS (Hadoop), Lustre y GPFS (HPC), GFS2 y OCFS2.
+- **Sistema de ficheros virtual (VFS)**: capa de abstracción del núcleo (Linux) que ofrece una interfaz común a todos los sistemas de ficheros. En UNIX, **"todo es un fichero"**: los dispositivos (/dev), la información del núcleo (/proc, /sys) y las tuberías se manejan como ficheros.
+- **Gestión de volúmenes**: **LVM** (*Logical Volume Manager*) en Linux, que permite agrupar discos en grupos de volúmenes y crear volúmenes lógicos redimensionables con instantáneas; **Espacios de almacenamiento** (*Storage Spaces*) en Windows. Esquemas de particionado **MBR** (hasta 4 particiones primarias y 2 TB) y **GPT** (hasta 128 particiones por defecto y discos de enorme tamaño, requerido por UEFI).
+
+### 5. Protección y seguridad en el sistema operativo
+- **Autenticación** de usuarios: contraseñas (almacenadas mediante *hash* con sal: `/etc/shadow` en Linux, SAM y Active Directory en Windows), autenticación multifactor, biometría (Windows Hello, Touch ID/Face ID), tarjetas inteligentes y certificados, **Kerberos** en entornos corporativos.
+- **Modelos de control de acceso**:
+  - **DAC** (*Discretionary Access Control*): el propietario del recurso decide quién accede; permisos UNIX y ACL de NTFS.
+  - **MAC** (*Mandatory Access Control*): el sistema impone el acceso según etiquetas de seguridad, sin que el usuario pueda modificarlo; **SELinux** (Red Hat), **AppArmor** (Ubuntu, SUSE), niveles de integridad obligatorios en Windows.
+  - **RBAC** (*Role-Based Access Control*): los permisos se asignan a **roles** y los usuarios a roles.
+  - **Matriz de acceso**: implementada por columnas (**listas de control de acceso, ACL**) o por filas (**capacidades**, *capabilities*). Linux divide los privilegios de root en **capabilities** (CAP_NET_ADMIN, CAP_SYS_ADMIN…).
+- **Principio de mínimo privilegio**: los usuarios y procesos deben disponer solo de los permisos imprescindibles. En Windows, el **Control de Cuentas de Usuario (UAC)**; en Linux, el uso de `sudo` en lugar de trabajar como root.
+- **Aislamiento**: espacios de direcciones separados, *sandboxing* de aplicaciones (especialmente en móviles), contenedores, virtualización y **seguridad basada en virtualización** (VBS de Windows, con Credential Guard y HVCI).
+- **Integridad del arranque**: arranque seguro UEFI, arranque medido con TPM, firma de controladores y módulos del núcleo.
+- **Cifrado de disco completo**: **BitLocker** (Windows), **LUKS/dm-crypt** (Linux), **FileVault** (macOS).
+- **Auditoría y registro** de eventos (Visor de eventos de Windows, journald y syslog/rsyslog, auditd en Linux) y **bastionado** (*hardening*) según guías como las **CCN-STIC** (series 500 para Windows y 600 para otros sistemas) o los **CIS Benchmarks**.
+- **Gestión de actualizaciones y parches**: Windows Update/WSUS, Intune, gestores de paquetes en Linux, ciclos de soporte de cada versión.

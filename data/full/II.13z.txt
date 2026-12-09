@@ -1,0 +1,46 @@
+## II.13
+### 7. Ampliación: detalles que suelen preguntarse
+- **Precursor e indicador** (NIST SP 800-61 y CCN-STIC-817): un **precursor** es un indicio de que **un incidente podría ocurrir en el futuro**, por ejemplo un escaneo de puertos. Un **indicador** señala que un incidente **puede haber ocurrido o estar ocurriendo**.
+- **TEMPEST:** análisis y reconstrucción de la información a partir de las **emanaciones electromagnéticas** de los equipos. Se protege con equipos certificados y zonas apantalladas.
+- **Shoulder surfing:** **espiar físicamente** (mirar por encima del hombro) para obtener claves o PIN.
+- **Zoombombing:** intrusión en una videoconferencia haciéndose pasar por un participante legítimo o aprovechando enlaces sin protección.
+- **Ransomware:** cifra los ficheros y pide un rescate. Afecta a la **disponibilidad** y también a la **integridad** de la información.
+- **Criptografía clásica:** técnicas de **sustitución** (César, Vigenère) y de **transposición** (reordenar los caracteres).
+- **Tipos de memoria RAM:** SRAM, DRAM, SDRAM, DDR (DDR2 a DDR5), GDDR, VRAM y NVRAM. «FDE-RAM» no existe.
+
+### 8. Profundización: tipos de ataques y defensas
+- **Malware:**
+  - **virus**, que necesita un anfitrión;
+  - **gusano**, que se propaga solo;
+  - **troyano**;
+  - ***ransomware***, que hoy practica la doble extorsión: cifra y además roba los datos;
+  - ***spyware***, ***adware***, ***rootkit*** y ***bootkit***;
+  - ***keylogger***;
+  - **RAT** (troyano de acceso remoto);
+  - ***botnet***;
+  - **malware sin fichero** (*fileless*), que reside en memoria y usa herramientas legítimas como PowerShell;
+  - **criptominería ilícita** (*cryptojacking*).
+- **Ataques de red:** DoS y **DDoS** (volumétricos, de protocolo como la inundación SYN, y de capa de aplicación), *sniffing*, ***spoofing*** (IP, ARP, DNS), **MitM**, *session hijacking*, **envenenamiento de la caché DNS**, ataques de **repetición** (*replay*) y escaneo de puertos.
+- **Ataques a aplicaciones:**
+  - **inyección SQL**, **XSS** (reflejado, almacenado y basado en DOM) y **CSRF**;
+  - **SSRF**, inclusión de ficheros, **path traversal** y deserialización insegura;
+  - desbordamiento de *buffer*.
+- **Ataques a contraseñas:** fuerza bruta, **diccionario**, **tablas arcoíris** (que se evitan con sal), ***credential stuffing*** (reutilizar credenciales filtradas) y ***password spraying*** (probar pocas contraseñas comunes contra muchas cuentas).
+- **Ingeniería social:**
+  - *phishing* y sus variantes: ***spear phishing*** (dirigido), ***whaling*** (a directivos), ***smishing*** (por SMS) y ***vishing*** (por voz);
+  - *pretexting*, *baiting* y *tailgating* (colarse tras otra persona);
+  - el **fraude del CEO** (BEC).
+- **Modelos del ataque:** la **cadena de ataque** (*Cyber Kill Chain*, de Lockheed Martin) tiene siete fases: reconocimiento, armado, entrega, explotación, instalación, mando y control, y acciones sobre el objetivo. **MITRE ATT&CK** recoge tácticas, técnicas y procedimientos (TTP).
+- **Defensa:**
+  - defensa en profundidad, mínimo privilegio y Zero Trust;
+  - **EDR/XDR**, **SIEM** y **SOAR**;
+  - un **SOC**;
+  - gestión de parches y bastionado;
+  - autenticación multifactor, copias inmutables, segmentación y concienciación;
+  - el **Plan de respuesta** a incidentes.
+- **Informática forense:**
+  - **cadena de custodia** de las evidencias;
+  - adquisición por **orden de volatilidad** (RFC 3227: primero registros y caché, luego memoria, procesos y red, después disco y, al final, soportes de copia);
+  - copias bit a bit con **hash** (SHA-256) para garantizar la integridad;
+  - herramientas: Autopsy, FTK, Volatility (memoria) y EnCase.
+  - Normas: **ISO/IEC 27037**, UNE 71505 y UNE 71506.

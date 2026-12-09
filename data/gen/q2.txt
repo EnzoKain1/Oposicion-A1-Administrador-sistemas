@@ -1,0 +1,152 @@
+# 9
+Un proceso en estado "listo" está: || Esperando a que se le asigne la CPU || Esperando una operación de E/S || Ejecutándose || Terminado || Diagrama de estados de los procesos.
+El cambio de contexto consiste en: || Guardar el estado del proceso actual y cargar el de otro || Cambiar de usuario || Reiniciar el sistema || Cambiar la prioridad de un proceso || Context switch.
+El algoritmo FCFS de planificación puede provocar: || Efecto convoy || Inanición por prioridades || Interbloqueo || Hiperpaginación || Procesos cortos esperan tras uno largo.
+La inanición en la planificación por prioridades se soluciona con: || Envejecimiento (aging) || Más memoria || Round Robin con quantum cero || Semáforos binarios || Se aumenta la prioridad con el tiempo de espera.
+El algoritmo del banquero de Dijkstra se usa para: || Evitar el interbloqueo || Detectar fallos de página || Planificar la CPU || Gestionar la caché || Comprueba si un estado es seguro.
+Una sección crítica es: || Una parte del código que accede a recursos compartidos y no debe ejecutarse concurrentemente || Una zona de memoria del núcleo || Un fichero del sistema || Un error crítico del sistema || Requiere exclusión mutua.
+El algoritmo de reemplazo de páginas óptimo (OPT) reemplaza: || La página que tardará más en volver a usarse || La página más antigua || La menos usada recientemente || Una al azar || Algoritmo teórico de Belady.
+La TLB es: || Una caché de traducciones de direcciones virtuales a físicas || Un tipo de disco || Una tabla de procesos || Un planificador || Translation Lookaside Buffer.
+La segmentación de memoria produce principalmente: || Fragmentación externa || Fragmentación interna || Hiperpaginación || Inanición || Los segmentos son de tamaño variable.
+En Linux, el proceso con PID 1 en los sistemas modernos suele ser: || systemd || bash || kernel || cron || El primer proceso de espacio de usuario.
+El comando de Linux que muestra los procesos en ejecución de forma dinámica es: || top || ls || cat || df || También htop.
+En Linux, el fichero que contiene las contraseñas cifradas (resúmenes) de los usuarios es: || /etc/shadow || /etc/passwd || /etc/group || /etc/hosts || /etc/passwd ya no contiene los hashes.
+El permiso SUID en un ejecutable hace que: || Se ejecute con los permisos del propietario del fichero || Solo el propietario pueda borrarlo || Se ejecute con los permisos del grupo || No se pueda ejecutar || Set User ID.
+El sticky bit en un directorio como /tmp hace que: || Solo el propietario de un fichero pueda borrarlo o renombrarlo || Todos puedan borrar cualquier fichero || Los ficheros sean inmutables || Se ejecute con permisos de root || Permiso t.
+El sistema de ficheros por defecto de Windows moderno es: || NTFS || ext4 || FAT16 || HFS+ || NTFS; ReFS para servidores.
+Un sistema operativo de tiempo real se caracteriza por: || Garantizar respuestas dentro de plazos determinados || Tener interfaz gráfica || Ser multiusuario siempre || Usar solo memoria virtual || Determinismo temporal.
+Un núcleo monolítico se caracteriza por: || Ejecutar la mayoría de los servicios del sistema en modo núcleo || Ejecutar los servicios como procesos de usuario || No tener controladores || Ser solo para sistemas embebidos || Por ejemplo, Linux.
+La memoria virtual permite: || Ejecutar procesos que no caben completamente en la memoria física || Aumentar la velocidad de la CPU || Eliminar la caché || Evitar la paginación || Usa el disco como extensión.
+# 10
+El polimorfismo permite: || Que objetos de distintas clases respondan al mismo mensaje de forma distinta || Ocultar atributos || Heredar de varias clases || Crear objetos sin clase || Pilar de la orientación a objetos.
+La sobrecarga de métodos consiste en: || Definir varios métodos con el mismo nombre y distintos parámetros || Redefinir un método heredado || Llamar a un método desde otro || Ocultar un método || Overloading frente a overriding.
+Una interfaz en Java: || Declara métodos que deben implementar las clases que la implementan || Puede instanciarse directamente || Tiene siempre atributos de instancia || No puede tener métodos por defecto || Desde Java 8 admite métodos default.
+En Java, la palabra clave final aplicada a una clase indica que: || No puede heredarse || No puede instanciarse || Es abstracta || Es estática || Por ejemplo, String.
+El recolector de basura (garbage collector) se encarga de: || Liberar la memoria de los objetos que ya no se usan || Compilar el código || Optimizar el disco || Borrar ficheros temporales || Gestión automática de memoria.
+Un lenguaje fuertemente tipado: || No permite operaciones entre tipos incompatibles sin conversión explícita || No tiene tipos || Solo tiene enteros || Se compila siempre || Por ejemplo, Python o Java.
+El tipado estático implica que los tipos se comprueban: || En tiempo de compilación || En tiempo de ejecución || Nunca || Solo al depurar || Java, C, C#.
+La programación funcional se caracteriza por: || Funciones puras e inmutabilidad || Variables globales mutables || Uso intensivo de goto || Objetos con estado || Haskell, Lisp, Scala.
+SQL es un lenguaje: || Declarativo || Imperativo de propósito general || Ensamblador || Funcional puro || Se indica qué se quiere, no cómo.
+Una expresión lambda es: || Una función anónima || Un tipo de bucle || Una clase abstracta || Una excepción || Disponible en Java 8+, Python, C#.
+La recursividad consiste en: || Que una función se llame a sí misma || Repetir un bucle infinito || Heredar de una clase || Llamar a una función de otra clase || Requiere caso base.
+En Python, una lista se diferencia de una tupla en que: || La lista es mutable y la tupla inmutable || La tupla es mutable || Ambas son inmutables || La lista solo admite números || Tipos de secuencia.
+El lenguaje C# pertenece a la plataforma: || .NET || Java || Python || Node.js || Microsoft.
+Una excepción comprobada (checked) en Java: || Debe capturarse o declararse con throws || No requiere tratamiento || Solo ocurre en tiempo de compilación || Es un error de sintaxis || Por ejemplo, IOException.
+TypeScript es: || Un superconjunto de JavaScript con tipado estático || Un lenguaje funcional puro || Un sustituto de HTML || Un framework de CSS || Compila a JavaScript.
+El paradigma orientado a eventos se basa en: || Ejecutar código en respuesta a eventos || Ejecutar instrucciones en orden fijo sin interacción || Reglas lógicas || Funciones puras || Interfaces gráficas, JavaScript.
+El lenguaje que se considera de bajo nivel, cercano a la máquina, es: || Ensamblador || Python || Java || SQL || Usa mnemónicos de instrucciones.
+Un compilador JIT: || Compila el código intermedio a código máquina durante la ejecución || Compila todo antes de ejecutar || Interpreta línea a línea sin compilar || Solo optimiza bases de datos || Just-In-Time, como en la JVM.
+# 11
+La sentencia SQL que elimina una tabla completa con su estructura es: || DROP TABLE || DELETE FROM || TRUNCATE TABLE || REMOVE TABLE || DELETE y TRUNCATE borran filas, no la estructura.
+CREATE, ALTER y DROP pertenecen a: || DDL || DML || DCL || TCL || Lenguaje de definición de datos.
+COMMIT y ROLLBACK pertenecen a: || TCL (control de transacciones) || DDL || DCL || DQL || Transaction Control Language.
+Un INNER JOIN devuelve: || Solo las filas con coincidencia en ambas tablas || Todas las filas de la izquierda || Todas las filas de ambas tablas || El producto cartesiano || Combinación interna.
+El producto cartesiano de dos tablas se obtiene con: || CROSS JOIN || INNER JOIN || LEFT JOIN || NATURAL JOIN || Todas las combinaciones de filas.
+La propiedad ACID que garantiza que una transacción se ejecuta completamente o no se ejecuta es: || Atomicidad || Consistencia || Aislamiento || Durabilidad || Todo o nada.
+El nivel de aislamiento más estricto del estándar SQL es: || Serializable || Read committed || Repeatable read || Read uncommitted || Evita lecturas fantasma.
+Una lectura fantasma ocurre cuando: || Una consulta repetida devuelve filas nuevas insertadas por otra transacción || Se lee un dato no confirmado || Se modifica un dato leído || Se pierde una actualización || Phantom read.
+La función de agregación que devuelve la media es: || AVG || SUM || MEAN || MEDIAN || Estándar SQL.
+La cláusula que ordena los resultados es: || ORDER BY || GROUP BY || SORT BY || HAVING || ASC o DESC.
+Para eliminar filas duplicadas del resultado se usa: || DISTINCT || UNIQUE || ONLY || DIFFERENT || SELECT DISTINCT.
+Una subconsulta correlacionada: || Hace referencia a columnas de la consulta externa || Se ejecuta una sola vez siempre || No puede usarse en WHERE || Solo devuelve un valor fijo || Se evalúa por cada fila externa.
+El operador LIKE con el patrón 'A%' encuentra valores que: || Empiezan por A || Terminan en A || Contienen A en segunda posición || Son exactamente A || % representa cualquier secuencia.
+La restricción que impide valores repetidos en una columna sin ser clave primaria es: || UNIQUE || CHECK || DEFAULT || FOREIGN KEY || Admite un NULL en muchos SGBD.
+ON DELETE CASCADE en una clave foránea hace que: || Al borrar la fila padre se borren las filas hijas || No se pueda borrar el padre || Se pongan a NULL las hijas || Se cree una copia || Acción referencial.
+El estándar SQL lo mantienen: || ISO e IEC || W3C || IETF || IEEE || ISO/IEC 9075.
+Un procedimiento almacenado: || Es código guardado en la base de datos que se invoca por su nombre || Es una vista materializada || Es un índice || Es una copia de seguridad || Stored procedure.
+La función que devuelve el primer valor no nulo de una lista es: || COALESCE || NVL2 || ISNULL siempre estándar || FIRST || COALESCE es estándar SQL.
+# 12
+El componente que extrae, transforma y carga datos en el almacén es: || El proceso ETL || El motor OLAP || El cuadro de mando || El data mart || Extract, Transform, Load.
+En ELT, a diferencia de ETL: || Los datos se cargan primero y se transforman en el destino || No hay transformación || Solo se extraen datos || Se transforman antes de extraer || Habitual en la nube.
+Un data mart es: || Un subconjunto del almacén orientado a un área o departamento || Un sistema transaccional || Un tipo de índice || Una base de datos NoSQL || Almacén departamental.
+La granularidad en un almacén de datos se refiere a: || El nivel de detalle de los datos de la tabla de hechos || El tamaño del disco || El número de usuarios || La velocidad de consulta || Grano.
+La operación OLAP de agregar a un nivel superior de la jerarquía es: || Roll-up || Drill-down || Slice || Pivot || Consolidación.
+La operación que selecciona un valor de una dimensión obteniendo un subcubo es: || Slice || Dice || Roll-up || Drill-through || Dice selecciona un rango en varias dimensiones.
+MOLAP almacena los datos en: || Estructuras multidimensionales propias || Tablas relacionales || Ficheros planos || Hojas de cálculo || Cubos precalculados.
+HOLAP combina: || Almacenamiento relacional y multidimensional || OLTP y OLAP || Big data y NoSQL || ETL y ELT || Híbrido.
+Una dimensión de tipo 1 en las dimensiones lentamente cambiantes: || Sobrescribe el valor antiguo sin guardar histórico || Añade una nueva fila || Añade una columna || Guarda todo el histórico || SCD tipo 1.
+Una métrica aditiva es la que: || Puede sumarse en todas las dimensiones || No puede sumarse || Solo se promedia || Solo se cuenta || Por ejemplo, importe de ventas.
+El cuadro de mando integral (Balanced Scorecard) fue propuesto por: || Kaplan y Norton || Kimball e Inmon || Codd y Date || Porter || 1992.
+Un KPI es: || Un indicador clave de rendimiento || Un tipo de clave primaria || Un modelo de datos || Un lenguaje de consulta || Key Performance Indicator.
+El término Business Intelligence engloba: || Las herramientas y procesos para transformar datos en información para la toma de decisiones || Solo las bases de datos transaccionales || La seguridad de la información || El desarrollo de aplicaciones móviles || Inteligencia de negocio.
+Power BI, Tableau y Qlik son herramientas de: || Visualización y análisis de datos || Gestión de proyectos || Control de versiones || Virtualización || Herramientas de BI.
+La tabla de hechos contiene: || Las métricas y las claves de las dimensiones || Solo descripciones || Los usuarios del sistema || Los metadatos del ETL || Centro del esquema en estrella.
+Las dimensiones conformadas son: || Dimensiones compartidas con el mismo significado entre varios data marts || Dimensiones sin atributos || Dimensiones temporales solo || Dimensiones calculadas || Base del bus de Kimball.
+El lenguaje de consulta multidimensional de Microsoft para cubos es: || MDX || SQL estándar únicamente || XPath || SPARQL || MultiDimensional eXpressions.
+La técnica de minería de datos que descubre reglas del tipo "si compra A, compra B" es: || Reglas de asociación || Regresión || Clustering || Árboles de decisión || Algoritmo Apriori.
+# 13
+Un contenedor comparte con el anfitrión: || El núcleo del sistema operativo || La BIOS || Todo el sistema de ficheros sin aislamiento || El hipervisor de tipo 1 || Aislamiento por namespaces y cgroups.
+Los mecanismos del núcleo Linux que limitan los recursos de un contenedor son: || cgroups || namespaces || SELinux || iptables || Control groups.
+Los mecanismos del núcleo Linux que aíslan la visión de procesos, red y ficheros son: || namespaces || cgroups || systemd || udev || Espacios de nombres.
+El registro público de imágenes de Docker más conocido es: || Docker Hub || GitHub Pages || Maven Central || PyPI || Registro de imágenes.
+docker-compose sirve para: || Definir y ejecutar aplicaciones de varios contenedores || Compilar código Java || Gestionar máquinas virtuales || Crear redes WAN || Fichero YAML.
+En Kubernetes, el componente del nodo que gestiona los pods es: || kubelet || kube-proxy || etcd || scheduler || Agente en cada nodo.
+El componente que asigna los pods a los nodos es: || kube-scheduler || kubelet || etcd || kubectl || Plano de control.
+Un Deployment de Kubernetes sirve para: || Gestionar réplicas de pods y sus actualizaciones declarativamente || Almacenar secretos || Exponer servicios externos || Crear volúmenes || Usa ReplicaSets.
+Para guardar contraseñas en Kubernetes se usan objetos: || Secret || ConfigMap || Pod || Service || Codificados en base64 por defecto.
+Un ConfigMap almacena: || Configuración no sensible para los pods || Contraseñas cifradas || Imágenes de contenedores || Logs || Pares clave-valor.
+Un Ingress en Kubernetes: || Gestiona el acceso HTTP/HTTPS externo a los servicios || Ejecuta pods por lotes || Programa tareas || Almacena datos persistentes || Con un controlador de Ingress.
+Un StatefulSet se usa para: || Aplicaciones con estado que necesitan identidad estable || Pods sin estado || Tareas periódicas || Configuración || Por ejemplo, bases de datos.
+Un DaemonSet garantiza: || Que un pod se ejecute en todos los nodos (o en un subconjunto) || Que haya un solo pod en el clúster || La persistencia de datos || El escalado automático || Agentes de logs o monitorización.
+La herramienta de gestión de paquetes de Kubernetes es: || Helm || Maven || npm || Ansible || Charts.
+En los microservicios, cada servicio debería: || Tener su propia base de datos || Compartir una única base de datos con todos || No exponer API || Desplegarse siempre junto a los demás || Database per service.
+El patrón Saga se usa para: || Gestionar transacciones distribuidas mediante una secuencia de transacciones locales con compensaciones || Cachear respuestas || Descubrir servicios || Balancear carga || Alternativa al 2PC.
+El descubrimiento de servicios permite: || Que los servicios localicen dinámicamente a otros servicios || Cifrar las comunicaciones || Compilar contenedores || Crear imágenes || Consul, Eureka o DNS de Kubernetes.
+OpenShift es: || Una distribución empresarial de Kubernetes de Red Hat || Un hipervisor || Un lenguaje de programación || Una base de datos || Plataforma de contenedores.
+# 14
+La capa de transporte en el modelo OSI es la: || 4 || 3 || 5 || 2 || Física 1, enlace 2, red 3, transporte 4.
+El protocolo de transporte orientado a conexión y fiable es: || TCP || UDP || IP || ICMP || Con control de flujo y congestión.
+El puerto estándar de HTTPS es: || 443 || 80 || 8080 || 22 || HTTP usa el 80.
+La máscara /24 equivale a: || 255.255.255.0 || 255.255.0.0 || 255.255.255.128 || 255.0.0.0 || 24 bits a uno.
+La dirección de bucle local (loopback) en IPv4 es: || 127.0.0.1 || 0.0.0.0 || 255.255.255.255 || 192.168.0.1 || Rango 127.0.0.0/8.
+La dirección de loopback en IPv6 es: || ::1 || fe80::1 || ::/0 || ff02::1 || Equivale a 127.0.0.1.
+Las direcciones IPv6 que empiezan por fe80::/10 son: || De enlace local || Globales || De multidifusión || Únicas locales || Link-local.
+La cabecera IPv6 tiene un tamaño fijo de: || 40 bytes || 20 bytes || 60 bytes || 32 bytes || La IPv4 tiene 20 bytes sin opciones.
+El protocolo que traduce nombres de dominio a direcciones IP es: || DNS || DHCP || ARP || NAT || Domain Name System.
+El registro DNS que asocia un nombre a una dirección IPv6 es: || AAAA || A || MX || PTR || El A es para IPv4.
+NAT con sobrecarga (PAT) permite: || Que muchos equipos compartan una única dirección pública usando distintos puertos || Asignar direcciones automáticamente || Cifrar el tráfico || Resolver nombres || Port Address Translation.
+El organismo que coordina la asignación global de direcciones IP y nombres de dominio es: || ICANN (con las funciones IANA) || IETF || W3C || ISO || Las asigna a los RIR.
+El RIR que gestiona las direcciones IP en Europa es: || RIPE NCC || ARIN || APNIC || LACNIC || Con sede en Ámsterdam.
+Los documentos que definen los estándares de Internet se llaman: || RFC || ISO || IEEE || RFP || Request for Comments, del IETF.
+El protocolo de la capa de aplicación para transferir ficheros que usa los puertos 20 y 21 es: || FTP || TFTP || SFTP || HTTP || TFTP usa UDP 69.
+En TCP, la bandera que inicia una conexión es: || SYN || FIN || RST || PSH || Three-way handshake: SYN, SYN-ACK, ACK.
+QUIC es un protocolo de transporte que funciona sobre: || UDP || TCP || IP directamente sin puertos || SCTP || Base de HTTP/3.
+¿Cuántas direcciones totales tiene una red /28? || 16 || 14 || 32 || 8 || 2^4 = 16, de las que 14 utilizables.
+# 15
+El cifrado simétrico se caracteriza por: || Usar la misma clave para cifrar y descifrar || Usar un par de claves pública y privada || No usar claves || Ser siempre más lento que el asimétrico || AES, ChaCha20.
+Un algoritmo de cifrado asimétrico es: || RSA || AES || DES || ChaCha20 || También ECC.
+El tamaño de bloque de AES es: || 128 bits || 64 bits || 256 bits || 56 bits || Claves de 128, 192 o 256 bits.
+DES es inseguro principalmente por: || Su clave efectiva de 56 bits || Su bloque de 128 bits || Usar curvas elípticas || Ser asimétrico || Roto por fuerza bruta en 1998.
+Una función hash criptográfica debe ser resistente a: || Las colisiones || La compresión || El cifrado || La firma || Además de unidireccional.
+El modo de operación ECB es inseguro porque: || Bloques iguales de texto en claro producen bloques cifrados iguales || Es muy lento || No admite AES || Requiere clave pública || Revela patrones.
+Un HMAC proporciona: || Integridad y autenticidad con una clave secreta compartida || Confidencialidad || No repudio || Compresión || Hash-based MAC.
+La criptografía de curva elíptica ofrece, frente a RSA: || La misma seguridad con claves más cortas || Menos seguridad con claves más largas || Solo cifrado simétrico || Ninguna ventaja || Una clave ECC de 256 bits equivale a RSA de unos 3.072 bits.
+El phishing es: || Un engaño para obtener información o credenciales suplantando a una entidad de confianza || Un virus que cifra discos || Un ataque de denegación de servicio || Un fallo de hardware || Ingeniería social.
+Un ataque de fuerza bruta consiste en: || Probar sistemáticamente todas las claves posibles || Engañar al usuario || Interceptar el tráfico || Inyectar código SQL || Mitigable con claves largas y bloqueos.
+La familia de normas ISO/IEC 27000 trata de: || Sistemas de gestión de la seguridad de la información || Calidad del software || Gestión de servicios TI || Accesibilidad || 27001 es certificable; 27002 es el código de buenas prácticas.
+La triada clásica de la seguridad de la información es: || Confidencialidad, integridad y disponibilidad || Autenticidad, trazabilidad y no repudio || Cifrado, firma y hash || Prevención, detección y respuesta || CIA.
+Un troyano es: || Un programa malicioso que aparenta ser legítimo || Un gusano que se replica por la red || Un ataque de red || Un tipo de cortafuegos || No se replica por sí mismo.
+Un gusano informático se caracteriza por: || Propagarse automáticamente por la red sin intervención del usuario || Necesitar un fichero anfitrión || Ser inofensivo || Cifrar datos siempre || Worm.
+Una vulnerabilidad de día cero es: || Una vulnerabilidad desconocida para el fabricante o sin parche disponible || Una vulnerabilidad corregida || Un fallo de configuración del usuario || Un virus antiguo || Zero-day.
+El estándar CVE sirve para: || Identificar de forma única las vulnerabilidades conocidas || Puntuar la gravedad de las vulnerabilidades || Cifrar datos || Gestionar incidentes || La gravedad se mide con CVSS.
+Los algoritmos de criptografía poscuántica normalizados por el NIST en 2024 incluyen: || ML-KEM y ML-DSA || RSA-4096 y AES-512 || MD6 y SHA-1 || DES y 3DES || FIPS 203, 204 y 205.
+La autenticación multifactor combina: || Factores de distintas categorías: algo que sabes, que tienes o que eres || Dos contraseñas || Usuario y contraseña || Dos preguntas de seguridad || MFA.
+# 16
+Según la FSF, ¿cuántas libertades esenciales tiene el software libre? || Cuatro || Tres || Cinco || Dos || Libertades 0 a 3.
+La libertad 1 del software libre es la de: || Estudiar cómo funciona el programa y modificarlo || Ejecutarlo || Redistribuir copias || Distribuir versiones modificadas || Requiere acceso al código fuente.
+Una licencia permisiva típica es: || Apache 2.0 || GPLv3 || AGPL || EUPL || También MIT y BSD.
+La licencia AGPL se diferencia de la GPL en que: || Obliga a ofrecer el código fuente también cuando el software se usa a través de una red || Permite cerrar el código || No permite modificar || Es una licencia de dominio público || Affero GPL.
+La Open Source Initiative (OSI) define el software de código abierto mediante: || La Open Source Definition || Las cuatro libertades || La licencia GPL || El manifiesto ágil || 10 criterios.
+La Ley 40/2015 establece que las Administraciones mantendrán un directorio de aplicaciones para su reutilización en: || El Centro de Transferencia de Tecnología || La Red SARA || El BOE || El INE || Art. 158.
+La licencia EUPL es compatible con: || La GPL y otras licencias listadas en su apéndice || Ninguna otra licencia || Solo licencias privativas || Solo la MIT || Cláusula de compatibilidad.
+La Ley de Propiedad Intelectual española es el: || Real Decreto Legislativo 1/1996 || Ley 11/1986 || Ley 24/2015 || Ley 34/2002 || Texto refundido de la LPI.
+Los derechos morales del autor son: || Irrenunciables e inalienables || Transmisibles libremente || Temporales de 10 años || Exclusivos de las empresas || Art. 14 LPI.
+Cuando un programa se crea por un trabajador en el ejercicio de sus funciones, los derechos de explotación corresponden: || Al empresario, salvo pacto en contrario || Al trabajador siempre || Al Estado || Se reparten al 50 % || Art. 97.4 LPI.
+Las patentes en España se regulan en la: || Ley 24/2015 || Ley 17/2001 || LPI || Ley 34/2002 || Ley de Patentes.
+Los programas de ordenador como tales en Europa: || No son patentables, salvo invenciones implementadas en ordenador con carácter técnico || Son siempre patentables || Se protegen solo por marcas || No tienen protección || Convenio de la Patente Europea.
+Copyleft significa: || Que las obras derivadas deben distribuirse con la misma licencia libre || Que se renuncia a todos los derechos || Que el código es privativo || Que solo se puede copiar a la izquierda || Por ejemplo, GPL.
+Una licencia Creative Commons BY exige: || Reconocer la autoría || No hacer obras derivadas || Uso no comercial || Compartir igual || Atribución.
+El software de dominio público es aquel: || Sin derechos de autor de explotación vigentes || Con licencia GPL || Distribuido gratis pero privativo || Desarrollado por la Administración || Distinto de freeware.
+El freeware es: || Software gratuito que no tiene por qué ser libre ni abierto || Software libre siempre || Software con licencia GPL || Software de prueba limitado || Gratuito pero privativo.
+La reutilización de la información del sector público se regula en España en la: || Ley 37/2007 || Ley 19/2013 || Ley 39/2015 || LPI || Modificada para transponer la Directiva de datos abiertos.
+La Directiva europea de datos abiertos es la: || Directiva (UE) 2019/1024 || Directiva 2016/2102 || Directiva 2009/24 || Directiva 2022/2555 || Reutilización de información del sector público.

@@ -1,0 +1,47 @@
+## I.4
+### 11. Ampliación: detalles que suelen preguntarse
+#### 11.1. Contratos y convenios en la publicidad activa
+- El art. 8.1 de la Ley 19/2013 obliga a publicar **todos los contratos**, con objeto, duración, importe de licitación y de adjudicación, procedimiento, instrumentos de publicidad, número de licitadores, identidad del adjudicatario y modificaciones. Los **contratos menores** pueden publicarse al menos **trimestralmente**.
+- También se publican los **convenios** suscritos, las **encomiendas de gestión**, las **subvenciones y ayudas públicas** concedidas, los **presupuestos**, las **cuentas anuales**, las **retribuciones de altos cargos**, las **resoluciones de compatibilidad** de empleados públicos y la información estadística sobre el cumplimiento de los compromisos de calidad.
+#### 11.2. La Agenda 2030
+- Aprobada por la **Asamblea General de Naciones Unidas en septiembre de 2015**. Contiene **17 Objetivos de Desarrollo Sostenible (ODS)** y **169 metas**.
+- Los ODS **no son jurídicamente obligatorios**: se espera que los países los adopten como propios y establezcan marcos nacionales para su cumplimiento. Su seguimiento se hace mediante informes nacionales voluntarios ante el **Foro Político de Alto Nivel** de la ONU.
+- Los ODS integran las dimensiones **económica, social y ambiental** y siguen el lema de **«no dejar a nadie atrás»**.
+#### 11.3. Ámbito de la Ley 37/2007 de reutilización
+- Se aplica a las Administraciones y al resto del sector público y, tras la reforma de 2021 que transpone la Directiva (UE) 2019/1024, también a determinadas **empresas públicas** que prestan servicios de interés general en los sectores del agua, la energía y el transporte (por ejemplo, como operadores de servicio público o armadores comunitarios que prestan obligaciones de servicio público) y a los **datos de investigación** financiados con fondos públicos.
+
+### 12. Profundización: Ley 19/2013 en cifras
+- **Estructura:** **40 artículos** en tres títulos: **I** transparencia (publicidad activa y derecho de acceso), **II** buen gobierno y **III** el Consejo de Transparencia y Buen Gobierno.
+- **Entrada en vigor:** el Título II el día siguiente a su publicación; los Títulos Preliminar, I y III **al año** (10 de diciembre de 2014); y para las **comunidades autónomas y entidades locales**, un plazo de adaptación de **dos años**.
+- **Publicidad activa** (arts. 5-11): información **institucional, organizativa y de planificación** (art. 6), de **relevancia jurídica** (art. 7) y **económica, presupuestaria y estadística** (art. 8). El **Portal de la Transparencia** de la AGE se regula en el art. 10.
+- **Derecho de acceso** (arts. 12-24):
+  - **titulares:** todas las personas;
+  - **no hace falta motivar** la solicitud, aunque se pueden exponer los motivos.
+- **Límites** (art. 14): seguridad nacional; defensa; relaciones exteriores; seguridad pública; prevención, investigación y sanción de ilícitos; igualdad de las partes en los procesos judiciales y tutela judicial efectiva; funciones de vigilancia, inspección y control; intereses económicos y comerciales; política económica y monetaria; secreto profesional y propiedad intelectual e industrial; confidencialidad en la toma de decisiones; y protección del medio ambiente. Se aplica el **test del daño** y el del **interés público**.
+- **Datos personales** (art. 15):
+  - los **especialmente protegidos** exigen consentimiento expreso;
+  - los meramente identificativos relacionados con la organización, el funcionamiento o la actividad pública se dan **en general**;
+  - en los demás casos se **pondera**.
+- **Acceso parcial** (art. 16).
+- **Causas de inadmisión** (art. 18):
+  - información en curso de elaboración;
+  - información auxiliar o de apoyo;
+  - información que requiera una acción previa de **reelaboración**;
+  - solicitud dirigida a un órgano que no tiene la información y cuyo competente se desconoce;
+  - solicitudes **manifiestamente repetitivas o abusivas**.
+- **Plazos y efectos de la solicitud:**
+  - se resuelve en **un mes**, ampliable otro mes por volumen o complejidad;
+  - el **silencio es desestimatorio** (art. 20.4);
+  - si afecta a terceros, tienen **quince días** para alegar;
+  - la **reclamación potestativa** ante el CTBG se presenta en **un mes** y se resuelve en **tres meses** (silencio desestimatorio). Sustituye a los recursos administrativos. Después cabe recurso contencioso-administrativo.
+- **Buen gobierno** (arts. 25-32):
+  - se aplica a los **altos cargos** de la AGE y, para equivalentes, de las comunidades autónomas y entidades locales;
+  - fija **principios generales y de actuación**;
+  - tipifica infracciones **en materia de conflicto de intereses**, de **gestión económico-presupuestaria** y **disciplinarias**;
+  - las sanciones son la declaración del incumplimiento y su publicación en el BOE, la **inhabilitación** para ser alto cargo **entre cinco y diez años** y, en su caso, el reintegro.
+- **Consejo de Transparencia y Buen Gobierno** (arts. 33-40):
+  - **autoridad administrativa independiente** con personalidad jurídica propia;
+  - órganos: la **Comisión** y el **Presidente**, que propone el Gobierno a **propuesta del ministro** competente, con comparecencia y aceptación por **mayoría absoluta** de la comisión parlamentaria, para un mandato de **cinco años no renovable**;
+  - presenta una **memoria anual** a las Cortes;
+  - su Estatuto se aprobó por el **RD 919/2014**.
+- **Planes de Gobierno Abierto:** España participa en la **Alianza para el Gobierno Abierto** (OGP) desde 2011. Tras el IV Plan (2020-2024), en 2025 se aprobó el **V Plan** (2025-2029), centrado en la participación, la transparencia, la integridad y la alfabetización cívica.

@@ -1,0 +1,72 @@
+27|En ITIL, un problema es:|Una interrupción no planificada de un servicio|La causa, real o potencial, de uno o más incidentes|Una petición de servicio|Un cambio de emergencia|B|El incidente es la interrupción; el problema, su causa.
+27|El acuerdo que fija los niveles de servicio entre proveedor y cliente es:|OLA|SLA|UC|KPI|B|OLA es entre áreas internas; UC, con proveedores externos.
+27|La CMDB almacena:|Las incidencias abiertas|Los elementos de configuración y sus relaciones|Las nóminas|Los logs del sistema|B|Configuration Management Database.
+27|Una copia incremental guarda:|Todos los datos|Los cambios desde la última copia de cualquier tipo|Los cambios desde la última copia completa|Solo el sistema operativo|B|La diferencial guarda los cambios desde la última completa.
+27|El RPO indica:|El tiempo máximo para recuperar el servicio|La pérdida máxima de datos tolerable, medida en tiempo|El coste de la recuperación|El número de copias|B|El RTO es el tiempo máximo de recuperación.
+27|La regla 3-2-1 de copias de seguridad recomienda:|3 copias, en 2 soportes distintos, 1 fuera de las instalaciones|3 discos, 2 servidores, 1 nube|3 copias diarias, 2 semanales, 1 mensual|3 administradores, 2 claves, 1 caja fuerte|A|Algunas variantes añaden una copia inmutable o desconectada.
+27|SNMP usa por defecto el puerto UDP:|161 para consultas y 162 para traps|25 y 110|80 y 443|514 y 515|A|Protocolo de gestión de red.
+27|Zabbix y Nagios son herramientas de:|Control de versiones|Monitorización de sistemas y redes|Ofimática|Gestión documental|B|Alertas sobre disponibilidad y rendimiento.
+27|Active Directory se basa en los protocolos:|LDAP y Kerberos|SMTP e IMAP|FTP y SSH|SNMP y Syslog|A|LDAP para el directorio y Kerberos para la autenticación.
+27|En Linux, la tarea que programa la ejecución periódica de comandos es:|cron|init|fstab|sudo|A|Se configura con crontab.
+27|Syslog usa tradicionalmente el puerto:|UDP 514|TCP 22|UDP 69|TCP 389|A|Centralización de logs.
+27|En ITIL, un cambio estándar es:|Un cambio urgente no planificado|Un cambio de bajo riesgo, preautorizado y que sigue un procedimiento|Un cambio que siempre aprueba el CAB|Un cambio prohibido|B|El de emergencia se tramita por la vía urgente.
+28|RAID 1 consiste en:|Bandas sin redundancia|Espejo de discos|Paridad distribuida|Doble paridad|B|RAID 0 son bandas sin redundancia.
+28|RAID 5 necesita como mínimo:|2 discos|3 discos|4 discos|5 discos|B|Tolera el fallo de un disco.
+28|¿Cuántos fallos de disco simultáneos tolera RAID 6?|0|1|2|3|C|Usa doble paridad; mínimo 4 discos.
+28|La diferencia principal entre SAN y NAS es que:|La SAN ofrece acceso a nivel de bloque y la NAS a nivel de fichero|La NAS es más rápida siempre|La SAN usa NFS|No hay diferencia|A|NAS usa protocolos como NFS o SMB.
+28|iSCSI permite:|Transportar comandos SCSI sobre redes IP|Cifrar discos|Crear RAID por software|Virtualizar CPU|A|Alternativa a Fibre Channel.
+28|Según el Uptime Institute, el nivel de CPD tolerante a fallos es:|Tier I|Tier II|Tier III|Tier IV|D|Tier III es mantenible de forma concurrente.
+28|El PUE de un CPD se calcula como:|Energía TI / energía total|Energía total del CPD / energía de los equipos TI|Potencia de refrigeración / potencia total|Número de racks / superficie|B|Cuanto más cerca de 1, más eficiente.
+28|Un hipervisor de tipo 1:|Se ejecuta sobre un sistema operativo anfitrión|Se ejecuta directamente sobre el hardware|Es un contenedor|Solo emula CPU|B|Por ejemplo, ESXi, Hyper-V o KVM. VirtualBox es de tipo 2.
+28|Una disponibilidad del 99,999% equivale aproximadamente a una parada anual de:|5 minutos|53 minutos|8,8 horas|3,6 días|A|99,99% son unos 53 minutos; 99,9%, unas 8,8 horas.
+28|En un clúster activo-pasivo:|Todos los nodos atienden carga|Un nodo atiende y otro toma el relevo si falla|No hay redundancia|Los nodos están en distintos países obligatoriamente|B|Failover.
+28|La deduplicación de datos consiste en:|Cifrar copias|Eliminar bloques repetidos y guardar una sola copia|Duplicar los datos para redundancia|Comprimir con ZIP|B|Reduce el espacio en copias de seguridad.
+28|VDI se refiere a:|Virtualización de escritorios|Virtualización de redes|Un tipo de disco|Un protocolo de copia|A|Escritorios ejecutados en el CPD y servidos a los usuarios.
+29|El estándar IEEE de las VLAN etiquetadas es:|802.3|802.11|802.1Q|802.1X|C|802.1X es el control de acceso basado en puerto.
+29|Un switch tradicional de capa 2 reenvía tramas según:|La dirección IP|La dirección MAC|El puerto TCP|El nombre DNS|B|Mantiene una tabla de direcciones MAC.
+29|El protocolo que evita bucles en redes conmutadas es:|STP|OSPF|ARP|HSRP|A|Spanning Tree Protocol, IEEE 802.1D.
+29|Wi-Fi 6 corresponde al estándar:|802.11n|802.11ac|802.11ax|802.11g|C|802.11n es Wi-Fi 4 y 802.11ac Wi-Fi 5.
+29|WPA3 sustituye la clave precompartida de WPA2 por:|WEP|SAE|TKIP|LEAP|B|Simultaneous Authentication of Equals, resistente a ataques de diccionario offline.
+29|IEEE 802.1X suele usarse junto a un servidor:|DHCP|RADIUS|DNS|NTP|B|Autentica dispositivos antes de dar acceso a la red.
+29|El método de acceso al medio de las redes Wi-Fi es:|CSMA/CD|CSMA/CA|Token Ring|TDMA|B|Ethernet clásica usaba CSMA/CD.
+29|Una dirección MAC tiene:|32 bits|48 bits|64 bits|128 bits|B|Los primeros 24 bits identifican al fabricante (OUI).
+29|La fibra óptica monomodo se usa preferentemente para:|Cortas distancias en un rack|Largas distancias|Conectar periféricos USB|Redes inalámbricas|B|La multimodo, para distancias cortas.
+29|PoE (Power over Ethernet) permite:|Cifrar el tráfico|Alimentar dispositivos por el cable de red|Aumentar la velocidad a 100 Gbps|Eliminar el switch|B|Estándares 802.3af, at y bt.
+29|El cable de categoría 6A soporta:|1 Gbps a 100 m|10 Gbps a 100 m|40 Gbps a 100 m|100 Mbps a 100 m|B|Cat 6 solo llega a 10 Gbps en unos 55 m.
+29|El estándar Ethernet es el IEEE:|802.3|802.5|802.11|802.15|A|802.15 corresponde a redes personales como Bluetooth.
+30|OSPF es un protocolo de enrutamiento de:|Vector distancia|Estado de enlace|Vector de rutas|Enrutamiento estático|B|Calcula rutas con el algoritmo de Dijkstra.
+30|RIP considera inalcanzable un destino a partir de:|8 saltos|15 saltos|16 saltos|255 saltos|C|Máximo de 15 saltos válidos.
+30|BGP se utiliza para:|Enrutar dentro de una LAN|Intercambiar rutas entre sistemas autónomos|Asignar direcciones IP|Resolver nombres|B|Es el protocolo de enrutamiento de Internet (EGP).
+30|MPLS reenvía los paquetes basándose en:|La dirección MAC|Etiquetas|El puerto TCP|El TTL|B|Multiprotocol Label Switching.
+30|Una ventaja de SD-WAN es:|Eliminar la necesidad de routers|El control centralizado por software y el uso de varios enlaces según políticas|Usar solo líneas dedicadas|No requerir cifrado|B|Combina MPLS, Internet o 4G/5G de forma dinámica.
+30|La ruta por defecto en IPv4 se expresa como:|255.255.255.255/32|0.0.0.0/0|127.0.0.1/8|192.168.0.0/16|B|Se usa cuando no hay ruta más específica.
+30|Si un router tiene varias rutas que coinciden con el destino, elige:|La más antigua|La de prefijo más largo|La de menor prefijo|Una al azar|B|Longest prefix match.
+30|HSRP y VRRP sirven para:|Asignar IPs|Dar redundancia a la puerta de enlace|Cifrar enlaces|Balancear DNS|B|Varios routers comparten una IP virtual.
+30|En la conmutación de circuitos:|Se establece un camino dedicado durante toda la comunicación|Cada paquete sigue su propia ruta|No hay establecimiento de conexión|Se usa siempre IP|A|Típica de la telefonía tradicional.
+30|OSPF y RIP son protocolos:|EGP|IGP|De capa de enlace|De transporte|B|De enrutamiento interior dentro de un sistema autónomo.
+30|FTTH significa:|Fibra hasta el hogar|Fibra hasta el armario|Frecuencia de transmisión|Fast Transfer Through Hub|A|Fiber To The Home.
+30|La métrica que usa OSPF por defecto es:|El número de saltos|El coste, basado en el ancho de banda|El retardo|La carga|B|RIP usa el número de saltos.
+31|Un cortafuegos con inspección de estado (stateful):|Analiza cada paquete de forma aislada|Mantiene información de las conexiones establecidas|Solo filtra por MAC|No filtra tráfico entrante|B|Permite respuestas a conexiones iniciadas desde dentro.
+31|Una DMZ es:|Una red interna sin filtrar|Una zona intermedia donde se ubican los servicios expuestos a Internet|Un tipo de VPN|Un antivirus|B|Aísla los servidores públicos de la red interna.
+31|La diferencia entre IDS e IPS es que el IPS:|Solo registra eventos|Puede bloquear el tráfico malicioso en línea|Es un antivirus|Solo funciona en hosts|B|El IDS detecta y alerta.
+31|Un WAF protege principalmente frente a:|Ataques a aplicaciones web como SQLi o XSS|Fallos eléctricos|Robos físicos|Errores de disco|A|Web Application Firewall.
+31|En IPsec, el protocolo que ofrece confidencialidad mediante cifrado es:|AH|ESP|IKE|GRE|B|AH solo da integridad y autenticación.
+31|En el modo túnel de IPsec:|Se cifra solo la carga útil|Se encapsula el paquete IP original completo dentro de uno nuevo|No hay cifrado|Se usa solo entre hosts finales|B|Típico de VPN entre sedes.
+31|El protocolo para negociar las asociaciones de seguridad de IPsec es:|IKE|SSL|TLS|PPTP|A|Internet Key Exchange.
+31|Un proxy inverso se sitúa:|Delante de los clientes para salir a Internet|Delante de los servidores para recibir las peticiones externas|En el puesto del usuario|En el switch de acceso|B|Puede balancear, cachear y terminar TLS.
+31|El modelo Zero Trust se basa en:|Confiar en todo lo que está dentro del perímetro|No confiar por defecto y verificar cada acceso|Eliminar las contraseñas|Usar solo VPN|B|Verificación continua de identidad, dispositivo y contexto.
+31|Un honeypot es:|Un sistema señuelo para atraer y estudiar atacantes|Un antivirus|Un tipo de firewall|Un gestor de contraseñas|A|Sirve para detectar y analizar ataques.
+31|Un SIEM se utiliza para:|Correlacionar eventos de seguridad de distintas fuentes|Gestionar nóminas|Crear VLAN|Programar copias|A|Security Information and Event Management.
+31|Un ataque DDoS busca:|Robar contraseñas|Agotar los recursos de un servicio desde muchos orígenes|Cifrar ficheros|Suplantar una web|B|Ataque distribuido de denegación de servicio.
+32|El puerto habitual para el envío de correo de clientes autenticados (submission) es:|25|110|587|993|C|El 25 se usa entre servidores de correo.
+32|El puerto de IMAP sobre TLS es:|143|993|995|465|B|143 es IMAP sin cifrar y 995 es POP3 sobre TLS.
+32|El registro DNS que indica los servidores de correo de un dominio es:|A|CNAME|MX|PTR|C|Mail Exchanger.
+32|SPF permite:|Firmar el contenido del correo|Indicar qué servidores pueden enviar correo de un dominio|Cifrar el correo|Comprimir adjuntos|B|DKIM firma los mensajes y DMARC define la política.
+32|El protocolo de señalización más usado en VoIP es:|RTP|SIP|SNMP|SMTP|B|RTP transporta el audio.
+32|El puerto estándar de SIP es:|5060|80|3389|8080|A|5061 para SIP sobre TLS.
+32|El códec G.711 ocupa:|8 kbps|32 kbps|64 kbps|128 kbps|C|G.729 usa unos 8 kbps.
+32|MDM se refiere a:|Gestión de dispositivos móviles|Monitorización de discos|Modelo de datos maestro obligatoriamente|Un protocolo de red|A|Mobile Device Management.
+32|MQTT es un protocolo:|De publicación/suscripción ligero, muy usado en IoT|De enrutamiento|De correo|De vídeo|A|Usa un broker intermedio.
+32|WebRTC permite:|Comunicaciones de audio y vídeo en tiempo real desde el navegador|Enviar correos|Gestionar bases de datos|Firmar documentos|A|Sin plugins.
+32|H.323 es una familia de estándares de:|La ITU-T para comunicaciones multimedia|El IEEE para Wi-Fi|El IETF para correo|La ISO para seguridad|A|Alternativa más antigua a SIP.
+32|BYOD significa:|Que los empleados usan sus propios dispositivos para trabajar|Copia de seguridad diaria|Un tipo de cifrado|Un protocolo IoT|A|Bring Your Own Device.

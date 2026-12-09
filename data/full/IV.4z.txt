@@ -1,0 +1,35 @@
+## IV.4
+### 6. Ampliación: detalles que suelen preguntarse
+- **Microsoft Presidio:** herramienta de código abierto para **detectar y anonimizar datos personales** (PII) en textos e imágenes.
+- **ITIL 4** introduce como pieza clave el **Sistema de Valor del Servicio (SVS)**, con la cadena de valor del servicio y **34 prácticas**. ITIL v3 se organizaba en el ciclo de vida de cinco libros.
+- **Nessus:** **escáner de vulnerabilidades** de Tenable, originalmente de código abierto y hoy comercial. Su bifurcación libre es **OpenVAS** (Greenbone).
+- **Herramientas de benchmarking:** SPEC (SPECint, SPECfp, SPECweb), **TPC** (TPC-C, TPC-H) para bases de datos, LINPACK (Top500), sysbench, Geekbench y PassMark.
+- **ERP** significa *Enterprise Resource Planning*.
+- **Distribuciones Linux:** Red Hat/RHEL, Fedora, Debian, Ubuntu, SUSE, CentOS/Rocky/AlmaLinux y Arch. **IRIX** (SGI), AIX (IBM), HP-UX y Solaris son Unix propietarios, no Linux.
+
+### 7. Profundización: configuración, cambios, operación y capacidad
+- **Gestión de la configuración (ITIL):**
+  - se identifican los **elementos de configuración** (CI) y sus **relaciones** y se registran en la **CMDB**, que forma parte del CMS;
+  - una **línea base** es la configuración aprobada en un momento dado;
+  - se realizan **auditorías y verificaciones** de la configuración;
+  - herramientas: el *discovery* automático, como el de ServiceNow, e i-doit.
+- **Tipos de cambio en ITIL 4:** **estándar** (preaprobado y de bajo riesgo), **normal** (evaluado y autorizado por la autoridad de cambios, antes el **CAB**) y **de emergencia** (con un proceso urgente, antes el ECAB). El calendario de cambios (FSC) los planifica.
+- **Gestión de versiones y despliegues:** paquetes de versión, la **DML** (biblioteca de medios definitiva, con el software autorizado), pruebas, vuelta atrás y entornos de desarrollo, pruebas, preproducción y producción.
+- **Control de versiones de software:** Git y SVN; versionado semántico.
+- **Automatización de operaciones:**
+  - planificadores de trabajos por lotes como **Control-M**, cron y Airflow;
+  - herramientas de configuración: **Ansible**, Puppet, Chef y SaltStack;
+  - **RPA** y automatización de *runbooks*;
+  - **AIOps**, operaciones asistidas por IA.
+- **Monitorización:**
+  - de **disponibilidad** (respuesta de servicios y equipos), de **rendimiento** (CPU, memoria, E/S, red, tiempos de respuesta), de **registros** y de la **experiencia de usuario** (sintética o de usuario real, RUM);
+  - **APM**, monitorización del rendimiento de las aplicaciones;
+  - herramientas: **Nagios**, **Zabbix**, **Prometheus y Grafana**, Elastic Stack (ELK), Dynatrace, PRTG y Centreon;
+  - el protocolo **SNMP**.
+- **Indicadores:** disponibilidad, **MTBF**, **MTTR**, **MTTD** (tiempo medio de detección), utilización, productividad (*throughput*) y latencia. Las **SLI** y **SLO** concretan los **SLA**.
+- **Gestión de la capacidad (ITIL):**
+  - tres niveles: capacidad **del negocio**, **del servicio** y **de los componentes**;
+  - actividades: monitorización, análisis, **ajuste** (*tuning*), **gestión de la demanda** y **modelado** (tendencias, analítico con teoría de colas, simulación y *benchmarks*);
+  - resultado: un **plan de capacidad**.
+- **Teoría de colas:** la **ley de Little** establece que L = λ × W (elementos en el sistema = tasa de llegada × tiempo medio en el sistema). La **utilización** es ρ = λ/μ. Al acercarse al 100 %, el tiempo de respuesta crece de forma exponencial.
+- **Benchmarks:** SPEC (CPU, web, virtualización), **TPC** (TPC-C transaccional, TPC-H y TPC-DS de decisión), LINPACK, y herramientas de carga como JMeter.

@@ -1,0 +1,55 @@
+## I.8
+### 1. Introducción: la reforma administrativa de 2015
+Las **Leyes 39/2015 y 40/2015, ambas de 1 de octubre**, sustituyeron a la **Ley 30/1992** y a la **Ley 11/2007** (acceso electrónico), a propuesta de la **CORA**, separando dos ámbitos:
+- **Ad extra** (relación con los ciudadanos): **Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas (LPACAP)**.
+- **Ad intra** (organización, funcionamiento y relaciones entre Administraciones): **Ley 40/2015, de Régimen Jurídico del Sector Público (LRJSP)**.
+
+Entraron en vigor el **2 de octubre de 2016**; las previsiones del **registro electrónico de apoderamientos**, el **registro electrónico**, el registro de **funcionarios habilitados**, el **Punto de Acceso General electrónico** y el **archivo único electrónico** produjeron efectos desde el **2 de abril de 2021**. Desarrollo reglamentario: **Real Decreto 203/2021** (actuación y funcionamiento del sector público por medios electrónicos). La **STC 55/2018** declaró contrarios al orden de competencias varios preceptos del **Título VI** de la Ley 39/2015 en su aplicación a las comunidades autónomas.
+
+### 2. La Ley 39/2015, del Procedimiento Administrativo Común
+#### 2.1. Objeto, ámbito y estructura
+- **Objeto** (art. 1): los **requisitos de validez y eficacia** de los actos, el **procedimiento administrativo común** (incluidos el **sancionador** y el de **responsabilidad patrimonial**) y los principios de la **iniciativa legislativa** y la **potestad reglamentaria**. Solo por **ley** pueden añadirse **trámites adicionales o distintos**.
+- **Ámbito** (art. 2): el **sector público**: **AGE**, **comunidades autónomas**, **entidades locales** y **sector público institucional**. Son **Administraciones públicas** las tres primeras y los **organismos públicos y entidades de derecho público** vinculados. Las entidades de **derecho privado** vinculadas solo quedan sujetas cuando ejercen **potestades administrativas**; las **universidades públicas**, por su normativa y supletoriamente por esta ley.
+- **Estructura**: título preliminar y **seis títulos** (interesados; actividad; actos; procedimiento común; revisión; iniciativa legislativa y potestad reglamentaria), **133 artículos**.
+- **Procedimientos especiales** (DA 1.ª): se rigen por su normativa, y supletoriamente por esta ley, los **tributarios**, de **Seguridad Social** y desempleo, sancionadores **tributarios y aduaneros**, de **tráfico**, de **extranjería** y de **asilo**.
+
+#### 2.2. Los interesados (Título I)
+- **Capacidad de obrar** (art. 3): la de las normas civiles; los **menores** para los derechos que puedan ejercer sin asistencia; y, si una ley lo declara, los **grupos de afectados**, las **entidades sin personalidad** y los **patrimonios autónomos**.
+- **Interesados** (art. 4): quienes **promuevan** el procedimiento como titulares de derechos o intereses legítimos; quienes tengan **derechos** que puedan resultar **afectados**; y quienes tengan **intereses legítimos** afectados y se **personen** antes de la resolución definitiva.
+- **Representación** (arts. 5 y 6): debe **acreditarse** para **solicitudes**, **declaraciones responsables o comunicaciones**, **recursos**, **desistimiento** y **renuncia**; se **presume** en los actos de mero trámite. Se acredita por cualquier medio válido, por apoderamiento ***apud acta*** o en el **registro electrónico de apoderamientos** (poderes con vigencia máxima de **cinco años**). La falta de acreditación puede **subsanarse en diez días**.
+- **Pluralidad** (art. 7): las actuaciones se entienden con el **representante** o interesado designado y, en su defecto, con el que figure en **primer término**.
+- **Identificación** (art. 9): nombre y **DNI** o equivalente; electrónicamente, con **certificados cualificados** de firma o sello, **clave concertada** (Cl@ve) u otros sistemas admitidos.
+- **Firma** (arts. 10 y 11): firma electrónica **cualificada o avanzada**, **sello** electrónico u otros sistemas válidos. Basta **identificarse**, salvo para: **solicitudes**, **declaraciones responsables o comunicaciones**, **recursos**, **desistimiento** y **renuncia**, que requieren **firma**.
+- **Asistencia** (art. 12): si el interesado no está obligado a la vía electrónica y no tiene medios, puede firmar por él un **funcionario habilitado** (inscrito en el registro de funcionarios habilitados), con su consentimiento expreso.
+
+#### 2.3. Derechos de las personas y relación electrónica
+- **Derechos de las personas** (art. 13): comunicarse por el **Punto de Acceso General electrónico**; ser **asistidos** en el uso de medios electrónicos; usar las **lenguas oficiales**; **acceso a la información pública** (Ley 19/2013); trato **respetuoso**; **exigir responsabilidades**; obtener medios de **identificación y firma**; y **protección de datos**.
+- **Relación electrónica** (art. 14): las **personas físicas** pueden **elegir** el medio y cambiarlo en cualquier momento. **Están obligados**: las **personas jurídicas**; las **entidades sin personalidad jurídica**; los profesionales de **colegiación obligatoria** en el ejercicio de su actividad (incluidos notarios y registradores); los **representantes** de obligados; y los **empleados públicos** en los trámites por su condición. **Reglamentariamente** puede extenderse a colectivos de personas físicas con acceso acreditado a los medios.
+- **Derechos del interesado en el procedimiento** (art. 53): **conocer el estado** de la tramitación y obtener **copias**; **identificar** a las autoridades y al personal responsable; **no presentar originales** (salvo excepción); **no aportar** datos o documentos no exigidos o que **ya obren** en la Administración; formular **alegaciones** hasta el **trámite de audiencia**; ser **asistido** por asesor; y pagar por **medios electrónicos**. En los **sancionadores**, además: ser **notificado** de los hechos, la infracción, la sanción, el instructor y el órgano competente, y la **presunción de no existencia de responsabilidad**.
+
+#### 2.4. Normas generales de actuación
+- **Lengua** (art. 15): en la AGE, **castellano**; ante órganos estatales en una comunidad con lengua **cooficial**, puede usarse esta (si los interesados discrepan, castellano).
+- **Registros** (art. 16): cada Administración tiene un **registro electrónico general**, interoperable. Se puede presentar en el **registro electrónico** de cualquier Administración del art. 2.1, en **Correos**, en **embajadas y consulados**, en las **oficinas de asistencia en materia de registros** y en los demás que se establezcan. Lo presentado en papel se **digitaliza**.
+- **Archivo** (art. 17): **archivo electrónico único** de los procedimientos **finalizados**.
+- **Comparecencia** (art. 19): solo **obligatoria** si lo prevé una **ley**; la citación indicará lugar, fecha, hora, objeto y efectos de no atenderla.
+- **Obligación de resolver** (art. 21): la Administración debe **dictar y notificar resolución expresa** en todos los procedimientos (salvo terminación por **pacto o convenio** y derechos sujetos solo a **declaración responsable o comunicación**). **Plazo máximo**: el de la norma reguladora, **no superior a seis meses** salvo **ley** o **Derecho de la UE**; si no se fija, **tres meses**. Se computa desde el **acuerdo de iniciación** (de oficio) o desde la **entrada de la solicitud** en el registro del órgano competente.
+- **Suspensión del plazo** (art. 22): **potestativa** (requerimiento de subsanación, pronunciamiento previo de un órgano de la UE, **informes preceptivos** —máximo **tres meses**—, pruebas técnicas, negociación de terminación convencional) u **obligatoria** (requerimiento de anulación entre Administraciones, procedimientos iniciados por un órgano judicial…).
+- **Ampliación del plazo** (art. 23): excepcional y motivada, **no superior al plazo** del procedimiento; **sin recurso**.
+
+#### 2.5. El silencio administrativo
+- **Procedimientos a solicitud** (art. 24): regla general, **silencio estimatorio**, salvo que una **ley**, el **Derecho de la UE** o el **Derecho internacional** dispongan lo contrario.
+  - **Silencio desestimatorio** en: el **derecho de petición**; la transferencia de **facultades sobre el dominio público o el servicio público**; actividades que puedan **dañar el medio ambiente**; la **responsabilidad patrimonial**; y la **impugnación de actos** y la **revisión de oficio** a solicitud.
+  - **Excepción**: el **recurso de alzada** contra una **desestimación por silencio** se entiende **estimado** si no se resuelve en plazo (salvo en las materias anteriores).
+  - **Efectos**: la estimación es un **acto finalizador** (la resolución posterior solo puede ser **confirmatoria**); la desestimación solo permite **recurrir** (la resolución posterior **no queda vinculada**). El **certificado acreditativo del silencio** se expide de oficio en **quince días**.
+- **Procedimientos de oficio** (art. 25): si podían reconocer **derechos o situaciones favorables**, **desestimación**; si eran **sancionadores o de gravamen**, **caducidad** y **archivo**. La paralización imputable al interesado **interrumpe** el plazo.
+
+#### 2.6. Documentos y plazos (arts. 26 a 33)
+- **Documentos** (arts. 26 a 28): se emiten **por escrito y electrónicamente**, con identificación, **referencia temporal**, **metadatos** y **firma**. Las **copias auténticas** tienen la **misma validez** que el original. El interesado **no está obligado a aportar documentos elaborados por cualquier Administración** (se presume autorizada la consulta salvo **oposición expresa**), ni **originales** salvo excepción.
+- **Cómputo** (art. 30):
+  - **Horas**: todas las de un **día hábil**; máximo **24 horas** (si no, en días).
+  - **Días**: **hábiles** por defecto, excluidos **sábados, domingos y festivos**; los **naturales** deben indicarse expresamente. Desde el **día siguiente** a la notificación, publicación o silencio.
+  - **Meses y años**: desde el día siguiente, y vencen el **mismo día** del mes o año de vencimiento (si no existe, el **último día del mes**).
+  - Si el último día es **inhábil**, se prorroga al **primer hábil** siguiente. Si un día es hábil en el domicilio del interesado e inhábil en la sede del órgano (o al revés), se considera **inhábil**.
+- **Registro electrónico** (art. 31): abierto **24 horas todos los días**; lo presentado en día **inhábil** se entiende presentado en la **primera hora del primer día hábil** siguiente.
+- **Ampliación** (art. 32): hasta **la mitad** del plazo, pedida y acordada **antes del vencimiento**; **sin recurso**. También ante **incidencias técnicas**.
+- **Urgencia** (art. 33): reduce los plazos **a la mitad**, salvo los de **solicitudes y recursos**; **sin recurso**.

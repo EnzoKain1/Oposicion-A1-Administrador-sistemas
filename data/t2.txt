@@ -1,0 +1,229 @@
+## II.1 | 8 | Tecnologías actuales de ordenadores: de los dispositivos móviles a los superordenadores y arquitecturas escalables y de altas prestaciones. Computación en la nube. Base tecnológica. Componentes, funcionalidades y capacidades.
+### Arquitectura
+- **Von Neumann**: datos e instrucciones en la misma memoria. **Harvard**: memorias separadas.
+- Componentes: CPU (unidad de control, ALU, registros como el **PC**), memoria (caché, RAM), buses y E/S con **DMA**.
+- **Caché**: aprovecha la localidad temporal y espacial. **RISC** (instrucciones simples; ARM) frente a **CISC** (x86).
+- **Taxonomía de Flynn**: SISD, **SIMD** (vectoriales y GPU), MISD y **MIMD** (multiprocesadores y clústeres).
+- **Ley de Amdahl**: la mejora global está limitada por la parte que no se mejora.
+### Altas prestaciones
+- Superordenadores y **HPC**: clústeres de miles de nodos con GPU y redes de baja latencia; en España, el **MareNostrum 5** del Barcelona Supercomputing Center.
+- Escalado **vertical** (más recursos en una máquina) y **horizontal** (más nodos).
+- **Edge computing**: procesar cerca de donde se generan los datos para reducir la latencia.
+- Formatos de servidor: torre, **rack** y **blade**.
+### Computación en la nube (NIST)
+- Características: autoservicio bajo demanda, amplio acceso de red, pool de recursos, **elasticidad rápida** y **servicio medido**.
+- Servicios: **IaaS**, **PaaS** y **SaaS**. Despliegue: público, privado, comunitario e híbrido.
+- Riesgo de **vendor lock-in**. Migración a la nube: rehosting (lift and shift), replatforming, refactoring, recompra y retirada.
+
+## II.2 | 9 | Conceptos y fundamentos de los sistemas operativos. Características técnicas, funcionales y de administración: Windows, Linux, Unix y otros. Sistemas operativos para dispositivos móviles.
+### Procesos y planificación
+- Estados: nuevo, listo, ejecución, bloqueado y terminado. Los **hilos** comparten el espacio de direcciones.
+- Planificación: FCFS, **SJF** (óptimo en espera media), **Round Robin** (quantum) y prioridades.
+- Interbloqueo (condiciones de Coffman): exclusión mutua, retención y espera, no expropiación y espera circular. Sincronización con **semáforos** y monitores.
+### Memoria y ficheros
+- **Paginación** (fragmentación interna) y segmentación (externa). Memoria virtual, paginación **por demanda**, **thrashing**.
+- Reemplazo: FIFO (anomalía de Belady), LRU y Óptimo.
+- Sistemas de ficheros: NTFS, FAT32 (ficheros de **4 GB como máximo**), ext4, XFS, APFS. NFS y SMB para ficheros en red. El **inodo** no guarda el nombre.
+- Núcleo **monolítico** (Linux) frente a **microkernel**.
+### Windows, Linux, Unix y móviles
+- **Linux/Unix**: permisos rwx en octal (750 = rwxr-x---), fork() y exec(), init/systemd (PID 1), cron, editor vi.
+- **Windows Server**: Active Directory, directivas de grupo (GPO), PowerShell.
+- Móviles: **Android** (núcleo Linux, Google) e **iOS** (Apple). Se gestionan en las organizaciones con MDM/EMM/UEM.
+- Sistemas distribuidos: transparencia y **middleware** que oculta la heterogeneidad.
+
+## II.3 | 10 | Características técnicas de los lenguajes y paradigmas actuales de programación.
+### Paradigmas
+- **Imperativo/estructurado**: C, Pascal. **Orientado a objetos**: Java, C#, C++, Python. **Funcional**: Haskell, Lisp, Erlang, Scala. **Lógico**: Prolog.
+- Compilados (traducción completa previa) e interpretados. Java genera **bytecode** para la JVM; C# genera **CIL** para el CLR.
+- Tipado estático o **dinámico** (el tipo se fija en ejecución); fuerte o débil.
+### Orientación a objetos
+- Pilares: **encapsulación** (ocultar el estado interno), herencia, **polimorfismo** y abstracción.
+- **Sobrecarga** (mismo nombre, distintos parámetros) y **sobrescritura** (redefinir en la subclase).
+- Clases **abstractas** e interfaces. Java no admite herencia múltiple de clases.
+- **Boxing** en C#: convertir un tipo valor en objeto.
+### Otros conceptos
+- Funciones de **orden superior**, lambdas e inmutabilidad (funcional).
+- Gestión de memoria manual (**malloc/free** en C) o con **recolector de basura** (Java, C#, Python).
+- Constantes, variables y ámbito (local, global, estático).
+
+## II.4 | 12 | Inteligencia de negocios: cuadros de mando integral, sistemas de soporte a las decisiones, sistemas de información ejecutiva y almacenes de datos. OLTP y OLAP.
+### Almacenes de datos
+- **OLTP**: transacciones del día a día. **OLAP**: análisis.
+- **Inmon**: almacén orientado a temas, integrado, **no volátil** y **variante en el tiempo** (enfoque descendente). **Kimball**: data marts y modelado dimensional (ascendente).
+- Esquema en **estrella** (hechos + dimensiones) y en **copo de nieve** (dimensiones normalizadas). Proceso **ETL**.
+- Dimensiones lentamente cambiantes: tipo 1 sobrescribe, **tipo 2 añade fila**, tipo 3 añade columna.
+### Análisis
+- Operaciones OLAP: **drill-down**, roll-up, slice, dice y pivot. Almacenamiento MOLAP, **ROLAP** y HOLAP.
+- **DSS** (sistemas de soporte a las decisiones) y **EIS** (sistemas de información ejecutiva, para la alta dirección).
+- **Cuadro de Mando Integral** (Kaplan y Norton): perspectivas financiera, de clientes, de procesos internos y de aprendizaje y crecimiento.
+- **KPI**: indicador ligado a un objetivo medible, concreto y periódico.
+- Sistemas corporativos relacionados: **ERP** (planificación de recursos empresariales) y **CRM** (gestión de clientes).
+
+## II.5 | 11 | La arquitectura ANSI/SPARC. Sistemas de gestión de bases de datos relacionales. El lenguaje SQL. Normas y estándares para la interoperabilidad entre gestores de bases de datos relacionales.
+### ANSI/SPARC
+- Tres niveles: **externo** (vistas de usuario), **conceptual** (lógico global) e **interno** (físico).
+- **Independencia lógica** (cambiar el esquema conceptual sin afectar a las aplicaciones) e **independencia física**.
+### SGBD relacionales
+- **ACID**: atomicidad, consistencia, aislamiento y durabilidad.
+- Aislamiento: READ UNCOMMITTED (lecturas sucias), READ COMMITTED, REPEATABLE READ y **SERIALIZABLE**.
+- Las **12 reglas de Codd**. Modelo relacional: sin tuplas repetidas, sin orden significativo de filas ni columnas, valores atómicos. **Grado** = número de atributos; **cardinalidad** = número de tuplas.
+### SQL (ISO/IEC 9075)
+- **DDL** (CREATE, ALTER, DROP, TRUNCATE), **DML** (SELECT, INSERT, UPDATE, DELETE), **DCL** (GRANT, REVOKE) y **TCL** (COMMIT, ROLLBACK).
+- WHERE filtra filas; **HAVING** filtra grupos. JOIN interior, LEFT, RIGHT y FULL. **UNION** quita duplicados. **IS NULL**. Vistas y triggers.
+### Interoperabilidad
+- **ODBC** (estándar de acceso independiente del gestor), **JDBC** (Java), **ADO.NET** (.NET) y OLE DB.
+
+## II.6 | 24 | Arquitectura de sistemas cliente-servidor, multicapas y multidispositivo: tipología. Componentes. Interoperabilidad de componentes. Ventajas e inconvenientes. Arquitectura de servicios web.
+### Cliente-servidor y multicapa
+- **Dos capas**: cliente (presentación y a menudo lógica) y servidor de datos. Cliente pesado frente a cliente ligero.
+- **Tres capas**: presentación, lógica de negocio y datos. **N capas**: añade servicios intermedios.
+- Ventajas: menor **acoplamiento**, escalabilidad y mantenimiento por capas. Inconvenientes: más complejidad y latencia.
+- Arquitectura **multidispositivo**: el mismo servicio en web, móvil y escritorio, normalmente con APIs comunes.
+### Interoperabilidad de componentes
+- **Middleware**: unifica la interfaz y abstrae las diferencias entre sistemas.
+- RPC, Java RMI, CORBA (IDL, ORB), DCOM; mensajería (colas, JMS).
+- Arquitectura **sin estado** (stateless) frente a **con estado** (stateful, que necesita persistir la sesión).
+### Servicios web
+- **SOAP**: XML, descrito con **WSDL**; WS-Security. **REST**: recursos, verbos HTTP, sin estado, normalmente JSON y descrito con OpenAPI.
+- **SOA**: arquitectura orientada a servicios; **ESB** (bus de servicios) como integrador.
+
+## II.7 | 13 | Modelo de desarrollo de aplicaciones basado en contenedores y microservicios. Arquitectura y soluciones. Despliegue, monitorización y escalado.
+### Contenedores
+- Comparten el **kernel** del anfitrión, así que son más ligeros que las máquinas virtuales.
+- **Dockerfile** construye la imagen; **Docker Compose** define varios contenedores; estándar **OCI**.
+- Registros de imágenes: Docker Hub, Harbor, registros privados.
+### Kubernetes
+- **Pod** (unidad mínima), **Deployment** (réplicas y actualizaciones progresivas), **Service** (acceso estable), Ingress (entrada HTTP), ConfigMap y Secret.
+- Plano de control con **etcd** (estado del clúster); **kubelet** en cada nodo.
+- Escalado automático con **HPA** (Horizontal Pod Autoscaler).
+### Microservicios
+- Servicios pequeños con **despliegue independiente** y, normalmente, base de datos propia.
+- **API Gateway**, **service mesh** (Istio, Linkerd), patrones **Circuit Breaker**, Saga, Sidecar y **Strangler Fig**.
+- Monitorización y observabilidad: métricas (**Prometheus**, Grafana), logs centralizados y trazas distribuidas (OpenTelemetry).
+
+## II.8 | 14 | El modelo TCP/IP y el modelo de referencia de interconexión de sistemas abiertos (OSI) de ISO: arquitectura, capas, interfaces, protocolos, direccionamiento y encaminamiento.
+### Modelos
+- **OSI** (7 capas): física, enlace, red, transporte, sesión, presentación y aplicación. **TCP/IP**: acceso a red, Internet, transporte y aplicación.
+- Cada capa ofrece servicios a la superior a través de interfaces (SAP) y se comunica con su par mediante protocolos.
+### Protocolos
+- **TCP**: orientado a conexión (SYN, SYN-ACK, ACK). **UDP**: sin conexión.
+- **ARP** (IP a MAC), **DNS** (53), **DHCP** (Discover, Offer, Request, Ack), **ICMP** (ping), TTL.
+- Puertos bien conocidos: **0 a 1023**. Ejemplos: 20/21 FTP, 22 SSH, 25 SMTP, 53 DNS, 80 HTTP, 443 HTTPS, 3389 RDP.
+- **HTTP/3** sobre **QUIC** (UDP). Codificación ASN.1: reglas BER, CER y DER (ITU-T X.690).
+### Direccionamiento y encaminamiento
+- IPv4 de 32 bits; **IPv6 de 128 bits** (RFC 2460, actualizado por el RFC 8200).
+- Rangos privados: 10.0.0.0/8, **172.16.0.0/12** y 192.168.0.0/16. Hosts por subred: 2^(32−prefijo) − 2.
+- **NAT**. Encaminamiento por el **prefijo más largo**; ruta por defecto 0.0.0.0/0.
+
+## II.9 | 24 | Lenguajes de marca o etiqueta. Características y funcionalidades. SGML, HTML, XML y sus derivaciones. Lenguajes de script.
+### Lenguajes de marca
+- **SGML** (ISO 8879): metalenguaje del que derivan HTML y XML.
+- **HTML**: presentación de documentos web; HTML5 (W3C y WHATWG) con elementos semánticos, audio, vídeo y canvas. **XHTML**: HTML con sintaxis XML.
+- **XML** (W3C, 1998): estructuración e intercambio de datos; documento **bien formado** y **válido**.
+### Derivaciones de XML
+- Validación: **DTD** y **XML Schema (XSD)**.
+- Transformación y consulta: **XSLT**, **XPath**, XQuery. Espacios de nombres con el atributo **xmlns**.
+- Otros: SVG (gráficos), MathML, RSS y Atom (sindicación), SOAP, **OWL** (ontologías: Lite, DL y Full) y RDF (web semántica).
+- **JSON** no es un lenguaje de marca, pero es la alternativa habitual a XML para intercambiar datos.
+### Lenguajes de script
+- Interpretados y orientados a automatizar: **JavaScript** (navegador y Node.js), Python, PHP, Perl, Bash y PowerShell.
+
+## II.10 | 15 | Análisis y gestión de riesgos de los sistemas de información. Herramientas.
+### Conceptos
+- **Activo**: lo que tiene valor para la organización. **Amenaza**: lo que puede pasarle. **Vulnerabilidad**: debilidad que la amenaza aprovecha.
+- **Impacto**: daño sobre el activo. **Riesgo**: probabilidad por impacto. **Salvaguarda**: medida que reduce el riesgo. **Riesgo residual**: el que queda tras aplicar las salvaguardas.
+### Metodologías
+- **MAGERIT** v3 (Administración española): libro I método, libro II catálogo de elementos, libro III guía de técnicas.
+- Normas: **ISO/IEC 27005** (riesgos de seguridad de la información) e **ISO 31000** (gestión del riesgo en general). También OCTAVE, CRAMM y EBIOS.
+### Tratamiento y herramientas
+- Opciones: **evitar**, **mitigar** (reducir), **transferir** (por ejemplo, con un seguro) o **aceptar** el riesgo.
+- Herramienta **PILAR** del CCN, que implementa MAGERIT.
+- El ENS exige un análisis de riesgos proporcional a la categoría del sistema.
+
+## II.11 | 15 | Auditoría Informática: objetivos, alcance y metodología. Técnicas y herramientas. Normas y estándares. Auditoría del ENS y de protección de datos. Auditoría de seguridad física.
+### Objetivo y metodología
+- Objetivo: **revisar y evaluar los controles** de los sistemas de información y emitir una opinión independiente sobre su eficacia.
+- Fases: planificación, trabajo de campo (obtención de **evidencias**), informe con hallazgos y recomendaciones, y seguimiento.
+- Tipos: interna o externa; de seguridad física, de seguridad lógica, de desarrollo, de explotación, de cumplimiento.
+### Técnicas y normas
+- Técnicas: entrevistas, cuestionarios, muestreo, revisión de logs y **CAAT** (técnicas de auditoría asistidas por ordenador).
+- Normas: **COBIT** (ISACA), **ISO 19011** (auditoría de sistemas de gestión), **ISO/IEC 27001** y 27002, ITIL.
+- Principio de **segregación de funciones**: desarrollo, explotación y seguridad no deben recaer en la misma persona.
+### Auditorías específicas
+- **ENS**: auditoría formal al menos cada **2 años** para MEDIA y ALTA (guía CCN-STIC 808).
+- **Protección de datos**: comprobar el cumplimiento del RGPD (registro de actividades, medidas de seguridad, contratos de encargo).
+- **Seguridad física**: control de acceso, protección contra incendios y agua, suministro eléctrico, ubicación del CPD.
+
+## II.12 | 12 | Gestión de la atención a clientes y usuarios: centros de contacto, CRM. Arquitectura multicanal. Sistemas de respuesta de voz interactiva (IVR). Voice XML.
+### CRM
+- **CRM operacional**: automatiza ventas, marketing y servicio. **Analítico**: analiza datos de clientes. **Colaborativo**: mejora la interacción por múltiples canales.
+### Centros de contacto
+- Integran teléfono, correo, chat y redes sociales. Componentes: **ACD** (distribución automática de llamadas), **CTI** (integración telefonía-informática), grabación y estadísticas.
+- **Multicanal** (varios canales independientes) frente a **omnicanal** (canales integrados con el mismo historial).
+- Indicadores: tiempo medio de atención, nivel de servicio, resolución en el primer contacto.
+### IVR y VoiceXML
+- **IVR**: sistema de respuesta de voz interactiva con menús por tonos (DTMF) o reconocimiento de voz.
+- **VoiceXML** (W3C): lenguaje para diálogos de voz. Estándares relacionados: SRGS (gramáticas), SSML (síntesis) y **PLS** (léxicos de pronunciación).
+
+## II.13 | 15 | Seguridad física y lógica de un sistema de información. Herramientas en ciberseguridad. Gestión de incidentes. Informática forense.
+### Seguridad física y lógica
+- **Física**: control de acceso, CPD protegido, SAI y grupo electrógeno, extinción de incendios, emanaciones electromagnéticas (**TEMPEST**).
+- **Lógica**: identificación y autenticación (**autenticación fuerte** = combinar factores, como contraseña más token o biometría), control de acceso, **mínimo privilegio**, cifrado, copias.
+### Herramientas
+- Antimalware y **EDR**, cortafuegos, IDS/IPS, **SIEM**, gestión de vulnerabilidades, DLP. Del CCN: PILAR, LUCIA, CLARA, microCLAUDIA.
+### Gestión de incidentes
+- Fases: preparación, detección y análisis, contención, erradicación, recuperación y lecciones aprendidas.
+- En el sector público, notificación al **CCN-CERT** (guía CCN-STIC 817). Ciudadanos y empresas: **INCIBE-CERT**.
+### Informática forense
+- Principios: preservar la evidencia, **cadena de custodia**, trabajar sobre copias verificadas con hash.
+- Orden de volatilidad (RFC 3227): primero registros y memoria, después disco.
+
+## II.14 | 16 | Software libre y software propietario. Características y tipos de licencias. La protección jurídica de los programas de ordenador. Tecnologías de protección de derechos digitales.
+### Licencias
+- Libertades de la FSF: **0 usar**, 1 estudiar y modificar, 2 redistribuir, 3 distribuir versiones modificadas.
+- Copyleft: **GPL** (fuerte), **LGPL** (débil, permite enlazar desde software propietario), MPL.
+- Permisivas: **MIT**, BSD y **Apache 2.0** (con licencia de patentes). **EUPL**: licencia de la Comisión Europea.
+- Software propietario: licencia de uso (EULA), sin acceso al código.
+### Protección jurídica
+- Los programas se protegen por **derechos de autor** (TRLPI, RDL 1/1996). Se protege la expresión, **no las ideas**.
+- El usuario legítimo puede hacer **copia de seguridad**. Duración general: vida del autor más **70 años**.
+- Reutilización en la Administración: arts. 157-158 Ley 40/2015 y el **CTT**.
+### DRM
+- Tecnologías de **gestión de derechos digitales**: cifrado de contenidos, licencias de uso, marcas de agua.
+
+## II.15 | 20 | Técnicas de evaluación de alternativas y análisis de viabilidad. Planificación, presupuestación y control de costes de un proyecto informático.
+### Viabilidad
+- Tipos: **técnica**, **económica**, **operativa** y **legal**. En Métrica v3, el proceso **EVS** (Estudio de Viabilidad del Sistema).
+- Evaluación de alternativas: análisis **coste/beneficio**, análisis multicriterio con pesos.
+### Indicadores económicos
+- **ROI** (retorno de la inversión, en porcentaje), **VAN** (valor actual neto), **TIR** (tasa interna de retorno), **periodo de amortización** (payback) y punto muerto (break-even).
+### Planificación y costes
+- **EDT/WBS**, **Gantt**, **PERT/CPM** (camino crítico con holgura cero; tiempo esperado (o + 4m + p) / 6).
+- Estimación: **puntos de función** (Albrecht), **COCOMO** (Boehm), juicio de expertos (Delphi), analogía.
+- Control: **valor ganado**, con CPI = EV/AC y SPI = EV/PV (menor que 1 es desfavorable).
+
+## II.16 | 17 | Sistemas de gestión documental y de contenidos. Sindicación de contenido. Sistemas de gestión de flujos de trabajo. Búsqueda de información: robots, spiders, otros. Posicionamiento y buscadores (SEO). Herramientas de trabajo colaborativo y redes sociales.
+### Gestión documental y de contenidos
+- Documento electrónico ENI: **contenido, firma y metadatos**. Expediente con **índice firmado**. Archivo electrónico único (art. 17 Ley 39/2015). Formato de conservación **PDF/A**.
+- **ECM** y **CMS**: WordPress, Drupal, Joomla, Liferay; **Moodle** para formación. **OCR** para digitalizar texto.
+- Ciclo de vida documental: captura, clasificación, **valoración**, conservación y eliminación.
+### Sindicación y flujos de trabajo
+- Sindicación: **RSS** y **Atom**, con lectores de feeds como Feedly.
+- Flujos de trabajo: **BPM** y notación **BPMN**.
+### Búsqueda y SEO
+- Buscadores con **robots o spiders** que rastrean e indexan; robots.txt y sitemaps.
+- **SEO on page** (contenido, títulos, rendimiento) y **SEO off page** (enlaces externos o backlinks, menciones en redes).
+### Colaboración y redes sociales
+- Herramientas colaborativas: Trello, Asana, Slack, Microsoft Teams. **Folksonomía**: etiquetado libre por los usuarios.
+
+## II.17 | 18 | Fundamentos de Inteligencia Artificial, tecnologías asociadas y áreas de aplicación.
+### Aprendizaje automático
+- **Supervisado** (datos etiquetados: clasificación y regresión), **no supervisado** (clustering como k-means) y **por refuerzo** (recompensas).
+- **Sobreajuste**, validación cruzada, métricas de **precisión** y **exhaustividad** (recall), matriz de confusión.
+### Redes neuronales y modelos de lenguaje
+- Neurona con función de activación (ReLU, sigmoide); entrenamiento con **backpropagation**. Aprendizaje profundo (deep learning).
+- **Transformer** y mecanismo de **atención**: base de los LLM. **Alucinación** y **RAG**.
+### Tecnologías y aplicaciones
+- Procesamiento de lenguaje natural, visión artificial, reconocimiento de voz (con corpus de audio y transcripciones), sistemas expertos y sistemas de recomendación.
+- Aplicaciones en la Administración: asistentes virtuales, clasificación de documentos, detección de fraude, traducción automática.
+- Test de Turing (1950).

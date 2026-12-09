@@ -1,0 +1,90 @@
+## I.10
+### 1. La cooperación entre Administraciones públicas en materia de Administración electrónica
+#### 1.1. Fundamento
+En un Estado **descentralizado** como el español, la prestación de servicios públicos electrónicos eficaces exige la **cooperación** entre la AGE, las Comunidades Autónomas y las Entidades Locales, para:
+- **Evitar duplicidades** y aprovechar las **economías de escala**, desarrollando una sola vez las soluciones que todas necesitan (registro, notificaciones, firma, intermediación de datos).
+- Garantizar la **interoperabilidad** de los sistemas y el intercambio de datos y documentos, haciendo efectivo el derecho de los ciudadanos a **no aportar documentos** ya en poder de cualquier Administración (art. 28 de la Ley 39/2015) y el **principio de solo una vez**.
+- Asegurar la **igualdad** de los ciudadanos en el acceso a los servicios electrónicos con independencia de la Administración competente y de su lugar de residencia, y reducir la **brecha** entre Administraciones con distintos recursos (especialmente las pequeñas Entidades Locales).
+- Aplicar de forma homogénea el **Esquema Nacional de Seguridad** y el **Esquema Nacional de Interoperabilidad**.
+- Coordinar la participación española en las iniciativas de la **Unión Europea** (pasarela digital única, eIDAS, Europa interoperable).
+
+**Marco normativo**:
+- **Ley 40/2015**, Título III (**relaciones interadministrativas**): principios de lealtad institucional, colaboración, cooperación y coordinación (art. 140); deber y técnicas de colaboración (arts. 141 y 142); órganos de cooperación (arts. 145 a 154); y **relaciones electrónicas entre las Administraciones** (arts. 155 a 158: transmisiones de datos, Red SARA, ENI y ENS, reutilización de sistemas y aplicaciones y transferencia de tecnología).
+- **Ley 39/2015**: interoperabilidad de los registros (art. 16), registros de apoderamientos y de funcionarios habilitados interoperables (arts. 6 y 12), consulta de datos de otras Administraciones (art. 28), adhesión de las CCAA y EELL a las plataformas y registros de la AGE (**disposición adicional segunda**).
+- **Real Decreto 203/2021**: regula la **adhesión** a las plataformas, registros y servicios electrónicos de la AGE.
+- **Real Decreto 806/2014**, sobre organización e instrumentos operativos de las TIC en la AGE y sus organismos públicos (gobernanza TIC interna de la AGE).
+- **Esquemas Nacionales de Seguridad** (RD 311/2022) y de **Interoperabilidad** (RD 4/2010), con su art. 12 sobre la utilización de infraestructuras y servicios comunes.
+- **Ley 7/1985, Reguladora de las Bases del Régimen Local** (asistencia de las Diputaciones Provinciales a los municipios, incluida la **administración electrónica** en los de menos de 20.000 habitantes, art. 36).
+
+#### 1.2. La adhesión a las plataformas de la AGE
+**Disposición adicional segunda de la Ley 39/2015** (*Adhesión de las CCAA y Entidades Locales a las plataformas y registros de la AGE*): para cumplir con lo previsto en materia de **registro electrónico de apoderamientos, registro electrónico, archivo electrónico único, plataforma de intermediación de datos y punto de acceso general electrónico** de la Administración, las Comunidades Autónomas y las Entidades Locales **podrán adherirse voluntariamente** y a través de medios electrónicos a las plataformas y registros establecidos al efecto por la AGE. Su no adhesión deberá **justificarse en términos de eficiencia** conforme al art. 7 de la Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera. En el caso que una Comunidad Autónoma o una Entidad Local justifique ante el Ministerio de Hacienda y Administraciones Públicas que puede prestar el servicio de un modo más eficiente, de acuerdo con los criterios previstos en el párrafo anterior, y opte por mantener su propio registro o plataforma, las citadas Administraciones deberán **garantizar que este cumple con los requisitos del ENI, el ENS y sus normas técnicas de desarrollo**, de modo que se garantice su compatibilidad informática e interconexión, así como la transmisión telemática de las solicitudes, escritos y comunicaciones que se realicen en sus correspondientes registros y plataformas.
+
+**Instrumentos de adhesión**: **convenios** de colaboración entre la AGE y las CCAA (que habilitan a las Entidades Locales de su territorio a adherirse), adhesiones individuales mediante formularios en el **Portal de Administración Electrónica (PAe)** o en el área de las Entidades Locales, y la **Red SARA** como canal de acceso. Las **Diputaciones Provinciales**, **Cabildos** y **Consejos Insulares** prestan con frecuencia los servicios de administración electrónica a los pequeños municipios, actuando como integradores de los servicios comunes.
+
+#### 1.3. Reutilización de soluciones y transferencia de tecnología
+(Ver también el tema II.14).
+- **Art. 157 de la Ley 40/2015**: las Administraciones **pondrán a disposición de cualquiera de ellas** que lo solicite las aplicaciones de las que sean titulares; podrán declararlas como de **fuentes abiertas**; y, **antes de adquirir, desarrollar o mantener** una aplicación, deberán **consultar en el directorio general de aplicaciones** si existen soluciones disponibles para su reutilización, y en caso de existir, estarán **obligadas a usarlas** salvo justificación en términos de eficiencia.
+- **Art. 158 de la Ley 40/2015**: mantenimiento de **directorios actualizados de aplicaciones** para su libre reutilización, interconectados con los de la AGE y la UE; el **directorio general de aplicaciones** de la AGE se gestiona a través del **Centro de Transferencia de Tecnología (CTT)**.
+- **ENI, capítulo VIII** (arts. 16 y 17): condiciones de licenciamiento (aplicación preferente de la **EUPL**) y directorios de aplicaciones reutilizables.
+- **Centro de Transferencia de Tecnología (CTT)**: repositorio de **soluciones reutilizables** (código fuente de aplicaciones de fuentes abiertas, servicios en la nube y servicios comunes) de las Administraciones españolas, con fichas descriptivas, documentación, foros de usuarios y estadísticas de uso; forma parte del **PAe** y se enlaza con la plataforma europea **Joinup**.
+
+### 2. Órganos para la cooperación en materia de Administración electrónica
+#### 2.1. Órganos de cooperación interadministrativa
+**Conferencia Sectorial de Administración Pública**: órgano de cooperación **multilateral** entre la AGE y las Comunidades Autónomas (y las Ciudades de Ceuta y Melilla), presidido por el ministro competente en materia de función pública y administración digital, en el que se tratan las cuestiones relativas a la Administración Pública, incluida la administración digital. Puede adoptar **acuerdos** y **recomendaciones** (art. 151 de la Ley 40/2015).
+
+**Comisión Sectorial de Administración Electrónica (CSAE)**:
+- **Regulación**: **disposición adicional novena de la Ley 40/2015** (*Comisión Sectorial de administración electrónica*) y **art. 154 de la Ley 40/2015** (relaciones de cooperación en el seno de las conferencias sectoriales).
+- **Naturaleza**: **órgano técnico de cooperación** de la Administración General del Estado, de las Administraciones de las Comunidades Autónomas y de las Entidades Locales **en materia de administración electrónica**, dependiente de la **Conferencia Sectorial de Administración Pública**.
+- **Composición**: está **presidida** por el titular de la **Secretaría General de Administración Digital** (o el órgano competente de la AGE en materia de administración digital) e integrada por representantes de la AGE, de **todas las Comunidades Autónomas** y de las Ciudades de Ceuta y Melilla, y de las **Entidades Locales** a través de la **Federación Española de Municipios y Provincias (FEMP)**.
+- **Funciones** (DA 9.ª Ley 40/2015): la Comisión Sectorial de administración electrónica, dependiente de la Conferencia Sectorial de Administración Pública, es el órgano técnico de cooperación de la AGE, de las Administraciones de las CCAA y de las Entidades Locales en materia de administración electrónica, que desarrollará, al menos, las siguientes funciones:
+  - a) Asegurar la **compatibilidad e interoperabilidad** de los sistemas y aplicaciones empleados por las Administraciones Públicas.
+  - b) Preparar **planes programas conjuntos** de actuación para impulsar el desarrollo de la administración electrónica en España.
+  - c) Asegurar la **cooperación entre las Administraciones** Públicas para proporcionar información administrativa clara, actualizada e inequívoca.
+  - Además, interviene en la elaboración y actualización del **ENS** y del **ENI** y sus normas técnicas e instrucciones (propone las NTI y las ITS), y recoge la información sobre el **estado de la seguridad** (art. 32 del RD 311/2022, informe INES).
+- **Organización**: funciona en **Pleno** y mediante **grupos de trabajo** técnicos (por ejemplo, sobre seguridad, interoperabilidad, registros, identificación, datos, Entidades Locales), en los que se preparan las normas técnicas, guías y acuerdos.
+- **Antecedentes**: el **Comité Sectorial de Administración Electrónica**, creado por la Ley 11/2007, y antes el Consejo Superior de Administración Electrónica en el ámbito de la AGE.
+
+**Otros órganos de cooperación**:
+- **Comisión Nacional de Administración Local (CNAL)**: órgano permanente de colaboración entre la AGE y la Administración Local (Ley 7/1985).
+- **Comisiones Bilaterales de Cooperación** y **Comisiones Territoriales de Coordinación** (arts. 153 y 154 de la Ley 40/2015).
+- **Federación Española de Municipios y Provincias (FEMP)**, asociación de las Entidades Locales que las representa en los órganos de cooperación y promueve iniciativas como la **Red de Entidades Locales por la Transparencia y la Participación Ciudadana** o la **Red Española de Ciudades Inteligentes (RECI)**.
+- A escala europea: el **Consejo de la Europa Interoperable** (Reglamento (UE) 2024/903) y la red de coordinadores de la **pasarela digital única**.
+
+#### 2.2. Gobernanza de las TIC en la AGE: el Real Decreto 1125/2024
+El **Real Decreto 1125/2024, de 5 de noviembre**, regula la **organización y los instrumentos operativos para la Administración Digital de la Administración del Estado**. Está en vigor desde el **7 de noviembre de 2024** y **deroga el Real Decreto 806/2014**, que había creado el modelo anterior a partir de las recomendaciones de la CORA. Se aplica a la AGE, a sus organismos públicos y a las entidades de Derecho público vinculadas o dependientes.
+
+**Órganos:**
+- **Comisión de Estrategia TIC (CETIC, art. 3):** máximo órgano colegiado de gobernanza TIC de la AGE.
+  - **Composición:** la **preside el Ministro** competente en administración digital (Transformación Digital y Función Pública). La vicepresidencia primera corresponde a la **Secretaría de Estado de Función Pública** y la segunda a la de **Digitalización e Inteligencia Artificial**. Son vocales la dirección de la Agencia, un representante por ministerio (normalmente el Subsecretario) y la Dirección General de Gobernanza Pública; la Abogacía General del Estado asiste con voz y sin voto.
+  - **Funciones:** fijar las líneas estratégicas TIC; aprobar la **propuesta de Estrategia TIC**, que aprueba el Gobierno; informar los proyectos normativos con impacto TIC; definir las **prioridades de inversión**; **declarar los medios y servicios transversales**; declarar los **proyectos de interés prioritario**; y promover la cooperación con comunidades autónomas y entidades locales.
+  - Se reúne al menos **trimestralmente** y eleva un **informe anual al Consejo de Ministros**.
+- **Comisiones Ministeriales de Administración Digital (CMAD, art. 5):** una por ministerio, **presididas por el Subsecretario**. Impulsan y coordinan internamente la administración digital del departamento y sus organismos. La Agencia asiste con voz y sin voto. Cada ministerio las regula por **orden ministerial**.
+- **Comité de Dirección de las TIC (CDTIC, art. 6):** órgano de apoyo **presidido por la dirección de la Agencia**, con los responsables de las unidades TIC de los ministerios.
+- **Unidades TIC (art. 7):** prestan los servicios TIC sectoriales de cada departamento. Las coordina funcionalmente la Agencia, que tiene en cada ministerio una **División de coordinación de los servicios TIC comunes y transversales**.
+
+**Instrumentos:**
+- **Estrategia TIC (art. 8):** la aprueba el **Gobierno** a iniciativa de la CETIC.
+- **Medios y servicios transversales (art. 9):** se llamaban «**compartidos**» en el RD 806/2014. Los declara la CETIC a propuesta del Consejo Rector de la Agencia y son **de uso obligatorio y sustitutivo** de los medios particulares de cada departamento. La Agencia elabora el **Catálogo de medios y servicios comunes**.
+- **Proyectos de interés prioritario (art. 10)**, **planes de acción departamentales (art. 11**, opcionales e informados por la CETIC) y **seguimiento presupuestario TIC (art. 12)**.
+- **Informe técnico preceptivo** de la Agencia sobre las memorias y pliegos de contratación de bienes y servicios TIC, antes de la licitación (**arts. 13 y 14**). Plazo: **cinco días hábiles**, ampliable hasta quince. No se aplica en los ámbitos de defensa, seguridad, tributario y aduanero.
+
+Entre los servicios declarados compartidos o transversales están:
+- el **servicio unificado de telecomunicaciones**, la **seguridad gestionada** y el **alojamiento de infraestructuras** (consolidación de CPD y nube híbrida, Nube SARA);
+- el **correo electrónico unificado** y el **puesto de trabajo**;
+- la gestión de **recursos humanos** (NEDAES y el Servicio Integrado de Gestión de Personal, SIGP) y la **económico-presupuestaria** (Sorolla2);
+- el **registro** (GEISER), las **notificaciones** (Notific@), la **identificación y firma** (Cl@ve, @firma), el **Portafirmas** y la **intermediación de datos**.
+
+**Antecedente (exámenes anteriores a 2025):** el RD 806/2014 regulaba la CETIC (con Pleno y Comité Ejecutivo), las CMAD, la **Dirección de Tecnologías de la Información y las Comunicaciones (DTIC)**, que luego fue la SGAD, y el catálogo de **servicios compartidos**.
+
+#### 2.3. La Agencia Estatal de Administración Digital y otros órganos
+- **Agencia Estatal de Administración Digital (AEAD):**
+  - **Creación y estatuto:** la creó la **disposición adicional 117.ª de la Ley 22/2021**, de Presupuestos Generales del Estado para 2022, y su **Estatuto** lo aprobó el **Real Decreto 1118/2024, de 5 de noviembre**.
+  - **Constitución:** se constituyó el **21 de febrero de 2025** con la sesión de su **Consejo Rector**. En ese momento **se suprimió la Secretaría General de Administración Digital (SGAD)** y la Agencia **se subrogó en todas sus competencias**.
+  - **Adscripción:** está adscrita al **Ministerio para la Transformación Digital y de la Función Pública**, a través de la **Secretaría de Estado de Función Pública**.
+  - **Funciones:** dirige y coordina la transformación digital de la AGE; desarrolla la interoperabilidad y la seguridad de los sistemas (en coordinación con el CCN); racionaliza las TIC; y presta los **servicios comunes**: **Red SARA**, **Punto de Acceso General**, **Carpeta Ciudadana**, **CTT** y **PAe**, **Observatorio de Administración Electrónica (OBSAE)**, **SOC de la AGE**, Cl@ve, @firma, Notific@ y otros. También ejerce la presidencia o secretaría de los órganos de cooperación, como la CSAE.
+  - **Órganos de gobierno:** la **Presidencia**, que corresponde a la persona titular de la **Secretaría de Estado de Función Pública** (art. 9 del Estatuto), el **Consejo Rector** y la persona titular de la **Dirección**, que nombra el Consejo Rector.
+  - En los textos y exámenes anteriores a 2025 aparece la **SGAD**, que dependía de la Secretaría de Estado de Función Pública e impulsó el **Plan de Digitalización de las Administraciones Públicas 2021-2025**. Donde esta teoría dice «SGAD», hoy debe entenderse «**la Agencia**».
+- **Dirección General del Dato** y la **Oficina del Dato**, en la Secretaría de Estado de Digitalización e Inteligencia Artificial, en materia de gobernanza y compartición de datos.
+- **Centro Criptológico Nacional (CCN)**: ciberseguridad del sector público (ENS, CCN-CERT, guías CCN-STIC).
+- **Red.es**, para programas de transformación digital y apoyo a las Entidades Locales.
+- **Unidades de las CCAA** (direcciones generales de administración digital, agencias de ciberseguridad autonómicas) y de las **Diputaciones**.

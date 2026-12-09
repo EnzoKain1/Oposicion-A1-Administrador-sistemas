@@ -1,0 +1,88 @@
+## I.6
+### 1. La sociedad de la información
+#### 1.1. Concepto
+La **sociedad de la información** es aquella en la que la **creación, distribución y manipulación de la información** forman parte esencial de las actividades culturales, sociales y económicas, gracias a la generalización de las **Tecnologías de la Información y la Comunicación (TIC)**. El término se popularizó en la segunda mitad del siglo XX (Daniel Bell habló de la **sociedad postindustrial** en los setenta; Manuel Castells, de la **sociedad red**, en la que las estructuras sociales se organizan en torno a redes de información digital). La **Cumbre Mundial sobre la Sociedad de la Información** (Ginebra 2003 y Túnez 2005), organizada por la ONU y la UIT, la definió como una sociedad **centrada en la persona, integradora y orientada al desarrollo**, en la que todos puedan crear, consultar, utilizar y compartir la información y el conocimiento.
+
+Se distingue a veces de la **sociedad del conocimiento** (concepto preferido por la UNESCO), que pone el acento no en el acceso a la información, sino en la capacidad de transformarla en conocimiento útil.
+
+**Rasgos característicos**:
+- **Digitalización** de la información y convergencia de las telecomunicaciones, la informática y los medios audiovisuales.
+- **Globalización** de la economía y de las comunicaciones; la información se convierte en el principal factor de producción.
+- **Inmediatez** e **interactividad**: comunicación en tiempo real, sin barreras geográficas.
+- **Desmaterialización** de bienes y servicios (servicios digitales, economía de plataformas, economía del dato).
+- **Interconexión** de personas, organizaciones y objetos (Internet de las cosas).
+- Nuevas formas de trabajo (teletrabajo), de relación con la Administración (administración electrónica) y de participación ciudadana.
+
+#### 1.2. La brecha digital
+La **brecha digital** es la desigualdad entre personas, colectivos, territorios o países en el **acceso**, el **uso** y el **aprovechamiento** de las TIC. Suele distinguirse:
+- **Primera brecha (de acceso)**: disponibilidad de infraestructuras y dispositivos (conectividad en zonas rurales, coste del acceso).
+- **Segunda brecha (de uso)**: diferencias en las **competencias digitales** necesarias para utilizar las tecnologías.
+- **Tercera brecha (de aprovechamiento)**: diferencias en los beneficios que se obtienen del uso (empleo, educación, servicios públicos).
+
+Sus factores más habituales son la **edad**, el **nivel de renta y de estudios**, el **género**, la **discapacidad** y el **territorio** (brecha rural-urbana). Las políticas públicas responden con planes de conectividad, programas de **competencias digitales**, **accesibilidad** y **atención multicanal** a la ciudadanía (derecho a no ser excluido por no relacionarse electrónicamente con la Administración).
+
+#### 1.3. Medición
+- La Comisión Europea medía el progreso digital de los Estados miembros con el **Índice de la Economía y la Sociedad Digitales (DESI)**, estructurado en cuatro dimensiones: **capital humano**, **conectividad**, **integración de la tecnología digital** en las empresas y **servicios públicos digitales**. Desde 2023 el DESI se integra en el **Informe sobre el Estado de la Década Digital**, que mide el avance hacia los objetivos 2030. España se sitúa de forma constante entre los países más avanzados de la UE en **conectividad** (fibra hasta el hogar) y **servicios públicos digitales**.
+- En España, el **INE** elabora la **Encuesta sobre Equipamiento y Uso de las TIC en los Hogares** y la encuesta sobre uso de TIC y comercio electrónico en las empresas; el **ONTSI** (Observatorio Nacional de Tecnología y Sociedad, de Red.es) publica estudios sobre la sociedad digital.
+
+#### 1.4. Marco normativo básico de la sociedad de la información en España
+- **Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico (LSSI)**: regula los servicios de la sociedad de la información (servicios prestados normalmente a título oneroso, a distancia, por vía electrónica y a petición individual del destinatario), las obligaciones de información de los prestadores, la responsabilidad de los **intermediarios** (operadores de redes, proveedores de acceso, de alojamiento, de copia temporal y de enlaces), las **comunicaciones comerciales por vía electrónica** (prohibición del *spam* sin consentimiento previo) y la **contratación por vía electrónica**. Hoy se complementa con el **Reglamento (UE) 2022/2065 de Servicios Digitales (DSA)** y el **Reglamento (UE) 2022/1925 de Mercados Digitales (DMA)**.
+- **Ley 11/2022, de 28 de junio, General de Telecomunicaciones**, que transpone el **Código Europeo de las Comunicaciones Electrónicas** (Directiva (UE) 2018/1972) y garantiza el **servicio universal**, que incluye una conexión de banda ancha funcional a Internet a un precio asequible.
+- **Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales**, cuyo **Título X** recoge los **derechos digitales**: neutralidad de Internet, acceso universal a Internet, seguridad digital, educación digital, protección de menores en Internet, rectificación en Internet, actualización de informaciones en medios digitales, intimidad y uso de dispositivos digitales en el ámbito laboral, **desconexión digital**, intimidad frente a dispositivos de videovigilancia y geolocalización, derecho al olvido en búsquedas y en redes sociales, portabilidad en servicios de redes sociales y testamento digital.
+- **Carta de Derechos Digitales** (julio de 2021): documento **no normativo** que sistematiza los derechos de la ciudadanía en el entorno digital (libertad, igualdad, participación, entornos laborales y empresariales, garantías) y sirve de guía para la acción pública. A nivel europeo le corresponde la **Declaración Europea sobre los Derechos y Principios Digitales para la Década Digital** (2022), suscrita por el Parlamento, el Consejo y la Comisión.
+- **Ley 10/2021, de 9 de julio, de trabajo a distancia**.
+- **Reglamento (UE) 2024/1689 de Inteligencia Artificial** (RIA), con la **Agencia Española de Supervisión de la Inteligencia Artificial (AESIA)**, con sede en A Coruña, como autoridad nacional de supervisión.
+
+### 2. Las agendas digitales
+#### 2.1. La Agenda Digital para Europa y la Década Digital
+- La **Agenda Digital para Europa** (mayo de **2010**) fue una de las siete iniciativas emblemáticas de la **Estrategia Europa 2020**. Su objetivo era obtener beneficios económicos y sociales sostenibles de un **mercado único digital** basado en un Internet rápido y ultrarrápido y en aplicaciones interoperables. Se articuló en **siete pilares**: mercado único digital; interoperabilidad y normas; confianza y seguridad; acceso rápido y ultrarrápido a Internet; investigación e innovación; fomento de la alfabetización, la capacitación y la inclusión digitales; y beneficios de las TIC para la sociedad de la UE. Entre sus metas: banda ancha básica para todos en 2013 y acceso de **30 Mbps para todos** y de **100 Mbps para el 50 % de los hogares** en 2020.
+- La **Estrategia para el Mercado Único Digital** (**2015**) se apoyó en tres pilares: mejor **acceso** de consumidores y empresas a los bienes y servicios en línea; **entorno** adecuado para las redes y servicios digitales; y aprovechamiento del **potencial de crecimiento** de la economía digital. De ella derivan, entre otras, la supresión del *roaming* (2017), el Reglamento general de protección de datos y la portabilidad de contenidos.
+- **"Configurar el futuro digital de Europa"** (febrero de **2020**), junto con la **Estrategia Europea de Datos** y el **Libro Blanco sobre la IA**.
+- **Brújula Digital 2030** (marzo de **2021**) y **Programa Estratégico de la Década Digital 2030**, aprobado por la **Decisión (UE) 2022/2481**, que fija **cuatro puntos cardinales** con objetivos para **2030**:
+  - **Competencias**: al menos el **80 %** de la población de 16 a 74 años con **competencias digitales básicas** y **20 millones de especialistas TIC** empleados en la UE, con convergencia entre mujeres y hombres.
+  - **Infraestructuras digitales seguras y sostenibles**: **conectividad gigabit** para todos los hogares y cobertura **5G** en todas las zonas pobladas; el **20 % de la producción mundial de semiconductores** de vanguardia en la UE; **10.000 nodos periféricos** (*edge*) neutros desde el punto de vista climático; y el primer ordenador con **aceleración cuántica**.
+  - **Transformación digital de las empresas**: el **75 %** de las empresas usando servicios de **computación en la nube**, **macrodatos** o **inteligencia artificial**; más del **90 % de las pymes** con al menos un nivel básico de intensidad digital; y duplicar el número de **unicornios** en la UE.
+  - **Digitalización de los servicios públicos**: el **100 %** de los **servicios públicos clave** accesibles en línea para ciudadanos y empresas; el **100 %** de los ciudadanos con acceso a su **historia clínica electrónica**; y el **100 %** de los ciudadanos con acceso a una **identificación electrónica** segura (de ahí la **Cartera Europea de Identidad Digital**).
+- La Decisión establece un **mecanismo de gobernanza**: informe anual sobre el **Estado de la Década Digital**, **hojas de ruta estratégicas nacionales** de los Estados miembros y **proyectos plurinacionales** (como los Consorcios de Infraestructuras Digitales Europeas, EDIC).
+
+#### 2.2. La Agenda Digital para España (2013)
+La **Agenda Digital para España** fue aprobada por el **Consejo de Ministros el 15 de febrero de 2013** como **estrategia del Gobierno para desarrollar la economía y la sociedad digital** durante el periodo 2013-2015, en el marco de la Agenda Digital para Europa. Su impulso correspondió conjuntamente al entonces Ministerio de Industria, Energía y Turismo (Secretaría de Estado de Telecomunicaciones y para la Sociedad de la Información) y al Ministerio de Hacienda y Administraciones Públicas.
+
+Fijó **seis grandes objetivos**:
+1. Fomentar el despliegue de **redes y servicios** para garantizar la **conectividad digital**.
+2. Desarrollar la **economía digital** para el crecimiento, la competitividad y la internacionalización de la empresa española.
+3. Mejorar la **e-Administración** y adoptar soluciones digitales para una prestación eficiente de los **servicios públicos**.
+4. Reforzar la **confianza** en el ámbito digital.
+5. Impulsar el sistema de **I+D+i** en Tecnologías de la Información y las Comunicaciones.
+6. Promover la **inclusión y alfabetización digital** y la formación de nuevos profesionales TIC.
+
+Añadía dos objetivos instrumentales (reforzar la **cooperación** entre Administraciones y la colaboración público-privada, y **evaluar y medir** los resultados). Se desplegó mediante **nueve planes específicos**:
+- Plan de **telecomunicaciones y redes ultrarrápidas**.
+- Plan de **TIC en pyme y comercio electrónico**.
+- Plan de impulso de la **economía digital y los contenidos digitales**.
+- Plan de **internacionalización de empresas tecnológicas**.
+- Plan de **confianza en el ámbito digital** (ciberseguridad y confianza en los servicios digitales).
+- Plan de **desarrollo e innovación del sector TIC**.
+- Plan de **inclusión digital y empleabilidad**.
+- Plan de **servicios públicos digitales** (sanidad, justicia, educación).
+- **Plan de Acción de Administración Electrónica de la AGE**, a cargo del Ministerio de Hacienda y Administraciones Públicas.
+
+Su ejecución se apoyó en la reforma de la Administración impulsada por la **CORA** (Comisión para la Reforma de las Administraciones Públicas, 2013) y en las leyes que entonces se aprobaron: la **Ley 9/2014, General de Telecomunicaciones** y, poco después, las **Leyes 39/2015 y 40/2015**.
+
+#### 2.3. España Digital 2025 y España Digital 2026
+- **España Digital 2025** (presentada en **julio de 2020**) actualizó la estrategia de transformación digital, alineada con la estrategia europea y vinculada después al **Plan de Recuperación, Transformación y Resiliencia (PRTR)** financiado con los fondos **Next Generation EU**. Se articuló en **diez ejes estratégicos**: **conectividad digital**; despliegue del **5G**; **competencias digitales**; **ciberseguridad**; **transformación digital del sector público**; **transformación digital de la empresa** y emprendimiento digital; **proyectos tractores** de digitalización sectorial; **España como polo audiovisual** europeo; **economía del dato e inteligencia artificial**; y **derechos digitales**.
+- **España Digital 2026** (**2022**) la revisó para incorporar nuevas medidas (semiconductores con el PERTE Chip, impulso de la IA, ciberseguridad) y adaptar el horizonte temporal al del PRTR.
+- **Planes y estrategias que la desarrollan**:
+  - **Plan Nacional de Competencias Digitales**.
+  - **Plan de Digitalización de las Administraciones Públicas 2021-2025**, con tres ejes: transformación digital de la AGE (app factory, **GobTechLab**, servicios públicos digitales centrados en la ciudadanía, **Carpeta Ciudadana**, identidad digital), proyectos tractores (sanidad, justicia, empleo, inclusión, consulados) y transformación digital de CCAA y entidades locales.
+  - **Plan de Digitalización de Pymes 2021-2025** (programa **Kit Digital**).
+  - **Plan para la Conectividad y las Infraestructuras Digitales** y **Estrategia de Impulso de la Tecnología 5G**.
+  - **Estrategia Nacional de Inteligencia Artificial** (2020), actualizada por la **Estrategia de Inteligencia Artificial 2024**.
+  - **Plan Nacional de Ciberseguridad** (2022), en el marco de la **Estrategia Nacional de Ciberseguridad 2019**.
+  - **PERTE Chip** (microelectrónica y semiconductores).
+
+#### 2.4. Órganos de impulso en la AGE
+- **Ministerio para la Transformación Digital y de la Función Pública**, del que dependen la **Secretaría de Estado de Digitalización e Inteligencia Artificial**, la **Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales** y la **Secretaría de Estado de Función Pública**.
+- **Agencia Estatal de Administración Digital (AEAD)**: organismo adscrito a la **Secretaría de Estado de Función Pública**, que la preside. Se constituyó el **21 de febrero de 2025** y sustituyó a la **Secretaría General de Administración Digital (SGAD)**, que aparece en los exámenes anteriores. Es responsable de la transformación digital de la AGE y de la provisión de los servicios comunes (Red SARA, Cl@ve, @firma, Notific@, Carpeta Ciudadana…).
+- **Red.es**: entidad pública empresarial adscrita a la Secretaría de Estado de Digitalización e IA, que ejecuta programas de impulso de la economía digital, gestiona el registro de dominios ".es" e integra el **ONTSI**.
+- **INCIBE** (Instituto Nacional de Ciberseguridad), para ciudadanos y empresas, y **CCN-CERT** (Centro Criptológico Nacional), para el sector público.

@@ -1,0 +1,116 @@
+## I.9
+### 1. Instrumentos para el acceso electrónico a las Administraciones públicas
+#### 1.1. Marco normativo
+El derecho de los ciudadanos a relacionarse electrónicamente con las Administraciones se reconoció por primera vez con carácter general en la **Ley 11/2007**, de acceso electrónico de los ciudadanos a los servicios públicos, y hoy se regula en:
+- **Ley 39/2015**, del Procedimiento Administrativo Común: derechos de las personas (art. 13), **derecho y obligación de relacionarse electrónicamente** (art. 14), **identificación y firma** (arts. 9 a 12), **registros** (art. 16), **archivo** (art. 17), notificaciones electrónicas (arts. 41 a 43) y expediente electrónico (art. 70).
+- **Ley 40/2015**, de Régimen Jurídico del Sector Público: **sede electrónica** (art. 38), **portal de internet** (art. 39), **sistemas de identificación de las Administraciones** (art. 40), **actuación administrativa automatizada** (arts. 41 y 42), **firma del personal** (art. 43), intercambio de datos (art. 44), **archivo electrónico** (art. 46) y relaciones electrónicas entre Administraciones (arts. 155 a 158).
+- **Real Decreto 203/2021, de 30 de marzo**, por el que se aprueba el **Reglamento de actuación y funcionamiento del sector público por medios electrónicos** (RAFME), que desarrolla ambas leyes.
+- **Esquema Nacional de Seguridad** (RD 311/2022) y **Esquema Nacional de Interoperabilidad** (RD 4/2010).
+- **Reglamento eIDAS** (Reglamento (UE) 910/2014, reformado por el 2024/1183) y **Ley 6/2020**, de servicios electrónicos de confianza.
+- **Reglamento (UE) 2018/1724**, relativo a la creación de una **pasarela digital única** (*Single Digital Gateway*), que obliga a ofrecer en línea, y de forma accesible a los ciudadanos de otros Estados miembros, los principales procedimientos administrativos, con el principio de **solo una vez** (*once only*).
+
+#### 1.2. Principios del RD 203/2021
+El Reglamento establece como **principios generales** de la actuación del sector público por medios electrónicos (art. 2):
+- **Neutralidad tecnológica** y adaptabilidad al progreso de las tecnologías y sistemas de comunicaciones electrónicas.
+- **Accesibilidad** y **facilidad de uso**.
+- **Interoperabilidad**.
+- **Proporcionalidad**: que solo se exijan las garantías y medidas de seguridad adecuadas a la naturaleza y circunstancias de los distintos trámites.
+- **Personalización y proactividad**: que el sector público, partiendo del conocimiento adquirido del usuario, le ofrezca servicios precumplimentados y se anticipe a sus necesidades.
+También rigen los principios de los arts. 3 de la Ley 40/2015 y del ENS y del ENI.
+
+#### 1.3. Canales de asistencia y punto de acceso
+**Canales de asistencia para el acceso a los servicios electrónicos** (art. 4 del RD 203/2021): las Administraciones prestarán la asistencia necesaria para facilitar el acceso de las personas interesadas a los servicios electrónicos proporcionados en su ámbito competencial a través de alguno o algunos de los siguientes canales:
+- a) **Presencial**, a través de las **oficinas de asistencia** que se determinen.
+- b) **Portales de internet y sedes electrónicas**.
+- c) **Redes sociales**.
+- d) **Telefónico**.
+- e) **Correo electrónico**.
+- f) Cualquier otro canal que pueda establecerse de acuerdo con lo previsto en el art. 12 de la Ley 39/2015.
+Se garantizará el acceso a los servicios electrónicos a través de, al menos, uno de esos canales y se informará de los medios disponibles.
+
+**Portal de internet** (art. 5 RD 203/2021; art. 39 Ley 40/2015): **punto de acceso electrónico** cuya titularidad corresponda a una Administración, organismo público o entidad de derecho público, que permite el acceso a través de internet a la información publicada y, en su caso, a la sede electrónica correspondiente. Cada Administración puede determinar los portales de internet de su ámbito y su contenido.
+
+**Punto de Acceso General electrónico (PAG)** (art. 7 RD 203/2021; art. 13 Ley 39/2015):
+- El **PAG de la AGE** es el portal **administracion.gob.es**, que contiene el **directorio de sedes electrónicas** de la AGE y sus organismos, y facilita el acceso a los servicios, trámites e informaciones de los órganos, organismos públicos y entidades vinculados o dependientes de la AGE. Puede incluir información de otras Administraciones.
+- Dispone de una **sede electrónica** (sede del PAG), a través de la cual se puede acceder a todas las sedes y subsedes de la AGE.
+- Incluye el **área personalizada** de las personas interesadas: la **Carpeta Ciudadana**, a través de la cual, previa identificación, pueden acceder a su información, al seguimiento de los trámites administrativos que les afecten y a las **notificaciones y comunicaciones** en el ámbito de la AGE.
+- Cada Administración (CCAA y EELL) puede disponer de su propio PAG electrónico.
+- La Ley 39/2015 reconoce el derecho de las personas a **comunicarse con las Administraciones a través de un Punto de Acceso General electrónico** de la Administración.
+
+**Carpeta Ciudadana** (art. 8 RD 203/2021): sistema que permite a los ciudadanos, de forma centralizada, **consultar sus expedientes** en tramitación en distintos organismos, **sus datos en poder de las Administraciones** (datos de residencia, títulos, vida laboral, datos tributarios, vehículos, salud…), **sus notificaciones**, sus **registros** presentados, sus **citas**, y otros servicios personalizados. Disponible en web y como **aplicación móvil** (Mi Carpeta Ciudadana).
+
+#### 1.4. Sedes electrónicas
+**Concepto** (art. 38 Ley 40/2015): la **sede electrónica** es aquella **dirección electrónica**, disponible para los ciudadanos a través de redes de telecomunicaciones, cuya **titularidad** corresponde a una Administración Pública, o bien a uno o varios organismos públicos o entidades de Derecho Público en el ejercicio de sus competencias.
+
+**Responsabilidad y principios**: el establecimiento de una sede electrónica conlleva la **responsabilidad del titular** respecto de la **integridad, veracidad y actualización** de la información y los servicios a los que pueda accederse a través de la misma. Se sujeta a los principios de **transparencia, publicidad, responsabilidad, calidad, seguridad, disponibilidad, accesibilidad, neutralidad e interoperabilidad**. Debe garantizarse la **identificación del órgano titular** y los medios para formular **sugerencias y quejas**. Las sedes utilizarán, para identificarse y garantizar una comunicación segura, **certificados reconocidos o cualificados de autenticación de sitio web** (en el RD 203/2021, **certificados cualificados de autenticación de sitio web** o medio equivalente) y la conexión mediante **HTTPS**.
+
+**Creación** (art. 10 RD 203/2021): en la AGE y sus organismos, las sedes electrónicas se crean mediante **resolución del titular de la Subsecretaría** del ministerio o del órgano que corresponda en los organismos públicos, que se publicará en el **BOE**, con el siguiente contenido mínimo: ámbito de aplicación de la sede; identificación de su **dirección electrónica de referencia**; identificación de su **titular** y del órgano u órganos encargados de la **gestión y administración** de la sede y de los servicios puestos a disposición en la misma; y la identificación de los **canales de acceso** a los servicios disponibles en la sede. La **dirección electrónica de referencia** de las sedes de la AGE se integrará en el dominio **"gob.es"** (por ejemplo, sede.administracion.gob.es).
+
+**Subsedes electrónicas** (art. 9.2): las sedes electrónicas podrán incluir **subsedes**, como sedes electrónicas **derivadas** de una sede principal, que deberán ser accesibles desde la dirección electrónica de la sede principal, aunque pueda accederse a ellas también directamente. Su creación debe constar en la resolución de creación de la sede principal o en otra posterior.
+
+**Contenido y servicios mínimos de las sedes** (art. 11 RD 203/2021): toda sede electrónica dispondrá del siguiente **contenido mínimo**:
+- a) **Identificación** de la sede, así como del órgano u órganos titulares y de los responsables de la gestión de los servicios puestos a disposición en la misma y, en su caso, de las subsedes de ella derivadas.
+- b) **Identificación del acto o disposición de creación** y el acceso al mismo, directamente o mediante enlace a su publicación en el Boletín Oficial correspondiente.
+- c) Información necesaria para la correcta utilización de la sede, incluyendo el **mapa de la sede** electrónica o información equivalente, con especificación de la estructura de navegación y las distintas secciones disponibles.
+- d) **Sistema de verificación de los certificados** de la sede y de los sellos electrónicos empleados en la sede.
+- e) **Relación de sistemas de identificación y firma electrónica** que, conforme a lo previsto en este Reglamento, sean admitidos o utilizados en la sede.
+- f) **Normas reguladoras del Registro** al que se acceda a través de la sede.
+- g) **Fecha y hora oficial**, así como el **calendario de días inhábiles** a efectos del cómputo de plazos.
+- h) **Información relacionada con la protección de datos** de carácter personal, incluyendo un enlace con la sede electrónica de la Agencia Española de Protección de Datos.
+- i) **Carta de servicios** electrónicos de la sede (o un enlace a ella).
+- j) **Relación actualizada de los códigos de identificación** vigentes de los órganos, centros o unidades administrativas.
+- k) **Indicación de la no disponibilidad** de la sede y de los servicios, y la **ampliación de plazos** cuando se produzcan incidencias técnicas.
+- l) **Declaración de accesibilidad** de la sede.
+**Servicios mínimos** que debe ofrecer la sede (art. 11.2): acceso a los servicios y trámites disponibles, con indicación de los plazos máximos de duración de los procedimientos; **enlace para la formulación de sugerencias y quejas**; acceso, en su caso, al estado de tramitación del expediente; **comprobación de la autenticidad e integridad de los documentos** emitidos por los órganos u organismos públicos que abarca la sede que hayan sido autenticados mediante **código seguro de verificación**; acceso al modelo o los modelos normalizados de presentación de solicitudes; acceso al **Registro Electrónico** y a las **notificaciones** (comparecencia en la sede); acceso al **tablón edictal**, en su caso; y los servicios de **apoderamiento** y comprobación de las representaciones.
+
+**Tablón de edictos electrónico**: la publicación de actos y comunicaciones que, por disposición legal o reglamentaria, deban publicarse en tablón de anuncios o edictos podrá ser sustituida por su publicación en la sede electrónica. El **Tablón Edictal Único** del BOE recoge los anuncios de notificación cuando los interesados son desconocidos o no se ha podido practicar la notificación (art. 44 Ley 39/2015).
+
+#### 1.5. Identificación y autenticación
+(Ver tema I.6 para el detalle de la firma electrónica, el Reglamento eIDAS y el DNIe).
+
+**Identificación de los interesados** (art. 9 Ley 39/2015): las Administraciones están obligadas a **verificar la identidad** de los interesados en el procedimiento administrativo, mediante la comprobación de su nombre y apellidos o denominación o razón social. Los interesados podrán identificarse electrónicamente ante las Administraciones Públicas a través de los sistemas siguientes:
+- a) Sistemas basados en **certificados electrónicos cualificados de firma electrónica** expedidos por prestadores incluidos en la **"Lista de confianza de prestadores de servicios de certificación"**.
+- b) Sistemas basados en **certificados electrónicos cualificados de sello electrónico** expedidos por prestadores incluidos en la "Lista de confianza de prestadores de servicios de certificación".
+- c) **Sistemas de clave concertada** y cualquier otro sistema, que las Administraciones consideren válido, en los términos y condiciones que se establezca, siempre que cuenten con un **registro previo como usuario** que permita garantizar su identidad, previa **autorización** por parte de la **Secretaría General de Administración Digital** del Ministerio para la Transformación Digital y de la Función Pública, que solo podrá ser denegada por motivos de **seguridad pública**, previo informe vinculante de la Secretaría de Estado de Seguridad del Ministerio del Interior.
+- Los **recursos técnicos** necesarios para la recogida, almacenamiento, tratamiento y gestión de dichos sistemas se encontrarán **situados en territorio de la Unión Europea**, y en caso de tratarse de categorías especiales de datos, en territorio español (salvo decisión de adecuación o los demás supuestos legales).
+- En todo caso, la aceptación de alguno de estos sistemas por la AGE servirá para acreditar frente a todas las Administraciones Públicas, salvo prueba en contrario, la identificación electrónica de los interesados en el procedimiento administrativo.
+- Cada Administración Pública deberá admitir los sistemas de identificación previstos en los apartados a) y b) y, en el ámbito de la AGE, el sistema **Cl@ve**.
+
+**Sistemas de firma** (art. 10): los interesados podrán firmar a través de cualquier medio que permita **acreditar la autenticidad de la expresión de su voluntad y consentimiento**, así como la **integridad e inalterabilidad del documento**. Se admiten los sistemas de firma basados en certificados cualificados de firma y de sello, y cualquier otro sistema que las Administraciones consideren válido, con los mismos requisitos de autorización. Las Administraciones podrán admitir los **sistemas de identificación como sistema de firma** cuando permitan acreditar la autenticidad de la expresión de la voluntad y consentimiento de los interesados. Cuando así lo disponga expresamente la normativa reguladora aplicable, las Administraciones podrán admitir los sistemas de identificación contemplados en esta Ley como sistema de firma.
+
+**Uso de medios de identificación y firma** (art. 11): con carácter general, para realizar cualquier actuación prevista en el procedimiento administrativo, **será suficiente con que los interesados acrediten previamente su identidad**. Las Administraciones Públicas solo requerirán a los interesados el uso **obligatorio de firma** para: **formular solicitudes**; **presentar declaraciones responsables o comunicaciones**; **interponer recursos**; **desistir de acciones**; y **renunciar a derechos**.
+
+**Asistencia en el uso de medios electrónicos** (art. 12): las Administraciones deberán garantizar que los interesados pueden relacionarse con la Administración a través de medios electrónicos, para lo que pondrán a su disposición los **canales de acceso** que sean necesarios, así como los sistemas y aplicaciones que en cada caso se determinen. Si alguno de los interesados que no estén obligados a la relación electrónica no dispone de los medios electrónicos necesarios, su identificación o firma electrónica podrá ser válidamente realizada por un **funcionario público habilitado** mediante el uso del sistema de firma electrónica del que esté dotado para ello. En este caso, será necesario que el interesado que carezca de los medios electrónicos necesarios se identifique ante el funcionario y preste su **consentimiento expreso** para esta actuación, de lo que deberá quedar constancia para los casos de discrepancia o litigio. La AGE, las CCAA y las Entidades Locales mantendrán actualizado un **registro**, u otro sistema equivalente, donde constarán los **funcionarios habilitados** para la identificación o firma regulada en este artículo, que deberán ser interoperables y estar interconectados.
+
+**Representación** (arts. 5 y 6 Ley 39/2015; RD 203/2021): la representación podrá acreditarse mediante **apoderamiento *apud acta*** (presencial o electrónico) o mediante la inscripción en el **Registro Electrónico de Apoderamientos** (**REA**, en la AGE la aplicación **@podera**), interoperable con los de las demás Administraciones. Los apoderamientos pueden ser **generales** (para cualquier actuación administrativa y ante cualquier Administración), **para una Administración** concreta o **para trámites específicos**, con una vigencia máxima de **cinco años**. Existe también el **Registro de Funcionarios Habilitados** (RFH).
+
+**Servicios comunes de identificación y firma de la AGE**:
+- **Cl@ve**: plataforma común para la identificación electrónica y la firma mediante claves concertadas (Cl@ve PIN, Cl@ve Permanente, Cl@ve Móvil) y certificados en la nube (**Cl@ve Firma**), que integra además el acceso con certificado electrónico y DNIe y el **nodo eIDAS** para ciudadanos europeos (ver tema I.6). Es de uso obligado en la AGE.
+- **@firma** (plataforma de validación de certificados y firmas), **VALIDe**, **TS@** (sellado de tiempo), **AutoFirma**, **Portafirmas**, **FIRe** (solución integral de firma electrónica para los trámites, que combina firma local y centralizada).
+- **Política de firma electrónica y de certificados de la AGE** (NTI de política de firma).
+
+#### 1.6. Registros y notificaciones electrónicas
+**Registro Electrónico General** (art. 16 Ley 39/2015): cada Administración dispondrá de un Registro Electrónico General, en el que se hará el correspondiente **asiento** de todo documento que sea presentado o que se reciba en cualquier órgano administrativo, organismo público o entidad vinculado o dependiente a éstos. Los registros electrónicos de todas y cada una de las Administraciones deberán ser **plenamente interoperables**, de modo que se garantice su compatibilidad informática e interconexión, así como la transmisión telemática de los asientos registrales y de los documentos que se presenten en cualquiera de los registros. Los documentos pueden presentarse en el registro electrónico de cualquier Administración, en las **oficinas de Correos**, en las representaciones diplomáticas u oficinas consulares, y en las **oficinas de asistencia en materia de registros**. El registro electrónico funciona **todos los días del año, las 24 horas**, y emite automáticamente un **recibo** con copia autenticada del documento, fecha y hora de presentación y número de entrada.
+
+**Oficinas de asistencia en materia de registros (OAMR)** (RD 203/2021): realizan, entre otras funciones, la **digitalización** de las solicitudes, escritos y comunicaciones en papel que se presenten o reciban y su remisión electrónica a su destino; la **expedición de copias electrónicas auténticas** de los documentos; la **identificación o firma** electrónica de los interesados no obligados por medio de funcionario habilitado; la práctica de **notificaciones** cuando el interesado comparezca de forma espontánea; la comunicación del **código de identificación** del órgano destinatario; la iniciación de la **tramitación del apoderamiento *apud acta*** presencial; y la asistencia en el uso de los medios electrónicos.
+
+**Servicios comunes de registro de la AGE**:
+- **Registro Electrónico Común (REC)** de la AGE, accesible desde el PAG, para presentar escritos dirigidos a cualquier Administración cuando no exista un trámite específico.
+- **GEISER** (*Gestión Integrada de Servicios de Registro*): solución integral de registro en la nube, que incluye registro de entrada y salida, digitalización y conexión al SIR; y **ORVE** (*Oficina de Registro Virtual*).
+- **SIR** (*Sistema de Interconexión de Registros*): infraestructura básica que permite el **intercambio electrónico de asientos registrales** entre las Administraciones (AGE, CCAA y EELL), con la documentación digitalizada, sobre la **Red SARA**, conforme a la NTI **SICRES 3.0** (modelo de datos para el intercambio de asientos).
+- **DIR3** (*Directorio Común de Unidades Orgánicas y Oficinas*): inventario unificado y común de los **órganos, unidades y oficinas** de todas las Administraciones, con sus **códigos de identificación**, necesario para el direccionamiento de los registros, las facturas y las notificaciones.
+
+**Notificaciones electrónicas** (arts. 41 a 43 Ley 39/2015 y RD 203/2021):
+- Se practicarán **preferentemente por medios electrónicos** y, en todo caso, cuando el interesado resulte obligado a recibirlas por esta vía. Se practican mediante **comparecencia en la sede electrónica**, a través de la **dirección electrónica habilitada única** o mediante ambos sistemas.
+- Se envía un **aviso** al dispositivo electrónico o a la dirección de correo electrónico del interesado informándole de la puesta a disposición de una notificación (la falta de aviso no impide que la notificación sea válida).
+- Se entienden **practicadas** en el momento en que se produzca el **acceso a su contenido**, y **rechazadas** cuando hayan transcurrido **diez días naturales** desde la puesta a disposición sin que se acceda a su contenido.
+- **Dirección Electrónica Habilitada única (DEHú)**: punto único de acceso a las notificaciones y comunicaciones de todas las Administraciones adheridas, en el que el interesado puede consultarlas y comparecer; integrada con la **Carpeta Ciudadana**.
+- **Notific@**: plataforma de la AGE que permite a los organismos emisores **gestionar el envío** de notificaciones por todos los canales (DEHú, sede, postal mediante el Centro de Impresión y Ensobrado), con el seguimiento de su estado y la generación de los justificantes.
+
+#### 1.7. Otros servicios para la relación electrónica
+- **Pago electrónico** de tasas y precios públicos mediante la **pasarela de pagos** de la AGE y las entidades colaboradoras.
+- **Cita previa** multicanal.
+- **Factura electrónica**: punto general de entrada **FACe** para la presentación de facturas electrónicas (formato **Facturae**) a las Administraciones (Ley 25/2013).
+- **Plataforma de Intermediación de Datos (PID)**: permite a las Administraciones **consultar los datos** de los ciudadanos en poder de otras Administraciones (identidad, residencia, títulos, situación tributaria y de Seguridad Social…), haciendo efectivo el derecho a **no aportar documentos** que ya obren en poder de las Administraciones (art. 28 Ley 39/2015). Ver tema I.10.
+- **Sistema de Información Administrativa (SIA)**: inventario de los **procedimientos y servicios** de las Administraciones, con información sobre su tramitación, que alimenta el PAG y el catálogo de la pasarela digital única.
+- **Asistentes virtuales**, **aplicaciones móviles** y servicios **proactivos** (avisos y trámites precumplimentados).

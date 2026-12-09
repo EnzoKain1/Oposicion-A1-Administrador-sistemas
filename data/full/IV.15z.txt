@@ -1,0 +1,39 @@
+## IV.15
+### 4. Ampliación: detalles que suelen preguntarse
+- **Arquitectura GSM:**
+  - **HLR:** base de datos de abonados con datos permanentes.
+  - **VLR:** base de datos **asociada a un MSC** con la información **dinámica** de los usuarios que están de paso en su zona.
+  - Además: AuC (autenticación), EIR (identidad de los equipos), BTS, BSC y MSC.
+- **Canal PCH (*Paging Channel*):** lo usa la estación base para **avisar al móvil de una llamada entrante**.
+- **Velocidades HSPA:** **HSDPA** hasta **14,4 Mbps** de bajada y HSUPA hasta 5,76 Mbps de subida. HSPA+ llega a 21-42 Mbps.
+- **LTE:** usa **OFDMA** de bajada y **SC-FDMA** de subida, con MIMO y núcleo todo IP (EPC).
+- **DECT** (*Digital Enhanced Cordless Telecommunications*): telefonía **inalámbrica** doméstica y empresarial en la banda de **1880-1900 MHz** en Europa.
+- **Trunking:** **red privada de radiotelefonía móvil** para colectivos (seguridad, emergencias, transporte) que comparte canales entre los usuarios. Estándares: **TETRA** y TETRAPOL. En España, la red **SIRDEE** del Ministerio del Interior.
+- **IBOC** (*In-Band On-Channel*, HD Radio): radio digital que **convive con la analógica en la misma frecuencia**. **DAB** es el estándar europeo de radio digital.
+- **Hand-off / handover:** mantener la conexión al cambiar de celda.
+- **Versiones de Android:** van de Cupcake a Pie (9) y después solo con números. «Panforte» o «Candy Marzipan» no son versiones de Android.
+
+### 5. Profundización: comunicaciones móviles
+#### Generaciones de telefonía móvil
+- **1G:** analógica, con FDMA (TACS en España).
+- **2G, GSM:** digital, con **TDMA** y FDMA, voz y **SMS**, a 900 y 1800 MHz. Arquitectura: MS, BTS, BSC, MSC, HLR, VLR, AuC y EIR. Con **GPRS** (2,5G) y **EDGE** (2,75G) llegó la conmutación de paquetes.
+- **3G, UMTS:** **W-CDMA**, con NodeB y RNC; después **HSPA** y HSPA+.
+- **4G, LTE:** **OFDMA de bajada y SC-FDMA de subida**, MIMO, núcleo todo IP (**EPC**: MME, S-GW, P-GW, HSS y PCRF) y eNodeB. **LTE-Advanced** añade la **agregación de portadoras**. La voz va por **VoLTE**.
+- **5G NR:**
+  - escenarios eMBB, URLLC y mMTC;
+  - núcleo **5GC** basado en servicios (AMF, SMF, UPF, AUSF, UDM, PCF, NRF) y estaciones **gNodeB**;
+  - **NSA** (no autónomo, se apoya en el núcleo 4G) y **SA** (autónomo);
+  - **network slicing**;
+  - bandas en España: 700 MHz, **3,5 GHz** (la pionera) y **26 GHz** (milimétrica);
+  - **5G-Advanced** (versión 18 del 3GPP) y, más adelante, el 6G.
+#### Conceptos, seguridad y gestión de dispositivos
+- **Conceptos de las redes celulares:** **celdas** (macro, micro, pico y femto), **reutilización de frecuencias**, **traspaso** (*handover*), **itinerancia** (*roaming*; en la UE, «roaming como en casa» desde 2017), **localización** y **aviso** (*paging*) del terminal.
+- **Identificadores:** **IMSI** (del abonado, en la SIM), **IMEI** (del equipo) y **MSISDN** (el número de teléfono). La **eSIM** y la **iSIM** son SIM integradas.
+- **Seguridad:** autenticación por desafío y respuesta con la clave secreta Ki de la SIM; cifrado A5 en GSM, y en LTE y 5G autenticación mutua y cifrado. En 5G el **SUPI** se oculta como **SUCI**. La guía **CCN-STIC** sobre dispositivos móviles y el **Esquema Nacional de Seguridad 5G** (RD 443/2024) regulan aspectos de seguridad.
+- **Gestión de los dispositivos móviles:**
+  - la evolución va de **MDM** (gestión del dispositivo: inventario, políticas, borrado remoto, bloqueo) a **MAM** (gestión de las aplicaciones), **MCM** (gestión de los contenidos), **EMM** (gestión de la movilidad empresarial, que integra MDM, MAM y MCM) y **UEM** (gestión unificada de todos los puestos);
+  - productos: Microsoft Intune, VMware Workspace ONE e Ivanti;
+  - **contenedorización**: **Android Enterprise Work Profile** y **Apple User Enrollment**;
+  - **modelos de propiedad**: **BYOD**, **CYOD**, **COPE** y **COBO**.
+- **Sistemas operativos móviles:** **Android**, basado en el núcleo Linux, con ART y Google Play (Open Handset Alliance, 2008), e **iOS**, basado en Darwin/XNU, con un modelo cerrado y App Store. Ambos aíslan las aplicaciones en *sandbox* y usan permisos.
+- **Redes profesionales:** **TETRA** (estándar del ETSI), TETRAPOL, DMR y **SIRDEE** (la red del Ministerio del Interior para las fuerzas de seguridad del Estado). Se está evolucionando a la banda ancha de misión crítica sobre LTE y 5G (MCPTT).

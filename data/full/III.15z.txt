@@ -1,0 +1,39 @@
+## III.15
+### 7. Profundización: minería de datos y big data
+- **Proceso KDD (Fayyad, 1996):** selección, preprocesamiento, transformación, **minería de datos** e interpretación y evaluación.
+- **Metodologías de minería de datos:**
+  - **CRISP-DM**, con seis fases: comprensión del negocio, comprensión de los datos, preparación de los datos, modelado, evaluación y despliegue;
+  - **SEMMA** (SAS): muestrear, explorar, modificar, modelar y evaluar.
+- **Tareas de la minería de datos:**
+  - **predictivas:** **clasificación** (con árboles de decisión ID3, C4.5 y CART; Naive Bayes; SVM; k-NN; redes neuronales; *random forest*; *gradient boosting* como XGBoost) y **regresión**;
+  - **descriptivas:** **agrupamiento** (**k-medias**, jerárquico aglomerativo o divisivo con dendrograma, **DBSCAN** por densidad), **reglas de asociación** (**Apriori**, **FP-Growth**, con soporte, confianza y *lift*), patrones secuenciales y **detección de anomalías**.
+- **Árboles de decisión:** se dividen según la **ganancia de información** (entropía, en ID3) o el **índice de Gini** (en CART). Se **podan** para evitar el sobreajuste.
+- **Evaluación de modelos:**
+  - **matriz de confusión**, exactitud, **precisión**, **exhaustividad** (*recall*), F1 y **AUC-ROC**;
+  - **validación cruzada** de k pliegues;
+  - conjuntos de entrenamiento, validación y prueba;
+  - **sobreajuste e infraajuste**.
+
+  En regresión se usan MSE, RMSE, MAE y R².
+- **Preparación de los datos:** limpieza (valores nulos y atípicos), **normalización** (min-max, z-score), **discretización**, codificación de categorías (*one-hot*), selección de características y reducción de dimensionalidad (**PCA**). Suele ocupar entre el 60 % y el 80 % del esfuerzo.
+- **Las V del big data:** volumen, velocidad y variedad (las tres originales, de Laney en 2001), más **veracidad**, **valor**, variabilidad y visualización.
+- **Ecosistema Hadoop:**
+  - **HDFS:** NameNode y DataNodes, bloques de 128 MB y replicación por 3;
+  - **YARN:** ResourceManager y NodeManager;
+  - **MapReduce**;
+  - **Hive** (SQL), Pig, **HBase** (columnar), **Sqoop**, **Flume**, **Oozie** (flujos de trabajo) y **ZooKeeper** (coordinación).
+- **Apache Spark:**
+  - trabaja en memoria con **RDD**, **DataFrames** y Datasets, de forma **perezosa** y con un grafo de ejecución (DAG);
+  - módulos **Spark SQL**, **Structured Streaming**, **MLlib** y **GraphX**;
+  - es hasta cien veces más rápido que MapReduce en memoria.
+- **Procesamiento en flujo:** **Kafka**, Flink y Spark Streaming. Las arquitecturas de referencia son la **Lambda** (capa por lotes y capa de velocidad) y la **Kappa** (solo flujo).
+- **NoSQL:**
+  - **tipos:** clave-valor (Redis, DynamoDB), **documentales** (MongoDB, CouchDB), **columnares o de familias de columnas** (Cassandra, HBase) y de **grafos** (Neo4j);
+  - **teorema CAP** (Brewer): de consistencia, disponibilidad y tolerancia a particiones solo se pueden garantizar dos a la vez;
+  - **BASE** (básicamente disponible, estado blando, consistencia eventual) frente a **ACID**;
+  - **sharding** y **replicación**.
+- **Formatos y plataformas:**
+  - formatos columnares **Parquet** y ORC, y por filas Avro;
+  - **data lake**, **lakehouse** (Delta Lake, Apache Iceberg, Apache Hudi) y la **malla de datos** (*data mesh*, dominios con datos como producto);
+  - plataformas en la nube: Databricks, Snowflake, BigQuery y Synapse/Fabric.
+- **En la Administración española:** **datos.gob.es** y la **Oficina del Dato**, los espacios de datos sectoriales, el uso de la analítica en la lucha contra el fraude (Agencia Tributaria, Seguridad Social) y la **gobernanza del dato**.

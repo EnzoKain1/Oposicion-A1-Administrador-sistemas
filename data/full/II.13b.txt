@@ -1,0 +1,153 @@
+## II.13
+### 4. Herramientas en ciberseguridad
+#### 4.1. Seguridad perimetral y de red
+- **Cortafuegos** (*firewall*): sistema que **controla el tráfico** entre redes de distinto nivel de confianza (por ejemplo, entre Internet y la red interna) según una **política** de reglas, siguiendo preferentemente el principio de **denegación por defecto** (todo lo que no está expresamente permitido está prohibido). Tipos:
+  - **De filtrado de paquetes** (sin estado): deciden según las cabeceras de cada paquete (direcciones IP, puertos, protocolo), mediante **listas de control de acceso** (ACL).
+  - **Con inspección de estado** (*stateful*): mantienen una tabla de las **conexiones** establecidas y permiten el tráfico de retorno de las conexiones autorizadas.
+  - **Pasarelas de aplicación** o **proxies**: actúan como intermediarios a nivel de aplicación, analizando el contenido de los protocolos.
+  - **Cortafuegos de nueva generación** (**NGFW**): integran la inspección de estado con la **identificación de las aplicaciones** y los usuarios, la **prevención de intrusiones**, el **filtrado web**, la inspección del tráfico cifrado (TLS) y la protección frente a amenazas avanzadas. Fabricantes: Palo Alto Networks, Fortinet, Check Point, Cisco.
+  - **Cortafuegos de aplicaciones web** (**WAF**): protegen las aplicaciones web frente a los ataques del OWASP Top 10 (inyección SQL, XSS); ModSecurity con las reglas OWASP CRS, servicios en la nube.
+  - **Cortafuegos personales** o de *host* (en cada equipo) y **cortafuegos en la nube** (grupos de seguridad, FWaaS).
+- **Arquitecturas perimetrales**: **zona desmilitarizada (DMZ)**, red intermedia entre dos cortafuegos (o un cortafuegos con tres interfaces) donde se sitúan los servidores accesibles desde el exterior (web, correo, DNS), aislados de la red interna; **bastiones** (*bastion hosts*).
+- **Segmentación de la red**: división en **zonas** o **segmentos** según la función y la sensibilidad (VLAN, subredes, cortafuegos internos), que limita el **movimiento lateral** de los atacantes; la **microsegmentación** lleva esta separación al nivel de cada carga de trabajo.
+- **Sistemas de detección de intrusiones** (**IDS**): **monitorizan** el tráfico de red (**NIDS**) o la actividad de un equipo (**HIDS**) y **generan alertas** ante actividades sospechosas, pero no las bloquean. **Sistemas de prevención de intrusiones** (**IPS**): se sitúan **en línea** con el tráfico y pueden **bloquear** los ataques automáticamente. Métodos de detección: **basados en firmas** (patrones de ataques conocidos; no detectan los nuevos) y **basados en anomalías** (desviaciones respecto al comportamiento normal; detectan ataques nuevos pero generan más **falsos positivos**). Herramientas: **Snort**, **Suricata**, **Zeek** (análisis del tráfico de red), **Wazuh** y **OSSEC** (HIDS).
+- **Redes privadas virtuales** (**VPN**): crean un **canal cifrado** a través de una red pública, para el **acceso remoto** de los usuarios o la interconexión de **sedes** (de sitio a sitio): **IPsec**, **VPN SSL/TLS** y **WireGuard**.
+- **Acceso a la red de confianza cero** (**ZTNA**) y **SASE** (*Secure Access Service Edge*): sustituyen a la VPN tradicional dando acceso a **aplicaciones concretas** (no a toda la red) tras verificar la identidad y el estado del dispositivo, con servicios de seguridad en la nube (**SSE**: pasarela web segura **SWG**, **CASB** y ZTNA).
+- **Control de acceso a la red** (**NAC**, **IEEE 802.1X**): solo permite conectarse a los dispositivos autenticados y conformes con las políticas (actualizados, con antivirus).
+- **Proxies** y **filtrado web**, **DNS seguro** (filtrado de dominios maliciosos; el CCN ofrece servicios de protección DNS al sector público).
+- **Protección frente a DDoS**, **seguridad inalámbrica** (WPA3-Enterprise, detección de puntos de acceso falsos) y **diodos de datos** (comunicación unidireccional para redes de alta seguridad).
+- **Señuelos** o ***honeypots*** y **honeynets**: sistemas trampa que simulan ser objetivos valiosos para **atraer a los atacantes**, detectarlos y estudiar sus técnicas; **tecnologías de engaño** (*deception*).
+
+#### 4.2. Monitorización y detección
+- **SIEM** (*Security Information and Event Management*, gestión de información y eventos de seguridad): **recopila, normaliza, almacena y correlaciona** los registros (*logs*) y eventos de múltiples fuentes (cortafuegos, servidores, aplicaciones, EDR, directorio), aplica **reglas de correlación** y analítica para **detectar incidentes**, genera **alertas** y apoya la investigación y el cumplimiento. Productos: **Splunk**, **Microsoft Sentinel**, IBM QRadar, Elastic Security, **Wazuh** (libre), **GLORIA** (desarrollado por el CCN para el sector público).
+- **SOAR** (*Security Orchestration, Automation and Response*): **automatiza y orquesta** la respuesta a los incidentes mediante **guías de actuación** (*playbooks*) que integran las distintas herramientas.
+- **EDR**, **XDR** y **NDR** (*Network Detection and Response*, detección de anomalías en el tráfico de red), **UEBA** (*User and Entity Behavior Analytics*, análisis del comportamiento de usuarios y entidades para detectar anomalías e *insiders*).
+- **Centro de operaciones de seguridad** (**SOC**, *Security Operations Center*): equipo, procesos y tecnología que **monitorizan de forma continua** (24x7) la seguridad, detectan, analizan y responden a los incidentes. En España, el CCN impulsa la **Red Nacional de SOC** (RNS) y el **SOC de la AGE**, de la Secretaría General de Administración Digital, que presta servicio a los ministerios. Funciones de **búsqueda proactiva de amenazas** (*threat hunting*).
+- **Inteligencia de amenazas** (*Cyber Threat Intelligence*, **CTI**): información sobre los actores, sus técnicas y los **indicadores de compromiso** (**IoC**: direcciones IP, dominios, *hashes* de ficheros maliciosos), compartida mediante plataformas como **MISP** y estándares como **STIX** y **TAXII**; en el sector público, la plataforma **REYES** del CCN-CERT.
+- **Análisis de *malware***: entornos aislados (*sandboxes*) para ejecutar y analizar el comportamiento de ficheros sospechosos (**MARTA** del CCN-CERT, Cuckoo, ANY.RUN), análisis estático e ingeniería inversa (Ghidra, IDA), reglas **YARA** para identificar *malware*; **VirusTotal**.
+
+#### 4.3. Evaluación de la seguridad y otras herramientas
+- **Escáneres de vulnerabilidades** (Nessus, OpenVAS/Greenbone, Qualys), de **aplicaciones web** (OWASP ZAP, Burp Suite) y de **configuración** (CLARA, CIS-CAT).
+- **Herramientas de pruebas de intrusión** (*pentesting*): distribuciones como **Kali Linux**, *frameworks* de explotación como **Metasploit**, Nmap, Burp Suite, herramientas de auditoría de contraseñas (Hashcat, John the Ripper) y de Active Directory (BloodHound).
+- **Gestión de la superficie de ataque externa** y servicios de **vigilancia digital** (filtraciones de credenciales, suplantaciones de marca).
+- **Gestión de identidades y accesos**, **gestores de contraseñas**, **PAM** y **MFA**.
+- **Cifrado** (BitLocker, LUKS, VeraCrypt), **PKI** y **HSM** (módulos de seguridad hardware para custodiar las claves).
+- **Gestión unificada de los dispositivos** (**UEM/MDM**) y de su cumplimiento.
+- **Herramientas de copia de seguridad** con inmutabilidad y detección de anomalías.
+- **Seguridad en la nube**: **CSPM**, **CWPP**, **CNAPP**, **CASB**.
+- **Seguridad del desarrollo**: SAST, DAST, SCA, análisis de secretos en el código y de las imágenes de contenedores.
+
+#### 4.4. Herramientas del CCN-CERT
+El **Centro Criptológico Nacional** (**CCN**, adscrito al **Centro Nacional de Inteligencia**) y su **CERT** gubernamental, el **CCN-CERT**, ponen a disposición del sector público un amplio conjunto de herramientas, muchas de ellas gratuitas: **PILAR** (análisis de riesgos), **INES** (informe del estado de la seguridad), **AMPARO** (implantación del ENS), **CLARA** (cumplimiento de la configuración), **LUCIA** (gestión de incidentes), **GLORIA** (SIEM), **CARMEN** (detección de amenazas persistentes avanzadas en el tráfico de red), **MARTA** (análisis automatizado de ficheros sospechosos), **REYES** (intercambio de información de ciberamenazas), **ROCÍO** (inspección de la configuración de los equipos de red), **EMMA** (visibilidad y control de la red), **ELENA** (formación), **microCLAUDIA** (protección frente al *ransomware* en los puestos de trabajo), **ADA** (análisis avanzado de *malware*), **VANESA** (formación y sensibilización) y **OLVIDO** (borrado seguro de soportes), además de las **guías CCN-STIC** y el **Catálogo de Productos y Servicios de Seguridad de las TIC (CPSTIC)**, que recoge los productos **certificados** o **cualificados** para su uso en el ENS.
+
+### 5. Gestión de incidentes
+#### 5.1. Conceptos
+- **Evento de seguridad**: suceso identificado en un sistema que indica una posible violación de la política de seguridad o un fallo de las salvaguardas.
+- **Incidente de seguridad** (ENS): **suceso inesperado o no deseado con consecuencias en detrimento de la seguridad** del sistema de información. La ISO/IEC 27035 lo define como uno o varios eventos de seguridad no deseados o inesperados que tienen una probabilidad significativa de comprometer las operaciones o amenazar la seguridad de la información.
+- **Ciberincidente**: incidente relacionado con la seguridad de las redes y sistemas de información.
+- **Gestión de incidentes**: plan de acción para atender a los incidentes que se den, que cubre su **detección**, **análisis**, **contención**, **solución** y **recuperación**, así como el **aprendizaje** para mejorar.
+
+#### 5.2. Marco normativo y organizativo en España
+- **Esquema Nacional de Seguridad** (RD 311/2022): entre sus requisitos mínimos figuran la **prevención, detección, respuesta y conservación** frente a los incidentes; el **art. 33** (*Capacidad de respuesta a incidentes de seguridad*) establece que el **CCN** articulará la respuesta a los incidentes de seguridad en torno a su **CCN-CERT**, que actuará sin perjuicio de las capacidades de respuesta de cada organismo, y que las entidades del sector público **notificarán al CCN-CERT los incidentes que tengan un impacto significativo** en la seguridad de los sistemas afectados; el **art. 34** regula la **prestación de servicios de respuesta** a incidentes. Las medidas **op.exp.7** (**gestión de incidentes**) y **op.exp.9** (registro de la gestión de incidentes), y **op.mon** (monitorización del sistema: detección de intrusión, sistema de métricas, vigilancia) desarrollan estos requisitos.
+- **Real Decreto-ley 12/2018**, de seguridad de las redes y sistemas de información (transposición de la Directiva NIS), y su reglamento, el **Real Decreto 43/2021**, que obligan a los **operadores de servicios esenciales** y a los **proveedores de servicios digitales** a **notificar los incidentes significativos** a su **CSIRT de referencia**; la **Directiva NIS2** amplía los sectores y fija plazos de notificación (**alerta temprana en 24 horas**, notificación del incidente en **72 horas** e **informe final en un mes**).
+- **Guía Nacional de Notificación y Gestión de Ciberincidentes** (aprobada por el Consejo Nacional de Ciberseguridad), que unifica los criterios de **clasificación**, **peligrosidad**, **impacto** y **notificación** de los ciberincidentes para todos los CSIRT nacionales.
+- **Guía CCN-STIC 817** (*Gestión de ciberincidentes* en el ENS).
+- **RGPD**: notificación de las **violaciones de la seguridad de los datos personales** a la **AEPD** en **72 horas** y, si hay alto riesgo, a los interesados.
+- **CSIRT** o **CERT** (*Computer Security Incident Response Team*, equipo de respuesta a incidentes de seguridad): equipo responsable de recibir, analizar y responder a los incidentes de su **comunidad de referencia**. En España, los **CSIRT de referencia nacionales** son:
+  - **CCN-CERT** (Centro Criptológico Nacional): para el **sector público** (AGE, CCAA, Entidades Locales y organismos públicos) y los sistemas que manejan **información clasificada**.
+  - **INCIBE-CERT** (Instituto Nacional de Ciberseguridad): para los **ciudadanos**, las **empresas** y demás entidades del **sector privado**, y, junto con la Oficina de Coordinación de Ciberseguridad (OCC) del Ministerio del Interior, para los operadores críticos privados.
+  - **ESPDEF-CERT** (Mando Conjunto del Ciberespacio): para las **Fuerzas Armadas** y la defensa.
+  - Además, existen CSIRT **autonómicos**, sectoriales y privados, coordinados en el foro **CSIRT.es**; y a escala europea, la **red de CSIRT** de la UE y **CERT-EU**.
+- **Estrategia Nacional de Ciberseguridad 2019**, el **Plan Nacional de Ciberseguridad** (2022) y el **Consejo Nacional de Ciberseguridad**; el **Departamento de Seguridad Nacional** coordina. La Estrategia de 2019 sigue vigente: en abril de 2025 el Consejo de Seguridad Nacional aprobó el procedimiento para elaborar una nueva (Orden PJC/522/2025). En mayo de 2025 el Consejo de Ministros aprobó **actuaciones complementarias al Plan Nacional de Ciberseguridad**. La transposición de **NIS2** se hará con la **Ley de Coordinación y Gobernanza de la Ciberseguridad**, cuyo anteproyecto aprobó el Consejo de Ministros en enero de 2025 (y de nuevo en julio de 2026); en otoño de 2026 todavía no había entrado en las Cortes, así que España sigue sin transponer NIS2 (el plazo vencía en octubre de 2024). Prevé crear un **Centro Nacional de Ciberseguridad**, adscrito a la Presidencia del Gobierno, como punto de contacto único con la UE y autoridad de gestión de crisis. Entre las autoridades de control estarían el Ministerio del Interior, a través de la Oficina de Coordinación de Ciberseguridad, y el de Defensa, a través del CCN.
+
+#### 5.3. Clasificación y criticidad de los incidentes
+- **Taxonomía** (según la Guía Nacional, basada en la de la red europea): **contenido abusivo** (spam, contenido dañino), **contenido dañino** o **código malicioso** (virus, gusanos, troyanos, *spyware*, *ransomware*), **obtención de información** (escaneos, *sniffing*, ingeniería social), **intento de intrusión** (explotación de vulnerabilidades, intentos de acceso con credenciales), **intrusión** (compromiso de cuentas privilegiadas o no privilegiadas, de aplicaciones, robo), **disponibilidad** (DoS, DDoS, sabotaje, interrupciones), **compromiso de la información** (acceso o modificación no autorizados, pérdida de datos), **fraude** (uso no autorizado de recursos, suplantación, *phishing*), **vulnerable** (sistemas con vulnerabilidades o configuraciones débiles) y **otros**.
+- **Nivel de peligrosidad** (según la amenaza): **bajo**, **medio**, **alto**, **muy alto** y **crítico**.
+- **Nivel de impacto** (según las consecuencias en las funciones de la organización, los activos, los afectados, los costes, el daño reputacional): **sin impacto**, **bajo**, **medio**, **alto**, **muy alto** y **crítico**.
+- La combinación determina la **prioridad** de la respuesta y la **obligación de notificar** (con carácter general, los incidentes de impacto **alto, muy alto y crítico**, y los de peligrosidad alta o superior).
+
+#### 5.4. El ciclo de vida de la gestión de incidentes
+Según la guía **NIST SP 800-61** (revisión 2, de 2012; la **revisión 3**, de **2025**, la integra con las funciones del Marco de Ciberseguridad CSF 2.0), la gestión de incidentes tiene **cuatro fases**:
+
+**1. Preparación**:
+- **Política** y **plan de respuesta a incidentes** aprobados por la dirección, con los **roles y responsabilidades** (equipo de respuesta, responsable de seguridad, dirección, comunicación, asesoría jurídica), los criterios de clasificación y escalado, y los **procedimientos** (*playbooks*) para los tipos de incidentes más probables (*ransomware*, *phishing*, fuga de datos, DDoS).
+- **Equipo de respuesta** formado y con medios: herramientas, contactos (CSIRT de referencia, proveedores, fuerzas de seguridad), canales de comunicación alternativos (*out of band*), documentación de la red, inventario de los activos.
+- **Medidas preventivas**: análisis de riesgos, bastionado, parches, protección frente al *malware*, concienciación, copias de seguridad.
+- **Ejercicios y simulacros** periódicos (ejercicios de mesa o *tabletop*).
+
+**2. Detección y análisis**:
+- **Fuentes de detección**: alertas del SIEM, EDR, IDS/IPS, antivirus, registros, avisos de los usuarios, del CSIRT de referencia o de terceros, inteligencia de amenazas.
+- **Análisis**: confirmar si se trata de un incidente real (descartar los falsos positivos), determinar su **alcance**, su **naturaleza**, los sistemas e información afectados, el **vector de entrada** y los indicadores de compromiso; **clasificarlo** y **priorizarlo** según la peligrosidad y el impacto.
+- **Documentación** desde el primer momento (registro del incidente con todas las acciones y evidencias) y **notificación** interna y externa (CCN-CERT, AEPD, afectados) en los plazos establecidos.
+
+**3. Contención, erradicación y recuperación**:
+- **Contención**: **limitar la propagación** y los daños (aislar los equipos o segmentos afectados de la red, bloquear las cuentas comprometidas, las direcciones IP o los dominios maliciosos, desactivar servicios). Puede ser a **corto plazo** (medidas inmediatas) y a **largo plazo** (medidas temporales mientras se prepara la solución). Hay que equilibrar la contención con la **preservación de las evidencias** (no apagar los equipos sin valorar la pérdida de la memoria volátil).
+- **Erradicación**: **eliminar la causa** del incidente y sus componentes: el *malware*, las cuentas y puertas traseras creadas por el atacante, y **corregir las vulnerabilidades** explotadas.
+- **Recuperación**: **restaurar** los sistemas y servicios a su funcionamiento normal de forma segura (restauración desde copias de seguridad limpias, reconstrucción de los sistemas, cambio de credenciales), **verificar** que funcionan correctamente y **vigilar** de forma reforzada para detectar la reaparición del atacante.
+
+**4. Actividad posterior al incidente** (lecciones aprendidas):
+- **Análisis posterior** (*post-mortem*): qué ocurrió, cuándo, cómo se detectó, qué funcionó y qué no, cómo mejorar.
+- **Informe final** del incidente, cierre y notificación final.
+- **Mejora** de los controles, los procedimientos y la formación; actualización del análisis de riesgos.
+- **Conservación de las evidencias** y de los registros; **métricas** (tiempo medio de detección, **MTTD**, y de respuesta, **MTTR**; número y tipo de incidentes).
+
+Otras referencias: la serie **ISO/IEC 27035** (gestión de incidentes de seguridad de la información: planificar y preparar, detectar e informar, evaluar y decidir, responder, aprender) y el modelo **SANS** en seis fases (**preparación**, **identificación**, **contención**, **erradicación**, **recuperación** y **lecciones aprendidas**).
+
+#### 5.5. Respuesta ante el *ransomware*
+Por su relevancia, las guías del CCN-CERT y de INCIBE recomiendan: **no pagar el rescate** (no garantiza la recuperación y financia a los delincuentes), **aislar** inmediatamente los equipos afectados sin apagarlos si es posible, **notificar** al CSIRT de referencia y a las Fuerzas y Cuerpos de Seguridad del Estado, identificar la variante (servicios como *No More Ransom* pueden disponer de descifradores), **preservar las evidencias**, restaurar desde **copias de seguridad desconectadas o inmutables** verificadas como limpias, y cambiar todas las credenciales.
+
+### 6. Informática forense
+#### 6.1. Concepto y objetivos
+La **informática forense** (o **análisis forense digital**, *digital forensics*) es la disciplina que aplica **técnicas científicas y analíticas especializadas** para **identificar, preservar, adquirir, analizar y presentar evidencias digitales** de forma que sean **válidas y admisibles en un proceso judicial** o disciplinario.
+
+**Objetivos**: **reconstruir** lo ocurrido en un incidente (qué, cómo, cuándo, dónde, quién y por qué), determinar el **alcance** y los **daños**, identificar a los **responsables**, obtener **pruebas** con validez legal y extraer **lecciones** para evitar su repetición. Se aplica en la investigación de **ciberincidentes**, **delitos informáticos** (fraude, acceso ilícito, pornografía infantil, revelación de secretos), **incumplimientos** laborales o contractuales, **litigios** (*e-discovery*) y fugas de información.
+
+**Evidencia digital**: cualquier información con valor probatorio **almacenada o transmitida en formato digital** (ficheros, correos, registros, metadatos, contenido de la memoria, tráfico de red, datos de dispositivos móviles). Características: es **volátil** (puede perderse fácilmente), **frágil** y **fácilmente modificable** (el simple acceso puede alterar los metadatos), **duplicable** de forma exacta y puede estar **oculta**, **cifrada** o **borrada** (pero a menudo **recuperable**).
+
+#### 6.2. Principios
+- **Principio de intercambio de Locard**: todo contacto deja un rastro; el atacante deja huellas en el sistema y se lleva algo de él.
+- **Preservación** de la **integridad** de las evidencias: **no modificar el original**. Se trabaja siempre sobre **copias forenses** (imágenes bit a bit) y se utilizan **bloqueadores de escritura** (*write blockers*) para acceder a los soportes originales sin alterarlos.
+- **Verificación de la integridad** mediante **funciones resumen** (*hash*: **SHA-256**, MD5 y SHA-1 como complemento) calculadas sobre el original y la copia, que deben coincidir.
+- **Cadena de custodia**: **registro documental** que acredita la **trazabilidad** de cada evidencia desde su recogida hasta su presentación ante el tribunal: quién la recogió, cuándo, dónde, cómo, quién la ha custodiado, accedido o transferido en cada momento, y en qué condiciones se ha almacenado. Garantiza que la evidencia no ha sido alterada y es esencial para su **admisibilidad**.
+- **Orden de volatilidad** (**RFC 3227**, *Guidelines for Evidence Collection and Archiving*): recoger primero las evidencias **más volátiles**: registros y caché de la CPU; tabla de enrutamiento, caché ARP, tabla de procesos, estadísticas del núcleo y **memoria RAM**; sistemas de ficheros temporales; **disco**; registros remotos y datos de monitorización; configuración física y topología de la red; y, por último, los **soportes de archivo** (copias de seguridad).
+- **Documentación** exhaustiva de todas las acciones (fotografías, notas, registros de las herramientas) y **reproducibilidad**: otro perito debe poder llegar a los mismos resultados.
+- **Legalidad**: respetar los **derechos fundamentales** (intimidad, secreto de las comunicaciones, protección de datos), contar con la **autorización** necesaria (propietario del equipo, **autorización judicial** cuando proceda; en el ámbito laboral, conforme a las políticas de uso de los medios informáticos y la doctrina del Tribunal Europeo de Derechos Humanos y del Tribunal Supremo).
+- **Uso de herramientas** y métodos **validados** y reconocidos.
+- **Competencia** e **imparcialidad** del perito.
+
+#### 6.3. Fases del análisis forense
+1. **Identificación**: determinar el incidente, las **fuentes de evidencia** potenciales (equipos, servidores, dispositivos móviles, soportes, registros, servicios en la nube) y su ubicación; evaluar la escena, fotografiar y documentar el estado de los equipos.
+2. **Preservación y adquisición** (o recolección): **aislar** y asegurar las evidencias y obtener **copias forenses** respetando el **orden de volatilidad**:
+   - **Análisis en vivo** (*live*, con el sistema encendido): adquisición de la **memoria RAM** (procesos en ejecución, conexiones de red, claves de cifrado, *malware* sin ficheros) y de la información volátil, antes de apagar el equipo.
+   - **Análisis en frío** (*post mortem*, con el sistema apagado): **clonado** o **imagen forense** bit a bit de los discos (formatos **RAW/dd**, **E01** de EnCase, AFF), con **bloqueador de escritura** y cálculo de los ***hash***.
+   - Adquisición de **dispositivos móviles** (extracción lógica, del sistema de ficheros o física), de **servicios en la nube** y de **tráfico de red**.
+   - Se precintan, etiquetan y custodian las evidencias, abriendo la **cadena de custodia**.
+3. **Análisis**: examen de las copias para **extraer y reconstruir** la información relevante:
+   - **Línea de tiempo** (*timeline*) de los sucesos a partir de las **marcas de tiempo** de los ficheros (**MAC times**: modificación, acceso, cambio, creación), los registros de eventos, el historial de navegación y los metadatos.
+   - **Recuperación de ficheros borrados** y **tallado de ficheros** (*file carving*: recuperar ficheros a partir de sus cabeceras y estructuras en el espacio no asignado), análisis del **espacio libre** y del **espacio residual** (*slack space*).
+   - Análisis de los **artefactos** del sistema operativo: en Windows, el **registro**, los ficheros **prefetch**, los **registros de eventos** (EVTX), la papelera, los accesos directos (LNK), las *jump lists*, la **tabla maestra de ficheros** (MFT) de NTFS, los volúmenes de instantáneas; en Linux, los ficheros de registro, el historial de la *shell*, *cron*.
+   - Análisis de la **memoria** (procesos, conexiones, inyecciones de código), del **tráfico de red**, de los **correos**, de los **navegadores**, de los **dispositivos USB** conectados, del **malware** (ingeniería inversa) y de los **metadatos** de los documentos.
+   - **Búsquedas** por palabras clave y por *hash* (identificación de ficheros conocidos), detección de **esteganografía** y de técnicas **antiforenses** (borrado seguro, cifrado, alteración de las marcas de tiempo o *timestomping*).
+   - **Correlación** de todas las fuentes para reconstruir los hechos.
+4. **Documentación y presentación**: elaboración del **informe pericial**, que debe ser **claro, objetivo, completo y comprensible** para personas no técnicas (jueces, abogados, directivos), con la descripción de las evidencias, la **cadena de custodia**, la metodología y herramientas utilizadas, los **hallazgos** y las **conclusiones**, y, en su caso, la **ratificación** del perito ante el tribunal. Se distingue entre el **informe técnico** (detallado) y el **informe ejecutivo** (resumido).
+
+#### 6.4. Normas y guías
+- **ISO/IEC 27037**: directrices para la **identificación, recogida, adquisición y preservación** de la evidencia digital.
+- **ISO/IEC 27041** (idoneidad y adecuación de los métodos de investigación), **ISO/IEC 27042** (**análisis e interpretación** de la evidencia digital) e **ISO/IEC 27043** (principios y procesos de la investigación de incidentes); **ISO/IEC 27050** (*e-discovery*).
+- **UNE 71506**: **metodología para el análisis forense de las evidencias electrónicas** (norma española: preservación, adquisición, documentación, análisis y presentación).
+- **UNE 197010**: criterios generales para la elaboración de **informes y dictámenes periciales** sobre las TIC.
+- **RFC 3227** (recogida y archivo de evidencias), **NIST SP 800-86** (integración de las técnicas forenses en la respuesta a incidentes) y **NIST SP 800-101** (forense de dispositivos móviles).
+- Guías del **CCN-CERT** sobre la adquisición de evidencias y la gestión de incidentes, y buenas prácticas de **ENFSI** (Red Europea de Institutos de Ciencias Forenses).
+- En el ámbito procesal español, la **Ley de Enjuiciamiento Criminal** (reformada en **2015** para regular las **diligencias de investigación tecnológica**: interceptación de las comunicaciones, registro de dispositivos de almacenamiento masivo, registros remotos sobre equipos informáticos, que requieren **autorización judicial**) y la **Ley de Enjuiciamiento Civil** (valor probatorio de los documentos electrónicos y de los dictámenes periciales). La **Ley 6/2020** de servicios electrónicos de confianza también regula el valor probatorio de los documentos electrónicos.
+
+#### 6.5. Herramientas de informática forense
+- **Suites forenses** integrales: **EnCase** (OpenText), **FTK** (*Forensic Toolkit*, Exterro), **Autopsy** con **The Sleuth Kit** (libres), X-Ways Forensics, **Magnet AXIOM**.
+- **Adquisición de discos**: **dd**/dcfldd/dc3dd, **FTK Imager**, Guymager; **bloqueadores de escritura** hardware (Tableau) y duplicadores forenses.
+- **Análisis de la memoria**: **Volatility** (libre), Rekall; adquisición con herramientas como DumpIt, WinPmem o LiME (Linux).
+- **Dispositivos móviles**: **Cellebrite UFED**, Oxygen Forensic, MSAB XRY, Magnet AXIOM.
+- **Análisis de red**: **Wireshark**, NetworkMiner, Zeek.
+- **Artefactos de Windows**: RegRipper, las herramientas de Eric Zimmerman, **KAPE** (recogida de artefactos), **Plaso/log2timeline** (líneas de tiempo).
+- **Recuperación y tallado**: PhotoRec, Scalpel, Foremost.
+- **Distribuciones forenses**: **CAINE**, **SIFT Workstation** (SANS), Tsurugi Linux, Paladin.
+- **Respuesta a incidentes en vivo**: Velociraptor, GRR.
+- **Análisis de *malware***: entornos aislados, Ghidra, IDA, reglas YARA.

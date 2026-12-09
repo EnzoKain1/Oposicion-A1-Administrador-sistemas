@@ -1,0 +1,161 @@
+## II.16
+### 4. Sistemas de gestión de flujos de trabajo
+#### 4.1. Conceptos
+- **Flujo de trabajo** (*workflow*): según la **WfMC** (*Workflow Management Coalition*), es la **automatización de un proceso de negocio**, total o parcialmente, durante la cual los **documentos, la información o las tareas** pasan de un **participante** a otro para que actúen, de acuerdo con un conjunto de **reglas** de procedimiento.
+- **Proceso de negocio**: conjunto de actividades relacionadas que, a partir de unas entradas, producen un resultado de valor para un cliente o ciudadano (por ejemplo, la tramitación de una solicitud de subvención).
+- **Sistema de gestión de flujos de trabajo** (*Workflow Management System*, **WfMS**): sistema que **define, crea y gestiona la ejecución** de los flujos de trabajo mediante un software (**motor de flujo de trabajo**) capaz de interpretar la **definición del proceso**, interactuar con los participantes y, cuando sea necesario, invocar herramientas y aplicaciones.
+- **Gestión de procesos de negocio** (*Business Process Management*, **BPM**): disciplina de gestión, apoyada en la tecnología, que aborda el **ciclo de vida completo** de los procesos para mejorarlos continuamente: **diseño** y **modelado**, **implantación** (automatización), **ejecución**, **supervisión** y **optimización**. Los **BPMS** (*Business Process Management Suites*) son la evolución de los sistemas de workflow e integran el modelado, el motor de procesos, las reglas de negocio, la integración con otros sistemas, los formularios y la analítica de los procesos.
+
+**Elementos de un flujo de trabajo**:
+- **Proceso**: la definición formal del flujo.
+- **Actividades** o **tareas**: los pasos del proceso, que pueden ser **manuales** (realizadas por personas) o **automáticas** (realizadas por sistemas).
+- **Participantes** o **actores**: personas, **roles** o sistemas que realizan las actividades. La asignación por roles (y no por personas concretas) facilita la gestión.
+- **Rutas** y **reglas de transición**: secuencia, **bifurcaciones** condicionales (decisión entre caminos según los datos), **paralelismo** (actividades simultáneas) y **sincronización** (unión de caminos paralelos), **bucles**.
+- **Datos del proceso** y **documentos** asociados.
+- **Eventos** y **plazos** (temporizadores, alertas de vencimiento, escalados).
+- **Instancia** del proceso: cada ejecución concreta (por ejemplo, cada expediente).
+- **Lista de trabajo** (*worklist* o bandeja de tareas) de cada participante.
+
+#### 4.2. El modelo de referencia de la WfMC
+La **Workflow Management Coalition** (fundada en **1993**) definió un **modelo de referencia** con los componentes de un sistema de workflow y **cinco interfaces** normalizadas:
+- **Servicio de ejecución del workflow** (*workflow enactment service*), con uno o varios **motores de workflow**, como componente central.
+- **Interfaz 1**: con las **herramientas de definición de procesos** (para importar las definiciones). Formato estándar de intercambio de las definiciones: **XPDL** (*XML Process Definition Language*).
+- **Interfaz 2**: con las **aplicaciones cliente** del workflow (las bandejas de tareas de los usuarios).
+- **Interfaz 3**: con las **aplicaciones invocadas** (las herramientas y sistemas que se llaman durante el proceso).
+- **Interfaz 4**: **interoperabilidad entre distintos sistemas de workflow** (Wf-XML).
+- **Interfaz 5**: con las herramientas de **administración y supervisión**.
+
+#### 4.3. Tipos de sistemas de workflow
+- **De producción** (o transaccionales): procesos **estructurados**, **repetitivos** y de gran volumen, con reglas bien definidas (tramitación de expedientes, gestión de reclamaciones, facturas).
+- **Administrativos**: procesos sencillos y frecuentes de la organización, a menudo basados en **formularios** (solicitudes de vacaciones, de material, aprobaciones de gastos).
+- **Colaborativos** o *ad hoc*: procesos **poco estructurados** y flexibles, en los que los participantes deciden el flujo sobre la marcha (elaboración conjunta de un documento). La **gestión adaptativa de casos** (*Adaptive Case Management*) y el estándar **CMMN** (*Case Management Model and Notation*, OMG) abordan este tipo de trabajo basado en el conocimiento.
+- **Según su orientación**: **centrados en el documento** (el flujo gira en torno a la circulación de un documento, integrados con la gestión documental), **centrados en las personas** y **centrados en la integración** de sistemas (orquestación de servicios).
+
+#### 4.4. Notaciones y estándares de modelado
+- **BPMN** (*Business Process Model and Notation*), estándar del **OMG** (versión **2.0**, 2011; también norma **ISO/IEC 19510**): notación **gráfica** para modelar procesos de negocio, comprensible por los usuarios de negocio y lo bastante precisa para ser **ejecutable** por los motores de procesos. Elementos:
+  - **Objetos de flujo**: **eventos** (círculos: de **inicio**, **intermedios** y de **fin**; de tipo mensaje, temporizador, error, señal…), **actividades** (rectángulos redondeados: **tareas** —de usuario, de servicio, manual, de envío o recepción, de script, de regla de negocio— y **subprocesos**) y **compuertas** (*gateways*, rombos: **exclusiva** —XOR, una sola salida según una condición—, **paralela** —AND, todas las salidas a la vez—, **inclusiva** —OR, una o varias— y basada en eventos).
+  - **Objetos de conexión**: **flujos de secuencia** (orden de las actividades), **flujos de mensaje** (comunicación entre participantes) y **asociaciones**.
+  - **Calles** (*swimlanes*): **piscinas** (*pools*, que representan a los participantes u organizaciones) y **carriles** (*lanes*, subdivisiones por roles o departamentos).
+  - **Artefactos**: **objetos de datos**, almacenes de datos, grupos y anotaciones.
+  - Diagramas de **colaboración**, de **coreografía** y de **conversación**.
+- **DMN** (*Decision Model and Notation*, OMG): modelado de las **decisiones** y **reglas de negocio** mediante **tablas de decisión**, complementario de BPMN.
+- **CMMN** (gestión de casos), **WS-BPEL** (lenguaje XML de ejecución de procesos orquestando servicios web, hoy desplazado por BPMN 2.0 ejecutable), **XPDL**, **diagramas de actividad UML**, **EPC** (cadenas de procesos dirigidas por eventos, del método ARIS), **IDEF0**.
+- **Minería de procesos** (*process mining*, Wil van der Aalst): técnicas que **descubren**, **comprueban** y **mejoran** los procesos reales a partir de los **registros de eventos** de los sistemas de información, comparándolos con el modelo teórico (herramientas como **Celonis**, ProM, Disco).
+
+#### 4.5. Funcionalidades, ventajas y productos
+**Funcionalidades** de un BPMS o sistema de workflow: **diseñador** gráfico de procesos (BPMN), **motor** de ejecución, **formularios** electrónicos, **bandejas de tareas**, **asignación** de tareas por roles y reglas, **gestión de plazos** y **alertas**, **escalado** automático, **integración** con otros sistemas (servicios web, API, conectores, gestor documental, firma electrónica, notificaciones), **motor de reglas**, **supervisión** de la actividad (*Business Activity Monitoring*, **BAM**) y **cuadros de mando** con los indicadores de los procesos (tiempos de tramitación, cuellos de botella, carga de trabajo), **simulación**, **auditoría** (trazabilidad de quién hizo qué y cuándo) y **versionado** de los procesos.
+
+**Ventajas**: **automatización** y **agilización** de los procesos, reducción de los **tiempos** y **errores**, **control** y **trazabilidad** del estado de cada expediente en todo momento, **transparencia** (el ciudadano puede conocer el estado de su trámite), **cumplimiento** homogéneo de los procedimientos y las normas, **eliminación del papel**, mejor **asignación de la carga de trabajo**, información para la **mejora continua** de los procesos. **Inconvenientes y riesgos**: rigidez si se automatizan procesos mal diseñados (hay que **rediseñar los procesos antes de automatizarlos**: **reingeniería de procesos** o **simplificación administrativa**), coste de implantación e integración, resistencia al cambio.
+
+**Productos**: **Camunda**, **Flowable**, **jBPM**/Red Hat Process Automation, **Bonita**, ProcessMaker (de código abierto o con versiones libres); **IBM Business Automation Workflow**, **Pega**, **Appian**, OpenText; flujos integrados en los gestores documentales y en las plataformas de colaboración (**Power Automate** de Microsoft, flujos de SharePoint); plataformas de **bajo código** (*low-code*). Relacionados: la **automatización robótica de procesos** (**RPA**: UiPath, Automation Anywhere, Power Automate Desktop), que automatiza tareas repetitivas imitando las acciones de un usuario sobre las interfaces de las aplicaciones, y la **hiperautomatización** (combinación de BPM, RPA e inteligencia artificial).
+
+**En la Administración**: la **tramitación electrónica de los procedimientos administrativos** (Ley 39/2015) se apoya en **sistemas de gestión de expedientes** basados en workflow, integrados con los servicios comunes (registro electrónico, Portafirmas, Notific@, InSide, Archive, intermediación de datos, pago), con la **actuación administrativa automatizada** (art. 41 de la Ley 40/2015) para los trámites que no requieren intervención humana, y con la información del **SIA** (Sistema de Información Administrativa, inventario de los procedimientos y servicios).
+
+### 5. Búsqueda de información
+#### 5.1. Los motores de búsqueda
+Un **motor de búsqueda** (buscador) es un sistema que **rastrea**, **indexa** y permite **buscar** información en un conjunto de documentos (la web, una intranet, un repositorio), devolviendo una lista de resultados **ordenados por relevancia** en respuesta a la **consulta** de un usuario.
+
+**Tipos de herramientas de búsqueda**:
+- **Motores de búsqueda basados en rastreadores** (*crawler-based*): recopilan automáticamente la información mediante robots (Google, **Bing**, Yandex, Baidu, y los que usan sus índices, como DuckDuckGo o Ecosia; motores con índice propio como Brave Search).
+- **Directorios** (índices temáticos): clasificación **manual** de los sitios web por categorías, elaborada por editores humanos (Yahoo! Directory, **DMOZ**/Open Directory Project, hoy desaparecidos).
+- **Metabuscadores**: envían la consulta a **varios buscadores** simultáneamente y combinan sus resultados (Dogpile, Searx/SearXNG).
+- **Buscadores verticales** o **especializados**: en un ámbito concreto (empleo, viajes, imágenes, académicos como Google Scholar, de código como GitHub, de datos como el de datos.gob.es).
+- **Buscadores empresariales** (*enterprise search*): buscan en los repositorios internos de una organización (documentos, intranet, correo, bases de datos), respetando los **permisos** de acceso.
+- **Buscadores conversacionales** o **generativos**: responden a las preguntas en lenguaje natural generando una **respuesta sintetizada** con inteligencia artificial a partir de los resultados, con referencias a las fuentes (resúmenes generados por IA en Google, Bing con Copilot, Perplexity, la búsqueda de ChatGPT).
+
+#### 5.2. Robots, arañas y rastreo
+- Los **robots** (*bots*), **arañas** (*spiders*) o **rastreadores** (*crawlers*) son programas que **recorren la web automáticamente** siguiendo los **enlaces** de las páginas, a partir de un conjunto inicial de URL (**semillas**), para **descargar** las páginas y añadirlas al índice del buscador, y **revisitarlas periódicamente** para detectar los cambios. Ejemplos: **Googlebot**, **Bingbot**, y los rastreadores de los proveedores de IA para entrenar sus modelos (GPTBot, ClaudeBot, Google-Extended).
+- **Política de rastreo**: qué páginas visitar (selección), con qué frecuencia revisitarlas (actualización), cómo no sobrecargar los servidores (**cortesía**, limitando la frecuencia de las peticiones) y cómo coordinar el rastreo distribuido; el **presupuesto de rastreo** (*crawl budget*) es el número de páginas de un sitio que el buscador rastrea en un periodo.
+- **Control del rastreo y la indexación por los sitios web**:
+  - **robots.txt** (**protocolo de exclusión de robots**, formalizado como **RFC 9309** en 2022): fichero de texto en la **raíz** del sitio (`/robots.txt`) que indica a los robots qué partes del sitio **no deben rastrear**, mediante las directivas `User-agent` (a qué robot se aplica), `Disallow` (rutas prohibidas), `Allow` y `Sitemap` (ubicación del mapa del sitio). Es una **convención voluntaria**: los robots respetuosos la cumplen, pero **no es un mecanismo de seguridad** (no impide el acceso y además revela las rutas que se quieren ocultar).
+  - **Metaetiqueta robots** en el HTML (`<meta name="robots" content="noindex, nofollow">`) y la cabecera HTTP **X-Robots-Tag**: indican si la página puede **indexarse** (`index`/`noindex`) y si deben **seguirse sus enlaces** (`follow`/`nofollow`). Para impedir la indexación hay que usar `noindex` (bloquear el rastreo con robots.txt no garantiza que la URL no aparezca en los resultados).
+  - Atributos de los enlaces: `rel="nofollow"`, `rel="sponsored"` (enlaces pagados) y `rel="ugc"` (contenido generado por los usuarios).
+  - **Mapas del sitio** (**sitemaps**, protocolo **sitemaps.org**): ficheros **XML** con la lista de las URL del sitio que se quieren indexar, con su fecha de última modificación, frecuencia de cambio y prioridad, que ayudan a los rastreadores a descubrirlas.
+  - **Etiqueta canónica** (`<link rel="canonical">`): indica la URL preferida cuando hay contenido duplicado.
+- **Web superficial** (*surface web*), indexada por los buscadores, frente a la **web profunda** (*deep web*: contenido no indexado, como las bases de datos accesibles mediante formularios, las páginas protegidas con contraseña o las intranets), mucho mayor, y la **web oscura** (*dark web*), parte de la web profunda accesible solo con software específico que garantiza el anonimato (como **Tor**, con los dominios `.onion`).
+- **Otros usos de los robots**: **extracción de datos** (*web scraping*), comprobación de enlaces rotos, archivo de la web (**Internet Archive**, y en España el **Archivo de la Web Española** de la Biblioteca Nacional, que recopila el **depósito legal** de las publicaciones en línea), monitorización de precios, y usos maliciosos (recolección de direcciones de correo, búsqueda de vulnerabilidades, *spam*), que se combaten con técnicas de gestión de *bots* y **CAPTCHA**.
+
+#### 5.3. Indexación y recuperación de la información
+- **Indexación**: el buscador **analiza** las páginas descargadas (extracción del texto, eliminación del marcado, detección del idioma, **tokenización**, eliminación de **palabras vacías** —*stopwords*—, **normalización**, ***stemming*** —reducción a la raíz— o **lematización**) y construye un **índice invertido**: una estructura que asocia **cada término** con la **lista de documentos** en los que aparece (con sus posiciones y frecuencias), lo que permite localizar muy rápidamente los documentos que contienen las palabras de la consulta.
+- **Modelos de recuperación de la información**:
+  - **Booleano**: los documentos coinciden o no con la consulta, formulada con operadores lógicos **AND**, **OR** y **NOT**; no ordena por relevancia.
+  - **Vectorial** (Salton): documentos y consultas se representan como **vectores** en el espacio de los términos, con pesos **TF-IDF** (*Term Frequency – Inverse Document Frequency*: un término es más relevante para un documento cuanto **más aparece en él** y **menos en el resto** de la colección), y la relevancia se mide con la **similitud del coseno**.
+  - **Probabilístico**: estima la probabilidad de que un documento sea relevante; el algoritmo **BM25** es el estándar de los motores de búsqueda de texto actuales.
+  - **Búsqueda semántica** o **vectorial**: documentos y consultas se representan como ***embeddings*** (vectores generados por modelos de lenguaje que capturan el **significado**), y se recuperan los documentos **semánticamente similares** aunque no compartan las mismas palabras; se combina con la búsqueda por palabras clave (**búsqueda híbrida**) y es la base de la **generación aumentada por recuperación** (**RAG**) en los asistentes de IA.
+- **Evaluación de la recuperación**: **precisión** (proporción de documentos recuperados que son relevantes) y **exhaustividad** o ***recall*** (proporción de documentos relevantes que han sido recuperados), su media armónica **F1**, y medidas de ordenación (MAP, nDCG).
+- **Ordenación de los resultados** (*ranking*): combina la **relevancia** del contenido respecto a la consulta con la **autoridad** o importancia de las páginas, medida por los **enlaces**: el algoritmo **PageRank** (Larry Page y Sergey Brin, Stanford, **1998**, origen de **Google**) asigna a cada página una importancia en función del **número y la importancia de las páginas que la enlazan** (un enlace es un "voto"; los votos de las páginas importantes valen más), modelando un **navegante aleatorio**; el algoritmo **HITS** (Kleinberg) distingue los **concentradores** (*hubs*) y las **autoridades**. Los buscadores actuales utilizan **cientos de factores** y modelos de **aprendizaje automático** y de lenguaje (como **RankBrain**, **BERT** o **MUM** en Google) para entender la intención de las consultas.
+- **Funciones de búsqueda**: operadores (`"frase exacta"`, `-excluir`, `site:dominio`, `filetype:pdf`, `intitle:`), sugerencias y autocompletado, corrección ortográfica, búsqueda por **facetas** (filtrado por categorías), resultados enriquecidos.
+- **Motores de búsqueda para organizaciones**: **Apache Lucene** (biblioteca de indexación y búsqueda de texto completo) y los motores basados en ella, **Elasticsearch** y su bifurcación libre **OpenSearch**, y **Apache Solr**; también motores con búsqueda vectorial y bases de datos vectoriales.
+
+### 6. Posicionamiento y buscadores (SEO)
+#### 6.1. Conceptos
+- **SEO** (*Search Engine Optimization*, **optimización para motores de búsqueda** o **posicionamiento orgánico**): conjunto de técnicas para **mejorar la visibilidad** de un sitio web en los **resultados orgánicos** (no pagados) de los buscadores, haciendo que aparezca en las **primeras posiciones** para las búsquedas relevantes y aumentando así el **tráfico** cualificado. La mayoría de los usuarios no pasan de la primera página de resultados.
+- **SEM** (*Search Engine Marketing*, **marketing en buscadores**): en sentido estricto, la **publicidad de pago** en los buscadores (anuncios patrocinados, con pago por clic, **PPC**, mediante plataformas como **Google Ads** o Microsoft Advertising); en sentido amplio, incluye también el SEO.
+- **SERP** (*Search Engine Results Page*): la página de resultados del buscador, que combina los resultados orgánicos, los anuncios, los **fragmentos destacados**, los paneles de conocimiento, los resultados locales, de imágenes y noticias, y los resúmenes generados por IA.
+- **GEO** (*Generative Engine Optimization*) o **AEO** (*Answer Engine Optimization*): adaptación del SEO a los **buscadores generativos** y asistentes de IA, para que el contenido sea **citado como fuente** en sus respuestas.
+
+#### 6.2. Factores y técnicas de SEO
+**SEO técnico** (*on-site* técnico): que el sitio pueda ser **rastreado e indexado** correctamente y ofrezca una buena experiencia:
+- **Rastreabilidad e indexabilidad**: robots.txt y metaetiquetas correctos, **mapa del sitio** XML, estructura de enlaces internos lógica y poco profunda, ausencia de enlaces rotos y de errores, **redirecciones 301** (permanentes) al cambiar las URL, gestión del **contenido duplicado** (etiqueta **canónica**), indicación de los idiomas (`hreflang`).
+- **URL amigables**: legibles, descriptivas, cortas, con palabras clave y guiones.
+- **Velocidad de carga** y **rendimiento**: las **métricas web esenciales** (***Core Web Vitals*** de Google): **LCP** (*Largest Contentful Paint*, tiempo de carga del elemento principal, objetivo menor de 2,5 s), **INP** (*Interaction to Next Paint*, capacidad de respuesta a las interacciones, que sustituyó a FID en 2024, objetivo menor de 200 ms) y **CLS** (*Cumulative Layout Shift*, estabilidad visual, objetivo menor de 0,1). Se mejoran con la optimización de las imágenes, la compresión, la caché, las CDN y la reducción del JavaScript.
+- **Diseño adaptable a móviles**: Google aplica la **indexación centrada en los dispositivos móviles** (*mobile-first indexing*), es decir, usa la versión móvil del sitio para indexarlo y clasificarlo.
+- **HTTPS** (seguridad, factor de posicionamiento).
+- **Datos estructurados** (**Schema.org**, preferentemente en **JSON-LD**): marcado semántico que describe el contenido (organización, artículo, evento, preguntas frecuentes, procedimiento, producto), que permite a los buscadores entenderlo mejor y mostrar **resultados enriquecidos**.
+- **Accesibilidad**: muchas buenas prácticas de accesibilidad (HTML semántico, textos alternativos, estructura de encabezados) coinciden con las de SEO.
+
+**SEO de contenidos** (*on-page*):
+- **Investigación de palabras clave** (*keyword research*): identificar los **términos y preguntas** que usan los usuarios, su **volumen** de búsqueda, su **dificultad** y la **intención** de búsqueda (informativa, de navegación, transaccional), incluidas las de **cola larga** (*long tail*, más específicas y con menos competencia).
+- **Contenido de calidad**, **original**, **útil**, completo y actualizado, que responda a la **intención del usuario**. Las directrices de calidad de Google se resumen en **E-E-A-T**: **experiencia**, **conocimiento experto** (*expertise*), **autoridad** y **fiabilidad** (*trustworthiness*), con especial exigencia en los temas que afectan a la salud, la economía o la seguridad de las personas (**YMYL**, *Your Money or Your Life*).
+- **Etiqueta `<title>`** (título de la página, uno de los factores más importantes, único por página) y **metadescripción** (`<meta name="description">`, resumen que aparece en los resultados e influye en la tasa de clics).
+- **Encabezados** jerárquicos (`<h1>` a `<h6>`, un único `<h1>`), **texto alternativo** de las imágenes, **enlaces internos** con textos ancla descriptivos.
+
+**SEO externo** (*off-page*):
+- **Enlaces entrantes** (***backlinks***) desde **otros sitios** relevantes y con **autoridad**: siguen siendo un factor fundamental (herencia de PageRank). Se obtienen con contenido de calidad, relaciones públicas digitales y colaboraciones.
+- **Menciones** de la marca, presencia en las **redes sociales** y **SEO local** (perfil de empresa en Google, reseñas, datos de contacto coherentes).
+
+**Medición**: herramientas para webmasters de los buscadores (**Google Search Console**, Bing Webmaster Tools), **analítica web** (Google Analytics 4, **Matomo** —de código abierto y respetuoso con la privacidad, recomendado en la Administración—), herramientas SEO (Semrush, Ahrefs, Screaming Frog, PageSpeed Insights, Lighthouse). Indicadores: **posición** media, **impresiones**, **clics** y **tasa de clics** (**CTR**), tráfico orgánico, conversiones.
+
+#### 6.3. Técnicas penalizadas (*black hat SEO*)
+Frente al **SEO de sombrero blanco** (*white hat*), que sigue las directrices de los buscadores, el ***black hat SEO*** intenta manipular los resultados mediante técnicas prohibidas, que los buscadores **penalizan** (pérdida de posiciones o exclusión del índice): **relleno de palabras clave** (*keyword stuffing*), **texto o enlaces ocultos**, ***cloaking*** (mostrar contenido distinto a los buscadores y a los usuarios), **granjas** y **compra de enlaces**, **redes de blogs privados**, **contenido duplicado** o copiado, **contenido generado automáticamente a escala** sin valor para el usuario, **páginas puerta** (*doorway pages*), **redirecciones engañosas**, *spam* en comentarios y **SEO negativo** contra la competencia. Las actualizaciones de los algoritmos de Google (**Panda**, contra el contenido de baja calidad, 2011; **Penguin**, contra los enlaces artificiales, 2012; las actualizaciones de **contenido útil** y de *spam*) han endurecido la lucha contra estas prácticas.
+
+#### 6.4. El SEO en la Administración
+Los portales y sedes de la Administración deben ser **fácilmente localizables** por los ciudadanos a través de los buscadores, por lo que la **Guía de Comunicación Digital de la AGE** recoge recomendaciones de **posicionamiento** (títulos y descripciones, URL amigables, lenguaje claro y orientado a las búsquedas de los ciudadanos, datos estructurados, accesibilidad, mapa del sitio), junto con las de accesibilidad, usabilidad y **lenguaje claro**. Un buen posicionamiento de los canales oficiales ayuda además a combatir los **sitios fraudulentos** que suplantan a la Administración o cobran por trámites gratuitos (por ejemplo, para la cita previa o el certificado de antecedentes).
+
+### 7. Herramientas de trabajo colaborativo y redes sociales
+#### 7.1. Trabajo colaborativo
+El **trabajo colaborativo** es aquel en el que varias personas trabajan de forma **coordinada** para alcanzar un objetivo común, **compartiendo información, conocimientos y recursos**. El **software colaborativo** o ***groupware*** comprende las herramientas que facilitan esta colaboración, especialmente entre personas **geográficamente dispersas** o en **teletrabajo**.
+
+**Clasificación** (matriz espacio-tiempo de Johansen): según si la colaboración es **síncrona** (al mismo tiempo: videoconferencia, chat, edición simultánea) o **asíncrona** (en distintos momentos: correo, foros, wikis, documentos compartidos), y **en el mismo lugar** o **en distintos lugares**.
+
+**Tipos de herramientas**:
+- **Comunicación**: **correo electrónico**, **mensajería instantánea** y **chat** de equipo (**Microsoft Teams**, **Slack**, Google Chat, **Mattermost** y **Rocket.Chat** de código abierto), **videoconferencia** y **reuniones en línea** (Teams, **Zoom**, **Google Meet**, Webex, **Jitsi** y BigBlueButton de código abierto), **telefonía IP** unificada.
+- **Colaboración sobre documentos**: **almacenamiento y compartición de ficheros en la nube** (OneDrive, SharePoint, Google Drive, Dropbox, Box, **Nextcloud** de código abierto), **edición colaborativa en tiempo real** (Microsoft 365, **Google Workspace**, **OnlyOffice**, **Collabora Online**/LibreOffice), control de versiones y comentarios.
+- **Coordinación**: **calendarios compartidos** y agendas, planificación de reuniones, **gestión de tareas y proyectos** (Planner, Trello, Asana, Jira), tableros **Kanban**.
+- **Gestión del conocimiento**: **wikis** (Confluence, MediaWiki, la wiki de Teams), **intranets** y **portales del empleado**, **bases de conocimiento**, **foros**, **comunidades de práctica**.
+- **Pizarras virtuales** y **lluvia de ideas** (Miro, Mural, Whiteboard).
+- **Redes sociales corporativas** (*Enterprise Social Networks*: **Viva Engage**/Yammer, Workplace), que facilitan la comunicación transversal, la innovación y la conexión entre los empleados.
+- **Plataformas integradas** de **espacio de trabajo digital** (*digital workplace*), que combinan todas las anteriores: **Microsoft 365**, **Google Workspace**, Zoho Workplace y alternativas de código abierto como **Nextcloud** u **openDesk** (iniciativa pública alemana).
+- **Plataformas de colaboración para el desarrollo** (GitHub, GitLab).
+- **Asistentes de IA** integrados en las herramientas de colaboración (resúmenes de reuniones, redacción, búsqueda en el conocimiento de la organización: Microsoft 365 Copilot, Gemini en Google Workspace).
+
+**Ventajas**: mejora de la **comunicación** y la **coordinación**, reducción de los desplazamientos y del uso del papel, **trabajo en remoto** y flexible (**teletrabajo**), acceso a la información en cualquier momento y lugar, **gestión del conocimiento** compartido, agilidad en la toma de decisiones. **Riesgos y retos**: **seguridad** y **confidencialidad** de la información (fugas de datos, accesos no autorizados, configuración de la compartición externa), **protección de datos** y **soberanía** (ubicación de los datos en la nube, transferencias internacionales), dependencia del proveedor, sobrecarga de información e hiperconexión (**derecho a la desconexión digital**), interoperabilidad entre herramientas y necesidad de **formación** y de un cambio en la cultura de trabajo.
+
+**En la Administración**: el **teletrabajo** de los empleados públicos (art. 47 bis del TREBEP, introducido en 2020, y su desarrollo en la AGE) se apoya en las herramientas colaborativas; la SGAD ofrece **servicios comunes** de colaboración (como la plataforma de **reuniones virtuales**, la **Red SARA** y los servicios de **almacenamiento**), y las herramientas en la nube deben cumplir el **ENS** (certificación en la categoría adecuada; guías **CCN-STIC** de configuración segura de Microsoft 365 o Google Workspace) y la normativa de protección de datos.
+
+#### 7.2. Redes sociales
+Las **redes sociales** son **plataformas en línea** que permiten a los usuarios **crear un perfil**, **conectarse** con otros usuarios, y **crear, compartir e interactuar** con contenidos (textos, imágenes, vídeos), formando **comunidades** basadas en relaciones o intereses comunes. Forman parte de la denominada **Web 2.0** (Tim O'Reilly, 2004), caracterizada por la **participación** de los usuarios, que pasan de ser consumidores a **creadores** de contenidos.
+
+**Tipos**:
+- **Generalistas** u horizontales: **Facebook**, **Instagram**, **X** (antes Twitter), **TikTok**, **YouTube**, Threads, **Bluesky**.
+- **Profesionales**: **LinkedIn**.
+- **De mensajería**: **WhatsApp** (con sus canales), **Telegram**.
+- **Verticales** o temáticas, de contenidos (Pinterest, Reddit, Twitch).
+- **Redes sociales descentralizadas** o **federadas** (el **Fediverso**: **Mastodon** y otras plataformas interoperables mediante el protocolo **ActivityPub** del W3C), en las que los usuarios se distribuyen en distintos servidores (instancias) gestionados por diferentes organizaciones.
+- **Corporativas** o internas.
+
+**Uso de las redes sociales por la Administración**:
+- **Finalidades**: **informar** y **comunicar** de forma inmediata (avisos, campañas, emergencias), **atender** a los ciudadanos (como canal de asistencia, previsto en el RD 203/2021), **escuchar** sus opiniones, fomentar la **participación** y la **transparencia** (gobierno abierto), y mejorar la **imagen** y la **proximidad** de las instituciones.
+- **Guía de Comunicación Digital para la AGE** (incluye las pautas de uso de las redes sociales): estrategia y objetivos de cada perfil, **identidad corporativa** y nombres de los perfiles, **verificación** de las cuentas oficiales, **responsables** de la gestión (*community managers*), **tono y estilo** (lenguaje claro, respetuoso, inclusivo), **normas de participación** publicadas, gestión de los **comentarios** y de las **crisis de reputación**, **accesibilidad** de los contenidos (subtítulos, textos alternativos), **multilingüismo**, **medición** de los resultados, y **seguridad** de las cuentas (MFA, gestión de los accesos, prevención de las suplantaciones).
+- **Riesgos y obligaciones**: **protección de datos** (información a los usuarios, no publicar datos personales, consideración de la plataforma como un tercero; el TJUE ha considerado a los administradores de páginas **corresponsables** del tratamiento de las estadísticas con la red social), **seguridad** (robo de cuentas, *phishing*, suplantación), **desinformación** y bulos, **neutralidad** institucional (especialmente en los periodos electorales), **conservación** de la información publicada cuando tenga valor administrativo, y dependencia de plataformas privadas con normas cambiantes (de ahí el interés de algunas instituciones europeas por las redes federadas).
+- **Normativa**: el **Reglamento de Servicios Digitales** (**DSA**, Reglamento (UE) 2022/2065) impone obligaciones a las plataformas en materia de moderación de los contenidos ilícitos, transparencia, protección de los menores y gestión de los **riesgos sistémicos** (especialmente a las **plataformas de muy gran tamaño**, con más de 45 millones de usuarios en la UE); en España, la CNMC es el coordinador de servicios digitales.

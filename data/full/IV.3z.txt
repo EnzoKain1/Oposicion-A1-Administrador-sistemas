@@ -1,0 +1,34 @@
+## IV.3
+### 4. Ampliación: detalles que suelen preguntarse
+- **RCM (mantenimiento centrado en la fiabilidad):** una tarea **predictiva** (por condición) solo es aplicable si el activo presenta un **intervalo P-F** identificable, es decir, el tiempo entre la detección del fallo potencial y el fallo funcional, y si ese intervalo es mayor que el de inspección.
+- **Deduplicación:** identifica y elimina **bloques o ficheros repetidos**, guarda una sola copia y sustituye el resto por referencias. Reduce mucho el espacio de las copias de seguridad.
+- **RPO y RTO, ejemplo:** con RPO = 10 minutos y RTO = 2 horas, se pueden **perder como máximo 10 minutos de datos** y el sistema debe **restaurarse en 2 horas como máximo**.
+- **Niveles de recuperación en continuidad:** el **ROL** (*Revised Operating Level*) es el **nivel mínimo** al que debe volver una actividad para considerarla recuperada, aunque no esté al 100 %. En la ISO 22301 el concepto equivalente es el **MBCO** (objetivo mínimo de continuidad de negocio).
+
+### 5. Profundización: mantenimiento, incidencias y copias
+- **Tipos de mantenimiento de equipos:** **correctivo** (tras la avería), **preventivo** (periódico y planificado), **predictivo** (según el estado, mediante monitorización: SMART en los discos, temperaturas) y **evolutivo** o de mejora. El **RCM** combina estas estrategias según la criticidad de cada equipo.
+- **Gestión de incidencias según ITIL:**
+  - 1. detección y **registro**;
+  - 2. **clasificación** y **priorización** (impacto × urgencia);
+  - 3. diagnóstico inicial;
+  - 4. **escalado**, funcional (a otro nivel técnico) o jerárquico (a la dirección);
+  - 5. investigación y diagnóstico;
+  - 6. resolución y recuperación;
+  - 7. **cierre**.
+- **Niveles de soporte:** N0 (autoservicio), **N1** (centro de servicio al usuario), N2 (especialistas) y N3 (fabricante o desarrollo).
+- **Diferencias clave en ITIL:** una **incidencia** es una interrupción o degradación del servicio; un **problema** es la causa desconocida de una o varias incidencias; un **error conocido** es un problema con la causa diagnosticada; y un **cambio** es una modificación controlada. Una **petición de servicio** es algo estándar, como un alta o un acceso.
+- **Herramientas de gestión de servicios:** ServiceNow, Jira Service Management, GLPI, OTRS e iTop.
+- **Tipos de copia de seguridad:**
+  - **completa**;
+  - **incremental**: lo modificado desde la última copia de cualquier tipo; es rápida de hacer, pero restaurar exige la completa más todas las incrementales;
+  - **diferencial**: lo modificado desde la última completa; para restaurar basta la completa más la última diferencial;
+  - **sintética**, **copia continua de datos** (CDP) e **instantáneas**.
+- **Rotación de soportes:** **abuelo-padre-hijo** (GFS) y **torre de Hanói**.
+- **Regla 3-2-1:** se amplía a **3-2-1-1-0**: una copia **inmutable o desconectada** (*air gap*) y **cero** errores en las pruebas de restauración.
+- **Objetivos de recuperación:**
+  - **RPO:** la pérdida máxima de datos admisible, que fija la frecuencia de las copias;
+  - **RTO:** el tiempo máximo hasta recuperar el servicio;
+  - **MTD** o MTPD: el tiempo máximo tolerable de interrupción del proceso de negocio;
+  - **WRT:** el tiempo de verificación tras recuperar. Se cumple que RTO + WRT ≤ MTD.
+- **Pruebas de restauración periódicas:** son imprescindibles, porque una copia no verificada no garantiza nada. El **ENS** exige copias de seguridad (medida **mp.info.6**) y un plan de continuidad (**op.cont**).
+- **Herramientas:** Veeam, Commvault, Veritas NetBackup, Bacula y rsync/restic/Borg. Para la nube: AWS Backup y Azure Backup.

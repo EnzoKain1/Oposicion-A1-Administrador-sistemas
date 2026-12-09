@@ -1,0 +1,57 @@
+## III.9
+### 5. Ampliación: detalles que suelen preguntarse
+- **Patrones de comportamiento (GoF):** describen cómo **interactúan y se reparten responsabilidades** los objetos, es decir, las llamadas y acciones entre ellos. Son Chain of Responsibility, Command, Interpreter, Iterator, Mediator, Memento, **Observer**, State, **Strategy**, Template Method y Visitor.
+- **Calidad estructural:** **maximizar la cohesión** y **minimizar el acoplamiento**.
+- **Visibilidad en Java:**
+  - **private:** solo en la propia clase.
+  - Sin modificador (paquete): mismo paquete.
+  - **protected:** mismo paquete y **subclases aunque estén en otro paquete**.
+  - **public:** desde cualquier sitio.
+- **Throwable** es la superclase de errores y excepciones y está en **java.lang**. De ella derivan **Error** y **Exception**, y de esta, RuntimeException (excepciones no comprobadas).
+- **Herramientas UML:** Enterprise Architect, Visual Paradigm, StarUML, MagicDraw (Cameo), ArgoUML, Papyrus y Rational Rose.
+- **Entity Framework:** ORM de Microsoft integrado en .NET.
+- **Notación EBNF** en el diccionario de datos: **{ }** repetición, **[ ]** opcional, **|** alternativa, **=** «se compone de» y **+** concatenación. Es la notación de Métrica para el diccionario de datos.
+- **MVC** es especialmente adecuado para aplicaciones web con **JSP** y servlets (y Spring MVC, ASP.NET MVC), con la vista en JSP y el controlador en el servlet.
+- En los DFD de Métrica, un flujo entre un proceso y un almacén puede ser de **consulta, actualización o diálogo**.
+
+### 6. Profundización: orientación a objetos y patrones
+- **Conceptos de orientación a objetos:**
+  - **abstracción**, **encapsulación**, **herencia** (simple o múltiple), **polimorfismo** (de inclusión o subtipos, paramétrico o genéricos, y *ad hoc* o sobrecarga) y **modularidad**;
+  - **ligadura dinámica** (*late binding*);
+  - clases abstractas e interfaces;
+  - **composición antes que herencia**.
+- **Principios GRASP** (Larman): experto en información, creador, controlador, bajo acoplamiento, alta cohesión, polimorfismo, fabricación pura, indirección y variaciones protegidas.
+- **Ley de Deméter** («habla solo con tus amigos inmediatos»), **DRY** (no repetirse), **KISS** (mantenerlo simple) y **YAGNI** (no implementar lo que no se necesita).
+- **Patrones GoF (1994), 23 en total:**
+  - **creacionales (5):** Abstract Factory, Builder, Factory Method, Prototype y Singleton;
+  - **estructurales (7):** Adapter, Bridge, Composite, Decorator, Facade, Flyweight y Proxy;
+  - **de comportamiento (11):** Chain of Responsibility, Command, Interpreter, Iterator, Mediator, Memento, Observer, State, Strategy, Template Method y Visitor.
+- **Patrones que suelen confundirse:**
+  - **Adapter** convierte una interfaz, mientras que **Facade** simplifica un subsistema;
+  - **Decorator** añade responsabilidades, mientras que **Proxy** controla el acceso (remoto, virtual o de protección);
+  - **Strategy** es elegido por el cliente, mientras que **State** cambia según el estado interno;
+  - **Composite** trata igual a los objetos individuales y a las composiciones en árbol;
+  - **Bridge** separa la abstracción de su implementación;
+  - **Flyweight** comparte objetos para ahorrar memoria.
+- **Patrones de arquitectura y empresariales:** MVC, MVP y MVVM; **DAO** y Repository; **DTO**; Service Locator e **inyección de dependencias**; los patrones de **Fowler** (*Active Record*, *Unit of Work*, *Data Mapper*); y los **antipatrones** (objeto dios, código espagueti, *lava flow*).
+- **Proceso Unificado:** está **dirigido por casos de uso**, **centrado en la arquitectura** (con las vistas 4+1 de Kruchten: lógica, de procesos, de desarrollo, física y de escenarios) y es **iterativo e incremental**.
+  - **Fases e hitos:** **inicio** (objetivos del ciclo de vida), **elaboración** (arquitectura), **construcción** (capacidad operativa inicial) y **transición** (versión del producto).
+  - **Disciplinas:** modelado del negocio, requisitos, análisis y diseño, implementación, pruebas y despliegue, más las de soporte: configuración y cambios, gestión del proyecto y entorno.
+  - **Variantes:** RUP (Rational/IBM), **AUP** (ágil) y OpenUP.
+- **Relaciones en UML:**
+  - **asociación**;
+  - **agregación** (rombo vacío: el todo y la parte tienen vidas independientes);
+  - **composición** (rombo relleno: la parte muere con el todo);
+  - **generalización** (triángulo vacío);
+  - **realización** (línea discontinua con triángulo);
+  - **dependencia** (línea discontinua con flecha).
+
+  Las **multiplicidades** se escriben 1, 0..1, *, 1..*.
+
+### 7. Repaso de preguntas oficiales: herramientas UML y casos de uso
+- **Herramientas de modelado UML:**
+  - **Enterprise Architect** (Sparx), **Visual Paradigm**, **MagicDraw**/Cameo, **StarUML**, **Modelio**;
+  - **Papyrus** (Eclipse), **ArgoUML**, IBM **Rational Rose**/Rhapsody;
+  - herramientas de diagramas que incluyen UML: **Microsoft Visio**, **Lucidchart**, **Gliffy**, **draw.io** (diagrams.net) y **PlantUML** (texto a diagrama).
+  - «ModelDraw» no es una herramienta conocida.
+- **Conceptos clave de los casos de uso en UML 2.x:** **actores** (*actors*), **casos de uso** (*use cases*) y **sujeto** (*subject*, el sistema que los contiene), con las relaciones **include**, **extend** y **generalización**. El **escenario** es una instancia o un recorrido concreto de un caso de uso, pero no es uno de los conceptos clave de la especificación.

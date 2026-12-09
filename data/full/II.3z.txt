@@ -1,0 +1,62 @@
+## II.3
+### 5. Ampliación: detalles que suelen preguntarse
+#### 5.1. Características de lenguajes concretos
+- **Java:** orientado a objetos, compilado a bytecode, multiplataforma (JVM), fuertemente tipado y con recolección de basura. **No admite herencia múltiple de clases**, solo de interfaces. La documentación estándar se genera con **Javadoc**. Los metadatos en el código se añaden con **anotaciones** (`@Override`, `@Entity`).
+- **Smalltalk:** lenguaje **orientado a objetos puro** (todo es un objeto); admite un único paradigma. Otros lenguajes como C++, PHP o Python son **multiparadigma**.
+- **COBOL** es imperativo y orientado a la gestión, **no funcional**. Son funcionales Haskell, Lisp, Scheme, Erlang, F#, OCaml o Elixir.
+- **PHP:** lenguaje de alto nivel, interpretado y ejecutado principalmente en el **servidor**, aunque también puede usarse desde la línea de órdenes. Su gestor de dependencias es **Composer** y sus frameworks, Symfony y Laravel. Tiene poca relación con la IA y la ciencia de datos, donde dominan **Python** (pandas, scikit-learn, PyTorch, TensorFlow) y **R**.
+- **Pilas JavaScript:** **MEAN** = MongoDB, Express, Angular y Node.js; **MERN** sustituye Angular por React; **LAMP** = Linux, Apache, MySQL y PHP.
+- **Android:** el **SDK** se usa con **Java o Kotlin** y su propia API; el **NDK** permite desarrollo **nativo en C/C++**.
+- **TinyOS:** sistema operativo para redes de sensores inalámbricos de bajo consumo, escrito en **nesC** (un dialecto de C).
+- **.NET:** las excepciones derivan de la clase **System.Exception**. La **CLS (Common Language Specification)** es el conjunto de reglas que deben cumplir los lenguajes para ser compatibles entre sí en .NET; el **CTS** define el sistema común de tipos.
+- **Python:** para cargar módulos dinámicamente se usa **importlib** (`importlib.import_module()` o `importlib.machinery.SourceFileLoader`).
+#### 5.2. Conceptos de lenguajes modernos
+- **Tipos algebraicos de datos** (Haskell, Rust, Swift, Scala): tipos suma (*enum* con variantes) y producto (*struct*/tupla). Permiten **modelar todos los estados posibles de forma exhaustiva y segura**, y el compilador avisa si falta algún caso.
+- **Coincidencia de patrones (pattern matching):** permite comparar y **desestructurar** valores complejos de forma **declarativa y segura**, normalmente con comprobación de exhaustividad.
+- **Recolección de basura:** técnica por la que el entorno de ejecución **libera automáticamente la memoria de los objetos que ya no se referencian**. Es típica de lenguajes orientados a objetos y funcionales (Java, C#, Python, Haskell). C y C++ no la tienen y Rust usa propiedad y préstamos.
+
+### 6. Profundización: conceptos de lenguajes
+- **Sistemas de tipos:**
+  - estático (comprobación en compilación) o dinámico (en ejecución);
+  - fuerte o débil (si admite conversiones implícitas inseguras);
+  - nominal o estructural;
+  - con **inferencia de tipos** (Haskell, Kotlin, `var` en Java y C#).
+
+  Por ejemplo: Java es estático y fuerte; Python, dinámico y fuerte; JavaScript, dinámico y débil; C, estático y débil.
+- **Paso de parámetros:** **por valor** y **por referencia**. Java pasa siempre por valor, aunque en el caso de los objetos lo que se copia es la referencia.
+- **Ámbito:** **léxico o estático** (el de la mayoría de los lenguajes) o **dinámico** (algunos Lisp antiguos).
+- **Evaluación:** **estricta** (impaciente) o **perezosa** (Haskell). Las expresiones lógicas suelen evaluarse en **cortocircuito**.
+- **Gestión de memoria:** manual (malloc/free en C), **recolección de basura** (marcado y barrido, generacional), **conteo de referencias** (Python, Swift) y **propiedad** (Rust).
+- **Paradigmas:**
+  - **imperativo y estructurado** (C, Pascal);
+  - **orientado a objetos** (Java, C#, Smalltalk);
+  - **funcional** (Haskell, Lisp, Erlang, F#), basado en funciones puras, **inmutabilidad**, funciones de orden superior y recursión;
+  - **lógico** (Prolog), con hechos, reglas, unificación y vuelta atrás;
+  - **orientado a eventos**, **concurrente y reactivo** (con actores, como en Erlang o Akka);
+  - **orientado a aspectos** (AspectJ).
+- **Traductores:**
+  - compilador, intérprete, compilación **JIT** y **AOT**;
+  - **transpilador** (de código fuente a código fuente);
+  - **ensamblador**, **enlazador** y **cargador**.
+
+  Las fases de un compilador son el análisis **léxico**, **sintáctico** y **semántico**, la generación de código intermedio, la **optimización** y la generación de código.
+- **Clasificación de lenguajes por generación:** 1GL (máquina), 2GL (ensamblador), 3GL (alto nivel: C, Java), 4GL (orientados al problema: SQL, generadores de informes) y 5GL (lógicos y de IA: Prolog).
+- **Clasificación de gramáticas de Chomsky:** tipo 3, regulares (autómatas finitos); tipo 2, independientes del contexto (autómatas de pila, que es la base de la sintaxis de los lenguajes); tipo 1, dependientes del contexto; y tipo 0, sin restricciones (máquina de Turing).
+
+### 7. Repaso de preguntas oficiales: clasificación de lenguajes y Java
+- **Orientados a objetos:**
+  - **Simula 67**, el primero;
+  - **Smalltalk**;
+  - **C++**, **Java**, **C#**, **VB.NET**;
+  - **Eiffel** (Bertrand Meyer, diseño por contrato);
+  - **Objective-C**, **Python**, **Ruby**;
+  - **Xbase++**, dialecto orientado a objetos de la familia xBase/Clipper.
+- **Funcionales:** **Lisp**, **Scheme**, **Haskell**, **ML**/OCaml, **F#**, **Erlang**, **Miranda**, **Hope** (Universidad de Edimburgo, años setenta) y Clojure.
+- **Lógicos:** **Prolog**.
+- **Imperativos clásicos:** **COBOL**, Fortran, C y Pascal.
+- **Características de Java** (según el libro blanco de Sun):
+  - sencillo, **orientado a objetos**, distribuido, robusto y seguro;
+  - **de arquitectura neutra** y portable;
+  - interpretado (*bytecode* para la JVM) y de alto rendimiento (JIT);
+  - **multihilo** (*multithread*) y dinámico.
+  - **No tiene herencia múltiple de clases**, solo de interfaces.

@@ -1,0 +1,42 @@
+## II.9
+### 7. Ampliación: detalles que suelen preguntarse
+- **DTD frente a XML Schema:** el DTD no usa sintaxis XML y apenas tiene tipos de datos. **XML Schema** (XSD) **está escrito en XML**, es **fuertemente tipado** (enteros, fechas, patrones) y admite espacios de nombres.
+- **XML «extensible»:** se pueden definir e incorporar **etiquetas nuevas** sin cambiar la aplicación que lo procesa.
+- **XLink:** permite crear en XML **enlaces entre documentos y recursos**, simples o extendidos (multidireccionales). **XPointer** apunta a fragmentos concretos de un documento y **XPath** selecciona nodos.
+- **Folcsonomía:** clasificación **no jerárquica** mediante **etiquetas** (*tags*) que asignan libremente los usuarios.
+- **ASP clásico:** permite programar en VBScript o JScript. Para usar JavaScript se pone al principio `<%@ language="javascript" %>`.
+- **Lenguajes de script del cliente:** JavaScript, JScript y VBScript (este último, solo en Internet Explorer). **Python**, PHP, Perl o Ruby se ejecutan normalmente **en el servidor**.
+- En Java, los **metadatos** disponibles en tiempo de ejecución se añaden con **anotaciones** (*annotations*).
+
+### 8. Profundización: tecnologías XML y formatos
+- **XML bien formado frente a válido:** un documento **bien formado** cumple la sintaxis: un único elemento raíz, etiquetas cerradas y bien anidadas, atributos entre comillas y distinción entre mayúsculas y minúsculas. Un documento **válido** es además conforme a un DTD o a un XML Schema.
+- **Familia XML:**
+  - **XML Schema (XSD)**, **RELAX NG** y Schematron (validación);
+  - **espacios de nombres** (`xmlns`);
+  - **XPath** (selección de nodos);
+  - **XSLT** (transformación) y **XSL-FO** (formato);
+  - **XQuery** (consulta);
+  - **XLink** y **XPointer** (enlaces);
+  - **XML Signature** y **XML Encryption**.
+- **Formas de procesar XML:**
+  - **DOM:** carga el árbol completo en memoria y permite navegar y modificar.
+  - **SAX:** dirigido por eventos, secuencial y de bajo consumo, pero de solo lectura.
+  - **StAX:** de tipo *pull*.
+- **Entidades predefinidas:** `&lt;`, `&gt;`, `&amp;`, `&quot;` y `&apos;`. Las secciones **CDATA** contienen texto que no se interpreta.
+- **HTML5:**
+  - etiquetas semánticas: header, nav, main, article, section, aside y footer;
+  - elementos multimedia: video, audio y canvas;
+  - API: almacenamiento web, geolocalización, *workers* y WebSockets;
+  - formularios con nuevos tipos de entrada.
+
+  El estándar vivo lo mantiene el **WHATWG**.
+- **Otros formatos de datos:**
+  - **JSON** (RFC 8259, ECMA-404) y **JSON Schema**;
+  - **YAML**, superconjunto de JSON y sensible a la sangría;
+  - **CSV** (RFC 4180);
+  - **Protocol Buffers** y **Avro**, binarios con esquema;
+  - **RDF**, **OWL** y **JSON-LD** para la web semántica, que se consulta con **SPARQL**.
+- **Lenguajes de script:**
+  - en el cliente: JavaScript/ECMAScript (y TypeScript, que se transpila a JS);
+  - en el servidor: PHP, Python, Perl, Ruby y Node.js;
+  - en el sistema: Bash y PowerShell.

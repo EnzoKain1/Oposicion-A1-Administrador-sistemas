@@ -1,0 +1,127 @@
+## I.5
+### 1. Introducción: el marco de la igualdad
+#### 1.1. Fundamento constitucional
+La igualdad aparece en la Constitución en tres dimensiones complementarias:
+- **Valor superior del ordenamiento** (**art. 1.1**): España se constituye en un Estado social y democrático de Derecho que propugna como valores superiores la libertad, la justicia, la **igualdad** y el pluralismo político.
+- **Igualdad formal** (**art. 14**): los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de **nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social**. Es un derecho fundamental protegido por el recurso de amparo.
+- **Igualdad material o real** (**art. 9.2**): corresponde a los poderes públicos **promover las condiciones** para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales y efectivas, **remover los obstáculos** que impidan o dificulten su plenitud y facilitar la participación de todos los ciudadanos en la vida política, económica, cultural y social. Es el fundamento constitucional de las **acciones positivas**.
+
+Otros preceptos relevantes son el **art. 23.2** (acceso en condiciones de igualdad a funciones y cargos públicos), el **art. 32** (igualdad jurídica de los cónyuges), el **art. 35** (derecho al trabajo sin que pueda hacerse discriminación por razón de sexo), el **art. 39** (protección de la familia y de los hijos, iguales ante la ley con independencia de su filiación) y el **art. 49** (personas con discapacidad, reformado en 2024).
+
+#### 1.2. Marco internacional y europeo
+- **Convención sobre la eliminación de todas las formas de discriminación contra la mujer (CEDAW)**, Naciones Unidas, **1979**, ratificada por España en **1984**. Su cumplimiento lo supervisa el Comité CEDAW.
+- **Declaración y Plataforma de Acción de Beijing** (IV Conferencia Mundial sobre la Mujer, **1995**), que consagró la estrategia del **mainstreaming** o **transversalidad de género**.
+- **Convenio del Consejo de Europa sobre prevención y lucha contra la violencia contra las mujeres y la violencia doméstica (Convenio de Estambul)**, de **2011**, ratificado por España en **2014**. Su seguimiento corresponde al grupo de expertos **GREVIO**.
+- **Derecho de la Unión Europea**: el **art. 2 TUE** recoge la igualdad entre mujeres y hombres como valor de la Unión; el **art. 8 TFUE** obliga a eliminar desigualdades y promover la igualdad en todas sus acciones (transversalidad); el **art. 157 TFUE** consagra la igualdad de retribución; la **Carta de los Derechos Fundamentales de la UE** dedica los arts. 21 (no discriminación) y 23 (igualdad entre mujeres y hombres). Entre las directivas destacan la **Directiva 2006/54/CE** (igualdad en empleo y ocupación), la **Directiva 2004/113/CE** (acceso a bienes y servicios), la **Directiva (UE) 2022/2381** (equilibrio de género en los consejos de administración de sociedades cotizadas), la **Directiva (UE) 2023/970** (transparencia retributiva) y la **Directiva (UE) 2024/1385** (lucha contra la violencia contra las mujeres y la violencia doméstica).
+
+### 2. Políticas de igualdad: la Ley Orgánica 3/2007
+#### 2.1. Objeto y ámbito
+La **Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres** (LOIEMH) tiene por objeto hacer efectivo el derecho de igualdad de trato y de oportunidades entre mujeres y hombres, en particular mediante la **eliminación de la discriminación de la mujer**, sea cual fuere su circunstancia o condición, en cualesquiera de los ámbitos de la vida y, singularmente, en las esferas **política, civil, laboral, económica, social y cultural**.
+
+Es de aplicación a **toda persona, física o jurídica**, que se encuentre o actúe en territorio español, cualquiera que fuese su nacionalidad, domicilio o residencia.
+
+#### 2.2. Conceptos básicos (Título I)
+- **Principio de igualdad de trato** (art. 3): supone la **ausencia de toda discriminación, directa o indirecta, por razón de sexo**, y, especialmente, las derivadas de la maternidad, la asunción de obligaciones familiares y el estado civil.
+- **Integración del principio de igualdad** (art. 4): la igualdad de trato y oportunidades es un **principio informador del ordenamiento jurídico** y, como tal, se integrará y observará en la interpretación y aplicación de las normas.
+- **Discriminación directa** (art. 6.1): situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera **menos favorable que otra** en situación comparable.
+- **Discriminación indirecta** (art. 6.2): situación en que una disposición, criterio o práctica **aparentemente neutros** pone a personas de un sexo en **desventaja particular** con respecto a personas del otro, salvo que puedan justificarse objetivamente en atención a una finalidad legítima y que los medios para alcanzarla sean necesarios y adecuados.
+- En cualquier caso, se considera **discriminatoria toda orden de discriminar**, directa o indirectamente, por razón de sexo.
+- **Acoso sexual** (art. 7.1): cualquier comportamiento, verbal o físico, de **naturaleza sexual** que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona, en particular cuando se crea un entorno intimidatorio, degradante u ofensivo.
+- **Acoso por razón de sexo** (art. 7.2): cualquier comportamiento realizado **en función del sexo** de una persona, con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo.
+- Ambos acosos se consideran en todo caso **discriminatorios**. El condicionamiento de un derecho o de una expectativa de derecho a la aceptación de una situación constitutiva de acoso sexual o por razón de sexo se considerará también acto de discriminación.
+- **Discriminación por embarazo o maternidad** (art. 8): todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye **discriminación directa** por razón de sexo.
+- **Indemnidad frente a represalias** (art. 9): se considera discriminación por razón de sexo cualquier trato adverso producido como reacción ante una queja, reclamación, denuncia, demanda o recurso destinados a impedir la discriminación.
+- **Consecuencias jurídicas** (art. 10): los actos y cláusulas discriminatorios son **nulos y sin efecto**, y darán lugar a responsabilidad mediante reparaciones o indemnizaciones **reales, efectivas y proporcionadas** al perjuicio sufrido, así como un sistema eficaz y disuasorio de sanciones.
+- **Acciones positivas** (art. 11): para hacer efectivo el derecho constitucional de igualdad, los poderes públicos adoptarán **medidas específicas en favor de las mujeres** para corregir situaciones patentes de desigualdad de hecho respecto de los hombres. Tales medidas, que serán aplicables **en tanto subsistan dichas situaciones**, habrán de ser **razonables y proporcionadas**. También las personas físicas y jurídicas privadas podrán adoptarlas.
+- **Tutela judicial** (arts. 12 y 13): cualquier persona podrá recabar de los tribunales la tutela del derecho a la igualdad, incluso tras la terminación de la relación en la que supuestamente se ha producido la discriminación. En los procedimientos en los que se aleguen actuaciones discriminatorias por razón de sexo se produce la **inversión de la carga de la prueba**: corresponde a la persona demandada probar la ausencia de discriminación (no aplicable a los procesos penales).
+
+#### 2.3. Políticas públicas para la igualdad (Título II)
+**Criterios generales de actuación de los poderes públicos** (art. 14), entre otros:
+- el compromiso con la efectividad del derecho constitucional de igualdad;
+- la integración del principio de igualdad en el conjunto de las políticas económica, laboral, social, cultural y artística;
+- la **colaboración y cooperación** entre las distintas Administraciones;
+- la **participación equilibrada** de mujeres y hombres en las candidaturas electorales y en la toma de decisiones;
+- la adopción de medidas para erradicar la **violencia de género**, la violencia familiar y todas las formas de acoso sexual y por razón de sexo;
+- la consideración de las singulares dificultades de colectivos especialmente vulnerables (mujeres de minorías, migrantes, niñas, mujeres con discapacidad, mayores, viudas y víctimas de violencia de género);
+- la protección de la **maternidad**, con especial atención a la asunción por la sociedad de los efectos derivados del embarazo, parto y lactancia;
+- el establecimiento de medidas que aseguren la **conciliación** del trabajo y de la vida personal y familiar, así como el fomento de la **corresponsabilidad** en las labores domésticas;
+- el fomento de la efectividad de la igualdad en las relaciones entre particulares;
+- la implantación de un **lenguaje no sexista** en el ámbito administrativo y su fomento en la totalidad de las relaciones sociales, culturales y artísticas.
+
+**Transversalidad** (art. 15): el principio de igualdad de trato y oportunidades **informará, con carácter transversal, la actuación de todos los poderes públicos**, que lo integrarán de forma activa en la adopción y ejecución de sus disposiciones normativas, en la definición y presupuestación de políticas públicas y en el desarrollo del conjunto de todas sus actividades.
+
+**Instrumentos**:
+- **Plan Estratégico de Igualdad de Oportunidades** (art. 17): aprobado periódicamente por el Gobierno. El vigente durante el último periodo ha sido el **III Plan Estratégico para la Igualdad Efectiva de Mujeres y Hombres (2022-2025)**, articulado en cuatro ejes: **buen gobierno**, **economía para la vida y reparto justo de la riqueza**, **garantía de una vida libre de violencia machista** y **derechos efectivos para todas las mujeres**.
+- **Informe periódico** sobre el conjunto de actuaciones en relación con la efectividad del principio de igualdad, que se remite a las Cortes (art. 18).
+- **Informe de impacto de género** (art. 19): los **proyectos de disposiciones de carácter general y los planes de especial relevancia** económica, social, cultural y artística que se sometan a la aprobación del Consejo de Ministros deberán incorporar un informe sobre su impacto por razón de género. Hoy se integra en la **Memoria del Análisis de Impacto Normativo** (art. 26 de la Ley 50/1997). También los **Presupuestos Generales del Estado** van acompañados de un informe de impacto de género.
+- **Estadísticas y estudios** (art. 20): los poderes públicos deberán incluir sistemáticamente la **variable de sexo** en las estadísticas, encuestas y recogida de datos, establecer nuevos indicadores que posibiliten un mejor conocimiento de las diferencias, y diseñar muestras lo suficientemente amplias como para que las diversas variables puedan ser explotadas y analizadas en función del sexo.
+
+**Políticas sectoriales** (Título II, capítulo II):
+- **Educación** (arts. 23 a 25): eliminación de comportamientos y contenidos sexistas y estereotipos; integración del estudio y aplicación del principio de igualdad en los cursos y programas para la formación del profesorado; en educación superior, fomento de la enseñanza e investigación sobre el significado y alcance de la igualdad.
+- **Creación y producción artística e intelectual** (art. 26).
+- **Salud** (art. 27): integración del principio de igualdad en las políticas de salud, considerando las distintas necesidades de mujeres y hombres.
+- **Sociedad de la información** (art. 28): todos los programas públicos de desarrollo de la sociedad de la información contarán con la **perspectiva de género**; el Gobierno promoverá la plena incorporación de las mujeres en la sociedad de la información mediante programas específicos, especialmente en materia de **acceso y formación en TIC**, contemplando las de colectivos de riesgo de exclusión y del ámbito rural; promoverá los contenidos creados por mujeres; y en los proyectos TIC financiados total o parcialmente con dinero público se garantizará que su **lenguaje y contenidos sean no sexistas**.
+- **Deporte** (art. 29), **desarrollo rural** (art. 30), **vivienda, urbanismo y obra pública** (art. 31) y **política exterior y de cooperación** (art. 32).
+- **Contratos** y **subvenciones** de las Administraciones (arts. 33 a 35): posibilidad de establecer condiciones especiales de ejecución y criterios de valoración vinculados a la igualdad.
+
+#### 2.4. Igualdad y medios de comunicación (Título III) y en el empleo (Títulos IV y V)
+- Los **medios de comunicación social de titularidad pública** velarán por la transmisión de una imagen igualitaria, plural y no estereotipada de mujeres y hombres (arts. 36 a 39). La **publicidad** que comporte una conducta discriminatoria se considera **publicidad ilícita**.
+- **Derecho al trabajo en igualdad de oportunidades** (Título IV): igualdad en el acceso al empleo, la formación, la promoción profesional y las condiciones de trabajo; derechos de **conciliación**; **planes de igualdad** en las empresas.
+- **Planes de igualdad** (arts. 45 y 46): conjunto ordenado de medidas, adoptadas **después de realizar un diagnóstico de situación**, tendentes a alcanzar en la empresa la igualdad de trato y oportunidades y a eliminar la discriminación por razón de sexo. Son **obligatorios** para las empresas de **cincuenta o más trabajadores** (umbral fijado por el **Real Decreto-ley 6/2019**), cuando lo establezca el convenio colectivo o cuando la autoridad laboral lo acuerde en un procedimiento sancionador en sustitución de las sanciones accesorias. Deben **inscribirse en el registro** de planes de igualdad (RD 901/2020). El **registro retributivo** y la **auditoría retributiva** se regulan en el RD 902/2020.
+- **Distintivo "Igualdad en la Empresa"** (art. 50): reconocimiento a las empresas que destaquen por la aplicación de políticas de igualdad.
+
+#### 2.5. El principio de igualdad en el empleo público (Título V)
+**Criterios de actuación de las Administraciones Públicas** (art. 51):
+- **remover los obstáculos** que impliquen la pervivencia de cualquier tipo de discriminación con el fin de ofrecer condiciones de igualdad efectiva en el acceso al empleo público y en el desarrollo de la carrera profesional;
+- facilitar la **conciliación** de la vida personal, familiar y laboral, sin menoscabo de la promoción profesional;
+- fomentar la **formación en igualdad**, tanto en el acceso al empleo público como a lo largo de la carrera profesional;
+- promover la **presencia equilibrada** de mujeres y hombres en los **órganos de selección y valoración**;
+- establecer **medidas efectivas de protección frente al acoso sexual y al acoso por razón de sexo**;
+- establecer medidas efectivas para **eliminar cualquier discriminación retributiva**, directa o indirecta, por razón de sexo;
+- evaluar periódicamente la efectividad del principio de igualdad en sus respectivos ámbitos de actuación.
+
+**Medidas en la Administración General del Estado** (Título V, capítulo II):
+- **Titulares de órganos directivos** (art. 52): el Gobierno atenderá al **principio de presencia equilibrada** en el nombramiento de los titulares de los órganos directivos de la AGE.
+- **Órganos de selección y comisiones de valoración** (art. 53): su composición responderá al principio de presencia equilibrada, salvo por razones fundadas y objetivas, debidamente motivadas. También en la designación de los representantes de la AGE en órganos colegiados, comités de personas expertas o consultivos.
+- **Formación para la igualdad** (art. 61): todas las pruebas de acceso al empleo público de la AGE contemplarán el **estudio y la aplicación del principio de igualdad** (por eso esta materia aparece en el temario); la AGE impartirá cursos de formación sobre igualdad y prevención de la violencia de género.
+- **Protocolo de actuación frente al acoso sexual y por razón de sexo** (art. 62): compromiso de prevenir y no tolerar el acoso, instrucción a todo el personal del deber de respetar la dignidad, tratamiento reservado de las denuncias e identificación de las personas responsables de atender a quienes formulen una queja o denuncia. En la AGE existe un protocolo específico aprobado en 2011 y actualizado posteriormente.
+- **Evaluación sobre la igualdad en el empleo público** (art. 63): todos los Departamentos y Organismos públicos remitirán, al menos anualmente, información relativa a la aplicación efectiva del principio de igualdad.
+- **Plan para la Igualdad en la AGE** (art. 64): el Gobierno aprobará, al inicio de cada legislatura, un **Plan para la Igualdad entre mujeres y hombres en la AGE y en sus organismos públicos**. El **III Plan para la Igualdad de Género en la AGE** se aprobó en **diciembre de 2020**, y prevé además planes de igualdad propios en cada ministerio y organismo.
+- **Unidades de Igualdad** (art. 77): en todos los Ministerios se encomendará a uno de sus órganos directivos el desarrollo de las funciones relacionadas con el principio de igualdad (recabar información estadística, asesorar en la elaboración del informe de impacto de género, fomentar el conocimiento del alcance de la igualdad por el personal, velar por el cumplimiento de la Ley…).
+- **Comisión Interministerial de Igualdad entre mujeres y hombres** (art. 76): órgano colegiado responsable de la coordinación de las políticas y medidas adoptadas por los departamentos ministeriales con la finalidad de garantizar el derecho a la igualdad.
+- **Consejo de Participación de la Mujer** (art. 78): órgano colegiado de **consulta y asesoramiento**, con el fin esencial de servir de cauce para la participación institucional de las mujeres en la consecución efectiva del principio de igualdad.
+
+#### 2.6. Derechos de conciliación en el empleo público
+Las medidas de conciliación del personal funcionario se regulan en el **Texto Refundido del Estatuto Básico del Empleado Público** (RDLeg 5/2015), arts. 48 y 49. Entre ellas destacan:
+- el **permiso por nacimiento** para la madre biológica y el **permiso del progenitor diferente de la madre biológica** por nacimiento, guarda con fines de adopción, acogimiento o adopción, que desde 2021 tienen **la misma duración para ambos progenitores**, son **intransferibles** y han sido ampliados por reformas posteriores;
+- el **permiso por adopción, guarda o acogimiento**;
+- el **permiso por cuidado de hijo menor afectado por cáncer u otra enfermedad grave**;
+- la **reducción de jornada** por guarda legal y por cuidado de familiares;
+- el **permiso por razón de violencia de género** y el permiso para el **cuidado de familiares**.
+
+#### 2.7. La Ley Orgánica 2/2024, de representación paritaria
+La **Ley Orgánica 2/2024, de 1 de agosto, de representación paritaria y presencia equilibrada de mujeres y hombres**, transpone la Directiva (UE) 2022/2381 y da un paso más respecto del principio de presencia equilibrada (que la LO 3/2007 definía, en su disposición adicional primera, como la presencia de mujeres y hombres de forma que **en el conjunto a que se refiera, las personas de cada sexo no superen el 60 % ni sean menos del 40 %**). Entre sus medidas:
+- **Listas electorales** paritarias en forma de **"cremallera"** (alternando candidatos de uno y otro sexo) en las elecciones generales, autonómicas, locales y europeas;
+- **composición paritaria del Consejo de Ministros** (los ministerios se distribuirán de modo que ningún sexo ocupe menos del 40 % de las carteras) y de otros órganos constitucionales y organismos públicos;
+- presencia equilibrada en los **consejos de administración** de las **sociedades cotizadas** y de las entidades de interés público, así como en los **órganos de gobierno de colegios profesionales**, jurados y premios financiados con fondos públicos.
+
+#### 2.8. Organización administrativa de la igualdad
+- **Ministerio de Igualdad**: departamento responsable de la propuesta y ejecución de la política del Gobierno en materia de igualdad y de prevención y eliminación de toda clase de discriminación y violencia contra las mujeres.
+- **Instituto de las Mujeres** (antes Instituto de la Mujer y para la Igualdad de Oportunidades): **organismo autónomo** adscrito al Ministerio de Igualdad, que actúa como organismo de promoción de la igualdad y de lucha contra la discriminación por razón de sexo, y como **organismo de igualdad** a efectos de las directivas europeas.
+- **Delegación del Gobierno contra la Violencia de Género**: órgano directivo encargado de proponer y coordinar la política del Gobierno contra las violencias machistas.
+
+### 3. Políticas contra la violencia de género
+#### 3.1. La Ley Orgánica 1/2004
+La **Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género**, fue la primera ley integral en la materia en Europa.
+
+**Objeto** (art. 1): actuar contra la violencia que, como **manifestación de la discriminación, la situación de desigualdad y las relaciones de poder de los hombres sobre las mujeres**, se ejerce sobre estas por parte de quienes **sean o hayan sido sus cónyuges** o de quienes estén o hayan estado ligados a ellas por **relaciones similares de afectividad, aun sin convivencia**.
+
+La violencia de género comprende **todo acto de violencia física y psicológica**, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad. Desde la reforma operada por la **Ley Orgánica 8/2021** (de protección integral a la infancia y la adolescencia frente a la violencia), comprende también la **violencia vicaria**: la que con el objetivo de causar perjuicio o daño a las mujeres se ejerza sobre sus **familiares o allegados menores de edad**.
+
+**Principios rectores** (art. 2): fortalecer las medidas de **sensibilización** ciudadana de prevención; consagrar **derechos de las mujeres víctimas** exigibles ante las Administraciones; reforzar los servicios sociales de información, atención, emergencia, apoyo y recuperación integral; garantizar derechos en el **ámbito laboral** y **económicos**; establecer un sistema integral de **tutela institucional**; fortalecer el marco **penal y procesal**; coordinar los recursos e instrumentos de todo tipo; y promover la colaboración y participación de las entidades y asociaciones.
+
+#### 3.2. Medidas de sensibilización, prevención y detección (Título I)
+- **Plan Nacional de Sensibilización y Prevención de la Violencia de Género**.
+- **Ámbito educativo**: el sistema educativo incluirá entre sus fines la formación en el respeto de los derechos y libertades fundamentales y de la igualdad entre hombres y mujeres; en los Consejos Escolares se impulsarán medidas educativas que fomenten la igualdad real.
+- **Publicidad y medios de comunicación**: se considera **ilícita** la publicidad que utilice la imagen de la mujer con carácter vejatorio o discriminatorio. Están legitimados para ejercitar la acción de cesación la Delegación del Gobierno contra la Violencia de Género, el Instituto de las Mujeres, el Ministerio Fiscal y las asociaciones que tengan como objetivo la defensa de los intereses de la mujer.
+- **Ámbito sanitario**: detección precoz y apoyo asistencial a las víctimas; protocolos sanitarios; **Comisión contra la Violencia de Género** del Consejo Interterritorial del Sistema Nacional de Salud.

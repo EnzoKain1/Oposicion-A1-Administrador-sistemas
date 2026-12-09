@@ -1,0 +1,116 @@
+## I.8
+### 5. Profundización: cifras, plazos y artículos clave
+#### 5.1. Ley 39/2015, del Procedimiento Administrativo Común
+- **Estructura:** **133 artículos** en siete títulos. Entró en vigor el **2 de octubre de 2016**; algunas previsiones electrónicas, como el registro y el archivo, se retrasaron hasta el **2 de abril de 2021**.
+- **Interesados y representación:**
+  - capacidad de obrar (art. 3);
+  - concepto de interesado (art. 4);
+  - representación (art. 5), que debe acreditarse para solicitar, presentar recursos, desistir o renunciar, y se presume para los actos de mero trámite;
+  - **registros electrónicos de apoderamientos** (art. 6);
+  - pluralidad de interesados (art. 7).
+- **Identificación y firma** (arts. 9-12): la **firma** solo se exige para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir y renunciar (art. 11). El **art. 12** regula la asistencia en el uso de medios electrónicos por **funcionarios habilitados**.
+- **Derechos de las personas** (art. 13) y **obligados a relacionarse electrónicamente** (art. 14.2):
+  - personas jurídicas;
+  - entidades sin personalidad jurídica;
+  - profesionales con colegiación obligatoria;
+  - quienes los representan;
+  - empleados públicos en los trámites por razón de su condición.
+- **Lengua** (art. 15), **registros** (art. 16), **archivo** (art. 17), **copias** (art. 27) y **documentos aportados** (art. 28: no hay que aportar documentos ya elaborados por una Administración ni originales, salvo excepción).
+- **Plazos:**
+  - **días hábiles**, excluidos sábados, domingos y festivos;
+  - **horas hábiles**, todas las del día hábil (plazos de hasta 24 h);
+  - **meses y años**, de fecha a fecha;
+  - si el último día es inhábil, se **prorroga al siguiente hábil**;
+  - la **ampliación** del plazo no puede superar la mitad del inicial;
+  - la **tramitación de urgencia** reduce los plazos a la mitad, salvo los de solicitudes y recursos;
+  - el calendario de días inhábiles de la AGE se publica antes de cada año.
+- **Obligación de resolver** (art. 21):
+  - plazo máximo de **seis meses** salvo norma con rango de ley o normativa europea;
+  - **tres meses** si la norma no fija plazo;
+  - se computa desde la **fecha de entrada en el registro** del órgano competente (en los procedimientos iniciados a solicitud) o desde el **acuerdo de iniciación** (en los de oficio).
+- **Suspensión del plazo** (art. 22): por requerimiento de subsanación, informes preceptivos (hasta **tres meses**), pruebas técnicas y otros supuestos.
+- **Silencio administrativo** (arts. 24-25):
+  - en los procedimientos **a solicitud**, la regla es el silencio **estimatorio**;
+  - es **desestimatorio** en el derecho de petición, en la transferencia de facultades sobre el dominio público o el servicio público, en las actividades que puedan dañar el medio ambiente, en la responsabilidad patrimonial, en la impugnación de actos y en la revisión de oficio a solicitud del interesado;
+  - en los procedimientos **de oficio**, si pueden reconocer derechos el silencio es desestimatorio, y si son sancionadores o de gravamen se produce la **caducidad**.
+- **Notificaciones** (arts. 40-46):
+  - en **diez días** desde que se dicta el acto;
+  - la **electrónica** se entiende **rechazada** si no se accede en **diez días naturales**;
+  - la notificación en papel se intenta **dos veces**, la segunda en una hora distinta dentro de los **tres días** siguientes;
+  - si es infructuosa, se publica en el **BOE** (Tablón Edictal Único).
+- **Nulidad y anulabilidad** (arts. 47-48):
+  - **nulidad de pleno derecho**: lesión de derechos susceptibles de amparo, incompetencia manifiesta por materia o territorio, contenido imposible, actos constitutivos de delito, prescindir total y absolutamente del procedimiento, actos que otorgan facultades a quien carece de los requisitos esenciales, y otros previstos por ley; también las **disposiciones generales** que vulneren la Constitución o las leyes, regulen materias reservadas a la ley o establezcan la retroactividad de disposiciones sancionadoras no favorables;
+  - **anulabilidad**: cualquier otra infracción del ordenamiento.
+- **Fases del procedimiento:** iniciación (arts. 54-69), ordenación (arts. 70-74), instrucción (arts. 75-83) y finalización (arts. 84-95).
+  - **Subsanación de la solicitud:** **diez días**, ampliables cinco más.
+  - **Alegaciones:** en cualquier momento antes de la audiencia.
+  - **Prueba:** de diez a treinta días.
+  - **Informes:** diez días.
+  - **Audiencia:** de diez a quince días.
+  - **Información pública:** al menos **veinte días**.
+- **Tramitación simplificada** (art. 96): se resuelve en **treinta días**.
+- **Revisión de los actos:**
+  - **revisión de oficio de actos nulos** (art. 106), en cualquier momento y con **dictamen favorable del Consejo de Estado** u órgano consultivo autonómico; caduca a los **seis meses** si se inicia de oficio;
+  - **declaración de lesividad** de los anulables (art. 107), dentro de los **cuatro años** siguientes y seguida de recurso contencioso;
+  - **revocación** de actos desfavorables (art. 109) mientras no haya prescrito;
+  - **rectificación de errores** materiales en cualquier momento.
+- **Recursos:**
+  - **alzada** (arts. 121-122): **un mes**; se resuelve en **tres meses**;
+  - **reposición** (arts. 123-124): potestativo, **un mes**; se resuelve en **un mes**;
+  - **extraordinario de revisión** (arts. 125-126): **cuatro años** por error de hecho, o **tres meses** desde que se conocen los documentos o la sentencia en los demás casos;
+  - el plazo para recurrir en vía contenciosa es de **dos meses** (art. 46 de la Ley 29/1998).
+- **Iniciativa legislativa y potestad reglamentaria** (arts. 127-133): el **Plan Anual Normativo**, la **consulta pública previa** y la audiencia e información pública.
+#### 5.2. Ley 40/2015, de Régimen Jurídico del Sector Público
+- **Principios** (art. 3) y **órganos administrativos** (arts. 5-24):
+  - **competencia** (art. 8), **delegación** (art. 9), **avocación** (art. 10), **encomienda de gestión** (art. 11), **delegación de firma** (art. 12) y **suplencia** (art. 13);
+  - **no son delegables**, entre otras, las relaciones con la Jefatura del Estado, las Cortes y el Gobierno, la adopción de disposiciones de carácter general, la resolución de recursos contra los actos del mismo órgano y las materias que exijan mayoría especial.
+- **Órganos colegiados** (arts. 15-22):
+  - **quórum** de constitución con el presidente, el secretario y la **mitad** de los miembros;
+  - los acuerdos se adoptan por **mayoría de votos**;
+  - el presidente dirime los empates con su **voto de calidad**;
+  - pueden reunirse a distancia.
+- **Abstención y recusación** (arts. 23-24), entre otras causas por interés personal, parentesco dentro del **cuarto grado de consanguinidad o segundo de afinidad**, amistad íntima o enemistad manifiesta, o intervención como perito o testigo.
+- **Potestad sancionadora** (arts. 25-31):
+  - principios de **legalidad**, **irretroactividad** (salvo lo favorable), **tipicidad**, **responsabilidad**, **proporcionalidad**, **prescripción** y ***non bis in idem***;
+  - **prescripción de las infracciones**, salvo ley especial: muy graves **3 años**, graves **2 años** y leves **6 meses**;
+  - **prescripción de las sanciones**: muy graves 3 años, graves 2 años y leves 1 año.
+- **Responsabilidad patrimonial** (arts. 32-37): requiere un **daño efectivo, evaluable e individualizado**, que el particular **no tenga el deber jurídico de soportar**, derivado del funcionamiento **normal o anormal** de los servicios públicos, salvo **fuerza mayor**. La reclamación prescribe al **año**.
+- **Funcionamiento electrónico** (arts. 38-46): sede electrónica, portal, **actuación administrativa automatizada** (art. 41), sistemas de firma, **intercambio de datos**, archivo e interoperabilidad (ENI y ENS en el art. 156).
+- **Organización de la AGE:** órganos superiores (ministros y secretarios de Estado) y directivos (subsecretarios, secretarios generales, secretarios generales técnicos, directores generales y subdirectores generales). En el territorio, los **Delegados y Subdelegados del Gobierno**.
+- **Sector público institucional:**
+  - **organismos públicos**: **organismos autónomos** y **entidades públicas empresariales**;
+  - **autoridades administrativas independientes**;
+  - sociedades mercantiles estatales, consorcios, fundaciones del sector público, fondos sin personalidad y universidades públicas;
+  - la creación de organismos públicos exige un **plan de actuación**, y hay un **inventario de entidades** y una supervisión continua.
+- **Convenios** (arts. 47-53): duración máxima de **cuatro años**, prorrogables hasta otros cuatro; deben **inscribirse** en el registro y publicarse en el BOE.
+- **Relaciones interadministrativas:** principios de cooperación, colaboración y coordinación; **Conferencia de Presidentes**, **conferencias sectoriales** y **comisiones bilaterales**.
+#### 5.3. Texto refundido del Estatuto Básico del Empleado Público (RDL 5/2015)
+- **Clases de personal:** **funcionarios de carrera**, **funcionarios interinos**, **personal laboral** (fijo, por tiempo indefinido o temporal) y **personal eventual** (confianza y asesoramiento especial). El **personal directivo profesional** tiene un régimen específico.
+- **Funcionarios interinos** (art. 10, reformado por la **Ley 20/2021**): su nombramiento se justifica por la existencia de plazas vacantes (con un máximo de **tres años**), la sustitución transitoria de titulares, la ejecución de programas temporales (máximo **tres años**, ampliable doce meses) o el exceso o acumulación de tareas (máximo **nueve meses** dentro de un periodo de dieciocho).
+- **Grupos de clasificación** (art. 76):
+  - **A1** y **A2**: título universitario de **Grado**;
+  - **B**: **Técnico Superior**;
+  - **C1**: **Bachiller o Técnico**;
+  - **C2**: **Graduado en ESO**;
+  - agrupaciones profesionales sin requisito de titulación.
+- **Derechos individuales** (art. 14) y **colectivos** (art. 15: libertad sindical, negociación colectiva, huelga, reunión y planteamiento de conflictos).
+- **Deberes:** el **código de conducta**, con principios éticos (art. 53) y de conducta (art. 54).
+- **Retribuciones:**
+  - **básicas**: **sueldo**, **trienios** y la parte básica de las pagas extraordinarias;
+  - **complementarias**: de **destino** (según el nivel del puesto, de 1 a 30), **específico**, de **productividad** o del grado de interés, iniciativa o esfuerzo, y **gratificaciones** por servicios extraordinarios.
+- **Acceso al empleo público:** principios de **igualdad, mérito y capacidad**, publicidad, transparencia, imparcialidad y profesionalidad de los órganos de selección. Sistemas: **oposición**, **concurso-oposición** y, excepcionalmente, **concurso**. Hay una **reserva de al menos el 7 %** de las plazas para personas con discapacidad, de las que al menos el 2 % es para discapacidad intelectual.
+- **Requisitos de acceso** (art. 56): nacionalidad (los ciudadanos de la UE pueden acceder salvo a los puestos que impliquen ejercicio de poder público), capacidad funcional, **16 años** cumplidos y no exceder la edad de jubilación forzosa, no haber sido separado ni estar inhabilitado, y la titulación exigida.
+- **Pérdida de la condición de funcionario** (art. 63): **renuncia**, **pérdida de la nacionalidad**, **jubilación total**, **separación del servicio** como sanción firme y **pena de inhabilitación** absoluta o especial.
+- **Situaciones administrativas** (art. 85):
+  - **servicio activo** y **servicios especiales**;
+  - **servicio en otras Administraciones**;
+  - **excedencia**: voluntaria por interés particular (con **cinco años** de servicios inmediatamente anteriores), por agrupación familiar, por cuidado de familiares (hasta **tres años** por cada hijo, desde el nacimiento o la resolución, y hasta **tres años** por un familiar a cargo hasta el segundo grado; ojo: en el Estatuto de los Trabajadores el del familiar es de dos años; con reserva del puesto durante los dos primeros años) y por razón de violencia de género o sexual;
+  - **suspensión de funciones**: firme como máximo de **seis años**, y provisional;
+  - las leyes de función pública pueden regular otras.
+- **Permisos** (arts. 48-49): por asuntos particulares y por matrimonio (15 días). El **permiso por nacimiento, adopción, guarda o acogimiento** es de **19 semanas** para cada progenitor (32 en las familias monoparentales) desde que el **Real Decreto-ley 9/2025, de 29 de julio** (en vigor el 31 de julio de 2025) modificó el art. 49; incluye **dos semanas de permiso parental retribuido**. Antes eran 16 semanas. Las **vacaciones** son de **22 días hábiles** al año.
+- **Régimen disciplinario** (arts. 93-98):
+  - faltas **muy graves** (art. 95), **graves** y **leves**;
+  - sanciones: **separación del servicio**, despido disciplinario, **suspensión firme** de funciones (de hasta seis años), traslado forzoso, demérito y apercibimiento;
+  - **prescripción de las faltas**: muy graves **3 años**, graves **2 años** y leves **6 meses**;
+  - **prescripción de las sanciones**: muy graves 3 años, graves 2 años y leves **1 año**.
+- **Evaluación del desempeño** (art. 20) y **carrera profesional**, horizontal y vertical (art. 16). El **RDL 6/2023** desarrolló la evaluación del desempeño en la AGE.

@@ -1,0 +1,49 @@
+## III.8
+### 6. Ampliación: detalles que suelen preguntarse
+#### 6.1. Migración y sistemas heredados
+- **Sistema legacy (heredado):** basado en **tecnologías antiguas** pero que **sigue siendo esencial** para las operaciones. Se migra por **fin de soporte (*end of life*)**, falta de personal que lo conozca, costes, riesgos de seguridad o falta de integración.
+- **Estrategias de migración** (las «R»): rehost (*lift and shift*), replatform, repurchase, refactor o rearquitectura, retire, retain y relocate. No son estrategias de migración términos como «reconsidering» o «reprompting».
+- **Plan de Sistemas de Información:** proporciona un **marco estratégico de referencia** para los sistemas de información, alineado con los objetivos de la organización.
+#### 6.2. Implantación en Métrica v3 (IAS)
+- Las **pruebas de aceptación** (tarea IAS 6.2) las realizan los **usuarios expertos**.
+- El **Acuerdo de Nivel de Servicio (SLA, *Service Level Agreement*)** se fija en IAS para el sistema que va a entrar en operación, una vez aceptado. Define los servicios, sus niveles de calidad y las responsabilidades.
+- Un sistema de información debe planificarse con **recursos dedicados a su mantenimiento durante toda su vida**.
+#### 6.3. Administración y operación
+- **Alta disponibilidad:** sistemas críticos a los que se exige una tasa de operatividad muy alta, expresada en porcentaje de tiempo de servicio (99,9 %, 99,99 %...).
+- **Funciones del administrador del sistema operativo:** instalar el sistema, **aplicar parches**, **monitorizar los recursos**, gestionar usuarios y copias de seguridad, y controlar la seguridad.
+- Las **funciones del sistema operativo** son gestionar procesos, memoria, ficheros, E/S y protección. La gestión de bases de datos corresponde al SGBD, no al sistema operativo.
+- El control más crítico sobre la administración de bases de datos es la **segregación de funciones**.
+- **IPsec y TLS/SSL** pueden usarse **a la vez** en una misma sesión: trabajan en capas distintas (red y transporte/aplicación).
+- **Segmentación (*pipelining*):** técnica que solapa instrucciones dividiendo su ejecución en etapas.
+- **Doxygen:** genera documentación a partir de comentarios en el código (C++, C, Java, Python...), como Javadoc.
+- **TDD (rojo, verde, refactorizar):** en la fase de refactorización se mejora el código (legibilidad, deuda técnica) **manteniendo todas las pruebas en verde**.
+- Una estructura de datos en la que el último que entra es el primero que sale es una **pila (LIFO)**.
+
+### 7. Profundización: implantación y mantenimiento
+#### 7.1. Estrategias de sustitución
+- **Directa o *big bang*:** se apaga el sistema antiguo y se arranca el nuevo de una vez. Es la más **rápida y barata**, pero la de **mayor riesgo**, porque no hay vuelta atrás sencilla.
+- **En paralelo:** ambos sistemas funcionan a la vez durante un tiempo y se comparan los resultados. Es la **más segura** pero la **más cara**, porque duplica el trabajo.
+- **Piloto:** el sistema nuevo se implanta primero en una unidad u oficina y después se extiende al resto.
+- **Por fases, gradual o incremental:** se sustituyen módulos o funciones de forma progresiva.
+- Para elegir se tienen en cuenta el riesgo, el coste, la criticidad, el volumen de datos que migrar y la disponibilidad de los usuarios. La **migración de datos** exige extraer, transformar, validar y cargar, con **pruebas de carga** y un **plan de vuelta atrás**.
+#### 7.2. Recepción en la contratación pública
+- En los contratos de la **Ley 9/2017 (LCSP)**, la Administración hace un **acto formal de recepción** o conformidad. Por regla general, debe hacerse **dentro del mes siguiente** a la entrega (art. 210), y a partir de ahí corre el **plazo de garantía**.
+- Las **pruebas de aceptación** y el **acta de recepción** documentan que el sistema cumple lo contratado. Si hay defectos, se pide al contratista que los corrija.
+#### 7.3. Tipos de mantenimiento (ISO/IEC/IEEE 14764)
+- **Correctivo:** corrige defectos descubiertos.
+- **Adaptativo:** adapta el sistema a cambios del entorno (sistema operativo, normativa técnica, hardware).
+- **Perfectivo:** mejora el rendimiento, la mantenibilidad o añade mejoras.
+- **Preventivo:** detecta y corrige fallos latentes antes de que se manifiesten.
+- **Métrica v3** solo distingue el **correctivo** y el **evolutivo** (cambios por nuevas necesidades del usuario).
+- Habitualmente el mantenimiento consume la **mayor parte del coste** del ciclo de vida: en torno al 60-80 %, según los estudios.
+#### 7.4. Evolución del software
+- **Leyes de Lehman** de la evolución del software:
+  - **cambio continuo:** un sistema que se usa debe cambiar o se vuelve progresivamente menos útil;
+  - **complejidad creciente:** la complejidad aumenta salvo que se trabaje para reducirla;
+  - autorregulación y conservación de la familiaridad, entre otras.
+- **Técnicas sobre sistemas existentes:**
+  - **ingeniería inversa:** obtener diseño y especificaciones a partir del código;
+  - **reestructuración:** mejorar el código sin cambiar su función;
+  - **reingeniería:** ingeniería inversa, reestructuración y nueva implementación;
+  - **migración** a otra plataforma.
+- El **mantenimiento** se apoya en la **gestión de cambios** y **de la configuración** y en las **pruebas de regresión**.

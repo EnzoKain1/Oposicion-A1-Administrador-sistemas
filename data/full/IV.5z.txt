@@ -1,0 +1,47 @@
+## IV.5
+### 5. Ampliación: detalles que suelen preguntarse
+#### 5.1. Niveles RAID clásicos
+- **RAID 2:** distribución a nivel de **bit** con **código Hamming** para corregir errores. Hoy está en desuso.
+- **RAID 3:** distribución a nivel de **byte** con **paridad en un disco dedicado**.
+- **RAID 4:** distribución a nivel de **bloque** con **paridad en un disco dedicado**.
+- **RAID 5:** bloques con **paridad distribuida**. Su **capacidad útil es N−1 discos**.
+- **RAID 6:** doble paridad, con capacidad N−2.
+#### 5.2. SAN, iSCSI y Fibre Channel
+- **SAN:** ofrece almacenamiento **a nivel de bloque**. El **sistema de ficheros lo gestiona el servidor**: las aplicaciones piden los datos a su sistema de ficheros local, aunque los discos estén en la red de almacenamiento.
+- **HBA (*Host Bus Adapter*):** tarjeta que conecta un servidor a la SAN, por ejemplo Fibre Channel.
+- **Topologías Fibre Channel:**
+  - punto a punto;
+  - **bucle arbitrado (FC-AL)**, con un máximo de **126 dispositivos** (127 contando el puerto de *fabric*);
+  - **conmutada (*switched fabric*)**, con millones de puertos.
+- **IQN de iSCSI** (RFC 3720): formato `iqn.aaaa-mm.autoridad-de-nombres-invertida:nombre-único`, por ejemplo `iqn.2024-01.es.ejemplo:almacen1`.
+#### 5.3. Otros
+- **SATA:** la revisión 1.0 llega a 1,5 Gbit/s (150 MB/s), la 2.0 a 3 Gbit/s (300 MB/s) y la **3.0 a 6 Gbit/s (600 MB/s)**.
+- **JFS:** sistema de ficheros **transaccional (journaling) de alto rendimiento** creado por IBM. Otros son ext4, XFS, NTFS y Btrfs.
+- **Driver (controlador):** la aplicación pide los datos al sistema operativo, que usa el **controlador del dispositivo** para acceder al hardware.
+- **cadaver:** cliente **WebDAV** de línea de órdenes para Unix.
+- **Blu-ray:** admite los códecs **MPEG-2**, **MPEG-4 AVC (H.264)** y VC-1. Usa láser azul-violeta de 405 nm y tiene 25 GB por capa.
+
+### 6. Profundización: tecnologías de almacenamiento
+- **Interfaces de disco:**
+  - **SATA**, hasta 6 Gbit/s;
+  - **SAS**, de 12 a 24 Gbit/s, para servidores, de doble puerto y *full-duplex*;
+  - **NVMe** sobre PCIe, con decenas de miles de colas;
+  - **NVMe-oF** (NVMe sobre redes), sobre RDMA, Fibre Channel o TCP.
+- **Tipos de SSD según bits por celda:** **SLC** (1 bit), **MLC** (2), **TLC** (3) y **QLC** (4). A más bits por celda, más capacidad y menos resistencia.
+  - La resistencia se mide en **DWPD** (escrituras completas por día) o **TBW** (terabytes escritos).
+  - El **wear leveling** reparte el desgaste entre celdas y **TRIM** avisa al SSD de los bloques libres.
+- **Redes de almacenamiento:**
+  - **Fibre Channel**, a 8, 16, 32 y 64 Gbit/s; usa direcciones **WWN/WWPN** y **zonificación**.
+  - **FCoE**, que encapsula FC en Ethernet sin pérdidas.
+  - **iSCSI**, que lleva SCSI sobre TCP/IP; el **iniciador** es el cliente y el **destino** (*target*) es la cabina.
+- **Protocolos NAS:** **NFS** (v3 sin estado, v4 con estado y seguridad Kerberos) y **SMB/CIFS** (SMB 3 con cifrado y multicanal).
+- **Almacenamiento de objetos:** API **S3**, con *buckets*, objetos y metadatos. Ejemplos: Ceph y MinIO.
+- **Características de las cabinas:** controladoras redundantes, caché con batería, *thin provisioning*, **instantáneas** (copy-on-write o redirect-on-write), **clones**, **replicación** síncrona y asíncrona, **deduplicación**, **compresión** y **jerarquización automática** (*tiering*) entre SSD y HDD.
+- **Almacenamiento definido por software (SDS):** Ceph, VMware vSAN, GlusterFS y Nutanix.
+- **Cintas LTO:**
+  - LTO-8: 12 TB nativos.
+  - LTO-9: 18 TB nativos.
+  - LTO-10: 30 TB nativos.
+
+  Permiten **WORM** (escritura única), cifrado y **LTFS** (sistema de ficheros en cinta).
+- **Métricas de rendimiento:** **IOPS** (operaciones por segundo), **throughput** (MB/s) y **latencia** (ms o µs).

@@ -1,0 +1,200 @@
+## III.1 | 19 | Concepto del ciclo de vida de los sistemas y fases. Modelos de ciclo de vida.
+### Concepto y fases
+- Ciclo de vida: conjunto de fases por las que pasa un sistema desde que se concibe hasta que se retira: planificación, análisis, diseño, construcción, pruebas, implantación y mantenimiento.
+- Norma de referencia de los procesos del ciclo de vida del software: **ISO/IEC 12207**.
+### Modelos
+- **Cascada**: secuencial; adecuado con requisitos estables.
+- **Modelo en V**: cada fase de desarrollo tiene su nivel de pruebas.
+- **Prototipado**: evolutivo o desechable, para aclarar requisitos.
+- **Incremental** e **iterativo**: entregas parciales que crecen.
+- **Espiral** (Boehm): iterativo con **análisis de riesgos** en cada vuelta.
+- **RAD** (James Martin): desarrollo rápido con herramientas y equipos pequeños.
+- Orientados a objetos: **RUP**, fuente o remolino (fountain).
+- **Ágiles**: Scrum, XP, Kanban.
+
+## III.2 | 20 | Gestión y planificación del proceso de desarrollo. Técnicas y prácticas de gestión y planificación de proyectos. Metodologías de desarrollo.
+### Planificación de proyectos
+- **EDT/WBS**, **Gantt**, **PERT/CPM**: camino crítico con holgura cero; tiempo esperado (o + 4m + p) / 6.
+- Estimación con **puntos de función** y **COCOMO**. Control con **valor ganado** (CPI, SPI).
+- **Ley de Brooks**: añadir personas a un proyecto retrasado lo retrasa más. Matriz **RACI**. Triple restricción alcance, tiempo y coste.
+- Marcos: **PMBOK** (PMI), **PRINCE2**, ISO 21500.
+### Métrica v3
+- Procesos: **PSI** (planificación), **EVS** (viabilidad), **ASI** (análisis), **DSI** (diseño), **CSI** (construcción), **IAS** (implantación y aceptación) y **MSI** (mantenimiento).
+- Interfaces: **Gestión de Proyectos**, **Seguridad**, **Aseguramiento de la Calidad** y **Gestión de la Configuración**.
+- Técnicas: DFD, diagramas de estructura, modelo entidad/relación, casos de uso, análisis coste/beneficio, etc.
+### Metodologías ágiles
+- Manifiesto ágil (2001): individuos e interacciones, software funcionando, colaboración con el cliente y **respuesta al cambio**.
+- **Scrum**: Product Owner, Scrum Master y Developers; sprint de **1 mes o menos**; Daily de **15 minutos**; revisión y retrospectiva.
+- **Kanban**: visualizar el flujo y **limitar el WIP**. **XP**: programación en parejas, TDD, integración continua.
+
+## III.3 | 21 | Estrategias de determinación de requerimientos: entrevistas, derivación de sistemas existentes, análisis y prototipos. La especificación de requisitos de software.
+### Obtención de requisitos
+- Técnicas: **entrevistas**, cuestionarios, observación, **JAD** (sesiones conjuntas con usuarios), tormenta de ideas, **prototipos** y estudio de los **sistemas existentes** y su documentación.
+- Tipos: **funcionales** (qué hace) y **no funcionales** (rendimiento, seguridad, usabilidad, disponibilidad).
+- Priorización **MoSCoW**: Must, Should, Could y Won't.
+### Especificación
+- **ERS** (especificación de requisitos software): norma **IEEE 830**, sustituida por **ISO/IEC/IEEE 29148**.
+- Cualidades de un buen requisito: completo, consistente, no ambiguo, verificable, trazable y priorizado.
+- Modelado de requisitos: **casos de uso** (actores, include y extend), **DFD** (procesos, flujos, almacenes y entidades externas), diccionario de datos (notación con { } para iteración).
+- Matriz de **trazabilidad** de requisitos.
+
+## III.4 | 22 | Modelado de datos y metodologías. Diseño de bases de datos. El modelo lógico relacional. Normalización. Diseño lógico y físico. Problemas de concurrencia de acceso. Mecanismos de resolución de conflictos.
+### Modelado conceptual
+- Modelo **entidad/relación** (Chen): entidades, atributos y relaciones. **Cardinalidad** (1:1, 1:N, N:M), **grado** de la relación, **entidad débil** (depende de otra para existir).
+- Generalización/especialización: **total o parcial**, **exclusiva o superpuesta**.
+### Diseño lógico y físico
+- Paso al relacional: 1:N con clave ajena en el lado N; **N:M con tabla intermedia**.
+- **Normalización**: 1FN (atómicos), 2FN (sin dependencias parciales), 3FN (sin transitivas), **FNBC** (todo determinante es clave candidata), 4FN y 5FN.
+- Diseño físico: índices, particionado, almacenamiento y, a veces, desnormalización por rendimiento.
+### Concurrencia
+- Problemas: actualización perdida, **lectura sucia**, lectura no repetible y **lectura fantasma**.
+- Mecanismos: **bloqueos** compartidos y exclusivos, protocolo de **bloqueo en dos fases (2PL)**, **marcas de tiempo**, **MVCC** (multiversión).
+- **Granularidad** del bloqueo: cuanto más fino (fila), **más concurrencia** y más sobrecarga de gestión.
+- Interbloqueos: detección con grafo de espera y elección de una víctima, o prevención.
+
+## III.5 | 22 | Tipos abstractos de datos y estructuras de datos. Organizaciones de ficheros. Estrategias de diseño de algoritmos. Tipos de algoritmos: ordenación y búsqueda.
+### Estructuras de datos
+- **TAD**: datos más operaciones, independientemente de la implementación. Ejemplos: listas, **pilas** (LIFO), **colas** (FIFO), árboles, grafos, conjuntos y diccionarios.
+- Árboles: binario de búsqueda (inorden ordenado), **AVL** y **B/B+** (índices). Grafos: Dijkstra, Bellman-Ford, BFS y DFS. Tablas **hash**.
+### Organización de ficheros
+- **Secuencial**, **indexada** (índices sobre una clave) y **directa o relativa** (por hash). Secuencial indexada (ISAM).
+### Diseño de algoritmos
+- **Divide y vencerás** (mergesort, quicksort), **voraces** (Dijkstra, Kruskal), **programación dinámica**, **vuelta atrás** (backtracking) y ramificación y poda.
+### Ordenación y búsqueda
+- Burbuja, inserción y selección: **O(n²)**. **Mergesort**: O(n log n) siempre y estable. **Quicksort**: O(n log n) de media, **O(n²)** en el peor caso. Heapsort: O(n log n).
+- Búsqueda secuencial O(n); **binaria O(log n)** sobre datos ordenados; hash O(1) de media.
+
+## III.6 | 23 | Construcción del sistema. Entornos de construcción y generación de código. Despliegue de aplicaciones e integración continua. Dev-Ops. Estándares de documentación. Manuales de usuario y manuales técnicos. Formación de usuarios y personal técnico: métodos y materiales.
+### Construcción
+- **IDE**: Eclipse, IntelliJ, NetBeans, Visual Studio, Xcode. Herramientas de construcción: Maven, Gradle, npm.
+- Control de versiones: **Git** (merge y rebase), Subversion (svn commit), **Mercurial**.
+- Repositorios de artefactos: **Nexus**, **JFrog Artifactory**, Apache Archiva.
+- Generación de código a partir de modelos (MDA) y herramientas CASE.
+### Integración y despliegue continuos
+- **CI**: integrar y probar cada cambio automáticamente (**Jenkins**, GitLab CI, GitHub Actions). Calidad con **SonarQube**.
+- **CD**: entrega continua (paso a producción manual) o despliegue continuo (automático).
+- **DevOps**: colaboración entre desarrollo y operaciones, automatización e infraestructura como código.
+### Documentación y formación
+- Normas de documentación de usuario: familia **ISO/IEC/IEEE 26511 a 26515**.
+- Manual de usuario (uso funcional), manual técnico y de explotación (instalación, operación, administración).
+- Formación: presencial, e-learning, formación de formadores; materiales como guías, vídeos y entornos de prueba. En Métrica v3 se planifica en el proceso IAS.
+
+## III.7 | 23 | Pruebas. Planificación y documentación. Utilización de datos de prueba. Pruebas de software, hardware, procedimientos y datos.
+### Planificación y documentación
+- Plan de pruebas, diseño de casos, procedimientos e informes. Normas: **ISO/IEC/IEEE 29119** (sustituye a IEEE 829).
+- **Datos de prueba**: representativos, con casos límite y erróneos; si derivan de datos reales, **anonimizados**.
+### Técnicas
+- **Caja blanca** (estructura: cobertura de sentencias, decisiones y caminos; complejidad ciclomática **V(G) = E − N + 2**).
+- **Caja negra** (**clases de equivalencia**, valores límite).
+### Niveles y tipos
+- Unitarias, integración (ascendente o descendente), sistema y **aceptación** (las valida el usuario).
+- **Regresión**, rendimiento y carga (JMeter, LoadRunner, siege), seguridad, usabilidad.
+- **TDD**: rojo, verde y refactorizar.
+- Pruebas de hardware (diagnóstico, estrés), de procedimientos (que el manual funcione) y de datos (migración e integridad).
+
+## III.8 | 19 | Instalación y cambio. Estrategias de sustitución. Recepción e instalación. Evaluación post-implementación. Mantenimiento.
+### Estrategias de sustitución
+- **Directa** (big bang): se apaga el sistema antiguo y se arranca el nuevo. Rápida pero arriesgada.
+- **En paralelo**: ambos sistemas funcionan a la vez durante un tiempo. Segura pero costosa.
+- **Piloto**: se implanta primero en una unidad. **Por fases**: módulo a módulo.
+### Recepción e instalación
+- Preparar el entorno, migrar y cargar datos, formar a los usuarios, pruebas de implantación y aceptación, y **aceptación formal** del sistema (Métrica v3, proceso **IAS**).
+### Evaluación post-implementación
+- Comprobar si se han alcanzado los objetivos, costes y beneficios previstos y recoger lecciones aprendidas.
+### Mantenimiento (ISO/IEC 14764)
+- **Correctivo** (corregir errores), **adaptativo** (adaptarse a cambios del entorno), **perfectivo** (mejoras o nuevas funciones) y **preventivo** (facilitar el mantenimiento futuro).
+- **Ingeniería inversa**: obtener especificaciones o modelos a partir del sistema existente. **Reingeniería**: reconstruirlo con mejor estructura.
+
+## III.9 | 21 | Análisis y diseño orientado a objetos. Elementos. El proceso unificado de software. El lenguaje de modelado unificado (UML). Patrones de diseño.
+### Orientación a objetos
+- Elementos: clase, objeto, atributo, método, mensaje, **encapsulación**, herencia y **polimorfismo**.
+- Buen diseño: **alta cohesión y bajo acoplamiento**. Principios **SOLID**.
+### Proceso Unificado (RUP)
+- Dirigido por **casos de uso**, centrado en la **arquitectura**, **iterativo e incremental**.
+- Fases: **inicio**, **elaboración**, **construcción** y **transición**.
+### UML 2.5 (14 diagramas)
+- **Estructura**: clases, objetos, componentes, despliegue, paquetes, estructura compuesta y perfiles.
+- **Comportamiento**: casos de uso, actividad, estados y de interacción (**secuencia**, comunicación, tiempos y visión global).
+- **Composición** (rombo relleno), **agregación** (rombo vacío), generalización (triángulo hueco). Visibilidad + − # ~. Estándar ISO/IEC 19505.
+### Patrones de diseño (GoF)
+- 23 patrones: **creacionales** (Singleton, Factory Method, Abstract Factory, **Builder**, Prototype), **estructurales** (Adapter, Facade, Decorator, Proxy, Composite…) y **de comportamiento** (Observer, Strategy, Command, Iterator…).
+- Los de comportamiento tratan cómo los objetos se comunican y reparten responsabilidades.
+
+## III.10 | 24 | La arquitectura Java EE/Jakarta EE. Características de funcionamiento. Elementos constitutivos. Productos y herramientas. Persistencia. Seguridad.
+### Arquitectura
+- **Jakarta EE**: Java EE transferido a la **Eclipse Foundation**. Arquitectura multicapa: cliente, web, negocio y datos.
+- Componentes en **contenedores**: web (Servlets, JSP, **JSF**) y de negocio (**EJB**, **CDI**).
+- Servicios: **JAX-RS** (REST), JAX-WS (SOAP), **JMS** (mensajería), JNDI (nombres), JTA (transacciones).
+- Empaquetado: **JAR**, **WAR** (web) y **EAR** (aplicación empresarial).
+### Productos y herramientas
+- Servidores: WildFly/JBoss, Payara, GlassFish, Open Liberty, WebLogic; **Tomcat** como contenedor de servlets.
+- Frameworks: **Spring** y Spring Boot. Construcción con Maven o Gradle.
+### Persistencia y seguridad
+- **JPA** (Jakarta Persistence) con implementaciones como **Hibernate** (Session: save, persist, saveOrUpdate) y EclipseLink.
+- Seguridad: Jakarta Security, autenticación y autorización declarativa por roles, JAAS.
+
+## III.11 | 24 | La plataforma.NET. Modelo de programación. Servicios. Herramientas. Persistencia. Seguridad.
+### Arquitectura
+- **CLR** (Common Language Runtime): ejecuta el código **CIL/IL** con compilación **JIT**; gestiona memoria con recolector de basura.
+- **.NET** (antes .NET Core) es multiplataforma y de código abierto; .NET Framework solo para Windows.
+- Lenguajes: **C#**, F#, VB.NET. Ensamblados (assemblies) y paquetes **NuGet**.
+### Modelo de programación y servicios
+- Web: **ASP.NET Core** (MVC, Razor Pages, Web API, Blazor; en el antiguo Web Forms, páginas maestras con la directiva **Master**). Escritorio: WinForms, WPF, MAUI.
+### Herramientas
+- **Visual Studio**, VS Code, CLI dotnet. Utilidad **Clrver.exe** para ver las versiones de CLR instaladas.
+### Persistencia y seguridad
+- **ADO.NET**: Connection, Command, DataReader, **DataAdapter** (proveedor) y **DataSet** (datos en memoria, desconectado). **Entity Framework** como ORM.
+- Seguridad: ASP.NET Core Identity, autenticación con OAuth 2.0/OpenID Connect, autorización por roles y políticas.
+
+## III.12 | 24 | Aplicaciones web. Diseño web multiplataforma/multidispositivo. Desarrollo web front-end y en servidor. Componentes de tecnologías de programación. Servicios web: estándares, protocolos asociados, interoperabilidad y seguridad. Internacionalización y localización.
+### HTTP y diseño
+- Métodos: GET, PUT y DELETE son **idempotentes**; **POST no**. Códigos: 200, **201**, 301, 401, **403**, 404, 500.
+- **Diseño responsive** (media queries), mobile first y aplicaciones web progresivas (PWA).
+### Front-end y servidor
+- Front-end: HTML, CSS, **JavaScript**; frameworks como React, Angular y Vue. **WebSocket** para comunicación bidireccional.
+- Servidor: Java, .NET, PHP, Python, Node.js; patrón **MVC**.
+- Seguridad web: **OWASP Top 10**, XSS, inyección SQL, CSRF, cookies **HttpOnly** y Secure, CORS.
+### Servicios web
+- **REST** (sin estado, JSON, OpenAPI) y **SOAP** (XML, **WSDL**, WS-Security). OAuth 2.0 y JWT para autorización.
+### Internacionalización
+- **i18n** (preparar la aplicación para varios idiomas) y **l10n** (adaptarla a un idioma y región concretos), con Unicode/UTF-8.
+
+## III.13 | 23 | La calidad del software y su medida. Modelos, métricas, normas y estándares.
+### Modelos de calidad
+- **McCall**: factores de operación, revisión (**flexibilidad**: esfuerzo para modificar un software en funcionamiento) y transición. Boehm, FURPS.
+- **ISO/IEC 25000 (SQuaRE)**: divisiones de gestión, modelo, medición, requisitos y evaluación de la calidad.
+- **ISO/IEC 25010**: adecuación funcional, eficiencia de desempeño, compatibilidad, usabilidad, fiabilidad, seguridad, mantenibilidad y portabilidad.
+### Calidad del proceso
+- **CMMI**: 1 Inicial, 2 Gestionado, 3 Definido, 4 Gestionado cuantitativamente, 5 En optimización. Proceso: **ISO/IEC 15504 (SPICE)**, ahora **ISO/IEC 33000**.
+- **ISO 9001**: sistemas de gestión de la calidad.
+### Métricas
+- Tamaño (líneas de código, puntos de función), **complejidad ciclomática**, cohesión y acoplamiento, densidad de defectos.
+- Enfoque **GQM** (Goal-Question-Metric): nivel conceptual, operacional y cuantitativo.
+- En la Administración: modelos **EFQM** y **CAF** (Marco Común de Evaluación) para la calidad de las organizaciones públicas.
+
+## III.14 | 25 | Accesibilidad, diseño universal y usabilidad. Accesibilidad y usabilidad de las tecnologías, productos y servicios relacionados con la sociedad de la información. Experiencia de Usuario o UX. La Guía de comunicación digital de la Administración del Estado.
+### Accesibilidad
+- **RD 1112/2018**: accesibilidad de sitios web y apps móviles del sector público (transpone la Directiva (UE) 2016/2102). Exige una **declaración de accesibilidad**.
+- Norma **UNE-EN 301 549**, que remite a **WCAG 2.1** nivel **AA**.
+- Principios WCAG: **perceptible, operable, comprensible y robusto**. Contraste AA: 4,5:1 (texto normal) y 3:1 (texto grande).
+- **Diseño universal**: productos utilizables por todas las personas sin necesidad de adaptación.
+### Usabilidad y UX
+- **10 heurísticas de Nielsen**; con unos **5 usuarios** se detecta la mayoría de problemas. **Ley de Fitts**.
+- **ISO 9241-210**: diseño centrado en el ser humano. Técnicas: card sorting, test con usuarios, A/B, eye tracking.
+- **UX**: experiencia completa del usuario (utilidad, usabilidad, emoción), no solo la interfaz.
+### Guía de comunicación digital de la AGE
+- Pautas para las webs de la AGE: identidad visual, estructura, accesibilidad, multilingüismo (lenguas cooficiales e idiomas extranjeros), redes sociales y uso de dominios **.gob.es**.
+
+## III.15 | 26 | Minería de datos. Aplicación a la resolución de problemas de gestión. Tecnología y algoritmos. Procesamiento analítico en línea (OLAP). Big data. Entornos Hadoop o similares. Bases de datos NoSQL.
+### Minería de datos
+- Proceso **KDD** (descubrimiento de conocimiento) y metodología **CRISP-DM**.
+- Técnicas: clasificación (árboles de decisión), **clustering** (k-means), regresión, **reglas de asociación** (Apriori) y detección de anomalías.
+- Aplicaciones: detección de fraude, segmentación de clientes, previsión de demanda.
+### OLAP
+- Cubos, dimensiones y medidas; drill-down, roll-up, slice, dice. MOLAP, ROLAP, HOLAP. Lenguaje **MDX** para consultar cubos.
+### Big Data y Hadoop
+- **3 V**: volumen, velocidad y variedad (más veracidad y valor).
+- Hadoop: **HDFS**, **MapReduce** y YARN. **Spark** (en memoria), **Kafka** (streaming), Hive. **Data lake**.
+### NoSQL
+- **Teorema CAP**: no se pueden garantizar a la vez consistencia, disponibilidad y tolerancia a particiones. Ante una partición hay que elegir entre consistencia y disponibilidad.
+- **BASE** (consistencia eventual). Tipos: **clave-valor** (Redis), **documental** (MongoDB), **familias de columnas** (Cassandra) y **grafos** (Neo4j). **Sharding**.

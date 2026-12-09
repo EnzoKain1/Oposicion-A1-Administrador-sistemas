@@ -1,0 +1,34 @@
+## II.10
+### 8. Ampliación: detalles que suelen preguntarse
+- **Tratamiento del riesgo en MAGERIT v3:** **eliminar**, **mitigar** (reducir probabilidad o impacto), **compartir o transferir** y **financiar o aceptar**.
+- **NIST SP 800-30:** guía de evaluación de riesgos. Las herramientas **GRC** (*Governance, Risk and Compliance*) suelen mostrar los riesgos en un **mapa de calor**, una matriz que cruza probabilidad e impacto para priorizarlos.
+- **Ataques de suplantación:** IP *spoofing*, ARP *spoofing*, DNS *spoofing*, *phishing* y *pharming*. El **Smurf** es un ataque de **denegación de servicio**: envía ICMP a direcciones de difusión con la IP de la víctima falsificada.
+- **Keylogger:** su objetivo es la **interceptación y captura** de lo que se teclea, como contraseñas.
+- **Eavesdropping (escucha):** captar información, en claro o cifrada, **no destinada** a quien la capta.
+- **Benchmark:** medición del rendimiento con **cargas de trabajo representativas** para comparar sistemas. Su dificultad está en elegir una carga que represente la real.
+- **Control de cambios:** garantiza que **el código que pasa a producción está autorizado**, probado y registrado, y así mantiene la integridad de los sistemas.
+- Una instancia de un programa en ejecución es un **proceso**; un proceso puede tener varios hilos (*threads*).
+
+### 9. Profundización: MAGERIT y análisis de riesgos
+- **Conceptos:**
+  - **activo:** lo que tiene valor para la organización;
+  - **amenaza:** lo que puede pasar;
+  - **vulnerabilidad:** la debilidad;
+  - **impacto:** el daño si la amenaza se materializa;
+  - **riesgo:** la estimación de lo que puede ocurrir, que combina probabilidad e impacto;
+  - **salvaguarda:** la medida que reduce el riesgo, sea preventiva o limitadora del impacto;
+  - **riesgo residual:** el que queda tras aplicar las salvaguardas.
+- **MAGERIT v3 (2012)** tiene **tres libros**: I, «Método»; II, «Catálogo de elementos»; y III, «Guía de técnicas».
+- **Tipos de activos:**
+  - esenciales, es decir, la **información** y los **servicios**;
+  - arquitectura del sistema, datos, claves criptográficas, servicios, software, equipamiento hardware, comunicaciones, soportes de información, equipamiento auxiliar, instalaciones y personal.
+- **Dimensiones de valoración:** **disponibilidad**, **integridad**, **confidencialidad**, **autenticidad** y **trazabilidad**.
+- **Tipos de amenazas:** **desastres naturales** [N], de **origen industrial** [I], **errores y fallos no intencionados** [E] y **ataques intencionados** [A].
+- **Proceso:**
+  - 1. caracterizar los activos (identificar, ver dependencias y valorar);
+  - 2. caracterizar las amenazas (identificar y valorar su degradación y frecuencia);
+  - 3. caracterizar las salvaguardas;
+  - 4. estimar el **impacto** y el **riesgo**, primero **potencial** (sin salvaguardas) y después **residual**.
+- **Análisis cualitativo y cuantitativo:** el **cualitativo** usa escalas (bajo, medio, alto). El **cuantitativo** usa valores monetarios: la **pérdida esperada única** (SLE) es el valor del activo por el factor de exposición, y la **pérdida anual esperada** (ALE) es la SLE por la tasa anual de ocurrencia (ARO).
+- **Herramienta:** **PILAR** del CCN, con sus versiones reducidas μPILAR, RMAT, EAR y PILAR Basic.
+- **Otros marcos y metodologías:** **ISO/IEC 27005**, **ISO 31000** (gestión del riesgo en general), **NIST SP 800-30**, OCTAVE, CRAMM, EBIOS (Francia) y **FAIR** (cuantitativo).

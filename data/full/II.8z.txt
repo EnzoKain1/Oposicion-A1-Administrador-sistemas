@@ -1,0 +1,80 @@
+## II.8
+### 9. Ampliación: detalles que suelen preguntarse
+#### 9.1. Ejercicios de subredes resueltos
+- **Método rápido:** el **tamaño del bloque** es 256 menos el valor de la máscara en el octeto interesante. La red es el múltiplo del bloque inmediatamente inferior a la IP, y el broadcast es la red más el bloque menos 1.
+- **10.110.27.45/27:** máscara 255.255.255.224 y bloque de 32. Red **10.110.27.32**, broadcast **10.110.27.63** y hosts del .33 al .62.
+- **128.0.235.56/27:** máscara 255.255.255.224, red 128.0.235.32 y broadcast 128.0.235.63.
+- **171.25.63.87/17:** máscara **255.255.128.0** y wildcard **0.0.127.255**. Red 171.25.0.0 y broadcast 171.25.127.255.
+- **128.100.3.10/20:** máscara **255.255.240.0** y 2¹² = **4.096 direcciones** (4.094 hosts útiles). Red 128.100.0.0.
+- **132.90.132.5 con 255.255.240.0:** bloque de 16 en el tercer octeto, así que la red es **132.90.128.0** y la IP es el host «4.5» de esa subred.
+- **Broadcast 95.26.35.159:** si es una /27 (bloque de 32), la red es **95.26.35.128/27**.
+- **Wildcard:** es el complemento de la máscara (255 menos cada octeto). Se usa en ACL y en OSPF.
+#### 9.2. Clases y direcciones especiales IPv4
+- Clase **A**: 1-126 (primer bit 0). Clase **B**: **128-191** (bits 10). Clase **C**: 192-223 (bits 110), con broadcast de red **x.x.x.255** y máscara /24. Clase **D**: 224-239 (multidifusión). Clase **E**: 240-255 (experimental).
+- **0.0.0.0:** «esta red/este host». La usa un equipo **al arrancar** cuando aún no tiene IP (por ejemplo, en DHCPDISCOVER) y, en tablas de rutas, indica la **ruta por defecto**.
+- **DHCP (DORA):** el cliente envía un **DHCPDISCOVER en difusión** desde 0.0.0.0 a 255.255.255.255, y después llegan **Offer**, **Request** y **Ack**.
+#### 9.3. IPv6
+- Tipos de direcciones: **unicast, multicast y anycast**. **No existe el broadcast**.
+- Se pueden comprimir los ceros con «::» **una sola vez** por dirección: `2022::0ab7::1528:67bb` es incorrecta.
+- **Cabeceras de extensión:** salto a salto (*Hop-by-Hop*), **enrutamiento** (*Routing*), fragmentación, opciones de destino, autenticación (AH) y ESP.
+#### 9.4. Transporte y otros protocolos
+- **TCP «Data Offset»:** longitud de la cabecera en palabras de 32 bits, es decir, **dónde empiezan los datos**.
+- Protocolos de la capa de transporte: TCP, UDP, SCTP, DCCP, **RDS (Reliable Datagram Sockets)** y QUIC (sobre UDP). **HTTP/3 usa QUIC**.
+- **Control de congestión:** arranque lento, evitación de congestión, retransmisión y recuperación rápidas, RED y ECN. El **vector de distancias** es un tipo de algoritmo de **encaminamiento**, no de control de congestión.
+- **RDP (Remote Desktop Protocol):** protocolo de escritorio remoto de Microsoft, basado en la familia **T.120** de la UIT. Usa el **puerto 3389**.
+- **Nmap:** herramienta para **descubrir equipos, puertos y servicios** de una red y hacer auditorías de seguridad.
+- **PLC (Packet Loss Concealment):** algoritmo de **ocultación de pérdida de paquetes** en VoIP.
+- **ATM:** la capa **AAL** (*ATM Adaptation Layer*) hace la convergencia y la segmentación y reensamblado (SAR). Por debajo están la capa ATM y la física.
+- **IP móvil (IPv4):** la *care-of address* puede ser **del agente foráneo** (FA CoA) o **co-ubicada** (*co-located* CoA), que el propio nodo móvil obtiene, por ejemplo, por DHCP.
+- **Puntos neutros (IXP):** permiten interconectar las redes de distintos proveedores de forma eficiente y local. En España, **ESPANIX** y **CATNIX**.
+- **ICMP:** protocolo de **control y notificación de errores** de la capa de red. Lo usan ping (echo request/reply) y traceroute (tiempo excedido).
+
+### 10. Profundización: datos de referencia de los protocolos
+#### 10.1. Puertos bien conocidos
+- **Rangos de puertos:** bien conocidos 0-1023, registrados 1024-49151 y dinámicos o efímeros 49152-65535.
+- **Transferencia y acceso remoto:** FTP 20 (datos) y 21 (control); **SSH/SFTP 22**; Telnet 23; TFTP 69 (UDP); RDP 3389.
+- **Correo:** **SMTP 25**; envío autenticado 587; SMTPS 465; **POP3 110** y POP3S 995; **IMAP 143** e IMAPS 993.
+- **Web:** **HTTP 80**, **HTTPS 443** (y HTTP/3 sobre UDP 443).
+- **Infraestructura de red:** **DNS 53** (UDP y TCP); DNS sobre TLS 853; **DHCP 67/68** (UDP); **NTP 123** (UDP); **SNMP 161** y traps 162 (UDP); syslog 514 (UDP); BGP 179 (TCP).
+- **Directorio e identidad:** Kerberos 88; **LDAP 389** y LDAPS 636; RADIUS 1812/1813 (UDP); TACACS+ 49 (TCP).
+- **Ficheros y bases de datos:** SMB/CIFS 445; NFS 2049; SQL Server 1433; Oracle 1521; MySQL 3306; PostgreSQL 5432.
+- **Voz y mensajería:** **SIP 5060** (5061 con TLS); MQTT 1883 (8883 con TLS); CoAP 5683.
+#### 10.2. Cabeceras
+- **Campos de la cabecera IPv4:**
+  - versión, IHL (longitud de cabecera), DSCP/ECN (antes ToS) y longitud total;
+  - identificación, banderas (**DF**, no fragmentar, y **MF**, más fragmentos) y desplazamiento de fragmento;
+  - **TTL**, **protocolo** (1 ICMP, 6 TCP, 17 UDP, 50 ESP, 51 AH, 89 OSPF), suma de comprobación de la cabecera, direcciones de origen y destino, y opciones.
+- **Cabecera IPv6** (fija, de 40 bytes): versión, clase de tráfico, **etiqueta de flujo**, longitud de la carga, **siguiente cabecera**, **límite de saltos** y direcciones de 128 bits. No tiene suma de comprobación. **Solo fragmenta el origen**, que usa el descubrimiento de la MTU de la ruta. La MTU mínima es **1280 bytes**.
+- **Cabecera TCP:**
+  - puertos de origen y destino, número de secuencia, número de acuse (ACK), *data offset* y banderas (**URG, ACK, PSH, RST, SYN, FIN**, más ECE y CWR);
+  - ventana, suma de comprobación y puntero urgente.
+- **Estados de TCP:** LISTEN, SYN-SENT, SYN-RECEIVED, **ESTABLISHED**, FIN-WAIT-1 y FIN-WAIT-2, CLOSE-WAIT, LAST-ACK y **TIME-WAIT**, que dura 2 MSL para absorber segmentos retrasados.
+- **Control de congestión TCP:**
+  - **arranque lento**, con crecimiento exponencial hasta el umbral;
+  - **evitación de congestión**, con crecimiento aditivo y reducción multiplicativa (AIMD);
+  - **retransmisión rápida**, al recibir tres ACK duplicados;
+  - **recuperación rápida**.
+
+  Algoritmos: Tahoe, Reno, **CUBIC** (por defecto en Linux) y **BBR** (Google).
+#### 10.3. Direcciones IPv6 especiales y mensajes de control
+- **Direcciones IPv6 especiales:**
+  - **::/128**, no especificada, y **::1/128**, *loopback*;
+  - **2000::/3**, unicast global;
+  - **fe80::/10**, enlace local, y **fc00::/7**, únicas locales;
+  - **ff00::/8**, multidifusión;
+  - **2001:db8::/32**, para documentación;
+  - **::ffff:0:0/96**, IPv4 mapeadas.
+
+  El identificador de interfaz puede generarse con **EUI-64** a partir de la MAC o de forma aleatoria por privacidad (RFC 4941).
+- **ICMP**, tipos más preguntados:
+  - **0**, respuesta de eco;
+  - **3**, destino inalcanzable (por ejemplo, el código 4 indica «fragmentación necesaria con DF activado»);
+  - 5, redirección;
+  - **8**, solicitud de eco;
+  - **11**, tiempo excedido.
+- **ARP:** la solicitud va en **difusión** y la respuesta en **unidifusión**. El **ARP gratuito** anuncia la propia IP o detecta duplicados. El **proxy ARP** responde en nombre de otro equipo. **RARP** (en desuso) obtiene la IP a partir de la MAC.
+- **DNS:**
+  - **Registros:** A, **AAAA**, CNAME, **MX**, **NS**, **PTR** (inverso, en in-addr.arpa e ip6.arpa), **SOA** (autoridad de la zona, con número de serie y temporizadores), **TXT** (SPF, DKIM, verificaciones), **SRV** y **CAA** (autoridades de certificación autorizadas).
+  - **Resolución:** el cliente pide al resolutor de forma **recursiva** y el resolutor consulta de forma **iterativa** a la raíz, al TLD y a los autoritativos.
+  - **Transferencias de zona:** **AXFR** (completa) e **IXFR** (incremental), por **TCP**.
+  - **DNS cifrado:** DoT (853) y DoH (443).

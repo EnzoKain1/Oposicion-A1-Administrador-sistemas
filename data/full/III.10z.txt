@@ -1,0 +1,36 @@
+## III.10
+### 7. Ampliación: detalles que suelen preguntarse
+- **JAAS:** la interfaz `javax.security.auth.spi.LoginModule` define cinco métodos: **initialize, login, commit, abort y logout**.
+- **Arquitectura de JSF:** componentes de interfaz (UI Components), renderizadores (*renderers*), validadores, conversores, eventos y *listeners*, *managed beans* (hoy beans CDI), reglas de navegación y el ciclo de vida de la petición en **seis fases**.
+- **Métodos de `Session` en Hibernate:** save, persist, update, merge, saveOrUpdate, delete, get, load, flush, refresh, evict, beginTransaction y createQuery. No existe `store()`.
+
+### 8. Profundización: Java y Jakarta EE
+- **Plataformas Java:** **Java SE** (estándar), **Jakarta EE** (empresarial, antes Java EE y J2EE; en la Eclipse Foundation desde 2017-2018) y Java ME (dispositivos). La **JVM** ejecuta *bytecode*. El **JDK** incluye el JRE y las herramientas: javac, java, jar, javadoc y jshell.
+- **Versiones LTS de Java:** 8, 11, 17, 21 y 25 (septiembre de 2025). Desde Java 9 hay versiones cada seis meses. Novedades destacadas:
+  - **módulos** (JPMS), en Java 9;
+  - `var`, en Java 10;
+  - *records*, en Java 16;
+  - clases selladas, en Java 17;
+  - **hilos virtuales** (*Project Loom*), en Java 21.
+- **Especificaciones clave de Jakarta EE:**
+  - **Servlet**, **Jakarta Faces** (JSF), Jakarta Pages (JSP) y Expression Language;
+  - **CDI** (contextos e inyección de dependencias), **Enterprise Beans** (EJB: sin estado, con estado, *singleton* y dirigidos por mensajes), **Persistence** (JPA), **Transactions** (JTA);
+  - **Messaging** (JMS), **RESTful Web Services** (JAX-RS), **XML Web Services** (JAX-WS), **JSON-P** y **JSON-B**;
+  - **Bean Validation**, **Security**, **Batch**, **Mail**, **Connectors** (JCA) y WebSocket.
+- **Perfiles de Jakarta EE:** *Platform* (completo), **Web Profile** y **Core Profile** (para microservicios). **MicroProfile** se especializa en microservicios: configuración, salud, métricas, tolerancia a fallos y OpenAPI.
+- **Empaquetado:**
+  - **JAR** (bibliotecas y EJB);
+  - **WAR** (aplicación web, con `WEB-INF/web.xml`);
+  - **EAR** (aplicación empresarial que agrupa JAR y WAR, con `application.xml`);
+  - **RAR** (adaptadores de recursos).
+- **Servidores:**
+  - completos: **WildFly** y JBoss EAP, **Payara**, GlassFish, **Open Liberty** y WebSphere Liberty, WebLogic;
+  - **Tomcat** y Jetty son **contenedores de servlets**, no servidores Jakarta EE completos.
+- **Frameworks:** **Spring** (inversión de control e inyección de dependencias, Spring MVC, Spring Data, Spring Security), **Spring Boot** (autoconfiguración y servidor embebido), Quarkus y Micronaut (nativos de la nube, compilación nativa con GraalVM), **Hibernate** (ORM, implementación de referencia de JPA), Struts y PrimeFaces.
+- **JPA:**
+  - anotaciones `@Entity`, `@Id`, `@Table`, `@OneToMany`, `@ManyToOne` y `@ManyToMany`;
+  - el `EntityManager` (persist, merge, remove y find) y el **contexto de persistencia**;
+  - estados de una entidad: nueva, gestionada, separada y eliminada;
+  - consultas en **JPQL** y con la API Criteria;
+  - carga **LAZY** o EAGER, y el problema N+1.
+- **Seguridad:** JAAS, **Jakarta Security** (`HttpAuthenticationMechanism`, almacenes de identidad), roles declarativos (`@RolesAllowed`) y programáticos, autenticación BASIC, FORM, CLIENT-CERT y DIGEST, e integración con **OAuth2/OIDC** y **SAML**, por ejemplo con Keycloak.

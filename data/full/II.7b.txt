@@ -1,0 +1,153 @@
+## II.7
+### 3. Contenedores
+#### 3.1. Concepto
+Un **contenedor** es una unidad estándar de software que **empaqueta una aplicación junto con todas sus dependencias** (bibliotecas, entorno de ejecución, configuración) para que se ejecute de forma **aislada, portable y reproducible** en cualquier entorno: el portátil del desarrollador, un servidor local o la nube ("funciona en mi máquina" deja de ser un problema).
+
+A diferencia de las **máquinas virtuales**, que virtualizan el hardware e incluyen un sistema operativo invitado completo sobre un hipervisor, los contenedores **virtualizan a nivel del sistema operativo** y **comparten el núcleo del anfitrión**. Por ello son mucho más **ligeros** (megabytes frente a gigabytes), **arrancan en segundos o milisegundos** y permiten una **densidad** mucho mayor por servidor. A cambio, el **aislamiento** es menor (comparten núcleo) y los contenedores Linux solo pueden ejecutarse sobre un núcleo Linux (y los de Windows, sobre Windows).
+
+#### 3.2. Base tecnológica (Linux)
+- **Espacios de nombres** (*namespaces*): aíslan lo que ve cada contenedor: identificadores de procesos (**PID**), red (**net**), puntos de montaje (**mnt**), comunicación entre procesos (**IPC**), nombre del equipo (**UTS**), usuarios (**user**, que permite ejecutar como root dentro del contenedor sin serlo en el anfitrión) y **cgroup**.
+- **Grupos de control** (*cgroups*, versión 2): **limitan y contabilizan los recursos** (CPU, memoria, E/S, número de procesos) que puede usar cada contenedor.
+- **Sistemas de ficheros por capas** (*union file systems*, como **OverlayFS**): las imágenes se componen de **capas de solo lectura** superpuestas, y cada contenedor añade una **capa escribible** propia, con copia en escritura. Las capas se comparten entre imágenes, ahorrando espacio.
+- **Mecanismos de seguridad**: *capabilities* de Linux (reducir los privilegios de root), **seccomp** (filtrado de llamadas al sistema), **SELinux/AppArmor**.
+- **Historia**: chroot (1979), FreeBSD Jails (2000), Solaris Zones, OpenVZ, **LXC** (2008) y **Docker** (2013), que popularizó los contenedores al facilitar su construcción, distribución y ejecución.
+
+#### 3.3. Imágenes y registros
+- **Imagen**: plantilla **inmutable** de solo lectura, formada por capas, a partir de la cual se crean los contenedores. Se identifica por un nombre, una **etiqueta** (*tag*, como `nginx:1.27`) y un **resumen criptográfico** (*digest*) que garantiza su contenido exacto.
+- **Contenedor**: **instancia en ejecución** de una imagen, con su capa escribible, que es **efímera**: los datos que deban persistir se guardan en **volúmenes**.
+- **Dockerfile**: fichero de texto con las instrucciones para construir una imagen: `FROM` (imagen base), `RUN` (ejecutar órdenes durante la construcción), `COPY`/`ADD` (copiar ficheros), `WORKDIR`, `ENV` (variables), `EXPOSE` (puertos), `USER` (usuario de ejecución), `ENTRYPOINT` y `CMD` (proceso que se ejecuta al arrancar). Buenas prácticas: imágenes base **mínimas** (Alpine, *distroless*, imágenes reforzadas), **construcciones multietapa** (*multi-stage builds*: compilar en una etapa y copiar solo el resultado a la imagen final), no ejecutar como **root**, un proceso por contenedor, no incluir secretos en la imagen, fijar versiones y aprovechar la caché de capas.
+- **Registro de imágenes**: repositorio donde se almacenan y distribuyen las imágenes: **Docker Hub** (público), registros de la nube (Amazon ECR, Azure Container Registry, Google Artifact Registry), GitHub Container Registry, **Harbor** (de código abierto, con análisis de vulnerabilidades y firma), Quay.
+- **Estándares de la Open Container Initiative (OCI)** (Linux Foundation, 2015): especificación de la **imagen** (*image-spec*), del **entorno de ejecución** (*runtime-spec*) y de la **distribución** (*distribution-spec*), que garantizan la interoperabilidad entre herramientas.
+
+#### 3.4. Motores y entornos de ejecución
+- **Docker Engine**: demonio (`dockerd`) con cliente de línea de órdenes (`docker build`, `docker run`, `docker ps`, `docker push`…) y **Docker Compose** para definir y ejecutar aplicaciones de **varios contenedores** en un único equipo mediante un fichero YAML.
+- **Podman** (Red Hat): alternativa compatible con Docker, **sin demonio** y capaz de ejecutar contenedores **sin privilegios de root** (*rootless*); **Buildah** y **Skopeo** para construir y copiar imágenes.
+- **Entornos de ejecución de alto nivel** compatibles con la interfaz **CRI** de Kubernetes: **containerd** (CNCF) y **CRI-O**. **De bajo nivel**: **runc** (implementación de referencia OCI), crun.
+- **Entornos de aislamiento reforzado**: **gVisor** (núcleo en espacio de usuario), **Kata Containers** y **Firecracker** (microVM ligeras), para cargas multiinquilino o no confiables.
+- **Contenedores de Windows**, con aislamiento de proceso o Hyper-V.
+
+#### 3.5. Seguridad de los contenedores
+- **Imágenes**: usar imágenes de fuentes confiables y mínimas, **análisis de vulnerabilidades** (Trivy, Grype, Clair), **firma y verificación** de imágenes (**Sigstore/Cosign**, Notary), generación de la **lista de materiales del software** (**SBOM**, en formatos SPDX o CycloneDX) y **procedencia** de la construcción (marco **SLSA**).
+- **Ejecución**: no ejecutar como root, sistema de ficheros de solo lectura, eliminar *capabilities*, perfiles seccomp, limitar recursos, no montar el *socket* de Docker.
+- **Orquestador**: políticas de admisión (**Kyverno**, OPA Gatekeeper, *Pod Security Admission*), control de acceso basado en roles (**RBAC**), **políticas de red** para segmentar el tráfico entre pods, cifrado de los secretos, auditoría.
+- **Detección en tiempo de ejecución**: **Falco** y herramientas basadas en eBPF.
+- **Guías**: **CIS Benchmarks** de Docker y Kubernetes, **NIST SP 800-190** (guía de seguridad de contenedores de aplicaciones), guías del **CCN-CERT** sobre seguridad en contenedores y Kubernetes, y el modelo **4C** de la seguridad nativa de la nube (*Cloud, Cluster, Container, Code*).
+
+### 4. Orquestación de contenedores: Kubernetes
+#### 4.1. Necesidad de la orquestación
+Ejecutar cientos o miles de contenedores en un clúster de servidores requiere un **orquestador** que automatice: la **planificación** (decidir en qué nodo se ejecuta cada contenedor según los recursos), el **despliegue** y las **actualizaciones**, el **escalado**, el **autorreparado** (reiniciar o reubicar los contenedores que fallan), el **descubrimiento de servicios** y el **balanceo de carga**, la gestión del **almacenamiento** persistente, de la **configuración** y de los **secretos**, y el **aislamiento** entre aplicaciones.
+
+Orquestadores: **Kubernetes** (el estándar de facto), Docker Swarm (integrado en Docker, más sencillo), HashiCorp Nomad y, históricamente, Apache Mesos.
+
+#### 4.2. Kubernetes: origen y arquitectura
+**Kubernetes** (abreviado **K8s**; del griego "timonel") es una plataforma de **código abierto** para automatizar el **despliegue, el escalado y la gestión de aplicaciones en contenedores**. Fue creado por **Google** a partir de su experiencia con el sistema interno **Borg**, publicado en **2014** y donado a la **Cloud Native Computing Foundation (CNCF)**, de la que fue el primer proyecto graduado. Se publican unas tres versiones al año.
+
+Su principio fundamental es el **modelo declarativo**: el usuario describe en ficheros **YAML** (manifiestos) el **estado deseado** de la aplicación, y Kubernetes trabaja continuamente, mediante **bucles de reconciliación** de sus **controladores**, para que el **estado real** coincida con el deseado.
+
+**Arquitectura de un clúster**:
+- **Plano de control** (*control plane*, antes nodo maestro), normalmente replicado para alta disponibilidad:
+  - **kube-apiserver**: **servidor de API REST**, punto de entrada único para todas las operaciones (usuarios con `kubectl`, componentes internos), que valida y persiste los objetos.
+  - **etcd**: almacén **clave-valor** distribuido y consistente (algoritmo de consenso **Raft**) que guarda **todo el estado del clúster**.
+  - **kube-scheduler**: **planificador** que asigna los pods a los nodos según los recursos solicitados, las restricciones, las afinidades y las tolerancias.
+  - **kube-controller-manager**: ejecuta los **controladores** (de réplicas, de nodos, de *endpoints*, de cuentas de servicio…).
+  - **cloud-controller-manager**: integra el clúster con el proveedor de nube (balanceadores, volúmenes).
+- **Nodos de trabajo** (*worker nodes*), que ejecutan las cargas:
+  - **kubelet**: agente que se comunica con el plano de control y garantiza que los contenedores de los pods asignados al nodo estén en ejecución y sanos.
+  - **kube-proxy**: mantiene las reglas de red (iptables, IPVS) que implementan los **Services** (o sus funciones las asume un plugin de red basado en eBPF como Cilium).
+  - **Entorno de ejecución de contenedores** compatible con **CRI** (containerd, CRI-O). Kubernetes dejó de soportar Docker Engine directamente (*dockershim*) en la versión 1.24 (2022), aunque las imágenes creadas con Docker siguen funcionando.
+- **Complementos**: **DNS** del clúster (CoreDNS), plugin de red **CNI** (Calico, Cilium, Flannel), controladores de almacenamiento **CSI**, panel de control, métricas.
+
+#### 4.3. Objetos de Kubernetes
+- **Pod**: la **unidad mínima de despliegue**; uno o varios contenedores que comparten red (una dirección IP) y almacenamiento, y se planifican juntos en el mismo nodo. Los pods son **efímeros**.
+- **ReplicaSet**: garantiza que haya un **número determinado de réplicas** de un pod en ejecución.
+- **Deployment**: gestiona aplicaciones **sin estado**: crea y actualiza los ReplicaSet, y permite **actualizaciones progresivas** (*rolling updates*) y **reversiones** (*rollback*) a versiones anteriores.
+- **StatefulSet**: para aplicaciones **con estado** (bases de datos, colas), con identidad de red estable, orden de despliegue y almacenamiento persistente por réplica.
+- **DaemonSet**: ejecuta una copia de un pod en **cada nodo** (agentes de registros, monitorización, red).
+- **Job** (tarea que se ejecuta hasta completarse) y **CronJob** (tareas programadas).
+- **Service**: proporciona una **dirección IP y un nombre DNS estables** y **balancea la carga** entre los pods que cumplen un **selector de etiquetas**. Tipos: **ClusterIP** (interno, por defecto), **NodePort** (expone un puerto en cada nodo), **LoadBalancer** (crea un balanceador externo del proveedor de nube) y **ExternalName**.
+- **Ingress** y la nueva **Gateway API**: gestionan el **acceso HTTP/HTTPS externo** a los Services, con enrutamiento por nombre de host y ruta y terminación TLS, mediante un **controlador** (NGINX Ingress, Traefik, HAProxy, Envoy Gateway).
+- **ConfigMap** (configuración no sensible) y **Secret** (datos sensibles, como contraseñas o certificados; codificados en base64 y, recomendablemente, **cifrados en etcd** o gestionados con un almacén externo).
+- **Volúmenes**, **PersistentVolume (PV)**, **PersistentVolumeClaim (PVC)** (solicitud de almacenamiento por parte de un pod) y **StorageClass** (aprovisionamiento dinámico).
+- **Namespace**: partición **lógica** del clúster para separar entornos, equipos o aplicaciones, con **cuotas de recursos** y permisos propios.
+- **Etiquetas** (*labels*) y **selectores** para agrupar y seleccionar objetos; **anotaciones** para metadatos.
+- **Recursos de seguridad**: ServiceAccount, **Role/ClusterRole** y **RoleBinding** (RBAC), **NetworkPolicy** (reglas de tráfico entre pods).
+- **Definiciones de recursos personalizados** (CRD) y **operadores**: amplían Kubernetes con nuevos tipos de objetos y controladores que automatizan la gestión de aplicaciones complejas (por ejemplo, un operador de PostgreSQL que gestiona réplicas y copias de seguridad).
+
+#### 4.4. Herramientas y distribuciones
+- **kubectl**: cliente de línea de órdenes (`kubectl apply -f`, `get`, `describe`, `logs`, `exec`, `scale`, `rollout`).
+- **Helm**: **gestor de paquetes** de Kubernetes; empaqueta las aplicaciones en **charts** (plantillas de manifiestos parametrizables con valores). **Kustomize**: personalización de manifiestos sin plantillas, integrado en kubectl.
+- **Distribuciones y plataformas**: **Red Hat OpenShift** (plataforma empresarial sobre Kubernetes, con seguridad reforzada, herramientas de desarrollo y CI/CD, muy usada en la Administración), **Rancher/SUSE**, VMware Tanzu, Charmed Kubernetes; distribuciones ligeras (**k3s**, MicroK8s, k0s) para *edge* y pruebas, y entornos locales (minikube, kind).
+- **Servicios gestionados en la nube**: **Amazon EKS**, **Azure AKS**, **Google GKE**, Oracle OKE; y opciones *serverless* de contenedores (AWS Fargate, Azure Container Apps, Google Cloud Run).
+- **Certificaciones de la CNCF**: CKA (administrador), CKAD (desarrollador), CKS (seguridad).
+
+### 5. Despliegue
+#### 5.1. DevOps e integración y entrega continuas
+**DevOps** es una cultura y un conjunto de prácticas que integran el **desarrollo** (*Dev*) y las **operaciones** (*Ops*) para entregar software de forma **rápida, frecuente y fiable**, mediante la **colaboración**, la **automatización**, la medición y la mejora continua. El modelo **CALMS** resume sus pilares: cultura, automatización, *lean*, medición y compartir. Las **métricas DORA** miden su rendimiento: **frecuencia de despliegue**, **tiempo de entrega de los cambios**, **tasa de fallos de los cambios** y **tiempo de recuperación** del servicio. **DevSecOps** integra la **seguridad** en todas las fases ("desplazar la seguridad a la izquierda", *shift left*).
+
+- **Integración continua (CI)**: los desarrolladores integran su código en el repositorio común **varias veces al día**; cada integración desencadena automáticamente la **compilación** y las **pruebas** (unitarias, de integración, análisis estático y de seguridad), detectando los errores pronto.
+- **Entrega continua (CD, *Continuous Delivery*)**: el software está siempre en un estado **desplegable**; cada cambio que supera la tubería se prepara automáticamente para producción, pero el paso a producción requiere una **aprobación manual**.
+- **Despliegue continuo** (*Continuous Deployment*): cada cambio que supera todas las pruebas se despliega **automáticamente en producción**, sin intervención humana.
+- **Tubería de despliegue** (*pipeline*): construcción de la imagen de contenedor, pruebas, análisis de seguridad (SAST, SCA, análisis de la imagen), publicación en el registro, despliegue en los entornos sucesivos (desarrollo, pruebas, preproducción, producción) y verificación.
+- **Herramientas**: **Jenkins**, **GitLab CI/CD**, **GitHub Actions**, **Azure DevOps**, Tekton, CircleCI; **Argo CD** y **Flux** para **GitOps** (el repositorio Git es la **fuente única de verdad** del estado deseado del clúster, y un agente lo sincroniza automáticamente y corrige las desviaciones); **Terraform** y **Ansible** para la infraestructura como código.
+- **Infraestructura inmutable**: en lugar de modificar los servidores o contenedores en ejecución, se **sustituyen** por versiones nuevas construidas desde cero, lo que evita la deriva de configuración.
+
+#### 5.2. Estrategias de despliegue
+- **Recreación** (*recreate*): se detiene la versión antigua y se arranca la nueva; provoca una **interrupción** del servicio.
+- **Actualización progresiva** (*rolling update*): las instancias se sustituyen **gradualmente**, de forma que siempre haya instancias disponibles; es la estrategia por defecto de los Deployment de Kubernetes (parámetros `maxSurge` y `maxUnavailable`).
+- **Azul-verde** (*blue-green*): se mantienen **dos entornos idénticos**; la nueva versión se despliega en el inactivo (verde), se prueba y se **conmuta todo el tráfico** de golpe; la reversión es inmediata volviendo al entorno azul. Requiere el doble de recursos.
+- **Canario** (*canary*): la nueva versión se despliega para un **pequeño porcentaje** de usuarios o del tráfico; si las métricas son correctas, se amplía progresivamente hasta el 100 %. Herramientas: Argo Rollouts, Flagger, malla de servicios.
+- **Pruebas A/B**: se ofrecen distintas versiones a distintos grupos de usuarios para comparar su comportamiento de negocio.
+- **Despliegue en sombra** (*shadow*): la nueva versión recibe una copia del tráfico real sin afectar a los usuarios.
+- **Interruptores de funcionalidades** (*feature flags/toggles*): permiten activar o desactivar funcionalidades en tiempo de ejecución sin desplegar, separando el despliegue de la publicación.
+
+#### 5.3. Plataformas y computación sin servidor
+- **Ingeniería de plataformas** (*platform engineering*): equipos que construyen una **plataforma interna de desarrollo** (IDP) con "caminos asfaltados" (*golden paths*) de autoservicio, para que los equipos de desarrollo desplieguen sin gestionar la complejidad de la infraestructura (portales como **Backstage**).
+- **Sin servidor** (*serverless*) y **funciones como servicio** (FaaS): AWS Lambda, Azure Functions, Google Cloud Functions; en Kubernetes, **Knative** y OpenFaaS, que permiten **escalar a cero** las cargas sin tráfico.
+
+### 6. Monitorización y observabilidad
+#### 6.1. De la monitorización a la observabilidad
+- **Monitorización**: recogida y análisis de métricas y comprobaciones predefinidas para saber **si el sistema funciona** y alertar de los problemas conocidos.
+- **Observabilidad**: capacidad de **comprender el estado interno** de un sistema a partir de los datos que genera, permitiendo investigar problemas **desconocidos** de antemano. Es imprescindible en los sistemas distribuidos, donde una petición atraviesa muchos servicios.
+
+#### 6.2. Los tres pilares de la observabilidad
+- **Métricas**: valores numéricos agregados a lo largo del tiempo (uso de CPU y memoria, número de peticiones, errores, latencia). Herramientas: **Prometheus** (base de datos de series temporales de la CNCF, que **extrae** periódicamente las métricas de los servicios —modelo *pull*— y dispone del lenguaje de consulta **PromQL** y del gestor de alertas **Alertmanager**), con **Grafana** para la visualización en cuadros de mando; Thanos o Mimir para almacenamiento a largo plazo.
+- **Registros** (*logs*): eventos discretos con información detallada. En contenedores, las aplicaciones escriben en la salida estándar y un agente (**Fluent Bit**, Fluentd, Vector, Promtail) los recoge y envía a un sistema **centralizado**: pila **ELK/Elastic Stack** (**Elasticsearch**, **Logstash**, **Kibana**), **OpenSearch**, **Grafana Loki**, Splunk. Buenas prácticas: **registros estructurados** (JSON) e inclusión del **identificador de correlación** de la petición.
+- **Trazas distribuidas** (*distributed tracing*): siguen el recorrido de una petición a través de todos los servicios que atraviesa; cada traza se compone de **tramos** (*spans*) con su duración, lo que permite localizar los cuellos de botella y los errores. El contexto de la traza se propaga en las cabeceras (estándar **W3C Trace Context**). Herramientas: **Jaeger**, Zipkin, Grafana Tempo.
+- Se añaden a menudo los **perfiles** continuos (*profiling*) y los **eventos**.
+- **OpenTelemetry** (CNCF): estándar abierto e independiente del fabricante, con API, SDK y un **recolector** (*collector*) para instrumentar las aplicaciones y generar, recoger y exportar **métricas, registros y trazas**; se ha convertido en el estándar de la industria.
+- **Plataformas comerciales de observabilidad y APM** (*Application Performance Monitoring*): Datadog, Dynatrace, New Relic, Elastic Observability, Splunk, soluciones de los proveedores de nube (CloudWatch, Azure Monitor, Google Cloud Operations).
+
+#### 6.3. Métodos, salud y fiabilidad
+- **Señales doradas** (*golden signals*, Google SRE): **latencia**, **tráfico**, **errores** y **saturación**.
+- **Método RED** para servicios (*Rate, Errors, Duration*: tasa de peticiones, errores y duración) y **método USE** para recursos (*Utilization, Saturation, Errors*).
+- **Sondas de salud** en Kubernetes: **liveness probe** (comprueba si el contenedor está vivo; si falla, se **reinicia**), **readiness probe** (comprueba si está **preparado para recibir tráfico**; si falla, se retira del balanceo del Service) y **startup probe** (para aplicaciones de arranque lento). Pueden ser peticiones HTTP, conexiones TCP, órdenes o gRPC.
+- **Ingeniería de fiabilidad del sitio** (*Site Reliability Engineering*, **SRE**, Google): aplica la ingeniería de software a las operaciones. Define **SLI** (*Service Level Indicators*: indicadores medidos, como el porcentaje de peticiones correctas), **SLO** (*Service Level Objectives*: objetivos internos para los SLI, como un 99,9 % de disponibilidad) y **SLA** (*Service Level Agreements*: compromisos contractuales con consecuencias). El **presupuesto de errores** (100 % menos el SLO) determina cuánto riesgo puede asumirse en los cambios.
+- **Gestión de alertas** e incidentes: alertas basadas en síntomas y en el consumo del presupuesto de errores, guardias, análisis posteriores sin culpables (*blameless postmortems*).
+- **Ingeniería del caos** (*chaos engineering*, Netflix con Chaos Monkey): introducir fallos controlados en producción para verificar la resiliencia (Chaos Mesh, LitmusChaos).
+
+### 7. Escalado
+#### 7.1. Tipos de escalado
+- **Escalado horizontal** (*scale out/in*): añadir o quitar **instancias** (réplicas) de un servicio. Es el escalado natural de los microservicios sin estado.
+- **Escalado vertical** (*scale up/down*): aumentar o reducir los **recursos** (CPU, memoria) de cada instancia.
+- **Escalado del clúster**: añadir o quitar **nodos** de la infraestructura.
+- **Escalado manual** frente a **automático** (*autoscaling*), reactivo (según las métricas) o **predictivo** (anticipando la demanda).
+
+#### 7.2. Escalado automático en Kubernetes
+- **Peticiones y límites de recursos** (*requests* y *limits*): cada contenedor declara los recursos que **solicita** (garantizados, usados por el planificador) y el **máximo** que puede consumir (si supera el límite de memoria, se termina; el de CPU se restringe). Determinan la **clase de calidad de servicio** del pod (Guaranteed, Burstable, BestEffort).
+- **Horizontal Pod Autoscaler (HPA)**: ajusta automáticamente el **número de réplicas** de un Deployment o StatefulSet según el uso de **CPU o memoria** (obtenido del *Metrics Server*) o según **métricas personalizadas** y externas (peticiones por segundo, longitud de una cola).
+- **Vertical Pod Autoscaler (VPA)**: ajusta automáticamente las **peticiones y límites de recursos** de los contenedores según su consumo real.
+- **Cluster Autoscaler** y **Karpenter**: añaden o eliminan **nodos** del clúster cuando hay pods que no pueden planificarse por falta de recursos o cuando hay nodos infrautilizados.
+- **KEDA** (*Kubernetes Event-Driven Autoscaling*, CNCF): escalado dirigido por **eventos** (mensajes en una cola de Kafka o RabbitMQ, métricas de Prometheus), incluido el **escalado a cero**.
+- **Presupuestos de interrupción de pods** (*PodDisruptionBudget*): garantizan un número mínimo de réplicas disponibles durante los mantenimientos.
+
+#### 7.3. Requisitos para escalar
+- Servicios **sin estado**: el estado de la sesión se guarda fuera de las instancias (en una **caché distribuida** como Redis o en la base de datos), de modo que cualquier instancia pueda atender cualquier petición.
+- **Balanceo de carga** entre las instancias (Services de Kubernetes, balanceadores de la nube, malla de servicios).
+- **Escalado de los datos**: réplicas de lectura, particionado (***sharding***), cachés, bases de datos distribuidas.
+- **Arranque rápido** y **parada ordenada** de las instancias.
+- **Comunicación asíncrona** mediante colas, que absorben los picos de carga.
+- **Pruebas de carga y de rendimiento** (JMeter, Gatling, k6, Locust) para conocer los límites y dimensionar.
+
+### 8. El ecosistema nativo de la nube y su uso en la Administración
+- **Cloud Native Computing Foundation (CNCF)**: fundación de la Linux Foundation que aloja los proyectos de código abierto del ecosistema nativo de la nube, clasificados por madurez (*sandbox*, incubación y graduados): **Kubernetes**, **Prometheus**, **Envoy**, **containerd**, **etcd**, **Helm**, **Argo**, **Flux**, **Istio**, **Linkerd**, **Jaeger**, **OpenTelemetry**, **Falco**, **Cilium**, KEDA, Harbor, CoreDNS, entre otros. Publica el **mapa del paisaje nativo de la nube** (*CNCF Landscape*).
+- **En la Administración española**: numerosos organismos utilizan plataformas de contenedores (como **OpenShift** o Kubernetes, en sus CPD o en la **Nube SARA**) y arquitecturas de microservicios para sus nuevas aplicaciones, compartiendo soluciones a través del **Centro de Transferencia de Tecnología**. Los despliegues deben cumplir el **Esquema Nacional de Seguridad**, y el **CCN-CERT** publica guías de bastionado de Docker y Kubernetes; los **Esquemas Nacionales de Interoperabilidad** y la estrategia de **nube híbrida** favorecen la portabilidad que proporcionan los contenedores.

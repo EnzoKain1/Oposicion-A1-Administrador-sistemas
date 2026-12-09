@@ -1,0 +1,33 @@
+## II.15
+### 7. Ampliación: detalles que suelen preguntarse
+- **Duración frente a esfuerzo:** el **esfuerzo** son las horas de trabajo necesarias y la **duración** es el tiempo de calendario. Una tarea de 10 horas de esfuerzo hecha por una persona que le dedica 2 horas al día dura **5 días** en el Gantt.
+- **Decisión multicriterio discreta:** los métodos de **relaciones de superación** (*outranking*) son **ELECTRE** y **PROMETHEE**. Los de **utilidad o ponderación** son la suma ponderada y **AHP** (proceso analítico jerárquico, de Saaty).
+- **QSOS** (*Qualification and Selection of Open Source software*): método para **calificar, seleccionar y comparar software de código abierto** de forma objetiva. Otro método similar es **OpenBRR**.
+- **Mark II (MkII FPA, de Symons):** método de **estimación** derivado de los puntos de función. Mide las **transacciones lógicas** por sus entradas, salidas y entidades referenciadas. Otros métodos de tamaño funcional son IFPUG, COSMIC y NESMA.
+
+### 8. Profundización: viabilidad y evaluación económica
+- **Tipos de viabilidad:** **técnica**, **económica**, **operativa** u organizativa, **legal** y de **plazos**.
+- **Análisis coste-beneficio:**
+  - los costes pueden ser de desarrollo, adquisición, implantación, explotación y mantenimiento, y **directos o indirectos**;
+  - los beneficios pueden ser **tangibles** (ahorros) o **intangibles** (mejor servicio);
+  - el **coste total de propiedad (TCO)** suma todos los costes durante la vida del sistema.
+- **Métodos financieros:**
+  - **VAN** (valor actual neto): VAN = −I₀ + Σ Fₜ/(1+k)ᵗ. Se acepta si es **mayor que 0**.
+  - **TIR** (tasa interna de rentabilidad): la tasa que hace VAN = 0. Se acepta si es mayor que el coste de capital.
+  - **Plazo de recuperación** (*payback*): tiempo en recuperar la inversión. No tiene en cuenta el valor del dinero en el tiempo, salvo en su versión descontada.
+  - **ROI** = (beneficio − inversión) / inversión.
+- **Evaluación de alternativas:**
+  - métodos **compensatorios**, como la **suma ponderada** y **AHP**;
+  - métodos de **superación**, como **ELECTRE** y **PROMETHEE**;
+  - **análisis DAFO**.
+- **Toma de decisiones con incertidumbre:**
+  - criterio **maximin** (Wald, pesimista);
+  - **maximax** (optimista);
+  - **Hurwicz** (coeficiente de optimismo);
+  - **Laplace** (equiprobable);
+  - **Savage** (minimizar el máximo arrepentimiento).
+- **Presupuesto público:** en España los **créditos son limitativos**. El **capítulo 2** (gastos corrientes en bienes y servicios) recoge el mantenimiento, las licencias y los servicios. El **capítulo 6** (inversiones reales) recoge la adquisición de equipos y el desarrollo de aplicaciones. Hay **gastos plurianuales** y fondos europeos (**PRTR**).
+- **Contratación de servicios TIC (Ley 9/2017):**
+  - umbrales del **contrato menor**: menos de 15.000 € en suministros y servicios y menos de 40.000 € en obras, IVA excluido;
+  - procedimientos: abierto, abierto simplificado, restringido y negociado;
+  - **acuerdos marco** y **contratación centralizada** (catálogo de la Dirección General de Racionalización y Centralización de la Contratación).

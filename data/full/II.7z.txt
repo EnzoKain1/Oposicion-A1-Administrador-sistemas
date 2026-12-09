@@ -1,0 +1,36 @@
+## II.7
+### 9. Ampliación: detalles que suelen preguntarse
+- **Seguridad de pods en Kubernetes:**
+  - `hostPID: true` permite al contenedor **ver y analizar los procesos del nodo anfitrión**; `hostNetwork` y `hostIPC` exponen la red y la comunicación entre procesos del nodo. Hay que evitarlos, junto con los contenedores `privileged`.
+  - Si un pod no necesita hablar con la API, se recomienda `automountServiceAccountToken: false` para que no se monte el *token* de la ServiceAccount. Además conviene aplicar **RBAC** de mínimo privilegio.
+  - Los **Pod Security Standards** (privileged, baseline, restricted) y los controladores de admisión, como Kyverno u OPA Gatekeeper, imponen estas políticas.
+- **FluxCD frente a ArgoCD:** **FluxCD** es un conjunto de **controladores modulares sin interfaz gráfica nativa**. **ArgoCD** es un motor centralizado con **interfaz web**, gestión multiclúster y visualización del estado de sincronización.
+- **Clúster frente a grid:** un **clúster** son nodos homogéneos en un **ámbito local** que trabajan de forma coordinada y priorizan la paralelización y la alta disponibilidad. Un **grid** une recursos heterogéneos **geográficamente distribuidos** y de distintas organizaciones.
+- **Servidor de mando y control (C&C o C2):** sistema que el atacante usa para **dar órdenes a los equipos infectados** de una botnet y recibir sus datos.
+
+### 10. Profundización: contenedores y Kubernetes
+- **Componentes de Kubernetes:**
+  - en el **plano de control**: **kube-apiserver**, **etcd**, **kube-scheduler** y **kube-controller-manager** (y cloud-controller-manager);
+  - en los **nodos**: **kubelet**, **kube-proxy** y el *runtime* de contenedores (**containerd**, CRI-O), que se integra mediante la interfaz **CRI**.
+- **Objetos de Kubernetes:**
+  - **Pod**, **ReplicaSet**, **Deployment**, **StatefulSet**, **DaemonSet**, **Job** y **CronJob**;
+  - **Service** (ClusterIP, NodePort, LoadBalancer, ExternalName), **Ingress** y su sucesor **Gateway API**;
+  - **ConfigMap** y **Secret**;
+  - **PersistentVolume**, **PersistentVolumeClaim** y **StorageClass**;
+  - **Namespace**, **NetworkPolicy** y **ResourceQuota**.
+- **Escalado:** **HPA** (horizontal, número de pods), **VPA** (vertical, recursos de cada pod) y **Cluster Autoscaler** (número de nodos).
+- **Sondas:** **liveness** (reinicia el contenedor), **readiness** (decide si recibe tráfico) y **startup** (para arranques lentos).
+- **Interfaces estándar:** CRI (*runtime*), **CNI** (red: Calico, Cilium, Flannel) y **CSI** (almacenamiento).
+- **Herramientas del ecosistema:**
+  - **Helm**, para paquetes (*charts*);
+  - **Kustomize**;
+  - **Argo CD** y **Flux**, para GitOps;
+  - **Istio** y **Linkerd**, como *service mesh*;
+  - **Prometheus**, **Grafana**, **Jaeger** y **OpenTelemetry**, para la observabilidad.
+- **Seguridad de la cadena de suministro:** escaneo de imágenes (Trivy, Clair), **firma de imágenes** (Cosign/Sigstore), **SBOM** (lista de componentes del software), políticas de admisión (**Kyverno**, OPA Gatekeeper) e imágenes mínimas (*distroless*), sin root y de sistema de ficheros de solo lectura.
+- **Distribuciones y servicios gestionados:** Red Hat **OpenShift**, Rancher, **EKS** (AWS), **AKS** (Azure) y **GKE** (Google). Kubernetes es un proyecto de la **CNCF**, originado en Borg de Google y donado en 2015.
+- **Patrones de microservicios:**
+  - *API gateway*, *service discovery*, *circuit breaker*, *bulkhead* y reintentos con espera exponencial;
+  - **Saga** (orquestada o coreografiada), **CQRS**, *event sourcing*, *outbox*, *strangler fig* y *sidecar*;
+  - una base de datos por servicio.
+- **Teorema CAP y consistencia eventual** en sistemas distribuidos. Se usan **identificadores de correlación** para trazar las peticiones entre servicios.

@@ -1,0 +1,123 @@
+## II.2
+### 6. UNIX
+#### 6.1. Historia y estándares
+- **Origen**: desarrollado en **1969** en los **Laboratorios Bell de AT&T** por **Ken Thompson** y **Dennis Ritchie**, como reacción a la complejidad de MULTICS. En **1973** se reescribió en **lenguaje C** (creado por Ritchie), lo que lo hizo **portable** a distintos hardware, algo revolucionario entonces.
+- **Ramas**: **System V** (AT&T), del que derivan **Solaris** (Sun, hoy Oracle), **AIX** (IBM) y **HP-UX** (HP); y **BSD** (*Berkeley Software Distribution*, Universidad de California), que aportó la memoria virtual, la **pila TCP/IP** y los sockets, y del que derivan **FreeBSD**, **OpenBSD** (centrado en la seguridad), **NetBSD** (portabilidad) y parte de **macOS**.
+- **Estándares**: **POSIX** (*Portable Operating System Interface*, IEEE 1003, que define la API, la *shell* y las utilidades comunes) y la **Single UNIX Specification** (SUS) de The Open Group, que certifica el uso de la marca **UNIX®**. **macOS** está certificado como UNIX; Linux es mayoritariamente compatible con POSIX pero no está certificado (es "tipo UNIX", *Unix-like*).
+- **Filosofía UNIX**: programas pequeños que hacen **una sola cosa y la hacen bien**, que se combinan mediante **tuberías** (`|`) y trabajan con **flujos de texto** como interfaz universal; "todo es un fichero".
+- **Situación actual**: los UNIX propietarios (AIX, Solaris, HP-UX) se mantienen en sistemas críticos heredados, pero han sido desplazados en gran medida por **Linux**.
+
+#### 6.2. Arquitectura y conceptos comunes de UNIX/Linux
+- **Núcleo** (*kernel*), **intérprete de órdenes** (*shell*: sh, **bash**, zsh, ksh, csh) y **utilidades**.
+- **Jerarquía de directorios** (normalizada en Linux por el **FHS**, *Filesystem Hierarchy Standard*): `/` (raíz), `/bin` y `/sbin` (binarios esenciales), `/etc` (configuración), `/home` (directorios de los usuarios), `/root` (directorio del superusuario), `/var` (datos variables: registros en `/var/log`, colas), `/tmp` (temporales), `/usr` (programas y bibliotecas de usuario), `/opt` (software adicional), `/dev` (dispositivos), `/proc` y `/sys` (sistemas de ficheros virtuales con información del núcleo y del hardware), `/boot` (núcleo y cargador), `/mnt` y `/media` (puntos de montaje).
+- **Usuarios y grupos**: cada usuario tiene un **UID** y uno o varios grupos (**GID**). El **superusuario** (*root*, UID 0) tiene todos los privilegios. Ficheros: `/etc/passwd` (cuentas), `/etc/shadow` (contraseñas cifradas, solo legible por root), `/etc/group` (grupos), `/etc/sudoers` (permisos de `sudo`).
+- **Permisos**: cada fichero tiene permisos de **lectura (r = 4)**, **escritura (w = 2)** y **ejecución (x = 1)** para el **propietario (u)**, el **grupo (g)** y **otros (o)**. Se representan en notación simbólica (`rwxr-x---`) u **octal** (`750`). En los directorios, `x` permite atravesarlos. **Permisos especiales**: **SUID** (4000: el programa se ejecuta con los privilegios del propietario, como `passwd`), **SGID** (2000: con los del grupo; en directorios, los ficheros nuevos heredan el grupo) y **sticky bit** (1000: en directorios como `/tmp`, solo el propietario puede borrar sus ficheros). La **umask** define los permisos por defecto de los ficheros nuevos. Las **ACL POSIX** (`setfacl`, `getfacl`) permiten permisos más granulares.
+- **Procesos**: cada proceso tiene un **PID** y un **PPID** (padre). El proceso inicial (PID 1) es **init** o, en las distribuciones actuales, **systemd**. Los procesos en segundo plano que ofrecen servicios se llaman **demonios** (*daemons*: sshd, httpd, crond).
+
+#### 6.3. Órdenes básicas de administración
+- **Ficheros y directorios**: `ls`, `cd`, `pwd`, `cp`, `mv`, `rm`, `mkdir`, `rmdir`, `touch`, `ln` (enlaces), `find` (buscar ficheros), `locate`.
+- **Permisos y propietarios**: `chmod`, `chown`, `chgrp`, `umask`.
+- **Contenido y texto**: `cat`, `less`, `more`, `head`, `tail` (con `-f` para seguir un registro en tiempo real), `grep` (buscar patrones con expresiones regulares), `sed` (editor de flujos), `awk` (procesamiento de texto por campos), `sort`, `uniq`, `wc`, `cut`, `tr`, `diff`; editores **vi/vim**, nano.
+- **Procesos**: `ps`, `top`/`htop`, `kill` (enviar señales; `kill -9` envía SIGKILL), `killall`, `nice`/`renice` (prioridad), `jobs`, `bg`, `fg`, `nohup`.
+- **Usuarios**: `useradd`, `usermod`, `userdel`, `passwd`, `groupadd`, `id`, `who`, `su`, `sudo`.
+- **Disco y sistema de ficheros**: `df` (espacio libre por sistema de ficheros), `du` (espacio usado por directorios), `mount`/`umount`, `/etc/fstab` (montajes al arrancar), `fdisk`/`parted`/`gdisk` (particiones), `mkfs` (crear sistemas de ficheros), `fsck` (comprobar y reparar), `lsblk`, `blkid`.
+- **Red**: `ip` (sustituye a `ifconfig` y `route`), `ss` (sustituye a `netstat`), `ping`, `traceroute`, `dig`/`nslookup`, `curl`/`wget`, `ssh`/`scp`/`rsync`, cortafuegos **nftables/iptables**, **firewalld** (Red Hat) y **ufw** (Ubuntu).
+- **Empaquetado y compresión**: `tar`, `gzip`, `bzip2`, `xz`, `zip`.
+- **Tareas programadas**: **cron** (fichero `crontab`, con los campos minuto, hora, día del mes, mes y día de la semana), `at` para ejecuciones únicas y los **temporizadores de systemd**.
+- **Redirecciones y tuberías**: `>` (redirigir la salida, sobrescribiendo), `>>` (añadiendo), `<` (entrada), `2>` (errores), `|` (tubería entre órdenes).
+- **Scripts de shell**: ficheros que comienzan con `#!/bin/bash` (*shebang*), con variables, estructuras de control (`if`, `for`, `while`, `case`), funciones y códigos de salida (`$?`, 0 = éxito).
+
+### 7. Linux
+#### 7.1. Características
+- **Núcleo creado por Linus Torvalds** en **1991**, inspirado en MINIX, y publicado con licencia **GPL v2**. Combinado con las herramientas del proyecto **GNU** (de Richard Stallman y la Free Software Foundation), forma el sistema **GNU/Linux**.
+- Núcleo **monolítico modular**, **multiusuario**, **multitarea apropiativa**, multiprocesador (SMP, NUMA), con soporte de un número enorme de arquitecturas (x86, ARM, RISC-V, POWER, s390x…).
+- **Software libre** y de **código abierto**: se puede usar, estudiar, modificar y redistribuir.
+- **Ámbitos**: domina en **servidores**, la **nube** (la gran mayoría de las cargas en nube pública), los **supercomputadores** (el 100 % del TOP500), los **contenedores** y Kubernetes, los **dispositivos móviles** (Android usa el núcleo Linux), los **sistemas embebidos** e IoT, y tiene una cuota menor en escritorio.
+- **Versiones del núcleo**: se publica una versión principal cada 9-10 semanas; algunas se mantienen como **LTS** (soporte a largo plazo). Novedades recientes: soporte del lenguaje **Rust** en el núcleo (desde la versión 6.1), **eBPF** (ejecución segura de programas en el núcleo para observabilidad, redes y seguridad), **io_uring** (E/S asíncrona de alto rendimiento).
+
+#### 7.2. Distribuciones
+Una **distribución** es un sistema completo que incluye el núcleo Linux, las herramientas GNU, un sistema de paquetes, un instalador y una selección de software.
+- **Familia Red Hat**: **Red Hat Enterprise Linux (RHEL)** (comercial, con suscripción y soporte, muy usado en grandes organizaciones y en la Administración), **Fedora** (comunitaria, innovadora, base de futuras versiones de RHEL), **CentOS Stream** (rama de desarrollo de RHEL) y los clones gratuitos compatibles binariamente con RHEL, **Rocky Linux** y **AlmaLinux**, que surgieron tras el fin de CentOS Linux en 2021. Paquetes **RPM**, gestores **dnf** (antes yum).
+- **Familia Debian**: **Debian** (comunitaria, muy estable), **Ubuntu** (de Canonical, la más popular en escritorio y nube, con versiones **LTS** cada dos años con 5 años de soporte estándar), Linux Mint. Paquetes **.deb**, gestores **apt** y dpkg.
+- **SUSE**: **SUSE Linux Enterprise Server (SLES)** y **openSUSE**; paquetes RPM, gestor **zypper** y herramienta de administración **YaST**.
+- **Otras**: **Arch Linux** (*rolling release*, minimalista), Alpine (muy ligera, popular en imágenes de contenedores), Gentoo (compilada desde fuentes).
+- **Formatos de paquetes universales**: **Flatpak**, **Snap** (Canonical) y **AppImage**.
+- **Distribuciones españolas en la Administración**: en el pasado, varias CCAA desarrollaron distribuciones propias (**LliureX** en la Comunitat Valenciana, que sigue en uso en los centros educativos, GnuLinEx en Extremadura, Guadalinex en Andalucía, MAX en Madrid).
+
+#### 7.3. Administración de Linux
+- **Sistema de inicio y servicios**: **systemd** es el gestor de sistema y servicios en casi todas las distribuciones actuales. Se organiza en **unidades** (servicios `.service`, sockets, temporizadores, puntos de montaje) y **objetivos** (*targets*, que sustituyen a los antiguos **niveles de ejecución** de SysV init: `multi-user.target` equivale al nivel 3 y `graphical.target` al 5). Órdenes: `systemctl start|stop|restart|status|enable|disable servicio`, `journalctl` para consultar el registro.
+- **Gestión de paquetes**: instalar, actualizar y eliminar software y resolver dependencias desde **repositorios** firmados (`dnf install`, `apt install`, `apt update && apt upgrade`).
+- **Registro**: `journald` (systemd), **rsyslog**, ficheros en `/var/log` (messages o syslog, auth.log o secure), rotación con **logrotate**.
+- **Rendimiento y monitorización**: `top`, `htop`, `vmstat`, `iostat`, `sar`, `free`, `uptime` (carga media), `lsof`, `strace`, herramientas basadas en eBPF.
+- **Seguridad**: **SELinux** (modos *enforcing*, *permissive* y *disabled*) o AppArmor; cortafuegos; **SSH** con autenticación por clave pública y desactivación del acceso directo de root; **PAM** (*Pluggable Authentication Modules*); auditoría con **auditd**; actualizaciones automáticas de seguridad; integración con directorios corporativos (**SSSD**, **FreeIPA**/Red Hat Identity Management, unión a Active Directory con `realm`).
+- **Servicios habituales**: servidores web (**Apache httpd**, **NGINX**), bases de datos (PostgreSQL, MySQL/MariaDB), compartición de ficheros (**Samba**, **NFS**), DNS (BIND), correo (Postfix), proxy (Squid), directorio (OpenLDAP).
+- **Automatización**: scripts de shell, **Ansible**, gestión centralizada con **Red Hat Satellite**, Foreman, Landscape (Ubuntu) o SUSE Manager.
+- **Virtualización y contenedores**: **KVM/QEMU** con **libvirt**, **Podman** y Docker, **LXC**.
+
+### 8. Microsoft Windows
+#### 8.1. Evolución
+- **MS-DOS** (1981) y las primeras versiones de **Windows** (1.0 a 3.11, 9x/Me), que eran entornos gráficos sobre DOS.
+- **Familia Windows NT** (1993), desarrollada desde cero bajo la dirección de Dave Cutler: núcleo de 32 bits (luego de 64), multitarea apropiativa, multiusuario, portable, seguro (certificado C2) y con el sistema de ficheros NTFS. De ella derivan todas las versiones actuales: Windows 2000, **XP**, Vista, **7**, 8/8.1, **10** y **11** en escritorio, y **Windows Server** (2003, 2008, 2012, 2016, 2019, **2022** y **2025**) en servidores.
+- **Windows 10**: su soporte general finalizó el **14 de octubre de 2025**, con posibilidad de contratar actualizaciones de seguridad extendidas (**ESU**).
+- **Windows 11** (2021): requiere **TPM 2.0**, **arranque seguro UEFI** y procesadores relativamente recientes; integra funciones de IA (**Copilot**, funciones exclusivas de los Copilot+ PC con NPU). Recibe una actualización anual de características (24H2, 25H2…).
+- **Windows Server 2025** (noviembre de 2024): última versión de soporte a largo plazo (**LTSC**), con mejoras en Active Directory, Hyper-V, seguridad (SMB sobre QUIC, actualizaciones en caliente o *hotpatching*) e integración híbrida con **Azure Arc**.
+- **Ediciones**: Home, **Pro**, **Enterprise** (con funciones corporativas y de seguridad avanzadas) y Education en escritorio; Standard, **Datacenter** (virtualización ilimitada y funciones avanzadas de almacenamiento y red) y Essentials en servidor. Opciones de instalación **Server Core** (sin interfaz gráfica, menor superficie de ataque) y con experiencia de escritorio.
+- **Canales de servicio**: canal general (actualizaciones anuales) y **LTSC** (*Long-Term Servicing Channel*, sin nuevas funciones durante años, para sistemas especializados).
+
+#### 8.2. Arquitectura de Windows NT
+- **Núcleo híbrido**. En **modo núcleo**: la **capa de abstracción del hardware (HAL)**, el **núcleo** (*kernel*: planificación de hilos, interrupciones, sincronización), el **Ejecutivo** (gestores de objetos, procesos, memoria virtual, E/S, caché, configuración y **monitor de referencias de seguridad**, que aplica el control de acceso), los **controladores** y el subsistema gráfico (win32k). En **modo usuario**: los **subsistemas de entorno** (Win32), los procesos del sistema (`csrss.exe`, `lsass.exe` —autoridad de seguridad local—, `services.exe` —gestor de servicios—, `winlogon.exe`), los servicios y las aplicaciones.
+- **Registro de Windows** (*Registry*): base de datos jerárquica que almacena la configuración del sistema y las aplicaciones, organizada en **claves raíz** (*hives*): `HKEY_LOCAL_MACHINE` (HKLM, configuración del equipo), `HKEY_CURRENT_USER` (HKCU, del usuario actual), `HKEY_USERS`, `HKEY_CLASSES_ROOT` y `HKEY_CURRENT_CONFIG`. Se edita con `regedit` o mediante directivas.
+- **Servicios de Windows**: procesos en segundo plano gestionados por el **Administrador de control de servicios**, con distintos tipos de inicio (automático, manual, deshabilitado) y cuentas de ejecución (LocalSystem, NetworkService, cuentas de servicio administradas).
+- **Subsistema de Windows para Linux (WSL 2)**: ejecuta un núcleo Linux real en una máquina virtual ligera, permitiendo usar distribuciones Linux dentro de Windows.
+
+#### 8.3. Administración de Windows en entornos corporativos
+- **Active Directory Domain Services (AD DS)**: **servicio de directorio** de Microsoft, basado en **LDAP**, **Kerberos** (autenticación) y **DNS** (localización de servicios). Conceptos:
+  - **Dominio**: unidad administrativa y de seguridad que agrupa usuarios, equipos y recursos con una base de datos común; gestionado por **controladores de dominio**.
+  - **Árbol** (dominios con espacio de nombres contiguo) y **bosque** (*forest*, conjunto de árboles que comparten esquema y catálogo global; es el límite de seguridad).
+  - **Unidades organizativas (OU)**: contenedores para organizar objetos y delegar administración.
+  - **Objetos**: usuarios, grupos (de seguridad o distribución; ámbitos local de dominio, global y universal), equipos.
+  - **Sitios** (ubicaciones físicas para optimizar la replicación), **relaciones de confianza** entre dominios y bosques, **roles FSMO** (cinco roles de operación de maestro único) y **catálogo global**.
+  - **Niveles funcionales** de dominio y bosque.
+- **Directivas de grupo (GPO)**: permiten aplicar de forma centralizada configuraciones de seguridad, software, scripts y restricciones a usuarios y equipos. Se aplican en el orden **LSDOU**: **Local, Sitio, Dominio, Unidad organizativa** (prevaleciendo la última aplicada, salvo que se usen las opciones *Exigido* o *Bloquear herencia*).
+- **Otros roles de Windows Server**: DNS, DHCP, servidor de ficheros (con DFS y cuotas), servidor de impresión, **Hyper-V**, IIS (servidor web), **Servicios de Escritorio Remoto** (RDS), **Servicios de certificados de AD (AD CS)** para crear una PKI, AD FS (federación), WSUS (actualizaciones), clúster de conmutación por error y Almacenamiento directo de espacios (*Storage Spaces Direct*).
+- **Identidad híbrida y en la nube**: **Microsoft Entra ID** (antes Azure Active Directory), sincronizado con el AD local mediante **Entra Connect**, con inicio de sesión único, acceso condicional y autenticación multifactor.
+- **Gestión de puestos**: **Microsoft Intune** (gestión de dispositivos móviles y equipos desde la nube, MDM), **Configuration Manager** (SCCM/MECM), **Windows Autopilot** (aprovisionamiento automático), **Windows Update for Business**.
+- **Herramientas de administración**: **PowerShell** (*shell* y lenguaje de scripting orientado a **objetos**, con *cmdlets* en formato verbo-sustantivo como `Get-Process` o `Set-ADUser`, multiplataforma en su versión 7), **Windows Admin Center**, consolas MMC, `cmd`, Visor de eventos, Monitor de rendimiento, Administrador de tareas, Programador de tareas.
+- **Seguridad**: **Microsoft Defender** (antivirus y EDR), **BitLocker**, **Credential Guard**, **Windows Hello for Business**, **AppLocker** y **App Control for Business** (control de aplicaciones), **LAPS** (gestión de contraseñas de administrador local), cortafuegos de Windows con seguridad avanzada.
+
+### 9. Otros sistemas operativos
+- **macOS** (Apple): basado en el núcleo híbrido **XNU** (micronúcleo Mach más componentes de BSD) y el entorno **Darwin** (de código abierto); certificado **UNIX 03**. Funciona en procesadores **Apple Silicon** (ARM) tras la transición desde Intel iniciada en 2020. Sistema de ficheros **APFS**, seguridad con **Gatekeeper**, **SIP** (protección de la integridad del sistema), FileVault y notarización de aplicaciones.
+- **ChromeOS** (Google): basado en Linux, orientado a la nube y al navegador Chrome; muy usado en educación por su gestión sencilla.
+- **z/OS** (IBM): sistema operativo de los mainframes IBM Z, con altísima fiabilidad, seguridad (**RACF**) y capacidad de procesamiento de transacciones (CICS, IMS) y por lotes (JCL); **z/VM** para virtualización y **Linux on IBM Z**.
+- **IBM i** (antes OS/400) y **AIX** en servidores IBM Power.
+- **Sistemas para virtualización**: VMware ESXi, Proxmox VE (Debian con KVM y LXC).
+- **Sistemas en tiempo real y embebidos**: VxWorks, QNX (automoción), FreeRTOS y Zephyr (microcontroladores), **Embedded Linux** (Yocto, Buildroot).
+- **Sistemas inmutables**: la raíz del sistema es de solo lectura y se actualiza de forma atómica como imagen completa, lo que mejora la seguridad y la fiabilidad: **Fedora Silverblue/CoreOS**, Flatcar, **Talos Linux**, Bottlerocket (orientados a contenedores), Ubuntu Core, SteamOS.
+- **Fuchsia** (Google), basado en el micronúcleo Zircon, y **HarmonyOS** (Huawei), con versión NEXT con núcleo propio.
+
+### 10. Sistemas operativos para dispositivos móviles
+#### 10.1. Características
+Los sistemas operativos móviles deben gestionar recursos limitados y priorizar: la **eficiencia energética** (gestión agresiva de la batería, suspensión de aplicaciones en segundo plano), la **conectividad** permanente (redes móviles, Wi-Fi, Bluetooth, NFC), la **interfaz táctil** y la integración con **sensores** (GPS, acelerómetro, giroscopio, cámaras, biometría), la **seguridad y privacidad** (*sandboxing* de aplicaciones, **sistema de permisos** concedidos por el usuario, cifrado del dispositivo por defecto, arranque verificado, elemento seguro), la **distribución de aplicaciones** mediante **tiendas** con revisión, y las **actualizaciones** por el aire (OTA).
+
+#### 10.2. Android
+- Desarrollado por **Google** sobre el **núcleo Linux**, con código abierto en el **AOSP** (*Android Open Source Project*, licencia Apache 2.0), aunque los servicios de Google (Google Play, Google Mobile Services) son propietarios. Cuota de mercado mundial superior al **70 %**.
+- **Arquitectura por capas**: **núcleo Linux** (controladores, gestión de energía, seguridad); **capa de abstracción del hardware (HAL)**; **Android Runtime (ART)**, que ejecuta el *bytecode* DEX con compilación anticipada (AOT) y en tiempo de ejecución (JIT), y bibliotecas nativas en C/C++; **framework de Java/Kotlin** (gestores de actividades, ventanas, paquetes, notificaciones, proveedores de contenido); y **aplicaciones**.
+- **Componentes de una aplicación**: **actividades** (pantallas), **servicios** (tareas en segundo plano), **receptores de difusión** (*broadcast receivers*) y **proveedores de contenido**; comunicación mediante **intents**. Las aplicaciones se distribuyen en paquetes **APK** o **AAB** (*Android App Bundle*) y se desarrollan en **Kotlin** (lenguaje preferido) o Java, con la interfaz declarativa **Jetpack Compose** y el entorno **Android Studio**.
+- **Seguridad**: cada aplicación se ejecuta con un **UID de Linux propio** en su propio *sandbox*; **SELinux** en modo *enforcing*; **permisos en tiempo de ejecución** que el usuario concede o deniega (desde Android 6), incluidos permisos de una sola vez; **cifrado basado en ficheros**; **arranque verificado** (*Verified Boot*); **Google Play Protect**; actualizaciones de componentes del sistema a través de Google Play (**Project Mainline**). Su principal problema histórico es la **fragmentación** (múltiples fabricantes y versiones, con actualizaciones dependientes de cada fabricante).
+- **Ámbito corporativo**: **Android Enterprise**, con perfil de trabajo separado para equipos personales (BYOD) y modo de dispositivo totalmente gestionado.
+- **Versiones recientes**: Android 15 (2024), **Android 16** (2025), con un calendario que adelantó al segundo trimestre la versión principal de cada año.
+
+#### 10.3. iOS y iPadOS
+- Desarrollado por **Apple**, **propietario y cerrado**, exclusivo de sus dispositivos (iPhone y, como **iPadOS**, iPad). Basado en **Darwin** y el núcleo **XNU**, comparte base con macOS.
+- **Arquitectura en capas**: **Core OS** (núcleo, seguridad, energía), **Core Services** (servicios básicos, redes, datos), **Media** (gráficos, audio, vídeo) y **Cocoa Touch** (interfaz de usuario).
+- **Desarrollo**: lenguaje **Swift** (y Objective-C, heredado), interfaz declarativa **SwiftUI** y UIKit, entorno **Xcode** (solo en macOS); distribución mediante la **App Store**, con revisión de Apple.
+- **Seguridad**: modelo muy restrictivo; **sandbox** obligatorio, **firma de código** de todas las aplicaciones, **arranque seguro** con cadena de confianza, **Secure Enclave** (coprocesador de seguridad que guarda las claves y los datos biométricos de Face ID y Touch ID), cifrado de datos con protección por clase, permisos y avisos de privacidad (**App Tracking Transparency**). La integración vertical hardware-software permite actualizaciones simultáneas para todos los dispositivos compatibles durante muchos años, con baja fragmentación.
+- **Ley de Mercados Digitales de la UE**: desde **2024**, Apple ha tenido que permitir en la UE **tiendas de aplicaciones alternativas**, la descarga desde la web y motores de navegador distintos de WebKit.
+- **Ámbito corporativo**: Apple Business Manager, inscripción automatizada de dispositivos y gestión mediante MDM.
+- **Versiones**: en **2025**, Apple unificó la numeración de todos sus sistemas por el año siguiente al de presentación (**iOS 26**, iPadOS 26, macOS 26), con el nuevo diseño *Liquid Glass*.
+
+#### 10.4. Otros y gestión de la movilidad
+- **Otros sistemas móviles**: **HarmonyOS** de Huawei (dominante en parte del mercado chino), **KaiOS** (teléfonos básicos), y sistemas derivados de Linux como Sailfish OS o postmarketOS. Desaparecieron **Symbian**, **BlackBerry OS** y **Windows Phone/Windows 10 Mobile**.
+- **Desarrollo multiplataforma**: aplicaciones **nativas** (Kotlin/Swift, máximo rendimiento y acceso a todas las funciones), **híbridas o multiplataforma** con un único código (**Flutter**, de Google, con el lenguaje Dart; **React Native**, de Meta; **.NET MAUI**; **Kotlin Multiplatform**) y **aplicaciones web progresivas (PWA)**, que se instalan desde el navegador y funcionan sin conexión gracias a los *service workers*.
+- **Gestión de la movilidad empresarial (EMM)**: comprende la gestión de dispositivos (**MDM**, *Mobile Device Management*: inventario, políticas de seguridad, borrado remoto, configuración de redes y correo), de aplicaciones (**MAM**) y de contenidos (**MCM**), integradas hoy en la **gestión unificada de puntos finales (UEM)**: Microsoft Intune, VMware Workspace ONE/Omnissa, Ivanti, IBM MaaS360. Modelos de uso: **BYOD** (*Bring Your Own Device*), **COPE** (*Corporate Owned, Personally Enabled*), **CYOD** (*Choose Your Own Device*) y COBO (corporativo de uso exclusivamente profesional).
+- **En la Administración**: el CCN publica guías de configuración segura de dispositivos móviles (**CCN-STIC 827** sobre gestión y uso de dispositivos móviles en el ENS, y guías específicas para Android e iOS en la serie CCN-STIC 450), y certifica soluciones de movilidad en el **CPSTIC**.

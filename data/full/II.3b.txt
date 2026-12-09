@@ -1,0 +1,117 @@
+## II.3
+### 3. Paradigmas de programación
+Un **paradigma de programación** es un estilo o modelo de programación que determina cómo se estructuran y expresan las soluciones. Se distinguen dos grandes familias: la **imperativa** (se describe **cómo** se resuelve el problema, mediante instrucciones que cambian el estado) y la **declarativa** (se describe **qué** se quiere obtener, sin especificar el flujo de control). La mayoría de los lenguajes actuales son **multiparadigma**.
+
+#### 3.1. Programación imperativa y estructurada
+- **Imperativa**: el programa es una **secuencia de instrucciones** que modifican el **estado** (variables) de la máquina, mediante asignaciones. Es el modelo más cercano a la arquitectura de Von Neumann.
+- **Programación estructurada** (Dijkstra, década de 1960): el **teorema de Böhm-Jacopini** (1966) demuestra que cualquier algoritmo puede expresarse con solo tres **estructuras de control**: **secuencia**, **selección** (if/else, switch) e **iteración** (while, for), sin necesidad de saltos incondicionales (**goto**, "considerado perjudicial").
+- **Programación procedimental**: el programa se divide en **procedimientos o funciones** reutilizables. Lenguajes: **C**, Pascal, Fortran, COBOL, Ada, BASIC estructurado.
+- **Programación modular**: el sistema se descompone en **módulos** independientes con **interfaces** bien definidas y **ocultación de la información** (Parnas), con **alta cohesión** interna y **bajo acoplamiento** entre módulos (Modula-2, Ada).
+
+#### 3.2. Programación orientada a objetos (POO)
+La **POO** organiza el software en torno a **objetos**, que combinan **estado** (atributos) y **comportamiento** (métodos), y que interactúan mediante el **envío de mensajes**. Surgió con **Simula 67** y **Smalltalk** (Alan Kay, Xerox PARC, década de 1970) y se generalizó con C++, Java y C#.
+
+**Conceptos**:
+- **Clase**: plantilla o molde que define los atributos y métodos comunes a un conjunto de objetos.
+- **Objeto** o **instancia**: entidad concreta creada a partir de una clase, con **identidad**, **estado** y **comportamiento**.
+- **Constructor** (inicializa el objeto) y **destructor** o finalizador.
+- **Miembros de instancia** y **miembros de clase** (estáticos, compartidos por todas las instancias).
+
+**Pilares de la POO**:
+- **Abstracción**: representar las características esenciales de una entidad, ignorando los detalles irrelevantes.
+- **Encapsulamiento**: ocultar el estado interno del objeto y exponer solo una interfaz pública; se implementa con **modificadores de acceso** (`public`, `private`, `protected`, y de paquete o `internal`). Protege la integridad de los datos y reduce el acoplamiento.
+- **Herencia**: una clase (**subclase** o derivada) hereda atributos y métodos de otra (**superclase** o base), pudiendo añadir o **redefinir** (*override*) comportamiento; establece relaciones "**es-un**". La **herencia múltiple** (de varias clases) está permitida en C++ y Python, pero no en Java ni C#, que solo permiten heredar de una clase e implementar varias **interfaces**, para evitar el **problema del diamante**. Las **clases abstractas** no pueden instanciarse y pueden tener métodos abstractos (sin implementación); las **interfaces** definen un contrato.
+- **Polimorfismo**: capacidad de que objetos de distintas clases respondan al mismo mensaje de forma diferente. Tipos: **polimorfismo de subtipo o de inclusión** (una referencia a la superclase puede apuntar a objetos de subclases, y el método que se ejecuta se decide en tiempo de ejecución: **enlace dinámico** o *late binding*, mediante tablas de métodos virtuales); **sobrecarga** (*overloading*: varios métodos con el mismo nombre y distintos parámetros, resuelta en compilación; polimorfismo *ad hoc*); y **polimorfismo paramétrico** (genéricos).
+
+**Otros conceptos**:
+- **Composición y agregación**: relaciones "**tiene-un**". El principio "**favorecer la composición sobre la herencia**" (*Gang of Four*) reduce el acoplamiento.
+- **Lenguajes basados en clases** (Java, C#, C++) frente a **basados en prototipos** (JavaScript, donde los objetos heredan directamente de otros objetos, aunque ES6 añadió sintaxis de clases).
+- **Principios SOLID** (Robert C. Martin):
+  - **S** – **Responsabilidad única** (*Single Responsibility*): una clase debe tener una sola razón para cambiar.
+  - **O** – **Abierto/cerrado** (*Open/Closed*): las entidades deben estar abiertas a la extensión pero cerradas a la modificación.
+  - **L** – **Sustitución de Liskov**: los objetos de una subclase deben poder sustituir a los de la superclase sin alterar el comportamiento correcto del programa.
+  - **I** – **Segregación de interfaces**: es preferible tener muchas interfaces específicas que una general; los clientes no deben depender de métodos que no usan.
+  - **D** – **Inversión de dependencias**: los módulos de alto nivel no deben depender de los de bajo nivel, sino ambos de abstracciones. Se aplica con la **inyección de dependencias** (Spring, .NET).
+- Otros principios: **DRY** (*Don't Repeat Yourself*), **KISS** (*Keep It Simple*), **YAGNI** (*You Aren't Gonna Need It*), **ley de Deméter** (hablar solo con los "amigos" inmediatos).
+- **Patrones de diseño** (*Gang of Four*, 1994): soluciones reutilizables a problemas de diseño recurrentes, clasificados en **creacionales** (Singleton, Factory Method, Abstract Factory, Builder, Prototype), **estructurales** (Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy) y **de comportamiento** (Observer, Strategy, Command, Iterator, State, Template Method, Chain of Responsibility, Mediator, Memento, Visitor, Interpreter). Patrones arquitectónicos: **MVC** (Modelo-Vista-Controlador), MVP, MVVM, capas, repositorio.
+- **Lenguajes orientados a objetos**: **Java**, **C#**, **C++**, Python, Ruby, Kotlin, Swift, Smalltalk (orientado a objetos "puro": todo es un objeto), Objective-C, PHP.
+
+#### 3.3. Programación funcional
+Basada en el **cálculo lambda** de Alonzo Church (década de 1930). Los programas se construyen mediante la **composición y aplicación de funciones matemáticas**, evitando el estado mutable y los efectos secundarios.
+
+**Características**:
+- **Funciones puras**: el resultado depende solo de los argumentos y no producen **efectos secundarios** (no modifican el estado externo, no hacen E/S). Garantizan la **transparencia referencial**: una expresión puede sustituirse por su valor sin cambiar el comportamiento del programa.
+- **Inmutabilidad**: los datos no se modifican; se crean nuevas versiones (estructuras de datos persistentes).
+- **Funciones de primera clase**: las funciones son valores que pueden asignarse a variables, pasarse como argumentos y devolverse.
+- **Funciones de orden superior**: funciones que reciben o devuelven otras funciones, como **map** (aplica una función a cada elemento), **filter** (selecciona los elementos que cumplen un predicado) y **reduce/fold** (acumula los elementos en un valor).
+- **Funciones anónimas** o **lambdas** y **cierres** (*closures*: funciones que capturan variables de su entorno de definición).
+- **Recursividad** en lugar de bucles, con optimización de la **recursión de cola**.
+- **Currificación** (transformar una función de varios argumentos en una cadena de funciones de un argumento) y **aplicación parcial**.
+- **Evaluación perezosa** (Haskell) y **coincidencia de patrones**.
+- **Mónadas** y otros conceptos de la teoría de categorías para manejar efectos de forma controlada (Haskell).
+
+**Ventajas**: facilita el razonamiento y la verificación, las pruebas, la **concurrencia y el paralelismo** (sin estado compartido mutable no hay condiciones de carrera) y la composición. **Lenguajes**: funcionales puros (**Haskell**), funcionales impuros (**Lisp**, Scheme, **Clojure**, **ML**, OCaml, **F#**, **Erlang**, **Elixir**, Scala). Los lenguajes mayoritarios han incorporado elementos funcionales: lambdas y *streams* en **Java 8**, **LINQ** en C#, funciones de orden superior en JavaScript y Python, Kotlin, Swift, Rust. El modelo **MapReduce** de procesamiento distribuido y frameworks como Apache Spark se inspiran en este paradigma.
+
+#### 3.4. Programación lógica
+Se basa en la **lógica de predicados de primer orden**. El programa es un conjunto de **hechos** y **reglas** (cláusulas de Horn), y la ejecución consiste en resolver **consultas** mediante un motor de **inferencia** que aplica la **resolución** y la **unificación**, con **vuelta atrás** (*backtracking*) para explorar alternativas.
+- Lenguaje representativo: **Prolog** (1972, Colmerauer y Kowalski); también Datalog (consultas sobre bases de datos deductivas), Mercury.
+- Ejemplo: `padre(juan, ana). abuelo(X, Z) :- padre(X, Y), padre(Y, Z).`
+- Aplicaciones: **inteligencia artificial simbólica**, **sistemas expertos**, procesamiento del lenguaje natural, demostración de teoremas, verificación.
+- **Programación con restricciones**: se declaran variables, dominios y restricciones, y un resolutor encuentra soluciones (planificación, horarios, logística: MiniZinc, OR-Tools).
+
+#### 3.5. Otros paradigmas
+- **Programación declarativa de consultas**: **SQL** (se describe qué datos se quieren, y el optimizador decide cómo obtenerlos).
+- **Programación dirigida por eventos**: el flujo del programa lo determinan **eventos** (acciones del usuario, mensajes, señales del sistema) que activan **manejadores** (*event handlers*). Es la base de las interfaces gráficas, de JavaScript en el navegador y de Node.js, y de las arquitecturas dirigidas por eventos en sistemas distribuidos.
+- **Programación reactiva**: orientada a **flujos de datos asíncronos** y a la propagación automática de los cambios (patrón observador): ReactiveX (RxJava, RxJS), Project Reactor, frameworks de interfaz como React o Angular con *signals*. El **Manifiesto Reactivo** define los sistemas reactivos como receptivos, resilientes, elásticos y orientados a mensajes.
+- **Programación concurrente, paralela y distribuida**: ver apartado 2.3.
+- **Programación orientada a aspectos (AOP)**: separa las **incumbencias transversales** (*cross-cutting concerns*: registro, seguridad, transacciones) del código de negocio, mediante **aspectos** que se "tejen" en puntos de corte: AspectJ, Spring AOP.
+- **Programación genérica**: algoritmos y estructuras parametrizados por tipos (STL de C++).
+- **Programación basada en componentes**: construcción de aplicaciones ensamblando componentes reutilizables con interfaces definidas (JavaBeans, COM, componentes web).
+- **Programación visual y por bloques**: Scratch, Blockly; herramientas *low-code*.
+- **Programación dirigida por modelos** (MDE/MDA): los modelos (UML) son el artefacto principal y el código se genera a partir de ellos.
+
+### 4. Lenguajes de programación actuales
+#### 4.1. Lenguajes de propósito general más utilizados
+Según los índices de popularidad (**TIOBE**, PYPL, IEEE Spectrum, encuesta de Stack Overflow, Octoverse de GitHub), los lenguajes más usados actualmente son **Python**, **JavaScript/TypeScript**, **Java**, **C#**, **C** y **C++**, junto con **Go**, **Rust**, **PHP**, **Kotlin**, **Swift** y **SQL**.
+
+- **C** (1972, Dennis Ritchie): imperativo y procedimental, de **nivel medio** (acceso a memoria mediante **punteros**), compilado, muy eficiente y portable. Estandarizado por ISO (C99, C11, C17, **C23**). Ámbitos: **sistemas operativos** (núcleos de Linux, Windows, UNIX), controladores, sistemas embebidos, bases de datos, intérpretes.
+- **C++** (1985, Bjarne Stroustrup): extensión de C con orientación a objetos, **plantillas** (programación genérica) y la biblioteca estándar **STL**. Multiparadigma, compilado, de altísimo rendimiento con "abstracciones de coste cero". Estándares ISO **C++11** (que modernizó el lenguaje: punteros inteligentes, lambdas, `auto`), C++14, C++17, C++20 (módulos, conceptos, corrutinas), **C++23** y C++26. Ámbitos: videojuegos, motores gráficos, navegadores, finanzas, sistemas de altas prestaciones.
+- **Java** (1995, James Gosling, Sun Microsystems, hoy Oracle): orientado a objetos, de **tipado estático y fuerte**, compilado a **bytecode** ejecutado por la **JVM**, con **recolección de basura**, portable y con un enorme ecosistema. Plataformas: **Java SE**, **Jakarta EE** (antes Java EE, para aplicaciones empresariales, gestionado por la Eclipse Foundation) y Java ME. Frameworks: **Spring/Spring Boot**, Quarkus, Micronaut, Hibernate (JPA). Ciclo de versiones semestral, con versiones **LTS** cada dos años: **Java 17**, **21** (hilos virtuales) y **25** (septiembre de 2025). Distribuciones del JDK: **OpenJDK** (libre), Oracle JDK, Eclipse Temurin, Amazon Corretto. Es el lenguaje más extendido en las **aplicaciones corporativas de la Administración** española.
+- **C#** (2000, Anders Hejlsberg, Microsoft): orientado a objetos y multiparadigma, de tipado estático, sobre la plataforma **.NET** (compilado a CIL y ejecutado por el CLR). **.NET** (antes .NET Core) es **multiplataforma y de código abierto** desde 2016, con versiones anuales y LTS en las pares (**.NET 8**, **.NET 10** en noviembre de 2025). Frameworks: **ASP.NET Core**, Entity Framework Core, Blazor, .NET MAUI. Integra **LINQ** (consultas integradas en el lenguaje).
+- **Python** (1991, Guido van Rossum): multiparadigma, **interpretado** (compilado a bytecode), de **tipado dinámico y fuerte**, con sintaxis muy legible basada en la **indentación**. Filosofía recogida en el "Zen de Python". Es el lenguaje dominante en **ciencia de datos, inteligencia artificial y aprendizaje automático** (NumPy, pandas, scikit-learn, **PyTorch**, TensorFlow), automatización y *scripting*, y desarrollo web (**Django**, **Flask**, **FastAPI**). Desde 2020 solo se mantiene Python 3; versiones anuales (3.13 en 2024, 3.14 en 2025).
+- **JavaScript** (1995, Brendan Eich, Netscape): lenguaje **interpretado/JIT**, multiparadigma, de **tipado dinámico y débil**, basado en **prototipos**, con un modelo de concurrencia basado en un **bucle de eventos** de un solo hilo. Estandarizado como **ECMAScript** por Ecma International (**ES6/ES2015** supuso la gran modernización: clases, módulos, funciones flecha, promesas, `let`/`const`; después, versiones anuales con `async`/`await`). Es el **lenguaje del navegador** y, con **Node.js** (motor V8), también de servidor; otros entornos: **Deno** y **Bun**. Frameworks de interfaz: **React**, **Angular**, **Vue.js**, Svelte; de servidor: Express, NestJS; **Next.js**.
+- **TypeScript** (2012, Microsoft, Anders Hejlsberg): **superconjunto de JavaScript con tipado estático opcional**, que se transpila a JavaScript. Se ha convertido en el estándar de facto del desarrollo web profesional; en 2025 Microsoft anunció la reescritura de su compilador en Go para multiplicar su velocidad.
+- **Go** (Golang, 2009, Google: Robert Griesemer, Rob Pike y Ken Thompson): compilado a nativo, de tipado estático, sencillo, con recolección de basura y **concurrencia integrada** (*goroutines* y canales); compilación rápida y binarios estáticos autocontenidos. Lenguaje de la infraestructura **cloud native**: **Docker**, **Kubernetes**, Terraform y Prometheus están escritos en Go.
+- **Rust** (2015, versión 1.0; originado en Mozilla): compilado a nativo, con rendimiento comparable a C/C++ y **seguridad de memoria y de concurrencia garantizada en compilación** mediante el sistema de **propiedad y préstamo**, sin recolector de basura. Gestor de paquetes **Cargo**. Adoptado en el **núcleo Linux**, en Windows, Android, en navegadores y en herramientas de infraestructura; recomendado por las agencias de ciberseguridad como alternativa segura a C/C++.
+- **Kotlin** (2016, JetBrains): lenguaje moderno para la JVM, conciso, con **seguridad frente a nulos** y corrutinas; interoperable con Java y **lenguaje preferido por Google para Android** desde 2019.
+- **Swift** (2014, Apple): sustituto de Objective-C para el desarrollo en iOS y macOS; seguro, rápido y moderno.
+- **PHP** (1995, Rasmus Lerdorf): lenguaje de servidor para el **desarrollo web**, interpretado, presente en una gran parte de los sitios web (WordPress, Drupal, Moodle); frameworks **Laravel** y Symfony. Versiones 8.x con mejoras importantes de rendimiento y tipado.
+- **Ruby** (1995, Yukihiro Matsumoto): orientado a objetos puro y dinámico; framework web **Ruby on Rails**.
+- **Lenguajes de ciencia de datos**: **R** (estadística), **Julia** (cálculo científico de alto rendimiento), MATLAB.
+- **Lenguajes heredados** relevantes en la Administración: **COBOL** (1959), diseñado para aplicaciones de gestión, sigue procesando una parte muy importante de las transacciones en los **mainframes** de banca y grandes Administraciones; su modernización y la escasez de programadores son un reto. También **PL/I**, RPG (IBM i), Natural/ADABAS, Visual Basic 6, Delphi, Oracle Forms.
+
+#### 4.2. Lenguajes de script y de dominio específico
+- **Lenguajes de script** (de guion): interpretados, de alto nivel, orientados a la automatización de tareas y la "pegamento" entre componentes: **Bash** y shells de UNIX, **PowerShell**, **Python**, **Perl**, Lua (embebido en aplicaciones y videojuegos), JavaScript. Ver también el tema II.9.
+- **Lenguajes de dominio específico (DSL)**: diseñados para un ámbito concreto: **SQL** (bases de datos), **HTML/CSS** (lenguajes de marcado y estilo, no de programación), **expresiones regulares**, **HCL** (Terraform), YAML para configuración, **VHDL/Verilog** (descripción de hardware), LaTeX, Make/Gradle, GraphQL (consultas a API).
+- **Lenguajes de consulta de datos**: SQL, **SPARQL** (grafos RDF), Cypher (bases de datos de grafos), XQuery/XPath (XML), JSONPath.
+
+#### 4.3. Criterios para la elección de un lenguaje
+- Adecuación al **dominio** y tipo de aplicación (sistemas, web, móvil, datos, embebido).
+- **Rendimiento** y consumo de recursos.
+- **Seguridad** (seguridad de memoria, tipado).
+- **Ecosistema**: bibliotecas, frameworks, herramientas, comunidad, documentación.
+- **Disponibilidad de profesionales** y curva de aprendizaje.
+- **Mantenibilidad**, legibilidad y soporte a largo plazo (versiones LTS).
+- **Portabilidad** e interoperabilidad con los sistemas existentes.
+- **Licencias** y coste.
+- **Estándares y normativa** de la organización: en la Administración, los marcos de desarrollo corporativos (por ejemplo, arquitecturas de referencia basadas en Java o .NET) y la reutilización de soluciones del **Centro de Transferencia de Tecnología (CTT)**.
+
+#### 4.4. Entornos y herramientas de desarrollo
+- **Entornos de desarrollo integrados (IDE)**: **IntelliJ IDEA** (JetBrains), **Eclipse**, NetBeans, **Visual Studio**, **Visual Studio Code** (editor ligero con extensiones, el más usado), PyCharm, Android Studio, Xcode. Funciones: editor con resaltado y autocompletado, **depurador** (puntos de ruptura, inspección de variables, ejecución paso a paso), integración con control de versiones y pruebas, refactorización, análisis estático.
+- **Protocolo LSP** (*Language Server Protocol*): estandariza la comunicación entre editores y servidores de análisis de lenguajes.
+- **Control de versiones**: **Git** (distribuido, creado por Linus Torvalds en 2005), con plataformas como **GitHub**, **GitLab** y Bitbucket; flujos de trabajo con ramas (GitFlow, *trunk-based development*), *pull/merge requests* y revisión de código. Sistemas centralizados anteriores: Subversion (SVN), CVS.
+- **Herramientas de construcción**: Maven, Gradle, MSBuild, Make/CMake, npm/Vite.
+- **Pruebas automatizadas**: frameworks de **pruebas unitarias** (JUnit, NUnit/xUnit, pytest, Jest), de integración y de extremo a extremo (Selenium, Playwright, Cypress); **desarrollo guiado por pruebas** (TDD) y por comportamiento (BDD, Cucumber); cobertura de código.
+- **Calidad y seguridad del código**: **análisis estático** (SonarQube, linters como ESLint, Pylint), **SAST** (pruebas de seguridad estáticas de la aplicación), **DAST** (dinámicas), **SCA** (análisis de dependencias), formateadores automáticos.
+- **Integración y entrega continuas (CI/CD)**: Jenkins, GitLab CI, GitHub Actions, Azure DevOps.
+- **Asistentes de programación con IA** basados en grandes modelos de lenguaje, integrados en los IDE, que completan, generan, explican y revisan código, y **agentes de programación** capaces de realizar tareas de desarrollo de varios pasos. Su uso exige revisar el código generado (calidad, seguridad, licencias) y aplicar las políticas de la organización sobre el tratamiento de código y datos.

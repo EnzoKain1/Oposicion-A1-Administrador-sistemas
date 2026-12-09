@@ -1,0 +1,34 @@
+## I.3
+### 11. Profundización: Gobierno y Ley 50/1997
+- **Ley 50/1997, del Gobierno:**
+  - **Requisitos para ser miembro del Gobierno:** ser español, mayor de edad, disfrutar de los derechos de sufragio activo y pasivo, no estar inhabilitado para empleo o cargo público por sentencia judicial firme y reunir los requisitos de **idoneidad** de la **Ley 3/2015**, del alto cargo (art. 11).
+  - **El Consejo de Ministros:** lo forman el Presidente, los Vicepresidentes y los Ministros. Pueden asistir los **Secretarios de Estado** y, excepcionalmente, otros altos cargos convocados, y actúa como secretario un **Ministro-Secretario del Consejo de Ministros** (en la práctica, el de la Presidencia), asistido por el Secretariado del Gobierno. Sus deliberaciones son **secretas**.
+  - **Comisiones Delegadas del Gobierno:** se crean por **real decreto** del Consejo de Ministros a propuesta del Presidente. Ejemplos: la de **Asuntos Económicos** y el **Consejo de Seguridad Nacional**.
+  - **Comisión General de Secretarios de Estado y Subsecretarios:** prepara las reuniones del Consejo de Ministros. **No es un órgano decisorio**.
+  - **Órganos de apoyo:** el **Gabinete de la Presidencia del Gobierno**, los gabinetes de los ministros y el **Secretariado del Gobierno**, que hace de enlace con el BOE.
+- **Gobierno en funciones** (art. 21): se limita al **despacho ordinario** de los asuntos públicos, salvo urgencia o interés general. Su Presidente no puede proponer la disolución de las Cortes, plantear la cuestión de confianza ni proponer un referéndum consultivo. El Gobierno en funciones no puede aprobar el proyecto de Presupuestos ni presentar proyectos de ley.
+- **Forma de las disposiciones y resoluciones** (art. 24):
+  - **reales decretos legislativos** y **reales decretos-leyes**;
+  - **reales decretos del Presidente** y **reales decretos acordados en Consejo de Ministros**;
+  - **acuerdos** del Consejo de Ministros y de las Comisiones Delegadas;
+  - **órdenes ministeriales**; si afectan a varios ministerios, las dicta el **Ministro de la Presidencia** a propuesta de los interesados.
+- **Jerarquía de los reglamentos:** primero los reales decretos y después las órdenes ministeriales.
+- **Procedimiento normativo** (art. 26):
+  - **consulta pública previa**;
+  - memoria del análisis de impacto normativo (**MAIN**);
+  - informes, entre ellos el de **impacto de género**, el de impacto en la infancia y la adolescencia y en la familia, y el **dictamen del Consejo de Estado** cuando es preceptivo;
+  - el **Plan Anual Normativo**;
+  - la **evaluación** de las normas.
+- **Control parlamentario del Gobierno:**
+  - **preguntas** e **interpelaciones** (art. 111): las interpelaciones pueden dar lugar a una **moción** en la que la Cámara manifieste su posición;
+  - **comparecencias**;
+  - **comisiones de investigación**;
+  - **mociones de censura**.
+- **Disolución anticipada** (art. 115): la propone el **Presidente**, previa deliberación del Consejo de Ministros, y la decreta el Rey. **No puede proponerse** mientras se tramita una moción de censura **ni antes de que pase un año** desde la anterior disolución, salvo la del art. 99.5.
+- **Estados excepcionales:** los regula la **LO 4/1981**.
+  - **Alarma:** la declara el **Gobierno** por un máximo de **quince días** y, para prorrogarla, necesita autorización del Congreso.
+  - **Excepción:** la declara el Gobierno con **autorización previa del Congreso**, por un máximo de **treinta días** prorrogables por otros treinta.
+  - **Sitio:** la declara el **Congreso por mayoría absoluta** a propuesta exclusiva del Gobierno.
+- **Consejo de Estado** (art. 107 CE y LO 3/1980): **supremo órgano consultivo** del Gobierno.
+  - **Composición:** **Pleno**, **Comisión Permanente** y **Comisión de Estudios**. Hay **consejeros permanentes**, **natos** y **electivos**, y los **expresidentes del Gobierno** pueden ser consejeros natos vitalicios.
+  - **Dictámenes:** pueden ser **preceptivos** o **facultativos**, y **no son vinculantes** salvo que la ley disponga lo contrario. Se exigen, por ejemplo, en la revisión de oficio y en los reglamentos ejecutivos de las leyes.

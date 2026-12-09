@@ -1,0 +1,39 @@
+## II.17
+### 4. Ampliación: detalles que suelen preguntarse
+- **GPT** significa *Generative Pre-trained Transformer*: un modelo generativo, preentrenado con grandes volúmenes de texto y basado en la arquitectura Transformer. ChatGPT se ha construido sobre sucesivas versiones (GPT-3.5, GPT-4 y posteriores).
+- **TED-LIUM 3:** corpus de audio de charlas TED con sus transcripciones, para entrenar y evaluar sistemas de **reconocimiento automático del habla**. Otros corpus del ámbito son LibriSpeech y Common Voice.
+- **Minimax:** algoritmo de **teoría de juegos** para juegos de suma cero por turnos. Elige la jugada que maximiza el beneficio mínimo, suponiendo que el rival juega de forma óptima. Se optimiza con la **poda alfa-beta**.
+
+### 5. Profundización: inteligencia artificial
+- **Historia:**
+  - **Turing (1950)** propone su test;
+  - **Dartmouth (1956)**, con McCarthy, Minsky, Shannon y Rochester, acuña el término;
+  - **sistemas expertos** de los años 70-80, como MYCIN y DENDRAL;
+  - **«inviernos» de la IA**;
+  - **Deep Blue** gana a Kasparov (1997);
+  - **AlexNet** inaugura la era del aprendizaje profundo (2012);
+  - **AlphaGo** (2016);
+  - **Transformer**, en el artículo «Attention is all you need» (2017);
+  - **ChatGPT** (2022).
+- **Enfoques de la IA:** **simbólico** (lógica, reglas, conocimiento) y **conexionista** (redes neuronales). La IA **débil o estrecha** resuelve tareas concretas; la **general** (IAG) sería equiparable a la humana.
+- **Búsqueda y resolución de problemas:**
+  - **no informada:** en anchura, en profundidad, de coste uniforme y de profundización iterativa;
+  - **informada o heurística:** voraz y **A\*** (f = g + h, óptima si la heurística es **admisible**);
+  - **juegos:** minimax con poda alfa-beta;
+  - **satisfacción de restricciones** y **algoritmos genéticos** (selección, cruce y mutación).
+- **Representación del conocimiento:** lógica proposicional y de predicados, **reglas** con motor de inferencia (encadenamiento **hacia delante** dirigido por datos y **hacia atrás** dirigido por objetivos), **marcos**, **redes semánticas**, **ontologías** y **lógica difusa** (Zadeh). La incertidumbre se trata con **redes bayesianas**.
+- **IA generativa:**
+  - **LLM** basados en Transformer, con mecanismo de **autoatención**;
+  - preentrenamiento, **ajuste fino** y **RLHF** (aprendizaje por refuerzo con retroalimentación humana);
+  - **ventana de contexto**, **temperatura** y **alucinaciones**;
+  - **RAG** con bases de datos vectoriales;
+  - **agentes** que usan herramientas;
+  - modelos **multimodales**;
+  - generación de imagen por **difusión**.
+- **Aplicaciones:** visión artificial, procesamiento del lenguaje natural, reconocimiento y síntesis de voz, sistemas de recomendación, robótica y automatización (**RPA**), detección de fraude y mantenimiento predictivo.
+- **IA confiable:**
+  - las **directrices éticas del grupo de expertos de alto nivel de la UE** (2019) fijan siete requisitos: acción y supervisión humanas; solidez técnica y seguridad; privacidad y gestión de datos; transparencia; diversidad, no discriminación y equidad; bienestar social y ambiental; y rendición de cuentas;
+  - la **Recomendación sobre la ética de la IA de la UNESCO** (2021);
+  - el **Reglamento de IA**;
+  - la norma de sistemas de gestión de la IA **ISO/IEC 42001** (2023);
+  - en España, la **AESIA** y la **Estrategia de IA 2024**.

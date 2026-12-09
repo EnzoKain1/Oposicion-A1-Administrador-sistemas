@@ -1,0 +1,84 @@
+## II.9
+### 5. Otros formatos de representación de datos
+#### 5.1. JSON
+**JSON** (*JavaScript Object Notation*) es un formato **ligero de intercambio de datos** en texto, derivado de la sintaxis de los objetos de JavaScript pero **independiente del lenguaje**. Fue popularizado por **Douglas Crockford** a principios de los 2000 y está normalizado en el **RFC 8259** y en **ECMA-404**.
+- **Tipos de datos**: **objetos** (colecciones de pares nombre-valor entre llaves `{}`; los nombres van entre **comillas dobles**), **matrices** (*arrays*, listas ordenadas entre corchetes `[]`), **cadenas** (entre comillas dobles, en Unicode), **números**, **booleanos** (`true`, `false`) y **`null`**.
+- **Ejemplo**: `{"id": "2026-0451", "abierto": true, "solicitante": {"nif": "12345678Z"}, "documentos": ["solicitud.pdf", "dni.pdf"]}`.
+- **No admite comentarios** ni comas finales.
+- **Ventajas frente a XML**: más **compacto** y legible, más **rápido** de analizar y nativo en JavaScript. **Inconvenientes**: menor riqueza (sin atributos, espacios de nombres ni tipos de fecha) y menos herramientas estándar de transformación.
+- **JSON Schema**: especificación para **describir y validar** la estructura de los documentos JSON (tipos, propiedades obligatorias, patrones); se usa en OpenAPI.
+- **Tecnologías relacionadas**: **JSON-LD** (datos enlazados en JSON, para la web semántica y Schema.org), **GeoJSON** (RFC 7946, datos geográficos), **JSONPath** y **jq** (consultas), **JSON Lines** (un objeto por línea), JWT (*tokens* de seguridad), y formatos binarios equivalentes (BSON de MongoDB, CBOR, MessagePack).
+- Es el formato dominante en las **API REST**, la configuración de aplicaciones web y las bases de datos documentales.
+
+#### 5.2. YAML y otros
+- **YAML** (*YAML Ain't Markup Language*): formato de serialización de datos **orientado a la legibilidad humana**, que usa la **indentación** con espacios para representar la estructura (no admite tabuladores), guiones para las listas y `clave: valor` para los mapas; admite **comentarios** (`#`), varios documentos por fichero, anclas y referencias. Es un superconjunto de JSON. Muy usado en **ficheros de configuración**: manifiestos de **Kubernetes**, **Docker Compose**, **Ansible**, flujos de CI/CD (GitHub Actions, GitLab CI) y la especificación OpenAPI.
+- **TOML**: formato de configuración sencillo (Cargo de Rust, `pyproject.toml` de Python).
+- **INI**, **CSV** (valores separados por comas, RFC 4180, formato tabular básico muy usado en datos abiertos) y **Protocol Buffers**, Avro y Parquet como formatos binarios.
+
+#### 5.3. Lenguajes de marcado ligero
+Lenguajes de marcado con una sintaxis **mínima e intuitiva**, legibles como texto plano, que se convierten a HTML u otros formatos:
+- **Markdown** (John Gruber, 2004): encabezados con `#`, énfasis con un asterisco a cada lado (cursiva) o dos (negrita), listas con `-` o números, enlaces `[texto](url)`, imágenes, bloques de código con tres comillas invertidas, citas con `>`. Variante normalizada **CommonMark** y la extendida **GitHub Flavored Markdown** (tablas, listas de tareas). Es el estándar de la documentación técnica (ficheros README), wikis, foros y de la salida de los asistentes de IA.
+- **AsciiDoc**, **reStructuredText** (documentación de Python, Sphinx), **wikitexto** (Wikipedia), Textile, Org-mode.
+
+### 6. Lenguajes de script
+#### 6.1. Concepto y características
+Un **lenguaje de script** (de guion, o *scripting*) es un lenguaje de programación diseñado para **automatizar tareas**, **controlar otras aplicaciones** o **combinar componentes** existentes ("lenguajes pegamento", *glue languages*), en lugar de para construir sistemas complejos desde cero. Sus programas se denominan **scripts** o **guiones**.
+
+**Características habituales**:
+- Normalmente **interpretados** (o compilados de forma transparente a *bytecode* o mediante JIT), sin un paso explícito de compilación: ciclo de desarrollo **rápido**.
+- **Tipado dinámico** y gestión automática de la memoria.
+- Sintaxis **concisa** y de **alto nivel**, con potentes funciones para manipular **cadenas** y **expresiones regulares**, ficheros y estructuras de datos.
+- **Integrados en un entorno anfitrión** (el navegador, el sistema operativo, un servidor web, una aplicación), cuyos objetos y servicios controlan.
+- **Portabilidad** entre plataformas donde exista el intérprete.
+- **Inconvenientes**: menor rendimiento que los lenguajes compilados, detección de errores en tiempo de ejecución y, en programas grandes, menor mantenibilidad.
+
+La frontera con los lenguajes de propósito general es difusa: lenguajes nacidos como de script, como **Python** o **JavaScript**, se usan hoy para desarrollar grandes aplicaciones.
+
+#### 6.2. Clasificación
+**Según dónde se ejecutan en la web**:
+- **Del lado del cliente** (*client-side*): se ejecutan en el **navegador** del usuario, dentro de la página web, para crear interfaces dinámicas e interactivas, validar formularios, manipular el **DOM**, responder a eventos y comunicarse con el servidor de forma asíncrona. El lenguaje universal es **JavaScript** (y **TypeScript**, que se transpila a JavaScript); históricamente existieron **VBScript** (solo Internet Explorer), applets de Java, ActionScript (Flash) y Silverlight, hoy desaparecidos. **WebAssembly** permite ejecutar en el navegador código compilado desde otros lenguajes. **Ventajas**: interactividad, menor carga del servidor. **Inconvenientes**: el código es **visible** por el usuario, depende del navegador y **no es fiable para la seguridad** (toda validación del cliente debe repetirse en el servidor).
+- **Del lado del servidor** (*server-side*): se ejecutan en el **servidor web** para generar contenido dinámico (normalmente HTML o JSON), acceder a bases de datos y aplicar la lógica de negocio; el usuario solo recibe el resultado. Lenguajes: **PHP**, **JavaScript con Node.js**, **Python** (Django, Flask, FastAPI), **Ruby** (Rails), Perl (CGI, en desuso), y las tecnologías de plantillas de **Java** (JSP, Thymeleaf) y **.NET** (ASP.NET, Razor). Antiguamente, **CGI** (*Common Gateway Interface*) era el mecanismo estándar para ejecutar programas en el servidor web.
+
+**Según su ámbito**:
+- **De sistema operativo y administración** (*shell scripting*): automatizan tareas de administración, copias de seguridad, despliegues y procesamiento de ficheros: **Bash** y otros intérpretes de UNIX/Linux (sh, zsh, ksh), **PowerShell** y los ficheros por lotes **CMD/BAT** en Windows, **AppleScript** en macOS, Perl y Python.
+- **De aplicación**: lenguajes integrados en aplicaciones para personalizarlas o automatizarlas: **VBA** (*Visual Basic for Applications*, macros de Microsoft Office), **Office Scripts**, **Google Apps Script** (JavaScript para Google Workspace), **Lua** (videojuegos, Nginx, Redis, Neovim), LibreOffice Basic, AutoLISP.
+- **De procesamiento de texto**: **awk**, **sed**, **Perl** (muy potente con expresiones regulares).
+- **De automatización de la infraestructura y la configuración**: los *playbooks* de **Ansible** (YAML), HCL de Terraform.
+- **De pruebas y automatización del navegador**: Selenium, Playwright.
+
+#### 6.3. Principales lenguajes de script
+- **JavaScript**:
+  - Creado por **Brendan Eich** en **Netscape** en **1995** (en solo diez días, con el nombre inicial de Mocha y LiveScript); estandarizado como **ECMAScript** por **Ecma International** (norma **ECMA-262**).
+  - **Interpretado y compilado JIT** por motores como **V8** (Chrome, Edge, Node.js), SpiderMonkey (Firefox) y JavaScriptCore (Safari).
+  - **Multiparadigma** (imperativo, orientado a objetos basado en **prototipos**, funcional), de **tipado dinámico y débil**.
+  - Modelo de concurrencia de **un solo hilo** con un **bucle de eventos** y operaciones de E/S **asíncronas** no bloqueantes (*callbacks*, **promesas** y `async`/`await`).
+  - **Versiones**: ES5 (2009, modo estricto, JSON nativo), **ES6/ES2015** (gran actualización: `let` y `const`, **funciones flecha**, **clases**, **módulos** `import`/`export`, promesas, plantillas de cadena, desestructuración, `Map` y `Set`) y desde entonces una versión **anual** (ES2017 con `async`/`await`, ES2020 con el encadenamiento opcional `?.` y el operador `??`…).
+  - **Ámbitos**: el navegador (manipulación del DOM, eventos, `fetch`), el **servidor** con **Node.js** (2009, Ryan Dahl), Deno y Bun, aplicaciones de escritorio (Electron), móviles (React Native) y bases de datos (MongoDB).
+  - **Ecosistema**: gestor de paquetes **npm**, *frameworks* de interfaz (**React**, **Angular**, **Vue.js**, Svelte), de servidor (Express, NestJS), herramientas de construcción (Vite, webpack), pruebas (Jest).
+  - **Seguridad**: riesgo de **Cross-Site Scripting (XSS)** si se inserta contenido no validado en la página; política del **mismo origen** (*same-origin policy*), **CORS** y **Content Security Policy (CSP)** como defensas.
+- **TypeScript** (Microsoft, 2012): superconjunto de JavaScript con **tipado estático** opcional, que se transpila a JavaScript.
+- **PHP** (*PHP: Hypertext Preprocessor*, Rasmus Lerdorf, 1995): lenguaje de servidor diseñado para el **desarrollo web**, que puede **incrustarse en el HTML** (`<?php ... ?>`). Interpretado, con tipado dinámico y, desde PHP 7 y 8, mejoras importantes de **rendimiento** (compilador JIT en PHP 8) y de **tipado**. Sustenta gestores de contenidos como **WordPress**, **Drupal** y **Joomla**, plataformas de formación como **Moodle**, y *frameworks* como **Laravel** y Symfony. Se ejecuta con Apache (`mod_php`) o NGINX con **PHP-FPM**.
+- **Python** (Guido van Rossum, 1991): de propósito general, muy usado como lenguaje de script para **automatización**, administración de sistemas, análisis de datos e inteligencia artificial; sintaxis basada en la **indentación**; enorme biblioteca estándar ("pilas incluidas") y repositorio de paquetes **PyPI**.
+- **Perl** (Larry Wall, 1987): "la navaja suiza" de la administración de sistemas UNIX y del procesamiento de texto, con expresiones regulares integradas; muy usado en los inicios de la web (CGI), hoy en retroceso.
+- **Ruby** (Yukihiro Matsumoto, 1995): orientado a objetos puro, con el *framework* **Ruby on Rails**.
+- **Lua** (PUC-Río, Brasil, 1993): ligero y fácil de **integrar** en aplicaciones escritas en C.
+- **Bash** (*Bourne Again SHell*, 1989, proyecto GNU): intérprete de órdenes y lenguaje de script de los sistemas Linux.
+  - Un script empieza con la línea **shebang** `#!/bin/bash`, que indica el intérprete, y necesita permisos de ejecución (`chmod +x script.sh`).
+  - **Variables** (`NOMBRE="valor"`, sin espacios alrededor del `=`, y `$NOMBRE` para usarlas), **parámetros** posicionales (`$1`, `$2`, `$@`, `$#`), código de salida del último comando (`$?`).
+  - **Estructuras de control**: `if [ condición ]; then ... fi`, `for ... in ...; do ... done`, `while`, `case`; funciones.
+  - **Tuberías** (`|`) y **redirecciones** (`>`, `>>`, `<`, `2>&1`).
+  - Sustitución de órdenes (`$(orden)`).
+  - Combinación con utilidades como `grep`, `sed`, `awk`, `find`, `xargs`, `cut` y `sort`.
+  - Buenas prácticas: `set -euo pipefail` para detener el script ante errores, entrecomillar las variables.
+- **PowerShell** (Microsoft, 2006): *shell* y lenguaje de script de **Windows**, multiplataforma (Windows, Linux, macOS) desde **PowerShell Core/7**, de código abierto. Su característica distintiva es que las tuberías transmiten **objetos de .NET**, no texto. Las órdenes son **cmdlets** con la estructura **verbo-sustantivo** (`Get-Service`, `Stop-Process`, `Get-ADUser`, `Set-ItemProperty`). Permite la administración remota (*PowerShell Remoting*), la automatización de **Active Directory**, Exchange, Microsoft 365 y Azure, y la configuración declarativa (DSC). Por seguridad, tiene **políticas de ejecución** (*Restricted*, *RemoteSigned*, *AllSigned*…) y registro de los scripts ejecutados, ya que también lo usan los atacantes.
+- **VBScript** y **Windows Script Host**: lenguaje de script de Microsoft para Windows y el antiguo Internet Explorer, hoy **obsoleto** (Microsoft anunció su retirada de Windows).
+- **VBA**: lenguaje de macros de Microsoft Office; las macros de documentos descargados de Internet están bloqueadas por defecto por ser un vector habitual de *malware*.
+
+#### 6.4. Expresiones regulares
+Las **expresiones regulares** (*regex*) son patrones para **buscar, validar y transformar texto**, soportados por casi todos los lenguajes de script y herramientas (`grep`, `sed`, editores). Elementos básicos: `.` (cualquier carácter), `^` y `$` (inicio y fin de línea), `*` (cero o más), `+` (uno o más), `?` (cero o uno), `{n,m}` (entre n y m repeticiones), `[abc]` y `[a-z]` (clases de caracteres), `[^...]` (negación), `\d` (dígito), `\w` (carácter de palabra), `\s` (espacio), `|` (alternativa), `( )` (grupos de captura). Ejemplo de validación de un NIF: `^[0-9]{8}[A-Z]$`. Existen las sintaxis **POSIX** (básica y extendida) y la de **Perl** (PCRE), la más extendida.
+
+#### 6.5. Uso de los lenguajes de script en la Administración
+- **Automatización de la administración de sistemas**: scripts de Bash y PowerShell para la gestión de usuarios, copias de seguridad, despliegues, monitorización y aplicación de configuraciones de seguridad (por ejemplo, las herramientas de **CLARA** del CCN para verificar el cumplimiento del ENS en sistemas Windows y Linux, o los scripts de bastionado asociados a las guías CCN-STIC).
+- **Desarrollo web** de portales y sedes electrónicas, con especial atención a la **accesibilidad** y la **seguridad** (guía **CCN-STIC 812** sobre seguridad en entornos y aplicaciones web, y el **OWASP Top 10**).
+- **Análisis de datos** y automatización de procesos administrativos (Python, R), y **automatización robótica de procesos** (RPA).
+- **Seguridad**: los lenguajes de script (PowerShell, JavaScript, VBA, Bash) se utilizan frecuentemente en los **ciberataques** (técnicas de *living off the land*), por lo que deben aplicarse **controles**: restricción de la ejecución, firma de scripts, registro y supervisión, bloqueo de macros y aplicación del **principio de mínimo privilegio**.

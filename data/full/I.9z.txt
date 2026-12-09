@@ -1,0 +1,83 @@
+## I.9
+### 8. Ampliación: detalles que suelen preguntarse
+#### 8.1. Conjuntos de datos de alto valor
+- Los define el **Reglamento de Ejecución (UE) 2023/138** en seis categorías: **geoespaciales**, **observación de la Tierra y medio ambiente**, **meteorológicos**, **estadísticos**, **sociedades y propiedad de sociedades** y **movilidad**.
+- Según la Ley 37/2007 deben estar disponibles **gratuitamente**, en formato **legible por máquina**, mediante **API** y, cuando proceda, como **descarga masiva**.
+#### 8.2. Ciudades inteligentes: UNE 178104
+- La norma **UNE 178104** define la arquitectura de la **plataforma de ciudad inteligente** en capas: **adquisición/interconexión** (captura de datos de sensores y sistemas), **conocimiento** (procesamiento y almacenamiento), **interoperabilidad**, **servicios inteligentes** y capas transversales de **soporte** y **seguridad**.
+- El comité técnico de normalización de ciudades inteligentes de UNE es el **CTN 178**.
+#### 8.3. Guías CCN-STIC sobre conformidad del ENS
+- **CCN-STIC-809:** declaración, certificación y aprobación provisional de conformidad con el ENS y distintivos de cumplimiento.
+- **CCN-STIC-802:** guía de auditoría del ENS.
+- **CCN-STIC-808:** verificación del cumplimiento de las medidas del ENS.
+- **CCN-STIC-803:** valoración de los sistemas, es decir, cómo determinar los niveles de las dimensiones.
+- **CCN-STIC-804:** guía de implantación de las medidas.
+- **CCN-STIC-817:** gestión de ciberincidentes.
+- **CCN-STIC-824:** informe del estado de seguridad.
+#### 8.4. Normativa anterior (exámenes antiguos)
+- La **Ley 11/2007** de acceso electrónico de los ciudadanos a los servicios públicos y su desarrollo, el **Real Decreto 1671/2009**, están **derogados** por las Leyes 39/2015 y 40/2015 y el RD 203/2021.
+- Según la Ley 11/2007, los interesados podían aportar **copias digitalizadas** de documentos, garantizando su fidelidad con el original mediante **firma electrónica**. La actuación administrativa **automatizada** exigía establecer previamente el órgano competente para definir las especificaciones, programación, mantenimiento, supervisión, control de calidad y auditoría.
+- Según el RD 1671/2009, la obligación de comunicarse electrónicamente con la AGE para colectivos con capacidad técnica se establecía por **orden ministerial**. Hoy se hace por vía **reglamentaria** (art. 14.3 Ley 39/2015).
+- La representación otorgada en una sede para varios procedimientos debía ser específica para cada uno.
+- La **Ley 59/2003** de firma electrónica establecía que la prestación de servicios de certificación **no estaba sujeta a autorización previa**. Hoy la regula la Ley 6/2020, y los prestadores **cualificados** necesitan la verificación del órgano supervisor para obtener esa condición.
+- La Ley 11/2007 creó el **Defensor del usuario de la administración electrónica**, asistido por las **Inspecciones Generales de Servicios** de los departamentos. También permitía presentar escritos en los **registros electrónicos todos los días del año, las 24 horas**, como hoy el art. 31 de la Ley 39/2015.
+#### 8.5. Gestión de ciberincidentes (CCN-STIC-817)
+- **Fases:** **preparación**; **detección, análisis e identificación**; **contención, mitigación y recuperación**; y **actividad posterior al incidente** (lecciones aprendidas y evidencias).
+- **Niveles de peligrosidad:** bajo, medio, alto, muy alto y crítico. **Niveles de impacto:** de bajo a crítico, según la afectación. Los incidentes de peligrosidad o impacto alto o superior se notifican al CCN-CERT.
+- **CCN-STIC-804:** como guía práctica, los procedimientos operativos de seguridad deben cubrir la mayoría de las actividades rutinarias; en los exámenes se ha preguntado por la cifra del **80 %**.
+
+### 9. Profundización: ENS, ENI y RD 203/2021 en cifras
+#### 9.1. Esquema Nacional de Seguridad (RD 311/2022)
+- **Estructura:** **41 artículos** y **cuatro anexos**: **I** categorías de seguridad de los sistemas, **II** medidas de seguridad, **III** auditoría de la seguridad y **IV** glosario.
+- **Principios básicos** (arts. 5-11): seguridad como **proceso integral**; **gestión de la seguridad basada en los riesgos**; **prevención, detección, respuesta y conservación**; existencia de **líneas de defensa**; **vigilancia continua** y reevaluación periódica; y **diferenciación de responsabilidades**.
+- **Requisitos mínimos** (art. 12 y siguientes): organización e implantación del proceso de seguridad, análisis y gestión de riesgos, gestión de personal, profesionalidad, autorización y control de accesos, protección de las instalaciones, adquisición de productos y contratación de servicios, **mínimo privilegio**, integridad y actualización del sistema, protección de la información almacenada y en tránsito, prevención ante otros sistemas interconectados, registro de actividad y detección de código dañino, incidentes de seguridad, continuidad de la actividad y mejora continua.
+- **Roles:** el **responsable de la información**, el **responsable del servicio**, el **responsable de la seguridad** (separado del **responsable del sistema**) y el **POC** (punto o persona de contacto) en los proveedores.
+- **Dimensiones de seguridad:** **confidencialidad [C]**, **integridad [I]**, **trazabilidad [T]**, **autenticidad [A]** y **disponibilidad [D]**. Cada una se valora en nivel **BAJO, MEDIO o ALTO**.
+- **Categoría del sistema:** **BÁSICA, MEDIA o ALTA**, según el **nivel más alto** de cualquiera de las dimensiones.
+- **Medidas del anexo II** en tres grupos:
+  - **marco organizativo [org]**: 4 medidas (política de seguridad, normativa, procedimientos y proceso de autorización);
+  - **marco operacional [op]**: planificación, control de acceso, explotación, recursos externos, servicios en la nube, continuidad del servicio y monitorización del sistema;
+  - **medidas de protección [mp]**: instalaciones e infraestructuras, gestión del personal, protección de equipos, de las comunicaciones, de los soportes, de las aplicaciones, de la información y de los servicios.
+- **Perfiles de cumplimiento específicos:** los aprueba el **CCN** (por ejemplo, el de entidades locales o el de universidades).
+- **Conformidad:**
+  - **categoría BÁSICA**: **autoevaluación** (declaración de conformidad), aunque cabe la certificación;
+  - **categorías MEDIA y ALTA**: **certificación de conformidad** por una entidad acreditada por la **ENAC**;
+  - **auditoría** al menos **cada dos años** y siempre que haya modificaciones sustanciales.
+- **Informe del estado de la seguridad:** se hace con la herramienta **INES** del CCN.
+- **Incidentes:** se notifican al **CCN-CERT**, por ejemplo con **LUCIA**. La herramienta **PILAR** sirve para el análisis de riesgos.
+- **Comité de Seguridad de la Información** y **Política de seguridad**: la aprueba cada órgano superior.
+#### 9.2. Esquema Nacional de Interoperabilidad (RD 4/2010)
+- **Estructura:** **29 artículos** en **12 capítulos**, más el anexo de glosario (el art. 19 lo suprimió el RD 203/2021).
+- **Dimensiones de la interoperabilidad:** **organizativa**, **semántica** y **técnica**, a las que se suma la **interoperabilidad en el tiempo** (conservación).
+- **Normas Técnicas de Interoperabilidad (NTI)**, aprobadas por **resolución de la Secretaría de Estado** competente:
+  - catálogo de estándares;
+  - documento electrónico;
+  - digitalización de documentos;
+  - expediente electrónico;
+  - política de firma y sello electrónicos y de certificados de la Administración;
+  - protocolos de intermediación de datos;
+  - relación de modelos de datos;
+  - política de gestión de documentos electrónicos;
+  - requisitos de conexión a la **Red SARA**;
+  - modelo de datos para el intercambio de asientos entre entidades registrales (**SICRES**);
+  - procedimientos de copiado auténtico y conversión;
+  - reutilización de recursos de información.
+- **Metadatos mínimos obligatorios:**
+  - del **documento**: versión NTI, identificador, órgano, fecha de captura, origen (ciudadano o Administración), estado de elaboración, formato, tipo documental y tipo de firma;
+  - del **expediente**: versión NTI, identificador, órgano, fecha de apertura, clasificación, estado, interesado y tipo de firma.
+- **Formato del identificador:** **ES_órgano_AAAA_ID específico**. Por ejemplo, ES_E00010207_2026_EXP…
+- **Índice del expediente:** va **firmado** y garantiza su integridad.
+- **Digitalización:** resolución mínima de **200 ppp**.
+- **Centro de Transferencia de Tecnología (CTT)** y **Centro de Interoperabilidad Semántica (CISE)**.
+#### 9.3. RD 203/2021 (Reglamento de actuación y funcionamiento del sector público por medios electrónicos)
+- **Estructura:** **65 artículos** en un título preliminar y **cuatro títulos**: **I** portales, Punto de Acceso General y sedes electrónicas; **II** procedimiento por medios electrónicos; **III** expediente electrónico; **IV** relaciones y colaboración entre Administraciones.
+- **Punto de Acceso General electrónico (PAGe)**: está en **administracion.gob.es** e incluye la **Carpeta Ciudadana**.
+- **Sedes electrónicas:** las **sedes asociadas** dependen de una sede principal.
+- **Dirección Electrónica Habilitada única (DEHú):** es el punto de acceso a las notificaciones de las AAPP.
+- **Notificaciones:**
+  - las notificaciones electrónicas se entienden **rechazadas** si no se acceden en **diez días naturales** (art. 43 Ley 39/2015);
+  - el **aviso** de puesta a disposición se envía al dispositivo o a la dirección de correo que haya indicado el interesado, y su falta **no impide** que la notificación sea válida.
+- **Apoderamientos:** registro electrónico de apoderamientos (**REA**). Los poderes valen como máximo **cinco años**.
+- **Archivo electrónico único** de cada Administración.
+- **Actuación administrativa automatizada:** requiere una resolución previa que fije el **órgano responsable** a efectos de impugnación (art. 41 Ley 40/2015 y art. 13 RD 203/2021).
+- **Códigos seguros de verificación (CSV)**.

@@ -1,0 +1,111 @@
+## II.8
+### Modelos de referencia
+Para que equipos distintos puedan comunicarse, las funciones de red se organizan en **capas**: cada capa ofrece servicios a la superior a través de una **interfaz** (puntos de acceso al servicio, SAP) y se comunica con la capa equivalente del otro extremo mediante un **protocolo**. Al bajar por la pila, cada capa añade su cabecera (**encapsulación**).
+
+El **modelo OSI** de ISO tiene **siete capas**: **física** (transmisión de bits por el medio), **enlace** (tramas, direccionamiento físico MAC, control de errores entre nodos vecinos), **red** (direccionamiento lógico y encaminamiento de paquetes), **transporte** (comunicación extremo a extremo, segmentación y control de flujo), **sesión** (diálogo entre aplicaciones), **presentación** (formato, cifrado y compresión) y **aplicación** (servicios para el usuario). El **modelo TCP/IP**, el que se usa realmente en Internet, tiene cuatro capas: acceso a la red, Internet (IP), transporte (TCP y UDP) y aplicación.
+
+### Protocolos principales
+**IP** ofrece un servicio de entrega de paquetes sin conexión y de mejor esfuerzo; el campo **TTL** se decrementa en cada router y, al llegar a cero, el paquete se descarta. **ICMP** transporta mensajes de control y error (lo usa ping). **ARP** obtiene la dirección MAC asociada a una dirección IP en la red local.
+
+En la capa de transporte, **TCP** es orientado a conexión y fiable: establece la conexión con el **saludo en tres pasos** (SYN, SYN-ACK, ACK), numera los segmentos, confirma su recepción, retransmite los perdidos y controla el flujo y la congestión. **UDP** no es orientado a conexión ni garantiza la entrega, pero es más ligero, por lo que se usa en DNS, VoIP o streaming. Los **puertos** identifican la aplicación: los **puertos bien conocidos** van del **0 al 1023** (20/21 FTP, 22 SSH, 23 Telnet, 25 SMTP, 53 DNS, 80 HTTP, 110 POP3, 143 IMAP, 443 HTTPS), los registrados del 1024 al 49151 y los dinámicos del 49152 al 65535.
+
+En la capa de aplicación están, entre otros, **DNS** (resolución de nombres), **DHCP** (asignación automática de direcciones con los mensajes Discover, Offer, Request y Acknowledge), HTTP, SMTP y SNMP. **HTTP/3** funciona sobre **QUIC**, que va sobre UDP e integra TLS 1.3. Para representar datos de forma independiente de la plataforma se usa **ASN.1** con reglas de codificación como **BER**, CER y DER (ITU-T X.690).
+
+### Direccionamiento y encaminamiento
+Una dirección **IPv4** tiene **32 bits** y se divide en parte de red y parte de host según la **máscara** (notación CIDR, por ejemplo /24). El número de hosts utilizables de una subred es 2^(32−prefijo) − 2: una /24 tiene 254, una /26 tiene 62 y una /30 tiene 2. Los rangos **privados** son 10.0.0.0/8, **172.16.0.0/12** (de 172.16 a 172.31) y 192.168.0.0/16, y se traducen a direcciones públicas con **NAT**. **IPv6** usa direcciones de **128 bits**, simplifica la cabecera e incorpora la autoconfiguración; se definió en el RFC 2460, hoy sustituido por el RFC 8200.
+
+El **encaminamiento** consiste en elegir el camino de cada paquete. Los routers consultan su tabla y eligen la ruta que coincide con el **prefijo más largo**; si ninguna coincide, usan la **ruta por defecto** (0.0.0.0/0). Las tablas se construyen de forma estática o con protocolos de encaminamiento dinámico como RIP, OSPF o BGP.
+
+## II.9
+### Lenguajes de marca
+Un lenguaje de marca intercala en el texto **etiquetas** que describen su estructura o su presentación. El origen es **SGML** (Standard Generalized Markup Language, ISO 8879), un **metalenguaje** muy potente y complejo para definir lenguajes de marca, del que derivan HTML y XML.
+
+**HTML** (HyperText Markup Language) es el lenguaje de las páginas web. Describe la estructura del documento (títulos, párrafos, enlaces, tablas, formularios) y deja la presentación a las hojas de estilo **CSS**. **HTML5**, mantenido por el W3C y el WHATWG, añade elementos semánticos (header, nav, article, section, footer), audio y vídeo nativos, canvas y APIs para aplicaciones web. **XHTML** es HTML reformulado con la sintaxis estricta de XML.
+
+**XML** (eXtensible Markup Language), recomendación del **W3C** de 1998, es un subconjunto simplificado de SGML pensado para **estructurar e intercambiar datos**, no para presentarlos. Un documento XML está **bien formado** si cumple las reglas sintácticas (un único elemento raíz, etiquetas bien anidadas y cerradas, atributos entre comillas) y es **válido** si además cumple una gramática definida con una **DTD** o un **XML Schema (XSD)**. Los **espacios de nombres** se declaran con el atributo **xmlns** y evitan conflictos entre vocabularios.
+
+### Tecnologías derivadas de XML
+Alrededor de XML existe una familia de estándares: **XPath** para seleccionar partes de un documento, **XSLT** para transformarlo en otro XML, HTML o texto, **XQuery** para consultarlo, y DOM y SAX como modelos de programación para leerlo. Muchos formatos son aplicaciones de XML: **SVG** (gráficos vectoriales), MathML, **RSS** y **Atom** (sindicación de contenidos), **SOAP** y WSDL (servicios web), los formatos de ofimática **OpenDocument** (ISO/IEC 26300; .odt, .ods) y OOXML, y los lenguajes de la **web semántica**: **RDF** y **OWL**, cuyos sublenguajes son OWL Lite, OWL DL y OWL Full. **JSON** no es un lenguaje de marca, pero se ha convertido en la alternativa más habitual a XML para intercambiar datos, por ser más ligero.
+
+### Lenguajes de script
+Los **lenguajes de script** son lenguajes interpretados pensados para automatizar tareas o dar comportamiento a otras aplicaciones. **JavaScript** es el lenguaje de programación de los navegadores, que manipula el DOM y se comunica con el servidor de forma asíncrona (AJAX), y con Node.js también se usa en el servidor. Otros son **Python**, **PHP** (scripts de servidor web), Perl, Ruby y los intérpretes de comandos **Bash** (Unix) y **PowerShell** (Windows).
+
+## II.10
+### Conceptos básicos
+El **análisis de riesgos** es el proceso sistemático para estimar la magnitud de los riesgos a los que está expuesta una organización; la **gestión de riesgos** consiste en tratarlos para llevarlos a un nivel aceptable. Sus elementos son los **activos** (lo que tiene valor: información, servicios, aplicaciones, equipos, instalaciones, personas), las **amenazas** (lo que puede ocurrirles: desastres naturales, fallos de origen industrial, errores, ataques deliberados), las **vulnerabilidades** (debilidades que una amenaza puede aprovechar) y las **salvaguardas** (medidas que reducen el riesgo).
+
+El **impacto** es el daño que causaría una amenaza al materializarse sobre un activo, y el **riesgo** combina ese impacto con la **probabilidad** de que ocurra. Al aplicar salvaguardas, lo que queda es el **riesgo residual**, que la dirección debe conocer y aceptar.
+
+### MAGERIT y otras metodologías
+**MAGERIT** es la metodología de análisis y gestión de riesgos de los sistemas de información elaborada por la Administración española. Su versión 3 se compone de tres libros: el **Libro I**, el método; el **Libro II**, el catálogo de elementos (tipos de activos, dimensiones de valoración, amenazas y salvaguardas); y el **Libro III**, la guía de técnicas. Sigue los pasos de identificar y valorar los activos, identificar las amenazas, estimar el impacto y el riesgo, y determinar las salvaguardas. Se implementa en la herramienta **PILAR**, desarrollada por el Centro Criptológico Nacional. Existen otras metodologías y normas: **ISO/IEC 27005** (riesgos de seguridad de la información), **ISO 31000** (gestión del riesgo en general), OCTAVE, CRAMM y EBIOS.
+
+### Tratamiento del riesgo
+Ante cada riesgo, la organización puede **evitarlo** (eliminar la actividad que lo genera), **mitigarlo** o reducirlo (aplicar salvaguardas preventivas o correctivas), **transferirlo** a un tercero (por ejemplo, con un seguro o externalizando) o **aceptarlo** de forma consciente cuando su nivel está dentro de lo tolerable. El análisis de riesgos es obligatorio en el **Esquema Nacional de Seguridad**, que exige que sea proporcional a la categoría del sistema y se revise periódicamente, y también en el RGPD, mediante el enfoque de riesgo y la evaluación de impacto.
+
+## II.11
+### Objetivos y alcance
+La **auditoría informática** es el proceso de recoger y evaluar **evidencias** para determinar si los sistemas de información protegen los activos, mantienen la integridad de los datos, cumplen la normativa y utilizan los recursos de forma eficaz y eficiente. Su objetivo principal es **revisar y evaluar los controles** existentes y emitir una opinión independiente, con recomendaciones de mejora. Su alcance puede abarcar la seguridad física y lógica, el desarrollo de sistemas, la explotación, las comunicaciones, la gestión de la informática o el cumplimiento legal. Puede ser **interna** o **externa**.
+
+### Metodología
+Una auditoría sigue normalmente estas fases: **planificación** (objetivos, alcance, recursos, programa de trabajo y estudio preliminar), **trabajo de campo** (recogida de evidencias mediante entrevistas, cuestionarios, observación, revisión documental, pruebas de cumplimiento y pruebas sustantivas), **elaboración del informe** (hallazgos, conclusiones y recomendaciones, contrastado con los auditados) y **seguimiento** de las recomendaciones. Las evidencias deben ser suficientes, relevantes y fiables.
+
+### Técnicas, herramientas y normas
+Entre las técnicas destacan el muestreo, el análisis de logs, la revisión de configuraciones y las **CAAT** (técnicas de auditoría asistidas por ordenador), como el software de análisis de datos o los escáneres de vulnerabilidades. Las normas y marcos de referencia más usados son **COBIT**, de ISACA (gobierno y control de las TI); **ISO 19011** (directrices para auditar sistemas de gestión); **ISO/IEC 27001** y 27002 (seguridad de la información); ITIL e ISO/IEC 20000 (servicios TI). Un control básico que revisa el auditor es la **segregación de funciones**: el desarrollo, la explotación y la administración de la seguridad no deben recaer en las mismas personas.
+
+### Auditorías específicas
+La **auditoría del ENS** verifica el cumplimiento del Esquema Nacional de Seguridad. Es obligatoria al menos **cada dos años** para los sistemas de categoría MEDIA y ALTA (los de categoría BÁSICA pueden hacer una autoevaluación) y sigue la guía **CCN-STIC 808**. La **auditoría de protección de datos** comprueba el cumplimiento del RGPD: base jurídica de los tratamientos, registro de actividades, información a los interesados, contratos con encargados, medidas de seguridad y gestión de brechas. La **auditoría de seguridad física** revisa la ubicación del CPD, el control de acceso, la protección contra incendios e inundaciones, el suministro eléctrico (SAI, grupo electrógeno) y la climatización.
+
+## II.12
+### La atención a clientes y usuarios
+La gestión de la atención a clientes y usuarios busca ofrecer un servicio eficaz y coherente por todos los canales. En la Administración, su equivalente es la atención a la ciudadanía (por ejemplo, el teléfono 060 y los centros de información administrativa).
+
+### CRM
+Un **CRM** (Customer Relationship Management) es una estrategia y un sistema para gestionar las relaciones con los clientes y centralizar su información. Se distinguen tres tipos: el **CRM operacional**, que automatiza los procesos de ventas, marketing y servicio al cliente; el **CRM analítico**, que analiza los datos de los clientes (segmentación, comportamiento, rentabilidad) con técnicas de BI y minería de datos; y el **CRM colaborativo**, que se centra en mejorar la interacción y la comunicación con los clientes a través de múltiples canales y entre departamentos.
+
+### Centros de contacto y arquitectura multicanal
+Un **centro de contacto** evoluciona el antiguo centro de llamadas para atender por teléfono, correo electrónico, chat, redes sociales y mensajería. Sus componentes típicos son la centralita, la **ACD** (distribución automática de llamadas al agente adecuado), la **CTI** (integración entre telefonía e informática, que muestra al agente los datos del cliente al recibir la llamada), los sistemas de grabación y las herramientas de supervisión y estadísticas. Se mide con indicadores como el nivel de servicio, el tiempo medio de espera y de atención o la resolución en el primer contacto. En una arquitectura **multicanal**, los canales funcionan en paralelo; en una **omnicanal**, están integrados y comparten el historial del cliente, de modo que este puede empezar una gestión por un canal y terminarla por otro.
+
+### IVR y VoiceXML
+Un **sistema de respuesta de voz interactiva (IVR)** atiende llamadas de forma automática: reproduce mensajes y menús, recoge las opciones del usuario mediante tonos del teclado (**DTMF**) o **reconocimiento de voz**, consulta sistemas informáticos y, si es necesario, transfiere la llamada a un agente. **VoiceXML** es el lenguaje del W3C para describir estos diálogos de voz, con elementos como form, field, prompt, transfer o log. Se acompaña de otros estándares: **SRGS** (gramáticas de reconocimiento), **SSML** (marcado de la síntesis de voz) y **PLS** (léxicos de pronunciación).
+
+## II.13
+### Seguridad física y lógica
+La **seguridad física** protege las instalaciones y los equipos frente a accesos no autorizados, desastres y fallos del entorno. Incluye la ubicación y construcción del CPD, el **control de acceso** físico (tarjetas, biometría, vigilancia), la protección contra incendios (detección y extinción) e inundaciones, el suministro eléctrico (**SAI** y grupo electrógeno), la climatización y la protección frente a las emanaciones electromagnéticas que podrían revelar información (**TEMPEST**).
+
+La **seguridad lógica** protege los datos y las aplicaciones. Se basa en la **identificación y autenticación** de los usuarios (la **autenticación fuerte** combina factores de distinto tipo: algo que se sabe, algo que se tiene y algo que se es), el **control de acceso** según el principio de **mínimo privilegio** y la necesidad de conocer, el **cifrado**, las copias de seguridad, la gestión de parches y el **registro y auditoría** de la actividad.
+
+### Herramientas de ciberseguridad
+Entre las herramientas más comunes están los antivirus y las soluciones **EDR** (detección y respuesta en el puesto), los cortafuegos, los sistemas de detección y prevención de intrusiones (IDS/IPS), los **SIEM** (correlación de eventos de seguridad), los escáneres de vulnerabilidades, las soluciones de prevención de fugas de datos (DLP) y los gestores de identidades y accesos. El CCN pone a disposición del sector público herramientas como PILAR (riesgos), **LUCIA** (gestión de incidentes), CLARA (cumplimiento de configuraciones) o microCLAUDIA (protección frente a ransomware).
+
+### Gestión de incidentes
+Un **incidente de seguridad** es un suceso que compromete o puede comprometer la seguridad de la información. Su gestión sigue un ciclo: **preparación**, **detección y análisis**, **contención**, **erradicación**, **recuperación** y **lecciones aprendidas**. Los incidentes se clasifican por tipo y peligrosidad y se notifican: en el sector público, al **CCN-CERT** según la guía **CCN-STIC 817**; los ciudadanos y empresas pueden acudir al **INCIBE-CERT**. Si afectan a datos personales, hay que valorar la notificación a la AEPD en 72 horas.
+
+### Informática forense
+La **informática forense** obtiene, preserva, analiza y presenta evidencias digitales de forma que sean válidas, por ejemplo, en un proceso judicial. Sus principios son no alterar la evidencia original (se trabaja sobre **copias verificadas con hash**), documentar todo el proceso y mantener la **cadena de custodia**. La recogida sigue el **orden de volatilidad** (RFC 3227): primero los datos más volátiles (registros, caché, memoria RAM, conexiones de red) y después los menos volátiles (discos, copias).
+
+## II.14
+### Software libre y software propietario
+El **software propietario** se distribuye con una licencia que solo concede el derecho de uso, con restricciones (EULA), y normalmente sin acceso al código fuente. El **software libre**, según la Free Software Foundation, es el que respeta cuatro libertades: la **libertad 0**, usar el programa con cualquier propósito; la **libertad 1**, estudiar cómo funciona y modificarlo (lo que requiere acceso al código fuente); la **libertad 2**, redistribuir copias; y la **libertad 3**, distribuir versiones modificadas. El movimiento **open source** (código abierto), representado por la Open Source Initiative, comparte en la práctica la mayoría de las licencias, aunque pone el acento en las ventajas técnicas.
+
+### Tipos de licencias
+Las licencias libres se dividen en dos grandes grupos. Las **licencias con copyleft** obligan a distribuir las obras derivadas con la misma licencia: la **GPL** (copyleft fuerte), la **LGPL** (copyleft débil, que permite enlazar la biblioteca desde programas no libres) y la MPL. Las **licencias permisivas** apenas imponen condiciones y permiten incluir el código en software propietario: **MIT**, **BSD** y **Apache 2.0**, que además incluye una concesión expresa de las patentes del contribuidor. La **EUPL** (European Union Public Licence) es la licencia libre creada por la **Comisión Europea**, compatible con otras licencias copyleft. En España, las Administraciones deben facilitar la reutilización de sus aplicaciones (arts. 157 y 158 de la Ley 40/2015), para lo que existe el **Centro de Transferencia de Tecnología (CTT)**.
+
+### Protección jurídica de los programas
+En España y en la UE, los programas de ordenador se protegen mediante los **derechos de autor**, regulados en el **Texto Refundido de la Ley de Propiedad Intelectual (RDL 1/1996)**, y no, en general, mediante patentes. Se protege la **expresión** del programa (código fuente y objeto, documentación preparatoria), pero **no las ideas ni los principios** en que se basa. El autor tiene derechos morales y de explotación (reproducción, transformación, distribución). El usuario legítimo puede, sin autorización, hacer una **copia de seguridad**, corregir errores y estudiar el funcionamiento del programa. Los derechos de explotación duran, con carácter general, **toda la vida del autor y 70 años** más.
+
+### Gestión de derechos digitales
+Las tecnologías de **gestión de derechos digitales (DRM)** controlan el uso de los contenidos digitales: cifrado, licencias que limitan las copias o los dispositivos, caducidad y marcas de agua para rastrear el origen. La ley protege estas medidas tecnológicas frente a su elusión.
+
+## II.15
+### Evaluación de alternativas y viabilidad
+Antes de acometer un proyecto informático hay que estudiar si es **viable** y elegir la mejor solución. La viabilidad se analiza desde varios puntos de vista: **técnica** (si existe la tecnología y la capacidad para hacerlo), **económica** (si los beneficios compensan los costes), **operativa** (si la organización podrá usarlo y mantenerlo) y **legal** (si cumple la normativa). En Métrica v3, esta fase corresponde al proceso **Estudio de Viabilidad del Sistema (EVS)**, que propone y valora alternativas de solución.
+
+Para comparar alternativas se usa el **análisis coste/beneficio**, que cuantifica los costes (adquisición, desarrollo, implantación, mantenimiento, formación) y los beneficios (ahorros, mejoras de servicio, ingresos), y el **análisis multicriterio**, que puntúa cada alternativa según criterios ponderados. Los principales indicadores económicos son el **ROI** (retorno de la inversión, expresado en porcentaje: beneficio neto dividido entre la inversión), el **VAN** (valor actual neto de los flujos de caja descontados; el proyecto es rentable si es positivo), la **TIR** (tasa de descuento que hace cero el VAN), el **periodo de amortización** o payback (tiempo que se tarda en recuperar la inversión) y el **punto muerto** o break-even.
+
+### Planificación y presupuestación
+La planificación descompone el trabajo en una **Estructura de Desglose del Trabajo (EDT/WBS)**, estima la duración y los recursos de cada actividad, establece sus dependencias y obtiene el calendario. Se representa con diagramas de **Gantt** y redes **PERT/CPM**, que permiten calcular el **camino crítico** (las actividades con holgura cero). En PERT, el tiempo esperado de una actividad es (optimista + 4 × más probable + pesimista) / 6.
+
+El esfuerzo y el coste se estiman con **puntos de función** (Albrecht, que miden el tamaño funcional), con modelos paramétricos como **COCOMO** (Boehm), por analogía con proyectos anteriores o por juicio de expertos (método Delphi). El presupuesto suma costes de personal, hardware, software, servicios y una reserva para contingencias.
+
+### Control de costes
+Durante la ejecución se compara lo previsto con lo real. La técnica del **valor ganado** usa tres magnitudes: el valor planificado (PV), el valor ganado (EV, el trabajo realmente hecho valorado según el presupuesto) y el coste real (AC). El índice de rendimiento del coste **CPI = EV/AC** y el del cronograma **SPI = EV/PV** indican, si son menores que 1, sobrecoste y retraso respectivamente.

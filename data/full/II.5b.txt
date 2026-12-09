@@ -1,0 +1,153 @@
+## II.5
+### 5. El lenguaje SQL
+#### 5.1. Origen y normalización
+**SQL** (*Structured Query Language*) es el **lenguaje estándar de los SGBD relacionales**. Desarrollado por IBM a mediados de los años setenta (con el nombre de **SEQUEL**, *Structured English Query Language*) para el prototipo **System R**, fue comercializado por primera vez por Oracle (entonces Relational Software) en 1979.
+
+Es un lenguaje **declarativo** (se indica **qué** datos se quieren, no cómo obtenerlos), basado en el **álgebra y el cálculo relacional de tuplas**, que integra la definición, manipulación y control de los datos. Aunque se basa en el modelo relacional, se aparta de él en algunos aspectos: admite filas duplicadas (trabaja con **multiconjuntos**), el orden de las columnas es significativo y usa lógica trivaluada con los nulos.
+
+**Evolución del estándar** (ANSI y **ISO/IEC 9075**):
+- **SQL-86** (SQL-87 en ISO): primera norma.
+- **SQL-89**: integridad referencial básica.
+- **SQL-92** (SQL2): gran revisión, con tres niveles de conformidad (entry, intermediate y full); `JOIN` explícito, nuevos tipos de datos, dominios, esquemas, niveles de aislamiento, SQL dinámico. Es el nivel que cumplen casi todos los SGBD.
+- **SQL:1999** (SQL3): características **objeto-relacionales** (tipos definidos por el usuario, herencia), **consultas recursivas** (`WITH RECURSIVE`), **disparadores** (*triggers*), lenguaje procedimental **SQL/PSM**, expresiones regulares, tipo `BOOLEAN`. A partir de aquí, la norma se divide en partes y define un **núcleo** (*Core SQL*) obligatorio y características opcionales.
+- **SQL:2003**: **funciones de ventana** (OLAP), **SQL/XML**, `MERGE`, columnas de identidad, generadores de secuencias.
+- **SQL:2006**: amplía la integración con XML (XQuery).
+- **SQL:2008**: `TRUNCATE`, `INSTEAD OF` en disparadores, `FETCH FIRST`.
+- **SQL:2011**: **datos temporales** (tablas versionadas por el sistema y periodos de aplicación).
+- **SQL:2016**: soporte de **JSON** (funciones `JSON_VALUE`, `JSON_QUERY`, `JSON_TABLE`), **reconocimiento de patrones en filas** (`MATCH_RECOGNIZE`), funciones polimórficas de tabla.
+- **SQL:2023**: **tipo de datos JSON** nativo y simplificación de su acceso, mejoras varias, y la nueva parte **SQL/PGQ** (*Property Graph Queries*, consultas a grafos de propiedades). En paralelo, ISO publicó en 2024 el lenguaje **GQL** (ISO/IEC 39075) para bases de datos de grafos.
+
+**Partes de la norma ISO/IEC 9075** (las principales): Parte 1 *Framework* (marco), Parte 2 *Foundation* (fundamentos, el núcleo del lenguaje), Parte 3 **SQL/CLI** (interfaz de nivel de llamada), Parte 4 **SQL/PSM** (módulos almacenados persistentes), Parte 9 **SQL/MED** (gestión de datos externos), Parte 10 **SQL/OLB** (enlaces con lenguajes de objetos, SQL incrustado en Java, SQLJ), Parte 11 **SQL/Schemata** (esquema de información y definición), Parte 13 **SQL/JRT** (rutinas y tipos en Java), Parte 14 **SQL/XML** y Parte 16 **SQL/PGQ**.
+
+**Dialectos**: cada SGBD implementa el estándar con extensiones propias y algunas diferencias: **PL/SQL** (Oracle), **Transact-SQL** (SQL Server), **PL/pgSQL** (PostgreSQL), **SQL PL** (Db2), y los dialectos de MySQL y MariaDB.
+
+#### 5.2. Sublenguajes de SQL
+- **DDL** (*Data Definition Language*): definición de estructuras: `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME`, `COMMENT`.
+- **DML** (*Data Manipulation Language*): `SELECT` (algunos autores lo separan como **DQL**, *Data Query Language*), `INSERT`, `UPDATE`, `DELETE`, `MERGE`.
+- **DCL** (*Data Control Language*): control de permisos: `GRANT`, `REVOKE`.
+- **TCL** (*Transaction Control Language*): control de transacciones: `COMMIT`, `ROLLBACK`, `SAVEPOINT`, `SET TRANSACTION`.
+
+#### 5.3. Lenguaje de definición de datos (DDL)
+- **Tipos de datos estándar**: numéricos exactos (`INTEGER`, `SMALLINT`, `BIGINT`, `NUMERIC(p,s)`, `DECIMAL`), aproximados (`FLOAT`, `REAL`, `DOUBLE PRECISION`), de caracteres (`CHAR(n)` de longitud fija, `VARCHAR(n)` variable, `CLOB`), binarios (`BINARY`, `BLOB`), temporales (`DATE`, `TIME`, `TIMESTAMP`, `INTERVAL`), `BOOLEAN`, `XML`, `JSON`.
+- **Creación de tablas**:
+`CREATE TABLE empleado (id INTEGER PRIMARY KEY, nif CHAR(9) UNIQUE NOT NULL, nombre VARCHAR(100) NOT NULL, salario NUMERIC(10,2) CHECK (salario > 0), id_dept INTEGER REFERENCES departamento(id) ON DELETE SET NULL);`
+- **Restricciones** (*constraints*): `PRIMARY KEY`, `FOREIGN KEY ... REFERENCES ... [ON DELETE | ON UPDATE] {CASCADE | SET NULL | SET DEFAULT | RESTRICT | NO ACTION}`, `UNIQUE`, `NOT NULL`, `CHECK`, `DEFAULT`. Pueden definirse a nivel de **columna** o de **tabla** (necesario para claves compuestas), con nombre (`CONSTRAINT nombre`), y ser **diferibles** (comprobadas al final de la transacción).
+- **Modificación**: `ALTER TABLE empleado ADD email VARCHAR(100);`, `ALTER TABLE ... DROP COLUMN ...`, `ALTER TABLE ... ADD CONSTRAINT ...`.
+- **Borrado**: `DROP TABLE empleado [CASCADE | RESTRICT];` (elimina la tabla y su definición) frente a `TRUNCATE TABLE` (vacía la tabla rápidamente, conservando la estructura; en muchos SGBD no se puede deshacer y no activa los disparadores) y `DELETE` (borra filas, registrando cada borrado).
+- **Otros objetos**: **vistas** (`CREATE VIEW v AS SELECT ...`, tablas virtuales definidas por una consulta, útiles para la seguridad y la independencia lógica; pueden ser actualizables si cumplen ciertas condiciones, y la opción `WITH CHECK OPTION` impide insertar filas que no cumplan la condición de la vista), **índices** (`CREATE INDEX`, no forman parte del estándar pero los implementan todos), **esquemas** (`CREATE SCHEMA`), **dominios** (`CREATE DOMAIN`), **secuencias** (`CREATE SEQUENCE`) y columnas de identidad (`GENERATED ALWAYS AS IDENTITY`), **sinónimos**, **disparadores** y **procedimientos** almacenados.
+- **Catálogo**: el estándar define el **INFORMATION_SCHEMA**, conjunto de vistas que describen los objetos de la base de datos (tablas, columnas, restricciones, privilegios), consultables con SQL.
+
+#### 5.4. Lenguaje de manipulación de datos (DML)
+**Consulta: la sentencia SELECT**. Estructura general y **orden lógico de evaluación**:
+- `SELECT [DISTINCT] columnas o expresiones` (5º)
+- `FROM tablas y reuniones` (1º)
+- `WHERE condición sobre filas` (2º)
+- `GROUP BY columnas de agrupación` (3º)
+- `HAVING condición sobre grupos` (4º)
+- `ORDER BY columnas [ASC | DESC]` (6º)
+- `OFFSET n ROWS FETCH FIRST m ROWS ONLY` (7º; `LIMIT` en MySQL/PostgreSQL, `TOP` en SQL Server, `ROWNUM` en Oracle antiguo).
+
+Por ese orden, en el `WHERE` no pueden usarse los alias definidos en el `SELECT` ni funciones de agregado (que van en el `HAVING`).
+
+**Predicados del WHERE**: comparación (`=`, `<>`, `<`, `>`, `<=`, `>=`), `BETWEEN ... AND ...` (rango, inclusivo), `IN (lista o subconsulta)`, `LIKE` con comodines (`%`: cualquier secuencia de caracteres; `_`: un carácter), `IS NULL` / `IS NOT NULL` (nunca `= NULL`, que se evalúa como desconocido), `EXISTS (subconsulta)`, `ANY`/`SOME` y `ALL` con subconsultas, operadores lógicos `AND`, `OR`, `NOT`.
+
+**Funciones de agregado**: `COUNT(*)` (cuenta filas, incluidas las que tienen nulos), `COUNT(columna)` (cuenta los valores no nulos), `COUNT(DISTINCT columna)`, `SUM`, `AVG`, `MIN`, `MAX`. Salvo `COUNT(*)`, **ignoran los nulos**. Cuando se usan con `GROUP BY`, todas las columnas del `SELECT` que no estén agregadas deben figurar en el `GROUP BY`.
+
+**Ejemplo**: departamentos con más de cinco empleados y su salario medio:
+`SELECT d.nombre, COUNT(*) AS num, AVG(e.salario) AS media FROM empleado e JOIN departamento d ON e.id_dept = d.id WHERE e.activo = TRUE GROUP BY d.nombre HAVING COUNT(*) > 5 ORDER BY media DESC;`
+
+**Reuniones** (*joins*):
+- **`INNER JOIN`** (reunión interna): devuelve solo las filas con coincidencia en ambas tablas.
+- **`LEFT [OUTER] JOIN`**: todas las filas de la tabla izquierda, con las coincidencias de la derecha o nulos si no las hay.
+- **`RIGHT [OUTER] JOIN`**: todas las de la derecha.
+- **`FULL [OUTER] JOIN`**: todas las filas de ambas tablas.
+- **`CROSS JOIN`**: producto cartesiano.
+- **`NATURAL JOIN`**: reunión por las columnas con el mismo nombre; `JOIN ... USING (columna)`.
+- **Autorreunión** (*self join*): una tabla reunida consigo misma mediante alias (por ejemplo, empleados y sus jefes).
+- La sintaxis antigua de reunión implícita (`FROM a, b WHERE a.x = b.x`) equivale a un `INNER JOIN`.
+
+**Operadores de conjuntos**: `UNION` (elimina duplicados), `UNION ALL` (los conserva), `INTERSECT` y `EXCEPT` (`MINUS` en Oracle). Exigen el mismo número de columnas con tipos compatibles.
+
+**Subconsultas**: consultas anidadas en `WHERE`, `HAVING`, `FROM` (**tablas derivadas**) o `SELECT` (escalares). Pueden ser **no correlacionadas** (se evalúan una vez) o **correlacionadas** (hacen referencia a la consulta externa y se evalúan para cada fila de esta). Atención: `NOT IN` con una subconsulta que devuelve algún nulo no devuelve ninguna fila; es preferible `NOT EXISTS`.
+
+**Expresiones de tabla comunes (CTE)**: `WITH nombre AS (SELECT ...) SELECT ... FROM nombre;` mejoran la legibilidad y permiten **consultas recursivas** (`WITH RECURSIVE`) para recorrer jerarquías y grafos (organigramas, listas de materiales).
+
+**Expresiones condicionales y funciones escalares**: `CASE WHEN ... THEN ... ELSE ... END`, `COALESCE` (devuelve el primer valor no nulo), `NULLIF`, `CAST` (conversión de tipos), funciones de cadena (`UPPER`, `LOWER`, `SUBSTRING`, `TRIM`, `||` para concatenar), numéricas y de fecha (`CURRENT_DATE`, `CURRENT_TIMESTAMP`, `EXTRACT`).
+
+**Funciones de ventana** (*window functions*, SQL:2003): calculan valores sobre un conjunto de filas relacionadas con la actual **sin agruparlas**: `ROW_NUMBER()`, `RANK()`, `DENSE_RANK()`, `NTILE(n)`, `LAG()` y `LEAD()` (valor de la fila anterior o siguiente), `FIRST_VALUE`, y los agregados con `OVER (PARTITION BY ... ORDER BY ... ROWS BETWEEN ...)`, por ejemplo para totales acumulados o medias móviles. Extensiones analíticas del `GROUP BY`: `ROLLUP` (subtotales jerárquicos), `CUBE` (todas las combinaciones de subtotales) y `GROUPING SETS`.
+
+**Modificación de datos**:
+- `INSERT INTO empleado (id, nif, nombre) VALUES (1, '12345678Z', 'Ana');` o `INSERT INTO ... SELECT ...` para insertar el resultado de una consulta.
+- `UPDATE empleado SET salario = salario * 1.02 WHERE id_dept = 3;`
+- `DELETE FROM empleado WHERE activo = FALSE;` (sin `WHERE` borra todas las filas).
+- `MERGE INTO destino USING origen ON (condición) WHEN MATCHED THEN UPDATE ... WHEN NOT MATCHED THEN INSERT ...;` (inserción o actualización en una sola sentencia, conocida como *upsert*).
+
+#### 5.5. Lenguaje de control de datos (DCL) y seguridad
+- **Privilegios** sobre objetos: `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `REFERENCES`, `EXECUTE`, `USAGE`, `TRIGGER`; y privilegios de sistema (crear tablas, usuarios…).
+- `GRANT SELECT, UPDATE (salario) ON empleado TO usuario1 [WITH GRANT OPTION];` (la opción `WITH GRANT OPTION` permite al usuario conceder a su vez el privilegio a otros).
+- `REVOKE UPDATE ON empleado FROM usuario1 [CASCADE | RESTRICT];`
+- **Roles**: `CREATE ROLE consulta; GRANT SELECT ON ... TO consulta; GRANT consulta TO usuario1;` facilitan la gestión de permisos (RBAC).
+- **Otras medidas de seguridad**: vistas para restringir columnas y filas, **seguridad a nivel de fila** (*row-level security*), **enmascaramiento dinámico** de datos, **cifrado transparente de datos** (TDE) en reposo y TLS en tránsito, **auditoría** de accesos, autenticación integrada con el directorio corporativo, y protección frente a la **inyección de SQL** (uso de **consultas parametrizadas** o sentencias preparadas en lugar de concatenar cadenas, validación de entradas y mínimo privilegio de las cuentas de las aplicaciones).
+
+#### 5.6. Control de transacciones (TCL)
+- `START TRANSACTION` / `BEGIN` (inicio explícito; en muchos SGBD la transacción comienza implícitamente con la primera sentencia).
+- `COMMIT` (confirma), `ROLLBACK` (deshace), `SAVEPOINT nombre` y `ROLLBACK TO SAVEPOINT nombre` (deshacer parcialmente).
+- `SET TRANSACTION ISOLATION LEVEL {READ UNCOMMITTED | READ COMMITTED | REPEATABLE READ | SERIALIZABLE}`.
+- **Modo de confirmación automática** (*autocommit*): cada sentencia es una transacción; es el comportamiento por defecto de muchas herramientas cliente.
+- Las sentencias **DDL** provocan en algunos SGBD (Oracle, MySQL) una **confirmación implícita**, mientras que en otros (PostgreSQL, SQL Server) son transaccionales.
+
+#### 5.7. SQL procedimental y formas de uso
+- **SQL interactivo**: sentencias ejecutadas directamente desde una herramienta cliente (SQL*Plus, psql, SQL Server Management Studio, DBeaver, Oracle SQL Developer).
+- **SQL incrustado** (*embedded SQL*): sentencias SQL dentro de un programa en un lenguaje anfitrión (C, COBOL), procesadas por un **precompilador** (Pro*C, ECPG); usa **cursores** para recorrer resultados fila a fila (`DECLARE CURSOR`, `OPEN`, `FETCH`, `CLOSE`) y variables anfitrionas.
+- **SQL dinámico**: sentencias construidas en tiempo de ejecución (`PREPARE`, `EXECUTE`).
+- **Interfaces de programación** (API de nivel de llamada): ODBC, JDBC, etc. (ver apartado 6).
+- **Mapeo objeto-relacional (ORM)**: frameworks que traducen entre objetos del lenguaje y tablas (**Hibernate**/JPA en Java, **Entity Framework** en .NET, SQLAlchemy y el ORM de Django en Python).
+- **Extensiones procedimentales** (estándar **SQL/PSM**): variables, estructuras de control y gestión de excepciones dentro de la base de datos, para crear:
+  - **Procedimientos almacenados** (`CREATE PROCEDURE`), invocados con `CALL`.
+  - **Funciones** definidas por el usuario (`CREATE FUNCTION`), que devuelven un valor y pueden usarse en las consultas.
+  - **Disparadores** (*triggers*, `CREATE TRIGGER`): código que se ejecuta automáticamente ante un evento (`INSERT`, `UPDATE`, `DELETE`) sobre una tabla, **antes** (`BEFORE`), **después** (`AFTER`) o **en lugar de** (`INSTEAD OF`, sobre vistas), **por fila** o **por sentencia**. Se usan para reglas de negocio complejas, auditoría y mantenimiento de datos derivados.
+  - **Paquetes** (Oracle) para agrupar procedimientos y funciones.
+  - Ventajas: menos tráfico de red, reutilización, seguridad (se concede permiso de ejecución sin dar acceso a las tablas). Inconvenientes: dependencia del SGBD (cada dialecto es distinto) y dificultad de mantenimiento y pruebas.
+
+### 6. Normas y estándares para la interoperabilidad entre gestores de bases de datos
+#### 6.1. Necesidad
+En las organizaciones conviven distintos SGBD, y las aplicaciones necesitan acceder a ellos de forma **independiente del fabricante**, conectarse a varias bases de datos a la vez, intercambiar datos y mantener la coherencia en operaciones que afectan a varios sistemas. Para ello existen estándares a varios niveles: el **lenguaje** (SQL), las **interfaces de programación**, los **protocolos de comunicación**, las **transacciones distribuidas** y el **intercambio de datos**.
+
+#### 6.2. Interfaces de programación de acceso a datos
+- **SQL/CLI** (*Call Level Interface*, **ISO/IEC 9075-3**): interfaz estándar de nivel de llamada que permite a las aplicaciones ejecutar sentencias SQL mediante **llamadas a funciones** de una biblioteca, sin precompilador. Procede de la especificación **X/Open CLI** del SQL Access Group (1992).
+- **ODBC** (*Open Database Connectivity*): interfaz desarrollada por **Microsoft** en **1992** a partir de la especificación SQL/CLI de X/Open, que permite a las aplicaciones (escritas sobre todo en C/C++) acceder a cualquier SGBD que disponga de un **controlador ODBC**. Arquitectura: **aplicación**, **gestor de controladores** (*Driver Manager*), **controladores** específicos de cada SGBD y **fuente de datos** (DSN, *Data Source Name*, que define la conexión). Disponible en Windows, Linux (unixODBC) y macOS. Es el estándar de facto para la conectividad de herramientas de ofimática, BI y ETL.
+- **JDBC** (*Java Database Connectivity*): API de **Java** (paquete `java.sql`), creada por Sun en **1997**, para acceder a bases de datos relacionales de forma independiente del SGBD. Interfaces principales: `DriverManager`/`DataSource` (conexiones), `Connection`, `Statement`, **`PreparedStatement`** (sentencias precompiladas y parametrizadas, que protegen frente a la inyección SQL), `CallableStatement` (procedimientos almacenados) y `ResultSet` (resultados). **Tipos de controladores**:
+  - **Tipo 1**: puente JDBC-ODBC (eliminado en Java 8).
+  - **Tipo 2**: API nativa, parcialmente en Java, que usa las bibliotecas cliente del SGBD.
+  - **Tipo 3**: protocolo de red independiente, a través de un servidor intermedio (*middleware*).
+  - **Tipo 4**: **Java puro**, que se comunica directamente con el SGBD mediante su protocolo de red nativo; es el más usado.
+Sobre JDBC se construyen los **grupos de conexiones** (*connection pools*, como HikariCP) y los ORM como JPA/Hibernate.
+- **OLE DB** y **ADO** (*ActiveX Data Objects*): interfaces COM de Microsoft para acceder a fuentes de datos relacionales y no relacionales (hoy en desuso, salvo los proveedores OLE DB de SQL Server).
+- **ADO.NET**: modelo de acceso a datos de **.NET**, con **proveedores de datos** específicos de cada SGBD (`SqlClient` para SQL Server, `Npgsql` para PostgreSQL, Oracle Data Provider…) y objetos `Connection`, `Command`, `DataReader` (acceso conectado y secuencial) y `DataSet` (acceso desconectado en memoria). Sobre él funciona Entity Framework.
+- Otras: **DB-API** de Python (PEP 249), **PDO** de PHP, **ADBC** (*Arrow Database Connectivity*) para datos columnares, y el antiguo **IDAPI/BDE** de Borland.
+
+#### 6.3. Protocolos de comunicación y acceso remoto
+- **DRDA** (*Distributed Relational Database Architecture*): arquitectura de **IBM**, adoptada como estándar por **The Open Group**, que define los protocolos para el acceso a bases de datos relacionales distribuidas entre plataformas heterogéneas (usada por Db2 e implementada por otros fabricantes). Distingue el **peticionario de aplicación** (*Application Requester*) y el **servidor de aplicación** o de base de datos, y define niveles de unidad de trabajo: **unidad de trabajo remota** (una base de datos remota por transacción) y **unidad de trabajo distribuida** (varias bases de datos por transacción).
+- **RDA** (*Remote Database Access*, **ISO/IEC 9579**): norma ISO para el acceso remoto a bases de datos en el marco OSI, hoy obsoleta.
+- **Protocolos propietarios de red**: Oracle Net (antes SQL*Net), **TDS** (*Tabular Data Stream*, de SQL Server y Sybase), el protocolo de PostgreSQL (*frontend/backend protocol*) y el de MySQL, que muchos productos compatibles reutilizan para ofrecer interoperabilidad (por ejemplo, bases de datos que "hablan" el protocolo de PostgreSQL).
+- **Pasarelas y enlaces entre SGBD**: permiten consultar desde un SGBD tablas de otro como si fueran locales: **Oracle Database Gateways** y **database links**, **servidores vinculados** (*linked servers*) de SQL Server, **dblink** y **contenedores de datos externos** (*Foreign Data Wrappers*) de PostgreSQL, que implementan el estándar **SQL/MED** (*Management of External Data*, ISO/IEC 9075-9).
+- **Virtualización y federación de datos**: herramientas que ofrecen una vista unificada de fuentes heterogéneas sin moverlas (Denodo, Trino/Presto, Dremio).
+
+#### 6.4. Transacciones distribuidas
+- **Protocolo de confirmación en dos fases** (*Two-Phase Commit*, **2PC**): garantiza la **atomicidad** de una transacción que afecta a varias bases de datos. Un **coordinador** envía en la **fase de preparación** una petición a todos los participantes, que responden si pueden confirmar (**voto**); en la **fase de confirmación**, si todos han votado afirmativamente, el coordinador ordena el `COMMIT` a todos; si alguno vota no o falla, ordena el `ROLLBACK`. Su inconveniente es el **bloqueo** si el coordinador cae tras la preparación (el protocolo de **tres fases**, 3PC, lo mitiga).
+- **Modelo X/Open DTP** (*Distributed Transaction Processing*) y la **interfaz XA**: estándar de **The Open Group** que define los papeles del **programa de aplicación (AP)**, el **gestor de transacciones (TM)** y los **gestores de recursos (RM)** (por ejemplo, SGBD o colas de mensajes), y la interfaz **XA** entre el gestor de transacciones y los gestores de recursos, basada en 2PC. La interfaz **TX** comunica la aplicación con el gestor de transacciones. Implementaciones: **JTA** (*Java Transaction API*) en Java, MSDTC en Windows, gestores de transacciones de los servidores de aplicaciones y monitores transaccionales como **CICS** y Tuxedo.
+- En las arquitecturas de **microservicios**, en las que cada servicio tiene su propia base de datos, se evita el 2PC y se usa el **patrón Saga** (secuencia de transacciones locales con **acciones compensatorias** en caso de fallo) y la **consistencia eventual**.
+
+#### 6.5. Intercambio y formatos de datos
+- **SQL/XML** (ISO/IEC 9075-14): tipo de datos XML y funciones para generar XML a partir de datos relacionales (`XMLELEMENT`, `XMLAGG`) y consultar documentos XML con **XQuery** dentro de SQL.
+- **JSON en SQL** (SQL:2016 y tipo JSON nativo en SQL:2023): almacenamiento y consulta de documentos JSON en las bases de datos relacionales, que acerca los modelos relacional y documental.
+- **Formatos de intercambio**: CSV, XML, JSON, y formatos columnares abiertos para analítica (**Apache Parquet**, ORC, **Apache Arrow** en memoria) y formatos de tabla (**Apache Iceberg**, Delta Lake), que permiten que distintos motores accedan a los mismos datos.
+- **API de datos**: servicios **REST** (y el protocolo **OData**, estándar de OASIS para exponer y consultar datos mediante REST) y **GraphQL**.
+- **Metadatos**: el estándar **CWM** (*Common Warehouse Metamodel*) del OMG para el intercambio de metadatos entre herramientas de almacenes de datos.
+- **Replicación y captura de cambios (CDC)** entre SGBD heterogéneos: Oracle GoldenGate, **Debezium** (basado en Kafka), AWS DMS.
+
+#### 6.6. Interoperabilidad en la Administración española
+- El **Esquema Nacional de Interoperabilidad** (RD 4/2010) y su **Norma Técnica de Interoperabilidad de Catálogo de Estándares** establecen los estándares abiertos que deben usarse para el intercambio de información entre Administraciones, priorizando los **estándares abiertos** y, en su caso, los de uso generalizado.
+- La **Norma Técnica de Interoperabilidad de Protocolos de intermediación de datos** y la **Plataforma de Intermediación de Datos (PID)** permiten consultar datos de otras Administraciones mediante **servicios web** (protocolo **SCSP**, Sustitución de Certificados en Soporte Papel), en lugar de acceder directamente a sus bases de datos.
+- La **NTI de Relación de modelos de datos** y el **Centro de Interoperabilidad Semántica (CISE)** publican los modelos de datos comunes para el intercambio.
+- Las **guías CCN-STIC** incluyen recomendaciones de configuración segura de los principales SGBD (Oracle, SQL Server, PostgreSQL, MySQL) para su uso conforme al **Esquema Nacional de Seguridad**.

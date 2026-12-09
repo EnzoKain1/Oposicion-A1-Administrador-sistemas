@@ -1,0 +1,215 @@
+# 9
+La distribución Linux más antigua que sigue mantenida es: || Slackware || Debian || Red Hat Linux || SUSE || Publicada en 1993.
+Kubuntu es una variante de Ubuntu con el entorno de escritorio: || KDE Plasma || GNOME || Xfce || LXQt || Xubuntu usa Xfce.
+IRIX es un sistema operativo: || Unix de Silicon Graphics || Distribución Linux || De Microsoft || De IBM para mainframe || No es Linux.
+AIX es el Unix de: || IBM || HP || Oracle || Apple || HP-UX es de HP y Solaris de Oracle.
+Rocky Linux y AlmaLinux son distribuciones compatibles con: || Red Hat Enterprise Linux || Debian || Arch Linux || SUSE Linux Enterprise || Surgieron tras el fin de CentOS Linux.
+El planificador de procesos por defecto del núcleo Linux desde la versión 6.6 es: || EEVDF || CFS || O(1) || Round Robin puro || Sustituyó al CFS.
+En Linux, el comando que muestra los procesos en ejecución de forma dinámica es: || top || ps -l || lsof || df || htop es una alternativa interactiva.
+El fichero que define los sistemas de ficheros que se montan al arrancar en Linux es: || /etc/fstab || /etc/mtab || /etc/passwd || /etc/inittab || mtab refleja lo montado actualmente.
+El sistema de inicio predominante en las distribuciones Linux actuales es: || systemd || SysV init || Upstart || launchd || launchd es el de macOS.
+En los permisos Unix, el valor octal 750 significa: || rwx para el propietario, r-x para el grupo y nada para otros || rwx para todos || r-x para el propietario || rw- para el grupo || 7=rwx, 5=r-x, 0=---.
+El bit SUID en un ejecutable hace que: || Se ejecute con los privilegios del propietario del fichero || Solo pueda borrarlo su dueño || Se ejecute en segundo plano || No pueda modificarse || Ejemplo: passwd.
+Un proceso zombi es aquel que: || Ha terminado pero su padre no ha recogido su estado || Consume toda la CPU || Está bloqueado en E/S || No tiene padre || El huérfano es adoptado por init/systemd.
+Las cuatro condiciones de Coffman para el interbloqueo incluyen: || Exclusión mutua, retención y espera, no expropiación y espera circular || Inanición, prioridad, paginación y swapping || Semáforos, monitores, mutex y colas || Solo la espera circular || Si se rompe una, no hay interbloqueo.
+El algoritmo del banquero se usa para: || Evitar el interbloqueo || Planificar el disco || Reemplazar páginas || Asignar direcciones IP || Propuesto por Dijkstra.
+La anomalía de Belady aparece con el algoritmo de reemplazo: || FIFO || LRU || Óptimo || Reloj con bit de uso siempre || Más marcos pueden producir más fallos.
+El algoritmo de reemplazo de páginas óptimo (OPT): || Sustituye la página que más tarde se usará en el futuro || Sustituye la más antigua || Sustituye la menos usada recientemente || Es el más usado en la práctica || No es implementable; sirve de referencia.
+SJF (Shortest Job First) minimiza: || El tiempo medio de espera || El tiempo de respuesta del primer proceso || El número de cambios de contexto || El consumo de memoria || Puede provocar inanición de procesos largos.
+En planificación Round Robin, un quantum muy grande hace que el algoritmo se comporte como: || FCFS || SJF || Por prioridades || Multinivel || Un quantum muy pequeño aumenta el coste de cambios de contexto.
+El sistema de ficheros por defecto de Windows actuales es: || NTFS || FAT32 || ext4 || APFS || ReFS se usa en servidores para resiliencia.
+El sistema de ficheros por defecto de macOS desde 2017 es: || APFS || HFS+ || ZFS || NTFS || Apple File System.
+Btrfs y ZFS se caracterizan por: || Copy-on-write, instantáneas y sumas de comprobación || Ser sistemas FAT || No admitir volúmenes grandes || No tener journaling ni integridad || Usados en servidores y NAS.
+Un inodo en Unix contiene: || Los metadatos del fichero y punteros a sus bloques, pero no su nombre || El nombre del fichero || Solo el contenido || La contraseña del usuario || El nombre está en la entrada de directorio.
+El comando para crear un enlace simbólico llamado soft_link a test es: || ln -s test soft_link || ln soft_link test || link -s soft_link test || cp -s soft_link test || El orden es destino y luego nombre del enlace.
+Android usa como núcleo: || Linux || XNU || Windows NT || FreeBSD || iOS usa XNU (Darwin).
+El modelo de seguridad de Android basado en ejecutar cada app con un usuario propio se denomina: || Sandbox de aplicaciones || Jailbreak || Root || SELinux desactivado || Complementado con SELinux y permisos.
+Un semáforo binario inicializado a 1 se usa típicamente para: || Exclusión mutua || Contar recursos ilimitados || Planificar la CPU || Paginar memoria || Operaciones wait (P) y signal (V).
+En Windows, la base de datos jerárquica de configuración del sistema es: || El Registro || El Active Directory || El Visor de eventos || El Administrador de tareas || Claves como HKEY_LOCAL_MACHINE.
+# 10
+El primer lenguaje orientado a objetos fue: || Simula 67 || Smalltalk || C++ || Eiffel || Smalltalk popularizó el paradigma.
+Eiffel, creado por Bertrand Meyer, se asocia al concepto de: || Diseño por contrato || Programación lógica || Programación funcional pura || Scripting || Precondiciones, postcondiciones e invariantes.
+Hope es un lenguaje de tipo: || Funcional || Lógico || Orientado a objetos || Ensamblador || Desarrollado en la Universidad de Edimburgo.
+Prolog es un lenguaje de programación: || Lógica || Funcional || Orientada a objetos || Imperativa || Basado en cláusulas de Horn.
+Xbase++ es un lenguaje: || Orientado a objetos de la familia xBase/Clipper || Funcional || Lógico || De consulta de grafos || Compatible con Clipper.
+Una característica que Java NO tiene es: || Herencia múltiple de clases || Multihilo || Recolección de basura || Arquitectura neutra || Sí permite implementar varias interfaces.
+El compilador de Java desde la línea de comandos es: || javac || java || jar || javadoc || java ejecuta el bytecode.
+Las versiones LTS de Java más recientes son: || 17, 21 y 25 || 15, 18 y 20 || 9, 10 y 11 || 22, 23 y 24 || Java 25 salió en septiembre de 2025.
+Los hilos virtuales de Java se introdujeron de forma definitiva en: || Java 21 || Java 8 || Java 11 || Java 17 || Project Loom.
+JAXB es el API de Java para: || Mapear XML a clases Java y viceversa || Acceder a bases de datos || Autenticar usuarios || Crear interfaces gráficas || Java Architecture for XML Binding.
+JAAS en Java se relaciona con: || Autenticación y autorización || Mapeo objeto-relacional || Mensajería || Servicios web REST || Java Authentication and Authorization Service.
+Los métodos que define la interfaz LoginModule de JAAS son: || initialize, login, commit, abort y logout || open, read, write, close || init, start, stop, destroy || connect, auth, end || Fases de autenticación en dos pasos.
+CDI en Java EE significa: || Contexts and Dependency Injection || Common Data Interface || Class Definition Index || Component Deployment Infrastructure || Inyección de dependencias estándar.
+Kivy es una librería de Python para: || Interfaces gráficas multiplataforma || Inteligencia artificial || Cálculo numérico || Acceso a bases de datos || No es de IA, a diferencia de TensorFlow o PyTorch.
+Un lenguaje con tipado dinámico: || Comprueba los tipos en tiempo de ejecución || Exige declarar todos los tipos || No tiene tipos || Solo existe en compiladores || Ejemplos: Python, JavaScript, Ruby.
+La recursividad de cola (tail recursion) permite: || Optimizar la llamada recursiva para no consumir pila || Recorrer listas al revés || Evitar los bucles || Paralelizar automáticamente || Típica en lenguajes funcionales.
+Una función pura es aquella que: || Siempre devuelve lo mismo para los mismos argumentos y no tiene efectos secundarios || Solo usa enteros || No recibe parámetros || Modifica variables globales || Base de la programación funcional.
+El polimorfismo paramétrico se implementa en Java mediante: || Genéricos || Herencia múltiple || Punteros || Macros || List<T>.
+El lenguaje de programación desarrollado por Mozilla centrado en la seguridad de memoria es: || Rust || Go || Kotlin || Swift || Sistema de propiedad (ownership) y préstamos.
+Go fue creado por: || Google || Microsoft || Apple || JetBrains || Concurrencia con goroutines y canales.
+Kotlin es el lenguaje recomendado por Google para: || Desarrollo de aplicaciones Android || Desarrollo de iOS || Bases de datos || Sistemas embebidos de tiempo real || Interoperable con Java.
+El paradigma de programación orientada a aspectos busca separar: || Las preocupaciones transversales (logging, seguridad, transacciones) || Datos y algoritmos || Interfaz y modelo || Cliente y servidor || Ejemplo: AspectJ.
+El intérprete de referencia de Python está escrito en: || C (CPython) || Java || C++ || Rust || Jython corre sobre la JVM.
+Un lenguaje de cuarta generación (4GL) se caracteriza por: || Estar orientado a resultados y próximo al lenguaje natural, como SQL || Ser ensamblador || Usar código máquina || Ser solo orientado a objetos || Más declarativo que los de tercera generación.
+COBOL es un lenguaje orientado a: || Aplicaciones de gestión empresarial || Cálculo científico || Inteligencia artificial || Programación de sistemas operativos || Fortran se orienta al cálculo científico.
+Un closure (clausura) es: || Una función que captura variables de su ámbito de definición || Un bloque try-catch || Una clase abstracta || El cierre de un fichero || Común en JavaScript y lenguajes funcionales.
+JavaFX es: || Una plataforma Java para aplicaciones con interfaz gráfica rica || Un framework web de servidor || Un ORM || Un servidor de aplicaciones || Sucesor de Swing.
+# 11
+HeidiSQL es: || Un cliente gráfico para MySQL, MariaDB, SQL Server y PostgreSQL || Un SGBD NoSQL || Un lenguaje de consulta || Un motor de almacenamiento de MySQL || Herramienta de administración gratuita.
+La herramienta oficial de Microsoft para administrar SQL Server es: || SQL Server Management Studio || pgAdmin || Toad for Oracle || phpMyAdmin || SSMS.
+pgAdmin es la herramienta de administración de: || PostgreSQL || MySQL || Oracle || MongoDB || Cliente web y de escritorio.
+La solución de alta disponibilidad y recuperación ante desastres de SQL Server es: || AlwaysOn || RAC || Galera Cluster || Data Guard || RAC y Data Guard son de Oracle.
+En Oracle, la solución de clúster activo-activo de bases de datos es: || RAC (Real Application Clusters) || AlwaysOn || Galera || Patroni || Varias instancias sobre una base de datos compartida.
+La propiedad ACID que garantiza que una transacción se ejecuta entera o no se ejecuta es: || Atomicidad || Consistencia || Aislamiento || Durabilidad || Atomicity.
+La propiedad ACID que asegura que los cambios confirmados persisten ante fallos es: || Durabilidad || Atomicidad || Aislamiento || Consistencia || Se apoya en el registro de transacciones (log).
+El nivel de aislamiento SQL más estricto es: || SERIALIZABLE || READ COMMITTED || REPEATABLE READ || READ UNCOMMITTED || Evita lecturas sucias, no repetibles y fantasmas.
+La lectura fantasma se evita con el nivel de aislamiento: || SERIALIZABLE || READ COMMITTED || READ UNCOMMITTED || REPEATABLE READ en el estándar || REPEATABLE READ evita las no repetibles pero no los fantasmas.
+La instrucción SQL que elimina una tabla y su definición es: || DROP TABLE || DELETE FROM || TRUNCATE TABLE || REMOVE TABLE || TRUNCATE vacía la tabla pero mantiene su estructura.
+GRANT y REVOKE pertenecen al sublenguaje: || DCL || DDL || DML || TCL || Data Control Language.
+COMMIT y ROLLBACK pertenecen al sublenguaje: || TCL || DCL || DDL || DQL || Transaction Control Language.
+La cláusula que filtra grupos después de GROUP BY es: || HAVING || WHERE || ORDER BY || DISTINCT || WHERE filtra filas antes de agrupar.
+La función de ventana que asigna un número consecutivo a cada fila es: || ROW_NUMBER() || RANK() || COUNT() || NTILE() || RANK deja huecos en empates; DENSE_RANK no.
+Una CTE (expresión de tabla común) se define con la cláusula: || WITH || USING || VIEW || DEFINE || Puede ser recursiva: WITH RECURSIVE.
+Una restricción de integridad referencial se implementa con: || FOREIGN KEY || UNIQUE || CHECK || DEFAULT || Referencia a la clave primaria de otra tabla.
+La opción ON DELETE CASCADE hace que: || Se borren las filas hijas al borrar la fila padre || Se impida borrar la fila padre || Se ponga a NULL la clave ajena || No pase nada || Alternativas: RESTRICT, SET NULL, NO ACTION.
+Un índice de tipo B-tree es adecuado para: || Búsquedas por igualdad y por rangos || Solo búsquedas de texto completo || Datos geoespaciales exclusivamente || Columnas que nunca se consultan || Los hash solo sirven para igualdad.
+En SQL Server 2012, el comando para configurar la conexión del servidor de informes es: || rsconfig || sqlcmd || bcp || dtexec || Reporting Services.
+Un trigger o disparador es: || Código que se ejecuta automáticamente ante un evento sobre una tabla || Un índice || Una vista materializada || Un usuario del sistema || BEFORE/AFTER INSERT, UPDATE o DELETE.
+El fichero de registro de transacciones (WAL) permite: || Recuperar la base de datos tras un fallo || Acelerar las consultas SELECT || Comprimir los datos || Gestionar usuarios || Write-Ahead Logging.
+El control de concurrencia multiversión (MVCC) permite que: || Las lecturas no bloqueen a las escrituras || No haya transacciones || Se elimine el log || Solo un usuario acceda a la vez || Usado en PostgreSQL, Oracle y MySQL InnoDB.
+El motor de almacenamiento transaccional por defecto de MySQL es: || InnoDB || MyISAM || Memory || CSV || MyISAM no soporta transacciones ni claves ajenas.
+La sentencia MERGE en SQL permite: || Insertar o actualizar según exista o no la fila || Unir dos bases de datos || Concatenar columnas || Borrar duplicados || También llamada upsert.
+El valor NULL en una comparación con = devuelve: || Desconocido (UNKNOWN) || Verdadero || Falso || Cero || Debe usarse IS NULL.
+En el modelo relacional, el grado de una relación es: || Su número de atributos || Su número de tuplas || El número de claves || El número de índices || La cardinalidad es el número de tuplas.
+Una base de datos distribuida con fragmentación horizontal reparte: || Las filas de una tabla entre nodos || Las columnas de una tabla || Los índices || Los usuarios || La vertical reparte columnas.
+# 12
+El almacén de datos según Inmon es: || Orientado a temas, integrado, variable en el tiempo y no volátil || Normalizado y transaccional || Volátil y operacional || Solo para datos no estructurados || Definición clásica de 1990.
+En un esquema en estrella, la tabla central contiene: || Hechos y medidas con claves ajenas a las dimensiones || Solo descripciones || Los usuarios || Metadatos de ETL || Rodeada de tablas de dimensión.
+Una dimensión lentamente cambiante de tipo 2: || Guarda el historial creando una nueva fila por cada cambio || Sobrescribe el valor anterior || Añade una columna con el valor previo || No admite cambios || Tipo 1 sobrescribe, tipo 3 añade columna.
+La operación OLAP que pasa de un nivel agregado a uno más detallado es: || Drill-down || Roll-up || Slice || Pivot || Roll-up agrega.
+La operación OLAP que selecciona un valor fijo de una dimensión es: || Slice || Dice || Drill-across || Roll-up || Dice selecciona un subcubo con varias dimensiones.
+El proceso ETL consiste en: || Extraer, transformar y cargar || Explorar, testear y lanzar || Encriptar, transferir y leer || Evaluar, transformar y listar || En ELT se transforma tras cargar.
+Un cuadro de mando integral (Balanced Scorecard) contempla las perspectivas: || Financiera, de clientes, de procesos internos y de aprendizaje y crecimiento || Solo financiera || Técnica, legal y social || De riesgos y amenazas || Kaplan y Norton.
+El lenguaje de consulta de cubos multidimensionales de Microsoft es: || MDX || SQL/XML || XQuery || DAX exclusivamente || DAX se usa en Power BI y modelos tabulares.
+La minería de datos que descubre reglas del tipo «quien compra A compra B» usa: || Reglas de asociación (Apriori) || Regresión lineal || Árboles de decisión || K-means || Análisis de la cesta de la compra.
+El soporte y la confianza son métricas de: || Las reglas de asociación || La regresión || Los dendrogramas || Los cubos OLAP || También el lift.
+La tabla de hechos sin hechos (factless) registra: || Eventos o coberturas sin medidas numéricas || Solo medidas || Dimensiones normalizadas || Metadatos || Por ejemplo, asistencia a clase.
+El índice bitmap es especialmente útil en: || Columnas de baja cardinalidad en almacenes de datos || Columnas con valores únicos en OLTP || Tablas con muchas escrituras concurrentes || Textos largos || Muy usado en entornos OLAP.
+El análisis de datos que responde a «¿qué pasará?» es: || Predictivo || Descriptivo || Diagnóstico || Prescriptivo || El prescriptivo responde a «¿qué debo hacer?».
+La gobernanza del dato en la AGE la impulsa la: || Dirección General del Dato || AEPD || CNMC || INE exclusivamente || En la Secretaría de Estado de Digitalización e IA.
+La calidad de datos según la ISO/IEC 25012 incluye características como: || Exactitud, completitud y consistencia || Velocidad de red || Usabilidad de interfaz || Portabilidad del código || Modelo de calidad de datos.
+Un dashboard operativo se caracteriza por: || Monitorizar procesos en tiempo casi real || Mostrar solo informes anuales || Ser exclusivo de la alta dirección || No tener indicadores || El estratégico mira objetivos a largo plazo.
+El modelo de datos del almacén en el enfoque Data Vault usa: || Hubs, links y satellites || Hechos y dimensiones únicamente || Documentos JSON || Grafos || Diseñado por Dan Linstedt.
+La operación de pivotar (pivot) en OLAP consiste en: || Rotar los ejes del cubo para ver los datos desde otra perspectiva || Agregar datos || Filtrar una dimensión || Borrar dimensiones || También llamada rotate.
+El big data se caracterizaba inicialmente por las tres V: || Volumen, velocidad y variedad || Valor, veracidad y visión || Volumen, valor y validez || Velocidad, virtualización y volatilidad || Después se añadieron veracidad y valor.
+La reutilización de la información del sector público se regula en la: || Ley 37/2007 || Ley 19/2013 || Ley 39/2015 || LOPDGDD || Modificada para transponer la Directiva de datos abiertos 2019/1024.
+Las solicitudes de reutilización deben resolverse en: || Veinte días, ampliables otros veinte || Un mes || Tres meses || Diez días || Silencio desestimatorio.
+# 13
+Un contenedor, a diferencia de una máquina virtual: || Comparte el núcleo del sistema operativo anfitrión || Incluye su propio núcleo completo || Necesita siempre un hipervisor de tipo 1 || No puede ejecutarse en Linux || Más ligero y rápido de arrancar.
+Los mecanismos del núcleo Linux que aíslan los contenedores son: || Namespaces y cgroups || SELinux y AppArmor exclusivamente || iptables y nftables || chroot y sudo || Namespaces aíslan; cgroups limitan recursos.
+La instrucción de Dockerfile que fija la imagen base es: || FROM || RUN || BASE || IMAGE || Debe ser la primera (salvo ARG).
+docker-compose se utiliza para: || Definir y ejecutar aplicaciones de varios contenedores || Orquestar clústeres de miles de nodos || Construir el kernel || Firmar imágenes || Fichero YAML.
+El componente de Kubernetes que almacena el estado del clúster es: || etcd || kubelet || kube-proxy || CoreDNS || Almacén clave-valor distribuido.
+El agente que se ejecuta en cada nodo de Kubernetes es: || kubelet || kube-scheduler || etcd || kube-apiserver || Gestiona los pods del nodo.
+Un Service de Kubernetes de tipo ClusterIP: || Expone el servicio solo dentro del clúster || Lo expone en un puerto de cada nodo || Crea un balanceador externo || Asigna una IP pública || NodePort y LoadBalancer exponen hacia fuera.
+El objeto de Kubernetes para aplicaciones con estado e identidad estable es: || StatefulSet || Deployment || DaemonSet || ReplicaSet || Por ejemplo, bases de datos.
+El escalado automático horizontal de pods en Kubernetes lo realiza el: || HorizontalPodAutoscaler || kube-proxy || Ingress || ConfigMap || Según CPU, memoria o métricas personalizadas.
+Los datos de configuración no sensibles en Kubernetes se guardan en: || ConfigMap || Secret || PersistentVolume || Namespace || Los Secret son para datos sensibles.
+Helm es: || Un gestor de paquetes para Kubernetes || Un runtime de contenedores || Un registro de imágenes || Un service mesh || Usa charts.
+Istio y Linkerd son ejemplos de: || Service mesh || Orquestadores || Registros de imágenes || Runtimes OCI || Gestionan tráfico, seguridad mTLS y observabilidad entre microservicios.
+El patrón que evita llamadas repetidas a un servicio que está fallando es: || Circuit breaker || API Gateway || Sidecar || Saga || Abre el circuito tras varios fallos.
+El patrón Saga se utiliza para: || Gestionar transacciones distribuidas mediante transacciones locales y compensaciones || Descubrir servicios || Balancear carga || Cachear respuestas || Coreografía u orquestación.
+El patrón Strangler Fig se emplea para: || Migrar gradualmente un monolito a microservicios || Cifrar comunicaciones || Desplegar en azul-verde || Escalar bases de datos || Se van sustituyendo funcionalidades poco a poco.
+El patrón sidecar consiste en: || Desplegar un contenedor auxiliar junto al principal en el mismo pod || Usar una base de datos compartida || Separar lectura y escritura || Duplicar el servicio en otra región || Base de los service mesh.
+CQRS separa: || Las operaciones de lectura y de escritura || El frontend y el backend || Los datos y los metadatos || El código y la configuración || Command Query Responsibility Segregation.
+La Open Container Initiative (OCI) estandariza: || El formato de imágenes y el runtime de contenedores || Los lenguajes de programación || Las redes 5G || Los protocolos de correo || runc es el runtime de referencia.
+containerd y CRI-O son: || Runtimes de contenedores compatibles con Kubernetes || Orquestadores || Sistemas de ficheros || Herramientas de CI || Implementan la interfaz CRI.
+Trivy es una herramienta para: || Escanear vulnerabilidades en imágenes y configuraciones || Orquestar contenedores || Firmar imágenes || Gestionar secretos || De Aqua Security.
+Cosign, del proyecto Sigstore, se usa para: || Firmar y verificar imágenes de contenedores || Escanear vulnerabilidades || Desplegar en Kubernetes || Monitorizar métricas || Integridad de la cadena de suministro.
+Kyverno y OPA Gatekeeper son: || Motores de políticas para Kubernetes || Registros de imágenes || Service mesh || Herramientas de backup || Controladores de admisión.
+Un despliegue azul-verde: || Mantiene dos entornos y conmuta el tráfico al nuevo || Despliega a un porcentaje de usuarios || Actualiza los pods de uno en uno || No permite volver atrás || El canary despliega gradualmente.
+El patrón API Gateway: || Ofrece un punto de entrada único a los microservicios || Sustituye a la base de datos || Elimina la autenticación || Solo sirve para monolitos || Enrutado, autenticación, limitación de peticiones.
+Los doce factores (Twelve-Factor App) recomiendan guardar la configuración en: || Variables de entorno || El código fuente || Ficheros binarios || La base de datos de producción siempre || Metodología para aplicaciones SaaS.
+# 14
+En DHCP, el primer mensaje que envía el cliente es: || DHCPDISCOVER || DHCPOFFER || DHCPREQUEST || DHCPACK || Secuencia DORA.
+El orden de los mensajes de DHCP es: || Discover, Offer, Request, Ack || Request, Offer, Discover, Ack || Offer, Discover, Ack, Request || Discover, Request, Offer, Ack || DORA.
+DHCP utiliza los puertos UDP: || 67 (servidor) y 68 (cliente) || 53 y 54 || 20 y 21 || 161 y 162 || BOOTP comparte puertos.
+La dirección de red de 10.110.27.45/27 es: || 10.110.27.32 || 10.110.27.0 || 10.110.27.40 || 10.110.27.33 || Bloques de 32; broadcast 10.110.27.63.
+La máscara de una red /17 es: || 255.255.128.0 || 255.255.0.0 || 255.255.192.0 || 255.255.255.128 || Wildcard 0.0.127.255.
+El broadcast de la red 95.26.35.128/27 es: || 95.26.35.159 || 95.26.35.255 || 95.26.35.191 || 95.26.35.143 || 128 + 32 − 1 = 159.
+Una red /27 permite como máximo: || 30 hosts || 32 hosts || 62 hosts || 14 hosts || 2^5 − 2.
+El rango de direcciones privadas de clase B es: || 172.16.0.0/12 || 172.16.0.0/16 || 169.254.0.0/16 || 192.168.0.0/16 || RFC 1918.
+El rango 100.64.0.0/10 se reserva para: || CGNAT (espacio compartido del proveedor) || Multidifusión || Enlace local || Documentación || RFC 6598.
+Las direcciones IPv6 de enlace local comienzan por: || fe80::/10 || fc00::/7 || ff00::/8 || 2000::/3 || fc00::/7 son las únicas locales (ULA).
+Las direcciones IPv6 de multidifusión empiezan por: || ff00::/8 || fe80::/10 || 2001:db8::/32 || ::/128 || 2001:db8::/32 es para documentación.
+La MTU mínima que exige IPv6 es: || 1280 bytes || 576 bytes || 1500 bytes || 9000 bytes || En IPv6 los routers no fragmentan.
+La cabecera fija de IPv6 tiene: || 40 bytes || 20 bytes || 60 bytes || 32 bytes || La de IPv4 va de 20 a 60.
+El protocolo que resuelve direcciones IP a MAC en IPv6 es: || NDP (Neighbor Discovery) || ARP || RARP || DNS || Usa mensajes ICMPv6.
+SLAAC permite: || La autoconfiguración de direcciones IPv6 sin estado || Asignar direcciones IPv4 por DHCP || Traducir IPv4 a IPv6 || Cifrar tráfico IPv6 || A partir de los anuncios del router.
+La transferencia de zona DNS (AXFR) usa: || TCP en el puerto 53 || UDP 53 únicamente || TCP 853 || UDP 5353 || Las consultas normales usan UDP 53.
+DNS sobre TLS (DoT) utiliza el puerto: || 853 || 443 || 53 || 8853 || DoH usa 443.
+El puerto TCP del protocolo BGP es: || 179 || 520 || 89 || 646 || OSPF va directamente sobre IP (protocolo 89).
+El protocolo de transporte de HTTP/3 es: || QUIC sobre UDP || TCP || SCTP || UDP sin más capas || QUIC (RFC 9000) integra TLS 1.3.
+El campo TTL de IPv4 sirve para: || Evitar que los paquetes circulen indefinidamente || Indicar la prioridad || Fragmentar paquetes || Identificar el protocolo superior || En IPv6 se llama Hop Limit.
+TCP establece la conexión mediante: || Un acuerdo en tres pasos (SYN, SYN-ACK, ACK) || Un mensaje único || Cuatro pasos FIN || Un intercambio de claves || Three-way handshake.
+La cabecera UDP tiene: || 8 bytes || 20 bytes || 4 bytes || 16 bytes || Puertos origen y destino, longitud y suma de comprobación.
+NAT64 se usa para: || Que clientes IPv6 accedan a servidores IPv4 || Asignar direcciones privadas IPv4 || Traducir puertos TCP a UDP || Crear túneles IPsec || Suele combinarse con DNS64.
+ICMP es el protocolo de: || Mensajes de control y error de IP || Transferencia de ficheros || Correo electrónico || Gestión de red || ping usa Echo Request y Echo Reply.
+El ataque que inunda una red con respuestas ICMP usando la dirección de broadcast es: || Smurf || Phishing || IP spoofing simple || SQL injection || No es de suplantación de identidad propiamente dicha.
+La defensa efectiva frente a servidores DHCP falsos en los switches es: || DHCP Snooping || Port mirroring || STP || VTP || Define puertos de confianza.
+En IPv4, la dirección 128.0.0.0 pertenecía a la clase: || B || A || C || D || Clase B: 128.0.0.0 a 191.255.255.255.
+# 15
+La ISO/IEC 27001:2022 tiene en su anexo A: || 93 controles en cuatro temas || 114 controles en 14 dominios || 133 controles || 50 controles en dos temas || Organizativos, de personas, físicos y tecnológicos.
+Los controles físicos del anexo A de la ISO/IEC 27001:2022 son: || 14 || 37 || 8 || 34 || Tema 7.
+Los CIS Controls v8 son: || 18 controles críticos priorizados || 20 controles || 93 controles || 12 principios || Center for Internet Security.
+El NIST CSF 2.0 añadió la función: || Gobernar (Govern) || Identificar || Proteger || Recuperar || Ahora son seis funciones.
+Según MAGERIT v3, las opciones de tratamiento del riesgo residual incluyen: || Eliminar, mitigar, compartir/transferir o asumir || Solo asumir || Ignorar o publicar || Auditar o certificar || Libro I de MAGERIT.
+MAGERIT fue elaborada originalmente por el: || Consejo Superior de Administración Electrónica || CCN-CERT exclusivamente || INCIBE || ENISA || La versión 3 es de 2012.
+El cifrado simétrico estándar actual con bloque de 128 bits es: || AES || DES || RC4 || Blowfish || Claves de 128, 192 o 256 bits.
+La longitud efectiva de la clave de DES es: || 56 bits || 64 bits || 128 bits || 112 bits || Se considera inseguro.
+MD5 produce un resumen de: || 128 bits || 160 bits || 256 bits || 512 bits || Roto frente a colisiones.
+SHA-1 produce un resumen de: || 160 bits || 128 bits || 256 bits || 224 bits || Obsoleto por colisiones prácticas (SHAttered, 2017).
+El algoritmo de intercambio de claves sobre un canal inseguro propuesto en 1976 es: || Diffie-Hellman || RSA || AES || ElGamal de firma || Base del secreto perfecto hacia adelante con claves efímeras.
+El NIST estandarizó en 2024 como algoritmo poscuántico de encapsulado de claves: || ML-KEM (Kyber) || RSA-4096 || ECDSA || 3DES || FIPS 203; ML-DSA (FIPS 204) para firma.
+Un ataque de phishing es: || Suplantar a una entidad de confianza para engañar al usuario || Un desbordamiento de búfer || Un escaneo de puertos || Un ataque físico || Variantes: spear phishing, smishing, vishing.
+El IP spoofing consiste en: || Falsificar la dirección IP de origen || Inundar con ICMP || Interceptar contraseñas en claro || Adivinar contraseñas || Ataque de suplantación.
+Un ataque de hombre en el medio (MITM) consiste en: || Interceptar y posiblemente alterar la comunicación entre dos partes || Saturar un servidor || Cifrar los ficheros de la víctima || Explotar SQL || Mitigación: TLS con validación de certificados.
+El ransomware: || Cifra los datos de la víctima y exige un rescate || Muestra publicidad || Se replica sin ejecutar nada || Solo roba contraseñas || La copia de seguridad aislada es clave.
+La regla de copias de seguridad 3-2-1 indica: || Tres copias, en dos soportes distintos y una fuera de las instalaciones || Tres servidores, dos redes y un firewall || Copias cada 3 horas, 2 días y 1 semana || Tres usuarios y dos administradores || Variante 3-2-1-1-0 con copia inmutable.
+El principio de mínimo privilegio establece: || Conceder solo los permisos imprescindibles || Dar permisos de administrador a todos || Revisar los permisos cada diez años || Que solo el CEO tenga acceso || Requisito también del ENS.
+OWASP Top 10 2025 sitúa en primer lugar: || El control de acceso roto || La inyección || XSS || La configuración incorrecta || La inyección bajó posiciones.
+El CSIRT de referencia para el sector público en España es: || CCN-CERT || INCIBE-CERT || ESPDEF-CERT || CERT/CC || INCIBE-CERT atiende a ciudadanos y empresas.
+En NIS2, la alerta temprana de un incidente significativo debe enviarse en: || 24 horas || 72 horas || Un mes || 1 hora || Notificación en 72 h e informe final en un mes.
+La Directiva NIS original se transpuso en España mediante: || El Real Decreto-ley 12/2018 || La Ley 11/2022 || El RD 311/2022 || La LOPDGDD || Desarrollado por el RD 43/2021.
+La futura ley española que transpondrá NIS2 es la: || Ley de Coordinación y Gobernanza de la Ciberseguridad || Ley General de Telecomunicaciones || Ley de Seguridad Nacional || Ley de Servicios Digitales || Creará el Centro Nacional de Ciberseguridad.
+Un análisis de riesgos según MAGERIT identifica primero: || Los activos || Las salvaguardas || El riesgo residual || Las auditorías || Activos, amenazas, salvaguardas, impacto y riesgo.
+Un HSM es: || Un dispositivo hardware que custodia claves criptográficas || Un sistema de detección de intrusiones || Un protocolo de red || Un tipo de malware || Hardware Security Module.
+La firma digital proporciona: || Autenticidad, integridad y no repudio || Solo confidencialidad || Disponibilidad || Anonimato || No cifra el contenido por sí misma.
+# 16
+La licencia GPL es de tipo: || Copyleft fuerte || Permisiva || Privativa || De dominio público || Las obras derivadas deben distribuirse con la misma licencia.
+La licencia EUPL es la licencia pública de: || La Unión Europea || La Free Software Foundation || Apache || Microsoft || Compatible con varias licencias copyleft.
+La AGPL se diferencia de la GPL en que: || Obliga a ofrecer el código también cuando el software se usa por red || Es permisiva || Prohíbe el uso comercial || Solo vale para documentación || Cierra el «hueco SaaS».
+La LGPL permite: || Enlazar la biblioteca desde software privativo || Cerrar el código de la biblioteca modificada || Ignorar el copyleft siempre || Solo usos no comerciales || Copyleft débil.
+La licencia Apache 2.0 incluye expresamente: || Una concesión de patentes || Copyleft fuerte || La prohibición de uso comercial || La obligación de publicar el código || Es permisiva.
+Las cuatro libertades del software libre las definió: || Richard Stallman (FSF) || Linus Torvalds || La OSI || Eric Raymond || Usar, estudiar, distribuir y mejorar.
+Las licencias Creative Commons se aplican principalmente a: || Obras culturales y contenidos, no a software || Software exclusivamente || Hardware || Patentes || La cláusula BY exige reconocimiento.
+La cláusula Creative Commons NC significa: || No comercial || Sin obras derivadas || Compartir igual || Reconocimiento || ND es sin obras derivadas; SA, compartir igual.
+Los derechos de explotación de un programa creado por un trabajador en el ejercicio de sus funciones corresponden: || Al empresario, salvo pacto en contrario || Al trabajador siempre || Al Estado || A ambos por mitades || Art. 97.4 LPI.
+La duración de los derechos de explotación de una obra de una persona física en España es: || La vida del autor y 70 años tras su muerte || 50 años desde la publicación || 20 años || 100 años || Regla general de la LPI.
+El Centro de Transferencia de Tecnología (CTT) permite: || Reutilizar aplicaciones y soluciones entre Administraciones || Registrar patentes || Comprar licencias || Formar funcionarios || Arts. 157 y 158 Ley 40/2015.
+La obligación de las Administraciones de poner a disposición sus aplicaciones para su reutilización se recoge en el artículo: || 157 de la Ley 40/2015 || 28 de la Ley 39/2015 || 13 de la LOPDGDD || 9 de la Ley 19/2013 || El 158 regula la transferencia de tecnología.
+Un software de código abierto según la OSI debe permitir: || La redistribución libre y el acceso al código fuente || Solo el uso gratuito || La venta exclusiva || El uso sin código fuente || Open Source Definition.
+La Ley de Propiedad Intelectual vigente es un texto refundido aprobado por el: || RDL 1/1996 || Ley 34/2002 || RDL 5/2015 || Ley 24/2015 || La Ley de Patentes es la 24/2015.
+Los programas de ordenador como tales: || No son patentables en la UE, salvo invenciones implementadas con efecto técnico || Siempre son patentables || Se registran como marcas || No tienen protección || Convenio de la Patente Europea.
+El Esquema Nacional de Interoperabilidad promueve en relación con el software: || La reutilización y el uso de estándares abiertos || El uso exclusivo de software privativo || La prohibición del software libre || Solo productos de un fabricante || Arts. 16 y 17 del RD 4/2010.
+Una licencia es compatible con la GPL cuando: || Permite combinar el código y distribuir el conjunto bajo GPL || Es más restrictiva || Prohíbe modificaciones || Es privativa || Por ejemplo, MIT o BSD.
+El modelo de negocio del software libre basado en una versión libre y otra con funciones de pago es: || Open core || Freeware || Shareware || Copyleft || Otras vías: soporte, SaaS, doble licencia.
+La doble licencia (dual licensing) consiste en: || Ofrecer el mismo software con una licencia libre y otra comercial || Usar dos licencias libres a la vez sin elegir || Registrar dos patentes || Vender dos copias || Ejemplo histórico: MySQL.
+El shareware es software: || Que se distribuye para probarlo y después pagar || Libre con copyleft || De dominio público || Exclusivo de la Administración || Puede tener limitaciones temporales.
+La declaración que reconoce el derecho del autor a ser identificado como tal es un derecho: || Moral || De explotación || De simple remuneración || Conexo || Los derechos morales son irrenunciables e inalienables.
+Una obra en dominio público: || Puede usarse libremente respetando la autoría e integridad || Requiere pagar derechos || No puede citarse || Pertenece al Estado || Tras expirar los derechos de explotación.
+SPDX es: || Un estándar para describir licencias y componentes de software || Un tipo de licencia || Un antivirus || Una base de datos de patentes || Útil para el SBOM.
+Un SBOM (Software Bill of Materials) es: || Un inventario de los componentes de un software || Una factura de licencias || Un manual de usuario || Un plan de pruebas || Formatos SPDX y CycloneDX.
+La Open Source Initiative (OSI) fue fundada en: || 1998 || 1984 || 1991 || 2005 || La FSF es de 1985.
+La reutilización de software en el sector público europeo se impulsa con: || Joinup y la EUPL || GitHub Enterprise obligatorio || Licencias privativas comunitarias || La Directiva NIS2 || Plataforma de la Comisión Europea.
+El copyleft se basa jurídicamente en: || Los derechos de autor || La ausencia de derechos || El derecho de patentes || El derecho de marcas || Usa el copyright para garantizar libertades.

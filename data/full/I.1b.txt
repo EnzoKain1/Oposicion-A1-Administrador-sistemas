@@ -1,0 +1,106 @@
+## I.1
+### 7. Las garantías de los derechos y libertades
+#### 7.1. Concepto y clases
+Reconocer derechos no basta: hace falta asegurar que se respetan. Las **garantías** son los instrumentos que protegen los derechos frente a su vulneración. La doctrina distingue las garantías **normativas** (las que vinculan al legislador), las **jurisdiccionales** (la protección ante los tribunales) y las **institucionales** (órganos como el Defensor del Pueblo o el Ministerio Fiscal). La Constitución las regula en el Capítulo IV del Título I (arts. 53 y 54), en el art. 116 (estados excepcionales) y en otros preceptos.
+
+#### 7.2. Garantías normativas (art. 53.1)
+El art. 53.1 establece que los derechos y libertades reconocidos en el **Capítulo II** del Título I (arts. 14 a 38) **vinculan a todos los poderes públicos**. Solo por **ley**, que en todo caso deberá respetar su **contenido esencial**, podrá regularse su ejercicio, que se tutelará de acuerdo con el **recurso de inconstitucionalidad** (art. 161.1.a). Esto supone tres garantías:
+- **Eficacia directa y vinculación**: estos derechos se pueden invocar directamente, aunque no exista una ley que los desarrolle.
+- **Reserva de ley**: la regulación de su ejercicio corresponde al legislador, no al Gobierno mediante reglamento. Además, el desarrollo de los derechos fundamentales y libertades públicas de la Sección 1ª exige **ley orgánica** (art. 81), y los decretos-leyes no pueden afectar a los derechos del Título I (art. 86) ni los decretos legislativos pueden regular materias de ley orgánica (art. 82).
+- **Respeto al contenido esencial**: el legislador no puede desnaturalizar el derecho ni someterlo a limitaciones que lo hagan impracticable o lo dificulten más allá de lo razonable. El Tribunal Constitucional controla este límite.
+- Además, la **reforma constitucional** de los derechos de la Sección 1ª del Capítulo II exige el procedimiento agravado del art. 168, lo que les da una protección reforzada frente al propio poder de reforma.
+
+#### 7.3. Garantías jurisdiccionales (art. 53.2)
+Según el art. 53.2, cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el **art. 14** y la **Sección 1ª del Capítulo II** ante los **tribunales ordinarios** por un procedimiento basado en los principios de **preferencia y sumariedad** y, en su caso, a través del **recurso de amparo** ante el **Tribunal Constitucional**. Este último recurso también es aplicable a la **objeción de conciencia** del art. 30.
+- El **procedimiento preferente y sumario** se ha concretado en procedimientos especiales para la protección de los derechos fundamentales en las distintas jurisdicciones: en el orden contencioso-administrativo (arts. 114 a 122 de la Ley 29/1998), en el civil y en el social. *Preferente* significa que se tramita con prioridad sobre los demás asuntos; *sumario*, que es rápido y con plazos reducidos.
+- El **recurso de amparo constitucional** (LO 2/1979, del Tribunal Constitucional) protege frente a las violaciones de los derechos de los arts. 14 a 29 y 30.2 originadas por disposiciones, actos jurídicos, omisiones o simples vías de hecho de los poderes públicos. Es **subsidiario**: solo puede interponerse tras **agotar la vía judicial** previa. Desde la reforma de 2007, el recurrente debe justificar la **especial trascendencia constitucional** del recurso. Pueden interponerlo la persona directamente afectada, el **Defensor del Pueblo** y el **Ministerio Fiscal**.
+- El **habeas corpus** (art. 17.4 y LO 6/1984) es un procedimiento judicial urgente para que cualquier persona privada de libertad de forma ilegal sea puesta inmediatamente a disposición del juez.
+- Los **principios rectores** del Capítulo III tienen una protección más débil (art. 53.3): su reconocimiento, respeto y protección **informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos**, pero **solo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen**.
+
+A estas garantías internas se añade la protección internacional: agotadas las vías nacionales, cabe acudir al **Tribunal Europeo de Derechos Humanos** de Estrasburgo por violación del Convenio Europeo de Derechos Humanos.
+
+#### 7.4. Garantías institucionales: el Defensor del Pueblo y el Ministerio Fiscal
+El **art. 54** crea el **Defensor del Pueblo**, regulado por la **LO 3/1981**, como **alto comisionado de las Cortes Generales**, designado por estas para la **defensa de los derechos del Título I**, a cuyo efecto podrá **supervisar la actividad de la Administración**, dando cuenta a las Cortes. Se elige por mayoría de **tres quintos** del Congreso y del Senado para un mandato de **cinco años**; no está sujeto a mandato imperativo ni recibe instrucciones de ninguna autoridad, y goza de inviolabilidad e inmunidad en el ejercicio de su cargo. Actúa de oficio o a instancia de cualquier persona, sin que sea necesario abogado ni procurador y de forma gratuita. No puede anular actos administrativos, pero formula advertencias, recomendaciones y sugerencias, y presenta un **informe anual** a las Cortes. Está **legitimado para interponer recursos de inconstitucionalidad y de amparo**. Las comunidades autónomas pueden tener figuras similares (Síndic de Greuges, Ararteko, Justicia de Aragón…), que colaboran con él.
+
+El **Ministerio Fiscal** (art. 124) tiene por misión promover la acción de la justicia en defensa de la legalidad, de los **derechos de los ciudadanos** y del interés público tutelado por la ley, y puede interponer el recurso de amparo.
+
+### 8. La suspensión de los derechos y libertades
+#### 8.1. Suspensión general: estados de excepción y de sitio (art. 55.1)
+El art. 55.1 permite **suspender** determinados derechos cuando se acuerde la declaración del **estado de excepción** o **de sitio** en los términos del art. 116. Los derechos que pueden suspenderse son:
+- **Art. 17**: libertad y seguridad personal (con la particularidad de que el **art. 17.3**, derechos del detenido a ser informado y a la asistencia de abogado, **no puede suspenderse en el estado de excepción**).
+- **Art. 18.2 y 18.3**: inviolabilidad del domicilio y secreto de las comunicaciones.
+- **Art. 19**: libertad de residencia y circulación.
+- **Art. 20.1.a) y d)** y **20.5**: libertad de expresión, libertad de información y secuestro de publicaciones.
+- **Art. 21**: derecho de reunión.
+- **Art. 28.2**: derecho de huelga.
+- **Art. 37.2**: derecho a adoptar medidas de conflicto colectivo.
+
+El resto de los derechos fundamentales, como la vida, la libertad ideológica, la tutela judicial o la igualdad, **no pueden suspenderse nunca**.
+
+#### 8.2. Los estados de alarma, excepción y sitio (art. 116)
+El art. 116 remite a una ley orgánica la regulación de estos estados y las competencias y limitaciones correspondientes: la **LO 4/1981**, de los estados de alarma, excepción y sitio. Su declaración **no interrumpe el funcionamiento de los poderes constitucionales del Estado**, y el Congreso no puede ser disuelto mientras estén declarados; si las Cámaras no estuvieran en periodo de sesiones, se convocan automáticamente, y si el Congreso estuviera disuelto o hubiera expirado su mandato, sus competencias las asume la Diputación Permanente. La declaración tampoco modifica el principio de responsabilidad del Gobierno y de sus agentes.
+- **Estado de alarma**: lo declara el **Gobierno** mediante decreto acordado en Consejo de Ministros por un plazo máximo de **15 días**, dando cuenta al Congreso, que debe autorizar su **prórroga**. Procede ante alteraciones graves de la normalidad como catástrofes, calamidades o desgracias públicas, crisis sanitarias (epidemias), paralización de servicios públicos esenciales o situaciones de desabastecimiento. **No permite la suspensión de derechos**, aunque sí su limitación (por ejemplo, de la circulación). Se declaró en 2010 (crisis de los controladores aéreos) y en 2020 por la pandemia de COVID-19.
+- **Estado de excepción**: lo declara el **Gobierno** mediante decreto acordado en Consejo de Ministros **previa autorización del Congreso**. La autorización y proclamación deben determinar expresamente sus efectos, su ámbito territorial y su duración, que **no puede exceder de 30 días, prorrogables por otro plazo igual**. Procede cuando el libre ejercicio de los derechos, el normal funcionamiento de las instituciones democráticas o de los servicios públicos esenciales, o cualquier otro aspecto del orden público, resulten tan gravemente alterados que el ejercicio de las potestades ordinarias fuera insuficiente.
+- **Estado de sitio**: lo declara la **mayoría absoluta del Congreso**, a **propuesta exclusiva del Gobierno**, que determinará su ámbito territorial, duración y condiciones. Procede cuando se produzca o amenace producirse una insurrección o acto de fuerza contra la soberanía o independencia de España, su integridad territorial o el ordenamiento constitucional que no pueda resolverse por otros medios.
+
+#### 8.3. Suspensión individual (art. 55.2)
+El art. 55.2 permite que una **ley orgánica** determine la forma y los casos en los que, **de forma individual** y con la necesaria **intervención judicial** y el adecuado **control parlamentario**, pueden suspenderse los derechos de los **arts. 17.2** (duración máxima de la detención preventiva), **18.2** (inviolabilidad del domicilio) y **18.3** (secreto de las comunicaciones) para personas determinadas, en relación con las investigaciones correspondientes a la actuación de **bandas armadas o elementos terroristas**. Esta regulación se encuentra hoy en la Ley de Enjuiciamiento Criminal, que permite prolongar la detención hasta un máximo de 48 horas adicionales. La utilización injustificada o abusiva de estas facultades produce **responsabilidad penal**, como violación de los derechos y libertades reconocidos por las leyes.
+
+### 9. La Corona
+#### 9.1. La Monarquía parlamentaria
+El art. 1.3 define la forma política del Estado como **Monarquía parlamentaria**: el Rey es el Jefe del Estado, pero carece de poderes políticos efectivos, que corresponden a los órganos elegidos democráticamente. Sus actos son en su mayoría debidos y necesitan el **refrendo** de quien asume la responsabilidad política. El Título II, "De la Corona", comprende los **arts. 56 a 65**, y su reforma exige el procedimiento agravado del art. 168.
+
+#### 9.2. El Rey: posición constitucional (art. 56)
+Según el art. 56.1, el Rey es el **Jefe del Estado, símbolo de su unidad y permanencia**, **arbitra y modera el funcionamiento regular de las instituciones**, asume la **más alta representación del Estado español en las relaciones internacionales**, especialmente con las naciones de su comunidad histórica, y ejerce las funciones que le atribuyen expresamente la Constitución y las leyes. Su título es el de **Rey de España** y puede utilizar los demás que correspondan a la Corona (56.2).
+
+El art. 56.3 establece que **la persona del Rey es inviolable y no está sujeta a responsabilidad**. Sus actos estarán siempre **refrendados** en la forma establecida en el art. 64, careciendo de validez sin dicho refrendo, salvo lo dispuesto en el art. 65.2.
+
+#### 9.3. La sucesión en la Corona (art. 57)
+La Corona de España es **hereditaria en los sucesores de S. M. Don Juan Carlos I de Borbón**, legítimo heredero de la dinastía histórica. La sucesión en el trono sigue el **orden regular de primogenitura y representación**, siendo preferida siempre la **línea anterior a las posteriores**; en la misma línea, el **grado más próximo al más remoto**; en el mismo grado, el **varón a la mujer** (preferencia que ha sido objeto de debate y de propuestas de reforma); y en el mismo sexo, la **persona de más edad a la de menos**.
+
+El **Príncipe heredero**, desde su nacimiento o desde que se produzca el hecho que origine el llamamiento, tiene la dignidad de **Príncipe de Asturias** y los demás títulos vinculados tradicionalmente al sucesor de la Corona. La actual heredera es **la Princesa Leonor**, que **juró la Constitución ante las Cortes el 31 de octubre de 2023**, al cumplir la mayoría de edad.
+
+Extinguidas todas las líneas llamadas en Derecho, las **Cortes Generales** proveerán a la sucesión en la Corona en la forma que más convenga a los intereses de España. Las personas con derecho a la sucesión que **contrajeran matrimonio contra la expresa prohibición del Rey y de las Cortes** quedarán excluidas de la sucesión, por sí y sus descendientes. Las **abdicaciones y renuncias** y cualquier duda de hecho o de derecho que ocurra en el orden de sucesión se resolverán por una **ley orgánica**. Así, la abdicación del Rey Juan Carlos I se hizo efectiva mediante la **LO 3/2014**, y **Felipe VI** fue proclamado Rey ante las Cortes el **19 de junio de 2014**.
+
+#### 9.4. La Reina consorte y la Regencia (arts. 58 y 59)
+La **Reina consorte** o el consorte de la Reina **no podrán asumir funciones constitucionales**, salvo lo dispuesto para la Regencia (art. 58).
+
+La **Regencia** (art. 59) se ejerce en nombre del Rey cuando este no puede ejercer sus funciones:
+- Cuando el Rey sea **menor de edad**, el padre o la madre del Rey y, en su defecto, el pariente mayor de edad más próximo a suceder en la Corona, según el orden establecido en la Constitución, entrará a ejercer inmediatamente la Regencia y la ejercerá durante el tiempo de la minoría de edad del Rey.
+- Si el Rey se **inhabilitare** para el ejercicio de su autoridad y la imposibilidad fuere **reconocida por las Cortes Generales**, entrará a ejercer inmediatamente la Regencia el **Príncipe heredero de la Corona, si fuere mayor de edad**. Si no lo fuere, se procederá de la manera prevista en el apartado anterior hasta que el Príncipe heredero alcance la mayoría de edad.
+- Si no hubiere ninguna persona a quien corresponda la Regencia, esta será **nombrada por las Cortes Generales**, y se compondrá de **una, tres o cinco personas**.
+- Para ejercer la Regencia es preciso ser **español y mayor de edad**. La Regencia se ejercerá por mandato constitucional y siempre en nombre del Rey.
+
+#### 9.5. La tutela del Rey y el juramento (arts. 60 y 61)
+Será **tutor del Rey menor** la persona que en su testamento hubiese nombrado el Rey difunto, siempre que sea mayor de edad y español de nacimiento; si no lo hubiese nombrado, será tutor el padre o la madre mientras permanezcan viudos. En su defecto, lo nombrarán las Cortes Generales, pero **no podrán acumularse los cargos de Regente y de tutor** sino en el padre, madre o ascendientes directos del Rey (art. 60).
+
+El Rey, al ser proclamado ante las Cortes Generales, **prestará juramento** de desempeñar fielmente sus funciones, guardar y hacer guardar la Constitución y las leyes y respetar los derechos de los ciudadanos y de las comunidades autónomas. El Príncipe heredero, al alcanzar la mayoría de edad, y el Regente o Regentes, al hacerse cargo de sus funciones, prestan el mismo juramento, así como el de fidelidad al Rey (art. 61).
+
+#### 9.6. Funciones constitucionales del Rey (arts. 62 y 63)
+El **art. 62** atribuye al Rey las siguientes funciones:
+- a) **Sancionar y promulgar las leyes**. La sanción debe producirse en el plazo de **15 días** (art. 91).
+- b) **Convocar y disolver las Cortes Generales y convocar elecciones** en los términos previstos en la Constitución.
+- c) **Convocar a referéndum** en los casos previstos en la Constitución.
+- d) **Proponer el candidato a Presidente del Gobierno** y, en su caso, **nombrarlo**, así como poner fin a sus funciones en los términos previstos en la Constitución.
+- e) **Nombrar y separar a los miembros del Gobierno**, a propuesta de su Presidente.
+- f) **Expedir los decretos** acordados en el Consejo de Ministros, conferir los **empleos civiles y militares** y conceder **honores y distinciones** con arreglo a las leyes.
+- g) **Ser informado de los asuntos de Estado** y presidir, a estos efectos, las sesiones del Consejo de Ministros cuando lo estime oportuno, a petición del Presidente del Gobierno.
+- h) El **mando supremo de las Fuerzas Armadas**.
+- i) **Ejercer el derecho de gracia** con arreglo a la ley, que **no podrá autorizar indultos generales**.
+- j) El **Alto Patronazgo de las Reales Academias**.
+
+El **art. 63** completa sus funciones en el ámbito internacional:
+- El Rey **acredita a los embajadores** y otros representantes diplomáticos. Los representantes extranjeros en España están acreditados ante él.
+- Al Rey corresponde **manifestar el consentimiento del Estado para obligarse internacionalmente por medio de tratados**, de conformidad con la Constitución y las leyes.
+- Al Rey corresponde, **previa autorización de las Cortes Generales**, **declarar la guerra y hacer la paz**.
+
+Otras funciones dispersas por la Constitución son: nombrar al Presidente del Tribunal Supremo y del CGPJ (art. 123), al Fiscal General del Estado (art. 124), a los magistrados del Tribunal Constitucional (art. 159) y a los Presidentes de las comunidades autónomas (art. 152).
+
+#### 9.7. El refrendo (art. 64)
+El **refrendo** es el acto por el que un órgano distinto del Rey **asume la responsabilidad** de sus actos, ya que el Rey es inviolable y no responde de ellos. Según el art. 64.1, los actos del Rey serán refrendados por el **Presidente del Gobierno** y, en su caso, por los **ministros competentes**. La **propuesta y el nombramiento del Presidente del Gobierno** y la **disolución de las Cortes prevista en el art. 99** (cuando ningún candidato obtiene la investidura en dos meses) serán refrendados por el **Presidente del Congreso**. El art. 64.2 establece que **de los actos del Rey serán responsables las personas que los refrenden**. El refrendo puede ser expreso (firma del refrendante) o tácito o presunto (por ejemplo, la presencia del Presidente del Gobierno en un acto oficial).
+
+#### 9.8. La Casa del Rey (art. 65)
+El Rey **recibe de los Presupuestos del Estado una cantidad global** para el sostenimiento de su Familia y Casa, y **la distribuye libremente** (65.1). El Rey **nombra y releva libremente a los miembros civiles y militares de su Casa** (65.2); estos actos son los únicos que **no requieren refrendo**. La Casa de S. M. el Rey es el organismo que, bajo la dependencia directa del Rey, le presta apoyo en sus actividades; su Jefe es nombrado por el Rey.
+
+### 10. Recapitulación
+La Constitución de 1978, norma suprema y fruto del consenso de la Transición, define a España como un Estado social y democrático de Derecho con forma de Monarquía parlamentaria. Su Título I reconoce un amplio catálogo de derechos con distintos niveles de protección: máxima para el art. 14 y la Sección 1ª del Capítulo II (ley orgánica, procedimiento preferente y sumario, amparo, reforma agravada); intermedia para la Sección 2ª (reserva de ley, contenido esencial, recurso de inconstitucionalidad); y menor para los principios rectores, que solo se alegan según las leyes que los desarrollen. Algunos derechos pueden suspenderse de forma general en los estados de excepción y de sitio, o individualmente en la lucha contra el terrorismo, pero nunca en el de alarma. Por último, la Corona se configura como una institución simbólica y moderadora, cuyo titular es inviolable y cuyos actos, salvo los relativos a su Casa, necesitan el refrendo del Gobierno o, en su caso, del Presidente del Congreso.

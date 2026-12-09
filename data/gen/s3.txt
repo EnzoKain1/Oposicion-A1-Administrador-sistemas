@@ -1,0 +1,218 @@
+# 17
+El modelo de referencia OAIS para archivos digitales es la norma: || ISO 14721 || ISO 15489 || ISO 30301 || ISO 16175 || Open Archival Information System.
+La norma ISO 15489 trata sobre: || Gestión de documentos (records management) || Archivo digital a largo plazo exclusivamente || Seguridad de la información || Metadatos de imágenes || Conceptos y principios.
+La familia ISO 30300 se refiere a: || Sistemas de gestión para documentos || Calidad del software || Accesibilidad || Continuidad de negocio || ISO 30301 son los requisitos.
+En OAIS, el paquete de información que entrega el productor es el: || SIP || AIP || DIP || PDI || AIP es el archivado y DIP el de difusión.
+MoReq es: || Un modelo de requisitos para sistemas de gestión de documentos electrónicos || Una norma de firma || Un formato de imagen || Un protocolo de red || Modelo europeo; versión MoReq2010.
+El formato PDF/A está pensado para: || La conservación a largo plazo de documentos || La edición colaborativa || La compresión de vídeo || El cifrado de documentos || ISO 19005.
+La política de gestión de documentos electrónicos es una de las: || Normas Técnicas de Interoperabilidad || Guías CCN-STIC || Leyes orgánicas || Directivas europeas || Desarrolla el ENI.
+El archivo electrónico único de cada Administración se regula en el: || Artículo 17 de la Ley 39/2015 || Artículo 28 de la Ley 39/2015 || Artículo 9 de la Ley 19/2013 || RD 1112/2018 || Y en el RD 203/2021.
+La herramienta de la AGE para el archivo definitivo de expedientes electrónicos es: || Archive || InSide || Port@firmas || Notific@ || InSide gestiona documentos y expedientes ENI.
+InSide es la solución de la AGE para: || Gestionar documentos y expedientes electrónicos conforme al ENI || Notificar || Registrar || Pagar tasas || Integración con Archive.
+Los metadatos mínimos obligatorios del documento electrónico incluyen: || Identificador, órgano, fecha de captura, origen y estado de elaboración || Solo el título || El nombre del funcionario || El color del documento || NTI de documento electrónico.
+Dublin Core es: || Un conjunto de metadatos descriptivos básicos || Un formato de compresión || Un SGBD || Una norma de seguridad || 15 elementos básicos.
+Un sistema de gestión de contenidos (CMS) de código abierto muy usado es: || Drupal || SharePoint || Documentum || OpenText || También WordPress o Joomla.
+Alfresco es principalmente: || Un gestor documental (ECM) || Un SGBD || Un servidor de correo || Un lenguaje de programación || Con versión comunitaria.
+El estándar que permite la interoperabilidad entre gestores documentales es: || CMIS || SMTP || LDAP || SNMP || Content Management Interoperability Services (OASIS).
+Un cliente WebDAV de línea de comandos para Unix es: || cadaver || curl -dav || wget-dav || ftpdav || WebDAV extiende HTTP para editar recursos remotos.
+La digitalización certificada permite: || Obtener copias auténticas electrónicas de documentos en papel || Destruir los originales sin más || Firmar en papel || Cifrar los documentos || NTI de procedimientos de copiado auténtico.
+La folcsonomía es: || Una clasificación no jerárquica mediante etiquetas libres de los usuarios || Un tesauro controlado || Una ontología formal || Un cuadro de clasificación || Típica de la web social.
+Un tesauro se diferencia de una lista de términos en que: || Establece relaciones jerárquicas, asociativas y de equivalencia || No tiene relaciones || Solo contiene sinónimos || Es una base de datos relacional || Lenguaje documental controlado.
+RDF representa la información como: || Tripletas sujeto-predicado-objeto || Tablas relacionales || Documentos JSON || Árboles B || Base de la web semántica.
+El lenguaje del W3C para definir ontologías es: || OWL || HTML || CSS || XSLT || Web Ontology Language.
+SPARQL es: || El lenguaje de consulta para datos RDF || Un formato de imagen || Un protocolo de correo || Un SGBD relacional || Recomendación del W3C.
+El objetivo de la web semántica es: || Que la información sea comprensible y procesable por las máquinas || Mejorar el diseño visual || Aumentar la velocidad de la red || Eliminar los metadatos || Tim Berners-Lee, 2001.
+Un lector de feeds RSS/Atom es: || Feedly || Mephisto || Excel || Wireshark || Mephisto es un motor de blogs.
+El buscador empresarial de código abierto basado en Lucene es: || Elasticsearch (o Solr) || MySQL || Kafka || Redis || Índices invertidos.
+Un índice invertido relaciona: || Cada término con los documentos donde aparece || Cada documento con su autor || Cada usuario con su contraseña || Cada tabla con su clave || Base de los motores de búsqueda.
+El ranking de relevancia TF-IDF pondera: || La frecuencia del término en el documento y su rareza en la colección || Solo la fecha || El número de enlaces entrantes || El tamaño del documento || PageRank usa enlaces.
+La conservación de documentos electrónicos a largo plazo plantea el problema de: || La obsolescencia tecnológica de formatos y soportes || El exceso de papel || La falta de metadatos en papel || El uso de tinta || Se aborda con migración, emulación y formatos estándar.
+# 18
+El test de Turing se propuso en: || 1950 || 1956 || 1943 || 1969 || Alan Turing, «Computing Machinery and Intelligence».
+El término «inteligencia artificial» se acuñó en la conferencia de: || Dartmouth (1956) || Bletchley Park || Stanford (1965) || MIT (1970) || John McCarthy.
+Un perceptrón simple solo puede resolver problemas: || Linealmente separables || No lineales como XOR || De visión compleja || De lenguaje natural || Minsky y Papert señalaron el problema XOR.
+El algoritmo de entrenamiento de redes neuronales que propaga el error hacia atrás es: || Backpropagation || K-means || Apriori || A* || Usa el descenso de gradiente.
+El aprendizaje supervisado requiere: || Datos etiquetados || Solo recompensas || Datos sin etiquetar || Ningún dato || Clasificación y regresión.
+El sobreajuste (overfitting) se produce cuando el modelo: || Memoriza el entrenamiento y generaliza mal || No aprende nada || Tiene muy pocos parámetros siempre || Se entrena con datos de prueba || Se combate con regularización y validación cruzada.
+La arquitectura de red en la que se basan los grandes modelos de lenguaje actuales es: || Transformer || Red recurrente simple || Perceptrón multicapa sin atención || Red de Hopfield || «Attention is all you need» (2017).
+Las redes neuronales convolucionales se usan sobre todo en: || Visión por computador || Bases de datos relacionales || Planificación de procesos || Compresión de audio exclusivamente || Capas de convolución y pooling.
+La técnica RAG en IA generativa consiste en: || Recuperar documentos relevantes para fundamentar la respuesta del modelo || Reentrenar el modelo desde cero || Comprimir el modelo || Traducir el modelo a otro idioma || Retrieval-Augmented Generation.
+Una «alucinación» de un modelo de lenguaje es: || Una respuesta plausible pero falsa || Un error de compilación || Un fallo de hardware || Una respuesta en otro idioma || Se mitiga con RAG y verificación.
+La métrica que mide la proporción de positivos reales detectados es: || La sensibilidad o exhaustividad (recall) || La precisión || La especificidad || La exactitud || Precision mide positivos predichos que son correctos.
+La matriz de confusión se usa para evaluar: || Modelos de clasificación || Modelos de regresión exclusivamente || Algoritmos de ordenación || Bases de datos || Verdaderos y falsos positivos y negativos.
+El algoritmo de búsqueda A* usa: || El coste acumulado más una heurística || Solo la heurística || Búsqueda en anchura ciega || Fuerza bruta aleatoria || Óptimo con heurística admisible.
+Un sistema experto se compone principalmente de: || Base de conocimiento y motor de inferencia || Solo una red neuronal || Un SGBD y un servidor web || Un compilador || Ejemplo histórico: MYCIN.
+El encadenamiento hacia delante en sistemas expertos parte de: || Los hechos para llegar a conclusiones || Los objetivos para buscar hechos || Una red neuronal || Datos sin etiquetar || El encadenamiento hacia atrás parte del objetivo.
+La lógica difusa permite: || Grados de verdad entre 0 y 1 || Solo verdadero o falso || Ordenar listas || Cifrar mensajes || Lotfi Zadeh, 1965.
+Los algoritmos genéticos se inspiran en: || La evolución natural: selección, cruce y mutación || El funcionamiento del cerebro || Las colonias de hormigas únicamente || Los sistemas expertos || Metaheurísticas de optimización.
+El procesamiento del lenguaje natural (PLN) incluye tareas como: || Análisis de sentimientos y traducción automática || Ordenación de vectores || Gestión de memoria || Enrutamiento IP || NLP.
+La Inteligencia Artificial Distribuida estudia: || La resolución cooperativa de problemas por varios agentes || Un único agente aislado || La distribución de energía || El hardware de las GPU || Sistemas multiagente.
+El aprendizaje profundo se basa en: || Redes neuronales con muchas capas || Reglas if-then || Árboles de decisión simples || Regresión lineal exclusivamente || Deep learning.
+Un árbol de decisión elige el atributo de división según criterios como: || La ganancia de información o el índice Gini || El orden alfabético || La fecha || El tamaño del atributo || ID3, C4.5, CART.
+La validación cruzada k-fold sirve para: || Estimar el rendimiento del modelo de forma más robusta || Aumentar los datos de entrenamiento artificialmente || Reducir el número de capas || Cifrar el modelo || Se entrena k veces con particiones distintas.
+El fine-tuning de un modelo consiste en: || Ajustar un modelo preentrenado con datos específicos || Entrenarlo desde cero || Borrar capas || Cambiar el hardware || Transfer learning.
+El ajuste mediante retroalimentación humana en los LLM se conoce como: || RLHF || CNN || PCA || SVM || Reinforcement Learning from Human Feedback.
+PCA se utiliza para: || Reducir la dimensionalidad || Clasificar textos || Agrupar en k grupos || Buscar caminos mínimos || Análisis de componentes principales.
+La Estrategia de Inteligencia Artificial española aprobada en 2024 es la: || Estrategia de IA 2024 || ENIA 2018 || Plan Nacional de IA 2030 || Agenda Digital 2015 || Sucede a la ENIA de 2020.
+Las máquinas de vectores soporte (SVM) buscan: || El hiperplano que separa las clases con el máximo margen || El camino más corto || Grupos de datos similares || Reglas de asociación || Pueden usar funciones núcleo (kernel).
+# 19
+La edición vigente de la norma ISO/IEC/IEEE 12207 sobre procesos del ciclo de vida del software es la de: || 2017 || 2008 || 1995 || 2022 || La de 2008 distinguía procesos principales, de soporte y organizativos.
+El modelo en cascada se caracteriza por: || Fases secuenciales con documentación al final de cada una || Iteraciones cortas || Ausencia de documentación || Entregas diarias || Royce, 1970.
+El modelo en espiral de Boehm se centra en: || El análisis de riesgos en cada ciclo || La documentación exhaustiva || La programación por parejas || Las pruebas al final || Cuatro cuadrantes por vuelta.
+El Manifiesto Ágil valora más: || Los individuos e interacciones que los procesos y herramientas || La documentación exhaustiva que el software funcionando || Seguir un plan que responder al cambio || La negociación contractual que la colaboración || Sin despreciar lo de la derecha.
+Según la Guía de Scrum 2020, las tres responsabilidades son: || Product Owner, Scrum Master y Developers || Jefe de proyecto, analista y programador || Cliente, proveedor y usuario || Scrum Master, tester y arquitecto || Ya no se habla de «roles».
+La duración máxima de un sprint en Scrum es de: || Un mes || Dos semanas exactas || Tres meses || Una semana || Duración fija y constante.
+El rol de Scrum responsable de maximizar el valor del producto es el: || Product Owner || Scrum Master || Developer || Stakeholder || Gestiona el Product Backlog.
+El rol de Scrum que facilita y elimina impedimentos es el: || Scrum Master || Product Owner || Project Manager || Tester || Líder al servicio del equipo.
+El compromiso asociado al Product Backlog en Scrum 2020 es: || El objetivo del producto (Product Goal) || La definición de terminado || El objetivo del sprint || El incremento || DoD va con el incremento y Sprint Goal con el Sprint Backlog.
+La Daily Scrum tiene una duración máxima de: || 15 minutos || 30 minutos || 1 hora || 5 minutos || Para los Developers.
+Kanban limita: || El trabajo en curso (WIP) || El número de miembros del equipo || La duración de las iteraciones || El presupuesto || Flujo continuo y tablero visual.
+Las prácticas de programación por parejas y desarrollo guiado por pruebas son propias de: || XP (Extreme Programming) || Cascada || PRINCE2 || Métrica v3 || Kent Beck.
+En TDD el ciclo es: || Rojo, verde, refactorizar || Diseñar, codificar, probar || Planificar, hacer, verificar, actuar || Analizar, diseñar, implantar || Primero la prueba que falla.
+SAFe es un marco para: || Escalar la agilidad a grandes organizaciones || Gestionar riesgos financieros || Seguridad de redes || Diseñar bases de datos || Scaled Agile Framework.
+Métrica v3 se estructura en procesos principales como: || PSI, EVS, ASI, DSI, CSI, IAS y MSI || Inicio, elaboración, construcción y transición || Planificación, sprint y revisión || Requisitos, diseño y pruebas exclusivamente || Más interfaces: gestión de proyectos, seguridad, calidad y gestión de configuración.
+En Métrica v3, la tarea de presentación y aprobación del sistema se realiza en: || IAS 9 || ASI 2 || DSI 1 || EVS 6 || Implantación y aceptación del sistema.
+El Proceso Unificado (RUP) tiene las fases: || Inicio, elaboración, construcción y transición || Análisis, diseño, código y prueba || Sprint, revisión y retrospectiva || PSI, EVS y ASI || Dirigido por casos de uso, iterativo e incremental.
+En el modelo de ciclo de vida en espiral hay fases de análisis de riesgos: || En cada vuelta || Solo al principio || Solo al final || Nunca || Característica distintiva del modelo.
+El desarrollo rápido de aplicaciones (RAD) se basa en: || Prototipos e iteraciones cortas con participación del usuario || Documentación exhaustiva previa || Ciclos de un año || Programación en ensamblador || James Martin.
+La reingeniería del software incluye la ingeniería inversa, que consiste en: || Analizar un sistema para obtener representaciones de mayor nivel de abstracción || Escribir código nuevo || Probar el sistema || Desplegar en producción || Recuperar el diseño a partir del código.
+El mantenimiento que adapta el software a cambios del entorno se denomina: || Adaptativo || Correctivo || Perfectivo || Preventivo || ISO 14764.
+El mantenimiento que mejora el software para evitar fallos futuros es: || Preventivo || Correctivo || Adaptativo || Evolutivo de negocio || Mejora la mantenibilidad.
+Las aplicaciones heredadas (legacy) con riesgo por falta de soporte del fabricante se dice que han llegado a su: || Final de soporte (end-of-life) || Versión beta || Primera versión estable || Licencia libre || Riesgo de seguridad y de obsolescencia.
+Lean software development propone: || Eliminar el desperdicio y entregar rápido || Documentar todo antes de codificar || Ciclos de un año || Evitar al cliente || Mary y Tom Poppendieck.
+Un MVP (producto mínimo viable) es: || La versión con lo mínimo para validar hipótesis con usuarios reales || Un prototipo en papel || El producto final completo || Un documento de requisitos || Lean Startup.
+DevOps busca: || Integrar desarrollo y operaciones para entregar con rapidez y calidad || Separar desarrollo y sistemas || Eliminar las pruebas || Usar solo cascada || Cultura, automatización, medición y compartir (CAMS).
+La gestión de configuración del software se ocupa de: || Identificar y controlar los cambios en los elementos de configuración || Contratar personal || Diseñar la interfaz || Calcular costes || Líneas base, control de cambios, auditorías.
+Una línea base (baseline) es: || Una versión revisada y aprobada de los elementos de configuración || El primer commit || Una rama de desarrollo || Un plan de pruebas || Solo puede cambiar mediante control formal.
+El modelo de madurez CMMI tiene: || Cinco niveles de madurez || Tres niveles || Diez niveles || Siete niveles || Inicial, gestionado, definido, gestionado cuantitativamente y en optimización.
+# 20
+PRINCE2 se basa en: || 7 principios, 7 temas y 7 procesos || 5 grupos de procesos y 10 áreas || 12 principios || 3 fases || Metodología del gobierno británico.
+La 7.ª edición de la Guía del PMBOK se organiza en: || 12 principios y 8 dominios de desempeño || 5 grupos de procesos y 10 áreas || 49 procesos || 7 temas || Publicada en 2021.
+Si EV = 40.000 € y AC = 45.000 €, el CPI es: || 0,89, por encima del presupuesto || 1,125, por debajo del presupuesto || 0,89, por debajo del presupuesto || 5.000 € || CPI = EV/AC.
+La variación del cronograma (SV) se calcula como: || EV − PV || EV − AC || PV − AC || AC − EV || Negativa indica retraso.
+El SPI menor que 1 indica: || Retraso respecto a lo planificado || Adelanto || Ahorro de costes || Sobrecoste || SPI = EV/PV.
+En PERT, la duración esperada de una actividad es: || (O + 4M + P) / 6 || (O + M + P) / 3 || (O + P) / 2 || M || Distribución beta.
+El camino crítico es: || La secuencia de actividades más larga, con holgura nula || El camino más corto || Las actividades más caras || Las que tienen más recursos || Determina la duración mínima del proyecto.
+La EDT (estructura de desglose del trabajo) descompone: || El alcance del proyecto en entregables y paquetes de trabajo || El presupuesto por meses || El equipo por categorías || Los riesgos por probabilidad || WBS.
+La matriz RACI asigna: || Responsable, aprobador, consultado e informado || Riesgos, acciones, costes e incidencias || Requisitos y casos de prueba || Recursos y calendarios || Matriz de asignación de responsabilidades.
+COCOMO estima: || El esfuerzo de desarrollo a partir del tamaño del software || El riesgo de seguridad || El número de defectos || La disponibilidad del sistema || Boehm; COCOMO II.
+En el análisis de puntos de función IFPUG, las funciones de datos son: || ILF y EIF || EI, EO y EQ || LOC y KLOC || UFP y VAF || Las transaccionales son EI, EO y EQ.
+Ante la incertidumbre pura, el criterio pesimista que elige el mejor de los peores resultados es: || Maximin (Wald) || Maximax || Laplace || Hurwicz || Savage minimiza el máximo arrepentimiento.
+El criterio de Laplace supone que todos los estados de la naturaleza son: || Equiprobables || Imposibles salvo uno || Conocidos con certeza || Pesimistas || Principio de razón insuficiente.
+Los gastos en licencias y mantenimiento de aplicaciones se imputan en el presupuesto público al: || Capítulo 2 || Capítulo 6 || Capítulo 1 || Capítulo 4 || El capítulo 6 recoge inversiones reales.
+El contrato menor de servicios y suministros tiene un valor estimado inferior a: || 15.000 euros || 40.000 euros || 5.000 euros || 100.000 euros || El de obras, inferior a 40.000 euros.
+El valor estimado de un contrato según la Ley 9/2017 se calcula: || Sin IVA e incluyendo prórrogas y modificaciones previstas || Con IVA || Solo con el primer año || Con IVA y sin prórrogas || El presupuesto base de licitación sí incluye IVA.
+La gestión de riesgos ante una amenaza que traslada el impacto a un tercero (por ejemplo, un seguro) es: || Transferir || Evitar || Mitigar || Aceptar || Estrategias de respuesta a riesgos negativos.
+ITIL 4 incluye: || 34 prácticas y 7 principios guía || 26 procesos y 5 fases || 40 objetivos || 12 principios || Sistema de valor del servicio.
+COBIT 2019 contiene: || 40 objetivos de gobierno y gestión || 34 prácticas || 93 controles || 5 dominios únicamente || ISACA.
+El dominio de COBIT 2019 dedicado al gobierno es: || EDM (Evaluar, Dirigir y Monitorizar) || APO || BAI || DSS || Los demás son de gestión.
+La norma internacional de gobierno de las TI es la: || ISO/IEC 38500 || ISO 9001 || ISO/IEC 20000 || ISO 21500 || Principios para la dirección.
+La norma de gestión de servicios de TI certificable es la: || ISO/IEC 20000-1 || ISO 38500 || ISO 21502 || ISO 25010 || Requisitos del sistema de gestión del servicio.
+La ISO 21502:2020 es una guía sobre: || Dirección y gestión de proyectos || Seguridad de la información || Calidad del software || Continuidad de negocio || Sustituye a la ISO 21500:2012.
+Un plan director de sistemas de información sirve para: || Alinear los sistemas con los objetivos estratégicos de la organización || Programar un módulo concreto || Instalar servidores || Contratar personal || Planificación estratégica de SI.
+La reunión de lanzamiento del proyecto se denomina: || Kick-off || Retrospectiva || Daily || Post-mortem || Alinea objetivos, roles y calendario.
+La gestión del valor ganado integra: || Alcance, cronograma y coste || Solo el coste || Solo los riesgos || La calidad y las comunicaciones || EVM.
+# 21
+UML 2.5 define: || 14 tipos de diagramas || 9 tipos de diagramas || 7 tipos de diagramas || 20 tipos de diagramas || 7 estructurales y 7 de comportamiento.
+Las dos especificaciones complementarias de UML 2.x hasta la 2.4 eran: || Infrastructure y Superstructure || Core y Extension || Static y Dynamic || Model y View || Se unificaron en UML 2.5.
+Los conceptos clave de los casos de uso en UML incluyen actores, casos de uso y: || Sujeto (subject) || Escenario || Requisito no funcional || Componente || El escenario es una instancia concreta.
+La relación «include» entre casos de uso indica: || Que el caso base siempre incorpora el comportamiento del incluido || Una extensión opcional || Herencia entre actores || Una dependencia de despliegue || «extend» es opcional y condicional.
+Un diagrama de secuencia muestra: || La interacción entre objetos ordenada en el tiempo || La estructura de clases || La distribución física || Los estados de un objeto || Líneas de vida y mensajes.
+El diagrama UML que modela la arquitectura física con nodos y artefactos es el de: || Despliegue || Componentes || Paquetes || Objetos || Los componentes son lógicos.
+La generalización en UML se representa con: || Una línea con triángulo vacío apuntando al padre || Un rombo relleno || Una línea discontinua con flecha abierta || Un círculo || Herencia.
+El diagrama de máquina de estados describe: || Los estados de un objeto y las transiciones entre ellos || Las clases y sus relaciones || El despliegue de nodos || Los casos de uso || Eventos, guardas y acciones.
+OCL es: || Un lenguaje formal para expresar restricciones en modelos UML || Un lenguaje de programación de propósito general || Un formato de intercambio de imágenes || Un tipo de diagrama || Object Constraint Language.
+XMI se utiliza para: || Intercambiar modelos UML entre herramientas || Ejecutar modelos || Dibujar diagramas a mano || Cifrar modelos || XML Metadata Interchange.
+Una herramienta UML de código abierto de Eclipse es: || Papyrus || Enterprise Architect || MagicDraw || Rational Rose || EA es de Sparx Systems.
+PlantUML permite: || Generar diagramas a partir de texto || Ejecutar código Java || Gestionar requisitos en Excel || Diseñar bases de datos físicas || «Diagrams as code».
+El proceso mediante el cual se descubren y comprenden las necesidades de los usuarios es: || La elicitación de requisitos || La validación || La trazabilidad || La implantación || Entrevistas, talleres, observación…
+La norma ISO/IEC/IEEE 29148 trata sobre: || La ingeniería de requisitos || Las pruebas del software || La calidad de datos || La accesibilidad || Sustituye a la IEEE 830.
+Un requisito no funcional describe: || Atributos de calidad o restricciones del sistema || Una funcionalidad que el usuario ejecuta || Un caso de prueba || Un actor || Rendimiento, seguridad, usabilidad…
+La técnica MoSCoW sirve para: || Priorizar requisitos || Estimar costes || Diseñar clases || Probar software || Must, Should, Could, Won't.
+La matriz de trazabilidad relaciona: || Requisitos con elementos de diseño, código y pruebas || Personas con salarios || Riesgos con seguros || Servidores con IP || Permite analizar el impacto de los cambios.
+Las historias de usuario siguen el formato: || Como [rol], quiero [funcionalidad] para [beneficio] || Si [condición] entonces [acción] || Dado, cuando, entonces || Actor, sistema, respuesta || Los criterios de aceptación pueden ir en Gherkin.
+El criterio INVEST para historias de usuario incluye que sean: || Independientes, negociables, valiosas, estimables, pequeñas y testables || Integradas, nuevas y visibles || Internas y estáticas || Inmutables y secretas || Bill Wake.
+Los patrones GoF se clasifican en: || Creacionales, estructurales y de comportamiento || Simples, compuestos y complejos || De datos, de red y de interfaz || Funcionales y no funcionales || Son 23 patrones.
+El principio SOLID de responsabilidad única establece que: || Una clase debe tener un único motivo para cambiar || Una clase debe tener un solo método || Solo debe haber una clase por paquete || Las clases no deben heredar || La «S» de SOLID.
+El principio abierto/cerrado indica que las entidades software deben estar: || Abiertas a la extensión y cerradas a la modificación || Abiertas a la modificación || Cerradas a la extensión || Abiertas a todos los usuarios || Bertrand Meyer.
+El principio de sustitución de Liskov exige que: || Los subtipos puedan sustituir a sus tipos base sin alterar el comportamiento correcto || Las clases no tengan herencia || Se usen interfaces pequeñas || Se inyecten dependencias || La «L» de SOLID.
+Un diagrama de flujo de datos (DFD) NO permite conectar directamente: || Dos almacenes de datos || Dos procesos || Un proceso y un almacén || Una entidad externa y un proceso || Todo flujo debe pasar por un proceso.
+El nivel 0 de un DFD se llama: || Diagrama de contexto || Diagrama de detalle || Diagrama físico || Diccionario de datos || Un único proceso con las entidades externas.
+# 22
+La forma normal que elimina las dependencias funcionales parciales es la: || Segunda forma normal || Primera forma normal || Tercera forma normal || FNBC || Los atributos no clave dependen de toda la clave.
+La cuarta forma normal trata las: || Dependencias multivaluadas || Dependencias parciales || Dependencias transitivas || Claves primarias || La 5FN trata las dependencias de reunión.
+En el modelo entidad-relación, una entidad débil: || Depende de otra entidad para identificarse || No tiene atributos || Es una relación N:M || Siempre es opcional || Dependencia en identificación.
+Una relación N:M en el paso al modelo relacional se transforma en: || Una nueva tabla con las claves de ambas entidades || Una clave ajena en una de las tablas || Un atributo multivaluado || Nada || Tabla intermedia.
+La complejidad de la búsqueda binaria en un vector ordenado es: || O(log n) || O(n) || O(n log n) || O(1) || Divide el espacio a la mitad en cada paso.
+La complejidad media de Quicksort es: || O(n log n) || O(n^2) || O(n) || O(log n) || El peor caso es O(n^2).
+El algoritmo de ordenación estable con O(n log n) en el peor caso es: || Mergesort || Quicksort || Heapsort || Selección || Heapsort no es estable.
+La técnica de diseño que resuelve subproblemas solapados guardando sus resultados es: || Programación dinámica || Divide y vencerás || Vuelta atrás || Voraz || Memoización o tabulación.
+El algoritmo de Dijkstra calcula: || Caminos mínimos desde un origen con pesos no negativos || El árbol de expansión mínimo || El flujo máximo || La ordenación topológica || Bellman-Ford admite pesos negativos.
+Los algoritmos de Prim y Kruskal obtienen: || El árbol de expansión mínimo || Caminos mínimos entre todos los pares || El flujo máximo || Ciclos hamiltonianos || Ambos son voraces.
+Una cola de prioridad suele implementarse con: || Un montículo (heap) || Una pila || Una lista doblemente enlazada sin orden || Un árbol B || Inserción y extracción en O(log n).
+Los árboles B se usan sobre todo en: || Índices de bases de datos y sistemas de ficheros || Compresión de imágenes || Criptografía || Redes neuronales || Minimizan los accesos a disco.
+Una tabla hash ofrece búsquedas en tiempo medio: || O(1) || O(log n) || O(n) || O(n^2) || Las colisiones se resuelven por encadenamiento o direccionamiento abierto.
+El recorrido de un árbol binario de búsqueda en inorden produce: || Los elementos ordenados || Los elementos en orden de inserción || Solo las hojas || El nivel de cada nodo || Izquierda, raíz, derecha.
+La búsqueda en anchura (BFS) en un grafo usa: || Una cola || Una pila || Un montículo || Una tabla hash obligatoriamente || DFS usa pila o recursión.
+El orden correcto de técnicas de prototipado de interfaces, de menor a mayor fidelidad, es: || Sketch, wireframe y mockup || Mockup, sketch y wireframe || Wireframe, mockup y sketch || Prototipo funcional, sketch y mockup || Del boceto al diseño visual.
+Una restricción CHECK en SQL: || Valida que los valores cumplan una condición || Crea un índice || Define una clave ajena || Cifra una columna || Integridad de dominio.
+La desnormalización se aplica a veces para: || Mejorar el rendimiento de consultas a costa de redundancia || Eliminar redundancia || Cumplir la 3FN || Reducir el tamaño siempre || Común en almacenes de datos.
+Un atributo derivado en el modelo E/R es aquel que: || Se calcula a partir de otros atributos || Identifica la entidad || Tiene varios valores || Es obligatorio || Ejemplo: edad a partir de la fecha de nacimiento.
+La cardinalidad 1:N entre entidades se implementa en relacional con: || Una clave ajena en la tabla del lado N || Una tabla intermedia obligatoria || Una clave ajena en el lado 1 || Un trigger || La tabla del lado «muchos» referencia a la del lado «uno».
+Una lista enlazada frente a un vector permite: || Insertar y borrar en O(1) conociendo la posición, pero acceso secuencial || Acceso directo O(1) por índice || Ordenación automática || Menor uso de memoria siempre || El vector da acceso aleatorio.
+El algoritmo de vuelta atrás (backtracking) se usa en problemas como: || Las N reinas || La búsqueda binaria || La suma de un vector || La ordenación por burbuja || Explora y descarta soluciones parciales.
+Un grafo con n vértices y aristas entre todos los pares tiene: || n(n−1)/2 aristas (no dirigido) || n aristas || n^2 aristas siempre || 2n aristas || Grafo completo.
+Un modelo E/R extendido incluye: || Generalización y especialización || Solo entidades fuertes || Índices y vistas || Procedimientos almacenados || Jerarquías con restricciones de cobertura y solapamiento.
+# 23
+La técnica de McCabe se utiliza para medir: || La complejidad ciclomática || La cobertura de requisitos || El rendimiento || La usabilidad || V(G) = aristas − nodos + 2.
+La complejidad ciclomática de un programa indica: || El número de caminos independientes que conviene probar || Las líneas de código || El número de clases || El tiempo de ejecución || Base de las pruebas del camino básico.
+Las pruebas de aceptación las valida: || El usuario o cliente || Solo el programador || El compilador || El administrador de red || Alfa en las instalaciones del desarrollador y beta en las del usuario.
+Una herramienta de pruebas de carga es: || Apache JMeter || NUnit || SonarQube || Git || También LoadRunner, Gatling, Locust o The Grinder.
+Apache Turbine es: || Un framework web Java, no una herramienta de carga || Una herramienta de pruebas de carga || Un SGBD || Un servidor de integración continua || Los de carga son JMeter, LoadRunner o Grinder.
+Un framework de pruebas unitarias para .NET es: || NUnit || JUnit || PyTest || Mocha || También xUnit.net y MSTest.
+SonarQube se utiliza para: || Análisis estático de la calidad del código || Pruebas de carga || Orquestar contenedores || Gestionar requisitos || Deuda técnica, code smells, vulnerabilidades.
+La ISO/IEC 25010:2023 define en el modelo de calidad de producto: || Nueve características || Ocho características || Seis características || Doce características || Añadió seguridad física (safety) y renombró usabilidad.
+La calidad en uso, desde 2023, se regula en la norma: || ISO/IEC 25019 || ISO/IEC 25010 || ISO 9001 || ISO/IEC 29119 || Separada del modelo de producto.
+La familia de normas sobre pruebas del software es la: || ISO/IEC/IEEE 29119 || ISO/IEC 25010 || ISO 9001 || ISO/IEC 27001 || Conceptos, procesos, documentación y técnicas.
+La ISO 9001 vigente es la de: || 2015 || 2008 || 2000 || 2020 || Sistemas de gestión de la calidad.
+CI/CD significa: || Continuous Integration / Continuous Delivery (o Deployment) || Code Inspection / Code Development || Control Integration / Control Design || Cloud Infrastructure / Cloud Deployment || La entrega continua deja listo para desplegar; el despliegue continuo lo hace automáticamente.
+Una ventaja de automatizar CI/CD es que: || Reduce la intervención manual y agiliza los lanzamientos || Elimina la necesidad de pruebas || Impide desplegar || Aumenta los errores manuales || Feedback rápido.
+Jenkins, GitLab CI y GitHub Actions son: || Herramientas de integración y entrega continua || SGBD || Sistemas operativos || Herramientas de modelado UML || Pipelines como código.
+Las pruebas de integración: || Verifican la interacción entre módulos || Prueban cada función aislada || Las hace el usuario final || Miden la usabilidad || Estrategias ascendente, descendente o big bang.
+En la integración descendente se usan: || Stubs (resguardos) para los módulos inferiores || Drivers para los superiores || Solo pruebas manuales || Datos reales de producción || En la ascendente se usan drivers.
+Un mock en pruebas unitarias es: || Un objeto simulado que reemplaza una dependencia y verifica interacciones || Un error de compilación || Un dato real || Un caso de uso || Frameworks como Mockito.
+La cobertura de decisiones exige que: || Cada decisión tome los valores verdadero y falso || Se ejecute cada línea una vez || Se prueben todos los caminos posibles || Se prueben solo los errores || Más fuerte que la de sentencias.
+BDD (desarrollo guiado por comportamiento) usa escenarios del tipo: || Dado, cuando, entonces (Gherkin) || Rojo, verde, refactorizar || Planificar, hacer, verificar, actuar || Si, entonces, si no || Herramientas: Cucumber.
+Las pruebas de seguridad dinámicas sobre la aplicación en ejecución se denominan: || DAST || SAST || SCA || IAST exclusivamente || SAST analiza el código fuente.
+La infraestructura como código (IaC) usa herramientas como: || Terraform y Ansible || Word y Excel || JMeter || Visio || Configuración versionada y reproducible.
+El plan de calidad de un proyecto define: || Las actividades, estándares y responsabilidades para asegurar la calidad || El presupuesto || Los riesgos de seguridad exclusivamente || El diseño de la base de datos || En Métrica v3, interfaz de aseguramiento de la calidad.
+Las revisiones técnicas formales, como las inspecciones de Fagan, son una técnica: || Estática de detección de defectos || Dinámica de pruebas de carga || De despliegue || De gestión de configuración || Se revisa sin ejecutar el código.
+# 24
+El framework de .NET concebido para aplicaciones distribuidas y nativas de la nube es: || .NET Aspire || .NET MAUI || Blazor || WPF || MAUI es para apps multiplataforma de escritorio y móvil.
+Una característica de la plataforma .NET es que es: || Multilenguaje || Exclusiva de Windows 95 || Solo para C++ || Interpretada sin compilación || C#, F#, VB.NET sobre el CLR.
+La herramienta de Visual Studio que permite saber las versiones del CLR instaladas es: || Clrver.exe || Ildasm.exe || Gacutil.exe || Sn.exe || Herramienta de línea de comandos.
+En ADO.NET, el componente proveedor que llena un DataSet desde la base de datos es: || DataAdapter || DataTable || DataRow || DataView || Junto a Connection, Command y DataReader.
+En una arquitectura JEE de tres niveles, los EJB se ejecutan en: || El servidor JEE || El navegador || La base de datos || El cliente de escritorio || Contenedor EJB.
+Un servidor de aplicaciones Jakarta EE comercial de IBM es: || WebSphere || Tomcat || Nginx || IIS || Tomcat es un contenedor de servlets.
+JavaServer Faces es: || Un framework de interfaces de usuario basado en componentes || Un ORM || Un servidor de aplicaciones || Un lenguaje de plantillas de base de datos || Simplifica el desarrollo de interfaces web.
+En un documento XML, los valores de los atributos: || Deben ir siempre entre comillas || Pueden ir sin comillas || Solo pueden ser números || No están permitidos || Simples o dobles.
+Un documento XML bien formado: || Cumple las reglas sintácticas de XML || Es válido frente a un esquema siempre || No tiene etiquetas || Usa solo atributos || La validez exige además un DTD o XSD.
+XSLT sirve para: || Transformar documentos XML en otros formatos || Validar XML || Consultar bases de datos relacionales || Comprimir XML || XPath selecciona nodos.
+Las reglas de codificación XER están definidas en la norma: || ITU-T X.693 || ITU-T X.690 || ITU-T X.509 || ITU-T X.500 || XML Encoding Rules de ASN.1.
+Las reglas de codificación BER están definidas en la norma: || ITU-T X.690 || ITU-T X.693 || ITU-T X.509 || ITU-T X.680 || X.680 define la sintaxis ASN.1.
+El método HTTP idempotente que sustituye completamente un recurso es: || PUT || POST || PATCH || CONNECT || POST no es idempotente.
+El código de estado HTTP 404 significa: || Recurso no encontrado || Error interno del servidor || No autorizado || Redirección permanente || 500 es error interno y 401 no autenticado.
+El código HTTP 201 indica: || Recurso creado || Petición correcta sin contenido || Recurso movido || Prohibido || 204 es sin contenido.
+REST es: || Un estilo arquitectónico basado en recursos y operaciones HTTP sin estado || Un protocolo binario || Un lenguaje de programación || Un formato de documento || Roy Fielding, 2000.
+GraphQL permite al cliente: || Pedir exactamente los datos que necesita en una sola consulta || Solo usar XML || Prescindir de esquema || Usar únicamente GET con parámetros fijos || Desarrollado por Facebook.
+OAuth 2.0 es un marco de: || Autorización delegada || Cifrado de discos || Firma de documentos || Gestión de bases de datos || OpenID Connect añade autenticación.
+Un JWT está formado por: || Cabecera, carga útil y firma codificadas en Base64URL || Usuario y contraseña en claro || Un certificado X.509 || Una cookie cifrada siempre || JSON Web Token.
+CORS es un mecanismo que: || Permite a un servidor autorizar peticiones de otros orígenes || Cifra el tráfico || Comprime las respuestas || Bloquea todo JavaScript || Política del mismo origen.
+El ataque XSS consiste en: || Inyectar scripts en páginas vistas por otros usuarios || Inyectar SQL || Saturar el servidor || Interceptar Wi-Fi || Se previene escapando la salida y con CSP.
+Un SPA (Single Page Application) se caracteriza por: || Cargar una sola página y actualizar el contenido dinámicamente || Recargar la página en cada clic || No usar JavaScript || Ser solo de servidor || Ejemplos: React, Angular, Vue.
+Una PWA (Progressive Web App) puede: || Funcionar sin conexión mediante service workers e instalarse || Ejecutarse solo en iOS || Prescindir de HTTPS || Acceder sin permisos a todo el hardware || Manifest y service worker.
+El lenguaje de hojas de estilo de la web es: || CSS || XSL-FO || JSON || YAML || Cascading Style Sheets.
+WebAssembly es: || Un formato binario ejecutable en el navegador con rendimiento casi nativo || Un ensamblador de x86 || Un framework de CSS || Un protocolo de red || Compilable desde C, C++, Rust…
+Android usa como formato de paquete de aplicación en Google Play: || AAB (Android App Bundle) || IPA || EXE || DEB || IPA es de iOS.
+Xamarin, hoy sustituido por .NET MAUI, servía para: || Crear aplicaciones móviles multiplataforma con C# || Diseñar bases de datos || Probar rendimiento web || Gestionar contenedores || Plataforma de código abierto.
+Flutter es un framework de Google que usa el lenguaje: || Dart || Kotlin || Swift || JavaScript || Multiplataforma con un único código.

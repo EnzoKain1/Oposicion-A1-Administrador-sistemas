@@ -1,0 +1,107 @@
+## III.3
+### 3. Prototipos y casos de uso en la determinación de requisitos
+#### 3.1. Prototipado de requisitos
+- **Prototipo**: **modelo** o versión preliminar del sistema (o de una parte), construido de forma **rápida** y a **bajo coste**, que permite a los usuarios **ver, probar y evaluar** su comportamiento y su interfaz antes de su construcción definitiva. Es una técnica tanto de **obtención** como de **validación** de requisitos.
+- **Utilidad**: ayuda a los usuarios a **descubrir y expresar** sus necesidades (es más fácil reaccionar ante algo concreto que describir lo que se quiere en abstracto), **aclara** los requisitos ambiguos o mal comprendidos, **valida** las interfaces de usuario y los flujos de trabajo, permite evaluar la **viabilidad técnica** de una solución y reduce el riesgo de construir un sistema que no se ajusta a las necesidades.
+- **Tipos**:
+  - **Desechables** (*throw-away*, exploratorios o rápidos): se construyen para **aclarar los requisitos** y se **descartan** después; el sistema se desarrolla desde cero con criterios de calidad. Se centran en los requisitos **peor comprendidos**.
+  - **Evolutivos**: se **refinan** progresivamente hasta convertirse en el sistema final; se empieza por los requisitos **mejor comprendidos**. Se construyen con calidad desde el principio.
+  - **Horizontales** (muchas funciones con poca profundidad, por ejemplo la navegación completa de las pantallas sin lógica de negocio) y **verticales** (pocas funciones implementadas completamente, por ejemplo para validar el rendimiento o una tecnología).
+  - **De baja fidelidad**: bocetos en **papel**, *storyboards*, *wireframes* (esquemas de pantalla), maquetas estáticas; baratos y rápidos, adecuados para las fases iniciales, y facilitan que los usuarios propongan cambios. **De alta fidelidad**: prototipos **interactivos** con un aspecto y comportamiento cercanos al producto final (con herramientas como **Figma**, Adobe XD, Axure, Balsamiq para baja fidelidad, o con código HTML y CSS); útiles para las pruebas de usabilidad.
+  - **Técnica del Mago de Oz** (*Wizard of Oz*): un humano simula oculto el comportamiento del sistema (útil para interfaces conversacionales o inteligentes).
+  - **Prototipos en papel** y **pruebas de usabilidad** con usuarios.
+- **Proceso**: identificar los requisitos que se quieren explorar → definir el **objetivo y el alcance** del prototipo → construirlo rápidamente → **evaluarlo** con los usuarios (demostración, prueba guiada) → **recoger la retroalimentación** → **refinar** los requisitos y, en su caso, el prototipo → documentar los requisitos validados.
+- **Ventajas**: mejora la **comunicación** y la implicación de los usuarios; detección **temprana** de errores y omisiones en los requisitos; reduce la ambigüedad; mejora la **usabilidad**.
+- **Inconvenientes y riesgos**: expectativas poco realistas (el usuario cree que el sistema está casi terminado); tentación de reutilizar un prototipo desechable como producto final; centrarse en los aspectos de la interfaz y descuidar los requisitos no funcionales; coste y tiempo si se itera en exceso; dificultad para gestionar el alcance.
+- **En Métrica v3**: el **prototipado** es una **práctica** que se aplica, entre otras, en la definición de las **interfaces de usuario** (ASI 8) y en el estudio de alternativas.
+
+#### 3.2. Casos de uso
+- **Concepto** (**Ivar Jacobson**, 1987-1992, método **OOSE/Objectory**; incorporado a **UML**): técnica para capturar los **requisitos funcionales** de un sistema describiendo las **interacciones** entre el sistema y sus **actores** para alcanzar un **objetivo** de valor para el actor. Un caso de uso es una **secuencia de acciones** que el sistema realiza y que produce un **resultado observable de valor** para un actor.
+- **Actor**: **rol** que desempeña un usuario (persona), otro sistema o un dispositivo externo al interactuar con el sistema. Tipos: **principal** (inicia el caso de uso para alcanzar un objetivo) y **secundario** o de apoyo (el sistema necesita su ayuda para completar el caso de uso). Los actores pueden relacionarse mediante **generalización**.
+- **Diagrama de casos de uso** (UML): representa los **actores** (figura de muñeco), los **casos de uso** (elipses) dentro de los **límites del sistema** (rectángulo) y sus **relaciones**:
+  - **Asociación**: comunicación entre un actor y un caso de uso.
+  - **Inclusión** («**include**»): un caso de uso base **incorpora siempre** el comportamiento de otro caso de uso (comportamiento **común** reutilizado por varios casos de uso, por ejemplo, "Identificarse"). La flecha va **del caso base al incluido**.
+  - **Extensión** («**extend**»): un caso de uso **añade comportamiento opcional o condicional** a otro caso de uso base en determinados **puntos de extensión** (por ejemplo, "Pagar tasa" extiende "Presentar solicitud" si procede el pago). La flecha va **del caso que extiende al caso base**; el caso base es completo por sí mismo.
+  - **Generalización**: entre casos de uso o entre actores (un caso o actor hijo **especializa** al padre).
+- **Especificación de un caso de uso** (plantilla textual, como la de **Alistair Cockburn**, *Writing Effective Use Cases*, 2000): **nombre** (verbo + objeto), identificador, **actor principal** y secundarios, **objetivo** y **alcance**, **nivel** (de resumen, de objetivo de usuario o de subfunción), **interesados e intereses**, **precondiciones** (estado que debe cumplirse antes), **garantías mínimas** y **de éxito** (**postcondiciones**), **disparador**, **flujo básico** o **escenario principal de éxito** (secuencia numerada de pasos), **flujos alternativos** y de **excepción** (extensiones), requisitos especiales (no funcionales), frecuencia y cuestiones abiertas.
+- **Escenario**: instancia concreta de un caso de uso (un **camino** particular a través del caso de uso, con unos datos concretos).
+- **Buenas prácticas**: casos de uso centrados en los **objetivos** del usuario (nivel de objetivo de usuario: "lo que el usuario puede hacer en una sesión"), escritos en un lenguaje comprensible para el usuario, **sin detalles de la interfaz** (casos de uso **esenciales**), evitando la descomposición funcional excesiva y el uso abusivo de «include» y «extend».
+- **Ventajas**: centrados en el **usuario** y en el **valor**; fáciles de comprender; base para el **diseño**, las **pruebas** (cada escenario genera casos de prueba) y la **planificación** (en RUP, los casos de uso dirigen el proceso); permiten estimar el tamaño (puntos de caso de uso).
+- **Limitaciones**: no son adecuados para capturar los requisitos **no funcionales** ni los de **datos** complejos, ni los sistemas con poca interacción (por ejemplo, de cálculo intensivo o por lotes), que se documentan de forma complementaria.
+- En **Métrica v3**: técnica de análisis orientado a objetos en el **ASI 4** (análisis de los casos de uso) y especificación de los casos de uso; también en el **EVS** y el **DSI 3** (diseño de casos de uso reales).
+
+#### 3.3. Historias de usuario
+- **Concepto** (XP y Scrum): descripción **breve y en lenguaje natural** de una funcionalidad desde el punto de vista del usuario. Formato habitual (**Connextra**): **"Como [tipo de usuario], quiero [funcionalidad o acción] para [beneficio o valor]"**.
+- **Las tres C** (Ron Jeffries): **tarjeta** (*card*: la descripción breve), **conversación** (los detalles se acuerdan hablando con el Product Owner y los usuarios) y **confirmación** (los **criterios de aceptación** que permiten comprobar que se ha implementado correctamente).
+- **Criterios INVEST** (Bill Wake): **I**ndependiente, **N**egociable, **V**aliosa, **E**stimable, **S**mall (pequeña, que quepa en un sprint) y **T**estable (comprobable).
+- **Criterios de aceptación**: condiciones que debe cumplir la historia para considerarse terminada, a menudo con el formato **Given-When-Then** (Dado que… cuando… entonces…) del **BDD**.
+- **Jerarquía**: **temas** → **épicas** (historias grandes que se descomponen) → **historias** → **tareas**. Técnicas de división de historias (por flujo de trabajo, por reglas de negocio, por datos, por operaciones CRUD, por interfaz).
+- **Diferencia con los casos de uso**: las historias son más **breves**, menos detalladas y orientadas a la **conversación** y a la **planificación** incremental; los casos de uso describen las interacciones de forma más **completa** (flujos alternativos).
+
+### 4. La especificación de requisitos de software
+#### 4.1. El documento de Especificación de Requisitos del Software (ERS)
+- **ERS** (*Software Requirements Specification*, **SRS**): documento que describe de forma **completa, precisa y verificable** los requisitos del software (funcionales, no funcionales, de interfaz y restricciones), el comportamiento del sistema y su entorno. Es la **base del acuerdo** entre el cliente y el desarrollador (puede formar parte del contrato o del **pliego de prescripciones técnicas** en la contratación pública), la base para el **diseño**, la **estimación**, la **planificación**, las **pruebas** (de sistema y de aceptación) y la **gestión de los cambios**.
+- **Normas**: la **IEEE 830-1998** (práctica recomendada para las especificaciones de requisitos de software), hoy sustituida por la **ISO/IEC/IEEE 29148:2018**, que define también la **especificación de requisitos de los interesados** (**StRS**, *Stakeholder Requirements Specification*), la **especificación de requisitos del sistema** (**SyRS**) y el documento de **concepto de operaciones** (**ConOps**).
+- **Destinatarios**: clientes y usuarios (para validar que refleja sus necesidades), jefes de proyecto (para planificar y estimar), diseñadores y programadores (para construir), responsables de las pruebas (para elaborar los casos de prueba) y personal de mantenimiento.
+- **Lo que no debe incluir**: detalles de **diseño** o de **implementación** (salvo restricciones impuestas) ni requisitos del **proyecto** (plazos, costes, metodología), que van en el plan del proyecto.
+
+#### 4.2. Estructura de la ERS según IEEE 830
+1. **Introducción**:
+  - 1.1. **Propósito** del documento y destinatarios.
+  - 1.2. **Ámbito** (alcance) del sistema: nombre, qué hará y qué no hará, beneficios y objetivos.
+  - 1.3. **Definiciones, acrónimos y abreviaturas**.
+  - 1.4. **Referencias** (documentos citados).
+  - 1.5. **Visión general** del documento (cómo está organizado).
+2. **Descripción general**:
+  - 2.1. **Perspectiva del producto** (relación con otros sistemas, interfaces del sistema, de usuario, de hardware, de software y de comunicaciones, restricciones de memoria, operaciones, requisitos de adaptación al emplazamiento).
+  - 2.2. **Funciones del producto** (resumen de las principales funciones).
+  - 2.3. **Características de los usuarios** (nivel educativo, experiencia, conocimientos técnicos).
+  - 2.4. **Restricciones** (políticas, normativa, hardware, interfaces, auditoría, control, idiomas, fiabilidad, criticidad, seguridad).
+  - 2.5. **Suposiciones y dependencias**.
+  - 2.6. **Requisitos futuros** (aplazados a versiones futuras).
+3. **Requisitos específicos** (la parte central, con el máximo detalle): **interfaces externas** (de usuario, hardware, software y comunicaciones), **funciones** (requisitos funcionales), **requisitos de rendimiento**, **requisitos lógicos de la base de datos**, **restricciones de diseño** (cumplimiento de estándares), **atributos del sistema software** (fiabilidad, disponibilidad, seguridad, mantenibilidad y portabilidad) y **otros requisitos**. La IEEE 830 propone varias formas de **organizar** esta sección: por **modos** del sistema, por **clases de usuario**, por **objetos**, por **características** (*features*), por **estímulos**, por **respuestas** o por **jerarquía funcional**.
+4. **Apéndices** e **índice**.
+
+**Estructura según ISO/IEC/IEEE 29148** (SRS): introducción (propósito, ámbito, perspectiva del producto —interfaces del sistema, de usuario, de hardware, de software, de comunicaciones, memoria, operaciones, adaptación al emplazamiento—, funciones del producto, características de los usuarios, limitaciones, suposiciones y dependencias, distribución de requisitos), referencias, **requisitos específicos** (interfaces externas, funciones, requisitos de **usabilidad**, de **rendimiento**, **lógicos de la base de datos**, restricciones de diseño, cumplimiento de normas, atributos del sistema software y otros), **verificación** (métodos de verificación de cada requisito) y apéndices (suposiciones y dependencias, acrónimos y abreviaturas).
+
+#### 4.3. La especificación de requisitos en Métrica v3
+- En el **EVS** se obtiene un **catálogo de requisitos** inicial de alto nivel (EVS 3, definición de requisitos del sistema).
+- En el **ASI** se obtiene la **especificación detallada**: actividad **ASI 2, establecimiento de requisitos**, con las tareas de **obtención de requisitos**, **especificación de casos de uso** (en OO), **análisis de requisitos** y **validación de requisitos**; actividad **ASI 9, análisis de consistencia y especificación de requisitos**, que verifica la calidad técnica de los modelos y la **trazabilidad** y genera la **Especificación de Requisitos Software (ERS)**; y **ASI 11, aprobación del análisis** por el Comité de Dirección.
+- Productos del ASI que forman la especificación: **catálogo de requisitos** (con su prioridad y los requisitos de seguridad, rendimiento e implantación), **glosario**, **modelo de casos de uso** (OO) o **modelo de procesos** (DFD, en estructurado), **modelo de clases** (OO) o **modelo lógico de datos normalizado** (estructurado), **especificación de interfaz de usuario**, **matriz de trazabilidad** y **plan de pruebas** (incluidos los criterios de aceptación).
+- Técnicas: **sesiones de trabajo** (entrevistas, JAD, JRP), **catalogación**, **prototipado**, **casos de uso**, DFD, modelo entidad-relación extendido, normalización, diagramas de clases e interacción.
+
+#### 4.4. Validación de requisitos
+**Objetivo**: comprobar que los requisitos especificados reflejan **realmente las necesidades** de los usuarios y que la especificación es de **calidad** (completa, consistente, inequívoca, verificable, realista). Los errores detectados en esta fase son mucho más baratos de corregir que en fases posteriores.
+
+**Comprobaciones**: **validez** (¿el sistema proporciona las funciones que mejor satisfacen las necesidades?), **consistencia**, **completitud**, **realismo** (¿pueden implementarse?), **verificabilidad**, **comprensibilidad**, **trazabilidad** y **adaptabilidad**.
+
+**Técnicas de validación**:
+- **Revisiones** de los requisitos: análisis sistemático por un grupo de personas (usuarios, analistas, diseñadores, responsables de pruebas). Pueden ser informales o formales:
+  - **Inspecciones** (método de **Michael Fagan**, IBM, 1976): revisión **formal** y estructurada con roles definidos (**moderador**, **autor**, **lector**, **inspectores** y **secretario**) y fases (**planificación**, **visión general**, **preparación** individual con **listas de comprobación**, **reunión de inspección**, **reelaboración** y **seguimiento**); es la técnica más eficaz para detectar defectos.
+  - **Recorridos** (*walkthroughs*): el autor guía a los participantes a través del documento.
+  - **Revisión técnica** y **revisión formal** (prácticas de Métrica v3).
+- **Prototipado**: los usuarios validan los requisitos interactuando con un prototipo.
+- **Generación de casos de prueba**: si es difícil diseñar una prueba para un requisito, probablemente el requisito no es verificable o es ambiguo (enfoque de **pruebas tempranas**, como en el modelo en V o en el TDD/ATDD).
+- **Análisis de consistencia automatizado** sobre los modelos o especificaciones formales (herramientas CASE).
+- **Listas de comprobación** (*checklists*) con los atributos de calidad de los requisitos.
+- **Lectura basada en perspectivas** (cada revisor lee desde el punto de vista de un interesado: usuario, diseñador, probador).
+
+#### 4.5. Gestión de requisitos
+**Objetivo**: gestionar los **cambios** en los requisitos de forma **controlada** a lo largo de todo el ciclo de vida, manteniendo la coherencia entre los requisitos y los demás productos del proyecto.
+
+**Actividades**:
+- **Identificación** y almacenamiento de los requisitos con sus **atributos** (identificador único, estado, prioridad, versión, responsable, origen).
+- **Establecimiento de la línea base** de requisitos (versión aprobada que sirve de referencia).
+- **Gestión de los cambios**: proceso formal de **solicitud de cambio**, **análisis de impacto** (en otros requisitos, en el diseño, el código, las pruebas, el coste y la planificación), **decisión** por el **comité de control de cambios** (CCB), **implementación** y actualización de la documentación y de la línea base. Se debe controlar el **crecimiento descontrolado del alcance** (*scope creep*) y evitar el *gold plating* (añadir funciones no solicitadas).
+- **Trazabilidad** de los requisitos: capacidad de seguir la vida de un requisito **hacia atrás** (*backward*: desde el requisito hasta su **origen**: necesidad, interesado, normativa) y **hacia delante** (*forward*: desde el requisito hasta los **elementos de diseño, el código y los casos de prueba** que lo implementan y verifican). Se documenta mediante **matrices de trazabilidad**. Tipos: trazabilidad **requisito-origen**, **requisito-requisito** (dependencias), **requisito-diseño** y **requisito-prueba**. Permite el **análisis de impacto** de los cambios, verificar que todos los requisitos se han implementado y probado (**cobertura**) y que no hay elementos sin justificar.
+- **Control de versiones** de la especificación y comunicación de los cambios a los interesados.
+- **Medición y seguimiento**: número de requisitos por estado, **volatilidad** de los requisitos (porcentaje de cambios), defectos de requisitos.
+
+**Herramientas de gestión de requisitos**: **IBM DOORS** (Engineering Requirements Management), **Jama Connect**, **Polarion** (Siemens), **Jira** con complementos (historias de usuario, Confluence), **Azure DevOps Boards**, **Enterprise Architect** (Sparx Systems), **ReqIF** (*Requirements Interchange Format*, estándar del OMG para el intercambio de requisitos entre herramientas), y herramientas libres como **OSRMT** o **ReqView**.
+
+#### 4.6. Otros enfoques y normas relacionadas
+- **Volere** (James y Suzanne Robertson, *Mastering the Requirements Process*): plantilla de especificación de requisitos y **shell** (tarjeta) para cada requisito con su **criterio de ajuste** (*fit criterion*: medida objetiva que permite comprobar si la solución satisface el requisito).
+- **IREB** (*International Requirements Engineering Board*): certificación **CPRE** (*Certified Professional for Requirements Engineering*) y cuerpo de conocimiento de la ingeniería de requisitos; **IIBA** y su guía **BABOK** (*Business Analysis Body of Knowledge*) para el análisis de negocio.
+- **SWEBOK** (*Software Engineering Body of Knowledge*, IEEE Computer Society): la primera de sus áreas de conocimiento son los **requisitos del software**.
+- **ISO/IEC 25030** (requisitos de calidad del software, de la familia **SQuaRE**) e **ISO/IEC 25010** (modelo de calidad, para clasificar los requisitos no funcionales).
+- **Requisitos legales y normativos** en el sector público: accesibilidad (**RD 1112/2018**, **UNE-EN 301549**), seguridad (**ENS**), interoperabilidad (**ENI**), protección de datos (**RGPD**, **LOPDGDD**: **privacidad desde el diseño y por defecto**, art. 25 RGPD, y **evaluación de impacto**), lenguas cooficiales y uso de los **servicios comunes** de la AGE.

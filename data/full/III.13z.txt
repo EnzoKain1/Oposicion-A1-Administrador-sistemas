@@ -1,0 +1,46 @@
+## III.13
+### 6. Ampliación: detalles que suelen preguntarse
+- **Complejidad ciclomática (McCabe):** mide la **complejidad lógica** de un módulo como el número de caminos independientes: V(G) = aristas − nodos + 2.
+- **Bases normativas de Métrica v3:** ISO/IEC 12207, **ISO/IEC 15504 (SPICE)**, UNE-EN ISO 9001 e IEEE 610.12, 1074 y 1012, entre otras. **No** se basa en la ISO 17799, que es de seguridad (hoy ISO 27002).
+- **Documentación del software:** la **ISO/IEC/IEEE 26511:2018** trata de la gestión de la documentación de usuario y la **ISO/IEC 26514** de su diseño y desarrollo.
+- **Coeficiente de agrupamiento:** métrica de **grafos** que mide cuánto tienden a agruparse los nodos, es decir, si los vecinos de un nodo están conectados entre sí.
+- **Planificación de la capacidad:** su objetivo es asegurar que **los recursos se usan de manera eficaz y eficiente** y que atienden la demanda actual y futura.
+
+### 7. Profundización: calidad del software
+- **Calidad según los autores clásicos:** para **Crosby**, «conformidad con los requisitos» y «cero defectos»; para **Juran**, «adecuación al uso»; para **Deming**, el ciclo **PDCA** (planificar, hacer, verificar, actuar); para **Ishikawa**, sus siete herramientas de calidad, entre ellas el diagrama causa-efecto y el de Pareto.
+- **Coste de la calidad:** costes de **prevención**, de **evaluación**, de **fallos internos** y de **fallos externos**. Cuanto más tarde se detecta un defecto, más cuesta corregirlo.
+- **Modelo de McCall (1977):**
+  - tres perspectivas: **operación** (corrección, fiabilidad, eficiencia, integridad, usabilidad), **revisión** (mantenibilidad, flexibilidad, facilidad de prueba) y **transición** (portabilidad, reusabilidad, interoperabilidad);
+  - una estructura en factores, criterios y métricas.
+- **ISO/IEC 25010:2023**, calidad del producto, con nueve características:
+  - **adecuación funcional**;
+  - **eficiencia de desempeño**;
+  - **compatibilidad**;
+  - **capacidad de interacción** (antes usabilidad);
+  - **fiabilidad**;
+  - **seguridad** (*security*);
+  - **mantenibilidad**;
+  - **flexibilidad** (antes portabilidad);
+  - **protección** (*safety*), que es nueva.
+
+  La versión de 2011 tenía ocho características. La **calidad en uso** se recoge ahora en la **ISO/IEC 25019**.
+- **Familia ISO/IEC 25000 (SQuaRE)**, en cinco divisiones: **2500n** gestión de la calidad, **2501n** modelos, **2502n** medición, **2503n** requisitos y **2504n** evaluación.
+- **Métricas:**
+  - de **tamaño:** LOC y puntos de función;
+  - de **complejidad:** **ciclomática de McCabe**, **Halstead** (operadores y operandos: volumen, dificultad y esfuerzo) y *fan-in*/*fan-out* de Henry-Kafura;
+  - **orientadas a objetos (Chidamber y Kemerer):** WMC, DIT (profundidad de herencia), NOC (número de hijos), **CBO** (acoplamiento entre objetos), RFC y **LCOM** (falta de cohesión);
+  - de **fiabilidad:** MTBF, MTTF y densidad de defectos.
+- **CMMI:**
+  - **representación por etapas:** cinco niveles de madurez (1 inicial, 2 gestionado, 3 definido, 4 gestionado cuantitativamente y 5 en optimización);
+  - **representación continua:** niveles de capacidad por área de proceso;
+  - versiones: CMMI V2.0 (2018) y V3.0 (2023), de ISACA.
+- **Otras normas de proceso:**
+  - **ISO/IEC 15504**, hoy serie **ISO/IEC 33000**, con niveles de capacidad de 0 a 5;
+  - **ISO/IEC 29110** para pequeñas organizaciones;
+  - **ISO 9001:2015**, basada en el pensamiento basado en riesgos, el enfoque a procesos y el PDCA;
+  - **ISO/IEC 90003**, que aplica la ISO 9001 al software.
+- **Revisiones:** revisión **técnica**, **inspección** (Fagan, la más formal), **recorrido** (*walkthrough*), revisión de gestión y **auditoría**.
+
+### 8. Repaso de preguntas oficiales: herramientas de pruebas
+- **Pruebas de carga y rendimiento:** **Apache JMeter**, **LoadRunner** (OpenText, antes Micro Focus y HP), **Gatling**, **The Grinder**, **Locust**, **k6** y NeoLoad. Turbine no es una herramienta de carga: Apache Turbine es un *framework* web Java.
+- **Pruebas unitarias en .NET:** **NUnit**, **xUnit.net**, **MSTest** y el antiguo **csUnit**. «xUnit» a secas es el nombre genérico de la familia de *frameworks* derivados de SUnit (JUnit, NUnit…), no un *framework* concreto de .NET.

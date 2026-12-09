@@ -1,0 +1,133 @@
+## II.12
+### 4. Arquitectura multicanal
+#### 4.1. Multicanalidad, canal cruzado y omnicanalidad
+- **Multicanal** (*multichannel*): la organización ofrece **varios canales** de atención (presencial, teléfono, web, correo, chat, redes sociales, aplicación móvil), pero **cada canal funciona de forma independiente**, con sus propios sistemas, información y equipos. El cliente puede usar cualquiera, pero tiene que empezar de nuevo si cambia de canal.
+- **Canal cruzado** (*cross-channel*): los canales están **conectados** y comparten parte de la información, de modo que una interacción puede iniciarse en un canal y continuar en otro.
+- **Omnicanal** (*omnichannel*): todos los canales están **plenamente integrados** en torno al cliente, con una **visión única** y un **historial común** de las interacciones, de modo que la experiencia es **coherente y continua** en cualquier canal y momento (por ejemplo, el ciudadano empieza un trámite en la web, consulta una duda por chat y lo termina por teléfono sin repetir la información, y el agente ve todo el recorrido). Es el objetivo de las estrategias actuales de atención.
+
+**Ventajas de la omnicanalidad**: mejor experiencia y satisfacción del usuario, menor esfuerzo, mayor resolución en el primer contacto, posibilidad de **derivar** la demanda hacia los canales más eficientes (**autoservicio digital**), información completa para la gestión y la mejora, y coherencia de la información ofrecida.
+
+**Retos**: integración tecnológica de los sistemas y los canales, calidad y unificación de los datos, coherencia de los contenidos y de los procesos, cambio organizativo (los equipos dejan de organizarse por canales), protección de datos y **brecha digital** (hay que mantener canales accesibles para quien no puede o no quiere usar los digitales).
+
+#### 4.2. Canales de atención
+- **Presencial**: oficinas de atención, con **sistemas de gestión de colas** y **cita previa**, quioscos y puntos de autoservicio.
+- **Telefónico**: atención por agentes y por sistemas **IVR**, con números gratuitos o de tarificación especial (en la Administración se tiende a los números **geográficos o gratuitos**), y **devolución de llamadas** (*callback*).
+- **Web**: portal de información, **sede electrónica**, formularios, **preguntas frecuentes**, **base de conocimiento**, buscador, área privada con el estado de los trámites.
+- **Correo electrónico** y **formularios web**, con respuesta asíncrona, clasificación y enrutamiento automáticos.
+- **Chat web** atendido por agentes (**chat en vivo**) o por **asistentes virtuales** (*chatbots*).
+- **Mensajería instantánea** (WhatsApp Business, Telegram, Apple Messages, RCS): canal asíncrono muy utilizado por los usuarios, con notificaciones.
+- **Redes sociales** (X, Facebook, Instagram, LinkedIn): atención y escucha activa.
+- **SMS** y **notificaciones *push*** para avisos y recordatorios.
+- **Videollamada**: atención con imagen (por ejemplo, para la identificación remota o la asistencia a personas con discapacidad auditiva con intérprete de signos).
+- **Aplicaciones móviles**.
+- **Asistentes de voz** e interfaces conversacionales.
+- **Canales asistidos por IA generativa**: asistentes capaces de mantener conversaciones en lenguaje natural y resolver consultas complejas consultando la base de conocimiento (técnica **RAG**, *Retrieval-Augmented Generation*) y, en algunos casos, ejecutar trámites (agentes).
+
+#### 4.3. Componentes de la arquitectura tecnológica
+Una **plataforma de centro de contacto multicanal** integra los siguientes componentes:
+- **Infraestructura de telefonía**: **centralita** (PBX) tradicional o **IP-PBX** (sobre redes IP, con el protocolo de señalización **SIP** y el transporte de voz con **RTP**), conexión con la red pública mediante **troncales SIP** o primarios RDSI, y **telefonía en la nube**. Soluciones: **Asterisk** (de código abierto), Cisco, Avaya, Genesys, Alcatel-Lucent, Mitel.
+- **ACD** (*Automatic Call Distributor*, **distribuidor automático de llamadas**): **encola** las llamadas entrantes y las **distribuye** entre los agentes disponibles según reglas: por orden de llegada, por agente más tiempo libre, por **habilidades** (*skill-based routing*: idioma, materia, nivel), por prioridad del cliente, por objetivos de nivel de servicio. Gestiona la **cola** (con mensajes de espera, posición en la cola, música) y el **desbordamiento** hacia otros grupos o centros.
+- **IVR** (*Interactive Voice Response*, **respuesta de voz interactiva**): sistema automático que atiende las llamadas, **identifica** al usuario y el **motivo** de la llamada, ofrece **información** y **autoservicio** y **enruta** la llamada al grupo adecuado (ver apartado 5).
+- **CTI** (*Computer Telephony Integration*, **integración de la telefonía con la informática**): conecta la telefonía con las aplicaciones informáticas (CRM, aplicaciones de gestión), permitiendo:
+  - **Ventana emergente** (*screen pop*): al recibir una llamada, se muestra automáticamente al agente la **ficha del cliente** identificado por su número de teléfono (**ANI**, identificación del número llamante; o **DNIS**, número marcado) o por los datos introducidos en la IVR.
+  - **Marcación** desde la aplicación (*click to call*).
+  - **Transferencia** de la llamada junto con los datos (sin que el cliente repita la información).
+  - Control de la telefonía desde el puesto del agente (*softphone*).
+  - Estándares históricos: **TAPI** (Microsoft), **JTAPI** (Java), **CSTA** (ECMA).
+- **Marcadores automáticos** para las campañas salientes: **predictivo** (marca varios números anticipando la disponibilidad de los agentes y solo pasa las llamadas contestadas), **progresivo** (marca cuando hay un agente libre) y **de vista previa** (*preview*, el agente ve la ficha antes de llamar). Sujetos a la normativa sobre llamadas comerciales y a los **sistemas de exclusión publicitaria** (Lista Robinson).
+- **Gestión de los canales digitales**: correo electrónico, chat, mensajería y redes sociales, con **enrutamiento universal** de todas las interacciones a los agentes por una **cola única** (*universal queue*), independiente del canal.
+- **Escritorio unificado del agente** (*agent desktop*): una única interfaz para atender todos los canales, con la información del cliente, el historial, la base de conocimiento y los guiones de atención.
+- **CRM** y **base de conocimiento**.
+- **Grabación** de las llamadas y de las pantallas (para la calidad, la formación y como prueba), cumpliendo la normativa de protección de datos (información previa al usuario, plazos de conservación).
+- **Gestión de la calidad** (*Quality Management*) y **análisis de las interacciones**: **analítica de voz** (*speech analytics*) y **de texto**, que transcriben y analizan automáticamente las conversaciones para detectar motivos de contacto, sentimiento, incumplimientos o palabras clave.
+- **Gestión de la fuerza de trabajo** (*WFM*): previsión de la demanda, planificación de turnos y seguimiento de la adherencia.
+- **Supervisión en tiempo real** (paneles, *wallboards*), **escucha silenciosa**, **susurro** (el supervisor habla solo con el agente) e **intrusión**.
+- **Informes** históricos y cuadros de mando.
+- **Encuestas** de satisfacción automáticas al final de la interacción.
+- **Integración** con los sistemas de gestión mediante API y servicios web.
+
+**Modelos de despliegue**: plataformas **locales** (*on-premise*) o, cada vez más, **centros de contacto como servicio** (**CCaaS**, *Contact Center as a Service*) en la nube: **Genesys Cloud**, **Amazon Connect**, NICE CXone, Five9, Talkdesk, Microsoft Dynamics 365 Contact Center, Cisco Webex Contact Center, Google Contact Center AI. Ventajas del CCaaS: rapidez de implantación, escalabilidad, pago por uso, facilidad para el teletrabajo de los agentes e incorporación continua de funciones de IA. En la Administración, las soluciones en la nube deben cumplir el **ENS** y la normativa de protección de datos.
+
+### 5. Sistemas de respuesta de voz interactiva (IVR)
+#### 5.1. Concepto y funciones
+Un **sistema de respuesta de voz interactiva** (*Interactive Voice Response*, **IVR**) es un sistema automático que permite a los usuarios **interactuar por teléfono con un sistema informático** mediante el **teclado del teléfono** (tonos **DTMF**, *Dual-Tone Multi-Frequency*) o la **voz**, recibiendo respuestas mediante **mensajes grabados** o **voz sintetizada**.
+
+**Funciones**:
+- **Bienvenida** e información general (horarios, avisos).
+- **Identificación** y **autenticación** del usuario (por número de documento, código, PIN o **biometría de voz**).
+- **Clasificación** del motivo de la llamada mediante **menús** de opciones o el reconocimiento del lenguaje natural ("dígame en qué podemos ayudarle").
+- **Autoservicio**: consultas (estado de un expediente, saldo, fechas de pago), gestiones sencillas (pedir una cita, solicitar un duplicado, notificar una lectura), pagos, sin intervención de un agente, **24 horas al día**.
+- **Enrutamiento inteligente** de la llamada al grupo de agentes adecuado, transfiriendo los datos recogidos (mediante CTI).
+- **Recogida de datos** previa a la atención por el agente, para reducir la duración de la llamada.
+- **Encuestas** de satisfacción automatizadas.
+- **Llamadas salientes automatizadas**: recordatorios de citas, avisos.
+- **Desbordamiento** fuera de horario o en picos de demanda (mensajes, buzón de voz, devolución de llamada).
+
+**Ventajas**: disponibilidad permanente, **reducción de costes** (cada llamada resuelta en la IVR no consume tiempo de los agentes), atención de grandes volúmenes, enrutamiento eficiente, identificación previa y homogeneidad de la información. **Inconvenientes**: los **menús largos y complejos** frustran a los usuarios, dificultad para atender peticiones no previstas, la necesidad de ofrecer siempre la opción de hablar con una persona y problemas de **accesibilidad** para algunos colectivos. **Buenas prácticas**: menús cortos (no más de cuatro o cinco opciones por nivel y pocos niveles), opciones más frecuentes al principio, posibilidad de repetir y volver, opción de hablar con un agente, mensajes breves y claros y análisis continuo del uso para mejorar el diseño.
+
+#### 5.2. Tecnologías de la IVR
+- **Detección de tonos DTMF**: cada tecla del teléfono genera la combinación de dos frecuencias (una alta y otra baja).
+- **Reproducción de mensajes pregrabados** (locuciones).
+- **Síntesis de voz** o **conversión de texto a voz** (**TTS**, *Text-To-Speech*): genera voz a partir de texto, lo que permite comunicar información dinámica (importes, fechas, nombres). Las técnicas actuales de **síntesis neuronal** producen voces muy naturales.
+- **Reconocimiento automático del habla** (**ASR**, *Automatic Speech Recognition*): convierte la voz del usuario en texto. Puede ser de **vocabulario restringido** (gramáticas con las respuestas esperadas: "sí", "no", números, opciones del menú) o de **lenguaje natural** (*Natural Language Understanding*, **NLU**), que identifica la **intención** del usuario y las **entidades** de su frase ("quiero cambiar mi cita del día 5"), sin necesidad de menús: es la IVR **conversacional** o de **enrutamiento por lenguaje natural**.
+- **Biometría de voz**: verificación de la identidad del usuario por las características de su voz.
+- **Integración** con las bases de datos y aplicaciones de la organización (mediante servicios web y API) para consultar y actualizar información.
+- **Plataformas**: tradicionales de los fabricantes de centros de contacto (Genesys, Avaya, Cisco), de código abierto (Asterisk con su lenguaje de plan de marcación y AGI) y plataformas en la nube; diseño mediante editores gráficos de flujos y lenguajes estándar como **VoiceXML**.
+- **Tendencias**: los **asistentes de voz conversacionales** basados en **inteligencia artificial generativa** y grandes modelos de lenguaje, que mantienen diálogos naturales, comprenden peticiones complejas y pueden completar gestiones, sustituyendo a los menús tradicionales; la **IVR visual** (menús en la pantalla del móvil) y la derivación de la llamada a canales digitales (enviar un enlace por SMS para completar la gestión en la web).
+
+### 6. VoiceXML
+#### 6.1. Concepto
+**VoiceXML** (**VXML**, *Voice Extensible Markup Language*) es un **lenguaje de marcado basado en XML**, estándar del **W3C**, para crear **aplicaciones de diálogo de voz** interactivo, como las IVR. Permite describir **diálogos** que incluyen la reproducción de audio pregrabado y de **voz sintetizada**, el **reconocimiento de la voz** y de las **teclas DTMF** del usuario, la grabación de su voz y el control de la llamada telefónica (transferencias, desconexión).
+
+**Historia y versiones**: fue desarrollado en **1999** por el **VoiceXML Forum**, creado por **AT&T, IBM, Lucent y Motorola**, y transferido al W3C. **VoiceXML 2.0** se publicó como **recomendación del W3C en 2004** y **VoiceXML 2.1** en **2007** (pequeñas mejoras). VoiceXML 3.0 no llegó a completarse.
+
+**Objetivo**: aplicar al desarrollo de los servicios de voz el **modelo de desarrollo web**: del mismo modo que un navegador web interpreta páginas HTML, un **navegador de voz** (*voice browser*) interpreta **documentos VoiceXML** obtenidos de un **servidor web** mediante **HTTP**. Así, las aplicaciones de voz pueden desarrollarse con las mismas herramientas, lenguajes de servidor (Java, PHP, .NET) y técnicas que las aplicaciones web, e **integrarse con los sistemas de información** existentes, separando la **lógica de la aplicación** (en el servidor web) de la **interacción con el usuario** (en la plataforma de voz) y haciendo las aplicaciones **portables** entre plataformas de distintos fabricantes.
+
+#### 6.2. Arquitectura
+- **Servidor de documentos** (servidor web o de aplicaciones): genera, normalmente de forma **dinámica**, los documentos VoiceXML a partir de la lógica de la aplicación y de las bases de datos.
+- **Intérprete de VoiceXML** (**navegador de voz**): obtiene los documentos del servidor mediante HTTP, los interpreta y gestiona el diálogo con el usuario.
+- **Plataforma de implementación**: proporciona los **recursos de voz** y telefonía controlados por el intérprete: conexión con la red telefónica o VoIP, motores de **reconocimiento del habla (ASR)**, de **síntesis (TTS)**, reproducción y grabación de audio, detección de **DTMF**. Los recursos de voz se controlan a menudo mediante el protocolo **MRCP** (*Media Resource Control Protocol*).
+- **Usuario**, que llama por teléfono.
+- El intérprete genera **eventos** (por ejemplo, cuando el usuario no responde o no se le entiende) y la aplicación define los **manejadores** correspondientes.
+
+#### 6.3. Estructura y elementos de un documento VoiceXML
+Un documento VoiceXML es un documento XML cuyo elemento raíz es **`<vxml version="2.1">`**. Una **aplicación** es un conjunto de documentos que pueden compartir un **documento raíz** de la aplicación (con variables y gramáticas comunes). Los documentos se componen de **diálogos**, que pueden ser de dos tipos:
+- **Formularios** (**`<form>`**): presentan información y **recogen valores** del usuario en **campos** (**`<field>`**), cada uno con su **mensaje** (`<prompt>`), su **gramática** de respuestas válidas y la lógica a ejecutar cuando se rellena (`<filled>`). El intérprete recorre los campos según el **algoritmo de interpretación de formularios** (FIA, *Form Interpretation Algorithm*), visitando los que aún no tienen valor. Pueden ser **dirigidos por el sistema** (el sistema pregunta campo a campo) o de **iniciativa mixta** (`<initial>`, el usuario puede dar varios datos en una sola frase).
+- **Menús** (**`<menu>`**): presentan al usuario una **lista de opciones** (`<choice>`), cada una asociada a una **transición** a otro diálogo o documento. El elemento `<enumerate>` lee automáticamente las opciones.
+
+**Elementos principales**:
+- **`<prompt>`**: mensaje que se reproduce al usuario, con texto para la síntesis de voz o ficheros de audio (`<audio src="...">`); admite el marcado **SSML** para controlar la pronunciación, las pausas (`<break>`) o el énfasis.
+- **`<field>`**: campo de entrada, con un nombre (variable) y opcionalmente un **tipo integrado** (`boolean`, `date`, `digits`, `currency`, `number`, `phone`, `time`) que lleva asociada una gramática predefinida.
+- **`<grammar>`**: define las **respuestas válidas** que se esperan del usuario, de voz o DTMF, en formato **SRGS** (XML o ABNF).
+- **`<filled>`**: acciones que se ejecutan cuando un campo o el formulario se ha completado.
+- **`<block>`**: secuencia de instrucciones ejecutables sin interacción del usuario (por ejemplo, un mensaje de bienvenida).
+- **Manejadores de eventos**: **`<noinput>`** (el usuario no ha respondido en el tiempo establecido), **`<nomatch>`** (la respuesta no coincide con la gramática), **`<help>`** (el usuario pide ayuda), **`<error>`**, `<catch>` (genérico), con el atributo `count` para variar el comportamiento en los sucesivos intentos.
+- **Control del flujo**: **`<goto>`** (transición a otro diálogo o documento), **`<submit>`** (envía variables a un servidor mediante HTTP GET o POST y obtiene un nuevo documento: es la forma de **integrarse con la lógica del servidor**), **`<subdialog>`** (invoca un diálogo reutilizable como una subrutina), `<return>`, **`<if>`**, `<elseif>`, `<else>`, **`<var>`** y `<assign>` (variables), **`<script>`** (código **ECMAScript**/JavaScript para cálculos y lógica en el cliente), `<data>` (VoiceXML 2.1: obtiene datos XML del servidor sin cambiar de documento), `<foreach>` (2.1: iteración).
+- **Control de la llamada**: **`<transfer>`** (transfiere la llamada a otro número o a un agente; puede ser **ciega** o **puenteada**), **`<disconnect>`** (cuelga), **`<record>`** (graba la voz del usuario, por ejemplo para un buzón), `<exit>`.
+- **Propiedades** (`<property>`): configuran el comportamiento (tiempos de espera, umbral de confianza del reconocimiento, posibilidad de **interrumpir** los mensajes hablando, *barge-in*).
+- **Enlaces** (`<link>`): gramáticas activas en todo un ámbito, para opciones globales como "menú principal" o "agente".
+
+**Ejemplo sencillo**:
+- `<vxml version="2.1" xmlns="http://www.w3.org/2001/vxml">`
+- `  <form id="cita">`
+- `    <field name="dni" type="digits">`
+- `      <prompt>Marque o diga los números de su documento.</prompt>`
+- `      <noinput>No le he oído. <reprompt/></noinput>`
+- `      <nomatch>No le he entendido. <reprompt/></nomatch>`
+- `    </field>`
+- `    <filled><submit next="https://ejemplo.gob.es/cita" namelist="dni"/></filled>`
+- `  </form>`
+- `</vxml>`
+
+#### 6.4. La familia de lenguajes del W3C para aplicaciones de voz
+VoiceXML forma parte del **marco de interfaz de voz** (*Speech Interface Framework*) del W3C, junto con:
+- **SRGS** (*Speech Recognition Grammar Specification*): especificación de las **gramáticas** de reconocimiento de voz y DTMF, en formato XML o en formato aumentado de Backus-Naur (ABNF).
+- **SISR** (*Semantic Interpretation for Speech Recognition*): extrae el **significado** (resultado semántico) de lo reconocido según la gramática (por ejemplo, convierte "uno", "primera" u "opción uno" en el valor 1).
+- **SSML** (*Speech Synthesis Markup Language*): controla la **síntesis de voz**: pronunciación (`<phoneme>`, `<say-as>` para fechas, números o siglas), pausas, énfasis, velocidad, tono, volumen y voz.
+- **PLS** (*Pronunciation Lexicon Specification*): léxicos de pronunciación para los motores de reconocimiento y síntesis.
+- **CCXML** (*Call Control eXtensible Markup Language*): **control avanzado de las llamadas** telefónicas (gestión de eventos de la llamada, conferencias, múltiples llamadas, transferencias complejas), complementario de VoiceXML, que se centra en el diálogo.
+- **SCXML** (*State Chart XML*): máquinas de estados para controlar aplicaciones (base para el control del diálogo en entornos multimodales).
+- **EMMA** (*Extensible MultiModal Annotation*): representación de las entradas del usuario en sistemas **multimodales** (voz, teclado, tacto).
+
+#### 6.5. Situación actual
+VoiceXML sigue presente en numerosas IVR de grandes organizaciones y plataformas de centros de contacto (soportado por Genesys, Avaya, Cisco, Nuance, y por plataformas como Voxeo o Aspect), pero el desarrollo de nuevas aplicaciones de voz tiende a realizarse con **editores gráficos de flujos** de las plataformas CCaaS, con **API** de servicios de voz en la nube y con **asistentes conversacionales** basados en **inteligencia artificial** (motores de NLU, plataformas como Google Dialogflow, Amazon Lex, Microsoft Copilot Studio o asistentes con grandes modelos de lenguaje), que ofrecen una interacción en lenguaje natural más flexible que las gramáticas cerradas. Aun así, los conceptos de VoiceXML (diálogos, gramáticas, manejo de eventos como *noinput* y *nomatch*, separación entre la lógica y la interacción) siguen siendo la base del diseño de las interfaces de voz.

@@ -1,0 +1,46 @@
+## III.7
+### 8. Ampliación: detalles que suelen preguntarse
+- **Herramientas de pruebas de carga y rendimiento web:** **JMeter**, LoadRunner, Gatling, Locust, k6, **ab** (Apache Bench) y **siege**. **AWStats** es un analizador de estadísticas de registros web y **Turbine** agrega métricas de Hystrix; ninguna de las dos es una herramienta de carga.
+- **Pruebas unitarias en .NET:** MSTest, NUnit y xUnit.net. En Java: JUnit y TestNG. Para objetos simulados: Mockito y Moq.
+- **Fallo de regresión:** fallo que **no existía o no se manifestaba** y **aparece al introducir cambios** en otras partes del software.
+- **Técnicas de caja negra:** clases de equivalencia, valores límite, grafos causa-efecto, tablas de decisión y conjetura de errores. El **cubrimiento lógico** (sentencias, decisiones, condiciones) es de **caja blanca**.
+- **Versiones de Android con nombre de postre:** Cupcake (1.5), Donut, Eclair, Froyo, Gingerbread, Honeycomb, Ice Cream Sandwich, Jelly Bean, KitKat, Lollipop, Marshmallow, Nougat, **Oreo (8)** y **Pie (9)**. Desde Android 10 se usan números.
+
+### 9. Profundización: técnicas y niveles de prueba
+- **Los siete principios de las pruebas (ISTQB):**
+  - 1. las pruebas muestran la presencia de defectos, no su ausencia;
+  - 2. las pruebas exhaustivas son imposibles;
+  - 3. probar pronto ahorra tiempo y dinero;
+  - 4. los defectos se agrupan;
+  - 5. la paradoja del pesticida: las mismas pruebas dejan de encontrar defectos;
+  - 6. las pruebas dependen del contexto;
+  - 7. la falacia de la ausencia de errores.
+- **Error, defecto y fallo:** una persona comete un **error**, que introduce un **defecto** (*bug*) en el código, y el defecto, al ejecutarse, provoca un **fallo**.
+- **Técnicas de caja blanca y criterios de cobertura**, de menor a mayor exigencia:
+  - sentencias;
+  - **decisiones** (ramas);
+  - **condiciones**;
+  - decisión/condición;
+  - **MC/DC** (condición/decisión modificada, exigida en aviónica);
+  - condiciones múltiples;
+  - **caminos**, que se pueden acotar con caminos básicos según la complejidad ciclomática.
+- **Técnicas de caja negra:** **clases de equivalencia** (válidas y no válidas), **valores límite**, **tablas de decisión**, **grafos causa-efecto**, **transición de estados**, pruebas por pares (*pairwise*) y **conjetura de errores**. Las pruebas exploratorias se basan en la experiencia.
+- **Niveles de prueba:**
+  - **unitarias** o de componente;
+  - **de integración**: descendente (con *stubs*), ascendente (con *drivers*), *sándwich* o *big bang*;
+  - **de sistema**;
+  - **de aceptación**: de usuario (UAT), operacional, contractual, **alfa** y **beta**.
+- **Tipos de prueba:**
+  - funcionales y **no funcionales**: rendimiento, **carga**, **estrés**, volumen, **escalabilidad** y **resistencia** (*soak*);
+  - de seguridad, usabilidad, accesibilidad, compatibilidad y recuperación;
+  - de **regresión**, **de humo** y de **cordura** (*sanity*);
+  - **estáticas** (revisiones, inspecciones Fagan, recorridos y análisis estático) y **dinámicas**.
+- **Dobles de prueba:** *dummy*, *stub*, *spy*, ***mock*** (que verifica las interacciones) y ***fake*** (una implementación simplificada).
+- **Pirámide de pruebas (Cohn):** muchas pruebas unitarias, menos de integración o de servicio y pocas de interfaz de usuario o de extremo a extremo.
+- **Herramientas:**
+  - unitarias: **JUnit**, TestNG, NUnit, xUnit.net y pytest; dobles: Mockito;
+  - interfaz: **Selenium**, Cypress y Playwright; BDD: **Cucumber**; API: Postman;
+  - rendimiento: **JMeter**, Gatling y LoadRunner;
+  - cobertura: JaCoCo; calidad: **SonarQube**.
+- **Documentación de pruebas:** la **ISO/IEC/IEEE 29119-3** (que sustituye a la IEEE 829) define el plan de pruebas, la especificación de diseño, los casos y procedimientos, el registro de incidencias y el informe final.
+- **Criterios de entrada y de salida** (*Definition of Done*), con métricas de **densidad de defectos** y de **eficacia en la eliminación de defectos (DRE)**.

@@ -1,0 +1,78 @@
+## III.4
+### 7. Ampliación: detalles que suelen preguntarse
+#### 7.1. Claves e integridad
+- **Clave primaria frente a UNIQUE:** la clave primaria **no admite nulos** y solo hay una por tabla. Una clave única (UNIQUE) **admite nulos** según el SGBD, y puede haber varias.
+- **Integridad referencial:** si se intenta borrar una fila padre con hijas que la referencian, por defecto (**RESTRICT o NO ACTION**) el SGBD **impide el borrado y devuelve un error**. Con **CASCADE** se borran las hijas, con **SET NULL** se ponen a nulo y con **SET DEFAULT** toman el valor por defecto.
+- En la tabla secundaria **puede haber varias filas** con el mismo valor de clave ajena: es una relación 1:N.
+- **Métrica v3:** la **entidad débil** se representa con **dos rectángulos concéntricos**. En las relaciones **1:N** se propaga la clave de la entidad del lado 1 a la del lado N, donde es **clave ajena**.
+- **Ejemplo de relación 1:N:** una Comunidad Autónoma tiene muchos Ayuntamientos y cada Ayuntamiento pertenece a una sola Comunidad.
+- **Consistencia:** los valores de los datos **no presentan contradicciones** en ningún momento y cumplen las restricciones definidas.
+- El **DBA** puede conceder privilegios para **añadir columnas** (ALTER) y para crear índices, además de los de lectura y escritura.
+#### 7.2. Niveles de aislamiento (SQL estándar)
+- **READ UNCOMMITTED:** permite lecturas sucias, lecturas no repetibles y lecturas fantasma.
+- **READ COMMITTED:** evita las lecturas sucias, pero permite las no repetibles y las fantasma.
+- **REPEATABLE READ:** evita las lecturas sucias y las no repetibles, pero permite las fantasma.
+- **SERIALIZABLE:** evita las tres anomalías.
+
+- **READ UNCOMMITTED** es el nivel **más bajo** y el que da **más concurrencia**. **SERIALIZABLE** es el más alto y el más restrictivo.
+- **Lectura sucia:** leer datos que otra transacción ha modificado y **aún no ha confirmado**.
+#### 7.3. Control de concurrencia por marcas de tiempo
+- **Ordenación básica por marcas de tiempo:** **no produce interbloqueos**, pero **sí puede haber reinicio cíclico** (inanición) de transacciones.
+- **Wound-wait (herir-esperar):** si la transacción **más antigua** pide un elemento que tiene una más joven, la antigua **«hiere»**: la joven se aborta y se reinicia **con la misma marca de tiempo**. Si la que pide es la joven, espera.
+- **Wait-die (esperar-morir):** si la más antigua pide, **espera**. Si la joven pide un elemento de una antigua, **muere** (se aborta) y se reinicia con la misma marca.
+#### 7.4. Otros
+- **Normalización:** proceso de organizar los datos para **reducir la redundancia** y evitar anomalías de inserción, borrado y actualización.
+- **3FN:** la relación está en 2FN y los atributos no clave dependen **directamente** de la clave, **sin dependencias transitivas**.
+- **Vistas materializadas:** especialmente útiles para acelerar consultas **predecibles y repetidas**, como agregaciones en almacenes de datos.
+
+### 8. Profundización: diseño de datos y concurrencia
+#### 8.1. Modelo E/R extendido
+- **Cardinalidad mínima y máxima:** se expresa como (0,1), (1,1), (0,n) o (1,n). La mínima indica si la participación es **opcional (0)** u **obligatoria (1)**.
+- **Dependencia en existencia frente a dependencia en identificación:** en la primera, la entidad débil no existe sin la fuerte. En la segunda, además, **necesita la clave de la fuerte para identificarse**.
+- **Generalización y especialización:** puede ser **total o parcial** (si toda instancia del supertipo pertenece o no a algún subtipo) y **exclusiva o solapada** (si una instancia puede pertenecer a uno o a varios subtipos).
+- **Tipos de relaciones:** **reflexivas** (una entidad consigo misma), **binarias**, **ternarias** o de grado n, y **agregación**, que trata una relación como entidad.
+- **Transformación al modelo relacional:**
+  - **1:1:** se propaga la clave en un sentido, o se fusionan las tablas si la participación es total en ambos lados.
+  - **1:N:** se propaga la clave del lado 1 al lado N.
+  - **N:M:** se crea una tabla nueva cuya clave es la combinación de las claves.
+  - **Atributos multivaluados:** pasan a una tabla aparte.
+  - **Generalizaciones:** una tabla por jerarquía, una por subtipo, o una por supertipo más una por subtipo.
+#### 8.2. Teoría de la normalización
+- **Axiomas de Armstrong:** **reflexividad** (si Y ⊆ X, entonces X → Y), **aumentatividad** (si X → Y, entonces XZ → YZ) y **transitividad** (si X → Y e Y → Z, entonces X → Z). De ellos se derivan la **unión**, la **descomposición** y la **pseudotransitividad**.
+- El **cierre de un conjunto de atributos** (X⁺) permite comprobar si X es **superclave**. Un **recubrimiento mínimo** es un conjunto equivalente de dependencias sin redundancias.
+- **Propiedades deseables de una descomposición:** **sin pérdida de información** (*lossless join*: la reunión natural reconstruye la relación original) y **preservación de las dependencias**. Pasar a **3FN** siempre puede hacerse con ambas propiedades; a **FNBC** no siempre se pueden preservar las dependencias.
+- **Formas normales en una línea cada una:**
+  - **1FN:** valores atómicos, sin grupos repetitivos.
+  - **2FN:** sin dependencias parciales de la clave.
+  - **3FN:** sin dependencias transitivas de atributos no clave.
+  - **FNBC:** todo determinante es clave candidata.
+  - **4FN:** sin dependencias multivaluadas no triviales.
+  - **5FN o FNPR:** sin dependencias de reunión no implicadas por las claves.
+  - **Forma normal dominio-clave (FNDC):** todas las restricciones derivan de dominios y claves.
+#### 8.3. Diseño físico
+- **Tipos de índices:**
+  - **árbol B+**, el más habitual, que sirve para rangos e igualdad;
+  - **hash**, solo para igualdad;
+  - **bitmap**, para columnas con pocos valores distintos en almacenes de datos;
+  - índices **compuestos**, **cubrientes** (*covering*) y **agrupados** (*clustered*), que fijan el orden físico.
+- **Particionado:** **horizontal** (por filas, por rango, lista o hash) y **vertical** (por columnas). **Sharding** es el particionado horizontal entre servidores.
+- **Desnormalización controlada:** atributos derivados, tablas resumen y vistas materializadas, para ganar rendimiento a costa de redundancia.
+#### 8.4. Control de concurrencia
+- **Anomalías:** **actualización perdida**, **lectura sucia**, **lectura no repetible** y **lectura fantasma**.
+- **Bloqueos:**
+  - el **compartido (S)** es compatible con otros S; el **exclusivo (X)** no es compatible con ninguno;
+  - la **granularidad** puede ser de base de datos, tabla, página o fila;
+  - los **bloqueos de intención** (IS, IX, SIX) permiten combinar granularidades.
+- **Bloqueo en dos fases (2PL):** una fase de crecimiento y otra de liberación, que garantizan la **serializabilidad**. El **2PL estricto** mantiene los bloqueos exclusivos hasta el *commit* y evita las cascadas de abortos. El **riguroso** mantiene todos los bloqueos hasta el *commit*.
+- **Interbloqueos:**
+  - **prevención:** pedir todos los recursos a la vez u ordenarlos;
+  - **evitación:** con marcas de tiempo, mediante **wait-die** y **wound-wait**;
+  - **detección:** con el **grafo de espera** (*wait-for graph*), abortando a una víctima si hay un ciclo;
+  - **tiempos de espera** (*timeouts*).
+- **Control optimista:** fases de **lectura**, **validación** y **escritura**. Es adecuado cuando hay pocos conflictos.
+- **MVCC (control multiversión):** las lecturas ven una **instantánea consistente** sin bloquear a las escrituras. Lo usan PostgreSQL, Oracle e InnoDB (MySQL). Es la base del aislamiento **snapshot**.
+- **Recuperación:**
+  - **registro de escritura anticipada (WAL)**: el registro se escribe antes que los datos;
+  - **deshacer (UNDO)** las transacciones no confirmadas y **rehacer (REDO)** las confirmadas;
+  - **puntos de control** (*checkpoints*);
+  - el algoritmo **ARIES** (análisis, rehacer y deshacer).

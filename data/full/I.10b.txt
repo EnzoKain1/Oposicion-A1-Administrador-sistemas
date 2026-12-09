@@ -1,0 +1,128 @@
+## I.10
+### 3. Infraestructuras y servicios comunes
+#### 3.1. Concepto y marco
+- **Art. 12 del ENI** (*Uso de infraestructuras y servicios comunes y herramientas genéricas*): las Administraciones públicas enlazarán aquellas infraestructuras y servicios que puedan implantar en su ámbito de actuación con las infraestructuras y servicios comunes que proporcione la AGE, para facilitar la interoperabilidad y la relación multilateral en el intercambio de información y de servicios entre todas las Administraciones públicas.
+- **Servicios comunes**: soluciones horizontales que la AGE (principalmente la **SGAD**) desarrolla, mantiene y ofrece al conjunto de las Administraciones, normalmente de forma **gratuita**, para cubrir necesidades compartidas de la tramitación electrónica. Se describen en el **Portal de Administración Electrónica (PAe)** y en el **CTT**, con modalidades de uso como **servicio** (en la nube de la SGAD, accesible por la Red SARA o internet) o como **producto** instalable (código reutilizable).
+- **Ventajas**: economías de escala, homogeneidad, interoperabilidad nativa, seguridad conforme al ENS, rapidez de implantación (especialmente para las Entidades Locales) y cumplimiento de las obligaciones de las Leyes 39/2015 y 40/2015.
+- **Clasificación habitual** de los servicios comunes:
+  - **Infraestructuras**: Red SARA, conexión con TESTA, nube SARA, servicios de alojamiento.
+  - **Identificación y firma**: Cl@ve, @firma, Portafirmas, FIRe, AutoFirma, TS@, VALIDe, Cl@ve Firma.
+  - **Representación**: REA/@podera, habilitados.
+  - **Registro y comunicaciones**: REC, GEISER, ORVE, SIR.
+  - **Notificaciones**: Notific@, DEHú, Carpeta Ciudadana.
+  - **Intercambio de datos**: Plataforma de Intermediación (SVD).
+  - **Gestión documental y archivo**: InSide, Archive, CSV Broker.
+  - **Información y directorios**: SIA, DIR3, PAG.
+  - **Gestión económica y otros**: FACe, Pasarela de Pagos, plataformas de contratación, ACCEDA (sede y gestión de expedientes para EELL).
+
+#### 3.2. La Red SARA
+- **Art. 155 y 156 de la Ley 40/2015** y **art. 13 del ENI**: las Administraciones utilizarán preferentemente la **Red de comunicaciones de las Administraciones públicas españolas** para comunicarse entre sí.
+- **Red SARA** (*Sistemas de Aplicaciones y Redes para las Administraciones*): conjunto de **infraestructuras de comunicaciones y servicios básicos** que **conecta las redes** de las Administraciones Públicas españolas (todos los Ministerios, todas las Comunidades Autónomas, las Ciudades de Ceuta y Melilla, y Entidades Locales —directamente o a través de las redes autonómicas o de las Diputaciones—, así como otros organismos como el Poder Judicial o el Congreso) e **instituciones europeas**, facilitando el **intercambio de información y el acceso a los servicios**.
+- **Características**:
+  - Red **privada**, de **alta capacidad y disponibilidad**, **segura** (tráfico cifrado, separada de internet, monitorizada), con calidad de servicio.
+  - **Arquitectura**: **troncal** (*backbone*) y **áreas de conexión (AC)** en las CCAA y Ministerios, con **nodos de interoperabilidad**; **Centro de Soporte** y de gestión con atención 24x7.
+  - **Plan de direccionamiento** propio (NTI de Requisitos de conexión), con direccionamiento IP privado asignado a cada organismo y **DNS** propio.
+  - Servicios de valor añadido: acceso a los servicios comunes, **correo**, **sincronización horaria** (hora oficial del ROA), **resolución de nombres**, monitorización y gestión de incidencias.
+- **Conexión europea**: la Red SARA se conecta con la red **TESTA** (*Trans European Services for Telematics between Administrations*, hoy **TESTA-ng**, gestionada por la Comisión Europea), que interconecta las Administraciones de los Estados miembros y las instituciones de la UE, permitiendo, por ejemplo, el intercambio de información en materia de aduanas, seguridad social, justicia o policía, y el nodo eIDAS.
+- **Usos**: consulta de datos a través de la Plataforma de Intermediación, intercambio de registros (SIR), acceso a aplicaciones compartidas, validación de certificados, conexión con la nube SARA.
+- **Nube SARA**: servicios de alojamiento (IaaS/PaaS) de la SGAD para las Administraciones, accesibles por la Red SARA.
+
+#### 3.3. Identificación, autenticación y firma
+- **Cl@ve**: **plataforma común del sector público** para la **identificación y autenticación** electrónica de los ciudadanos mediante **claves concertadas** (usuario y contraseña) y **certificados electrónicos** (incluido el DNIe), sin necesidad de que cada Administración gestione sus propios sistemas. Integra:
+  - **Cl@ve PIN** (o **Cl@ve Móvil**/app Cl@ve): código de un solo uso de validez limitada (**sistema de clave concertada de uso ocasional**).
+  - **Cl@ve permanente**: usuario y contraseña con un segundo factor (SMS u OTP) para los servicios que lo requieren (**nivel de seguridad sustancial**).
+  - **Certificado electrónico** y **DNIe**.
+  - **Ciudadanos de la UE** a través del **nodo eIDAS** (reconocimiento transfronterizo de identidades notificadas).
+  - **Cl@ve Firma**: **firma electrónica en la nube** con certificados centralizados custodiados en servidores de la Administración (por la **DGP** o la **GISS**).
+  - Registro: presencial en oficinas de registro o por videollamada, o en línea con certificado o carta de invitación.
+- **@firma**: **plataforma de validación y firma electrónica** de la AGE. Ofrece servicios de **validación de certificados** (de los prestadores cualificados nacionales y europeos, verificando su estado de revocación mediante **OCSP** o **CRL**) y de **firmas electrónicas** en los formatos admitidos (XAdES, CAdES, PAdES…), así como la **generación** de firmas en servidor (sellos). Se ofrece como servicio (a través de la Red SARA o internet) y como producto. Componentes relacionados:
+  - **AutoFirma**: aplicación de firma de escritorio para el ciudadano, invocada desde las páginas web (sustituye a los antiguos applets Java), y **Cliente @firma móvil**.
+  - **FIRe**: solución que **unifica** la firma con certificados locales (AutoFirma) y en la nube (Cl@ve Firma) para las aplicaciones de las Administraciones.
+  - **TS@**: **autoridad de sellado de tiempo**, que emite sellos de tiempo sincronizados con la hora oficial.
+  - **VALIDe**: **servicio en línea** (web) para que **cualquier persona** pueda **validar certificados y firmas electrónicas**, **visualizar** documentos firmados y **firmar** documentos.
+  - **Portafirmas** (Port@firmas): aplicación para la gestión de los **flujos de firma** de documentos por los cargos y empleados públicos (circuitos de firma en cascada o en paralelo, firma desde dispositivos móviles).
+- **Política de firma de la AGE** y **NTI de Política de firma** (ver tema I.9).
+- **Certificados para el sector público** (Ley 40/2015, arts. 40 a 43): **certificados de sede electrónica**, **sellos electrónicos** de órgano para la actuación automatizada y **certificados de empleado público** (emitidos, entre otros, por la **FNMT-RCM** (**AC Sector Público**), principal prestador cualificado de servicios de confianza de las Administraciones).
+
+#### 3.4. Representación y habilitación
+- **Registro Electrónico de Apoderamientos (REA, @podera)**: permite inscribir los **apoderamientos** otorgados *apud acta* (presencial o electrónicamente) por los interesados a favor de representantes, generales o para procedimientos concretos, y consultar su vigencia desde las aplicaciones de tramitación (art. 6 de la Ley 39/2015).
+- **Registro de funcionarios habilitados (Habilit@)**: registra a los funcionarios habilitados para la **identificación y firma** en nombre de los interesados que no dispongan de medios electrónicos (art. 12) y para la **expedición de copias auténticas** (art. 27).
+- **Representa**: sistema de **habilitación de representantes** (profesionales y colectivos, como gestores administrativos o graduados sociales) mediante convenios con colegios profesionales, que permite verificar la condición de representante habilitado.
+
+#### 3.5. Registro e intercambio registral
+- **Registro Electrónico Común (REC)** de la AGE (en el PAG), para presentar escritos y solicitudes dirigidos a cualquier órgano de cualquier Administración cuando no exista un procedimiento específico en sede.
+- **GEISER** (*Gestión Integrada de Servicios de Registro*): solución **integral de registro** en la nube que permite a los organismos gestionar sus oficinas de registro (presencial y electrónico), la **digitalización** de la documentación y el envío de asientos por el SIR; ofrecida a todas las Administraciones.
+- **ORVE** (*Oficina de Registro Virtual*): aplicación para la **digitalización** y el **envío electrónico** de los asientos registrales a cualquier Administración a través del SIR (muy utilizada por las Entidades Locales).
+- **SIR** (*Sistema de Interconexión de Registros*): infraestructura básica que permite el **intercambio de asientos registrales electrónicos** entre las Administraciones (en lugar del traslado físico del papel), conforme a la **NTI SICRES 3.0**. Las aplicaciones de registro **certificadas SIR** se conectan a él. Es la base del cumplimiento del art. 16 de la Ley 39/2015 (registros **interoperables e interconectados**).
+- **Oficinas de asistencia en materia de registros (OAMR)**, que digitalizan los documentos presentados en papel y asisten a los ciudadanos (identificación, firma, notificación).
+
+#### 3.6. Notificaciones
+- **Notific@**: plataforma de la AGE que **gestiona de forma centralizada el envío de notificaciones y comunicaciones** de los organismos emisores, por todos los canales (**electrónico** —DEHú y sede— y **postal**, en coordinación con la Sociedad Estatal Correos), generando los **acuses** y las **evidencias** de la puesta a disposición, el acceso o el rechazo.
+- **Dirección Electrónica Habilitada única (DEHú)**: **punto único** donde el ciudadano o la empresa puede **consultar y comparecer** en todas las notificaciones y comunicaciones puestas a disposición por las Administraciones adheridas (art. 43 de la Ley 39/2015), accesible desde el PAG y la Carpeta Ciudadana, con **avisos** por correo electrónico o SMS. Sustituye a la antigua DEH (servicio de Correos).
+- **Carpeta Ciudadana**: área personal en el PAG desde la que el ciudadano consulta sus **expedientes**, **notificaciones**, **registros**, **datos** que obran en poder de las Administraciones (padrón, vida laboral, títulos, vehículos, etc.) y **apoderamientos**, también desde la **app Mi Carpeta Ciudadana**.
+
+#### 3.7. Intercambio de datos entre Administraciones
+- **Plataforma de Intermediación de Datos (PID)**: infraestructura de la SGAD que permite a las Administraciones **consultar o verificar** los datos de los ciudadanos que obran en poder de otras Administraciones, **sin que el ciudadano tenga que aportar certificados en papel** (art. 28 de la Ley 39/2015 y art. 155 de la Ley 40/2015). Se basa en el protocolo **SCSP** (*Sustitución de Certificados en Soporte Papel*) y la **NTI de Protocolos de intermediación de datos**. Roles: **cesionario** (organismo que consulta), **cedente** (organismo que posee el dato), **emisor** e **intermediario** (la PID).
+- **Servicio de Verificación y Consulta de Datos (SVD)**: aplicación web de la PID para que los tramitadores consulten los datos sin integración informática. Ejemplos de datos disponibles: **identidad** (DGP), **residencia** (INE/padrón), **situación de estar al corriente** con la AEAT y la Seguridad Social, **vida laboral**, **prestaciones** (INSS/SEPE), **títulos universitarios y no universitarios**, **discapacidad**, **familia numerosa**, datos **catastrales**, **antecedentes penales** y de **delitos sexuales**, entre otros.
+- **Requisitos**: la consulta debe ampararse en la **base legal** (o el interés legítimo de la Administración que tramita) y respetar el RGPD; cada petición queda **registrada** con su **finalidad** y el **procedimiento**, garantizando la **trazabilidad** y la auditoría; el interesado puede **oponerse** a la consulta en los casos previstos (salvo cuando la ley lo excluya).
+- **Nodos de interoperabilidad** autonómicos que se conectan a la PID, y conexión con el **Sistema Técnico *Once Only*** de la UE (OOTS), previsto en el Reglamento de la **pasarela digital única** (Reglamento (UE) 2018/1724), para el intercambio transfronterizo de pruebas.
+
+#### 3.8. Gestión documental y archivo
+- **InSide**: sistema para la **gestión de documentos y expedientes electrónicos** conforme a las **NTI** (documento y expediente ENI), incluida la generación del **índice electrónico**, el intercambio y la **remisión de expedientes** (por ejemplo, a los órganos judiciales).
+- **Archive**: aplicación web de **archivo definitivo** de expedientes y documentos electrónicos, con funcionalidades de **conservación a largo plazo** (resellado de firmas, migración de formatos), gestión de los **calendarios de conservación**, **transferencias** y **eliminación**, que da soporte al **archivo electrónico único** (art. 17 de la Ley 39/2015).
+- **CSV Broker** y servicios de **verificación de documentos por CSV**.
+
+#### 3.9. Información administrativa y directorios
+- **Punto de Acceso General electrónico (PAG)** (administracion.gob.es): portal de acceso a la información y los servicios de todas las Administraciones, con la sede electrónica asociada y la Carpeta Ciudadana.
+- **Sistema de Información Administrativa (SIA)**: **inventario de procedimientos y servicios** de las Administraciones, con un **código SIA** único por procedimiento, que se usa en la clasificación de los expedientes y en otros servicios comunes (notificaciones, intermediación).
+- **Directorio Común de Unidades Orgánicas y Oficinas (DIR3)**: inventario unificado y común de las **unidades orgánicas** y **oficinas** de todas las Administraciones, con **códigos únicos** de identificación (por ejemplo, para el SIR, FACe o Notific@).
+- **060**: teléfono de información administrativa de la AGE.
+
+#### 3.10. Gestión económica y contratación
+- **FACe**: **Punto General de Entrada de Facturas Electrónicas** de la AGE (Ley 25/2013, de impulso de la factura electrónica), al que pueden adherirse las CCAA y EELL; recibe las facturas en formato **Facturae** y las remite a los órganos destinatarios, identificados con los códigos **DIR3** (oficina contable, órgano gestor y unidad tramitadora). **FACeB2B** para las facturas entre empresas del sector público.
+- **Pasarela de Pagos** y la plataforma de pago de tasas de la AEAT (con las entidades colaboradoras).
+- **Plataforma de Contratación del Sector Público (PLACSP)** (Ministerio de Hacienda), que alberga los **perfiles de contratante** y la licitación electrónica, y el **Registro Oficial de Licitadores y Empresas Clasificadas (ROLECE)**.
+
+#### 3.11. Otras soluciones para las Entidades Locales y otros servicios
+- **ACCEDA**: solución de la SGAD que ofrece a los organismos (especialmente a las Entidades Locales pequeñas) una **sede electrónica** con **gestión de expedientes** integrada con los servicios comunes.
+- **Solución integral de Entidades Locales** y servicios de las Diputaciones Provinciales (plataformas provinciales de administración electrónica).
+- **Portal de Transparencia**, **datos.gob.es**.
+- **Servicios para el empleado público**: **FUNCIONA** (portal del empleado público de la AGE), **NEDAES** (nómina estándar de la AGE), el **Registro Central de Personal** y el **correo unificado**.
+- **Servicios de seguridad**: **SOC de la AGE** (centro de operaciones de ciberseguridad), coordinado con el **CCN-CERT**.
+
+### 4. Plataformas de validación e interconexión de redes
+#### 4.1. Plataformas de validación
+**Necesidad**: la validez de una firma electrónica depende de que el **certificado** del firmante sea **válido** en el momento de la firma (emitido por un **prestador cualificado** de confianza, dentro de su periodo de vigencia y **no revocado**), y de que la **firma** sea criptográficamente correcta y en un formato admitido. Las Administraciones deben aceptar los certificados de **todos los prestadores cualificados** incluidos en las **listas de confianza** (**TSL**, *Trusted Service Lists*) de España y de los demás Estados miembros (**Reglamento eIDAS**, Reglamento (UE) 910/2014, modificado por el **Reglamento (UE) 2024/1183**, eIDAS 2, que crea la **cartera europea de identidad digital**). Validar cada certificado con cada prestador sería complejo; por ello se utiliza una **plataforma de validación** común (**art. 20 del ENI**: la AGE dispondrá de una plataforma de verificación del estado de revocación de todos los certificados admitidos en el ámbito de las Administraciones).
+
+**Funciones de una plataforma de validación**:
+- **Validación de certificados**: comprobar la **confianza** en el prestador (**TSL**), la **cadena de certificación**, la **vigencia** y el **estado de revocación** mediante **CRL** (*Certificate Revocation Lists*, listas de certificados revocados publicadas periódicamente) u **OCSP** (*Online Certificate Status Protocol*, consulta en línea en tiempo real).
+- **Extracción de la información** del certificado (titular, NIF, tipo de certificado, organismo) de forma normalizada, con independencia del prestador (**mapeo de campos**).
+- **Validación de firmas**: comprobar la integridad del documento firmado, la correspondencia con el certificado, el **formato** (XAdES, CAdES, PAdES, ASiC) y la **política de firma**.
+- **Generación y actualización de firmas**: **sellado de tiempo** y **firmas longevas** (formatos -T, -LT, -LTA), que incorporan las evidencias de validez para su verificación futura.
+- **Trazabilidad** y **auditoría** de las operaciones.
+
+**@firma**: **plataforma de validación y firma electrónica multi-PKI** de la AGE, que soporta los certificados de los prestadores cualificados nacionales y europeos; se ofrece como **servicio** (a través de la Red SARA) a todas las Administraciones (y, en su versión producto, para su instalación en las CCAA, algunas de las cuales tienen su propia plataforma basada en ella). Servicios: validación de certificados (**OCSP**, servicios web), validación y generación de firmas, sellado de tiempo (**TS@**), y **eVisor** (generación de versiones imprimibles de documentos firmados con un CSV).
+**VALIDe**: **interfaz web** de @firma para el **público** (ciudadanos y empresas), que permite **validar certificados**, **validar firmas**, **visualizar** documentos firmados y **realizar firmas** con AutoFirma, sin instalar software adicional de validación.
+A escala europea, el **DSS** (*Digital Signature Service*) de la Comisión Europea es una biblioteca de código abierto para la creación y validación de firmas conforme a eIDAS.
+
+#### 4.2. Interconexión de redes
+**Interconexión de las redes de las Administraciones**:
+- **Red SARA** (troncal nacional) + **redes corporativas** de los Ministerios, CCAA y Diputaciones conectadas a través de sus **áreas de conexión** + red europea **TESTA-ng**.
+- **ENS** (medida **op.ext.4 Interconexión de sistemas** y **mp.com**) y **guía CCN-STIC 811** (*Interconexión en el ENS*): toda interconexión debe estar **autorizada**, documentada (interfaces, requisitos de seguridad, naturaleza de la información intercambiada), con **análisis de riesgos** y **protección del perímetro** (cortafuegos, pasarelas, DMZ); los flujos se separan y el tráfico se cifra cuando se transita por redes no controladas.
+- **NTI de Requisitos de conexión a la Red de comunicaciones de las AAPP españolas**: punto de conexión, direccionamiento, **plan de direccionamiento** (rangos IP privados asignados, sin solapamientos, o mediante NAT), **DNS**, calidad de servicio y seguridad.
+
+**Tecnologías de interconexión** (ver Bloque IV):
+- **Redes privadas virtuales (VPN)**: **IPsec** (túneles cifrados entre sedes, con IKE para el intercambio de claves; modos túnel y transporte; AH y ESP) y **SSL/TLS VPN** para el acceso remoto de los usuarios.
+- **MPLS** (*Multiprotocol Label Switching*): redes privadas de los operadores (VPN de nivel 2 y 3) que se usan en las redes corporativas y en la troncal de la Red SARA, con **calidad de servicio**.
+- **SD-WAN**: gestión centralizada por software de la WAN, combinando enlaces (MPLS, internet, 4G/5G) y seleccionando dinámicamente el camino.
+- **Encaminamiento** dinámico (**BGP** entre sistemas autónomos, **OSPF** en el interior) y **NAT**.
+- **Seguridad perimetral**: **cortafuegos** (de nueva generación, NGFW), **IDS/IPS**, **proxies**, **pasarelas de aplicación** y **diodos de datos** para la interconexión con sistemas clasificados, y **DMZ**.
+- **Servicios de interconexión a internet** gestionados de forma centralizada (salida única a internet de la AGE con seguridad gestionada).
+
+**Servicio unificado de telecomunicaciones de la AGE**: los servicios de telecomunicaciones (datos, voz fija y móvil, acceso a internet) de los Ministerios se contratan de forma **centralizada** (declarado **servicio compartido** por la CETIC), con una **red corporativa multiservicio** común que conecta las sedes de la AGE, gestionada por la SGAD, y conectada a la Red SARA.
+
+#### 4.3. Interoperabilidad europea
+- **Pasarela Digital Única** (*Single Digital Gateway*, **Reglamento (UE) 2018/1724**): acceso en línea a la información, los procedimientos y los servicios de asistencia de los Estados miembros (**portal Tu Europa**), con **procedimientos clave totalmente en línea** para los ciudadanos y empresas transfronterizos, y el **principio de solo una vez** mediante el **OOTS**.
+- **Nodo eIDAS**: reconocimiento mutuo de las identidades electrónicas notificadas por los Estados miembros (integrado en Cl@ve).
+- **eDelivery** (bloque de construcción del programa CEF/Europa Digital) para el intercambio seguro de documentos; **EESSI** (intercambio electrónico de información de seguridad social); **IMI** (*Internal Market Information System*); **BRIS** (interconexión de registros mercantiles); **ECRIS** (antecedentes penales).
+- **Reglamento sobre la Europa Interoperable** (Reglamento (UE) 2024/903) y el **Marco Europeo de Interoperabilidad (EIF)**, con **soluciones reutilizables** publicadas en **Joinup** y el **Interoperable Europe Portal**.

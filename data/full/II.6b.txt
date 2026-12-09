@@ -1,0 +1,138 @@
+## II.6
+### 5. Interoperabilidad de componentes
+#### 5.1. Concepto
+La **interoperabilidad** es la capacidad de los sistemas y componentes heterogéneos (distintos lenguajes, plataformas, fabricantes) para **intercambiar información y utilizarla**. En el desarrollo basado en componentes, un **componente** es una unidad de software **reutilizable**, con **interfaces** bien definidas, que se despliega de forma independiente y se combina con otros para construir aplicaciones. Para que los componentes interoperen hacen falta **modelos de componentes** y **protocolos** comunes que definan cómo se describen sus interfaces, cómo se localizan, cómo se invocan y cómo se intercambian los datos.
+
+#### 5.2. Modelos de componentes distribuidos
+- **CORBA** (*Common Object Request Broker Architecture*): estándar del **OMG** (*Object Management Group*, 1991), **independiente del lenguaje y de la plataforma**, para la invocación de objetos remotos. Elementos:
+  - **ORB** (*Object Request Broker*): el intermediario que localiza el objeto servidor, transmite la petición y devuelve la respuesta, haciendo **transparente** la ubicación y la implementación.
+  - **IDL** (*Interface Definition Language*): lenguaje neutral para definir las interfaces de los objetos, a partir del cual se generan los **stubs** (cliente) y **skeletons** (servidor) en cada lenguaje.
+  - **Protocolos GIOP/IIOP** (*Internet Inter-ORB Protocol*): permiten la comunicación entre ORB de distintos fabricantes sobre TCP/IP.
+  - **Servicios CORBA**: de nombres, eventos, transacciones, seguridad, ciclo de vida.
+  - **Repositorio de interfaces** e **invocación dinámica** (DII).
+Fue muy usado en telecomunicaciones y banca, pero su complejidad hizo que fuera sustituido por los servicios web.
+- **COM, DCOM y COM+** (Microsoft): **COM** (*Component Object Model*) es el modelo binario de componentes de Windows, base de **OLE** y **ActiveX**; **DCOM** (*Distributed COM*) lo extiende a la invocación remota; **COM+** añade servicios de transacciones y seguridad. Limitados a Windows. Sustituidos por **.NET** (con **.NET Remoting** y, después, **WCF**, *Windows Communication Foundation*, y hoy gRPC y API REST).
+- **Java RMI** (*Remote Method Invocation*): invocación de métodos de objetos Java remotos, solo entre aplicaciones Java (con la opción RMI-IIOP para interoperar con CORBA).
+- **Enterprise JavaBeans (EJB)**: modelo de componentes de servidor de **Java EE/Jakarta EE**, que se ejecutan en un **contenedor** que les proporciona transacciones, seguridad, persistencia y concurrencia. Tipos: **beans de sesión** (con estado, sin estado y *singleton*), **beans dirigidos por mensajes** (MDB) y, en versiones antiguas, beans de entidad (sustituidos por **JPA**). Hoy convive con **CDI** (*Contexts and Dependency Injection*) y con frameworks ligeros como **Spring**.
+- **OSGi**: modelo de componentes dinámicos y modulares para Java (*bundles*), usado en Eclipse y en servidores de aplicaciones.
+- **Componentes web**: estándar del W3C (*Web Components*: elementos personalizados, *Shadow DOM*, plantillas) para crear componentes de interfaz reutilizables en el navegador, interoperables entre frameworks.
+
+#### 5.3. Interoperabilidad basada en servicios y mensajes
+La tendencia actual sustituye los modelos de objetos distribuidos (fuertemente acoplados, con protocolos binarios propietarios y difíciles de atravesar cortafuegos) por la **orientación a servicios**, basada en **estándares abiertos de Internet** (HTTP, XML, JSON), **contratos** de interfaz explícitos y **bajo acoplamiento**: servicios web SOAP, API REST, gRPC, mensajería y eventos (ver apartado 7).
+
+#### 5.4. Niveles de interoperabilidad
+Según el **Marco Europeo de Interoperabilidad (EIF)** y el **Esquema Nacional de Interoperabilidad**, la interoperabilidad tiene varias dimensiones:
+- **Técnica**: conexión de los sistemas mediante interfaces, protocolos y formatos comunes (HTTP, TLS, XML, JSON).
+- **Semántica**: el significado de la información intercambiada se interpreta de la misma forma por todos (modelos de datos, vocabularios y codificaciones comunes).
+- **Organizativa**: alineación de los procesos, responsabilidades y expectativas de las organizaciones que intercambian información.
+- **Jurídica**: compatibilidad del marco legal que se aplica a los datos y servicios.
+- El ENI añade la dimensión **temporal**: acceso a la información a lo largo del tiempo (conservación de los documentos electrónicos).
+
+### 6. Ventajas e inconvenientes de la arquitectura cliente-servidor
+**Ventajas**:
+- **Reparto de la carga** de proceso entre clientes y servidores, aprovechando la capacidad de los equipos de los usuarios.
+- **Centralización** de los datos y del control, que facilita la **integridad**, la seguridad, las copias de seguridad y la administración.
+- **Escalabilidad**: se pueden añadir clientes y ampliar o multiplicar los servidores de forma independiente.
+- **Interfaces gráficas** amigables en el cliente.
+- **Interoperabilidad** e independencia de plataforma: clientes y servidores pueden ser heterogéneos si usan estándares comunes.
+- **Facilidad de mantenimiento**: los cambios en el servidor no afectan a los clientes si se mantienen las interfaces.
+- **Reducción del tráfico** de red frente a la compartición de ficheros (solo viajan peticiones y resultados).
+- **Reutilización** de los servicios por distintas aplicaciones.
+- **Menor coste** que la arquitectura centralizada en mainframe, mediante equipos estándar.
+
+**Inconvenientes**:
+- **Complejidad** de diseño, desarrollo, pruebas e integración de componentes heterogéneos de distintos proveedores.
+- **Congestión** del servidor ante muchas peticiones simultáneas y dependencia de su disponibilidad (punto único de fallo si no hay redundancia).
+- **Dependencia de la red**: su rendimiento, latencia y disponibilidad afectan a todo el sistema.
+- **Seguridad**: al distribuir los componentes aumenta la superficie de ataque.
+- **Despliegue y actualización** costosos en los clientes pesados.
+- **Gestión** y administración más complejas que en un sistema centralizado (más elementos, versiones, configuraciones).
+- **Coste** de la infraestructura de comunicaciones y del middleware.
+
+Las arquitecturas **multicapa** resuelven buena parte de estos inconvenientes (escalabilidad, despliegue, seguridad) a costa de una mayor complejidad, y las arquitecturas de **microservicios** llevan este enfoque al extremo (ver tema II.7).
+
+### 7. La arquitectura de servicios web
+#### 7.1. La arquitectura orientada a servicios (SOA)
+La **arquitectura orientada a servicios** (*Service-Oriented Architecture*, **SOA**) es un estilo de arquitectura en el que las funcionalidades de negocio se ofrecen como **servicios** reutilizables, **débilmente acoplados**, con **contratos** de interfaz estandarizados, que pueden **descubrirse** y **componerse** para construir procesos de negocio y aplicaciones.
+
+**Principios del diseño orientado a servicios** (Thomas Erl): **contrato estandarizado**, **bajo acoplamiento**, **abstracción** (se oculta la lógica interna), **reutilización**, **autonomía**, **ausencia de estado** (*statelessness*), **descubribilidad** y **componibilidad**.
+
+**Roles del modelo de servicios web**:
+- **Proveedor de servicios**: crea el servicio y publica su descripción.
+- **Registro o directorio de servicios** (*service broker/registry*): almacena las descripciones y permite buscarlas.
+- **Consumidor o solicitante de servicios**: localiza el servicio en el registro y lo invoca.
+Las operaciones básicas son **publicar**, **encontrar** y **enlazar** (*publish, find, bind*).
+
+**Composición de servicios**:
+- **Orquestación**: un proceso central coordina la invocación de los servicios según un flujo definido; estándar **WS-BPEL** (*Business Process Execution Language*) y, hoy, motores **BPMN 2.0** (Camunda, Flowable).
+- **Coreografía**: cada servicio conoce su papel y reacciona a los mensajes de los demás, sin un coordinador central (estándar WS-CDL; hoy, arquitecturas dirigidas por eventos).
+
+**Bus de servicios empresarial** (*Enterprise Service Bus*, **ESB**): infraestructura de **integración** que actúa como intermediario entre los servicios, proporcionando **enrutamiento** de mensajes, **transformación** de formatos y protocolos, **mediación**, orquestación, seguridad y monitorización. Productos: **MuleSoft**, **WSO2**, Apache ServiceMix/Camel, IBM App Connect, Oracle Service Bus, Red Hat Fuse. Los **patrones de integración empresarial** (*Enterprise Integration Patterns*, Hohpe y Woolf) describen soluciones como el enrutador basado en contenido, el traductor de mensajes o el agregador. En la actualidad, las plataformas de **integración como servicio** (iPaaS) y las **pasarelas de API** han sustituido en gran parte al ESB centralizado.
+
+#### 7.2. Servicios web: concepto
+Según el **W3C**, un **servicio web** es un sistema de software diseñado para permitir la **interacción entre máquinas** a través de una red. Tiene una interfaz descrita en un formato procesable por máquinas (específicamente **WSDL**), y otros sistemas interactúan con él mediante mensajes **SOAP**, normalmente transmitidos por **HTTP** con serialización **XML**, junto con otros estándares web.
+
+En un sentido más amplio, se consideran servicios web también las **API REST** y otras interfaces basadas en HTTP. Sus ventajas principales son la **interoperabilidad** entre plataformas y lenguajes, el uso de **estándares abiertos**, la capacidad de atravesar **cortafuegos** (al usar HTTP/HTTPS) y el **bajo acoplamiento**.
+
+#### 7.3. Servicios web SOAP (pila WS-*)
+- **XML**: lenguaje de marcado para representar los datos, con **XML Schema (XSD)** para definir los tipos.
+- **SOAP** (originalmente *Simple Object Access Protocol*): **protocolo de mensajería** del W3C (versiones 1.1 y **1.2**) basado en **XML**. Un mensaje SOAP es un **sobre** (*Envelope*) que contiene una **cabecera** opcional (*Header*, con información de seguridad, transacciones, direccionamiento) y un **cuerpo** (*Body*, con la llamada o la respuesta), y un elemento **Fault** para los errores. Es **independiente del transporte** (normalmente HTTP, pero también SMTP o JMS). Estilos de mensaje **RPC** o **documento** y codificaciones *literal* o *encoded* (el perfil WS-I recomienda **document/literal**). Los adjuntos binarios se envían de forma eficiente con **MTOM**.
+- **WSDL** (*Web Services Description Language*): lenguaje XML que describe el **contrato** del servicio: los **tipos** de datos, los **mensajes**, las **operaciones** agrupadas en un **tipo de puerto** (*portType*; en WSDL 2.0, *interface*), el **enlace** (*binding*, protocolo y formato concretos) y el **servicio** con sus **puertos** (*endpoints*, direcciones). A partir del WSDL se generan automáticamente los clientes y los esqueletos del servidor. Enfoques de desarrollo: **contrato primero** (*contract-first*) o **código primero**.
+- **UDDI** (*Universal Description, Discovery and Integration*): especificación de **registro y descubrimiento** de servicios web (páginas blancas, amarillas y verdes). Tuvo escasa adopción y hoy está en desuso; se usan catálogos y portales de API.
+- **Estándares WS-*** (OASIS y W3C) para requisitos empresariales:
+  - **WS-Security**: integridad (firma XML, **XML Signature**), confidencialidad (cifrado XML, **XML Encryption**) y autenticación (*tokens* de usuario/contraseña, certificados X.509, **SAML**) a nivel de **mensaje**, de extremo a extremo, independientemente del transporte.
+  - **WS-Policy** (requisitos del servicio), **WS-Addressing** (direccionamiento), **WS-ReliableMessaging** (entrega fiable), **WS-AtomicTransaction** y WS-Coordination (transacciones distribuidas), **WS-Trust** y **WS-Federation** (emisión de *tokens* y federación de identidades), WS-SecureConversation.
+  - **WS-I Basic Profile**: perfil de interoperabilidad que restringe el uso de los estándares para garantizar la compatibilidad entre plataformas.
+- **Implementaciones**: en Java, **JAX-WS** (Jakarta XML Web Services), **Apache CXF**, Axis2; en .NET, **WCF** (y CoreWCF).
+- **Uso actual**: SOAP sigue presente en entornos **empresariales y de la Administración** que requieren contratos formales, seguridad a nivel de mensaje y transacciones (por ejemplo, la **Plataforma de Intermediación de Datos** con el protocolo **SCSP**, la factura electrónica **FACe** o los servicios de **@firma**), aunque las API REST lo han desplazado en los nuevos desarrollos.
+
+#### 7.4. Servicios REST
+**REST** (*REpresentational State Transfer*) es un **estilo de arquitectura** (no un protocolo ni un estándar) definido por **Roy Fielding** en su tesis doctoral (**2000**), basado en los principios de la web. Sus **restricciones** son:
+1. **Cliente-servidor**: separación de responsabilidades.
+2. **Sin estado** (*stateless*): cada petición contiene toda la información necesaria; el servidor no guarda el estado de la sesión del cliente, lo que favorece la escalabilidad.
+3. **Cacheable**: las respuestas deben indicar si pueden almacenarse en caché.
+4. **Interfaz uniforme**: identificación de los **recursos** mediante **URI**; manipulación de los recursos a través de sus **representaciones** (JSON, XML, HTML); **mensajes autodescriptivos** (métodos y tipos de medios estándar); e **hipermedia como motor del estado de la aplicación** (**HATEOAS**: las respuestas incluyen enlaces a las acciones posibles).
+5. **Sistema en capas**: el cliente no sabe si se comunica directamente con el servidor final o con intermediarios (proxies, cachés, pasarelas).
+6. **Código bajo demanda** (opcional): el servidor puede enviar código ejecutable al cliente.
+
+**API REST sobre HTTP** (API *RESTful*):
+- **Recursos** identificados por **URI** con sustantivos en plural y jerarquías: `/expedientes`, `/expedientes/123`, `/expedientes/123/documentos`.
+- **Métodos HTTP** con semántica definida:
+  - **GET**: obtener un recurso o colección (seguro e idempotente).
+  - **POST**: crear un recurso o ejecutar una acción (no idempotente).
+  - **PUT**: reemplazar completamente un recurso (idempotente).
+  - **PATCH**: modificar parcialmente un recurso.
+  - **DELETE**: eliminar (idempotente).
+  - **HEAD** y **OPTIONS** (metadatos y opciones; usado en CORS).
+  - Un método **seguro** no modifica el estado del servidor; uno **idempotente** produce el mismo efecto se ejecute una o varias veces.
+- **Códigos de estado HTTP**: **2xx** éxito (**200** OK, **201** Created, **204** No Content); **3xx** redirección (301, 302, **304** Not Modified); **4xx** error del cliente (**400** Bad Request, **401** Unauthorized —no autenticado—, **403** Forbidden —sin permiso—, **404** Not Found, 405 Method Not Allowed, **409** Conflict, 422 Unprocessable Content, **429** Too Many Requests); **5xx** error del servidor (**500** Internal Server Error, 502 Bad Gateway, **503** Service Unavailable, 504 Gateway Timeout).
+- **Formatos**: principalmente **JSON**; negociación del contenido mediante las cabeceras `Accept` y `Content-Type`. El estándar **RFC 9457** (*Problem Details*) normaliza el formato de los errores.
+- **Buenas prácticas**: **versionado** de la API (en la URI `/v1/` o en cabeceras), **paginación**, filtrado y ordenación mediante parámetros, uso correcto de métodos y códigos, **HTTPS** obligatorio, control de caché (`ETag`, `Cache-Control`), limitación de tráfico.
+- **Modelo de madurez de Richardson**: nivel 0 (un único punto de acceso, estilo RPC sobre HTTP), nivel 1 (recursos), nivel 2 (verbos HTTP y códigos de estado) y nivel 3 (controles hipermedia, HATEOAS).
+- **Descripción de API**: la **especificación OpenAPI** (antes **Swagger**; versiones 3.0 y **3.1**, gestionada por la OpenAPI Initiative de la Linux Foundation) describe las API REST en YAML o JSON, y permite generar documentación interactiva, clientes y pruebas. Otras: RAML, API Blueprint. **AsyncAPI** describe las API asíncronas dirigidas por eventos.
+- **Seguridad de las API**: autenticación y autorización con **OAuth 2.0** (flujos *authorization code* con **PKCE**, *client credentials*), **OpenID Connect** y *tokens* **JWT** firmados; claves de API; **TLS mutuo** (mTLS) entre servicios; validación de entradas; protección frente a los riesgos del **OWASP API Security Top 10** (autorización rota a nivel de objeto, autenticación rota, consumo de recursos sin restricciones…); **CORS** para controlar el acceso desde otros orígenes del navegador.
+
+**Comparación SOAP – REST**:
+- **Naturaleza**: SOAP es un **protocolo** con especificaciones formales; REST es un **estilo de arquitectura**.
+- **Formato**: SOAP usa solo **XML**; REST admite varios (**JSON** preferentemente, XML, texto).
+- **Transporte**: SOAP es independiente del transporte; REST se basa en **HTTP** y aprovecha su semántica (métodos, códigos, caché).
+- **Contrato**: SOAP tiene contrato formal obligatorio (**WSDL**); REST, opcional (**OpenAPI**).
+- **Orientación**: SOAP está orientado a **operaciones**; REST, a **recursos**.
+- **Seguridad**: SOAP ofrece seguridad a nivel de **mensaje** (WS-Security); REST se apoya en **TLS** y OAuth.
+- **Rendimiento y sencillez**: REST es más **ligero**, sencillo y cacheable; SOAP es más pesado y verboso.
+- **Estado y transacciones**: SOAP dispone de estándares para transacciones y fiabilidad (WS-AtomicTransaction, WS-ReliableMessaging); REST es sin estado.
+- **Uso**: SOAP, en integraciones empresariales y legadas con requisitos formales; REST, en aplicaciones web y móviles, nube y microservicios.
+
+#### 7.5. Otras tecnologías de servicios y API
+- **GraphQL** (Facebook, 2015; hoy en la GraphQL Foundation): **lenguaje de consulta para API** en el que el cliente especifica **exactamente los datos que necesita** en una única petición a un único punto de acceso, evitando el exceso o la falta de datos (*over-fetching* y *under-fetching*) de REST. Se basa en un **esquema** tipado con consultas (*queries*), modificaciones (*mutations*) y suscripciones en tiempo real. Adecuado para clientes multidispositivo con necesidades de datos distintas.
+- **gRPC** (Google, 2015; CNCF): marco de **RPC de alto rendimiento** que usa **HTTP/2** como transporte y **Protocol Buffers** (*protobuf*) como lenguaje de definición de interfaces y formato de serialización **binario**, compacto y eficiente. Permite llamadas unarias y **flujos** (*streaming*) bidireccionales y genera clientes y servidores en muchos lenguajes. Muy usado en la **comunicación interna entre microservicios**.
+- **JSON-RPC** y **XML-RPC**: protocolos sencillos de llamada remota.
+- **OData** (*Open Data Protocol*, OASIS e ISO/IEC 20802): protocolo para construir y consumir **API REST de datos** consultables con una sintaxis estándar (`$filter`, `$select`, `$orderby`), usado por Microsoft y SAP.
+- **WebSockets** (RFC 6455): canal de comunicación **bidireccional y persistente** sobre una conexión TCP iniciada mediante HTTP, para aplicaciones en tiempo real (chat, notificaciones, cotizaciones). Alternativas: **Server-Sent Events** (SSE, del servidor al cliente) y *long polling*.
+- **Webhooks**: llamadas HTTP que un sistema realiza a otro cuando se produce un evento (notificación inversa).
+- **Mensajería asíncrona y eventos**: Kafka, AMQP, MQTT y el estándar **CloudEvents** (CNCF) para describir eventos de forma común.
+
+#### 7.6. Gestión de API y servicios web en la Administración
+- **Gestión del ciclo de vida de las API** (*API management*): diseño, publicación en un **portal de desarrolladores**, **pasarela de API**, seguridad, versionado, monitorización, analítica y monetización. Productos: Apigee (Google), Azure API Management, AWS API Gateway, Kong, WSO2 API Manager, Red Hat 3scale, Gravitee.
+- **Estrategia de API en la Administración**: el **Plan de Digitalización de las AAPP** y el Esquema Nacional de Interoperabilidad promueven la exposición de servicios mediante API para la interoperabilidad entre Administraciones y con terceros, con catálogos de servicios en el **Centro de Transferencia de Tecnología (CTT)** y en la **Red SARA**. Ejemplos de servicios web comunes: la **Plataforma de Intermediación de Datos** (consulta de datos de identidad, residencia, situación tributaria y de Seguridad Social, títulos…), el **Sistema de Interconexión de Registros (SIR)**, **Notific@**, **@firma**, **FACe**, **Cl@ve** y el **Inventario de Información Administrativa (SIA)**. A escala europea, el **Sistema Técnico de Una Sola Vez** (*Once-Only Technical System*, OOTS) del Reglamento de la **Pasarela Digital Única** permite el intercambio transfronterizo de evidencias entre Administraciones.
+- **Seguridad**: los servicios web de la Administración deben cumplir el **Esquema Nacional de Seguridad** (medida de protección de servicios y aplicaciones web, guía **CCN-STIC 812** sobre seguridad en entornos y aplicaciones web) y usar firma y sellos electrónicos cuando se requiera garantizar la integridad y el origen de los mensajes.

@@ -1,0 +1,51 @@
+## III.1
+### 4. Ampliación: detalles que suelen preguntarse
+#### 4.1. Modelos de ciclo de vida
+- **Cascada:** fases sucesivas, y **cada una se completa antes de empezar la siguiente**. Es **rígido**: los cambios tardíos son costosos y el usuario no ve el producto hasta el final. Es adecuado con requisitos estables y bien conocidos.
+- **Espiral (Boehm):** tiene dos dimensiones. La **angular** indica el avance dentro de cada ciclo (planificación, análisis de riesgos, ingeniería y evaluación) y la **radial** el **coste acumulado**.
+- **Prototipo evolutivo:** muy apropiado cuando el usuario **tiene dificultad para describir lo que necesita** pero sabe reconocerlo al verlo. El prototipo se refina hasta convertirse en el sistema.
+- **Modelos orientados a objetos:**
+  - **agrupamiento (cluster, Meyer):** el concepto clave es reunir un conjunto de clases relacionadas que se desarrollan juntas;
+  - **fuente (Henderson-Sellers):** fases solapadas e iterativas;
+  - **remolino.**
+- **Fidelidad de los prototipos**, de menor a mayor: **boceto (*sketch*)**, **wireframe**, **mockup** y prototipo interactivo.
+- **Ágil:** equipos colaborativos y autoorganizados, relaciones flexibles con participación del cliente, y entregas frecuentes de software que funciona.
+- **Proceso Unificado:** creado por **Jacobson, Booch y Rumbaugh** (Rational). Dennis Ritchie y Ken Thompson crearon C y Unix, no el PU.
+- **No son metodologías ágiles:** Métrica v3, el Proceso Unificado en su forma clásica, SSADM o Merise. Sí lo son Scrum, XP, Kanban, Crystal, DSDM, FDD y Lean.
+- **Técnicas de gestión de proyectos:** PERT, CPM, Gantt, EDT/WBS y valor ganado.
+#### 4.2. Métrica v3: detalles
+- La **Gestión de Proyectos** planifica, sigue y controla **las actividades y los recursos humanos y materiales** del desarrollo.
+- El proceso **PSI** incluye, entre otras actividades, el **estudio de los sistemas de información actuales**, la identificación de requisitos, el diseño del modelo de sistemas de información y la definición de la arquitectura tecnológica.
+- **Participantes:**
+  - el **equipo de desarrollo** produce los componentes del software;
+  - los **consultores** asesoran en cuestiones especializadas;
+  - los **usuarios expertos** participan en las pruebas de aceptación.
+- La **impartición** de la formación a los usuarios finales queda **fuera del ámbito de Métrica v3**: la metodología prevé preparar la formación, no impartirla.
+#### 4.3. DevOps y ciclo de vida de productos
+- **Infraestructura como código:** define topologías y recursos del sistema de forma **descriptiva y versionada**, de modo que los entornos son reproducibles.
+- Lo que más reduce el **tiempo medio de recuperación** (MTTR, métrica DORA) son los **despliegues automatizados con vuelta atrás (*rollback*) rápida**, junto con la monitorización.
+- Desde 2017-2018, Microsoft clasifica sus políticas de ciclo de vida de producto en **fija** (*Fixed Lifecycle*, con fechas de soporte cerradas) y **moderna** (*Modern Lifecycle*, soporte continuo mientras se actualice el producto).
+- **Documentación de usuario:** la **ISO/IEC 26514** fija los requisitos de **diseño y desarrollo** de la documentación de usuario. La 26511 trata de su gestión, la 26512 de su adquisición y suministro, la 26513 de las pruebas y revisión, y la 26515 del desarrollo en entornos ágiles.
+
+### 5. Profundización: normas y modelos complementarios
+- **ISO/IEC/IEEE 12207:2017** (procesos del ciclo de vida del software), en cuatro grupos:
+  - de **acuerdo** (adquisición y suministro);
+  - **organizativos que habilitan el proyecto** (modelo de ciclo de vida, infraestructura, cartera, recursos humanos, calidad y conocimiento);
+  - de **gestión técnica** (planificación, evaluación y control, decisiones, riesgos, configuración, información, medición y aseguramiento de la calidad);
+  - **técnicos** (análisis del negocio, requisitos, arquitectura, diseño, implementación, integración, verificación, transición, validación, operación, mantenimiento y retirada).
+
+  Las versiones de 1995 y 2008 hablaban de procesos **principales**, **de apoyo** y **organizativos**. La **ISO/IEC/IEEE 15288** es su equivalente para el ciclo de vida de los **sistemas**.
+- **Verificación frente a validación** (Boehm): la **verificación** responde a «¿estamos construyendo **bien** el producto?», es decir, si cumple la especificación. La **validación** responde a «¿estamos construyendo **el producto correcto**?», es decir, si satisface las necesidades reales.
+- **Otros modelos:**
+  - **sashimi:** cascada con fases solapadas;
+  - **cascada con retroalimentación:** permite volver a la fase anterior;
+  - **iterativo y evolutivo;**
+  - **sala limpia (*cleanroom*, IBM):** métodos formales, verificación por equipos y pruebas estadísticas de uso;
+  - **desarrollo dirigido por modelos (MDD/MDA);**
+  - **DSDM:** marco ágil con priorización **MoSCoW** y *timeboxing*.
+- **Criterios de elección:**
+  - requisitos **estables y claros**: cascada o V;
+  - requisitos **difusos**: prototipos o ágil;
+  - **alto riesgo técnico**: espiral;
+  - necesidad de **entregas tempranas**: incremental o ágil;
+  - **sistemas críticos** que deben certificarse: V o sala limpia.

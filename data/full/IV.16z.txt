@@ -1,0 +1,40 @@
+## IV.16
+### 5. Ampliación: detalles que suelen preguntarse
+- **MCU (*Multipoint Control Unit*):** en H.323 **coordina y gestiona las conferencias multipunto** de audio y vídeo. Tiene un controlador (MC) y procesadores de medios (MP).
+- **H.323:** familia de normas de la UIT para la **compatibilidad y señalización** de comunicaciones multimedia sobre IP. Sus elementos son terminales, *gatekeeper*, *gateway* y MCU.
+- **Reúnete 2.0** (servicio común de reuniones virtuales de la AGE) usa **WebRTC**, con el códec de audio **Opus (RFC 6716)**.
+- **Jitter:** variabilidad del tiempo de llegada de los paquetes. La videoconferencia es especialmente sensible a él.
+- **Tecnologías de apoyo para personas ciegas:** **lector de pantalla** (NVDA, JAWS, VoiceOver), línea braille y magnificadores.
+
+### 6. Profundización: videoconferencia
+- **Familias de normas:**
+  - **H.320** sobre RDSI;
+  - **H.323** sobre IP;
+  - **H.324** sobre la red telefónica conmutada y móvil;
+  - **SIP** con SDP;
+  - **WebRTC** en el navegador, con *getUserMedia*, RTCPeerConnection y DataChannel; usa los códecs **Opus**, VP8, VP9 y H.264, y cifrado **DTLS-SRTP** obligatorio.
+- **Códecs de vídeo:**
+  - **H.261** y H.263, antiguos;
+  - **H.264/AVC**, el más extendido;
+  - **H.265/HEVC**, que reduce el *bitrate* a la mitad que H.264 con la misma calidad;
+  - **VP8** y VP9 (Google);
+  - **AV1** (Alliance for Open Media, sin regalías);
+  - **H.266/VVC**.
+- **Códecs de audio:** G.711, **G.722** (banda ancha), G.722.1, AAC-LD y **Opus**. Se usan cancelación de eco y supresión de ruido.
+- **Arquitecturas multipunto:**
+  - **MCU**, que mezcla y transcodifica en el centro: consume mucha CPU pero los clientes son sencillos;
+  - **SFU** (*Selective Forwarding Unit*), que reenvía los flujos sin mezclarlos, a menudo con *simulcast* o con SVC (codificación escalable); es la arquitectura habitual de las plataformas actuales;
+  - **malla P2P**, solo para pocos participantes.
+- **Dimensionamiento:** el ancho de banda depende de la **resolución** (720p, 1080p, 4K), la tasa de imágenes y el códec. Como referencia, una llamada 1080p con H.264 necesita entre 1,5 y 4 Mbit/s y con H.265 aproximadamente la mitad, más la sobrecarga de IP, UDP y RTP. Hay que multiplicarlo por los participantes, salvo en las SFU, donde la bajada depende del diseño.
+- **Calidad de servicio:** marcar el vídeo en DiffServ como **AF41** y la voz como **EF**, con retardo en un sentido de menos de 150 ms, *jitter* de menos de 30 ms y pérdida de menos del 1 %.
+- **Acondicionamiento de las salas:**
+  - **acústica**: tiempo de **reverberación** bajo (de 0,3 a 0,6 s), aislamiento y ruido de fondo bajo;
+  - **iluminación**: difusa y frontal, sin contraluz, con una temperatura de color uniforme (unos 4000-5000 K);
+  - colores neutros mates en paredes y mobiliario;
+  - **cámara a la altura de los ojos**;
+  - micrófonos de techo o de mesa con formación de haz;
+  - pantallas dobles (personas y contenido);
+  - cableado y alimentación;
+  - **accesibilidad**: subtítulos, bucle de inducción magnética y espacio para silla de ruedas.
+- **Seguridad:** cifrado de extremo a extremo (cuando se puede), salas con **PIN o contraseña** y **sala de espera**, control del anfitrión, grabación con consentimiento e información (RGPD), y actualizaciones. Hay que evitar el *zoombombing*.
+- **En la Administración:** la plataforma **Reúnete** de la Agencia (Red SARA) y las salas de videoconferencia judicial (de los juzgados), además de herramientas comerciales homologadas en el catálogo de servicios.

@@ -1,0 +1,42 @@
+## III.14
+### 7. Ampliación: detalles que suelen preguntarse
+- **Herramientas de evaluación de la accesibilidad web:** **INTAV** (del **INTECO**, hoy INCIBE, que usó el Observatorio de Accesibilidad), **TAW** (Fundación CTIC), **HERA**, **WAVE**, **axe** y **Lighthouse**.
+
+### 8. Profundización: accesibilidad y usabilidad
+- **WCAG 2.2:**
+  - 4 principios (perceptible, operable, comprensible y robusto), 13 pautas y criterios de éxito de nivel A, AA y AAA;
+  - el sector público debe cumplir el nivel **AA**, mediante la **EN 301 549**, que incorpora las WCAG 2.1 AA;
+  - **WCAG 3.0** sigue en borrador.
+- **Criterios de éxito que más se preguntan:**
+  - 1.1.1 alternativas textuales;
+  - 1.2.x multimedia (subtítulos y audiodescripción);
+  - 1.3.1 información y relaciones;
+  - **1.4.3 contraste de 4,5:1** (3:1 para texto grande);
+  - 1.4.4 cambio de tamaño del texto al 200 %;
+  - 1.4.10 *reflow*;
+  - **2.1.1 teclado**;
+  - 2.4.1 saltar bloques, 2.4.2 título de la página, 2.4.4 propósito de los enlaces y 2.4.7 foco visible;
+  - 3.1.1 idioma de la página;
+  - 3.3.x ayuda en la entrada de datos;
+  - 4.1.2 nombre, función y valor.
+- **RD 1112/2018:** obliga a publicar la **declaración de accesibilidad** y a habilitar un mecanismo de **comunicaciones y quejas** (con respuesta en un plazo de **20 días hábiles**), a **revisar** periódicamente y a enviar informes al **Observatorio de Accesibilidad Web** de la Agencia, que informa a la Comisión Europea. Las excepciones son las **cargas desproporcionadas**, los contenidos de terceros, los ficheros ofimáticos anteriores a 2018, los mapas, los archivos y los contenidos multimedia en directo.
+- **Usabilidad:**
+  - **ISO 9241-11** la define por la **eficacia**, la **eficiencia** y la **satisfacción** en un contexto de uso;
+  - **ISO 9241-210** fija el proceso de **diseño centrado en el ser humano**: entender el contexto, especificar requisitos, producir soluciones y evaluar, de forma iterativa;
+  - los cinco componentes de **Nielsen**: facilidad de aprendizaje, eficiencia, memorabilidad, errores y satisfacción.
+- **Las 10 heurísticas de Nielsen:**
+  - 1. visibilidad del estado del sistema;
+  - 2. coincidencia entre el sistema y el mundo real;
+  - 3. control y libertad del usuario;
+  - 4. consistencia y estándares;
+  - 5. prevención de errores;
+  - 6. reconocer antes que recordar;
+  - 7. flexibilidad y eficiencia de uso;
+  - 8. diseño estético y minimalista;
+  - 9. ayudar a reconocer, diagnosticar y recuperarse de los errores;
+  - 10. ayuda y documentación.
+- **Métodos de evaluación:**
+  - **con usuarios:** test de usuarios con pensamiento en voz alta (*thinking aloud*), seguimiento ocular (*eye tracking*), pruebas A/B, cuestionarios SUS y analítica;
+  - **sin usuarios:** evaluación heurística, recorrido cognitivo y revisión de estándares;
+  - **arquitectura de la información:** *card sorting* (para organizar los contenidos) y *tree testing* (para validarlos).
+- **Diseño universal:** sus **siete principios** (Ron Mace) son uso equitativo, flexibilidad de uso, uso simple e intuitivo, información perceptible, tolerancia al error, poco esfuerzo físico, y tamaño y espacio para el acercamiento y el uso.

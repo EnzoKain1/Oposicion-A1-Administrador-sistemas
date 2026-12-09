@@ -1,0 +1,29 @@
+## II.12
+### 7. Ampliación: detalles que suelen preguntarse
+- **ERP frente a CRM:** el **ERP** planifica y gestiona los **recursos internos** de la empresa (finanzas, compras, inventario, RR. HH.). El **CRM** gestiona la **relación con los clientes** (ventas, marketing y atención).
+- **VoiceXML:** lenguaje del W3C para **diálogos de voz**. La versión 2.0 es de 2004 y la 2.1 de 2007; la **3.0** se quedó en borrador de trabajo (*Working Draft*).
+- **MOS (Mean Opinion Score):** mide la **calidad percibida de la voz**, de 1 a 5.
+- **Edge computing:** reduce la **latencia** al acercar el procesamiento a la fuente de los datos o al usuario.
+- **Pharming:** fraude que manipula la **resolución DNS** (en el servidor o en el fichero *hosts*) para que una URL legítima lleve a un sitio falso.
+- **XOR:** da 1 cuando los bits son distintos. Ejemplo: 01001100 XOR 11001101 = **10000001**.
+- **X.25 (nivel 3):** en el establecimiento se usan *Call Request*, *Incoming Call*, *Call Accepted* y *Call Connected*. *Clear Request* y *Clear Indication* son de la fase de **liberación**.
+
+### 8. Profundización: centros de atención y CRM
+- **Tipos de CRM:** **operacional** (automatiza ventas, marketing y servicio), **analítico** (analiza los datos de los clientes) y **colaborativo** (coordina canales y departamentos). Ejemplos: Salesforce, Microsoft Dynamics 365, SAP CX, SuiteCRM y Odoo.
+- **Del centro de llamadas al centro de contacto:** el centro de contacto es **multicanal u omnicanal** (teléfono, correo, chat, redes sociales, WhatsApp, *chatbots*) e integra el CRM.
+- **Elementos de un centro de contacto:**
+  - **ACD** (distribución automática de llamadas);
+  - **IVR** (respuesta de voz interactiva, con tonos DTMF o reconocimiento de voz);
+  - **CTI** (integración de telefonía e informática, que permite la *screen pop*: abrir la ficha del cliente al recibir la llamada);
+  - grabación;
+  - **marcadores automáticos** (*predictive dialer*);
+  - **WFM** (gestión del personal).
+- **Métricas de un centro de contacto:**
+  - **AHT**, tiempo medio de gestión;
+  - **ASA**, tiempo medio de respuesta;
+  - **nivel de servicio**, por ejemplo el 80 % de las llamadas atendidas en 20 segundos;
+  - tasa de **abandono**;
+  - **FCR**, resolución en el primer contacto;
+  - CSAT y **NPS**, satisfacción y recomendación.
+- **Tecnologías de voz:** VoiceXML para diálogos, **SRGS** (gramáticas), **SSML** (síntesis), **CCXML** (control de llamadas), **ASR** (reconocimiento de voz) y **TTS** (síntesis). Hoy se usan *voicebots* con IA conversacional.
+- **En la Administración:** el **teléfono 060** de información administrativa de la AGE, el Punto de Acceso General y los **asistentes virtuales** de las sedes electrónicas. Las **cartas de servicios** se regulan en el RD 951/2005, de mejora de la calidad en la AGE.

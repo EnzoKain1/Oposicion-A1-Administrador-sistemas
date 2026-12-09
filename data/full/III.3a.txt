@@ -1,0 +1,146 @@
+## III.3
+### 1. La ingeniería de requisitos
+#### 1.1. Conceptos
+- **Requisito** (IEEE 610.12-1990): (1) **condición o capacidad que necesita un usuario** para resolver un problema o alcanzar un objetivo; (2) condición o capacidad que debe **cumplir o poseer un sistema** o componente para satisfacer un contrato, una norma, una especificación u otro documento formalmente impuesto; (3) **representación documentada** de una condición o capacidad como las anteriores.
+- **ISO/IEC/IEEE 29148** (*Requirements engineering*, 2011, revisada en **2018**): define el requisito como una declaración que traduce o expresa una **necesidad** y sus restricciones y condiciones asociadas. Sustituye a las normas **IEEE 830-1998** (*Recommended Practice for Software Requirements Specifications*), **IEEE 1233** (especificación de requisitos del sistema) e **IEEE 1362** (concepto de operaciones).
+- **Ingeniería de requisitos**: disciplina que comprende todas las actividades relacionadas con el **descubrimiento, la documentación, la validación y el mantenimiento** de los requisitos de un sistema a lo largo de su ciclo de vida. Es crítica porque los errores de requisitos son los más **frecuentes** y los más **costosos** de corregir cuanto más tarde se detectan (estudios del **Standish Group**, informe **CHAOS**, señalan la falta de implicación del usuario y los requisitos incompletos o cambiantes entre las principales causas de fracaso de los proyectos).
+- **Partes interesadas** (*stakeholders*): personas u organizaciones con interés en el sistema o afectadas por él (usuarios finales, clientes, patrocinadores, directivos, desarrolladores, operadores, reguladores, expertos del dominio).
+- **Necesidades del negocio** → **requisitos de los interesados** (de usuario) → **requisitos del sistema** → **requisitos del software**: niveles de abstracción decreciente (ISO 29148).
+
+#### 1.2. Tipos de requisitos
+**Según su naturaleza**:
+- **Requisitos funcionales**: describen **qué debe hacer** el sistema: los **servicios** o **funciones** que proporciona, cómo reacciona ante determinadas entradas y cómo se comporta en situaciones concretas (por ejemplo, "el sistema permitirá al ciudadano presentar una solicitud con su certificado electrónico"). Incluyen las reglas de negocio, los cálculos y el tratamiento de los datos.
+- **Requisitos no funcionales** (atributos de calidad o restricciones): describen **cómo** debe ser el sistema o las **restricciones** sobre los servicios o funciones. Siguiendo el modelo de calidad **ISO/IEC 25010**:
+  - **Rendimiento** o **eficiencia** (tiempos de respuesta, capacidad, uso de recursos; por ejemplo, "el 95 % de las consultas responderá en menos de 2 segundos con 500 usuarios concurrentes").
+  - **Fiabilidad** (disponibilidad, tolerancia a fallos, recuperabilidad; por ejemplo, disponibilidad del 99,9 %).
+  - **Seguridad** (confidencialidad, integridad, no repudio, responsabilidad, autenticidad; cumplimiento del **ENS** y del **RGPD**).
+  - **Usabilidad** (facilidad de aprendizaje y de uso, **accesibilidad** conforme a la norma **UNE-EN 301549** y el RD 1112/2018).
+  - **Mantenibilidad** (modularidad, reutilización, analizabilidad, capacidad de modificación y de prueba), **portabilidad** (adaptabilidad, facilidad de instalación y de sustitución) y **compatibilidad** (coexistencia e **interoperabilidad**, ENI).
+  - Otros: **legales** o normativos, **éticos**, de **escalabilidad**, de **operación**, de **documentación**, de **formación**, culturales y de **idioma** (lenguas cooficiales).
+  - Clasificación de **Sommerville**: requisitos **del producto** (eficiencia, fiabilidad, portabilidad, usabilidad), **organizacionales** (de entrega, de implementación, de estándares) y **externos** (de interoperabilidad, éticos y legales: de privacidad y de seguridad).
+  - Modelo **FURPS+** (Robert Grady, Hewlett-Packard): **F**unctionality (funcionalidad), **U**sability (usabilidad), **R**eliability (fiabilidad), **P**erformance (rendimiento) y **S**upportability (soporte o mantenibilidad), más (+) las restricciones de diseño, implementación, interfaz y físicas.
+- **Requisitos de información** (de **datos**): qué información debe almacenar y gestionar el sistema (entidades, atributos, volumen, retención).
+- **Requisitos de interfaz**: con los **usuarios** (interfaces gráficas, accesibilidad), con el **hardware**, con el **software** (otros sistemas, servicios web, APIs) y de **comunicaciones**.
+- **Restricciones** (de diseño o de implementación): limitaciones impuestas a la solución (lenguaje, plataforma, base de datos, estándares obligatorios, uso de servicios comunes de la Administración como Cl@ve o @firma, plazos, presupuesto).
+
+**Según su nivel o destinatario** (Sommerville):
+- **Requisitos de usuario**: declaraciones en **lenguaje natural** y diagramas de los servicios que se espera que proporcione el sistema y las restricciones bajo las que debe operar; dirigidos a los clientes y usuarios, sin detalles técnicos.
+- **Requisitos del sistema**: descripción **detallada y precisa** de las funciones, los servicios y las restricciones operacionales del sistema; pueden formar parte del contrato; dirigidos a los desarrolladores y arquitectos.
+- **Especificación del diseño del software**: descripción abstracta del diseño, base para la implementación.
+
+**Otras clasificaciones**:
+- **Modelo de Kano** (Noriaki Kano, 1984), según la satisfacción del cliente: requisitos **básicos u obligatorios** (se dan por supuestos; su ausencia genera gran insatisfacción, pero su presencia no aumenta la satisfacción), **de rendimiento o unidimensionales** (la satisfacción es proporcional a su grado de cumplimiento) y **atractivos o de entusiasmo** (inesperados; su presencia genera gran satisfacción y su ausencia no causa insatisfacción); además, indiferentes y de rechazo.
+- Requisitos **explícitos** (declarados), **implícitos** (esperados aunque no se digan) y **emergentes** (aparecen durante el desarrollo).
+- Requisitos **volátiles** (que cambian durante el desarrollo o la vida del sistema) y **estables**. Sommerville distingue entre requisitos **duraderos** y **volátiles** (mutables, emergentes, consecuentes y de compatibilidad).
+- **Priorización**: **MoSCoW** (*Must, Should, Could, Won't*), escalas numéricas (alta, media, baja), **comparación por pares** (AHP), votación con **100 puntos**, matriz valor-coste, modelo de Kano.
+
+#### 1.3. Características de un buen requisito y de la especificación
+**Características de un requisito individual** (ISO 29148 e IEEE 830):
+- **Necesario**: su ausencia provocaría una deficiencia; aporta valor.
+- **Correcto**: refleja fielmente una necesidad real.
+- **Inequívoco** (no ambiguo): tiene **una sola interpretación**. Se evitan términos vagos como "rápido", "fácil", "amigable", "flexible", "eficiente", "adecuado", "etc." o "y/o".
+- **Completo**: describe la capacidad de forma suficiente, sin necesidad de información adicional.
+- **Singular** (atómico): expresa **un único** requisito (no combina varios con "y").
+- **Factible** (viable): realizable con la tecnología, el presupuesto y el plazo disponibles.
+- **Verificable** (comprobable): existe un **procedimiento finito y de coste razonable** (prueba, inspección, análisis o demostración) para comprobar que el sistema lo cumple; para ello debe ser **cuantificable** cuando proceda.
+- **Trazable**: se puede seguir hasta su origen (necesidad o interesado) y hacia los productos que lo implementan (diseño, código, pruebas).
+- **Independiente de la implementación** (salvo restricciones): dice qué, no cómo.
+- **Consistente**: no contradice otros requisitos.
+- **Conforme**: se ajusta a la plantilla y a las normas de redacción.
+- **Priorizado** y con una **identificación única**.
+
+**Características del conjunto de requisitos (de la especificación)**: **completo** (incluye todos los requisitos significativos, las respuestas a todas las entradas posibles y las referencias), **consistente** (sin conflictos), **no redundante**, **asequible** (*affordable*), **delimitado** (*bounded*), **modificable** (estructura que permite realizar cambios de forma sencilla y coherente), **trazable**, **clasificado por importancia y estabilidad**, **comprensible** por todos los interesados y **validable**.
+
+**Redacción de requisitos**:
+- **Forma recomendada**: "El sistema **deberá** [verbo] [objeto] [condición/restricción]" (*shall*); el verbo **"deberá"** indica obligatoriedad, **"debería"** un deseo u objetivo, y **"podrá"** una opción.
+- **Plantillas** como **EARS** (*Easy Approach to Requirements Syntax*, Rolls-Royce, 2009), con patrones para requisitos **ubicuos** ("El sistema deberá…"), **dirigidos por eventos** ("Cuando…, el sistema deberá…"), **de estado** ("Mientras…, el sistema deberá…"), **de comportamiento no deseado** ("Si…, entonces el sistema deberá…") y **opcionales** ("Donde…, el sistema deberá…").
+- **Atributos** de cada requisito: **identificador** único, descripción, **tipo**, **origen** (fuente o interesado), **prioridad**, **estabilidad**, **estado** (propuesto, aprobado, implementado, verificado, rechazado), **criterio de aceptación** o de verificación, versión, responsable, **dependencias** y relaciones.
+
+#### 1.4. El proceso de ingeniería de requisitos
+Las **actividades** de la ingeniería de requisitos (se realizan de forma **iterativa**, no estrictamente secuencial; Sommerville las representa como una espiral):
+1. **Estudio de viabilidad**: determinar si el sistema es útil para la organización, si se puede implementar con la tecnología y el presupuesto disponibles y si se puede integrar con los sistemas existentes.
+2. **Obtención (elicitación o captura) de requisitos**: descubrir los requisitos a partir de los interesados, la documentación, los sistemas existentes y el dominio, mediante distintas **técnicas** (ver apartado 2).
+3. **Análisis y negociación**: **clasificar** y organizar los requisitos, detectar **conflictos**, ambigüedades, omisiones y solapamientos, **priorizarlos** y **negociar** con los interesados para resolver los conflictos; **modelado** del sistema (casos de uso, modelos de datos, de procesos, de clases, de estados).
+4. **Especificación (documentación)**: registrar los requisitos de forma estructurada en el documento de **Especificación de Requisitos del Software (ERS)**, o en otros formatos (historias de usuario, casos de uso, modelos).
+5. **Validación**: comprobar que los requisitos definen realmente el sistema que el cliente **necesita** (completitud, consistencia, realismo, verificabilidad, comprensibilidad) mediante **revisiones** e **inspecciones**, **prototipos**, **generación de casos de prueba** y **análisis de consistencia** automatizados.
+6. **Gestión de requisitos**: gestionar los **cambios** en los requisitos a lo largo del ciclo de vida, manteniendo la **trazabilidad**, las **versiones** y la **línea base**, y evaluando el **impacto** de cada cambio.
+
+**Problemas habituales** en la obtención de requisitos:
+- Los interesados **no saben realmente lo que quieren**, o les cuesta articularlo, o piden lo que creen técnicamente posible.
+- Expresan los requisitos en **sus propios términos** y con conocimiento implícito del dominio (**conocimiento tácito**).
+- Diferentes interesados tienen requisitos **distintos o contradictorios**.
+- Factores **políticos** y organizativos.
+- El entorno del negocio es **cambiante**; los requisitos **cambian** durante el proceso (aparecen nuevos interesados).
+- Problemas de **comunicación** entre usuarios y analistas (lenguaje, cultura, disponibilidad), **ambigüedad** del lenguaje natural, alcance mal definido.
+- **Dilema del "síndrome del sí, pero"**: al ver el sistema, el usuario descubre lo que realmente quería; y el **síndrome de las ruinas no descubiertas** (cuantos más requisitos se descubren, más quedan por descubrir).
+
+### 2. Estrategias y técnicas de determinación de requerimientos
+#### 2.1. Clasificación de las estrategias
+Las estrategias clásicas (**Davis**, 1982) para determinar los requisitos de información son:
+- **Preguntar** a los usuarios (entrevistas, cuestionarios, tormenta de ideas, JAD): adecuada cuando los usuarios conocen bien el sistema y sus necesidades y son capaces de expresarlas.
+- **Derivar de un sistema de información existente** (el sistema actual a sustituir o un sistema similar de otra organización, o un paquete comercial): adecuada cuando existe un sistema de referencia con un ámbito parecido; el riesgo es reproducir sus defectos y limitar la innovación.
+- **Sintetizar a partir de las características del sistema utilizador** (análisis del **sistema objeto** u organización: sus objetivos, procesos, decisiones y flujos de información, mediante técnicas como el análisis de procesos, el análisis de decisiones, el análisis de los **factores críticos de éxito** o **BSP** de IBM): adecuada cuando el sistema es nuevo o se quiere rediseñar la organización.
+- **Descubrir mediante la experimentación** con un sistema en desarrollo (**prototipos**): adecuada cuando la **incertidumbre** es alta y los usuarios no saben expresar sus necesidades hasta que ven algo concreto.
+La elección depende del **nivel de incertidumbre** del proceso de determinación (que depende de la estabilidad de la organización, la complejidad del sistema, la experiencia de los usuarios y de los analistas): a menor incertidumbre, preguntar o derivar; a mayor incertidumbre, sintetizar o prototipar.
+
+#### 2.2. Entrevistas
+- **Concepto**: conversación **planificada** entre el analista y uno o varios usuarios o interesados, con el fin de **obtener información** sobre el sistema actual, sus problemas y las necesidades del nuevo sistema. Es la técnica **más utilizada**.
+- **Tipos**:
+  - **Estructuradas** (cerradas): con un **guion** de preguntas predefinidas, en el mismo orden para todos los entrevistados; facilitan la comparación y el análisis, pero son rígidas.
+  - **No estructuradas** (abiertas): conversación libre sobre los temas de interés; permiten descubrir información inesperada, pero son difíciles de analizar y pueden desviarse.
+  - **Semiestructuradas**: combinan ambos tipos (lo más habitual).
+- **Tipos de preguntas**: **abiertas** ("¿Cómo gestiona actualmente las solicitudes?"), que proporcionan más información y matices; **cerradas** ("¿Cuántas solicitudes recibe al mes?"), que dan respuestas concretas y fáciles de analizar; **de sondeo** o seguimiento ("¿Por qué?", "¿Puede darme un ejemplo?"). Se evitan las preguntas **sesgadas** o que sugieren la respuesta y las que contienen varias preguntas.
+- **Estructuras de la entrevista**: en **pirámide** (inductiva: se empieza con preguntas cerradas y específicas y se termina con abiertas y generales; útil con entrevistados reacios), en **embudo** (deductiva: de preguntas abiertas y generales a cerradas y específicas; útil con entrevistados motivados) y en **diamante** (combinación: de específicas a generales y de nuevo a específicas).
+- **Fases**:
+  - 1. **Preparación**: definir los **objetivos**, estudiar la documentación previa y la organización, **seleccionar a los entrevistados** (de distintos niveles: directivos para los objetivos y la visión, usuarios operativos para los detalles), preparar el **guion** de preguntas y concertar la cita (lugar, fecha y duración, normalmente no más de una hora u hora y media).
+  - 2. **Realización**: **apertura** (presentación, explicación de los objetivos, creación de un clima de confianza), **desarrollo** (preguntas, escucha activa, toma de notas o grabación con consentimiento, evitando la jerga técnica) y **cierre** (resumen de lo tratado, confirmación de los puntos principales, agradecimiento y acuerdo de próximos pasos).
+  - 3. **Análisis y documentación**: redactar un **informe** o acta de la entrevista lo antes posible, enviarlo al entrevistado para su **validación**, e integrar la información obtenida.
+- **Ventajas**: interacción directa y flexible; permite captar información cualitativa, opiniones y matices; motiva e implica a los usuarios.
+- **Inconvenientes**: consume **tiempo**; depende de la **habilidad** del entrevistador y de la disposición del entrevistado; información **subjetiva** y posiblemente incompleta (el entrevistado puede olvidar u omitir el conocimiento tácito); difícil con un gran número de usuarios.
+
+#### 2.3. Otras técnicas de obtención de requisitos
+- **JAD** (*Joint Application Design*, **IBM**, finales de los **70**): **sesiones de trabajo en grupo** intensivas y estructuradas, en las que participan **usuarios, directivos y analistas**, dirigidas por un **moderador** o facilitador neutral (*session leader*), con un **secretario** o escriba que documenta, para definir conjuntamente los requisitos y el diseño de alto nivel. **Ventajas**: reduce el tiempo de obtención de requisitos, fomenta el **consenso** y la implicación, resuelve los conflictos en el momento y mejora la calidad. **Inconvenientes**: requiere la disponibilidad simultánea de los participantes, una buena preparación y un facilitador experimentado. **JRP** (*Joint Requirements Planning*): variante orientada a la planificación de requisitos de alto nivel con la participación de los directivos. Métrica v3 las incluye entre las **sesiones de trabajo**.
+- **Cuestionarios** (encuestas): documento con preguntas para recoger información de **muchos usuarios**, incluso dispersos geográficamente. **Ventajas**: económicos, permiten el **anonimato** y el análisis estadístico. **Inconvenientes**: baja tasa de respuesta, no permiten aclarar dudas, información limitada y menos rica. Preguntas **abiertas** o **cerradas** (de opción múltiple, escalas de **Likert**).
+- **Observación** (y **etnografía**): el analista **observa** a los usuarios realizando su trabajo en su entorno real, para comprender los procesos tal como se ejecutan realmente (no como se describen), identificar el **conocimiento tácito** y los problemas. Puede ser **pasiva** o **activa** (participando en las tareas, el "aprendiz", *apprenticing*). Riesgo del **efecto Hawthorne**: los usuarios cambian su comportamiento al saberse observados.
+- **Análisis de documentación**: estudio de los **documentos existentes** (manuales de procedimientos, formularios, informes, normativa, organigramas, documentación de sistemas anteriores), útil para conocer el dominio y preparar las entrevistas.
+- **Tormenta de ideas** (*brainstorming*, Alex Osborn): reunión de grupo para **generar el mayor número de ideas** sobre un problema o una solución, sin criticarlas en la fase de generación, y después evaluarlas y priorizarlas. Variantes: **técnica de grupo nominal** (las ideas se generan individualmente y se votan), *brainwriting*.
+- **Talleres de requisitos** (*workshops*) y **grupos focales** (*focus groups*).
+- **Escenarios** y **casos de uso**: descripciones de **interacciones** concretas entre los usuarios y el sistema (ver apartado 3).
+- **Historias de usuario**: descripciones breves de una funcionalidad desde la perspectiva del usuario, utilizadas en los métodos ágiles, completadas mediante **conversación** y confirmadas con **criterios de aceptación** (las **3 C**: *Card*, *Conversation*, *Confirmation*, de Ron Jeffries).
+- **Mapa de historias de usuario** (*user story mapping*), **mapas de impacto** (*impact mapping*), **design thinking** (empatizar, definir, idear, prototipar y probar), **personas** (arquetipos de usuarios) y **mapas de empatía** y del **viaje del cliente** (*customer journey*).
+- **Análisis de protocolos** (el usuario verbaliza lo que piensa mientras realiza una tarea, *think aloud*), **análisis de tareas**, **ingeniería inversa** del sistema existente.
+- **Reutilización de requisitos** de sistemas similares y de **patrones de requisitos**.
+- **Análisis de factores críticos de éxito** (Rockart, 1979) y **BSP** (*Business Systems Planning*, IBM) para los requisitos estratégicos de información de los directivos.
+
+**Selección de técnicas**: suele **combinarse** varias técnicas (por ejemplo, análisis de la documentación para preparar, entrevistas con los directivos y usuarios clave, observación para los procesos, JAD para consensuar, prototipos para validar las interfaces), en función del número de usuarios, su disponibilidad y dispersión, el grado de conocimiento del dominio, la incertidumbre y los recursos disponibles.
+
+#### 2.4. Derivación de requisitos a partir de sistemas existentes
+- **Fuente**: el **sistema actual** que se pretende sustituir o mejorar (manual o informatizado), sistemas **similares** de otras organizaciones o Administraciones (**reutilización** de soluciones del **CTT**), o **productos comerciales** (COTS, paquetes ERP, SaaS) o de código abierto.
+- **Técnicas**:
+  - **Estudio de la documentación** del sistema existente (manuales de usuario y técnicos, modelos de datos, especificaciones).
+  - **Análisis del uso** del sistema actual (observación, estadísticas, registros de incidencias y peticiones de cambio que reflejan sus **carencias**).
+  - **Ingeniería inversa** (*reverse engineering*): análisis del sistema existente para identificar sus componentes y relaciones y crear representaciones a mayor nivel de abstracción: **del código al diseño** (diagramas de clases, de estructura, de llamadas) y **de los datos** a los **modelos de datos** (a partir de los esquemas de las bases de datos y de los ficheros).
+  - **Análisis de las salidas** (informes, pantallas) y de las **entradas** (formularios) del sistema actual.
+  - **Evaluación de productos** del mercado mediante demostraciones, pruebas, listas de características y análisis de deficiencias (*gap analysis*), comparando las funcionalidades ofrecidas con las necesarias.
+- **Modelo del sistema actual y del sistema futuro**: en el análisis estructurado clásico se distinguía entre el **modelo físico actual**, el **modelo lógico actual** (abstrayendo la implementación), el **modelo lógico nuevo** (incorporando los nuevos requisitos) y el **modelo físico nuevo** (DeMarco). Métrica v3 incluye el **estudio de la situación actual** en el EVS (EVS 2) y en el PSI (PSI 5).
+- **Ventajas**: ahorro de tiempo; los requisitos derivados son **concretos y probados**; facilita la migración de datos.
+- **Inconvenientes**: riesgo de **reproducir** los defectos y las limitaciones del sistema anterior (**automatizar lo existente** sin mejorar los procesos); el sistema existente puede estar mal documentado; puede **limitar la innovación** y la **reingeniería de procesos** (simplificación administrativa, Ley 39/2015).
+
+#### 2.5. Análisis de requisitos
+**Objetivos**: comprender el **problema** y el **dominio**, **organizar** y estructurar los requisitos, detectar y resolver **conflictos**, **inconsistencias**, **ambigüedades** y **omisiones**, **priorizar** y establecer los **límites** del sistema (alcance), y construir **modelos** que ayuden a comprenderlo y a comunicarlo.
+
+**Técnicas de análisis y modelado**:
+- **Análisis estructurado** (orientado a funciones y datos):
+  - **Diagrama de contexto** (DFD de nivel 0): el sistema como un único proceso con las **entidades externas** y los **flujos de datos**, que delimita el **alcance**.
+  - **Diagramas de flujo de datos (DFD)**: descomposición funcional en niveles (DFD 0, 1, 2…), con **procesos**, **flujos de datos**, **almacenes de datos** y **entidades externas**; reglas de **balanceo** entre niveles (las entradas y salidas de un proceso deben conservarse en su descomposición). Notaciones de **Yourdon/DeMarco** (círculos) y de **Gane y Sarson** (rectángulos redondeados).
+  - **Diccionario de datos**: definición de todos los flujos, almacenes y elementos de datos (notación: = composición, + concatenación, [ | ] selección, { } iteración, ( ) opcional, * * comentario).
+  - **Especificación de procesos**: lenguaje **estructurado** (pseudocódigo), **tablas de decisión** (condiciones, acciones y reglas; para 3 condiciones binarias, 2³ = 8 reglas), **árboles de decisión**.
+  - **Modelo entidad-relación** (**Chen**, 1976; **entidad-relación extendido**): entidades, atributos, relaciones, cardinalidades, generalización y especialización (ver tema III.4).
+  - **Diagramas de transición de estados** e **historia de la vida de las entidades** (*Entity Life History*, de SSADM y Métrica).
+  - **Matrices** (técnicas matriciales de Métrica v3): procesos/entidades (CRUD: crear, leer, actualizar y borrar), requisitos/procesos, procesos/unidades organizativas.
+- **Análisis orientado a objetos** (con **UML**, ver tema III.9): **diagramas de casos de uso** y sus especificaciones, **modelo de dominio** o **diagrama de clases de análisis** (clases conceptuales con sus atributos y asociaciones), **diagramas de actividad** (flujos de trabajo y procesos de negocio), **diagramas de secuencia** del sistema, **diagramas de máquina de estados**; las clases de análisis se clasifican en **de interfaz** (*boundary*), **de control** y **de entidad** (estereotipos de Jacobson).
+- **Modelado de procesos de negocio** con **BPMN** (*Business Process Model and Notation*, del **OMG**, versión 2.0, norma ISO/IEC 19510): eventos, actividades, compuertas, flujos de secuencia y de mensajes, calles y piscinas.
+- **Modelado de objetivos** (*goal-oriented requirements engineering*): **KAOS**, **i***, que relacionan los requisitos con los objetivos de los interesados.
+- **Métodos formales**: especificación **matemática** de los requisitos (**Z**, **VDM**, **B**, **OCL** en UML), que elimina la ambigüedad y permite la verificación formal; adecuados para sistemas críticos.
+
+**Negociación y resolución de conflictos**: identificar los conflictos entre requisitos o entre interesados, analizar sus causas, buscar alternativas y alcanzar acuerdos (por ejemplo, con la **espiral WinWin** de Boehm o con la mediación del comité de dirección), documentando las decisiones.

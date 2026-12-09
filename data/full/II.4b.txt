@@ -1,0 +1,118 @@
+## II.4
+### 4. Sistemas de soporte a las decisiones (DSS)
+#### 4.1. Concepto
+Un **sistema de soporte a las decisiones** (*Decision Support System*, **DSS**) es un sistema de información **interactivo** que ayuda a los responsables a tomar decisiones sobre problemas **semiestructurados o no estructurados**, combinando **datos**, **modelos analíticos** y el **juicio del decisor**. No sustituye al decisor, sino que **apoya** su razonamiento. El concepto surgió en la década de 1970 (Gorry y Scott Morton, Keen, Sprague).
+
+**Tipos de decisiones** (Simon): **estructuradas** o programadas (repetitivas y rutinarias, con un procedimiento definido; se automatizan), **semiestructuradas** (en parte definidas, requieren juicio) y **no estructuradas** (nuevas, sin procedimiento; dependen del juicio). Herbert Simon describió el proceso de decisión en tres fases: **inteligencia** (identificar el problema), **diseño** (formular alternativas) y **elección** (seleccionar una), a las que se añade la **implementación** y revisión.
+
+#### 4.2. Componentes
+- **Subsistema de gestión de datos**: base de datos o almacén de datos con la información interna y externa relevante, y su sistema de gestión.
+- **Subsistema de gestión de modelos**: **base de modelos** cuantitativos (estadísticos, financieros, de **optimización** —programación lineal—, de **simulación** —Montecarlo—, de **previsión**, de análisis de decisiones) y su gestor.
+- **Subsistema de diálogo o interfaz de usuario**: permite al usuario interactuar, plantear escenarios y ver los resultados.
+- **Subsistema de conocimiento** (opcional): reglas o experiencia experta.
+- **Usuario**: el decisor, que forma parte del sistema.
+
+#### 4.3. Clasificación (Power)
+- **DSS orientados a datos**: análisis de grandes bases de datos (consultas, OLAP, almacenes de datos).
+- **DSS orientados a modelos**: basados en modelos matemáticos, estadísticos o de simulación, con datos limitados.
+- **DSS orientados al conocimiento**: sistemas expertos que sugieren o recomiendan acciones.
+- **DSS orientados a documentos**: gestionan y recuperan información no estructurada.
+- **DSS orientados a la comunicación** y **de grupo** (**GDSS**): facilitan la toma de decisiones colaborativa (votaciones, lluvia de ideas, priorización).
+
+#### 4.4. Capacidades
+- **Análisis "¿qué pasaría si...?"** (*what-if*): ver el efecto de cambiar las variables de entrada.
+- **Análisis de sensibilidad**: cómo varía el resultado ante cambios en un parámetro.
+- **Búsqueda de objetivos** (*goal seeking*): qué valor de entrada se necesita para alcanzar un resultado deseado.
+- **Optimización**: encontrar la mejor solución sujeta a restricciones.
+- **Simulación** de escenarios y previsión.
+
+Ejemplos: planificación presupuestaria, análisis de inversiones, asignación de recursos sanitarios, optimización logística, previsión de la demanda de servicios públicos.
+
+### 5. Sistemas de información ejecutiva (EIS)
+#### 5.1. Concepto
+Un **sistema de información ejecutiva** (*Executive Information System*, **EIS**), también llamado **sistema de soporte ejecutivo** (ESS), es un sistema de información orientado a la **alta dirección**, que proporciona un acceso **fácil, rápido y resumido** a la información **interna y externa** relevante para la **toma de decisiones estratégicas** y el control de la organización.
+
+**Características**:
+- Orientado a **usuarios directivos** con poco tiempo y sin conocimientos técnicos: **interfaz muy sencilla, gráfica e intuitiva**.
+- Presenta información **agregada y resumida**, con posibilidad de **profundizar** (*drill-down*) hasta el detalle.
+- Integra información **interna** (de los sistemas operacionales y del almacén de datos) y **externa** (mercado, competencia, indicadores económicos, noticias).
+- Se centra en los **factores críticos de éxito** y en los **indicadores clave de rendimiento** (*KPI*).
+- Muestra **tendencias**, **excepciones** y **alertas** (semáforos que destacan las desviaciones respecto a los objetivos).
+- Permite el seguimiento y control del cumplimiento de la **estrategia**.
+
+#### 5.2. Diferencias entre EIS y DSS
+- **Usuarios**: el EIS se dirige a la **alta dirección**; el DSS, a **analistas y mandos intermedios**.
+- **Finalidad**: el EIS sirve para **supervisar** y obtener una visión global, detectar problemas y oportunidades; el DSS, para **analizar** y resolver un problema de decisión concreto.
+- **Información**: el EIS ofrece información **resumida, predefinida y externa e interna**; el DSS trabaja con datos más **detallados** y **modelos** analíticos.
+- **Interacción**: el EIS es de **consulta sencilla**; el DSS permite **manipulación y modelización** compleja.
+
+Hoy ambos conceptos se han integrado en las **plataformas de BI** modernas, que combinan cuadros de mando ejecutivos, análisis interactivo y analítica avanzada.
+
+### 6. Cuadros de mando y cuadro de mando integral
+#### 6.1. El cuadro de mando
+Un **cuadro de mando** (*dashboard*, *tableau de bord* en su origen francés) es una herramienta de gestión que presenta, de forma **visual, sintética y periódica**, un conjunto de **indicadores** que permiten conocer la situación de la organización o de un área y su evolución, para facilitar el control y la toma de decisiones. Según su ámbito, puede ser **estratégico** (alta dirección, objetivos a largo plazo), **táctico** (mandos intermedios) u **operativo** (seguimiento diario de los procesos).
+
+**Indicadores**:
+- **KPI** (*Key Performance Indicator*, indicador clave de rendimiento): métrica cuantificable que refleja el grado de cumplimiento de un objetivo crítico. Deben ser **SMART**: **específicos, medibles, alcanzables, relevantes y acotados en el tiempo**.
+- **KRI** (*Key Risk Indicator*): indicadores de riesgo.
+- Indicadores de **resultado** (*lag*, miden lo ya conseguido) y **de actuación o inductores** (*lead*, miden las actividades que conducen a los resultados).
+- Para cada indicador se define: nombre, objetivo, fórmula de cálculo, fuente de datos, periodicidad, responsable, **valor meta** y **umbrales** (semáforos: verde, ámbar, rojo).
+
+**Buenas prácticas de diseño** (Stephen Few): mostrar la información en **una sola pantalla**, priorizar lo importante, usar visualizaciones adecuadas (gráficos de barras y líneas mejor que de tarta o indicadores tipo velocímetro), **gráficos de bala** (*bullet graphs*) y **minigráficos** (*sparklines*), evitar la decoración innecesaria y destacar las excepciones.
+
+#### 6.2. El cuadro de mando integral (Balanced Scorecard)
+El **cuadro de mando integral** (CMI, *Balanced Scorecard*, **BSC**) fue desarrollado por **Robert Kaplan y David Norton** (Harvard Business School) en **1992**. Es un **sistema de gestión estratégica** que **traduce la misión y la estrategia** de la organización en un conjunto **equilibrado** de **objetivos e indicadores** organizados en **cuatro perspectivas**, superando la visión basada únicamente en indicadores financieros.
+
+**Las cuatro perspectivas**:
+1. **Financiera**: ¿cómo nos ven los accionistas o propietarios? Objetivos de rentabilidad, crecimiento, reducción de costes, utilización de activos. En el **sector público**, se reformula como la perspectiva **presupuestaria o de eficiencia en el uso de los recursos** (ejecución presupuestaria, coste por servicio).
+2. **Del cliente**: ¿cómo nos ven los clientes? Satisfacción, retención, captación, cuota de mercado, calidad percibida. En el sector público: **ciudadanos y usuarios** (satisfacción, tiempos de respuesta, accesibilidad, quejas).
+3. **De los procesos internos**: ¿en qué procesos debemos ser excelentes? Eficiencia, calidad, tiempos de ciclo, innovación de procesos (por ejemplo, porcentaje de trámites electrónicos, plazo medio de resolución).
+4. **De aprendizaje y crecimiento** (o de **personas y recursos**): ¿cómo podemos seguir mejorando y creando valor? Capacitación y satisfacción de los empleados, **sistemas de información**, cultura y clima organizativo, gestión del conocimiento.
+
+**Elementos clave**:
+- **Relaciones causa-efecto**: los objetivos de las perspectivas están vinculados: la formación de las personas (aprendizaje) mejora los procesos, lo que aumenta la satisfacción de los clientes y, con ello, los resultados financieros.
+- **Mapa estratégico** (*strategy map*, Kaplan y Norton, 2004): representación gráfica de los objetivos estratégicos de las cuatro perspectivas y sus relaciones causa-efecto, que permite comunicar la estrategia.
+- Para cada objetivo se definen **indicadores** (de resultado e inductores), **metas** e **iniciativas estratégicas** (proyectos y acciones para alcanzarlas).
+- **Equilibrio**: entre objetivos a corto y largo plazo, indicadores financieros y no financieros, de resultado y de actuación, y perspectivas interna y externa.
+
+**Proceso de implantación**: aclarar y traducir la **visión y la estrategia**; **comunicar** y vincular los objetivos e indicadores estratégicos a todos los niveles (despliegue en cascada); **planificar**, establecer metas y alinear las iniciativas y el presupuesto; y **retroalimentación y aprendizaje** estratégico (revisión periódica).
+
+**Ventajas**: alinea la organización con la estrategia, la hace comprensible y medible, equilibra la visión de la gestión y facilita la comunicación y la rendición de cuentas. **Riesgos**: exceso de indicadores, falta de compromiso de la dirección, indicadores mal definidos o sin datos fiables.
+
+**El CMI en el sector público**: se adapta situando en la cúspide la **misión y el valor público** (no el beneficio), con los ciudadanos como perspectiva central. Se relaciona con modelos de calidad como **EFQM** y el **CAF** (*Common Assessment Framework*, marco común de evaluación de la calidad en las Administraciones europeas), con el **Marco General para la Mejora de la Calidad en la AGE** (Real Decreto 951/2005) y con la **evaluación de políticas públicas** (Ley 27/2022, de institucionalización de la evaluación de políticas públicas en la AGE).
+
+### 7. Herramientas y explotación de la información
+#### 7.1. Herramientas de explotación
+- **Informes estáticos o predefinidos** (*reporting*): informes periódicos con formato fijo, distribuidos automáticamente.
+- **Consultas e informes ad hoc**: el usuario construye sus propias consultas sobre una **capa semántica** que traduce los conceptos de negocio a las estructuras técnicas.
+- **Análisis OLAP** interactivo.
+- **Cuadros de mando** y visualización de datos.
+- **Minería de datos** y analítica avanzada.
+- **BI de autoservicio** (*self-service BI*): los usuarios de negocio preparan, analizan y visualizan los datos de forma autónoma, con un modelo de **gobierno** que evite la proliferación de versiones contradictorias.
+- **BI integrado** (*embedded BI*): los análisis se integran en las aplicaciones de gestión.
+- **Analítica aumentada**: uso de inteligencia artificial para automatizar la preparación de datos, el descubrimiento de patrones y la generación de explicaciones, y para formular **consultas en lenguaje natural** (asistentes basados en grandes modelos de lenguaje, como Copilot en Power BI).
+- **Plataformas de BI**: **Microsoft Power BI** (líder del mercado), **Tableau** (Salesforce), **Qlik Sense**, Looker (Google), Oracle Analytics, SAP BusinessObjects y SAP Analytics Cloud, IBM Cognos, MicroStrategy; de código abierto: **Pentaho**, **Apache Superset**, Metabase, Grafana (más orientado a monitorización).
+
+#### 7.2. Minería de datos
+La **minería de datos** (*data mining*) es el proceso de **descubrir patrones, relaciones y conocimiento** útil y no evidente en grandes volúmenes de datos, mediante técnicas estadísticas, de **aprendizaje automático** y de bases de datos. Es la fase central del proceso **KDD** (*Knowledge Discovery in Databases*, Fayyad y otros, 1996), que comprende la selección, el preprocesamiento, la transformación, la minería y la interpretación y evaluación.
+
+**Metodología CRISP-DM** (*Cross-Industry Standard Process for Data Mining*), con seis fases iterativas: **comprensión del negocio**, **comprensión de los datos**, **preparación de los datos**, **modelado**, **evaluación** y **despliegue**. Otra metodología es **SEMMA** (SAS: *Sample, Explore, Modify, Model, Assess*).
+
+**Técnicas**:
+- **Predictivas** (aprendizaje **supervisado**, a partir de datos etiquetados):
+  - **Clasificación** (predecir una categoría: detección de fraude, riesgo de abandono): árboles de decisión, *random forest*, *gradient boosting* (XGBoost), regresión logística, máquinas de vectores de soporte, *k* vecinos más próximos, Naive Bayes, redes neuronales.
+  - **Regresión** (predecir un valor numérico: previsión de demanda o recaudación).
+  - **Series temporales** y previsión.
+- **Descriptivas** (aprendizaje **no supervisado**):
+  - **Agrupamiento** o **segmentación** (*clustering*): *k*-means, jerárquico, DBSCAN.
+  - **Reglas de asociación**: descubrir elementos que aparecen juntos (**análisis de la cesta de la compra**, algoritmo **Apriori**), con las métricas de **soporte**, **confianza** y *lift*.
+  - **Detección de anomalías** (fraude, intrusiones).
+  - **Reducción de la dimensionalidad** (análisis de componentes principales, PCA).
+- **Minería de textos** (*text mining*), **minería web** y **minería de procesos** (*process mining*: descubrir y analizar los procesos reales a partir de los registros de eventos de los sistemas).
+
+**Evaluación de modelos**: separación en conjuntos de **entrenamiento, validación y prueba**, **validación cruzada**, **matriz de confusión** con **exactitud**, **precisión**, **exhaustividad** (*recall*) y **F1**, **curva ROC** y **AUC**, error cuadrático medio. Riesgos: **sobreajuste** (*overfitting*), sesgos en los datos y falta de explicabilidad.
+
+#### 7.3. La inteligencia de negocio en la Administración
+- **Usos**: seguimiento de la gestión y de los tiempos de tramitación, **control presupuestario**, lucha contra el **fraude** (fiscal, en prestaciones, en contratación), planificación de servicios (sanitarios, educativos), análisis de **políticas públicas** y su evaluación, **transparencia** y rendición de cuentas (cuadros de mando públicos), **estadística oficial**.
+- **Ejemplos**: sistemas de análisis de riesgos de la **Agencia Tributaria** para la detección del fraude, cuadros de mando de la **Seguridad Social** y del **Sistema Nacional de Salud**, las herramientas de **análisis de la contratación pública** y el **Observatorio de Administración Electrónica (OBSAE)**, que publica indicadores y cuadros de mando sobre la administración digital.
+- **Requisitos específicos**: **protección de datos** (minimización, seudonimización y anonimización, evaluaciones de impacto cuando se elaboran perfiles), **Esquema Nacional de Seguridad**, interoperabilidad, **transparencia algorítmica** cuando se usan modelos para la toma de decisiones (Ley 15/2022, Reglamento de IA) y publicación como **datos abiertos** de los conjuntos de interés.

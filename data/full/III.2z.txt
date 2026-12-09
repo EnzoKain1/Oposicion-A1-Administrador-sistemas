@@ -1,0 +1,51 @@
+## III.2
+### 5. Ampliación: detalles que suelen preguntarse
+- **Límites WIP en un tablero Kanban** (por ejemplo, en Jira): sirven para **detectar cuellos de botella** y que el equipo se centre en **terminar** trabajo antes de empezar más (*stop starting, start finishing*).
+- **Hitos en un Gantt (Métrica v3):** son actividades de **duración cero** que **no representan trabajo ni tienen recursos asociados**; marcan puntos de control.
+- **Scrum Master:** es quien **elimina los impedimentos** del equipo.
+#### 5.1. Interfaces de Métrica v3 en detalle
+- **Gestión de Proyectos (GP):** tiene tres grupos de actividades.
+  - **Inicio (GPI):** **GPI 1. Estimación de esfuerzo**: identifica los elementos que hay que desarrollar y **calcula el esfuerzo**, por ejemplo con puntos de función de Albrecht o Mark II. **GPI 2. Planificación**: selecciona la estrategia de desarrollo; elige la estructura de actividades, tareas y productos; establece el calendario de hitos y entregas; planifica en detalle actividades y recursos; y presenta y hace aceptar la planificación general. **El cálculo del esfuerzo no es de GPI 2**, sino de GPI 1.
+  - **Seguimiento y control (GPS):** asignación detallada de tareas, comunicación al equipo, seguimiento de tareas, gestión de incidencias, **gestión de los cambios de requisitos** (petición, análisis, aprobación, estimación y registro), actualización de la planificación, reuniones de seguimiento y aceptación.
+  - **Finalización (GPF):** cierre del proyecto, con el archivo de la documentación y la incorporación de los datos al histórico de proyectos.
+- **Gestión de la Configuración (GC):** sus actividades acompañan a cada proceso y se nombran con el prefijo del proceso. En el **EVS** se definen los **requisitos de gestión de la configuración** (**EVS-GC 1**, que toma como entrada, entre otros, los requisitos del sistema de **EVS 3**) y se establece el **plan de gestión de la configuración** (EVS-GC 2). En ASI, DSI, CSI e IAS los productos se registran en el sistema de gestión de la configuración, y en MSI se registran los cambios.
+- **Aseguramiento de la Calidad (CAL):** en el EVS se identifican las propiedades de calidad y se elabora el **plan de aseguramiento de la calidad**. Después, el grupo de aseguramiento de la calidad, independiente del equipo de desarrollo, hace **revisiones** de los productos, **auditorías** y el seguimiento del plan en cada proceso.
+- **Seguridad (SEG):** distingue la **seguridad del sistema que se desarrolla** y la **seguridad del propio proceso de desarrollo**. En el EVS se estudia la seguridad requerida con un análisis de riesgos (MAGERIT), y en el resto de procesos se diseñan, construyen y comprueban las medidas.
+#### 5.2. Recuento de actividades por proceso
+- **PSI:** 9 actividades. La primera es el inicio del plan (PSI 1) y la última la revisión y aprobación (PSI 9). Entre ellas están el estudio de los sistemas de información actuales y la definición de la arquitectura tecnológica.
+- **EVS:** 6 actividades:
+  - 1. alcance del sistema;
+  - 2. estudio de la situación actual;
+  - 3. **definición de requisitos del sistema**;
+  - 4. estudio de alternativas de solución;
+  - 5. valoración de las alternativas;
+  - 6. selección de la solución.
+- **ASI:** 11 actividades. La ERS se obtiene en ASI 9, el plan de pruebas se especifica en ASI 10 y el análisis se aprueba en ASI 11.
+- **DSI:** 12 actividades. Las especificaciones de construcción se generan en DSI 8 y el diseño se aprueba en DSI 12.
+- **CSI:** 9 actividades:
+  - 1. preparación del entorno de generación y construcción;
+  - 2. **generación del código** de los componentes y procedimientos;
+  - 3. pruebas unitarias;
+  - 4. pruebas de integración;
+  - 5. pruebas del sistema;
+  - 6. manuales de usuario;
+  - 7. definición de la formación de usuarios finales;
+  - 8. construcción de los componentes de migración y carga inicial de datos;
+  - 9. aprobación.
+- **IAS:** 10 actividades:
+  - 1. plan de implantación;
+  - 2. formación para la implantación;
+  - 3. incorporación al entorno de operación;
+  - 4. carga de datos;
+  - 5. pruebas de implantación;
+  - 6. **pruebas de aceptación**, que hacen los usuarios expertos;
+  - 7. preparación del mantenimiento;
+  - 8. **acuerdo de nivel de servicio**;
+  - 9. presentación y aprobación;
+  - 10. **paso a producción**.
+- **MSI:** 4 actividades:
+  - 1. registro de la petición;
+  - 2. análisis de la petición;
+  - 3. preparación de la implementación de la modificación;
+  - 4. seguimiento y evaluación de los cambios hasta la aceptación.
+- El proceso MSI solo cubre el mantenimiento **correctivo y evolutivo**.

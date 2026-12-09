@@ -1,0 +1,66 @@
+## I.6
+### 7. Ampliación: detalles que suelen preguntarse
+#### 7.1. Programas y agendas digitales
+- **Década Digital 2030** (Decisión (UE) 2022/2481): fija objetivos para 2030 en cuatro ámbitos:
+  - capacidades: al menos un **80 %** de adultos con competencias digitales básicas y **20 millones** de especialistas TIC;
+  - infraestructuras: conectividad **gigabit** para todos los hogares, **5G** en todas las zonas pobladas, el **20 %** de la producción mundial de semiconductores y **10.000 nodos** periféricos (edge);
+  - empresas: el **75 %** usando nube, big data o IA, más del **90 %** de las pymes con intensidad digital básica y duplicar el número de **unicornios**;
+  - servicios públicos: **100 %** de los servicios públicos clave en línea, **100 %** de los ciudadanos con acceso a su historia clínica electrónica y **100 %** con acceso a una identificación electrónica.
+- La Decisión define un **unicornio** como una empresa de base tecnológica **fundada después de 1990** cuya oferta pública inicial o venta supere los **1.000 millones de dólares**, o que haya alcanzado esa valoración en su última ronda de financiación privada.
+- **España Digital 2025** (2020) fijó metas como:
+  - el **100 % del espectro radioeléctrico preparado para el 5G**;
+  - cobertura de 100 Mbps para el 100 % de la población;
+  - el 80 % de personas con competencias digitales básicas;
+  - el 50 % de los servicios públicos disponibles en app móvil.
+  Fue actualizada como **España Digital 2026**.
+- La **Carta de Derechos Digitales** (julio de 2021) **no tiene carácter normativo**. Recoge derechos como la identidad digital, la protección de datos, la ciberseguridad, la neutralidad de Internet o la desconexión digital. Sobre el **pseudonimato**, dice que su diseño asegurará la posibilidad de **reidentificar a las personas previa resolución judicial** en los casos y con las garantías previstos.
+#### 7.2. Identidad electrónica europea
+- **STORK** (2008-2011) y **STORK 2.0**: proyectos piloto europeos para el **reconocimiento transfronterizo de las identidades electrónicas** nacionales. Son el antecedente del nodo eIDAS.
+- El **Reglamento de Ejecución (UE) 2015/1501** fija el marco de interoperabilidad de eIDAS y el **conjunto mínimo de datos de identificación**:
+  - persona física, obligatorios: **apellidos actuales**, **nombre actual**, **fecha de nacimiento** e **identificador único**;
+  - persona física, opcionales: nombre y apellidos de nacimiento, lugar de nacimiento, domicilio y sexo;
+  - persona jurídica: **denominación legal** e **identificador único**.
+- **Autenticación fuerte (multifactor):** combina al menos dos factores de categorías distintas: algo que se **sabe** (contraseña), algo que se **tiene** (token, móvil, tarjeta) y algo que se **es** (biometría). Usuario y contraseña más un token es fuerte; dos contraseñas no lo son.
+- Las Administraciones pueden admitir sistemas de identificación distintos de los certificados (art. 9.2.c Ley 39/2015), como claves concertadas, valorando los datos e intereses afectados y previa autorización de la Secretaría General de Administración Digital para la AGE.
+#### 7.3. Otras normas y conceptos
+- **LSSI (Ley 34/2002):** es infracción **muy grave** incumplir la orden de un órgano competente de **suspender la transmisión, el alojamiento de datos o el acceso a la red**. Las sanciones muy graves llegan hasta **600.000 euros**.
+- **Ley 27/2007:** reconoce las **lenguas de signos españolas** y los medios de apoyo a la comunicación oral de las personas sordas, con discapacidad auditiva y sordociegas. Exige medidas para incentivar el acceso a las telecomunicaciones en lengua de signos.
+- **Geofencing (geovallado):** delimita perímetros virtuales mediante la geolocalización de los dispositivos móviles, de modo que se reciben notificaciones o se activan acciones al entrar o salir de una zona.
+- **Ley de Amdahl:** la mejora de rendimiento obtenida al acelerar una parte de un sistema está limitada por la fracción de tiempo en que esa parte se usa.
+- **Logotipo institucional** (Guía de Comunicación Digital de la AGE): en las webs se compone de la **bandera de la UE**, la bandera y el escudo de España con el texto **«Gobierno de España»** y el nombre del ministerio u organismo.
+- **Uso del DNIe en el ordenador:** necesita un lector de tarjetas y el **módulo criptográfico**: **CSP** (*Cryptographic Service Provider*) en Windows y **PKCS#11** en UNIX/Linux y macOS, o en navegadores como Firefox.
+
+### 8. Profundización: marco europeo y servicios de confianza
+#### 8.1. Marco europeo y brecha digital
+- **Programas europeos sucesivos:**
+  - **Agenda Digital para Europa** (2010, dentro de la estrategia Europa 2020);
+  - **Estrategia para el Mercado Único Digital** (2015);
+  - **Brújula Digital 2030** (2021);
+  - **programa Década Digital 2030** (Decisión (UE) 2022/2481), que mide el avance en un informe anual sobre el estado de la Década Digital y sustituye al antiguo índice **DESI**.
+- **Declaración Europea sobre los Derechos y Principios Digitales** (2023): personas en el centro, solidaridad e inclusión, libertad de elección, participación, seguridad y sostenibilidad.
+- **Brecha digital:** de **acceso** (infraestructura y dispositivos), de **uso** (competencias) y de **calidad del uso**. Afecta especialmente por edad, territorio (rural y urbano), nivel de ingresos y género.
+#### 8.2. Servicios de confianza
+- **Servicios de confianza de eIDAS:**
+  - creación, verificación y validación de **firmas** y **sellos electrónicos**;
+  - **sellos de tiempo**;
+  - **entrega electrónica certificada**;
+  - **certificados de autenticación de sitios web**;
+  - conservación de firmas y sellos.
+- **eIDAS 2** (Reglamento (UE) 2024/1183) añade como servicios de confianza:
+  - la **declaración electrónica de atributos**;
+  - el **archivo electrónico**;
+  - los **libros mayores electrónicos** (*ledgers*);
+  - la **gestión de dispositivos remotos** de creación de firma y sello.
+
+  Además, obliga a cada Estado a ofrecer al menos una **cartera europea de identidad digital** (EUDI Wallet), de uso **voluntario y gratuito** para los ciudadanos.
+- **Niveles de seguridad de los medios de identificación electrónica:** **bajo**, **sustancial** y **alto**. Solo los medios **notificados** a la Comisión deben ser reconocidos por los demás Estados.
+- **Efectos jurídicos:**
+  - la **firma cualificada** equivale a la manuscrita;
+  - el **sello cualificado** presume la integridad y el origen;
+  - el **sello de tiempo cualificado** presume la exactitud de la fecha y la hora;
+  - a ninguna firma se le pueden negar efectos jurídicos **solo por ser electrónica**.
+- **Ley 6/2020 (servicios electrónicos de confianza):**
+  - los certificados cualificados duran como **máximo 5 años**;
+  - la identidad para expedirlos se comprueba en **presencia física** o por medios que aporten seguridad equivalente, como la vídeo-identificación;
+  - el **Ministerio para la Transformación Digital** es el órgano supervisor;
+  - las infracciones pueden ser muy graves, graves y leves.

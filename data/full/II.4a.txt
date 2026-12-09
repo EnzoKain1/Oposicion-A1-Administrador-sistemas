@@ -1,0 +1,156 @@
+## II.4
+### 1. La inteligencia de negocio
+#### 1.1. Concepto
+La **inteligencia de negocio** (*Business Intelligence*, **BI**) es el conjunto de **estrategias, procesos, metodologías y tecnologías** que permiten **transformar los datos** de una organización en **información** y esta en **conocimiento**, para apoyar la **toma de decisiones** y mejorar el rendimiento. El término lo popularizó Howard Dresner (Gartner) en 1989.
+
+La **pirámide DIKW** (*Data, Information, Knowledge, Wisdom*) describe esta transformación: los **datos** son hechos en bruto; la **información** son datos contextualizados y con significado; el **conocimiento** es la información interpretada y aplicada; y la **sabiduría** es la capacidad de decidir bien a partir del conocimiento.
+
+**Objetivos**: disponer de una **visión única y coherente** de los datos de la organización (una sola versión de la verdad), **analizar** la situación y su evolución, **detectar tendencias**, **anticipar** escenarios, **medir el cumplimiento de objetivos** e indicadores, y facilitar el acceso **autónomo** de los usuarios a la información.
+
+#### 1.2. Niveles de la analítica
+Gartner clasifica la analítica en cuatro niveles de creciente valor y complejidad:
+- **Descriptiva**: ¿qué ha pasado? Informes, cuadros de mando, consultas.
+- **Diagnóstica**: ¿por qué ha pasado? Análisis multidimensional, profundización (*drill-down*), correlaciones.
+- **Predictiva**: ¿qué va a pasar? Modelos estadísticos y de **aprendizaje automático**, previsiones.
+- **Prescriptiva**: ¿qué debería hacer? Optimización, simulación y recomendación de acciones.
+
+#### 1.3. Tipos de sistemas de información según el nivel de decisión
+La pirámide de los sistemas de información en las organizaciones distingue, según el nivel de la gestión (Anthony):
+- **Nivel operativo**: **sistemas de procesamiento de transacciones (TPS)**, que registran las operaciones diarias. Son los sistemas **OLTP**.
+- **Nivel táctico o de gestión**: **sistemas de información para la gestión (MIS)**, que generan informes periódicos y resúmenes para los mandos intermedios, y **sistemas de soporte a las decisiones (DSS)**.
+- **Nivel estratégico**: **sistemas de información ejecutiva (EIS)** y **cuadros de mando integral**, para la alta dirección.
+- A ellos se añaden los **sistemas expertos** y los **sistemas de soporte a la decisión en grupo (GDSS)**.
+
+#### 1.4. Arquitectura de una solución de BI
+1. **Fuentes de datos**: sistemas operacionales (ERP, CRM, aplicaciones de gestión, bases de datos transaccionales), ficheros, hojas de cálculo, fuentes externas (datos abiertos, estadísticas oficiales), datos no estructurados, *logs*, sensores IoT, redes sociales.
+2. **Integración de datos**: procesos **ETL/ELT**, integración de datos en tiempo real (captura de cambios, *streaming*), virtualización de datos.
+3. **Almacenamiento**: **almacén de datos** (*data warehouse*), **data marts**, **almacén de datos operacional (ODS)**, **lago de datos** (*data lake*) o **lakehouse**.
+4. **Capa de análisis**: motores **OLAP**, modelos semánticos, minería de datos, aprendizaje automático.
+5. **Capa de presentación y explotación**: informes, **cuadros de mando** (*dashboards*), análisis ad hoc, autoservicio, alertas, aplicaciones móviles, búsqueda en lenguaje natural.
+6. **Transversalmente**: **gestión de metadatos**, **calidad de datos**, **gobierno del dato**, seguridad y gestión del ciclo de vida.
+
+### 2. OLTP y OLAP
+#### 2.1. Sistemas OLTP
+Los sistemas **OLTP** (*On-Line Transaction Processing*, procesamiento de transacciones en línea) son los **sistemas operacionales** que soportan la actividad diaria de la organización: registro de expedientes, facturación, contabilidad, nóminas, reservas, operaciones bancarias.
+
+**Características**:
+- Gran número de **transacciones cortas y simples** (inserciones, actualizaciones, borrados y consultas puntuales), ejecutadas concurrentemente por muchos usuarios.
+- Operan con **datos actuales y detallados**, con un horizonte temporal corto.
+- Priorizan la **integridad** y la **consistencia** mediante transacciones **ACID** (atomicidad, consistencia, aislamiento y durabilidad).
+- Bases de datos **normalizadas** (tercera forma normal o superior), para evitar redundancias y anomalías de actualización.
+- Tiempos de respuesta muy cortos (milisegundos) y alta disponibilidad.
+- Orientados a **procesos** o aplicaciones.
+- Medidos en **transacciones por segundo** (benchmark **TPC-C**, TPC-E).
+
+#### 2.2. Sistemas OLAP
+Los sistemas **OLAP** (*On-Line Analytical Processing*, procesamiento analítico en línea) permiten el **análisis interactivo y multidimensional** de grandes volúmenes de datos, normalmente **agregados e históricos**, para apoyar la toma de decisiones. El término lo acuñó **E. F. Codd** en **1993**, que definió **12 reglas** para las herramientas OLAP (vista conceptual multidimensional, transparencia, accesibilidad, rendimiento consistente, arquitectura cliente-servidor, dimensionalidad genérica, gestión dinámica de matrices dispersas, soporte multiusuario, operaciones cruzadas entre dimensiones sin restricciones, manipulación intuitiva de los datos, informes flexibles y número ilimitado de dimensiones y niveles de agregación).
+
+La definición **FASMI** (*Fast Analysis of Shared Multidimensional Information*, Nigel Pendse) resume las características de OLAP: **rápido**, **analítico**, **compartido**, **multidimensional** e **informativo**.
+
+**Características**:
+- Pocas consultas, pero **complejas**, que recorren **grandes volúmenes de datos** y calculan **agregaciones** (sumas, medias, recuentos).
+- Datos **históricos**, **integrados** de múltiples fuentes y mayoritariamente de **solo lectura** (cargas periódicas).
+- Modelos **desnormalizados** y **multidimensionales**, optimizados para la consulta.
+- Orientados a **temas** o áreas de análisis.
+- Usuarios: directivos y analistas (menos usuarios que en OLTP).
+- Benchmarks **TPC-H** y **TPC-DS**.
+
+#### 2.3. Comparación OLTP – OLAP
+- **Objetivo**: OLTP soporta las **operaciones** diarias; OLAP soporta el **análisis y la decisión**.
+- **Datos**: OLTP maneja datos **actuales y detallados**; OLAP, datos **históricos, consolidados y resumidos**.
+- **Operaciones**: OLTP realiza lecturas y **escrituras** frecuentes y cortas; OLAP, principalmente **lecturas** complejas y cargas masivas periódicas.
+- **Diseño**: OLTP usa modelos **normalizados** (entidad-relación); OLAP, modelos **dimensionales desnormalizados** (estrella, copo de nieve).
+- **Volumen**: OLTP, de gigabytes a pocos terabytes; OLAP, de terabytes a petabytes.
+- **Rendimiento**: OLTP mide **transacciones por segundo**; OLAP, **tiempo de respuesta de las consultas**.
+- **Usuarios**: OLTP, muchos usuarios operativos; OLAP, pocos analistas y directivos.
+- **Unidad de trabajo**: OLTP, la **transacción**; OLAP, la **consulta**.
+
+Las bases de datos **HTAP** (*Hybrid Transactional/Analytical Processing*) combinan ambos tipos de carga sobre los mismos datos, normalmente con almacenamiento en memoria y formatos por filas y columnas (SAP HANA, Oracle Database In-Memory, SQL Server con índices columnares, TiDB, SingleStore).
+
+#### 2.4. El modelo multidimensional
+El análisis OLAP se basa en el **modelo multidimensional**, en el que los datos se representan como un **cubo** (o **hipercubo** si tiene más de tres dimensiones):
+- **Hechos**: los acontecimientos del negocio que se quieren analizar (ventas, expedientes tramitados, recaudación, atenciones sanitarias).
+- **Medidas** o **métricas**: los valores numéricos de los hechos que se analizan y agregan (importe, número de expedientes, tiempo de resolución). Pueden ser **aditivas** (se pueden sumar por todas las dimensiones, como el importe), **semiaditivas** (solo por algunas; por ejemplo, un saldo o un inventario no se suman en el tiempo) y **no aditivas** (porcentajes, ratios, medias).
+- **Dimensiones**: las perspectivas o ejes de análisis (tiempo, territorio, producto, cliente, organismo). Contienen **atributos** descriptivos organizados en **jerarquías** con distintos **niveles** de granularidad (por ejemplo, día → mes → trimestre → año; municipio → provincia → comunidad autónoma).
+- **Granularidad** (*grain*): nivel de detalle de los hechos almacenados (por ejemplo, una fila por línea de factura o por día y oficina).
+
+**Operaciones OLAP**:
+- **Roll-up** (agregación, consolidación): subir en la jerarquía de una dimensión, obteniendo datos más resumidos (de meses a años).
+- **Drill-down** (desagregación, profundización): bajar en la jerarquía, obteniendo más detalle (de años a meses). **Drill-through**: acceder desde el cubo a los datos de detalle de origen. **Drill-across**: combinar datos de varios cubos que comparten dimensiones.
+- **Slice** (rebanada): seleccionar un valor concreto de una dimensión, obteniendo un subcubo de una dimensión menos (por ejemplo, solo el año 2025).
+- **Dice** (dado): seleccionar un rango de valores en varias dimensiones, obteniendo un subcubo.
+- **Pivot** (rotación): girar los ejes del cubo para ver los datos desde otra perspectiva (intercambiar filas y columnas).
+- Otras: **ranking** (las N mejores), filtros, cálculos derivados, comparaciones temporales.
+
+#### 2.5. Implementaciones OLAP
+- **ROLAP** (*Relational OLAP*): los datos se almacenan en una **base de datos relacional** con esquemas en estrella o copo de nieve, y el motor OLAP traduce las operaciones a **SQL**. Ventajas: escalabilidad a grandes volúmenes, datos de detalle disponibles, aprovecha la tecnología relacional. Inconvenientes: consultas más lentas, que se mitigan con **tablas de agregados** y **vistas materializadas**.
+- **MOLAP** (*Multidimensional OLAP*): los datos se almacenan en una **base de datos multidimensional** propietaria, con los **agregados precalculados** en estructuras de matriz. Ventajas: **consultas muy rápidas** y cálculos complejos. Inconvenientes: volumen limitado, tiempos de carga y precálculo, **explosión de datos** con muchas dimensiones y matrices dispersas. Ejemplos: Oracle Essbase, Microsoft SQL Server Analysis Services (modo multidimensional).
+- **HOLAP** (*Hybrid OLAP*): combina ambos: los **agregados** se guardan en MOLAP y los **datos de detalle** en ROLAP.
+- **DOLAP** (*Desktop OLAP*): cubos pequeños descargados al equipo del usuario para el análisis local.
+- **Motores en memoria y columnares**: la tendencia actual es analizar los datos en **memoria** con almacenamiento **por columnas** y alta compresión, sin necesidad de precalcular cubos (modelos tabulares de Power BI/Analysis Services con el motor VertiPaq, Qlik, SAP HANA), y los **almacenes de datos en la nube** de procesamiento masivamente paralelo (Snowflake, Google BigQuery, Amazon Redshift, Azure Synapse/Microsoft Fabric, Databricks SQL).
+- Lenguajes de consulta multidimensional: **MDX** (*MultiDimensional eXpressions*, estándar de facto para cubos OLAP) y **DAX** (*Data Analysis Expressions*, de los modelos tabulares de Microsoft). El estándar SQL incorpora extensiones analíticas: `GROUP BY ROLLUP`, `CUBE`, `GROUPING SETS` y **funciones de ventana** (`OVER (PARTITION BY ...)`).
+
+### 3. Almacenes de datos (*data warehouse*)
+#### 3.1. Concepto y características
+Según **Bill Inmon** (considerado el padre del concepto), un **almacén de datos** (*data warehouse*) es una **colección de datos orientada a temas, integrada, no volátil y variable en el tiempo**, que sirve de apoyo a la toma de decisiones de la dirección:
+- **Orientado a temas**: los datos se organizan en torno a las áreas de interés del negocio (ciudadanos, tributos, expedientes, ventas), no en torno a los procesos o aplicaciones.
+- **Integrado**: consolida datos de **múltiples fuentes heterogéneas**, resolviendo las inconsistencias de nombres, formatos, codificaciones y unidades.
+- **No volátil**: los datos, una vez cargados, **no se modifican ni se borran**; solo se añaden nuevas cargas y se consultan.
+- **Variable en el tiempo** (histórico): almacena la **evolución histórica** de los datos; cada dato está asociado a un momento o periodo.
+
+Para **Ralph Kimball**, el almacén de datos es "una copia de los datos transaccionales estructurada específicamente para la consulta y el análisis".
+
+#### 3.2. Enfoques de diseño
+- **Enfoque de Inmon (*top-down*)**: se construye primero un **almacén de datos corporativo (EDW)** centralizado y **normalizado** (tercera forma normal), integrado para toda la organización (la **fábrica de información corporativa**, CIF). A partir de él se crean los **data marts** departamentales **dependientes**, con modelos dimensionales. Ventajas: visión integrada y coherente, flexibilidad ante cambios. Inconvenientes: proyecto largo y costoso, resultados tardíos.
+- **Enfoque de Kimball (*bottom-up*)**: el almacén de datos es la **unión de data marts dimensionales** construidos de forma incremental por procesos de negocio, integrados entre sí mediante **dimensiones conformadas** (compartidas y con el mismo significado en todos los data marts) y la **matriz de bus** del almacén de datos (*data warehouse bus matrix*), que cruza los procesos de negocio con las dimensiones. Ventajas: resultados rápidos y entregas incrementales, modelo comprensible para el usuario. Inconvenientes: riesgo de silos si no se gestionan bien las dimensiones conformadas.
+- **Data Vault** (Dan Linstedt): metodología de modelado para la capa de integración, basada en **hubs** (claves de negocio), **links** (relaciones) y **satellites** (atributos descriptivos e historia). Es muy flexible ante cambios, auditable y adecuada para cargas paralelas; sobre ella se construyen los data marts dimensionales.
+- **Enfoques híbridos**: arquitectura por capas (*staging*, integración, presentación).
+
+#### 3.3. Componentes del entorno de almacén de datos
+- **Área de preparación** (*staging area*): zona intermedia donde se depositan los datos extraídos de las fuentes para su transformación.
+- **Almacén de datos operacional (ODS, *Operational Data Store*)**: base de datos integrada, con datos **actuales** y de detalle, **volátil** (se actualiza con frecuencia), que da soporte a la toma de decisiones operativas y a informes de situación en tiempo casi real.
+- **Almacén de datos corporativo (EDW)**: repositorio central integrado e histórico.
+- **Data marts**: subconjuntos del almacén de datos orientados a un **departamento, área o proceso** concreto (por ejemplo, recursos humanos o recaudación), más pequeños, sencillos y rápidos de construir. Pueden ser **dependientes** (alimentados desde el EDW) o **independientes** (alimentados directamente desde las fuentes, con riesgo de inconsistencias).
+- **Repositorio de metadatos**: los **metadatos** son "datos sobre los datos". Se distinguen los **técnicos** (estructuras, orígenes, transformaciones, linaje, cargas) y los **de negocio** (definiciones, glosario, reglas de cálculo, responsables). Permiten conocer el **linaje** (*lineage*) de los datos, es decir, su origen y transformaciones.
+- **Herramientas de explotación** y de administración.
+
+#### 3.4. Procesos ETL y ELT
+- **ETL** (*Extract, Transform, Load*):
+  - **Extracción**: obtención de los datos de las fuentes, de forma **completa** o **incremental** (solo los cambios desde la última carga, mediante marcas de tiempo, comparación o **captura de datos modificados**, *CDC*, a partir de los registros de transacciones de la base de datos).
+  - **Transformación**: **limpieza** (corrección de errores, valores nulos, duplicados), **normalización** de formatos y codificaciones, **integración** de fuentes (resolución de claves y entidades), **validación** de reglas de calidad, **derivación** de nuevos atributos, **agregación** y asignación de **claves subrogadas**.
+  - **Carga**: inserción de los datos en el almacén, inicial o periódica (diaria, horaria…), con gestión de errores y auditoría.
+- **ELT** (*Extract, Load, Transform*): los datos se **cargan primero** en bruto en la plataforma de destino y se **transforman dentro** de ella, aprovechando la potencia de los almacenes de datos en la nube y de los lagos de datos (herramientas como **dbt**, que aplica transformaciones SQL versionadas y probadas).
+- **Herramientas**: Informatica PowerCenter, IBM DataStage, **Microsoft SSIS** y **Azure Data Factory**, Oracle Data Integrator, Talend, **Pentaho Data Integration (Kettle)**, **Apache NiFi**, Apache Airflow (orquestación de flujos), Fivetran/Airbyte (extracción a la nube), Apache Kafka con Kafka Connect y Debezium (integración en tiempo real y CDC).
+- **Calidad de datos**: dimensiones de calidad como la **exactitud**, la **completitud**, la **consistencia**, la **actualidad**, la **validez** y la **unicidad**. La norma **ISO/IEC 25012** define el modelo de calidad de datos (con 15 características) e **ISO 8000** trata la calidad de los datos maestros.
+
+#### 3.5. Modelado dimensional
+El **modelado dimensional** (Kimball) organiza los datos en **tablas de hechos** y **tablas de dimensiones**, de forma comprensible para el usuario y eficiente para la consulta.
+
+**Tablas de hechos**: contienen las **medidas** numéricas y las **claves ajenas** a las dimensiones; son tablas largas y estrechas, con muchas filas. Tipos:
+- **Transaccionales**: una fila por evento (cada venta, cada expediente registrado).
+- **De instantánea periódica** (*periodic snapshot*): una fila por periodo (saldo mensual de cada cuenta, inventario diario).
+- **De instantánea acumulativa** (*accumulating snapshot*): una fila por proceso con varias fechas que se actualiza a medida que el proceso avanza (tramitación de un expediente: fecha de entrada, de instrucción, de resolución).
+- **Sin hechos** (*factless*): registran la ocurrencia de un evento o una cobertura, sin medidas (asistencia a un curso).
+
+**Tablas de dimensiones**: contienen los **atributos descriptivos** utilizados para filtrar, agrupar y etiquetar; son anchas, con muchas columnas y relativamente pocas filas. Usan **claves subrogadas** (enteros sin significado generados en el almacén) en lugar de las claves de los sistemas origen. La **dimensión tiempo** está presente prácticamente en todos los modelos. Otros tipos: **dimensiones conformadas** (compartidas por varios hechos), **degeneradas** (un atributo de la dimensión almacenado en la tabla de hechos, como el número de factura), **basura** (*junk*, que agrupa indicadores y atributos de baja cardinalidad), **de juego de roles** (*role-playing*, una misma dimensión que actúa con distintos significados, como fecha de solicitud y fecha de resolución) y **minidimensiones**.
+
+**Esquemas**:
+- **Esquema en estrella** (*star schema*): una **tabla de hechos central** rodeada de **tablas de dimensiones desnormalizadas**, conectadas directamente con ella. Es sencillo, comprensible y eficiente (pocos *joins*). Es el esquema recomendado por Kimball.
+- **Esquema en copo de nieve** (*snowflake schema*): las dimensiones están **normalizadas** en varias tablas jerárquicas (por ejemplo, municipio → provincia → comunidad). Ahorra espacio y facilita el mantenimiento, pero las consultas requieren más *joins* y son más complejas.
+- **Esquema en constelación** o de **galaxia** (*fact constellation*): **varias tablas de hechos** que comparten dimensiones.
+
+**Dimensiones lentamente cambiantes** (*Slowly Changing Dimensions*, **SCD**): técnicas para gestionar los cambios en los atributos de las dimensiones a lo largo del tiempo:
+- **Tipo 0**: se conserva el valor original y no se permite el cambio.
+- **Tipo 1**: se **sobrescribe** el valor antiguo; **no se conserva la historia**.
+- **Tipo 2**: se **añade una nueva fila** con una nueva clave subrogada para cada cambio, con fechas de vigencia (desde/hasta) y un indicador de versión actual; **conserva la historia completa**. Es el más usado.
+- **Tipo 3**: se añade una **nueva columna** para guardar el valor anterior; conserva una historia limitada (valor actual y previo).
+- **Tipos 4, 6 y otros**: tabla de historia separada (tipo 4) o combinaciones de los anteriores (tipo 6 = 1 + 2 + 3).
+
+#### 3.6. Del almacén de datos al *lakehouse*
+- **Lago de datos** (*data lake*): repositorio que almacena **grandes volúmenes de datos en bruto**, en su **formato nativo** (estructurados, semiestructurados como JSON o XML, y no estructurados como texto, imágenes o *logs*), normalmente sobre **almacenamiento de objetos** de bajo coste o HDFS. Aplica el principio de **esquema en lectura** (*schema-on-read*), frente al **esquema en escritura** (*schema-on-write*) del almacén de datos. Es adecuado para la **ciencia de datos** y el aprendizaje automático. Su riesgo es convertirse en un "**pantano de datos**" (*data swamp*) sin gobierno ni catálogo.
+- **Big data**: datos caracterizados por las "**V**": **volumen**, **velocidad**, **variedad**, a las que se añaden **veracidad** y **valor**. Tecnologías: ecosistema **Hadoop** (HDFS, MapReduce, YARN, Hive), **Apache Spark** (procesamiento distribuido en memoria), procesamiento de flujos (**Kafka**, Flink, Spark Structured Streaming), bases de datos NoSQL.
+- **Lakehouse**: arquitectura que combina la flexibilidad y el bajo coste del lago de datos con la **gestión, el rendimiento y las transacciones ACID** del almacén de datos, mediante **formatos de tabla abiertos** sobre ficheros columnares (**Parquet**): **Delta Lake**, **Apache Iceberg** y Apache Hudi. Plataformas: **Databricks**, **Microsoft Fabric**, Snowflake, Google BigQuery, Dremio. Se organiza a menudo en la **arquitectura medallón**: capa **bronce** (datos en bruto), **plata** (datos limpios e integrados) y **oro** (datos agregados listos para el negocio).
+- **Data mesh** (Zhamak Dehghani): enfoque organizativo **descentralizado** en el que cada dominio de negocio es responsable de sus datos y los ofrece como **productos de datos**, sobre una plataforma de autoservicio y con un **gobierno federado**.
+- **Data fabric**: arquitectura que integra datos distribuidos mediante metadatos activos, virtualización y automatización.
+- **Gobierno del dato**: marco de políticas, roles (propietarios y custodios de los datos, *data owners* y *data stewards*), procesos y herramientas para garantizar la calidad, seguridad, privacidad y uso adecuado de los datos. Marcos de referencia: **DAMA-DMBOK**. Herramientas de **catálogo de datos** (Microsoft Purview, Collibra, Apache Atlas, DataHub). En la Administración española, la **Oficina del Dato** y el **Chief Data Officer** de la AGE (creados en 2020) impulsan la estrategia de datos, y los **espacios de datos** europeos promueven la compartición segura entre organizaciones.
+- **Gestión de datos maestros** (*Master Data Management*, MDM): garantiza una versión única y fiable de las entidades clave (ciudadanos, organismos, productos).

@@ -1,0 +1,27 @@
+## II.14
+### 6. Ampliación: detalles que suelen preguntarse
+- **EUPL:** permite **utilizar la obra para cualquier fin, reproducirla, modificarla, distribuirla** y comunicarla públicamente, también con fines comerciales. Las obras derivadas que se distribuyan deben mantener la EUPL o una licencia compatible de su lista.
+- **Compatibilidad con la GPL:** la **Apache 2.0** es compatible con la **GPLv3** pero no con la GPLv2. Las versiones de **Apache anteriores a la 2.0 son incompatibles** con la GPLv3. Las licencias MIT y BSD modificada son compatibles con ambas.
+- **Regla 3-2-1 de copias de seguridad:** **3** copias de los datos, en **2** soportes o formatos distintos, y **1** de ellas fuera de las instalaciones. Hoy se amplía a 3-2-1-1-0: una copia inmutable o desconectada y cero errores en las pruebas de restauración.
+
+### 7. Profundización: licencias y propiedad intelectual
+- **Clasificación de licencias:**
+  - **copyleft fuerte:** GPL y AGPL;
+  - **copyleft débil:** LGPL y MPL (por fichero), y EPL;
+  - **permisivas:** MIT, BSD de 2 y 3 cláusulas, Apache 2.0 e ISC;
+  - **dominio público o equivalentes:** CC0 y Unlicense.
+- **Software libre (FSF) frente a código abierto (OSI):** son filosofías distintas pero en la práctica casi coinciden. La **Open Source Definition** de la OSI tiene **10 criterios**, entre ellos la libre redistribución, el acceso al código, las obras derivadas, la integridad del código del autor y la ausencia de discriminación de personas o campos de uso.
+- **Modelos de distribución:** *freeware*, *shareware*, *trialware*, **propietario** (licencia de usuario final, EULA), *open core* y **licencia dual** (por ejemplo, GPL más una comercial).
+- **Licencias Creative Commons:** se combinan los elementos **BY** (reconocimiento), **NC** (no comercial), **ND** (sin obras derivadas) y **SA** (compartir igual). Hay seis licencias, de CC BY a CC BY-NC-ND, más CC0. No se recomiendan para software.
+- **Ley de Propiedad Intelectual (RDL 1/1996), programas de ordenador:**
+  - protege la **expresión** del programa (código fuente y objeto, y documentación preparatoria), **no las ideas** ni los algoritmos;
+  - si el programa lo crea un trabajador asalariado en el ejercicio de sus funciones, **los derechos de explotación son del empresario**, salvo pacto en contrario;
+  - el usuario legítimo puede hacer una **copia de seguridad**, observar, estudiar y verificar el programa, y **descompilarlo para la interoperabilidad**.
+- **Derechos morales:** irrenunciables e inalienables (paternidad, integridad, divulgación). **Derechos de explotación:** reproducción, distribución, comunicación pública y transformación; duran **70 años post mortem auctoris**.
+- **Patentes:** en Europa los programas **«como tales» no son patentables** (art. 52 del Convenio de la Patente Europea). Sí lo son las invenciones implementadas en ordenador que tengan **efecto técnico**.
+- **Software libre en la Administración:**
+  - el **art. 157 de la Ley 40/2015** permite la reutilización y la declaración de fuente abierta;
+  - el **CTT** y el **Directorio General de Aplicaciones**;
+  - la **EUPL**, licencia de la UE;
+  - la estrategia de código abierto de la Comisión Europea;
+  - el Reglamento (UE) 2024/903 (**Europa Interoperable**).

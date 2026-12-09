@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tests GSI A2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: a quiet, exam-hall tool; plain words, no cheerleading.
+IDEA: the official optical answer sheet: lettered bubbles you fill in, marked right or wrong.
+PICTURE: the question card with its A-D bubble rows is the picture; the score slab in yellow at the end.
+COLOUR and TYPE: white sheet, ink #101418, slate rules, one yellow slab #ffd84a for the score; green/red only as marks. Manrope.
+LAYOUT: one calm column (max 760px), tabs on top, lists of themes grouped by block, quiz full width on phone.
+*/
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#5b6672,#9aa6b2);
+--rule:light-dark(#dfe3e8,#2a323b);--panel:light-dark(#f4f6f8,#171d23);--yel:#ffd84a;
+--ok:light-dark(#1d7a46,#4cc483);--okbg:light-dark(#e6f4ec,#173226);--ko:light-dark(#c2362b,#ff7a6e);--kobg:light-dark(#fbe9e7,#3a1c1a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:20px max(4vw,16px) 64px}
+header h1{font-size:clamp(26px,5vw,36px);line-height:1.05;margin:4px 0 6px;font-weight:800;letter-spacing:-.02em}
+header p{margin:0;color:var(--mute);font-size:15px}
+nav{display:flex;gap:2px;margin:18px 0 22px;border-bottom:1px solid var(--rule);overflow-x:auto}
+nav button{flex:none;background:none;border:0;padding:12px 10px;min-height:44px;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;margin-bottom:-1px}
+nav button[aria-current=true]{color:var(--ink);border-color:var(--ink)}
+.badge[hidden]{display:none}.badge{display:inline-block;min-width:22px;padding:0 6px;border-radius:11px;background:var(--ko);color:#fff;font-size:12px;line-height:20px;text-align:center;margin-left:6px}
+h2{font-size:20px;margin:26px 0 8px;line-height:1.2}
+h2 small{display:block;font-size:13px;color:var(--mute);font-weight:500;margin-top:2px}
+.list{border-top:1px solid var(--rule)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--rule);padding:12px 4px;min-height:56px}
+.row:hover{background:var(--panel)}
+.row b{font-weight:600;display:block;line-height:1.3}
+.row span{font-size:13px;color:var(--mute)}
+.meter{height:5px;border-radius:3px;background:var(--rule);margin-top:6px;overflow:hidden;max-width:220px}
+.meter i{display:block;height:100%;background:var(--ok)}
+.go{font-size:13px;font-weight:700;white-space:nowrap;padding:8px 12px;border:1.5px solid var(--ink);border-radius:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:24px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:700}
+.btn.alt{background:none;color:var(--ink)}
+.btn[disabled]{opacity:.35;cursor:default}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.empty{padding:28px 16px;border:1.5px dashed var(--rule);border-radius:12px;color:var(--mute);text-align:center}
+.seg{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 18px}
+.seg button{min-height:44px;padding:0 18px;border-radius:22px;border:1.5px solid var(--rule);background:none;font-weight:600}
+.seg button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+/* quiz */
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--mute);margin-bottom:6px}
+.qtop button{background:none;border:0;min-height:44px;padding:0 4px;font-weight:600;color:var(--mute)}
+.track{height:4px;background:var(--rule);border-radius:2px;margin-bottom:22px;overflow:hidden}
+.track i{display:block;height:100%;background:var(--ink);transition:width .25s}
+.qtheme{font-size:13px;color:var(--mute);margin:0 0 6px}
+.qtext{font-size:clamp(19px,3.4vw,22px);line-height:1.35;font-weight:700;margin:0 0 18px;text-wrap:pretty}
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;text-align:left;width:100%;padding:12px 14px;border:1.5px solid var(--rule);border-radius:12px;background:var(--bg);min-height:56px;font-size:16px;line-height:1.4}
+.opt:hover:not([disabled]){border-color:var(--ink)}
+.bub{width:36px;height:36px;border-radius:50%;border:2px solid var(--mute);display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--mute)}
+.opt[disabled]{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.ok .bub{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.ko{border-color:var(--ko);background:var(--kobg)}
+.opt.ko .bub{background:var(--ko);border-color:var(--ko);color:#fff}
+.opt.dim{opacity:.55}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--panel);font-size:15px}
+.fb strong{display:block;font-size:16px;margin-bottom:2px}
+.fb.ok strong{color:var(--ok)}.fb.ko strong{color:var(--ko)}
+.next{margin-top:18px;display:flex;justify-content:flex-end}
+/* result */
+.slab{background:var(--yel);color:#101418;border-radius:16px;padding:24px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+.slab .big{font-size:clamp(48px,12vw,72px);font-weight:800;line-height:1;letter-spacing:-.03em}
+.slab p{margin:0;font-size:15px}
+.slab b{font-size:17px}
+.rev{margin-top:20px}
+.rev details{border-bottom:1px solid var(--rule);padding:10px 0}
+.rev summary{cursor:pointer;font-weight:600;line-height:1.35;padding-left:22px;position:relative;list-style:none}
+.rev summary::before{content:"";position:absolute;left:0;top:6px;width:12px;height:12px;border-radius:50%;background:var(--ko)}
+.rev details.ok summary::before{background:var(--ok)}
+.rev details p{margin:6px 0 0 22px;font-size:14px;color:var(--mute)}
+.th h3{font-size:17px;margin:22px 0 6px;line-height:1.3}
+.th .tht{font-size:clamp(19px,3.4vw,24px);line-height:1.25;margin-top:4px}
+.th ul{margin:0;padding-left:20px}
+.th li{margin:6px 0;line-height:1.5}
+.th li::marker{color:var(--mute)}
+.th p{margin:8px 0 12px;line-height:1.65;max-width:68ch}
+.th h3{margin-top:30px;font-size:19px}
+.th h4{font-size:16px;margin:20px 0 4px}
+.keys{margin-top:34px;padding:18px 18px 8px;border-radius:14px;background:var(--panel);border:1.5px solid var(--rule)}
+.keys h2{margin:0 0 4px;font-size:19px}
+.keys h3{font-size:15px;margin:16px 0 4px}
+.keys ul{margin:0;padding-left:20px}.keys li{margin:5px 0;font-size:15px;line-height:1.5}
+.keys strong{font-weight:700;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--yel) 70%,transparent) 62%)}
+.jump{color:var(--mute);font-weight:600;font-size:14px;min-height:44px;display:inline-flex;align-items:center}
+.th strong{font-weight:700}
+/* import */
+.fgrid{display:grid;gap:14px;margin:8px 0}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input[type=text]{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:10px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink)}
+input[type=file]{font-size:15px;font-weight:400}
+details.alt{margin:18px 0;border-top:1px solid var(--rule);padding-top:12px}
+details.alt>summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+details.alt label{margin-top:10px}
+h2 small a{color:inherit}
+.pv{border-top:1px solid var(--rule);max-height:60vh;overflow-y:auto}
+.pvr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,220px);gap:10px;align-items:center;padding:10px 4px;border-bottom:1px solid var(--rule)}
+.pvr.unsure{background:color-mix(in srgb,var(--yel) 22%,transparent)}
+.ck{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start;font-weight:400;font-size:14px;line-height:1.4}
+.ck input{width:20px;height:20px;margin-top:1px}
+.ck small{color:var(--mute)}
+.pvr select{font-size:14px;min-height:40px}
+.drop{display:flex;align-items:center;justify-content:center;min-height:120px;border:2px dashed var(--rule);border-radius:14px;margin:10px 0;cursor:pointer;font-size:17px;position:relative}
+.drop:hover{border-color:var(--ink)}
+.drop input{position:absolute;inset:0;opacity:0;cursor:pointer}
+@media(max-width:600px){.pvr{grid-template-columns:1fr}}
+textarea{width:100%;min-height:260px;font:15px/1.5 ui-monospace,Menlo,monospace;padding:12px;border-radius:12px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink)}
+select{font:inherit;font-size:16px;min-height:44px;padding:0 10px;border-radius:10px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);max-width:100%}
+pre{background:var(--panel);padding:12px;border-radius:10px;font-size:13px;overflow-x:auto;line-height:1.45}
+.note{font-size:14px;color:var(--mute)}
+.msg{margin-top:10px;font-weight:600}
+@media(max-width:430px){nav button{font-size:14px;padding:12px 6px}}
+@media(max-width:600px){.slab{grid-template-columns:1fr;gap:10px}.row{padding:12px 2px}}
+@media(prefers-reduced-motion:reduce){.track i{transition:none}}
+#thx code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;background:rgba(127,127,127,.14);padding:.08em .32em;border-radius:4px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header id="hdr">
+<h1>Tests GSI A2</h1>
+<p id="sub">Cargando preguntas…</p>
+</header>
+<nav id="nav" aria-label="Modos">
+<button data-v="teoria" aria-current="true">Teoría</button>
+<button data-v="temas">Por temas</button>
+<button data-v="errores">Errores<span class="badge" id="nerr" hidden></span></button>
+<button data-v="aleatorio">Aleatorio</button>
+<button data-v="importar">Importar</button>
+</nav>
+<main id="app"></main>
+</div>
+<script>
+{
+const KEY='gsi-a2-v1';
+let DB={blocks:{},topics:[],questions:[]};
+let st={err:{},stat:{},imp:[]};
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s)st=Object.assign(st,s)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const app=document.getElementById('app');
+const all=()=>DB.questions.concat(st.imp);
+const tname=id=>(DB.topics.find(t=>t.id===id)||{n:'Sin tema'}).n;
+let view='teoria',thTopic=null,tmSel=null,quiz=null,size=30;
+
+function errCount(t){return all().filter(q=>st.err[q.id]&&(t==null||q.t===t)).length}
+function topicStats(t){let ok=0,n=0;for(const q of all()){if(q.t!==t)continue;const s=st.stat[q.id];if(s){ok+=s.ok;n+=s.ok+s.ko}}return n?Math.round(ok*100/n):null}
+function refreshBadge(){const n=errCount();const b=document.getElementById('nerr');b.hidden=!n;b.textContent=n;
+ document.getElementById('sub').textContent=`${all().length} preguntas en 32 temas · ${n} ${n===1?'fallada':'falladas'} por repasar`}
+
+function setView(v){view=v;quiz=null;thTopic=null;tmSel=null;for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-current',b.dataset.v===v);render();scrollTo(0,0)}
+
+function render(){refreshBadge();
+ if(quiz)return renderQuiz();
+ if(view==='teoria')return renderTeoria();
+ if(view==='temas')return renderTemas();
+ if(view==='errores')return renderErrores();
+ if(view==='aleatorio')return renderAleatorio();
+ renderImport()}
+
+function blocksHtml(rowFn,noExtra){const extra=!noExtra&&all().some(q=>q.t===99)?rowFn(DB.topics.find(t=>t.id===99)):'';return Object.entries(DB.blocks).map(([b,name])=>{
+ const rows=DB.topics.filter(t=>t.b==b).map(rowFn).join('');if(!rows)return'';
+ return `<h2>Bloque ${['I','II','III','IV'][b-1]}<small>${esc(name)}</small></h2><div class="list">${rows}</div>`}).join('')+(extra?`<h2>Exámenes oficiales<small>Preguntas que no encajaban claramente en ningún tema</small></h2><div class="list">${extra}</div>`:'')}
+
+const md=s=>esc(s).replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+const TXC={};
+function renderTx(x){return x.map(s=>`<h3>${esc(s.h)}</h3>${s.b.map(b=>b.p?`<p>${md(b.p)}</p>`:b.h4?`<h4>${esc(b.h4)}</h4>`:`<ul>${b.l.map(i=>typeof i=='string'?`<li>${md(i)}</li>`:`<li>${md(i.t)}<ul>${i.s.map(x=>`<li>${md(x)}</li>`).join('')}</ul></li>`).join('')}</ul>`).join('')}`).join('')}
+function loadTema(c){const put=x=>{const el=document.getElementById('thx');if(el&&thTopic===c)el.innerHTML=renderTx(x)};
+ if(TXC[c])return put(TXC[c]);
+ fetch('temario/'+encodeURIComponent(c)+'.json').then(r=>r.json()).then(x=>{TXC[c]=x;put(x)}).catch(()=>{const el=document.getElementById('thx');if(el)el.innerHTML='<p class="note">No se pudo cargar el tema. Comprueba la conexión y vuelve a abrirlo.</p>'})}
+function renderTeoria(){
+ const TM=DB.temario||[],R=['I','II','III','IV'];
+ if(thTopic!=null){const i=TM.findIndex(x=>x.c===thTopic),t=TM[i],nx=TM[i+1],tp=DB.topics.find(x=>x.id===t.t);
+  app.innerHTML=`<div class="qtop"><button id="thback">← Todos los temas</button><a class="jump" href="#keys">Ir a puntos clave</a></div>
+  <article class="th"><p class="qtheme">Bloque ${esc(t.c.split('.')[0])} · Tema ${esc(t.c.split('.')[1])} del programa oficial · ${Math.max(1,Math.round((t.w||0)/150))} min de lectura</p><h2 class="tht">${esc(t.n)}</h2><div id="thx"><p class="note">Cargando el tema…</p></div></article>
+  <section class="keys" id="keys"><h2>Puntos clave para repasar</h2>${t.s.map(s=>`<h3>${esc(s.h)}</h3><ul>${s.i.map(x=>`<li>${md(x)}</li>`).join('')}</ul>`).join('')}</section>
+  <div class="bar"><button class="btn" data-tm="${t.t}">Tests: ${esc(tp?tp.n:'')}</button>${nx?`<button class="btn alt" data-th="${esc(nx.c)}">Siguiente: tema ${esc(nx.c)}</button>`:''}</div>`;loadTema(t.c);return}
+ app.innerHTML=`<p class="note">Los 58 temas del programa oficial de la GSI (BOE de 26/11/2026), con un resumen de cada uno. Al final de cada tema puedes hacer el test relacionado.</p>`+
+ R.map((r,bi)=>{const ts=TM.filter(x=>x.c.split('.')[0]===r);return `<h2>Bloque ${r}<small>${esc(DB.blocks[bi+1])}</small></h2><div class="list">${ts.map(t=>{const first=t.n.split(/\.\s/)[0].replace(/\.$/,'');const n=t.s.reduce((a,s)=>a+s.i.length,0);
+  return `<button class="row" data-th="${esc(t.c)}"><div><b>${esc(t.c.split('.')[1])}. ${esc(first)}</b><span>${Math.max(1,Math.round((t.w||0)/150))} min de lectura · ${n} puntos clave</span></div><span class="go">Leer</span></button>`}).join('')}</div>`}).join('')}
+const pct=qs=>{let ok=0,n=0;for(const q of qs){const x=st.stat[q.id];if(x){ok+=x.ok;n+=x.ok+x.ko}}return n?Math.round(ok*100/n):null};
+const offOf=t=>DB.questions.filter(q=>q.of&&q.t===t).concat(st.imp.filter(q=>q.t===t));
+function pracOf(t){const qs=DB.questions.filter(q=>!q.of&&q.t===t).sort((a,b)=>+a.id.slice(1)-+b.id.slice(1)),r=[];for(let i=0;i+30<=qs.length;i+=30)r.push(qs.slice(i,i+30));return r}
+const chunk=qs=>{const r=[];for(let i=0;i<qs.length;i+=30)r.push(qs.slice(i,i+30));return r};
+const meter=p=>p!=null?`<div class="meter"><i style="width:${p}%"></i></div>`:'';
+function renderTemas(){
+ if(tmSel!=null){const t=tmSel,off=offOf(t),pr=pracOf(t),po=pct(off);
+  app.innerHTML=`<div class="qtop"><button id="tmback">← Todos los temas</button></div><h2 class="tht">${esc(tname(t))}</h2>
+  <h2>Test oficial<small>Preguntas reales de los exámenes del INAP (2008-2025)</small></h2>`+
+  (off.length?`<div class="list">${chunk(off).map((qs,k)=>{const p=pct(qs);return `<button class="row" data-start="oficial" data-t="${t}" data-k="${k}"><div><b>Test oficial ${k+1}</b><span>${qs.length} preguntas${p!=null?` · ${p}% de acierto`:''}</span>${meter(p)}</div><span class="go">Empezar</span></button>`}).join('')}
+   <button class="row" data-start="oficialr" data-t="${t}"><div><b>Test completamente aleatorio</b><span>Las ${off.length} preguntas oficiales del tema, en orden aleatorio${po!=null?` · ${po}% de acierto`:''}</span>${meter(po)}</div><span class="go">Empezar</span></button></div>`:`<p class="note">Todavía no hay preguntas de examen oficial de este tema.</p>`)+
+  (t===99?'':`<h2>Tests de práctica<small>${pr.length} ${pr.length===1?'test':'tests'} de 30 preguntas preparados para este tema</small></h2><div class="list">${pr.map((qs,k)=>{const p=pct(qs);
+   return `<button class="row" data-start="prac" data-t="${t}" data-k="${k}"><div><b>Test ${k+1}</b><span>30 preguntas${p!=null?` · ${p}% de acierto`:''}</span>${meter(p)}</div><span class="go">Empezar</span></button>`}).join('')}</div>`);
+  return}
+ app.innerHTML=`<p class="note">Elige un tema. Dentro tienes el test oficial, con preguntas reales de los exámenes del INAP, y debajo los tests de práctica de 30 preguntas. Las que falles pasan a «Errores».</p>`+
+ blocksHtml(t=>{const no=offOf(t.id).length,np=pracOf(t.id).length,p=topicStats(t.id);
+  return `<button class="row" data-tm="${t.id}"><div><b>${esc(t.n)}</b><span>${no} ${no===1?'pregunta oficial':'preguntas oficiales'}${t.id===99?'':` · ${np} ${np===1?'test':'tests'} de práctica`}${p!=null?` · ${p}% de acierto`:''}</span>${meter(p)}</div><span class="go">Abrir</span></button>`})+
+ `<h2>Por bloque</h2><div class="bar">${[1,2,3,4].map(b=>`<button class="btn alt" data-start="bloque" data-b="${b}">Bloque ${['I','II','III','IV'][b-1]}</button>`).join('')}</div>`}
+
+function renderErrores(){
+ const tot=errCount();
+ if(!tot){app.innerHTML=`<div class="empty">No tienes preguntas falladas pendientes. Haz tests por temas o aleatorios y las que falles aparecerán aquí.</div>`;return}
+ app.innerHTML=`<p class="note">Cada test usa las preguntas que has fallado. Cuando aciertas una, sale de la lista.</p><div class="bar"><button class="btn" data-start="err">Repasar todas (${tot})</button></div>`+
+ blocksHtml(t=>{const n=errCount(t.id);if(!n)return'';
+  return `<button class="row" data-start="err" data-t="${t.id}"><div><b>${esc(t.n)}</b><span>${n} por repasar</span></div><span class="go">Repasar</span></button>`})}
+
+function renderAleatorio(){
+ app.innerHTML=`<p class="note">Preguntas al azar de todo el temario, como en el examen real.</p><h2>Número de preguntas</h2>
+ <div class="seg">${[30,50,100].map(n=>`<button data-size="${n}" aria-pressed="${size===n}">${n}</button>`).join('')}</div>
+ <button class="btn" data-start="rand">Empezar test</button>`}
+
+function renderImport(){
+ const srcs={};for(const q of st.imp){const k=q.src||'Pegadas a mano';srcs[k]=(srcs[k]||0)+1}
+ app.innerHTML=`<p class="note">La app ya trae ${DB.questions.filter(q=>q.of).length} preguntas de 14 exámenes del INAP (libre y promoción interna, 2008-2025), en cualquier navegador. Aquí puedes añadir otros exámenes: se guardan solo en este navegador y, si repiten preguntas que ya están, no se duplican.</p>
+ <h2>Exámenes oficiales en PDF<small>Selecciona a la vez todos los PDF que hayas descargado: cuestionarios y plantillas. La app los separa, los empareja y descarta lo que no sea un test (supuestos, escaneados, calendarios).</small></h2>
+ <label class="drop">Elegir PDF o TXT<input type="file" id="fall" accept="application/pdf,.pdf,text/plain,.txt" multiple></label>
+ <details class="alt"><summary>Pegar un examen en texto</summary>
+  <label>Nombre del examen<input type="text" id="fname" placeholder="Ej.: GSI promoción interna 2018"></label>
+  <label>Texto del cuestionario<textarea id="tq" placeholder="1. Enunciado…&#10;a) …&#10;b) …&#10;c) …&#10;d) …"></textarea></label>
+  <label>Respuestas (texto de la plantilla)<textarea id="tk" style="min-height:110px" placeholder="1. B  2. C  3. A …"></textarea></label>
+  <div class="bar"><button class="btn" id="readpaste">Leer texto</button></div>
+ </details>
+ <div class="msg" id="exmsg" role="status"></div>
+ <div id="preview"></div>
+ ${Object.keys(srcs).length?`<h2>Importadas<small>${st.imp.length} preguntas oficiales sin repetir${st.dup?` · ${st.dup} repetidas eliminadas`:''}</small></h2><div class="list">${Object.entries(srcs).map(([k,n])=>`<div class="row"><div><b>${esc(k)}</b><span>${n} preguntas</span></div><button class="go" data-delsrc="${esc(k)}">Borrar</button></div>`).join('')}</div>`:''}
+ <details class="alt"><summary>Añadir preguntas sueltas en texto</summary>
+ <pre>Tema: 11
+¿Qué cláusula filtra grupos en SQL?
+a) WHERE
+b) HAVING
+c) ORDER BY
+d) LIMIT
+Respuesta: b
+Explicación: opcional</pre>
+ <p class="note">Deja una línea en blanco entre preguntas. «Tema: N» se aplica a las siguientes hasta que pongas otro.</p>
+ <label>Tema por defecto<select id="deft">${DB.topics.map(t=>`<option value="${t.id}">${t.id}. ${esc(t.n)}</option>`).join('')}</select></label>
+ <textarea id="imptxt" placeholder="Pega aquí las preguntas"></textarea>
+ <div class="bar"><button class="btn" id="doimp">Añadir preguntas</button></div>
+ <div class="msg" id="impmsg" role="status"></div></details>`;
+ if(pend)renderPreview()}
+
+let pend=null,pdfReady=null;window.__imp={get pend(){return pend},set pend(v){pend=v},pdfText:f=>pdfText(f)};
+const loadJs=src=>new Promise((ok,ko)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=ko;document.head.appendChild(s)});
+function loadPdf(){if(!pdfReady){const b='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
+ pdfReady=loadJs(b+'pdf.min.js').then(()=>loadJs(b+'pdf.worker.min.js')).then(()=>{pdfjsLib.GlobalWorkerOptions.workerSrc=b+'pdf.worker.min.js'})}return pdfReady}
+async function pdfText(file,meta){await loadPdf();
+ const doc=await pdfjsLib.getDocument({data:new Uint8Array(await file.arrayBuffer())}).promise;let out=[],date=null;
+ try{const m=(await doc.getMetadata()).info.CreationDate||'';const d=m.match(/D:(\d{4})(\d\d)(\d\d)/);if(d)date=new Date(+d[1],d[2]-1,+d[3])}catch(e){}
+ for(let p=1;p<=doc.numPages;p++){const c=await(await doc.getPage(p)).getTextContent();
+  const it=c.items.filter(i=>i.str!==undefined).map(i=>({s:i.str,x:i.transform[4],y:i.transform[5],w:i.width||0}));
+  it.sort((a,b)=>Math.abs(b.y-a.y)>2?b.y-a.y:a.x-b.x);
+  let line='',ly=null,ex=null;
+  for(const i of it){if(ly!==null&&Math.abs(i.y-ly)>2){out.push(line);line='';ex=null}
+   if(ex!==null&&i.x-ex>1&&!line.endsWith(' ')&&!i.s.startsWith(' '))line+=' ';line+=i.s;ly=i.y;ex=i.x+i.w}
+  out.push(line)}
+ const text=out.join('\n');return meta?{text,date}:text}
+const NOISE=[/^p[aá]gina\s+\d+/i,/p[aá]gina\s+\d+\s+de\s+\d+\s*$/i,/^\d{1,3}$/,/no se permite la reproducci/i,/^cuestionario\s+\S+$/i,/^-\s*\d+\s*-$/,/^(única|unica)$/i];
+function splitOpts(l){if(!/^[a-dA-D]\s*\)/.test(l))return[l];const parts=l.split(/\s+(?=[a-dA-D]\)\s)/),out=[parts[0]];
+ for(let i=1;i<parts.length;i++){const prev='abcd'.indexOf(out[out.length-1][0].toLowerCase()),cur='abcd'.indexOf(parts[i][0].toLowerCase());
+  if(cur===prev+1)out.push(parts[i]);else out[out.length-1]+=' '+parts[i]}return out}
+function parseExam(txt){
+ const raw=txt.replace(/\r/g,'').split('\n').map(l=>l.replace(/\s+/g,' ').trim()).filter(l=>l&&!NOISE.some(r=>r.test(l)));
+ const lines=raw.flatMap(splitOpts);
+ let list=[],cur=null,res=false;
+ const mk=(n,t)=>({n,id:res?'R'+n:n,q:[t],o:[[],[],[],[]],k:-1});
+ const fin=()=>{if(cur&&cur.k===3)list.push(cur);cur=null};
+ for(const l of lines){
+  if(/^(preguntas\s+(adicionales\s+)?de\s+)?reserva\b/i.test(l)&&list.length>=3){fin();res=true;continue}
+  let m=l.match(/^(\d{1,3})\s*[\.\-\)]\s*(.*)$/),o=l.match(/^([a-dA-D])\s*[\)\.]\s*(.*)$/);
+  if(m){const n=+m[1];
+   if(cur&&((cur.k===3&&n>cur.n&&n<=cur.n+15)||(n===cur.n+1&&cur.k<3&&cur.k>=0))){fin();cur=mk(n,m[2]);continue}
+   if(n===1&&(!cur||cur.k===-1||cur.k===3)){if(cur&&cur.k===3)fin();if(!res&&list.length<3)list=[];cur=mk(n,m[2]);continue}
+   if(!cur&&!list.length){cur=mk(n,m[2]);continue}}
+  if(o&&cur){const k='abcd'.indexOf(o[1].toLowerCase());if(k===cur.k+1){cur.k=k;cur.o[k]=[o[2]];continue}}
+  if(cur){if(cur.k>=0)cur.o[cur.k].push(l);else cur.q.push(l)}}
+ fin();
+ return list.map(c=>({n:c.id,q:c.q.join(' ').trim(),o:c.o.map(x=>x.join(' ').trim())})).filter(c=>c.q&&c.o.every(Boolean))}
+function parseKey(txt){const k={};const ri=txt.search(/reserva/i);
+ const scan=(t,pre)=>{const re=/(?:^|[^\d\/])(\d{1,3})\s*[\.\-:\)]?\s*(A|B|C|D|ANULADA)(?![A-Za-zÁÉÍÓÚáéíóúñ])/gi;let m;
+  while(m=re.exec(t)){const n=+m[1];const id=pre?'R'+n:n;if(n>0&&n<=200&&!(id in k))k[id]=m[2].toUpperCase()==='ANULADA'?-1:'ABCD'.indexOf(m[2].toUpperCase())}};
+ if(ri>0){scan(txt.slice(0,ri),false);scan(txt.slice(ri),true)}else scan(txt,false);return k}
+const KW={1:'constitucion,cortes generales,congreso,senado,diputados,senadores,gobierno,tribunal constitucional,corona,rey,mocion de censura,cuestion de confianza,defensor del pueblo,decreto-ley,ley organica,titulo preliminar',2:'transparencia,buen gobierno,acceso a la informacion,igualdad,genero,violencia de genero,lgtbi,discriminacion,personas trans,publicidad activa',3:'procedimiento administrativo,39/2015,40/2015,30/1992,recurso de alzada,reposicion,silencio administrativo,interesados,notificacion,organos colegiados,convenios,nulidad,anulabilidad,plazos,revision de oficio,responsabilidad patrimonial',4:'proteccion de datos,rgpd,2016/679,15/1999,3/2018,delegado de proteccion,agencia espanola de proteccion,datos personales,datos de caracter personal,responsable del tratamiento',5:'firma electronica,eidas,910/2014,59/2003,6/2020,certificado,sello electronico,cl@ve,codigo seguro de verificacion,autofirma,xades,pades,cades,ocsp,servicios de confianza,dnie,identificacion electronica',6:'esquema nacional de seguridad,311/2022,3/2010,esquema nacional de interoperabilidad,4/2010,ccn,magerit,pilar,red sara,norma tecnica de interoperabilidad,ccn-cert,ccn-stic,categoria de seguridad',7:'reglamento de inteligencia artificial,2024/1689,aesia,sistemas de alto riesgo,riesgo inaceptable',8:'cloud,nube,iaas,paas,saas,procesador,cpu,memoria cache,cache,risc,cisc,von neumann,arquitectura de computadores,dma,registro,bus,microprocesador',9:'sistema operativo,procesos,hilos,thread,planificacion,interbloqueo,semaforo,paginacion,memoria virtual,kernel,linux,unix,windows,chmod,inodo,fork,planificador',10:'lenguaje de programacion,java,python,c++,compilador,interprete,orientado a objetos,orientacion a objetos,herencia,polimorfismo,encapsulamiento,funcional,prolog,lisp',11:'sql,select,join,transaccion,acid,base de datos relacional,sgbd,clave primaria,clave ajena,clave foranea,indice,vista,trigger,disparador,group by,having,procedimiento almacenado',12:'data warehouse,almacen de datos,olap,data mart,cuadro de mando,business intelligence,inteligencia de negocio,etl,mineria de datos,data mining,kimball,inmon,cubo',13:'docker,contenedor,contenedores,kubernetes,microservicio,microservicios,pod,orquestacion',14:'tcp,udp,ipv4,ipv6,modelo osi,dns,dhcp,arp,icmp,subred,mascara,direccion ip,protocolo ip,capa de transporte,capa de red',15:'cifrado,criptograf,aes,rsa,funcion hash,sha,malware,ransomware,phishing,vulnerabilidad,ataque,inyeccion,xss,27001,27002,clave publica,clave privada,virus,troyano',16:'software libre,licencia,gpl,copyleft,propiedad intelectual,codigo abierto,open source,fuentes abiertas,eupl,patente,reutilizacion',17:'documento electronico,expediente electronico,archivo electronico,registro electronico,metadatos,digitalizacion,gestion documental,copia autentica,pdf/a,archivo',18:'aprendizaje automatico,machine learning,red neuronal,redes neuronales,deep learning,aprendizaje supervisado,no supervisado,modelo de lenguaje,inteligencia artificial',19:'ciclo de vida,metrica,cascada,espiral,scrum,metodologia agil,metodologias agiles,kanban,sprint,extreme programming,prototipado,manifiesto agil',20:'proyecto,pert,gantt,camino critico,puntos de funcion,cocomo,estimacion,valor ganado,pmbok,holgura,planificacion de proyectos',21:'requisito,requisitos,uml,caso de uso,casos de uso,diagrama de clases,diagrama de secuencia,actor,include,extend,modelado,diagrama de actividad,diagrama de estados',22:'normalizacion,forma normal,entidad-relacion,entidad relacion,modelo e/r,pila,cola,arbol,arboles,grafo,ordenacion,quicksort,complejidad,algoritmo,busqueda binaria,lista enlazada',23:'pruebas,prueba de,calidad del software,cmmi,25010,9126,integracion continua,devops,git,refactorizacion,caja blanca,caja negra,jenkins,cobertura,complejidad ciclomatica',24:'http,rest,soap,json,xml,html,javascript,servlet,jakarta,java ee,j2ee,.net,mvc,patron de diseno,servicios web,web services,css,wsdl,ajax,applet,jsp',25:'accesibilidad,wcag,usabilidad,1112/2018,1494/2007,discapacidad,ergonomia,unes-en 301 549,301 549',26:'big data,hadoop,nosql,mongodb,cassandra,spark,mapreduce,teorema cap,data lake,hdfs',27:'itil,incidencia,incidente,copia de seguridad,copias de seguridad,backup,monitorizacion,snmp,directorio activo,active directory,ldap,administracion de sistemas,sla,cmdb,gestion de servicios',28:'raid,san,nas,almacenamiento,cpd,centro de proceso de datos,virtualizacion,hipervisor,alta disponibilidad,cluster,iscsi,fibre channel,maquina virtual',29:'red de area local,lan,ethernet,802.3,802.11,wifi,wi-fi,vlan,switch,conmutador,cableado,fibra optica,inalambrica,inalambricas,spanning tree,token ring,csma',30:'router,encaminador,enrutamiento,encaminamiento,ospf,bgp,rip,mpls,wan,sd-wan,frame relay,adsl,ftth,xdsl,atm,sdh',31:'cortafuegos,firewall,dmz,vpn,ipsec,ids,ips,proxy,perimetral,ddos,denegacion de servicio',32:'correo electronico,smtp,imap,pop3,voip,sip,telefonia,movil,moviles,5g,4g,lte,gsm,umts,videoconferencia,iot,internet de las cosas,mdm'};
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const KWR=Object.fromEntries(Object.entries(KW).map(([t,l])=>[t,l.split(',').map(k=>new RegExp('(^|[^a-z0-9])'+k.replace(/[.*+?^${}()|[\]\\\/]/g,'\\$&')+(k.length<5?'($|[^a-z0-9])':''),'g'))]));
+const OVR={"8hy3ic":17,"1t5q4f":8,"v7tsma":32,"as95k7":20,"7iazmq":24,"u1iz3s":19,"4icwwm":24,"1fstw5y":27,"d7ax6a":30,"1xi4l1w":14,"1claup1":28,"jaxrcj":14,"zc8wmt":30,"urizgl":32,"tna4x7":32,"wo855f":32,"19r63jf":23,"1kvq274":3,"1bgpxvr":8,"wr74gs":23,"9wd4sb":12,"8drsz5":12,"1mlwzb2":17,"n98v90":24,"sgqdnj":23,"1xx93hq":23,"t7pz5r":9,"1g4031m":11,"1hbif9g":27,"1snf8qn":28,"19t3sxi":15,"erit48":32,"ujnp8c":30,"7h0gon":32,"1rn3k31":32,"v98om8":32,"1r6e8rz":2,"1g2yi8n":17,"o3q95w":8,"12kn3zj":8,"xkqcky":10,"1k3fmne":12,"17nrlmh":9,"6bxf4s":30,"1mzyzwl":6,"1yn10bb":12,"1bn0tu9":8,"tqcy3":29,"vqa26a":29,"1cplbsn":15,"m5ldrc":30,"14vcp3e":14,"g7bbgk":6,"31ipuz":28,"1rr7k90":10,"z8fj9b":13,"176xrk5":24,"1c7277g":27,"1e2ssgm":32,"u9owfn":18,"1mg01ac":2,"11c32aa":20,"1mv5ql0":8,"5mja1g":21,"6v9wis":21,"1haunxj":23,"mzj25":23,"38lg45":11,"s5ic54":23,"5nh3co":29,"1ex2ei9":29,"1cl99yj":32,"qd7ipl":30,"4wwdn4":2,"dviz10":19,"1rsbxz7":11,"19geoz2":19,"1yrx3bn":24,"2tz7ab":24,"65f6xu":25,"d4ju8f":22,"13yvzrj":24,"cypg2j":32,"1j59krc":17,"14falb6":22,"jjcbac":23,"8k0cqv":29,"1k1ukol":32,"efwoh":28,"1r40ib9":2,"1bxoaye":24,"1nrbjuo":27,"1dh3kd1":10,"1pb98f1":10,"1vp7pk4":26,"16l32qs":29,"v1jhy3":32,"mfg4gj":6,"1d5f9py":2,"n5hg9x":8,"1f1rtqe":22,"59pjub":23,"1wbypfn":32,"4eublv":32,"emclr6":1,"y6b2vu":5,"1wnp55d":9,"kg2dwb":15,"19kcqgv":27,"1h8nqrm":15,"qxk9ml":19,"5rhp7f":21,"1qfr3vf":21,"116nmtr":24,"11v6oh5":8,"12etniz":23,"10zk17a":15,"1x3f6hq":8,"y8v9yg":30,"vxapgc":14,"ztkgsy":30,"4dme1n":32,"drf4gk":32,"19ehody":29,"2ay9fd":32,"nomg4q":29,"1i2q17s":16,"k5ftlr":4,"p8yfg":9,"1rf9q5e":27,"5cod9j":8,"1pd776y":8,"qkw84a":24,"sd4wm5":10,"nsgg9b":24,"1rno2pg":21,"146h3h2":22,"1fwpzw0":21,"1xkyi2b":22,"u4xcqf":23,"yj2e2q":27,"1f2yctq":14,"4pt94n":24,"14g0kdc":32,"jjjrul":32,"16axoea":32,"1kfxdvt":30,"1d6aorz":29,"114tvut":15,"bszvic":2,"1kslmhf":17,"1ry9s6a":17,"1vm9d4b":8,"1wm9gzg":9,"j4vxiu":24,"q8epjw":11,"nckg3n":32,"1rn2bh8":32,"kpi4kp":24,"1trev0h":24,"1wqjd3q":23,"1lru539":22,"1539l8c":21,"1amn993":27,"nvngfm":27,"45wy4v":23,"kk5kgy":25,"7okwgs":17,"1iy3yas":10,"1ivtzdc":19,"179i4jr":23,"4y32g1":9,"jkm7af":30,"qx7dg2":30,"13w6coe":29,"di9dv5":29,"1szitji":30,"1ybrvov":14,"1rcgwgr":28,"5caura":30,"lnpbht":30,"1lmm75x":24,"1i48ghl":29,"kj4rky":32,"17vgr8r":32,"olvm8v":17,"1kg6e8w":16,"1h95zg9":3,"acinr9":8,"13s1tnl":8,"zofcyj":9,"ioinrb":21,"menfju":22,"1tn2h9x":22,"13ahmko":22,"hrwibi":22,"dad08e":21,"ylmsyg":22,"109sjrf":22,"q9qt":25,"zefoxf":23,"viompk":11,"1jixxmw":15,"y91py5":23,"1phcsl3":29,"dus1rq":28,"1syx5oc":8,"hksohl":30,"dm4tpy":30,"1famemv":30,"10cd81j":32,"zvjz0z":32,"1ucfu5f":32,"xx1vrm":32,"18s6rwx":29,"wmy5dd":17,"7rufuh":16,"wuk18a":2,"7ts4kn":14,"l3yqyt":9,"dh5wyj":8,"ifkztf":24,"q5jkdh":23,"4znc32":25,"1m5nfzq":9,"sgjiyf":27,"17q7oqi":11,"1vepys7":29,"1rmt6yx":32,"kd73i2":32,"5wxktm":32,"1pjey46":30,"zx2451":9,"1qbf7kk":24,"ph77mq":16,"j8bd2i":4,"137p1pa":5,"1p9men4":3,"wn0cn":8,"1s8cety":8,"12v4xgf":14,"bsxstw":19,"1hpbncx":23,"i3hlin":11,"gfz3vr":17,"1ix4w4u":10,"1ivfs5a":28,"e6hk0u":27,"1fmleag":30,"1fi2l8t":14,"1sq8mx7":14,"1j0m202":32,"1pfj3za":8};
+const qh=s=>{s=norm(s).replace(/[^a-z0-9]/g,'');let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(36)};
+const dkey=q=>qh(q.q+'|'+q.o.join('|'));
+function dedupe(){const BK=new Map(DB.questions.filter(q=>q.of).map(q=>[dkey(q),q.id])),seen=new Set(),keep=[];let rm=0,mv=0;const yr=q=>{const m=(q.src||'').match(/(20\d\d)/);return m?+m[1]:0};
+ for(const q of [...st.imp].sort((a,b)=>yr(b)-yr(a))){const k=dkey(q);
+  if(BK.has(k)){const b=BK.get(k);if(st.err[q.id])st.err[b]=1;const x=st.stat[q.id];if(x){const y=st.stat[b]||{ok:0,ko:0};st.stat[b]={...y,ok:y.ok+x.ok,ko:y.ko+x.ko}}delete st.err[q.id];delete st.stat[q.id];mv++;continue}
+  if(seen.has(k)){rm++;delete st.err[q.id];delete st.stat[q.id];continue}seen.add(k);keep.push(q)}
+ if(rm||mv){const ids=new Set(keep.map(q=>q.id));st.imp=st.imp.filter(q=>ids.has(q.id));if(rm)st.dup=(st.dup||0)+rm;save()}return rm+mv}
+function classify(q,def){const o=OVR[qh(q.q)];if(o)return{t:o,sure:true};
+ const s=' '+norm(q.q+' '+q.o.join(' '))+' ';let best=def,bs=0;
+ for(const t in KWR){let sc=0;for(const r of KWR[t]){r.lastIndex=0;const m=s.match(r);if(m)sc+=m.length}if(sc>bs){bs=sc;best=+t}}return{t:best,sure:bs>0}}
+
+
+
+const STOP=new Set('cuestionario cuestionarios plantilla plantillas respuestas respuesta definitiva provisional prov gsi pdf ejer ejercicio 1er 1ej primer de del la el y vimprenta plant cues cuest inap'.split(' '));
+const toks=n=>norm(n).replace(/\.pdf$/,'').split(/[^a-z0-9]+/).filter(t=>t&&!STOP.has(t)&&!/^[a-z0-9]{10,}$/.test(t));
+function turno(name,txt){const h=norm(name+' '+txt.slice(0,1500));
+ if(/promocion interna|gsi[-_ ]?pi\b|gsi-p_|[-_]pi[-_.]|gsi[-_]p[-_]/.test(h))return'PI';
+ if(/ingreso libre|acceso libre|gsi[-_ ]?li?\b|gsi-l[-_.]|[-_]li[-_.]/.test(h))return'L';return''}
+function yearOf(name,txt){let m=norm(txt.slice(0,2500)).match(/oferta de empleo publico (?:de |del )?(?:los anos )?(20\d\d)/);if(m)return+m[1];
+ m=name.match(/(20[0-3]\d)/);if(m)return+m[1];m=name.match(/oep[-_ ]?(\d\d)(?!\d)/i);if(m)return 2000+ +m[1];return null}
+async function readAll(files){const msg=document.getElementById('exmsg');const res=[];
+ for(const [n,f] of files.entries()){msg.textContent=`Leyendo ${n+1} de ${files.length}: ${f.name}`;
+  try{const {text,date}=f.text!==undefined&&typeof f.text==='string'?{text:f.text,date:null}:/\.txt$/i.test(f.name)?{text:await f.text(),date:null}:await pdfText(f,true);const qs=parseExam(text),key=parseKey(text),nk=Object.keys(key).length;
+   const isKey=nk>=20&&qs.length<20;
+   const kind=isKey?'key':qs.length>=20?'exam':'skip';
+   res.push({f:f.name,kind,qs,key,nk,date,tur:turno(f.name,text),yr:yearOf(f.name,text),prov:/provisional/i.test(text.slice(0,300)),why:!text.trim()?'escaneado, sin texto':'no es un test'})}
+  catch(e){res.push({f:f.name,kind:'skip',why:'no se pudo leer'})}}
+ const exams=res.filter(r=>r.kind==='exam'),keys=res.filter(r=>r.kind==='key'),used=new Set();
+ const score=(e,k)=>{if(e.tur&&k.tur&&e.tur!==k.tur)return-99;let sc=0;
+  if(e.yr&&k.yr)sc+=e.yr===k.yr?6:-6;
+  else if(!e.yr&&k.yr)sc-=3;else if(!e.yr&&!k.yr)sc+=2;
+  if(e.date&&k.date){const d=Math.abs(e.date-k.date)/864e5;sc+=d<7?4:d<45?2:-2}
+  const a=new Set(toks(e.f));for(const t of toks(k.f))if(a.has(t))sc+=1.5;
+  const ids=[...new Set(e.qs.map(q=>q.n))],cov=ids.filter(n=>n in k.key).length/ids.length;sc+=cov>.95?1:-4;return sc};
+ const pairs=[];for(const e of exams)for(const k of keys)pairs.push([score(e,k),e,k]);pairs.sort((a,b)=>b[0]-a[0]);
+ for(const [sc,e,k] of pairs){if(sc<=0||e.k||used.has(k))continue;e.k=k;used.add(k)}
+ for(const e of exams){const y=e.yr||(e.k&&e.k.yr)||(e.date&&e.date.getFullYear());e.name=`GSI ${e.tur==='PI'?'promoción interna':e.tur==='L'?'libre':''} ${y||''}`.replace(/\s+/g,' ').trim()}
+ const seen={};for(const e of exams){seen[e.name]=(seen[e.name]||0)+1;if(seen[e.name]>1)e.name+=' ('+seen[e.name]+')'}
+ pend={exams,keys,skip:res.filter(r=>r.kind==='skip')};msg.textContent='';renderPreview()}
+
+function renderPreview(){const el=document.getElementById('preview');if(!el||!pend)return;
+ const {exams,keys,skip}=pend;
+ const ok=exams.filter(e=>e.k);
+ el.innerHTML=`<h2>${exams.length} exámenes y ${keys.length} plantillas encontrados</h2>
+ <p class="note">Comprueba que cada examen tiene su plantilla. Si alguno está mal emparejado, cámbialo en el desplegable.</p>
+ <div class="pv">${exams.map((e,i)=>{const n=e.k?e.qs.filter(q=>e.k.key[q.n]>=0).length:0;
+  return `<div class="pvr"><div><b>${esc(e.name)}</b><br><small class="note">${esc(e.f)} · ${e.qs.length} preguntas${e.k?` · ${n} con respuesta${e.k.prov?' · plantilla provisional':''}`:''}</small></div>
+  <select data-pk="${i}" aria-label="Plantilla de ${esc(e.name)}"><option value="">Sin plantilla (no se importa)</option>${keys.map((k,j)=>`<option value="${j}" ${e.k===k?'selected':''}>${esc(k.f)}</option>`).join('')}</select></div>`}).join('')}</div>
+ ${skip.length?`<p class="note">Descartados: ${skip.map(r=>esc(r.f)+' ('+r.why+')').join(' · ')}</p>`:''}
+ <div class="bar"><button class="btn" id="addexam" ${ok.length?'':'disabled'}>Importar ${ok.length} exámenes</button><button class="btn alt" id="cancelexam">Descartar</button></div>`}
+
+
+function parseImport(txt,def){
+ const out=[],bad=[];let cur=def;
+ for(const chunk of txt.replace(/\r/g,'').split(/\n\s*\n/)){
+  let lines=chunk.split('\n').map(s=>s.trim()).filter(Boolean);if(!lines.length)continue;
+  const tm=lines[0].match(/^tema\s*:?\s*(\d+)/i);
+  if(tm){const n=+tm[1];if(DB.topics.some(t=>t.id===n))cur=n;lines=lines.slice(1);if(!lines.length)continue}
+  const q=[],o=[];let a=-1,e='';
+  for(const l of lines){let m;
+   if(m=l.match(/^([a-d])[\)\.\-]\s*(.+)$/i))o["abcd".indexOf(m[1].toLowerCase())]=m[2];
+   else if(m=l.match(/^(respuesta|r|correcta|soluci[oó]n)\s*:?\s*([a-d])\b/i))a="abcd".indexOf(m[2].toLowerCase());
+   else if(m=l.match(/^explicaci[oó]n\s*:\s*(.+)$/i))e=m[1];
+   else if(!o.length)q.push(l.replace(/^\d+[\.\)\-]\s*/,''));}
+  if(q.length&&o.filter(Boolean).length===4&&a>=0)out.push({id:'i'+Date.now().toString(36)+out.length,t:cur,q:q.join(' '),o,a,e});
+  else bad.push(q.join(' ').slice(0,60)||lines[0].slice(0,60));
+ }
+ return{out,bad}}
+
+function start(kind,el){
+ let pool,title;
+ if(kind==='tema'){const t=+el.dataset.t;pool=shuf(all().filter(q=>q.t===t)).slice(0,30);title=tname(t)}
+ else if(kind==='oficial'){const t=+el.dataset.t,k=+el.dataset.k;pool=(chunk(offOf(t))[k]||[]).slice();title=`${tname(t)} · Test oficial ${k+1}`}
+ else if(kind==='oficialr'){const t=+el.dataset.t;pool=shuf(offOf(t).slice());title=tname(t)+' · Oficial aleatorio'}
+ else if(kind==='prac'){const t=+el.dataset.t,k=+el.dataset.k;pool=shuf((pracOf(t)[k]||[]).slice());title=`${tname(t)} · Test ${k+1}`}
+ else if(kind==='bloque'){const b=+el.dataset.b;const ids=new Set(DB.topics.filter(t=>t.b===b).map(t=>t.id));pool=shuf(all().filter(q=>ids.has(q.t))).slice(0,30);title='Bloque '+['I','II','III','IV'][b-1]}
+ else if(kind==='err'){const t=el.dataset.t?+el.dataset.t:null;pool=shuf(all().filter(q=>st.err[q.id]&&(t==null||q.t===t)));title=t?'Errores · '+tname(t):'Todos los errores'}
+ else{pool=shuf(all()).slice(0,size);title='Test aleatorio'}
+ if(!pool.length)return;
+ quiz={kind,title,items:pool.map(q=>{const ord=shuf([0,1,2,3]);return{q,ord,pick:null}}),i:0,done:false};
+ render();scrollTo(0,0)}
+
+function renderQuiz(){
+ if(quiz.done)return renderResult();
+ const it=quiz.items[quiz.i],q=it.q,n=quiz.items.length,ans=it.pick!=null;
+ const ok=quiz.items.filter(x=>x.pick!=null&&x.ord[x.pick]===x.q.a).length,ko=quiz.items.filter(x=>x.pick!=null&&x.ord[x.pick]!==x.q.a).length;
+ app.innerHTML=`<div class="qtop"><button id="quit">← Salir</button><span>${quiz.i+1} de ${n} · <span style="color:var(--ok)">${ok} bien</span> · <span style="color:var(--ko)">${ko} mal</span></span></div>
+ <div class="track"><i style="width:${(quiz.i+(ans?1:0))*100/n}%"></i></div>
+ <p class="qtheme">${quiz.title===tname(q.t)?esc(quiz.title):esc(tname(q.t))}${q.src?' · '+esc(q.src):''}</p>
+ <p class="qtext">${esc(q.q)}</p>
+ <div class="opts">${it.ord.map((oi,k)=>{let c='';if(ans){if(oi===q.a)c='ok';else if(k===it.pick)c='ko';else c='dim'}
+  return `<button class="opt ${c}" data-k="${k}" ${ans?'disabled':''}><span class="bub">${'ABCD'[k]}</span><span>${esc(q.o[oi])}</span></button>`}).join('')}</div>
+ ${ans?(()=>{const good=it.ord[it.pick]===q.a;const L='ABCD'[it.ord.indexOf(q.a)];
+  return `<div class="fb ${good?'ok':'ko'}" role="status"><strong>${good?'Correcta':'Incorrecta: la buena es la '+L}</strong>${esc(q.e||'')}</div>
+  <div class="next"><button class="btn" id="nextq">${quiz.i+1<n?'Siguiente':'Ver resultado'}</button></div>`})():''}`;
+ if(ans)document.getElementById('nextq').focus()}
+
+function pick(k){const it=quiz.items[quiz.i];if(it.pick!=null)return;it.pick=k;
+ const q=it.q,good=it.ord[k]===q.a;const s=st.stat[q.id]||(st.stat[q.id]={ok:0,ko:0});good?s.ok++:s.ko++;
+ if(!good)st.err[q.id]=1;else if(quiz.kind==='err')delete st.err[q.id];
+ save();render()}
+
+function renderResult(){
+ const n=quiz.items.length,ok=quiz.items.filter(x=>x.ord[x.pick]===x.q.a).length,ko=n-ok;
+ const net=Math.max(0,ok-ko/3),nota=(net*10/n).toFixed(1).replace('.',',');
+ app.innerHTML=`<p class="qtheme">${esc(quiz.title)}</p>
+ <div class="slab"><div class="big">${ok}/${n}</div><div><b>Nota con penalización: ${nota} sobre 10</b><p>Cada fallo resta un tercio de acierto, como en el examen. ${ko} fallos${quiz.kind==='err'?`; quedan ${errCount()} por repasar.`:' pasan a «Errores».'}</p></div></div>
+ <div class="bar"><button class="btn" id="again">Repetir</button><button class="btn alt" id="back">Volver</button></div>
+ <div class="rev">${quiz.items.map(x=>{const g=x.ord[x.pick]===x.q.a;return `<details class="${g?'ok':''}"><summary>${esc(x.q.q)}</summary><p>Correcta: ${esc(x.q.o[x.q.a])}${g?'':` · Marcaste: ${esc(x.q.o[x.ord[x.pick]])}`}${x.q.e?'<br>'+esc(x.q.e):''}</p></details>`}).join('')}</div>`}
+
+document.getElementById('nav').addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(b)setView(b.dataset.v)});
+app.addEventListener('click',e=>{
+ const th=e.target.closest('[data-th]');if(th){view='teoria';thTopic=th.dataset.th;for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-current',b.dataset.v==='teoria');render();return scrollTo(0,0)}
+ const tm=e.target.closest('[data-tm]');if(tm){view='temas';quiz=null;thTopic=null;tmSel=+tm.dataset.tm;for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-current',b.dataset.v==='temas');render();return scrollTo(0,0)}
+ const s=e.target.closest('[data-start]');if(s)return start(s.dataset.start,s);
+ const z=e.target.closest('[data-size]');if(z){size=+z.dataset.size;return render()}
+ const o=e.target.closest('.opt');if(o&&!o.disabled)return pick(+o.dataset.k);
+ const id=e.target.id;
+ if(id==='nextq'){if(quiz.i+1<quiz.items.length)quiz.i++;else quiz.done=true;render();scrollTo(0,0)}
+ else if(id==='quit'){if(quiz.items.some(x=>x.pick!=null)){quiz.items=quiz.items.filter(x=>x.pick!=null);quiz.done=true}else quiz=null;render()}
+ else if(id==='back'){quiz=null;render();scrollTo(0,0)}
+ else if(id==='tmback'){tmSel=null;render();scrollTo(0,0)}
+ else if(id==='thback'){thTopic=null;render();scrollTo(0,0)}
+ else if(id==='again'){const k=quiz.kind;const items=quiz.items.map(x=>x.q);
+  if(k==='err'){const ids=new Set(items.map(q=>q.id));const left=all().filter(q=>ids.has(q.id)&&st.err[q.id]);if(!left.length)return setView('errores');quiz={kind:k,title:quiz.title,items:shuf(left).map(q=>({q,ord:shuf([0,1,2,3]),pick:null})),i:0,done:false}}
+  else quiz={kind:k,title:quiz.title,items:shuf(items).map(q=>({q,ord:shuf([0,1,2,3]),pick:null})),i:0,done:false};
+  render();scrollTo(0,0)}
+ else if(id==='doimp'){const r=parseImport(document.getElementById('imptxt').value,+document.getElementById('deft').value);
+  st.imp=st.imp.concat(r.out);save();const m=`${r.out.length} preguntas añadidas.`+(r.bad.length?` ${r.bad.length} no se pudieron leer (revisa que tengan 4 opciones a-d y la línea «Respuesta: x»): ${r.bad.slice(0,3).map(s=>'«'+s+'…»').join(', ')}`:'');
+  render();const im=document.getElementById('impmsg');im.closest('details').open=true;im.textContent=m}
+ else if(id==='readpaste'){const tq=document.getElementById('tq').value,tk=document.getElementById('tk').value,nm=document.getElementById('fname').value.trim()||'Examen pegado';
+  if(!tq.trim()){document.getElementById('exmsg').textContent='Pega el texto del cuestionario.';return}
+  readAll([{name:nm,text:tq},{name:nm+' (respuestas)',text:tk}]).then(()=>{if(pend&&pend.exams.length===1){pend.exams[0].name=nm;if(!pend.exams[0].k&&pend.keys.length===1)pend.exams[0].k=pend.keys[0];renderPreview()}})}
+ else if(id==='cancelexam'){pend=null;render()}
+ else if(id==='addexam'){let tot=0,un=0;const names=[];
+  for(const e of pend.exams){if(!e.k)continue;const base='x'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+   const items=e.qs.filter(q=>e.k.key[q.n]>=0).map((q,i)=>{const c=classify(q,99);if(!c.sure)un++;return{id:base+i,t:c.t,q:q.q,o:q.o,a:e.k.key[q.n],e:'',src:e.name}});
+   st.imp=st.imp.filter(q=>q.src!==e.name).concat(items);tot+=items.length;names.push(e.name)}
+  save();const rmd=dedupe();pend=null;render();document.getElementById('exmsg').textContent=`${tot-rmd} preguntas importadas de ${names.length} exámenes${rmd?` (${rmd} repetidas con otros exámenes no se han duplicado)`:''}.${un?` ${un} no encajaban claramente en ningún tema: están en «Sin tema asignado».`:''}`}
+ else if(e.target.dataset.delsrc!=null){const k=e.target.dataset.delsrc;const ids=new Set(st.imp.filter(q=>(q.src||'Pegadas a mano')===k).map(q=>q.id));
+  for(const x in st.err)if(ids.has(x))delete st.err[x];for(const x in st.stat)if(ids.has(x))delete st.stat[x];st.imp=st.imp.filter(q=>!ids.has(q.id));save();render()}
+});
+app.addEventListener('change',e=>{
+ if(e.target.id==='fall'){const fs=[...e.target.files];if(fs.length)readAll(fs);return}
+ if(!pend)return;const d=e.target.dataset;
+ if(d.pk!=null){const ex=pend.exams[+d.pk],v=e.target.value;const k=v===''?null:pend.keys[+v];
+  for(const o of pend.exams)if(o!==ex&&o.k===k&&k)o.k=null;ex.k=k;renderPreview()}});
+document.addEventListener('keydown',e=>{if(!quiz||quiz.done||/TEXTAREA|SELECT/.test(e.target.tagName))return;
+ const k='abcd1234'.indexOf(e.key.toLowerCase());const it=quiz.items[quiz.i];
+ if(k>=0&&it.pick==null)pick(k%4);else if(e.key==='Enter'&&it.pick!=null){const b=document.getElementById('nextq');if(b&&document.activeElement!==b)b.click()}});
+
+fetch('questions.json').then(r=>r.json()).then(d=>{DB=d;{let ch=0;for(const q of st.imp)if(q.t===99){const o=OVR[qh(q.q)];if(o){q.t=o;ch++}}if(ch)save()}dedupe();DB.topics.push({id:99,b:0,n:'Sin tema asignado'});render()}).catch(()=>{app.innerHTML='<div class="empty">No se pudieron cargar las preguntas. Recarga la página.</div>'});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+## III.12
+### 7. Profundización: desarrollo web y API
+- **Evolución de la web:** web 1.0 estática, **web 2.0** participativa, **web 3.0** semántica o descentralizada, y el **W3C** y el **WHATWG** como organismos de estándares.
+- **Arquitecturas de renderizado:**
+  - **MPA** (aplicación de varias páginas);
+  - **SPA** (React, Angular, Vue);
+  - **SSR** (renderizado en servidor), **SSG** (generación estática) e ISR;
+  - hidratación y *frameworks* *meta* como **Next.js**, Nuxt y SvelteKit.
+- **CSS moderno:** modelo de caja, especificidad y cascada, **Flexbox** (una dimensión), **Grid** (dos dimensiones), ***media queries*** y *container queries*, variables CSS y preprocesadores (Sass). El enfoque *mobile first* parte del diseño para móvil.
+- **JavaScript:**
+  - estándar **ECMAScript** (ES6/ES2015: `let`, `const`, funciones flecha, clases, módulos, promesas);
+  - `async`/`await`;
+  - el bucle de eventos (*event loop*);
+  - la API **fetch**;
+  - **TypeScript** (superconjunto tipado);
+  - **WebAssembly**, que ejecuta código compilado en el navegador.
+- **HTTP:**
+  - **métodos seguros** (GET, HEAD, OPTIONS) e **idempotentes** (GET, PUT, DELETE, HEAD, OPTIONS); **POST no es idempotente**;
+  - **familias de códigos de estado:** 1xx informativos, 2xx éxito, 3xx redirección, 4xx error del cliente y 5xx error del servidor;
+  - **cabeceras:** Content-Type, Accept, Authorization, Cache-Control, ETag, Set-Cookie y las de CORS (Access-Control-Allow-Origin);
+  - **versiones:** HTTP/1.1 (conexiones persistentes), **HTTP/2** (binario, multiplexación, compresión de cabeceras HPACK) y **HTTP/3** (sobre QUIC).
+- **REST:**
+  - restricciones de Fielding (2000): cliente-servidor, **sin estado**, cacheable, **interfaz uniforme** (recursos identificados por URI, representaciones, mensajes autodescriptivos y **HATEOAS**), sistema en capas y código bajo demanda (opcional);
+  - **modelo de madurez de Richardson**: nivel 0 (una sola URI), 1 (recursos), 2 (verbos HTTP) y 3 (hipermedia).
+- **Gestión de API:** **OpenAPI 3** (antes Swagger), **versionado** de la API (en la URI o en las cabeceras), paginación, limitación de peticiones (*rate limiting*) y pasarelas de API (Kong, Apigee, WSO2).
+- **Seguridad web:**
+  - **OWASP Top 10** (edición de 2021; en 2025 se publicó una revisión que reordena la lista e incorpora los fallos de la cadena de suministro del software): control de acceso roto, fallos criptográficos, inyección, diseño inseguro, configuración incorrecta, componentes vulnerables, fallos de identificación y autenticación, fallos de integridad del software y de los datos, fallos de registro y monitorización, y **SSRF**;
+  - cabeceras de seguridad: **CSP**, **HSTS**, X-Frame-Options y X-Content-Type-Options;
+  - *cookies* con los atributos `Secure`, `HttpOnly` y `SameSite`;
+  - **JWT** (cabecera, carga útil y firma, en Base64URL);
+  - **OAuth 2.0** (roles de propietario del recurso, cliente, servidor de autorización y servidor de recursos; el flujo de código de autorización con **PKCE**) y **OpenID Connect** (añade el *ID token*).
+- **Internacionalización (i18n) y localización (l10n):** **Unicode** y **UTF-8**, etiquetas de idioma **BCP 47** (es-ES), formatos de fecha y número (CLDR), textos externalizados y soporte de escritura de derecha a izquierda. En las webs de la Administración, las **lenguas cooficiales**.

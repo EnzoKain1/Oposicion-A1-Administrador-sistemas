@@ -1,0 +1,118 @@
+## I.3
+### 1. Introducción: el Gobierno en la Constitución
+El **Gobierno** es el órgano constitucional que dirige la política del Estado y encabeza el Poder Ejecutivo. Se regula en el **Título IV** de la Constitución, "Del Gobierno y de la Administración" (**arts. 97 a 107**), y sus relaciones con las Cortes en el **Título V** (**arts. 108 a 116**). Su desarrollo legal se encuentra en la **Ley 50/1997, de 27 de noviembre, del Gobierno**, complementada en lo relativo a la Administración por la Ley 40/2015, de Régimen Jurídico del Sector Público, y en cuanto a los altos cargos por la **Ley 3/2015**, reguladora del ejercicio del alto cargo de la Administración General del Estado.
+
+En un sistema **parlamentario** como el español, el Gobierno nace de la confianza del Congreso de los Diputados (investidura) y depende de ella para mantenerse (cuestión de confianza y moción de censura). La Constitución refuerza la figura del **Presidente del Gobierno**, que dirige la acción del Gobierno y responde de ella, dando lugar a lo que la doctrina denomina un **parlamentarismo racionalizado** con un marcado liderazgo presidencial.
+
+### 2. Composición del Gobierno
+#### 2.1. Miembros del Gobierno
+Según el **art. 98.1** de la Constitución, "el Gobierno se compone del **Presidente**, de los **Vicepresidentes**, en su caso, de los **Ministros** y de los **demás miembros que establezca la ley**". La Ley 50/1997 (art. 1) concreta que el Gobierno se compone del Presidente, del Vicepresidente o Vicepresidentes, en su caso, y de los Ministros. No ha incluido otros miembros, de modo que los **Secretarios de Estado no son miembros del Gobierno**, aunque pueden asistir a sus reuniones cuando son convocados para informar.
+
+Los miembros del Gobierno se reúnen en **Consejo de Ministros** y en **Comisiones Delegadas del Gobierno**.
+
+#### 2.2. Requisitos para ser miembro del Gobierno
+Según la Ley 50/1997 (art. 11), para ser miembro del Gobierno se requiere:
+- Ser **español**.
+- Ser **mayor de edad**.
+- Disfrutar de los **derechos de sufragio activo y pasivo**.
+- **No estar inhabilitado** para ejercer empleo o cargo público por sentencia judicial firme.
+
+Además, deben cumplir los requisitos de **idoneidad** (formación y experiencia) y honorabilidad que establece la Ley 3/2015 para los altos cargos.
+
+#### 2.3. Incompatibilidades
+El **art. 98.3** establece que los miembros del Gobierno **no podrán ejercer otras funciones representativas que las propias del mandato parlamentario**, ni **cualquier otra función pública** que no derive de su cargo, ni **actividad profesional o mercantil alguna**. Es decir, un ministro puede ser a la vez diputado o senador, pero no alcalde o concejal, por ejemplo. La **Ley 3/2015** desarrolla este régimen de incompatibilidades, las obligaciones de declarar actividades, bienes y derechos, y las limitaciones al ejercicio de actividades privadas tras el cese (con carácter general, durante dos años no pueden prestar servicios en entidades privadas afectadas por decisiones en las que hayan participado). El art. 98.4 remite a la ley la regulación del estatuto e incompatibilidades de los miembros del Gobierno.
+
+### 3. Los órganos del Gobierno
+#### 3.1. El Presidente del Gobierno
+Según el **art. 98.2**, el Presidente **dirige la acción del Gobierno y coordina las funciones de los demás miembros del mismo**, sin perjuicio de la competencia y responsabilidad directa de estos en su gestión. La Ley 50/1997 (art. 2) le atribuye, entre otras, las siguientes funciones:
+- **Representar al Gobierno**.
+- **Establecer el programa político del Gobierno** y determinar las **directrices de la política interior y exterior** y velar por su cumplimiento.
+- **Proponer al Rey**, previa deliberación del Consejo de Ministros, la **disolución del Congreso, del Senado o de las Cortes Generales**.
+- **Plantear ante el Congreso**, previa deliberación del Consejo de Ministros, la **cuestión de confianza**.
+- **Proponer al Rey la convocatoria de un referéndum consultivo**, previa autorización del Congreso.
+- **Dirigir la política de defensa** y ejercer respecto de las Fuerzas Armadas las funciones previstas en la legislación reguladora de la defensa nacional.
+- **Convocar, presidir y fijar el orden del día de las reuniones del Consejo de Ministros**.
+- **Refrendar**, en su caso, los actos del Rey y someterle, para su sanción, las leyes y demás normas con rango de ley.
+- **Interponer el recurso de inconstitucionalidad**.
+- **Crear, modificar y suprimir**, por Real Decreto, los **Departamentos Ministeriales**, así como las **Secretarías de Estado**, y aprobar la estructura orgánica de la Presidencia del Gobierno.
+- **Proponer al Rey el nombramiento y separación de los Vicepresidentes y de los Ministros**.
+- **Resolver los conflictos de atribuciones** que puedan surgir entre los diferentes Ministerios.
+- **Impartir instrucciones** a los demás miembros del Gobierno.
+
+El Presidente cuenta con órganos de apoyo propios, como el **Gabinete de la Presidencia del Gobierno** y el Departamento de Seguridad Nacional.
+
+#### 3.2. Los Vicepresidentes
+La existencia de **Vicepresidentes** es **potestativa** ("en su caso"). Al Vicepresidente o Vicepresidentes, cuando existan, les corresponde el ejercicio de las **funciones que les encomiende el Presidente** (art. 3 Ley 50/1997). El Vicepresidente que asuma la titularidad de un Departamento ministerial ostenta, además, la condición de Ministro.
+
+**Suplencia del Presidente** (art. 13 Ley 50/1997): en los casos de vacante, ausencia o enfermedad, las funciones del Presidente son asumidas por los **Vicepresidentes**, de acuerdo con el correspondiente orden de prelación, y, en defecto de ellos, por los **Ministros**, según el orden de precedencia de los Departamentos.
+
+#### 3.3. Los Ministros
+Los **Ministros**, como titulares de sus **Departamentos**, tienen competencia y responsabilidad en la esfera específica de su actuación (art. 4 Ley 50/1997). Les corresponde:
+- **Desarrollar la acción del Gobierno** en el ámbito de su Departamento, de conformidad con los acuerdos adoptados en Consejo de Ministros o con las directrices del Presidente.
+- **Ejercer la potestad reglamentaria en las materias propias de su Departamento** (mediante Órdenes Ministeriales).
+- Ejercer cuantas otras competencias les atribuyan las leyes, las normas de organización y funcionamiento del Gobierno y cualesquiera otras disposiciones.
+- **Refrendar**, en su caso, los actos del Rey en materia de su competencia.
+
+Además de los Ministros titulares de un Departamento, pueden existir **Ministros sin cartera**, a los que se atribuye la responsabilidad de determinadas funciones gubernamentales.
+
+**Suplencia de los Ministros**: la suplencia de los Ministros, para el despacho ordinario de los asuntos de su competencia, es determinada por Real Decreto del Presidente del Gobierno, debiendo recaer en todo caso en otro miembro del Gobierno.
+
+#### 3.4. El Consejo de Ministros
+El **Consejo de Ministros** es el órgano colegiado del Gobierno, integrado por el Presidente, los Vicepresidentes y los Ministros. Lo **preside el Presidente** del Gobierno y actúa como **Secretario** el **Ministro de la Presidencia**. Pueden asistir los **Secretarios de Estado** y, excepcionalmente, otros altos cargos, cuando sean convocados para informar. También puede presidirlo el **Rey**, a petición del Presidente del Gobierno, cuando lo estime oportuno para ser informado de los asuntos de Estado (art. 62.g CE), en cuyo caso no se adoptan acuerdos.
+
+Corresponde al Consejo de Ministros, como órgano colegiado del Gobierno (art. 5 Ley 50/1997):
+- **Aprobar los proyectos de ley** y su remisión al Congreso de los Diputados o, en su caso, al Senado.
+- **Aprobar el proyecto de Ley de Presupuestos Generales del Estado**.
+- **Aprobar los Reales Decretos-leyes y los Reales Decretos Legislativos**.
+- **Acordar la negociación y firma de Tratados internacionales**, así como su aplicación provisional.
+- **Remitir los Tratados internacionales a las Cortes Generales** en los términos de los arts. 94 y 96.2 de la Constitución.
+- **Declarar los estados de alarma y de excepción** y proponer al Congreso de los Diputados la declaración del estado de sitio.
+- **Disponer la emisión de Deuda Pública** o contraer crédito, cuando haya sido autorizado por una ley.
+- **Aprobar los reglamentos para el desarrollo y la ejecución de las leyes**, previo dictamen del Consejo de Estado, así como las demás disposiciones reglamentarias que procedan.
+- **Crear, modificar y suprimir los órganos directivos** de los Departamentos Ministeriales.
+- **Adoptar programas, planes y directrices** vinculantes para todos los órganos de la Administración General del Estado.
+- Ejercer cuantas otras atribuciones le confieran la Constitución, las leyes y cualquier otra disposición.
+
+**Funcionamiento**: las **deliberaciones** del Consejo de Ministros son **secretas**; los acuerdos se recogen en un **acta**, en la que figuran exclusivamente las circunstancias relativas al tiempo y lugar de su celebración, la relación de asistentes, los acuerdos adoptados y los informes presentados. Los documentos que se presenten al Consejo tienen carácter reservado hasta que el propio Consejo acuerde hacerlos públicos.
+
+#### 3.5. Las Comisiones Delegadas del Gobierno
+Son órganos colegiados del Gobierno creados para coordinar la acción de varios Departamentos en ámbitos concretos. Su **creación, modificación y supresión** se acuerda por **Real Decreto** del Consejo de Ministros, a propuesta del Presidente del Gobierno, y el Real Decreto debe indicar el miembro del Gobierno que asume la presidencia, los miembros que las integran y sus funciones. Les corresponde examinar las cuestiones de carácter general que tengan relación con varios Departamentos, estudiar los asuntos que requieran la elaboración de una propuesta conjunta previa a su resolución por el Consejo de Ministros, resolver los asuntos que, afectando a más de un Ministerio, no requieran ser elevados al Consejo, y ejercer las demás atribuciones que les deleguen o confieran. Un ejemplo es la **Comisión Delegada del Gobierno para Asuntos Económicos**.
+
+#### 3.6. Órganos de colaboración y apoyo
+La Ley 50/1997 regula también los **órganos de colaboración y apoyo** del Gobierno:
+- **Secretarios de Estado**: órganos superiores de la Administración General del Estado, directamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica de un Departamento o de la Presidencia del Gobierno. No son miembros del Gobierno.
+- **Comisión General de Secretarios de Estado y Subsecretarios**: integrada por los titulares de las Secretarías de Estado y por los Subsecretarios de los distintos Departamentos. La **preside un Vicepresidente** del Gobierno o, en su defecto, el **Ministro de la Presidencia**. **Prepara las reuniones del Consejo de Ministros**: examina los asuntos que vayan a someterse a su aprobación. **No puede adoptar decisiones o acuerdos por delegación del Gobierno**.
+- **Secretariado del Gobierno**: órgano de apoyo de la Comisión General y del Consejo de Ministros, que se encarga de la remisión de las convocatorias, el archivo y custodia de las actas y la publicación oficial de las disposiciones y actos del Gobierno.
+- **Gabinetes**: órganos de apoyo político y técnico del Presidente, Vicepresidentes, Ministros y Secretarios de Estado, cuyos miembros son personal eventual.
+
+### 4. Nombramiento del Gobierno
+#### 4.1. El procedimiento de investidura (art. 99)
+El nombramiento del Presidente del Gobierno sigue el procedimiento del **art. 99** de la Constitución:
+1. **Propuesta del Rey**: después de cada renovación del Congreso de los Diputados, y en los demás supuestos constitucionales en que así proceda (por ejemplo, tras la dimisión o fallecimiento del Presidente o la pérdida de una cuestión de confianza), el **Rey, previa consulta con los representantes designados por los Grupos políticos con representación parlamentaria**, y a través del **Presidente del Congreso**, propone un **candidato** a la Presidencia del Gobierno.
+2. **Debate**: el candidato propuesto expone ante el Congreso de los Diputados el **programa político del Gobierno** que pretende formar y solicita la **confianza** de la Cámara.
+3. **Primera votación**: si el Congreso, por el voto de la **mayoría absoluta** de sus miembros (176 de 350), otorga su confianza a dicho candidato, el Rey le nombra Presidente.
+4. **Segunda votación**: de no alcanzarse dicha mayoría, se somete la misma propuesta a nueva votación **cuarenta y ocho horas después** de la anterior, y la confianza se entiende otorgada si obtuviere la **mayoría simple** (más votos a favor que en contra).
+5. **Sucesivas propuestas**: si efectuadas las citadas votaciones no se otorgase la confianza para la investidura, se tramitan sucesivas propuestas en la forma prevista en los apartados anteriores.
+6. **Disolución automática**: si transcurrido el plazo de **dos meses**, a partir de la **primera votación de investidura**, ningún candidato hubiera obtenido la confianza del Congreso, el **Rey disolverá ambas Cámaras** y convocará nuevas elecciones con el **refrendo del Presidente del Congreso**. Esto ocurrió en 2016 y en 2019.
+
+El **refrendo** de la propuesta y del nombramiento del Presidente del Gobierno corresponde al **Presidente del Congreso** (art. 64.1).
+
+#### 4.2. Nombramiento de los demás miembros (art. 100)
+Los demás miembros del Gobierno son **nombrados y separados por el Rey, a propuesta de su Presidente**. Por tanto, solo el Presidente recibe la confianza del Congreso: los ministros dependen de la confianza del Presidente, que puede cambiarlos libremente (remodelación o "crisis de Gobierno"). Los nombramientos y ceses se formalizan mediante **Real Decreto**, refrendado por el Presidente del Gobierno.
+
+### 5. Cese del Gobierno y Gobierno en funciones
+#### 5.1. Causas de cese (art. 101)
+Según el **art. 101.1**, el Gobierno cesa:
+- **Tras la celebración de elecciones generales**.
+- En los casos de **pérdida de la confianza parlamentaria** previstos en la Constitución: denegación de una **cuestión de confianza** o aprobación de una **moción de censura**.
+- Por **dimisión** o **fallecimiento de su Presidente**.
+
+Los Ministros cesan individualmente por **decisión del Presidente** (separación), por su propia **dimisión** aceptada por el Presidente o por **fallecimiento**, y en todo caso cuando cesa el Presidente.
+
+#### 5.2. El Gobierno en funciones
+El **art. 101.2** establece que el **Gobierno cesante continuará en funciones hasta la toma de posesión del nuevo Gobierno**. La Ley 50/1997 (art. 21) regula su régimen:
+- Debe facilitar el normal desarrollo del proceso de formación del nuevo Gobierno y el traspaso de poderes al mismo.
+- **Limitará su gestión al despacho ordinario de los asuntos públicos**, absteniéndose de adoptar, salvo casos de urgencia debidamente acreditados o por razones de interés general cuya acreditación expresa así lo justifique, cualesquiera otras medidas.
+- El **Presidente del Gobierno en funciones no podrá**: proponer al Rey la **disolución** de alguna de las Cámaras o de las Cortes Generales; **plantear la cuestión de confianza**; ni **proponer al Rey la convocatoria de un referéndum consultivo**.
+- El **Gobierno en funciones no podrá**: **aprobar el Proyecto de Ley de Presupuestos Generales del Estado**; ni **presentar proyectos de ley** al Congreso de los Diputados o, en su caso, al Senado.
+- Las **delegaciones legislativas** otorgadas por las Cortes Generales quedan **en suspenso** durante todo el tiempo que el Gobierno esté en funciones como consecuencia de la celebración de elecciones generales.

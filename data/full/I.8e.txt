@@ -1,0 +1,234 @@
+## I.8
+### 4. El Texto Refundido del Estatuto Básico del Empleado Público
+#### 4.1. Naturaleza, objeto y ámbito
+- **Norma**: el **Real Decreto Legislativo 5/2015, de 30 de octubre**, aprueba el **TREBEP**, que refunde la **Ley 7/2007** (EBEP) y sus modificaciones. Es legislación **básica** (art. 149.1.18.ª CE), desarrollada por las leyes de función pública del Estado y de las comunidades autónomas.
+- **En la AGE**, a falta de ley propia, siguen vigentes en lo que no se oponga la **Ley 30/1984** y sus reglamentos, junto con el **Real Decreto-ley 6/2023**.
+- **Objeto** (art. 1): las **bases del régimen estatutario de los funcionarios** y las normas aplicables al **personal laboral**.
+- **Fundamentos de actuación**:
+  - servicio a los ciudadanos;
+  - **igualdad, mérito y capacidad**;
+  - sometimiento a la ley;
+  - igualdad entre mujeres y hombres;
+  - **objetividad, profesionalidad e imparcialidad**, garantizadas por la **inamovilidad** del funcionario de carrera;
+  - eficacia en la planificación de los recursos humanos y desarrollo profesional;
+  - transparencia;
+  - evaluación y responsabilidad;
+  - jerarquía;
+  - **negociación colectiva**;
+  - cooperación entre Administraciones.
+- **Ámbito** (art. 2): personal funcionario y, en lo que proceda, laboral de la **AGE**, las **comunidades autónomas** (y Ceuta y Melilla), las **entidades locales**, los **organismos y entidades de derecho público** vinculados y las **universidades públicas**.
+- **Personal con legislación específica propia**: el de las **Cortes Generales**, las asambleas autonómicas y los **órganos constitucionales**; **jueces, magistrados, fiscales** y personal de la **Administración de Justicia**; **Fuerzas Armadas**; **Fuerzas y Cuerpos de Seguridad**; personal retribuido por arancel; **CNI**; y **Banco de España**.
+
+#### 4.2. Clases de personal (arts. 8 a 13)
+- **Empleados públicos** (art. 8): **funcionarios de carrera**, **funcionarios interinos**, **personal laboral** (**fijo, por tiempo indefinido o temporal**) y **personal eventual**.
+- **Funcionarios de carrera** (art. 9):
+  - Relación **estatutaria** de Derecho administrativo para servicios **permanentes**.
+  - Les corresponde **en exclusiva** el ejercicio de las funciones que impliquen **participación directa o indirecta en las potestades públicas** o la **salvaguardia de los intereses generales**.
+- **Funcionarios interinos** (art. 10, redactado por la **Ley 20/2021**, de reducción de la temporalidad): nombrados por **necesidad y urgencia** para:
+  - a) **plazas vacantes**, máximo **tres años**, tras los cuales **cesa** la interinidad y la plaza solo puede ocuparla un funcionario de carrera, salvo que el proceso selectivo quede desierto;
+  - b) **sustitución transitoria** de titulares;
+  - c) **programas temporales**, máximo **tres años** ampliables **doce meses**;
+  - d) **exceso o acumulación de tareas**, máximo **nueve meses** en **dieciocho**.
+  - La Ley 20/2021 prevé además procesos de **estabilización** y una **compensación económica** por incumplimiento de plazos.
+- **Personal laboral** (art. 11): contrato de trabajo por escrito; se rige por la legislación laboral (**Estatuto de los Trabajadores**) y por los preceptos del TREBEP que lo prevean.
+- **Personal eventual** (art. 12):
+  - Funciones de **confianza o asesoramiento especial**.
+  - **Nombramiento y cese libres**; cesa con la autoridad a la que asesora.
+  - **No es mérito** para el acceso ni la promoción.
+- **Personal directivo profesional** (art. 13):
+  - Designación por **mérito, capacidad e idoneidad**, con publicidad y concurrencia.
+  - Sujeto a **evaluación** por resultados.
+  - Sus condiciones **no son objeto de negociación colectiva**.
+
+#### 4.3. Derechos y deberes (arts. 14 a 54)
+- **Derechos individuales** (art. 14):
+  - **inamovilidad** del funcionario de carrera;
+  - **desempeño efectivo** de las funciones;
+  - **carrera y promoción** con sistemas objetivos de evaluación;
+  - **retribuciones** e indemnizaciones;
+  - **defensa jurídica** por actos en el ejercicio legítimo de sus funciones;
+  - **formación continua**;
+  - respeto a la **intimidad**, la dignidad y la protección frente al **acoso**;
+  - **no discriminación**;
+  - **conciliación**;
+  - **intimidad digital y desconexión digital** (letra **j bis**, introducida por la LOPDGDD);
+  - libertad de expresión;
+  - **seguridad y salud** laboral;
+  - **vacaciones, permisos y licencias**;
+  - **jubilación**;
+  - Seguridad Social;
+  - **libre asociación profesional**.
+- **Derechos ejercidos colectivamente** (art. 15): **libertad sindical**, **negociación colectiva**, **huelga** (con mantenimiento de los **servicios esenciales**), **conflictos colectivos** (personal laboral) y **reunión**.
+- **Carrera profesional** (arts. 16 a 20):
+  - **Carrera horizontal**: progresión sin cambiar de puesto.
+  - **Carrera vertical**: ascenso en la estructura de puestos.
+  - **Promoción interna vertical**: a un cuerpo de subgrupo superior.
+  - **Promoción interna horizontal**: a cuerpos del mismo subgrupo.
+  - La **evaluación del desempeño** (art. 20) mide la conducta profesional y el rendimiento, con transparencia y objetividad, y repercute en la carrera, la formación, la provisión y las retribuciones complementarias.
+- **Retribuciones** (arts. 21 a 30):
+  - **Básicas** (fijadas en la **Ley de Presupuestos**):
+  - **sueldo** del subgrupo;
+  - **trienios** por cada tres años de servicio;
+  - **dos pagas extraordinarias** al año.
+  - **Complementarias** (art. 24):
+  - por la **progresión** en la carrera;
+  - por el **puesto**: dificultad técnica, responsabilidad, dedicación (en la AGE, el **complemento de destino** y el **específico**);
+  - por el **rendimiento** o interés (**productividad**);
+  - por **servicios extraordinarios** (**gratificaciones**).
+  - Los **interinos** perciben las básicas, las pagas extraordinarias, las complementarias y los **trienios**.
+- **Negociación colectiva y representación** (arts. 31 a 46):
+  - **Mesas Generales y Sectoriales de Negociación**.
+  - **Pactos**: materias de competencia del órgano firmante; se aplican directamente.
+  - **Acuerdos**: materias de los órganos de gobierno; requieren su **aprobación expresa**.
+  - Representación de los funcionarios: **Delegados de Personal** (más de 6 y menos de 50 funcionarios) y **Juntas de Personal** (50 o más). Del personal laboral: **comités de empresa** y delegados.
+- **Jornada, teletrabajo, permisos y vacaciones** (arts. 47 a 51):
+  - **Teletrabajo** (art. **47 bis**, RD-ley 29/2020): **voluntario y reversible**, si las necesidades del servicio lo permiten. La Administración proporciona los **medios tecnológicos**.
+  - **Permisos** (art. 48), entre otros:
+  - **fallecimiento, accidente o enfermedad grave** de familiares (días según el grado de parentesco y la localidad);
+  - **traslado de domicilio**;
+  - funciones sindicales;
+  - **exámenes**;
+  - **deber inexcusable**;
+  - **asuntos particulares** (seis días, más los que se añadan por antigüedad);
+  - **matrimonio** (quince días).
+  - **Conciliación** (art. 49):
+  - permisos por **nacimiento**, adopción, guarda o acogimiento, de duración igual para ambos progenitores y ampliados por las reformas recientes;
+  - **cuidado de hijo con cáncer** u otra enfermedad grave;
+  - medidas para víctimas de **violencia de género** y **terrorismo**.
+  - **Vacaciones** (art. 50): **veintidós días hábiles** al año (los sábados no son hábiles), más los días adicionales por antigüedad que se establezcan.
+- **Deberes y Código de Conducta** (arts. 52 a 54):
+  - **Principios generales**: diligencia y servicio a los intereses generales con arreglo a **objetividad, integridad, neutralidad, responsabilidad, imparcialidad, confidencialidad, dedicación al servicio público, transparencia, ejemplaridad, austeridad, accesibilidad, eficacia, honradez**, promoción del entorno cultural y medioambiental e **igualdad**.
+  - **Principios éticos** (art. 53), por ejemplo:
+  - abstenerse si tienen **interés personal**;
+  - no aceptar **tratos de favor**;
+  - no influir en la agilización de trámites sin justa causa;
+  - guardar **secreto**.
+  - **Principios de conducta** (art. 54), por ejemplo:
+  - trato respetuoso;
+  - cumplimiento de la jornada;
+  - **obediencia** salvo infracción manifiesta del ordenamiento;
+  - **rechazar regalos o favores** que excedan los usos sociales y de cortesía;
+  - formación actualizada;
+  - atención en la **lengua oficial** solicitada.
+  - Las **incompatibilidades** se rigen por la **Ley 53/1984**.
+
+#### 4.4. Acceso, pérdida de la condición y ordenación de la actividad (arts. 55 a 84)
+- **Principios del acceso** (art. 55):
+  - **igualdad, mérito y capacidad**;
+  - **publicidad** de convocatorias y bases;
+  - **transparencia**;
+  - **imparcialidad y profesionalidad** de los órganos de selección;
+  - **independencia y discrecionalidad técnica**;
+  - **adecuación** de las pruebas a las funciones;
+  - **agilidad**.
+- **Requisitos** (art. 56):
+  - **nacionalidad española**;
+  - **capacidad funcional**;
+  - **dieciséis años** y no exceder la **edad de jubilación forzosa** (otra edad máxima solo por ley);
+  - no haber sido **separado** del servicio ni estar **inhabilitado**;
+  - la **titulación** exigida.
+- **Nacionalidad** (art. 57): los nacionales de la **UE** acceden en igualdad, salvo a empleos que impliquen **ejercicio del poder público** o salvaguardia de los intereses del Estado. Los extranjeros con residencia legal pueden ser **personal laboral**.
+- **Discapacidad** (art. 59): reserva **no inferior al 7 %** de las plazas, con al menos un **2 %** para **discapacidad intelectual**.
+- **Órganos de selección** (art. 60):
+  - Colegiados, **imparciales y profesionales**, tendiendo a la **paridad**.
+  - **No pueden formar parte** el personal de **elección o designación política**, los **interinos** ni el **personal eventual**.
+  - La pertenencia es a **título individual**.
+- **Sistemas selectivos** (art. 61):
+  - Funcionarios: **oposición** y **concurso-oposición**.
+  - **Concurso** de méritos: solo **excepcionalmente y por ley**.
+  - Personal laboral fijo: oposición, concurso-oposición o concurso.
+  - No pueden aprobarse más aspirantes que **plazas**, salvo previsión de la convocatoria para cubrir renuncias.
+- **Adquisición de la condición** (art. 62):
+  - superar el proceso;
+  - **nombramiento** publicado;
+  - **acatamiento** de la Constitución (y, en su caso, del Estatuto) y del ordenamiento;
+  - **toma de posesión**.
+- **Pérdida de la condición** (art. 63):
+  - **renuncia** (no impide volver a ingresar);
+  - **pérdida de la nacionalidad**;
+  - **jubilación total**;
+  - **separación del servicio** firme;
+  - pena de **inhabilitación absoluta o especial** firme.
+- **Jubilación** (art. 67):
+  - **voluntaria**;
+  - **forzosa** a los **sesenta y cinco años**, con posible **prolongación hasta los setenta**;
+  - por **incapacidad permanente**;
+  - **parcial**.
+- **Rehabilitación** (art. 68): procede tras la pérdida de la nacionalidad o la incapacidad, al cesar la causa. Excepcionalmente, tras una inhabilitación.
+- **Planificación** (arts. 69 a 71):
+  - **Planes de ordenación de recursos humanos**.
+  - **Oferta de Empleo Público** (art. 70): anual y publicada; obliga a convocar las plazas (y hasta un 10 % adicional). Su ejecución, en el **plazo improrrogable de tres años**.
+  - **Registros de personal**.
+- **Estructuración** (arts. 72 a 77):
+  - **Relaciones de puestos de trabajo (RPT)**: denominación, grupo, cuerpo o escala, sistema de provisión y retribuciones complementarias.
+  - **Cuerpos, escalas y especialidades**.
+- **Grupos de clasificación** (art. 76):
+  - **Grupo A** (subgrupos **A1** y **A2**): título de **Grado** (o el que exija la ley). El cuerpo de **Gestión de Sistemas e Informática** del Estado (**GSI**) es **A2**; el **Superior de Sistemas y Tecnologías de la Información**, **A1**.
+  - **Grupo B**: **Técnico Superior**.
+  - **Grupo C**: **C1** con **Bachiller o Técnico**; **C2** con **Graduado en ESO**.
+  - **Agrupaciones profesionales** sin titulación (DA 6.ª, el antiguo grupo E).
+- **Provisión y movilidad** (arts. 78 a 84):
+  - **Concurso** (art. 79): procedimiento **normal**; valoración de méritos por órganos técnicos.
+  - **Libre designación** con convocatoria pública (art. 80): apreciación **discrecional** de la idoneidad; el **cese es discrecional**.
+  - Otras figuras: **movilidad** voluntaria y **forzosa** por necesidades del servicio, **comisión de servicios**, **adscripción provisional**, movilidad por **violencia de género** y movilidad **interadministrativa**.
+
+#### 4.5. Situaciones administrativas y régimen disciplinario (arts. 85 a 98)
+- **Situaciones** (art. 85):
+  - **Servicio activo**.
+  - **Servicios especiales** (art. 87): miembros del Gobierno, altos cargos, parlamentarios, órganos constitucionales, organizaciones internacionales. Computan para ascensos, trienios y derechos pasivos, con derecho a **reingreso** en la misma localidad.
+  - **Servicio en otras Administraciones públicas** (art. 88).
+  - **Excedencia** (art. 89):
+  - **Voluntaria por interés particular**: requiere **cinco años** de servicios inmediatamente anteriores; no retribuida ni computable; subordinada a las necesidades del servicio; no se concede con un expediente disciplinario en curso.
+  - **Voluntaria por agrupación familiar**: sin servicios previos, si el cónyuge tiene destino definitivo en otra localidad.
+  - **Por cuidado de familiares**: hijo, hasta **tres años**; familiar hasta el **segundo grado** que no pueda valerse, hasta **tres años**. Computable; **reserva del puesto durante dos años**.
+  - **Por violencia de género o terrorista**: sin requisitos de tiempo; **reserva del puesto y retribuciones íntegras los seis primeros meses**.
+  - **Suspensión de funciones** (art. 90): privación temporal de funciones y derechos. La **firme**, por sentencia penal o sanción disciplinaria, **no puede exceder de seis años** cuando es disciplinaria.
+  - En la AGE, además, **expectativa de destino** y **excedencia forzosa** (Ley 30/1984 y **RD 365/1995**).
+- **Régimen disciplinario** (arts. 93 a 98; en la AGE, **RD 33/1986**):
+  - Incurren en responsabilidad quienes **inducen** a cometer faltas y quienes **encubren** las graves o muy graves que causen daño grave.
+  - **Principios** (art. 94): **legalidad y tipicidad**, **irretroactividad** de lo desfavorable, **proporcionalidad**, **culpabilidad** y **presunción de inocencia**.
+  - Ante indicios de **delito**, se suspende el procedimiento y se comunica al **Ministerio Fiscal**.
+  - **Faltas** (art. 95): **muy graves, graves y leves**. Muy graves según el TREBEP, entre otras:
+  - incumplir el deber de respeto a la **Constitución**;
+  - **discriminación** y **acoso** (moral, sexual, por razón de sexo, laboral);
+  - **abandono del servicio**;
+  - **acuerdos manifiestamente ilegales** con perjuicio grave;
+  - **uso indebido de información** por razón del cargo;
+  - **negligencia en la custodia de secretos oficiales**;
+  - **notorio incumplimiento** de las funciones esenciales;
+  - violar la **imparcialidad** para influir en procesos electorales;
+  - **desobediencia abierta** a órdenes legales;
+  - **prevalerse del cargo** para obtener un beneficio indebido;
+  - obstaculizar las **libertades públicas y sindicales** o la **huelga**;
+  - no atender los **servicios esenciales** en huelga;
+  - **incompatibilidades**;
+  - **incomparecencia injustificada** ante comisiones de investigación parlamentarias;
+  - las tipificadas por **ley** o convenio.
+  - Las **graves** las establece la **ley** (o el convenio, para el personal laboral); las **leves**, las leyes de desarrollo.
+  - **Sanciones** (art. 96):
+  - **separación del servicio** (solo por faltas muy graves; a los interinos se les revoca el nombramiento);
+  - **despido disciplinario** del personal laboral (faltas muy graves);
+  - **suspensión firme de funciones** hasta **seis años**;
+  - **traslado forzoso**;
+  - **demérito**;
+  - **apercibimiento**;
+  - otras que establezca la ley.
+  - Si el despido de personal laboral **fijo** se declara improcedente, procede su **readmisión**.
+  - **Prescripción** (art. 97):
+  - **Faltas**: muy graves, **tres años**; graves, **dos años**; leves, **seis meses**. Se cuentan desde su comisión o el cese si son continuadas.
+  - **Sanciones**: muy graves, **tres años**; graves, **dos años**; leves, **un año**. Se cuentan desde la firmeza de la resolución.
+  - **Procedimiento** (art. 98):
+  - Faltas muy graves y graves: solo por el **procedimiento establecido**. Faltas leves: procedimiento **sumario con audiencia**.
+  - **Separación entre instrucción y resolución**.
+  - **Suspensión provisional** de hasta **seis meses**, salvo paralización imputable al interesado.
+
+#### 4.6. Otras normas relevantes
+- **Ley 30/1984**, de Medidas para la Reforma de la Función Pública (vigente en parte en la AGE).
+- **RD 364/1995**: Reglamento General de **Ingreso**, Provisión de Puestos y Promoción Profesional en la AGE.
+- **RD 365/1995**: Reglamento de **Situaciones Administrativas**.
+- **RD 33/1986**: Reglamento de **Régimen Disciplinario**.
+- **Ley 53/1984**: **Incompatibilidades**.
+- **Ley 3/2015**: **alto cargo** de la AGE.
+- **RD-ley 6/2023**: Libro Segundo, función pública en la AGE (planificación estratégica, acceso, **evaluación del desempeño**, carrera, personal directivo público profesional).
+- **Ley 20/2021**: reducción de la **temporalidad** y procesos de **estabilización**.
+- **RD-ley 29/2020**: **teletrabajo** en las Administraciones públicas.

@@ -1,0 +1,47 @@
+## IV.2
+### 8. Ampliación: detalles que suelen preguntarse
+- **BLOB frente a BFILE (Oracle):** el **BLOB** guarda los datos binarios **dentro de la base de datos**, con transacciones y copias. El **BFILE** es un **puntero a un fichero externo** del sistema de ficheros, de solo lectura, que queda fuera de las transacciones.
+- **Alta disponibilidad por SGBD:**
+  - SQL Server: **AlwaysOn** (grupos de disponibilidad e instancias de clúster de conmutación por error).
+  - Oracle: RAC y **Data Guard**.
+  - PostgreSQL: replicación en *streaming* con Patroni.
+  - MySQL: Group Replication / InnoDB Cluster.
+- **Copia completa sintética:** se parte de una **copia completa tradicional** y después se hacen incrementales. La copia completa nueva se **sintetiza** combinando la anterior con las incrementales, sin volver a leer el sistema origen.
+- **SGBD orientados a objetos:** **Versant**, ObjectStore, db4o, ObjectDB y GemStone.
+- **Globus Toolkit:** *middleware* de referencia para la **computación grid**.
+
+### 9. Profundización: administración de bases de datos
+- **Funciones del DBA:**
+  - instalación y configuración, y diseño físico (espacios de tablas, ficheros, índices, particionado);
+  - seguridad (usuarios, roles, privilegios, auditoría y cifrado);
+  - copias de seguridad y recuperación, rendimiento (ajuste y monitorización) y alta disponibilidad;
+  - actualizaciones y parches, y migraciones.
+- **Arquitectura de Oracle:**
+  - una **instancia** está formada por la memoria (**SGA**, con la caché de búferes, el *shared pool* y el *redo log buffer*, más la **PGA**) y los procesos en segundo plano (**DBWn**, **LGWR**, **CKPT**, **SMON**, **PMON** y ARCn);
+  - la **base de datos** son los ficheros físicos: de datos, de control, *redo log* en línea y archivados;
+  - la estructura lógica va de los **espacios de tablas** a los segmentos, las extensiones y los bloques;
+  - desde la versión 12c existe la arquitectura **multitenant**, con una base contenedora (CDB) y bases conectables (PDB).
+- **Copias de seguridad de bases de datos:**
+  - **en frío** (base parada) o **en caliente** (en línea);
+  - **físicas** o **lógicas** (*export*: Data Pump en Oracle, `pg_dump`, `mysqldump`);
+  - **completas**, **incrementales** y **diferenciales**;
+  - con los registros archivados es posible la **recuperación a un instante concreto** (PITR).
+  - Herramientas: **RMAN** en Oracle; `pg_basebackup` con archivado de WAL en PostgreSQL.
+- **Rendimiento:**
+  - planes de ejecución (EXPLAIN), **estadísticas** del optimizador y optimizador basado en costes;
+  - índices, particionado, caché, *pool* de conexiones y ajuste de la memoria;
+  - herramientas: **AWR** y ADDM en Oracle, `pg_stat_statements` en PostgreSQL y el registro de consultas lentas de MySQL.
+- **Alta disponibilidad:**
+  - **Oracle RAC** (clúster activo-activo con almacenamiento compartido) y **Data Guard** (réplica en espera, física o lógica);
+  - **SQL Server AlwaysOn** (grupos de disponibilidad);
+  - **replicación en streaming de PostgreSQL** con Patroni;
+  - **MySQL InnoDB Cluster** o Group Replication.
+
+  Puede ser **síncrona** (sin pérdida de datos) o **asíncrona**.
+- **Seguridad:**
+  - **mínimo privilegio** y roles;
+  - **cifrado** de datos en reposo (**TDE**) y en tránsito (TLS);
+  - **enmascaramiento** de datos para los entornos de prueba;
+  - **auditoría** de accesos y **separación de funciones** del DBA;
+  - protección frente a la **inyección SQL** con consultas parametrizadas.
+- **Diccionario de datos y catálogo:** INFORMATION_SCHEMA en SQL estándar, vistas DBA_/ALL_/USER_ en Oracle y pg_catalog en PostgreSQL.

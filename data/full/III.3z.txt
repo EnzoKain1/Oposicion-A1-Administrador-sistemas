@@ -1,0 +1,31 @@
+## III.3
+### 5. Ampliación: detalles que suelen preguntarse
+- **Características de una buena ERS según IEEE 830-1998** (ocho): **correcta, inequívoca (no ambigua), completa, consistente, clasificada por importancia y estabilidad, verificable, modificable y trazable**.
+- Un requisito con términos subjetivos como «rápido» o «amigable» **no es verificable**. Hay que cuantificarlo: por ejemplo, «el informe se genera en menos de 3 segundos».
+- **Flujos de datos en los DFD de Métrica v3:** entre procesos y almacenes son de **consulta**, **actualización** o **diálogo** (consulta y actualización a la vez).
+- **Brainstorming:** conviene que participen personas **de distintos departamentos y perfiles** para obtener ideas variadas.
+- **UML 2.4:** su especificación se divide en **Infrastructure** (núcleo del metamodelo) y **Superstructure** (los diagramas y su semántica). Desde UML 2.5 forman un único documento.
+- En la definición de UML 2.4.1, los conceptos clave de los casos de uso son **actor**, **caso de uso**, **sujeto** (sistema), **include** y **extend**. El **escenario** no es un elemento del metamodelo, sino una instancia o recorrido de un caso de uso.
+
+### 6. Profundización: técnicas de obtención y especificación
+- **Entrevistas:** fases de **preparación**, **realización** y **análisis**. Pueden ser **estructuradas** (preguntas cerradas y predefinidas), **no estructuradas** o **semiestructuradas**. Los enfoques son el **embudo** (de lo general a lo concreto), el **embudo invertido** y el **diamante**.
+- **Sesiones JAD** (*Joint Application Design*, IBM): talleres intensivos con usuarios y técnicos, dirigidos por un **moderador** neutral y con un **secretario** que documenta. **JRP** (*Joint Requirements Planning*) es su variante para planificar requisitos.
+- **Otras técnicas:** cuestionarios, **observación** y etnografía, **análisis de documentos** y de sistemas existentes (derivación), *brainstorming*, **prototipos**, **casos de uso**, **historias de usuario**, **escenarios** y *storyboards*, *focus groups* y la técnica Delphi.
+- **Derivación a partir de sistemas existentes:** estudiar el sistema actual (manual o informático), sus documentos, pantallas, informes y datos, para reutilizar requisitos y detectar carencias.
+- **Tipos de requisitos:**
+  - funcionales;
+  - **no funcionales**: rendimiento, seguridad, usabilidad, fiabilidad, mantenibilidad, portabilidad y restricciones de diseño;
+  - de información (datos);
+  - de interfaz;
+  - legales.
+
+  Por su nivel pueden ser de **usuario**, de **sistema** o de negocio.
+- **Estructura de la ERS según IEEE 830:**
+  - 1. Introducción: propósito, ámbito, definiciones, referencias y visión general.
+  - 2. Descripción general: perspectiva del producto, funciones, características de los usuarios, restricciones, suposiciones y dependencias.
+  - 3. Requisitos específicos.
+
+  Le siguen apéndices e índice. La **ISO/IEC/IEEE 29148** la sustituye y añade los documentos de requisitos del negocio (BRS), de los interesados (StRS) y del sistema (SyRS).
+- **Validación de requisitos:** **revisiones** e inspecciones, **prototipos**, generación de **casos de prueba** y matrices de **trazabilidad**.
+- **Gestión de requisitos:** identificación única, priorización (MoSCoW, Kano), control de versiones y de cambios, y análisis de impacto.
+- **Herramientas:** IBM DOORS, Jira, Polarion y Enterprise Architect.

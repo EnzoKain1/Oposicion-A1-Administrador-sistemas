@@ -1,0 +1,57 @@
+## I.1
+### 11. Ampliación: detalles que suelen preguntarse
+#### 11.1. Qué derechos tienen amparo y procedimiento preferente
+- La tutela reforzada del **art. 53.2** (procedimiento **preferente y sumario** ante los tribunales ordinarios y **recurso de amparo** ante el TC) protege el **art. 14** (igualdad), los derechos de la **Sección 1.ª del Capítulo II** (arts. 15 a 29) y la **objeción de conciencia** del art. 30.2.
+- Están en la Sección 1.ª, y por tanto tienen amparo: vida e integridad (15), libertad ideológica y religiosa (16), libertad y seguridad (17), honor, intimidad e inviolabilidad del domicilio y de las comunicaciones (18), libertad de residencia y circulación (19), libertad de expresión e información (20), reunión (21), asociación (22), participación política y acceso a funciones públicas (23), tutela judicial efectiva (24), legalidad penal (25), prohibición de tribunales de honor (26), educación (27), **libertad sindical y huelga (28)** y petición (29).
+- **No** tienen amparo los de la Sección 2.ª (arts. 30-38: por ejemplo, el derecho al trabajo, la propiedad, el matrimonio, la negociación colectiva o la libertad de empresa) ni los principios rectores del Capítulo III (arts. 39-52: salud, vivienda, medio ambiente, seguridad social...).
+#### 11.2. Otras funciones del Rey que se confunden
+- Son del Rey (art. 62): el **Alto Patronazgo de las Reales Academias**, el mando supremo de las Fuerzas Armadas, el derecho de gracia (sin indultos generales), presidir el Consejo de Ministros **cuando lo estime oportuno a petición del Presidente del Gobierno**, y ser informado de los asuntos de Estado.
+- **No** son del Rey: dirigir la política interior y exterior (Gobierno, art. 97), aprobar los Presupuestos (Cortes, art. 134) ni declarar el estado de alarma (Gobierno, art. 116).
+
+### 12. Profundización: cifras y artículos clave de la Constitución
+- **Estructura:** preámbulo, **169 artículos** (Título Preliminar y **diez títulos**), **4** disposiciones adicionales, **9** transitorias, **1** derogatoria y **1** final.
+  - **Título I**, derechos y deberes fundamentales (arts. 10-55);
+  - **II**, la Corona (56-65);
+  - **III**, las Cortes Generales (66-96);
+  - **IV**, el Gobierno y la Administración (97-107);
+  - **V**, relaciones entre el Gobierno y las Cortes (108-116);
+  - **VI**, el Poder Judicial (117-127);
+  - **VII**, economía y hacienda (128-136);
+  - **VIII**, organización territorial (137-158);
+  - **IX**, el Tribunal Constitucional (159-165);
+  - **X**, la reforma constitucional (166-169).
+- **Reformas de la Constitución:**
+  - **1992**, art. 13.2: sufragio pasivo de los extranjeros en las elecciones municipales (Tratado de Maastricht);
+  - **2011**, art. 135: estabilidad presupuestaria;
+  - **2024**, art. 49: sustituye «disminuidos» por «**personas con discapacidad**».
+- **Título Preliminar:**
+  - art. 1, Estado social y democrático de Derecho;
+  - art. 2, unidad, autonomía y solidaridad;
+  - art. 3, el castellano y las lenguas cooficiales;
+  - art. 4, la bandera;
+  - art. 5, la capital;
+  - art. 6, los partidos políticos;
+  - art. 7, los sindicatos y las organizaciones empresariales;
+  - art. 8, las Fuerzas Armadas;
+  - art. 9, la sujeción a la Constitución y los principios de **legalidad, jerarquía normativa, publicidad de las normas, irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad** de los poderes públicos (art. 9.3).
+- **Derechos con fechas y plazos concretos:**
+  - **detención preventiva**: máximo **72 horas** antes de pasar a disposición judicial (art. 17.2);
+  - ***habeas corpus*** (art. 17.4);
+  - **secreto de las comunicaciones**, salvo resolución judicial (art. 18.3);
+  - **uso de la informática** limitado por ley (art. 18.4), base del derecho a la protección de datos;
+  - **reunión**: no necesita autorización; en lugares de tránsito público, **comunicación previa** (art. 21);
+  - **asociación**: las asociaciones se inscriben solo a efectos de publicidad y se prohíben las secretas y las paramilitares (art. 22).
+- **Garantías:**
+  - **reserva de ley** para regular los derechos; **ley orgánica** para desarrollar los derechos fundamentales y libertades públicas (art. 81);
+  - **contenido esencial**;
+  - **recurso de amparo** ante el TC tras agotar la vía judicial, con el requisito de **especial trascendencia constitucional** (LOTC, reforma de 2007);
+  - **Defensor del Pueblo** (art. 54);
+  - **Ministerio Fiscal** (art. 124).
+- **Suspensión de derechos** (art. 55): en los estados de **excepción** y **sitio** pueden suspenderse los arts. 17, 18.2 y 18.3, 19, 20.1.a) y d), 20.5, 21, 28.2 y 37.2. En el estado de excepción **no** se suspende el 17.3 (los derechos del detenido). De forma individual, en las investigaciones sobre **bandas armadas o elementos terroristas**, pueden suspenderse los arts. 17.2 y 18.2 y 18.3.
+- **La Corona:**
+  - **sucesión** por **primogenitura y representación**: prefiere la línea anterior a las posteriores, dentro de la misma línea el grado más próximo, en el mismo grado el **varón a la mujer** y, en el mismo sexo, la persona de más edad (art. 57.1);
+  - el **Príncipe heredero** tiene el título de **Príncipe o Princesa de Asturias**;
+  - la **regencia** (art. 59) la ejercen el padre o la madre del Rey, el pariente mayor de edad más próximo a suceder o, en su defecto, la nombran las Cortes; la **tutela** del Rey menor, en el art. 60;
+  - el Rey **jura** ante las Cortes (art. 61);
+  - el **refrendo** (art. 64) corresponde al Presidente del Gobierno y, en su caso, a los ministros; la propuesta y el nombramiento del Presidente y la disolución del art. 99 los refrenda el **Presidente del Congreso**; quien refrenda **es responsable** de los actos del Rey;
+  - el Rey **distribuye libremente** la cantidad que recibe para su Familia y Casa y **nombra y releva libremente** a los miembros civiles y militares de su Casa (art. 65), sin necesidad de refrendo.

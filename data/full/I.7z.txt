@@ -1,0 +1,51 @@
+## I.7
+### 12. Ampliación: detalles que suelen preguntarse
+#### 12.1. Inspección de la AEPD
+- La AEPD puede iniciar **actuaciones previas de investigación** de oficio o por reclamación. También puede desarrollar **planes de auditoría preventiva** o de inspección de oficio sobre sectores concretos (art. 54 LOPDGDD).
+- Los inspectores tienen la consideración de **autoridad pública** y pueden requerir información, acceder a los locales y examinar los equipos. El deber de colaboración alcanza a responsables, encargados y terceros.
+#### 12.2. Normativa anterior (aparece en exámenes antiguos)
+- La **LOPD (Ley Orgánica 15/1999)** y su reglamento, el **Real Decreto 1720/2007**, estaban vigentes antes del RGPD. Hoy están **derogados**: la LOPDGDD derogó la LOPD y el RD 1720/2007 quedó sin aplicación en lo que contradice el RGPD.
+- La LOPD se aplicaba a ficheros de **titularidad pública**, creados mediante una **disposición general publicada en el boletín oficial**, y a ficheros de **titularidad privada**, notificados a la AEPD. Hoy no existe la inscripción de ficheros: se sustituye por el **registro de actividades de tratamiento**.
+- El RD 1720/2007 fijaba tres niveles de medidas de seguridad:
+  - **básico:** todos los ficheros;
+  - **medio:** infracciones administrativas o penales, solvencia patrimonial, Hacienda, servicios financieros, Seguridad Social y perfiles de personalidad;
+  - **alto:** ideología, afiliación sindical, religión, creencias, origen racial, salud y vida sexual; datos recabados con **fines policiales sin consentimiento**; datos derivados de actos de **violencia de género**.
+  Por ejemplo, una nómina con bajas por enfermedad o con cuota sindical requería nivel alto. Hoy, con el RGPD, las medidas se basan en el **riesgo** y, en el sector público, en el **ENS**.
+- El RD 1720/2007 exigía un **documento de seguridad** obligatorio para el personal. Debía incluir el ámbito de aplicación, las medidas, normas y procedimientos de seguridad, las funciones y obligaciones del personal, la estructura de los ficheros, el procedimiento de notificación y gestión de incidencias, los procedimientos de copia y recuperación y las medidas para el transporte, la destrucción o la reutilización de soportes.
+
+### 13. Profundización: mapa del RGPD y de la LOPDGDD
+- **Estructura del RGPD (Reglamento (UE) 2016/679):** **99 artículos** y **173 considerandos**.
+  - **art. 4**, definiciones;
+  - **art. 5**, principios: **licitud, lealtad y transparencia**; **limitación de la finalidad**; **minimización**; **exactitud**; **limitación del plazo de conservación**; **integridad y confidencialidad**; y **responsabilidad proactiva**;
+  - **art. 6**, bases de licitud: **consentimiento**, **contrato**, **obligación legal**, **intereses vitales**, **misión de interés público o ejercicio de poderes públicos** e **interés legítimo** (este no lo pueden usar las autoridades públicas en el ejercicio de sus funciones);
+  - **arts. 7 y 8**, consentimiento y consentimiento de los menores (en España, **14 años**, art. 7 LOPDGDD);
+  - **art. 9**, categorías especiales; **art. 10**, datos penales;
+  - **arts. 12-22**, derechos: transparencia, información (13 y 14), **acceso (15)**, **rectificación (16)**, **supresión (17)**, **limitación (18)**, notificación a terceros (19), **portabilidad (20)**, **oposición (21)** y **decisiones automatizadas (22)**;
+  - **art. 23**, limitaciones;
+  - **art. 24**, responsabilidad del responsable;
+  - **art. 25**, protección de datos **desde el diseño y por defecto**;
+  - **art. 26**, **corresponsables**;
+  - **art. 27**, representantes de responsables no establecidos en la UE;
+  - **art. 28**, **encargado**, con contrato o acto jurídico obligatorio;
+  - **art. 30**, **registro de actividades de tratamiento**;
+  - **art. 32**, seguridad;
+  - **arts. 33-34**, **violaciones de seguridad**: notificación a la autoridad en **72 horas** y a los interesados si hay alto riesgo;
+  - **arts. 35-36**, **evaluación de impacto** (EIPD) y consulta previa;
+  - **arts. 37-39**, **delegado de protección de datos**;
+  - **arts. 40-43**, códigos de conducta y **certificación**;
+  - **arts. 44-50**, **transferencias internacionales**: por decisión de adecuación (art. 45), con garantías adecuadas como las cláusulas tipo o las normas corporativas vinculantes (art. 46-47) o por excepciones (art. 49);
+  - **arts. 51-59**, autoridades de control;
+  - **arts. 60-76**, cooperación, coherencia (**ventanilla única** con autoridad principal) y el **Comité Europeo de Protección de Datos**;
+  - **arts. 77-84**, recursos, responsabilidad y **sanciones**: hasta **10 millones de euros o el 2 %** del volumen de negocio mundial, o hasta **20 millones o el 4 %**.
+- **Plazos:**
+  - responder a los derechos en **un mes**, prorrogable **dos meses** más;
+  - el ejercicio de los derechos es **gratuito**, salvo las solicitudes manifiestamente infundadas o excesivas.
+- **LOPDGDD (LO 3/2018):**
+  - **97 artículos** en diez títulos;
+  - el **Título X** trata de los **derechos digitales** (arts. 79-97);
+  - el **régimen sancionador** clasifica las infracciones en **muy graves**, que prescriben a los **3 años** (art. 72), **graves**, a los **2 años** (art. 73), y **leves**, al **año** (art. 74);
+  - a las **Administraciones públicas** no se les imponen multas, sino **apercibimientos** con medidas correctoras, y se pueden proponer actuaciones disciplinarias (art. 77);
+  - el **DPD** es obligatorio en los supuestos del art. 34, como los colegios profesionales, los centros docentes, las entidades sanitarias, las aseguradoras o los prestadores de servicios de la sociedad de la información que elaboren perfiles a gran escala;
+  - la **AEPD** es una autoridad administrativa independiente. Su **Presidencia** y su **Adjunto** los propone el Gobierno (a propuesta del Ministerio de Justicia, tras convocatoria pública), los ratifica la **Comisión de Justicia del Congreso** por **tres quintos** (o mayoría absoluta en segunda votación) y los nombra el Consejo de Ministros; el mandato es de **cinco años**, renovable una vez (art. 48 LOPDGDD). Su **Estatuto** se aprobó por el **RD 389/2021**;
+  - en el ámbito autonómico existen **autoridades de control** propias: Cataluña (APDCAT), País Vasco (AVPD) y Andalucía (CTPDA).
+- **Ámbito del RGPD:** no se aplica a las personas fallecidas, a las actividades **exclusivamente personales o domésticas** ni a la prevención y persecución penal, que regula la Directiva (UE) 2016/680, transpuesta por la **LO 7/2021**. El **ámbito territorial** se extiende a los responsables no establecidos en la UE que ofrezcan bienes o servicios a personas de la UE o controlen su comportamiento (art. 3.2).

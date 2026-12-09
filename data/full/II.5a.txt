@@ -1,0 +1,182 @@
+## II.5
+### 1. Bases de datos y sistemas gestores
+#### 1.1. Conceptos
+- **Base de datos**: colección de datos **interrelacionados**, almacenados de forma **integrada** y con la **mínima redundancia**, que sirve a múltiples usuarios y aplicaciones, y cuya definición y descripción (**metadatos**) se almacenan junto con los datos.
+- **Sistema de gestión de bases de datos (SGBD)** (*Database Management System*, DBMS): conjunto de programas que permite **definir, construir, manipular, compartir y proteger** las bases de datos, actuando como interfaz entre los usuarios o aplicaciones y los datos almacenados.
+
+**Ventajas frente a los sistemas de ficheros tradicionales**: control de la **redundancia** e **inconsistencia**; **independencia** entre los datos y las aplicaciones; **integridad** mediante restricciones; **seguridad** y control de accesos; **acceso concurrente** controlado; **recuperación** ante fallos; facilidad de consulta mediante lenguajes declarativos; normalización de estándares; y visión integrada de los datos de la organización.
+
+**Funciones de un SGBD** (Codd):
+- **Definición** de los datos (estructuras, tipos, restricciones) mediante un **lenguaje de definición de datos (DDL)**.
+- **Manipulación** (consulta, inserción, modificación y borrado) mediante un **lenguaje de manipulación de datos (DML)**.
+- **Control**: seguridad y autorización (**DCL**), integridad, **concurrencia** y **recuperación**.
+- **Diccionario de datos** o **catálogo**: almacén de metadatos sobre las estructuras, usuarios, permisos y estadísticas.
+- **Optimización** de consultas y gestión del almacenamiento físico.
+- Utilidades de **administración**: copias de seguridad, carga y descarga, monitorización, reorganización.
+
+**Roles**: el **administrador de la base de datos** (DBA), responsable del diseño físico, el rendimiento, la seguridad, las copias de seguridad y la disponibilidad; el **administrador de datos** (de nivel organizativo, responsable del modelo conceptual y de las políticas de datos); los **diseñadores**, **programadores** y **usuarios finales**.
+
+#### 1.2. Modelos de datos
+Un **modelo de datos** es un conjunto de conceptos para describir la estructura de una base de datos (datos, relaciones, semántica y restricciones) y las operaciones para manipularla. Se clasifican en:
+- **Conceptuales** (de alto nivel, independientes del SGBD): **modelo entidad-relación (E/R)** de Peter Chen (1976) y su versión extendida (EER, con generalización/especialización), diagramas de clases **UML**.
+- **Lógicos** (de implementación): **jerárquico** (datos organizados en árbol con relaciones padre-hijo 1:N; IBM **IMS**), **en red** (grafos con registros y conjuntos, especificación **CODASYL**; IDMS), **relacional** (tablas, Codd, 1970), **orientado a objetos** y **objeto-relacional**, y los modelos **NoSQL** (clave-valor, documental, de columnas anchas, de grafos).
+- **Físicos**: describen cómo se almacenan los datos en disco (ficheros, páginas, índices, particiones).
+
+### 2. La arquitectura ANSI/SPARC
+#### 2.1. Origen y objetivo
+La **arquitectura ANSI/SPARC** fue propuesta en **1975** (informe definitivo en 1978) por el **SPARC** (*Standards Planning And Requirements Committee*) del **ANSI** (*American National Standards Institute*), en concreto por su grupo de estudio sobre SGBD (*Study Group on Database Management Systems*). Aunque nunca se convirtió en norma formal, es el **marco de referencia** clásico de la arquitectura de los SGBD.
+
+Su objetivo principal es **separar las vistas de los usuarios de la representación física** de los datos, para lograr la **independencia de los datos**: que los cambios en un nivel no afecten a los niveles superiores ni a las aplicaciones.
+
+#### 2.2. Los tres niveles
+- **Nivel externo** (o de vistas): describe la parte de la base de datos que interesa a cada **usuario o grupo de usuarios** y oculta el resto. Puede haber **múltiples esquemas externos** (**vistas** o subesquemas) para una misma base de datos, adaptados a las necesidades de cada aplicación. En los SGBD relacionales se implementa mediante **vistas** (`CREATE VIEW`) y permisos.
+- **Nivel conceptual** (o lógico): describe la **estructura de toda la base de datos** para la comunidad de usuarios: **entidades, atributos, relaciones, restricciones de integridad** y operaciones, ocultando los detalles de almacenamiento físico. Hay **un único esquema conceptual**. En un SGBD relacional corresponde al conjunto de **tablas**, sus columnas, claves y restricciones.
+- **Nivel interno** (o físico): describe **cómo se almacenan físicamente** los datos: estructuras de almacenamiento, ficheros, organización de registros, **índices**, rutas de acceso, compresión, particionado, ubicación en los dispositivos. Hay **un único esquema interno**. (Algunos autores añaden por debajo un **nivel físico** propiamente dicho, gestionado por el sistema operativo).
+
+#### 2.3. Correspondencias e independencia de los datos
+El SGBD mantiene las **correspondencias** (*mappings*) entre los niveles y traduce las peticiones de los usuarios:
+- **Correspondencia externa/conceptual**: relaciona cada esquema externo con el conceptual.
+- **Correspondencia conceptual/interna**: relaciona el esquema conceptual con el interno.
+
+Gracias a ellas se consiguen dos tipos de **independencia**:
+- **Independencia lógica**: capacidad de **modificar el esquema conceptual sin tener que cambiar los esquemas externos** ni los programas de aplicación (por ejemplo, añadir una columna o una tabla nueva). Solo hay que modificar la correspondencia externa/conceptual. Es **más difícil** de conseguir.
+- **Independencia física**: capacidad de **modificar el esquema interno sin tener que cambiar el esquema conceptual** ni, por tanto, los externos (por ejemplo, crear un índice, reorganizar ficheros o cambiar de dispositivo de almacenamiento). Solo hay que modificar la correspondencia conceptual/interna. Los SGBD relacionales la proporcionan plenamente.
+
+#### 2.4. Lenguajes y componentes del SGBD
+- **Lenguajes**: **DDL** (definición de los esquemas), **SDL** (*Storage Definition Language*, definición del esquema interno, hoy integrado en el DDL), **VDL** (*View Definition Language*), **DML** (manipulación), **DCL** (control). En SQL todos se integran en un único lenguaje. Los DML pueden ser **procedimentales** (navegacionales, se indica cómo acceder a los datos, como en los modelos jerárquico y en red) o **declarativos** (no procedimentales, se indica qué datos se quieren, como SQL).
+- **Componentes** de un SGBD: **procesador de consultas** (analizador, **optimizador** y ejecutor), **gestor de transacciones** (control de concurrencia y recuperación), **gestor de almacenamiento** y **gestor de memoria intermedia** (*buffer pool*), **diccionario de datos**, gestor de autorizaciones e integridad y gestor del **registro de transacciones** (*log*).
+- **Arquitecturas de despliegue**: centralizada, **cliente-servidor** (dos capas), **tres capas** (cliente, servidor de aplicaciones, servidor de bases de datos), **distribuida** y **en la nube** (DBaaS).
+
+### 3. El modelo relacional
+#### 3.1. Origen y estructura
+Propuesto por **Edgar F. Codd** (IBM) en **1970** en el artículo "*A Relational Model of Data for Large Shared Data Banks*". Se basa en la **teoría de conjuntos** y la **lógica de predicados**, y representa los datos mediante **relaciones** (tablas). Los primeros prototipos fueron **System R** (IBM, origen de SQL) e **Ingres** (Universidad de Berkeley, origen de PostgreSQL).
+
+**Conceptos** (con su equivalencia informal):
+- **Relación** (tabla): conjunto de tuplas con los mismos atributos. Tiene un **esquema** (nombre y atributos, la parte estática, "intensión") y una **extensión** u ocurrencia (las tuplas en un momento dado).
+- **Tupla** (fila o registro).
+- **Atributo** (columna o campo).
+- **Dominio**: conjunto de **valores atómicos** permitidos para un atributo.
+- **Grado**: número de atributos de una relación. **Cardinalidad**: número de tuplas.
+- **Propiedades de una relación**: **no hay tuplas duplicadas** (es un conjunto); el **orden de las tuplas** y el de los **atributos** no es significativo; los valores son **atómicos** (primera forma normal).
+
+**Claves**:
+- **Superclave**: conjunto de atributos que identifica de forma única cada tupla.
+- **Clave candidata**: superclave **mínima** (ningún subconjunto propio es superclave).
+- **Clave primaria** (*primary key*): la clave candidata elegida para identificar las tuplas; **no puede contener nulos** y es única.
+- **Claves alternativas**: las claves candidatas no elegidas como primaria.
+- **Clave ajena o foránea** (*foreign key*): atributo o conjunto de atributos de una relación cuyos valores deben coincidir con los de la clave primaria (o candidata) de otra relación (o de la misma), o ser nulos. Establece las **relaciones** entre tablas.
+- **Clave subrogada**: identificador artificial sin significado de negocio (secuencia, UUID), frente a la **clave natural**.
+
+#### 3.2. Restricciones de integridad
+- **Inherentes** al modelo: no hay tuplas duplicadas, atomicidad de los valores.
+- **Integridad de entidad**: ningún atributo de la **clave primaria** puede tomar el **valor nulo**.
+- **Integridad referencial**: los valores de una **clave ajena** deben existir como valor de la clave primaria referenciada, o ser **nulos**. Ante el borrado o la modificación de una tupla referenciada, se pueden aplicar las acciones: **restringir** (*RESTRICT/NO ACTION*, rechazar la operación), **propagar en cascada** (*CASCADE*, borrar o actualizar también las tuplas que la referencian), **poner a nulo** (*SET NULL*) o **poner el valor por defecto** (*SET DEFAULT*).
+- **Restricciones de dominio** y **semánticas** definidas por el usuario: unicidad (`UNIQUE`), obligatoriedad (`NOT NULL`), verificación (`CHECK`), **aserciones** (restricciones sobre varias tablas) y **disparadores** (*triggers*).
+- **Valor nulo** (`NULL`): representa información **desconocida o inaplicable**; introduce la **lógica trivaluada** (verdadero, falso y desconocido).
+
+#### 3.3. Las 12 reglas de Codd
+En **1985**, Codd publicó **13 reglas** (numeradas de 0 a 12) que debe cumplir un SGBD para considerarse relacional:
+0. **Regla de fundamentación**: el sistema debe gestionar las bases de datos exclusivamente mediante sus capacidades relacionales.
+1. **Regla de la información**: toda la información se representa de una única manera, mediante **valores en tablas**.
+2. **Regla del acceso garantizado**: todo dato es accesible mediante la combinación del **nombre de la tabla, el valor de la clave primaria y el nombre de la columna**.
+3. **Tratamiento sistemático de los valores nulos**, independiente del tipo de datos.
+4. **Catálogo dinámico en línea basado en el modelo relacional**: la descripción de la base de datos (metadatos) se representa como tablas ordinarias, consultables con el mismo lenguaje.
+5. **Regla del sublenguaje de datos completo**: debe existir al menos un lenguaje que permita la definición de datos y vistas, la manipulación, las restricciones de integridad, la autorización y las transacciones.
+6. **Regla de actualización de vistas**: todas las vistas teóricamente actualizables deben poder actualizarse por el sistema.
+7. **Inserción, actualización y borrado de alto nivel**: las operaciones se aplican a **conjuntos de filas**, no solo a una fila cada vez.
+8. **Independencia física de los datos**.
+9. **Independencia lógica de los datos**.
+10. **Independencia de la integridad**: las restricciones de integridad se definen en el lenguaje relacional y se almacenan en el catálogo, no en los programas.
+11. **Independencia de la distribución**: los usuarios no deben percibir si la base de datos está distribuida.
+12. **Regla de la no subversión**: si el sistema ofrece un lenguaje de bajo nivel (registro a registro), no debe poder usarse para saltarse las reglas de integridad del lenguaje relacional.
+
+#### 3.4. Álgebra y cálculo relacional
+- **Álgebra relacional**: lenguaje **procedimental** formado por operadores que toman relaciones y devuelven relaciones (**propiedad de cierre**).
+  - **Operadores primitivos**: **selección** (σ, filtra tuplas que cumplen una condición), **proyección** (π, elige atributos), **producto cartesiano** (×), **unión** (∪), **diferencia** (−) y **renombrado** (ρ).
+  - **Operadores derivados**: **intersección** (∩), **combinación** o **reunión** (*join*, ⋈: theta-join, equi-join, **reunión natural**, reuniones externas) y **división** (÷, para consultas del tipo "para todos").
+  - La unión, la diferencia y la intersección exigen que las relaciones sean **compatibles** (mismo grado y dominios).
+- **Cálculo relacional**: lenguaje **declarativo** basado en la lógica de predicados: **de tuplas** (Codd; origen de SQL y QUEL) y **de dominios** (origen de QBE, *Query By Example*). El cálculo y el álgebra tienen el **mismo poder expresivo** (**completitud relacional**).
+
+#### 3.5. Diseño de bases de datos relacionales
+**Etapas del diseño**:
+1. **Análisis de requisitos**.
+2. **Diseño conceptual**: modelo **entidad-relación** (entidades fuertes y débiles, atributos simples, compuestos, multivaluados y derivados, relaciones con su **cardinalidad** 1:1, 1:N, N:M y **participación** obligatoria u opcional, generalización/especialización).
+3. **Diseño lógico**: **transformación del modelo E/R al relacional** (cada entidad se convierte en una tabla; las relaciones 1:N se representan con una clave ajena en el lado N; las N:M, con una **tabla intermedia** cuya clave primaria combina las claves de ambas entidades; las jerarquías, con una tabla única, una tabla por subtipo o una tabla por cada entidad) y **normalización**.
+4. **Diseño físico**: elección de índices, particiones, tipos de almacenamiento, desnormalización controlada por rendimiento.
+
+**Normalización**: proceso que aplica una serie de **formas normales** para eliminar **redundancias** y **anomalías** de inserción, actualización y borrado, basándose en las **dependencias funcionales** (X → Y: el valor de X determina unívocamente el de Y).
+- **Primera forma normal (1FN)**: todos los atributos contienen **valores atómicos** (no hay grupos repetitivos ni atributos multivaluados).
+- **Segunda forma normal (2FN)**: está en 1FN y todos los atributos **no clave** dependen **completamente** de la clave primaria (no hay **dependencias parciales** de una parte de una clave compuesta).
+- **Tercera forma normal (3FN)**: está en 2FN y no hay **dependencias transitivas**: ningún atributo no clave depende de otro atributo no clave ("todo atributo no clave depende de la clave, de toda la clave y nada más que de la clave").
+- **Forma normal de Boyce-Codd (FNBC)**: todo **determinante** (atributo del que depende funcionalmente otro) es **clave candidata**. Es más estricta que la 3FN.
+- **Cuarta forma normal (4FN)**: está en FNBC y no tiene **dependencias multivaluadas** no triviales.
+- **Quinta forma normal (5FN)** o de proyección-combinación: no tiene **dependencias de combinación** no implicadas por las claves.
+- **Desnormalización**: introducción deliberada de redundancia para mejorar el rendimiento de las consultas (habitual en almacenes de datos).
+
+### 4. Sistemas de gestión de bases de datos relacionales
+#### 4.1. Transacciones y propiedades ACID
+Una **transacción** es una **unidad lógica de trabajo** formada por una o varias operaciones que deben ejecutarse **como un todo**. Termina con su **confirmación** (`COMMIT`), que hace permanentes los cambios, o con su **anulación** (`ROLLBACK`), que los deshace. Pueden definirse **puntos de salvaguarda** (`SAVEPOINT`).
+
+**Propiedades ACID**:
+- **Atomicidad**: la transacción se ejecuta **completa o no se ejecuta en absoluto** ("todo o nada").
+- **Consistencia**: la transacción lleva la base de datos de un **estado consistente a otro estado consistente**, respetando todas las restricciones de integridad.
+- **Aislamiento** (*Isolation*): las transacciones concurrentes no interfieren entre sí; el resultado es el mismo que si se ejecutaran de forma secuencial (**serializabilidad**), según el nivel de aislamiento.
+- **Durabilidad**: una vez confirmada, los cambios **persisten** aunque se produzcan fallos posteriores.
+
+#### 4.2. Control de concurrencia
+**Problemas** de la ejecución concurrente sin control:
+- **Actualización perdida** (*lost update*): dos transacciones modifican el mismo dato y una sobrescribe a la otra.
+- **Lectura sucia** (*dirty read*): una transacción lee datos modificados por otra que aún no ha confirmado (y que puede anularse).
+- **Lectura no repetible** (*non-repeatable read*): una transacción lee dos veces el mismo dato y obtiene valores distintos porque otra lo modificó entre ambas lecturas.
+- **Lectura fantasma** (*phantom read*): una transacción repite una consulta y obtiene filas nuevas insertadas por otra transacción.
+
+**Niveles de aislamiento** del estándar SQL (de menor a mayor):
+- **READ UNCOMMITTED**: permite lecturas sucias, no repetibles y fantasmas.
+- **READ COMMITTED**: evita las lecturas sucias (nivel por defecto en Oracle, PostgreSQL y SQL Server).
+- **REPEATABLE READ**: evita además las lecturas no repetibles (por defecto en MySQL/InnoDB).
+- **SERIALIZABLE**: evita todos los fenómenos; equivale a la ejecución en serie.
+- Muchos SGBD ofrecen además el aislamiento por **instantánea** (*snapshot isolation*), basado en versiones.
+
+**Técnicas**:
+- **Bloqueos** (*locks*): **compartidos** (de lectura) y **exclusivos** (de escritura), con distinta **granularidad** (fila, página, tabla) y **escalado** de bloqueos. El **protocolo de bloqueo en dos fases (2PL)** —una fase de crecimiento en la que solo se adquieren bloqueos y una de decrecimiento en la que solo se liberan— garantiza la **serializabilidad**; en su versión **estricta**, los bloqueos exclusivos se mantienen hasta el final de la transacción. Los bloqueos pueden producir **interbloqueos** (*deadlocks*), que el SGBD detecta mediante grafos de espera y resuelve anulando una de las transacciones (víctima).
+- **Marcas de tiempo** (*timestamps*): ordenan las transacciones según su momento de inicio.
+- **Control de concurrencia multiversión (MVCC)**: el SGBD mantiene **varias versiones** de cada dato, de modo que **los lectores no bloquean a los escritores ni los escritores a los lectores**; cada transacción ve una instantánea consistente. Lo usan **Oracle, PostgreSQL, MySQL/InnoDB** y SQL Server (opcionalmente).
+- **Control optimista**: las transacciones se ejecutan sin bloqueos y se validan al confirmar; adecuado cuando los conflictos son poco frecuentes.
+
+#### 4.3. Recuperación
+- **Tipos de fallos**: de transacción (errores lógicos, interbloqueos), del sistema (caída del servidor con pérdida de la memoria) y de los medios de almacenamiento (rotura de disco).
+- **Registro de transacciones** (*log*, *redo log*, *journal*): fichero secuencial donde se anotan todas las modificaciones **antes** de aplicarlas a los datos (protocolo **WAL**, *Write-Ahead Logging*). Permite **deshacer** (*undo*) las transacciones no confirmadas y **rehacer** (*redo*) las confirmadas cuyos cambios no llegaron a disco. El algoritmo **ARIES** es la referencia de recuperación.
+- **Puntos de control** (*checkpoints*): momentos en que se vuelcan a disco las páginas modificadas, para acotar el trabajo de recuperación.
+- **Copias de seguridad**: **completas**, **incrementales** (cambios desde la última copia de cualquier tipo) y **diferenciales** (cambios desde la última completa); **en frío** (con la base de datos parada) o **en caliente** (en funcionamiento); **lógicas** (exportación de los datos y estructuras: `pg_dump`, `mysqldump`, Data Pump) o **físicas** (copia de los ficheros: RMAN de Oracle). Junto con el archivo de los registros de transacciones, permiten la **recuperación a un momento determinado** (*point-in-time recovery*).
+- **Alta disponibilidad**: **replicación** síncrona o asíncrona a servidores en espera (*standby*), **clústeres** de conmutación por error, bases de datos **en espejo**. Ejemplos: **Oracle Data Guard** y **RAC** (*Real Application Clusters*, varias instancias sobre una base de datos compartida), **SQL Server Always On**, replicación en flujo de **PostgreSQL** (con Patroni), **MySQL Group Replication/InnoDB Cluster**.
+
+#### 4.4. Almacenamiento físico, índices y optimización
+- **Organización del almacenamiento**: los datos se guardan en **páginas o bloques** dentro de ficheros de datos (*tablespaces*); los registros pueden organizarse en montículo (*heap*), ordenados o por *hash*.
+- **Índices**: estructuras auxiliares que aceleran la búsqueda de filas a costa de espacio y de una mayor carga en las escrituras.
+  - **Árboles B+** (*B+ tree*): el tipo de índice por defecto en casi todos los SGBD; árbol equilibrado en el que los datos (o punteros) están en las hojas, enlazadas entre sí, lo que permite búsquedas por igualdad y por **rango** con coste logarítmico.
+  - **Índices hash**: muy eficientes para búsquedas por igualdad, pero no por rango.
+  - **Índices de mapa de bits** (*bitmap*): adecuados para columnas de **baja cardinalidad** en entornos analíticos (Oracle).
+  - **Índice agrupado** (*clustered*): determina el orden físico de las filas en la tabla (solo puede haber uno por tabla; en SQL Server e InnoDB, la clave primaria). **No agrupado**: estructura separada con punteros a las filas.
+  - Índices **compuestos**, **únicos**, **parciales o filtrados**, **funcionales** (sobre expresiones), **de cobertura** (incluyen todas las columnas de la consulta), **de texto completo**, **espaciales** (R-tree, GiST) y **columnares** (*columnstore*, para analítica).
+- **Optimización de consultas**: el **optimizador** transforma la consulta SQL en un **plan de ejecución** eficiente. Los optimizadores actuales son **basados en costes** (CBO), que estiman el coste de los planes alternativos usando **estadísticas** de los datos (número de filas, distribución de valores, histogramas), frente a los antiguos **basados en reglas**. Deciden el orden de las reuniones, los métodos de acceso (recorrido completo o por índice) y los algoritmos de reunión (**bucles anidados**, **hash join**, **merge join**). El plan puede consultarse con `EXPLAIN` / `EXPLAIN PLAN`.
+- **Particionado**: división de tablas grandes en partes por **rango**, **lista** o **hash**, para mejorar el rendimiento y la gestión. **Fragmentación** horizontal y vertical en bases de datos distribuidas; ***sharding*** (particionado horizontal entre servidores).
+- **Vistas materializadas**: vistas cuyo resultado se almacena físicamente y se refresca periódicamente.
+
+#### 4.5. Principales SGBD relacionales
+- **Comerciales**:
+  - **Oracle Database** (Oracle Corporation): líder histórico en grandes organizaciones; versiones 19c (LTS) y **23ai** (con búsqueda vectorial para IA); RAC, Data Guard, PL/SQL, Exadata, Autonomous Database en la nube.
+  - **Microsoft SQL Server**: integrado en el ecosistema Microsoft, con Transact-SQL (T-SQL); versiones 2022 y **2025**; disponible en Windows y Linux, y en Azure (Azure SQL Database, Managed Instance).
+  - **IBM Db2**: en mainframe (Db2 for z/OS), Linux, UNIX y Windows.
+  - Otros: SAP HANA (en memoria, columnar), Teradata (analítico), Informix, Sybase/SAP ASE.
+- **De código abierto**:
+  - **PostgreSQL**: el SGBD libre más avanzado, objeto-relacional, muy conforme con el estándar SQL, extensible (tipos, funciones, extensiones como **PostGIS** para datos geográficos o **pgvector** para vectores), con MVCC; licencia PostgreSQL (tipo BSD). Es muy usado en la Administración española.
+  - **MySQL** (Oracle; con el motor de almacenamiento **InnoDB**, transaccional) y su derivado **MariaDB** (comunitario, creado por el autor original de MySQL tras la compra de Sun por Oracle). Muy extendidos en aplicaciones web (pila **LAMP**).
+  - **SQLite**: biblioteca embebida sin servidor, en un único fichero; la base de datos más desplegada del mundo (móviles, navegadores, aplicaciones).
+  - Otros: Firebird, y las bases de datos **NewSQL** distribuidas con SQL y ACID (**CockroachDB**, **YugabyteDB**, TiDB, Google **Spanner**).
+- **En la nube** (DBaaS): Amazon RDS y **Aurora**, Azure SQL Database, Google Cloud SQL y AlloyDB, Oracle Autonomous Database.
+
+#### 4.6. Más allá del modelo relacional
+- **Bases de datos objeto-relacionales**: extienden el modelo relacional con tipos definidos por el usuario, herencia, métodos y colecciones (estándar SQL:1999; PostgreSQL, Oracle).
+- **Bases de datos NoSQL** (*Not only SQL*): diseñadas para la **escalabilidad horizontal**, la flexibilidad del esquema y grandes volúmenes de datos distribuidos. Tipos: **clave-valor** (Redis, Amazon DynamoDB), **documentales** (**MongoDB**, Couchbase, con documentos JSON/BSON), **de columnas anchas** (**Apache Cassandra**, HBase) y **de grafos** (**Neo4j**, con el lenguaje Cypher, y el estándar ISO **GQL** de 2024). Suelen seguir el modelo **BASE** (*Basically Available, Soft state, Eventual consistency*) frente a ACID. El **teorema CAP** (Brewer) establece que un sistema distribuido no puede garantizar simultáneamente **consistencia**, **disponibilidad** y **tolerancia a particiones**: ante una partición de red hay que elegir entre consistencia y disponibilidad.
+- **Bases de datos vectoriales**: almacenan **embeddings** (vectores) y permiten búsquedas por **similitud semántica**, clave en las aplicaciones de IA generativa (RAG): Pinecone, Milvus, Weaviate, o extensiones en los SGBD relacionales (pgvector, Oracle 23ai, SQL Server 2025).
+- **Bases de datos en memoria**, **de series temporales** (InfluxDB, TimescaleDB) y **multimodelo**.

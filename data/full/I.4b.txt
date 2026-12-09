@@ -1,0 +1,327 @@
+## I.4
+### 5. Procedimiento de acceso a la información
+#### 5.1. Órganos competentes y solicitud (art. 17)
+El procedimiento se inicia con la presentación de la **solicitud**, que debe dirigirse al **titular del órgano administrativo o entidad que posea la información**. Cuando se trate de información en posesión de personas físicas o jurídicas que presten servicios públicos o ejerzan potestades administrativas, la solicitud se dirigirá a la Administración, organismo o entidad del art. 2.1 a la que se encuentren vinculadas.
+
+La solicitud podrá presentarse por **cualquier medio que permita tener constancia** de:
+- la **identidad** del solicitante;
+- la **información** que se solicita;
+- una **dirección de contacto**, preferentemente electrónica, a efectos de comunicaciones;
+- en su caso, la **modalidad** que se prefiera para acceder a la información solicitada.
+
+El solicitante **no está obligado a motivar** su solicitud. No obstante, podrá exponer los motivos por los que solicita la información, que podrán ser tenidos en cuenta cuando se dicte la resolución. La **ausencia de motivación no será por sí sola causa de rechazo** de la solicitud.
+
+Los solicitantes de información podrán dirigirse a las Administraciones Públicas en cualquiera de las **lenguas cooficiales** del Estado en el territorio en el que radique la Administración en cuestión.
+
+#### 5.2. Causas de inadmisión (art. 18)
+Se inadmitirán a trámite, mediante resolución motivada, las solicitudes:
+- a) Que se refieran a información que esté **en curso de elaboración o de publicación general**.
+- b) Referidas a información que tenga **carácter auxiliar o de apoyo**, como la contenida en notas, borradores, opiniones, resúmenes, informes y comunicaciones o informes internos o entre órganos o entidades administrativas.
+- c) Relativas a información para cuya divulgación sea necesaria una **acción previa de reelaboración**.
+- d) Dirigidas a un **órgano en cuyo poder no obre la información** cuando se desconozca el competente.
+- e) Que sean **manifiestamente repetitivas** o tengan un carácter **abusivo** no justificado con la finalidad de transparencia de la Ley.
+
+En el caso de la letra a), el órgano que inadmita deberá **mencionar la autoridad que está elaborando la información** y el tiempo previsto para su conclusión y puesta a disposición. En el caso de la letra d), el órgano que acuerde la inadmisión deberá **indicar el órgano que, a su juicio, es competente** para conocer de la solicitud.
+
+Los informes preceptivos **no podrán considerarse** información de carácter auxiliar o de apoyo para justificar la inadmisión.
+
+#### 5.3. Tramitación (art. 19)
+- Si la solicitud se refiere a información que no obre en poder del sujeto al que se dirige, este la **remitirá al competente**, si lo conociera, e informará de esta circunstancia al solicitante.
+- Cuando la solicitud **no identifique de forma suficiente** la información, se pedirá al solicitante que la concrete en un plazo de **diez días**, con indicación de que, en caso de no hacerlo, se le tendrá por **desistido**, así como de la **suspensión del plazo** para dictar resolución.
+- Si la información solicitada pudiera **afectar a derechos o intereses de terceros**, debidamente identificados, se les concederá un plazo de **quince días** para que puedan realizar las **alegaciones** que estimen oportunas. El solicitante deberá ser informado de esta circunstancia, así como de la suspensión del plazo para dictar resolución hasta que se hayan recibido las alegaciones o haya transcurrido el plazo para su presentación.
+- Cuando la información objeto de la solicitud, aun obrando en poder del sujeto al que se dirige, haya sido **elaborada o generada en su integridad o parte principal por otro**, se le remitirá la solicitud a este para que decida sobre el acceso.
+
+#### 5.4. Resolución (art. 20)
+La resolución en la que se conceda o deniegue el acceso deberá notificarse al solicitante y a los terceros afectados que así lo hayan solicitado en el plazo máximo de **un mes desde la recepción de la solicitud por el órgano competente** para resolver. Este plazo podrá **ampliarse por otro mes** en el caso de que el volumen o la complejidad de la información que se solicita así lo hagan necesario y previa notificación al solicitante.
+
+Serán **motivadas** las resoluciones que:
+- **denieguen** el acceso;
+- concedan el **acceso parcial**;
+- concedan el acceso a través de una **modalidad distinta** a la solicitada;
+- permitan el acceso cuando haya habido **oposición de un tercero**. En este caso se indicará expresamente al interesado que el acceso solo tendrá lugar cuando haya transcurrido el plazo del art. 22.2.
+
+Cuando la mera indicación de la existencia o no de la información supusiera la vulneración de alguno de los límites al acceso, se indicará esta circunstancia al desestimarse la solicitud.
+
+**Silencio administrativo**: transcurrido el plazo máximo para resolver sin que se haya dictado y notificado resolución expresa, se entenderá que la solicitud ha sido **desestimada** (silencio negativo, excepción a la regla general del silencio positivo de la Ley 39/2015).
+
+El **incumplimiento reiterado** de la obligación de resolver en plazo tendrá la consideración de **infracción grave** a los efectos de la aplicación a sus responsables del régimen disciplinario previsto en la correspondiente normativa reguladora.
+
+Las resoluciones dictadas en materia de acceso a la información pública son **recurribles directamente ante la Jurisdicción Contencioso-administrativa**, sin perjuicio de la posibilidad de interposición de la **reclamación potestativa** prevista en el art. 24.
+
+#### 5.5. Unidades de información (art. 21)
+Las Administraciones Públicas incluidas en el ámbito de aplicación de este título establecerán sistemas para integrar la gestión de solicitudes de información de los ciudadanos en el funcionamiento de su organización interna. En la AGE existirán **unidades especializadas** (Unidades de Información de Transparencia, UIT, en cada departamento ministerial) con las siguientes funciones:
+- recabar y difundir la información de publicidad activa;
+- recibir y dar tramitación a las solicitudes de acceso;
+- realizar los trámites internos necesarios para dar acceso;
+- realizar el seguimiento y control de la correcta tramitación de las solicitudes;
+- llevar un **registro de las solicitudes** de acceso;
+- asegurar la disponibilidad en la sede electrónica de la información cuyo acceso se solicita con más frecuencia;
+- mantener actualizado un catálogo de información pública que obre en poder de la Administración, con indicación de los órganos en cuyo poder se encuentre;
+- todas aquellas que sean necesarias para asegurar una correcta aplicación de la Ley.
+
+#### 5.6. Formalización del acceso (art. 22)
+- El acceso a la información se realizará **preferentemente por vía electrónica**, salvo cuando no sea posible o el solicitante haya señalado expresamente otro medio. Cuando no pueda darse el acceso en el momento de la notificación de la resolución deberá otorgarse, en cualquier caso, en un plazo no superior a **diez días**.
+- Si ha existido **oposición de tercero**, el acceso solo tendrá lugar cuando, habiéndose concedido dicho acceso, haya transcurrido el **plazo para interponer recurso contencioso-administrativo** sin que se haya formalizado o haya sido resuelto confirmando el derecho a recibir la información.
+- Si la información ya ha sido **publicada**, la resolución podrá limitarse a indicar al solicitante **cómo puede acceder** a ella.
+- El acceso a la información será **gratuito**. No obstante, la **expedición de copias** o la **trasposición de la información a un formato diferente** al original podrá dar lugar a la exigencia de exacciones en los términos previstos en la Ley 8/1989, de Tasas y Precios Públicos, o, en su caso, conforme a la normativa autonómica o local aplicable.
+
+### 6. Régimen de impugnaciones
+#### 6.1. Recursos (art. 23)
+La **reclamación ante el Consejo de Transparencia y Buen Gobierno** tiene la consideración de sustitutiva de los recursos administrativos de conformidad con el art. 112.2 de la Ley 39/2015 (antes art. 107.2 de la Ley 30/1992).
+
+Contra las resoluciones dictadas por los órganos del **art. 2.1.f)** (Casa de Su Majestad el Rey, Congreso de los Diputados, Senado, Tribunal Constitucional, Consejo General del Poder Judicial, Banco de España, Consejo de Estado, Defensor del Pueblo, Tribunal de Cuentas, Consejo Económico y Social e instituciones autonómicas análogas) **solo cabrá la interposición de recurso contencioso-administrativo**: no cabe reclamación ante el CTBG.
+
+#### 6.2. Reclamación ante el Consejo de Transparencia y Buen Gobierno (art. 24)
+- Frente a toda resolución expresa o presunta en materia de acceso podrá interponerse una **reclamación** ante el CTBG, con **carácter potestativo y previo** a su impugnación en vía contencioso-administrativa.
+- **Plazo de interposición**: **un mes** a contar desde el día siguiente al de la notificación del acto impugnado o desde el día siguiente a aquel en que se produzcan los efectos del silencio administrativo.
+- La tramitación se ajustará a lo dispuesto en materia de recursos en la normativa de procedimiento administrativo común. Cuando la denegación del acceso se fundamente en la protección de derechos o intereses de terceros se otorgará, previamente a la resolución, **trámite de audiencia** a las personas que pudieran resultar afectadas.
+- **Plazo de resolución**: **tres meses**; transcurrido sin resolución expresa, la reclamación se entenderá **desestimada**.
+- Las **resoluciones del CTBG se publicarán**, previa disociación de los datos de carácter personal que contuvieran, por medios electrónicos y en los términos establecidos reglamentariamente, una vez se hayan notificado a los interesados. El Presidente del CTBG comunicará al Defensor del Pueblo las resoluciones que dicte.
+- La competencia para conocer de las reclamaciones contra resoluciones de las **Comunidades Autónomas y Entidades Locales** corresponde al órgano independiente que determinen las CCAA, salvo que estas hayan atribuido la competencia al CTBG mediante **convenio** (disp. adic. 4.ª). En la práctica, varias comunidades (Cataluña, Andalucía, Comunitat Valenciana, Aragón, Navarra, Canarias, Castilla y León, Galicia, Murcia, País Vasco, Baleares…) tienen órganos propios, como el **Consell de Transparència, Accés a la Informació Pública i Bon Govern** en la Comunitat Valenciana.
+
+### 7. Buen gobierno (Título II)
+#### 7.1. Ámbito de aplicación (art. 25)
+En el ámbito de la **Administración General del Estado**, las disposiciones de este título se aplican a:
+- los **miembros del Gobierno**;
+- los **Secretarios de Estado**;
+- el resto de los **altos cargos de la AGE y de las entidades del sector público estatal**, de Derecho público o privado, vinculadas o dependientes de aquella. Se consideran altos cargos los que tengan tal consideración en aplicación de la normativa en materia de conflictos de intereses (Ley 3/2015).
+
+El título también es aplicable a los **altos cargos o asimilados** que, de acuerdo con la normativa autonómica o local que sea de aplicación, tengan tal consideración, incluidos los **miembros de las Juntas de Gobierno de las Entidades Locales**.
+
+La aplicación de este título no afecta, en ningún caso, a la condición de cargo electo que pudieran ostentar.
+
+#### 7.2. Principios de buen gobierno (art. 26)
+Las personas comprendidas en el ámbito de aplicación del título observarán en el ejercicio de sus funciones lo dispuesto en la Constitución y en el resto del ordenamiento jurídico, y promoverán el respeto a los derechos fundamentales y a las libertades públicas.
+
+**Principios generales**:
+1. Actuarán con **transparencia** en la gestión de los asuntos públicos, de acuerdo con los principios de **eficacia, economía y eficiencia** y con el objetivo de satisfacer el interés general.
+2. Ejercerán sus funciones con **dedicación al servicio público**, absteniéndose de cualquier conducta que sea contraria a estos principios.
+3. Respetarán el principio de **imparcialidad**, de modo que mantengan un criterio independiente y ajeno a todo interés particular.
+4. Asegurarán un **trato igual y sin discriminaciones** de ningún tipo en el ejercicio de sus funciones.
+5. Actuarán con la **diligencia debida** en el cumplimiento de sus obligaciones y fomentarán la calidad en la prestación de servicios públicos.
+6. Mantendrán una conducta digna y tratarán a los ciudadanos con esmerada **corrección**.
+7. Asumirán la **responsabilidad** de las decisiones y actuaciones propias y de los organismos que dirigen, sin perjuicio de otras que fueran exigibles legalmente.
+
+**Principios de actuación**:
+1. Desempeñarán su actividad con **plena dedicación** y con pleno respeto a la normativa reguladora de las **incompatibilidades** y los **conflictos de intereses**.
+2. Guardarán la debida **reserva** respecto a los hechos o informaciones conocidos con motivo u ocasión del ejercicio de sus competencias.
+3. Pondrán en conocimiento de los órganos competentes cualquier actuación **irregular** de la cual tengan conocimiento.
+4. Ejercerán los poderes que les atribuye la normativa vigente con la **finalidad exclusiva para la que fueron otorgados** y evitarán toda acción que pueda poner en riesgo el interés público o el patrimonio de las Administraciones.
+5. **No se implicarán en situaciones, actividades o intereses incompatibles** con sus funciones y se abstendrán de intervenir en los asuntos en que concurra alguna causa que pueda afectar a su objetividad.
+6. **No aceptarán para sí regalos** que superen los usos habituales, sociales o de cortesía, ni favores o servicios en condiciones ventajosas que puedan condicionar el desarrollo de sus funciones. En el caso de obsequios de una mayor relevancia institucional se procederá a su **incorporación al patrimonio** de la Administración Pública correspondiente.
+7. Desempeñarán sus funciones con **transparencia**.
+8. Gestionarán, protegerán y conservarán adecuadamente los **recursos públicos**, que no podrán ser utilizados para actividades que no sean las permitidas por la normativa que sea de aplicación.
+9. **No se valdrán de su posición** en la Administración para obtener ventajas personales o materiales.
+
+Estos principios informarán la interpretación y aplicación del **régimen sancionador**.
+
+#### 7.3. Infracciones
+La Ley tipifica tres grandes grupos de infracciones, cada una de ellas graduada en muy graves, graves y leves:
+
+**a) Infracciones en materia de conflicto de intereses (art. 27)**: el incumplimiento de las normas de incompatibilidades o de las que regulan las declaraciones que han de realizar las personas comprendidas en el ámbito del título será sancionado de conformidad con lo dispuesto en la **Ley 3/2015**, reguladora del ejercicio del alto cargo de la AGE, y, para los restantes sujetos, de conformidad con la normativa que les resulte de aplicación.
+
+**b) Infracciones en materia de gestión económico-presupuestaria (art. 28)**. Constituyen infracciones **muy graves**, entre otras, siempre que sean culpables:
+- la incursión en **alcance** en la administración de los fondos públicos cuando la conducta no esté subsumida en ningún tipo penal;
+- la administración de los recursos y demás derechos de la Hacienda Pública **sin sujeción a las disposiciones** que regulan su liquidación, recaudación o ingreso en el Tesoro;
+- los **compromisos de gastos**, reconocimiento de obligaciones y ordenación de pagos **sin crédito suficiente** para realizarlos o con infracción de lo dispuesto en la Ley General Presupuestaria o en la de presupuestos u otra normativa presupuestaria;
+- la **omisión del trámite de intervención previa** de los gastos, obligaciones o pagos, cuando esta resulte preceptiva, o del procedimiento de resolución de discrepancias frente a los reparos suspensivos de la intervención;
+- la ausencia de justificación de la inversión de los fondos a los que se refieren la Ley General Presupuestaria y la normativa presupuestaria equivalente;
+- el **incumplimiento de la obligación de destinar** íntegramente los ingresos obtenidos por encima de los previstos en el presupuesto a reducir el endeudamiento neto (art. 12.5 de la Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera);
+- la realización de operaciones de crédito y emisiones de deuda que no cuenten con la preceptiva autorización o, habiéndola obtenido, no se cumpla con lo en ella previsto o se superen los límites;
+- la no adopción en plazo de las medidas exigidas por la LOEPSF (plan económico-financiero, medidas coercitivas, etc.);
+- el incumplimiento de las obligaciones de suministro de información previstas en la normativa presupuestaria y económico-financiera, cuando en el requerimiento se hubiera advertido de su carácter de infracción;
+- el incumplimiento de las instrucciones de las CCAA o de la AGE en materia de medidas correctoras.
+
+**c) Infracciones disciplinarias (art. 29)**. Son infracciones **muy graves**, entre otras:
+- el **incumplimiento del deber de respeto a la Constitución** y a los respectivos Estatutos de Autonomía de las Comunidades Autónomas, en el ejercicio de la función pública;
+- toda actuación que suponga **discriminación** por razón de origen racial o étnico, religión o convicciones, discapacidad, edad u orientación sexual, lengua, opinión, lugar de nacimiento o vecindad, sexo o cualquier otra condición o circunstancia personal o social, así como el **acoso** por razón de origen racial o étnico, religión o convicciones, discapacidad, edad u orientación sexual y el acoso moral, sexual y por razón de sexo;
+- el **abandono del servicio**, así como no hacerse cargo voluntariamente de las tareas o funciones que tienen encomendadas;
+- la adopción de **acuerdos manifiestamente ilegales** que causen perjuicio grave a la Administración o a los ciudadanos;
+- la **publicación o utilización indebida** de la documentación o información a que tengan o hayan tenido acceso por razón de su cargo o función;
+- la **negligencia en la custodia de secretos oficiales**, declarados así por Ley o clasificados como tales, que sea causa de su publicación o que provoque su difusión o conocimiento indebido;
+- el **notorio incumplimiento** de las funciones esenciales inherentes al puesto o funciones encomendadas;
+- la **violación de la imparcialidad**, utilizando las facultades atribuidas para influir en procesos electorales de cualquier naturaleza y ámbito;
+- la **desobediencia abierta** a las órdenes o instrucciones de un superior, salvo que constituyan infracción manifiesta del ordenamiento jurídico;
+- la prevalencia de la condición de alto cargo para obtener un **beneficio indebido** para sí o para otro;
+- la **obstaculización** al ejercicio de las libertades públicas y derechos sindicales;
+- la realización de actos encaminados a coartar el libre ejercicio del **derecho de huelga**;
+- el incumplimiento de la obligación de atender los **servicios esenciales** en caso de huelga;
+- la comisión de actos que atenten contra la **intimidad o la libertad sexual**, o que impliquen una manifiesta **indignidad** en el ejercicio del cargo;
+- el **acoso laboral**.
+
+Son infracciones **graves**, entre otras, el abuso de autoridad, la intervención en un procedimiento administrativo cuando se dé alguna de las causas de abstención legalmente señaladas, la emisión de informes y la adopción de acuerdos manifiestamente ilegales cuando causen perjuicio a la Administración o a los ciudadanos sin que constituyan falta muy grave, y la no abstención en los supuestos en que proceda. Son **leves** la incorrección con los superiores, compañeros, subordinados o ciudadanos y el descuido o negligencia en el ejercicio de sus funciones, cuando no constituyan infracción grave o muy grave.
+
+#### 7.4. Sanciones (art. 30)
+- Las infracciones **leves** se sancionan con **amonestación**.
+- Las infracciones **graves** se sancionan con:
+  - la **declaración del incumplimiento** y su **publicación en el BOE** o diario oficial que corresponda;
+  - la **no percepción**, en el caso de que la llevara aparejada, de la correspondiente **indemnización** para el caso de cese en el cargo.
+- Las infracciones **muy graves** se sancionan con las anteriores y además:
+  - la **destitución** en los cargos públicos que ocupen, salvo que ya hubieran cesado;
+  - la **inhabilitación para ser nombrados altos cargos o asimilados** durante un periodo de **entre cinco y diez años**, que se graduará atendiendo a la naturaleza y entidad del daño, la reincidencia y la cuantía en su caso.
+
+En el caso de infracciones en materia económico-presupuestaria, además, los infractores podrán ser obligados a **restituir** las cantidades percibidas o satisfechas indebidamente y a **indemnizar** a la Hacienda Pública. Cuando los hechos pudieran ser constitutivos de **delito**, se pondrán en conocimiento del Ministerio Fiscal y se suspenderá el procedimiento sancionador hasta que recaiga resolución judicial.
+
+Las infracciones muy graves prescriben a los **cinco años**, las graves a los **tres años** y las leves al **año**.
+
+#### 7.5. Órganos competentes y procedimiento (art. 31)
+- El procedimiento se iniciará **de oficio**, por acuerdo del órgano competente, bien por propia iniciativa o como consecuencia de orden superior, petición razonada de otros órganos o **denuncia**.
+- En el ámbito de la AGE, la competencia para ordenar la incoación corresponde:
+  - al **Consejo de Ministros**, a propuesta del **Ministro de Hacienda** (o del departamento competente en función pública), cuando el responsable sea un **miembro del Gobierno o un Secretario de Estado**;
+  - al **Ministro competente en materia de función pública** cuando el responsable tenga la condición de **alto cargo** de la AGE.
+- En las infracciones en materia de **conflictos de intereses**, la tramitación corresponde a la **Oficina de Conflictos de Intereses**, conforme a la Ley 3/2015.
+- La **imposición de sanciones** corresponde al Consejo de Ministros cuando el responsable tenga la condición de miembro del Gobierno o Secretario de Estado, y en los demás casos al Ministro competente en función pública.
+- Las resoluciones que se dicten podrán ser recurridas ante la jurisdicción **contencioso-administrativa**.
+
+#### 7.6. Responsabilidad patrimonial (art. 32)
+Cuando la resolución firme declare la responsabilidad de la infracción y se haya causado perjuicio a la Hacienda Pública, el infractor podrá ser obligado a **indemnizarla**, y se exigirá en los términos del art. 176 y siguientes de la Ley General Presupuestaria (responsabilidad contable, en su caso, ante el **Tribunal de Cuentas**).
+
+### 8. El Consejo de Transparencia y Buen Gobierno (Título III)
+#### 8.1. Naturaleza y fines (arts. 33 y 34)
+El **CTBG** es un organismo público de los previstos en la disposición adicional décima de la antigua Ley 6/1997 (hoy **autoridad administrativa independiente** de ámbito estatal según los arts. 109 y 110 de la Ley 40/2015), con **personalidad jurídica propia y plena capacidad pública y privada**. Está adscrito al **Ministerio de Hacienda y Administraciones Públicas** (actualmente al ministerio competente en materia de función pública) y actúa con **autonomía y plena independencia** en el cumplimiento de sus fines. Su **Estatuto** fue aprobado por el **Real Decreto 919/2014, de 31 de octubre**.
+
+Sus **fines** son:
+- **promover la transparencia** de la actividad pública;
+- **velar por el cumplimiento de las obligaciones de publicidad**;
+- **salvaguardar el ejercicio del derecho de acceso** a la información pública;
+- **garantizar la observancia de las disposiciones de buen gobierno**.
+
+#### 8.2. Órganos (arts. 35 a 37)
+El CTBG se estructura en dos órganos:
+
+**a) La Comisión de Transparencia y Buen Gobierno**, compuesta por:
+- el **Presidente** del Consejo, que la preside;
+- un **Diputado**;
+- un **Senador**;
+- un representante del **Tribunal de Cuentas**;
+- un representante del **Defensor del Pueblo**;
+- un representante de la **Agencia Española de Protección de Datos**;
+- un representante de la **Secretaría de Estado de Administraciones Públicas** (hoy, de Función Pública);
+- un representante de la **Autoridad Independiente de Responsabilidad Fiscal (AIReF)**.
+
+La condición de miembro de la Comisión **no exigirá dedicación exclusiva ni dará derecho a remuneración**, con excepción del Presidente.
+
+**b) El Presidente del Consejo de Transparencia y Buen Gobierno**:
+- Es **nombrado por real decreto**, a propuesta del Ministro de Hacienda y Administraciones Públicas (hoy, el competente en función pública), por un periodo **no renovable de cinco años**, entre personas de **reconocido prestigio y competencia profesional**, previa **comparecencia** de la persona propuesta ante la **Comisión correspondiente del Congreso de los Diputados**, que deberá **refrendar el nombramiento por mayoría absoluta** en el plazo de un mes desde la recepción de la comunicación.
+- Ejerce su cargo con **dedicación exclusiva, plena independencia y total objetividad**; no puede recibir instrucciones de ninguna autoridad.
+- Solo **cesa** por: expiración del mandato; a petición propia; por **separación** acordada por el Consejo de Ministros por incumplimiento grave de sus obligaciones, incapacidad permanente para el ejercicio de su función, incompatibilidad sobrevenida o condena firme por delito doloso (previa instrucción de expediente).
+
+#### 8.3. Funciones (art. 38)
+**Funciones del Consejo** (para la consecución de sus objetivos):
+- a) Adoptar **recomendaciones** para el mejor cumplimiento de las obligaciones contenidas en la Ley.
+- b) **Asesorar** en materia de transparencia, acceso a la información pública y buen gobierno.
+- c) **Informar preceptivamente los proyectos normativos** de carácter estatal que desarrollen esta Ley o que estén relacionados con su objeto.
+- d) **Evaluar el grado de aplicación** de la Ley. Para ello, elaborará anualmente una **memoria** en la que se incluirá información sobre el cumplimiento de las obligaciones previstas y que será presentada ante las **Cortes Generales**.
+- e) Promover la elaboración de **borradores de recomendaciones** y de directrices y normas de desarrollo de buenas prácticas en materia de transparencia, acceso a la información pública y buen gobierno.
+- f) Promover actividades de **formación y sensibilización** para un mejor conocimiento de las materias reguladas.
+- g) **Colaborar**, en las materias que le son propias, con órganos de naturaleza análoga.
+- h) Aquellas otras que le sean atribuidas por norma de rango legal o reglamentario.
+
+**Funciones del Presidente**:
+- a) Adoptar **criterios de interpretación uniforme** de las obligaciones contenidas en la Ley.
+- b) Velar por el **cumplimiento de las obligaciones de publicidad activa**.
+- c) **Conocer de las reclamaciones** que se presenten en aplicación del art. 24.
+- d) Responder las **consultas** que, con carácter facultativo, le planteen los órganos encargados de tramitar y resolver las solicitudes de acceso a la información.
+- e) **Instar el inicio del procedimiento sancionador** previsto en el título II, con obligación del órgano competente de motivar, en su caso, su decisión de no incoar el procedimiento.
+- f) Aprobar el **anteproyecto de presupuesto**.
+- g) Aquellas otras que le sean atribuidas por norma de rango legal o reglamentario.
+
+#### 8.4. Régimen jurídico, recursos y relaciones con las Cortes (arts. 39 y 40)
+- El CTBG se rige por la Ley 19/2013, su Estatuto y, supletoriamente, por la Ley 40/2015 y la Ley 39/2015 en lo que resulte aplicable.
+- Los **recursos económicos** del Consejo son: las asignaciones de los Presupuestos Generales del Estado; los bienes y valores que constituyan su patrimonio y los productos y rentas del mismo; y cualesquiera otros que legalmente puedan serle atribuidos.
+- Las **resoluciones** del CTBG ponen fin a la vía administrativa y se impugnan ante la jurisdicción **contencioso-administrativa** (en primera instancia, ante los **Juzgados Centrales de lo Contencioso-administrativo**).
+- El Consejo elevará anualmente a las **Cortes Generales una memoria** sobre el desarrollo de sus actividades y sobre el grado de cumplimiento de la Ley. El Presidente **comparecerá** ante la Comisión correspondiente para dar cuenta de ella cuantas veces sea requerido.
+
+### 9. Disposiciones adicionales relevantes
+- **D.A. 1.ª Regulaciones especiales del derecho de acceso**: la normativa reguladora del procedimiento administrativo será la aplicable al acceso por parte de quienes tengan la **condición de interesados en un procedimiento administrativo en curso** a los documentos que se integren en el mismo. Se regirán por su **normativa específica**, y por esta Ley con carácter **supletorio**, aquellas materias que tengan previsto un **régimen jurídico específico** de acceso a la información (por ejemplo, la información **ambiental**, regulada por la **Ley 27/2006**, o la **reutilización** de la información del sector público, regulada por la **Ley 37/2007**).
+- **D.A. 2.ª Revisión y simplificación normativa**: la AGE acometerá una revisión, simplificación y, en su caso, consolidación normativa de su ordenamiento jurídico.
+- **D.A. 3.ª Corporaciones de Derecho Público**: las corporaciones de derecho público (colegios profesionales, cámaras de comercio) solo quedan sujetas a la Ley en lo relativo a sus **actividades sujetas a Derecho Administrativo**.
+- **D.A. 4.ª Reclamación**: la resolución de la reclamación del art. 24 corresponderá, en los supuestos de resoluciones dictadas por las **Administraciones de las Comunidades Autónomas y su sector público, y por las Entidades Locales** comprendidas en su ámbito territorial, al órgano independiente que determinen las CCAA. Las CCAA podrán **atribuir la competencia al CTBG** mediante la celebración de un **convenio** con la AGE, en el que se estipulen las condiciones en que la Comunidad sufragará los gastos derivados de esta asunción de competencias. Las **Ciudades con Estatuto de Autonomía** (Ceuta y Melilla) podrán designar sus propios órganos o atribuir la competencia al CTBG.
+- **D.A. 5.ª Colaboración con la AEPD**: el CTBG y la **Agencia Española de Protección de Datos** adoptarán conjuntamente los **criterios de aplicación** de las reglas contenidas en el art. 15 (relación transparencia/protección de datos), en particular en lo que respecta a la ponderación del interés público en el acceso y la garantía de los derechos de los interesados.
+- **D.A. 6.ª Información de la Casa de Su Majestad el Rey**: la Secretaría General de la Presidencia del Gobierno será el órgano competente para tramitar el procedimiento mediante el cual se solicite el acceso a la información que obre en poder de la Casa de Su Majestad el Rey.
+
+#### 9.1. Plan de Gobierno Abierto
+España forma parte de la **Alianza para el Gobierno Abierto** (*Open Government Partnership*, OGP) desde **2011**. En el marco de esa alianza, la AGE aprueba **Planes de Acción de Gobierno Abierto** plurianuales, elaborados con la participación de la sociedad civil a través del **Foro de Gobierno Abierto**. El **IV Plan de Gobierno Abierto (2020-2024)** se articuló en torno a cuatro ejes —**transparencia y rendición de cuentas**, **participación**, **integridad**, **sensibilización y formación**— y a él ha seguido un nuevo plan, en la misma línea de reforzar la participación ciudadana y los sistemas de integridad pública.
+
+Los **cuatro pilares del gobierno abierto** son:
+- **transparencia** (saber qué hace el Gobierno);
+- **participación** (intervenir en la elaboración de políticas públicas);
+- **colaboración** (cocreación entre Administración, ciudadanía y empresas);
+- **rendición de cuentas e integridad**.
+
+### 10. La Agenda 2030 y los Objetivos de Desarrollo Sostenible
+#### 10.1. Origen y aprobación
+La **Agenda 2030 para el Desarrollo Sostenible** fue aprobada por la **Asamblea General de las Naciones Unidas** el **25 de septiembre de 2015**, mediante la resolución **A/RES/70/1**, titulada **"Transformar nuestro mundo: la Agenda 2030 para el Desarrollo Sostenible"**, con el respaldo de los **193 Estados miembros**.
+
+Es la sucesora de los **Objetivos de Desarrollo del Milenio (ODM)**, aprobados en el año **2000** con horizonte **2015**, que eran **ocho** objetivos centrados fundamentalmente en los países en desarrollo (pobreza extrema y hambre, enseñanza primaria universal, igualdad de género, mortalidad infantil, salud materna, VIH/sida y otras enfermedades, sostenibilidad ambiental y alianza mundial para el desarrollo).
+
+La Agenda 2030 se complementa con otros acuerdos de ese mismo año: la **Agenda de Acción de Addis Abeba** sobre financiación para el desarrollo (julio de 2015), el **Acuerdo de París** sobre cambio climático (diciembre de 2015) y el **Marco de Sendái** para la reducción del riesgo de desastres (marzo de 2015).
+
+#### 10.2. Características
+- **Universal**: se aplica a **todos los países**, desarrollados y en desarrollo, y no solo a los países del Sur, como ocurría con los ODM.
+- **Integrada e indivisible**: equilibra las **tres dimensiones del desarrollo sostenible**: **económica, social y ambiental**.
+- **Transformadora**: aspira a cambiar el modelo de desarrollo.
+- **Principio "no dejar a nadie atrás"** (*leave no one behind*): llegar primero a los más rezagados.
+- **Enfoque de derechos humanos** y participación de todos los actores: gobiernos, sector privado, sociedad civil, academia.
+- **No vinculante jurídicamente**: es un compromiso político; cada país fija sus propias metas nacionales.
+
+Se estructura en torno a las llamadas **"5 P"**:
+- **Personas**: poner fin a la pobreza y el hambre y garantizar la dignidad e igualdad.
+- **Planeta**: proteger los recursos naturales y el clima para las generaciones futuras.
+- **Prosperidad**: asegurar vidas prósperas y plenas en armonía con la naturaleza.
+- **Paz**: propiciar sociedades pacíficas, justas e inclusivas.
+- **Alianzas** (*partnership*): implementar la Agenda mediante una alianza mundial sólida.
+
+#### 10.3. Los 17 Objetivos de Desarrollo Sostenible
+La Agenda contiene **17 ODS** y **169 metas**, medidos a través de un marco de **indicadores mundiales** (alrededor de **230 indicadores** únicos) elaborado por la Comisión de Estadística de la ONU:
+1. **Fin de la pobreza**: poner fin a la pobreza en todas sus formas en todo el mundo.
+2. **Hambre cero**: poner fin al hambre, lograr la seguridad alimentaria y la mejora de la nutrición y promover la agricultura sostenible.
+3. **Salud y bienestar**: garantizar una vida sana y promover el bienestar para todos en todas las edades.
+4. **Educación de calidad**: garantizar una educación inclusiva, equitativa y de calidad y promover oportunidades de aprendizaje durante toda la vida para todos.
+5. **Igualdad de género**: lograr la igualdad entre los géneros y empoderar a todas las mujeres y las niñas.
+6. **Agua limpia y saneamiento**: garantizar la disponibilidad y la gestión sostenible del agua y el saneamiento para todos.
+7. **Energía asequible y no contaminante**: garantizar el acceso a una energía asequible, segura, sostenible y moderna para todos.
+8. **Trabajo decente y crecimiento económico**: promover el crecimiento económico sostenido, inclusivo y sostenible, el empleo pleno y productivo y el trabajo decente para todos.
+9. **Industria, innovación e infraestructura**: construir infraestructuras resilientes, promover la industrialización inclusiva y sostenible y fomentar la innovación.
+10. **Reducción de las desigualdades**: reducir la desigualdad en los países y entre ellos.
+11. **Ciudades y comunidades sostenibles**: lograr que las ciudades y los asentamientos humanos sean inclusivos, seguros, resilientes y sostenibles.
+12. **Producción y consumo responsables**: garantizar modalidades de consumo y producción sostenibles.
+13. **Acción por el clima**: adoptar medidas urgentes para combatir el cambio climático y sus efectos.
+14. **Vida submarina**: conservar y utilizar sosteniblemente los océanos, los mares y los recursos marinos.
+15. **Vida de ecosistemas terrestres**: proteger, restablecer y promover el uso sostenible de los ecosistemas terrestres, gestionar sosteniblemente los bosques, luchar contra la desertificación, detener e invertir la degradación de las tierras y detener la pérdida de biodiversidad.
+16. **Paz, justicia e instituciones sólidas**: promover sociedades pacíficas e inclusivas, facilitar el acceso a la justicia para todos y construir a todos los niveles instituciones eficaces e inclusivas que rindan cuentas.
+17. **Alianzas para lograr los objetivos**: fortalecer los medios de implementación y revitalizar la Alianza Mundial para el Desarrollo Sostenible.
+
+Para el temario de informática conviene retener los ODS con más conexión TIC: el **ODS 9** (que incluye la meta de aumentar el **acceso a las TIC** y la conectividad a Internet), el **ODS 4** (competencias digitales), el **ODS 5** (uso de tecnología instrumental para el empoderamiento de las mujeres), el **ODS 16** (instituciones eficaces, transparentes y que rindan cuentas; **acceso público a la información**, meta 16.10; **identidad jurídica para todos**, meta 16.9) y el **ODS 17** (transferencia de tecnología y fomento de la capacidad).
+
+#### 10.4. Seguimiento internacional
+- El **Foro Político de Alto Nivel sobre el Desarrollo Sostenible** (*High-Level Political Forum*, HLPF), bajo los auspicios del **Consejo Económico y Social (ECOSOC)** y de la Asamblea General, es el órgano central de **seguimiento y examen** de la Agenda a nivel mundial. Se reúne anualmente en julio y, cada cuatro años, a nivel de Jefes de Estado y de Gobierno (**Cumbre de los ODS**, como las de 2019 y 2023).
+- Los países presentan, con carácter voluntario, **Exámenes Nacionales Voluntarios** (*Voluntary National Reviews*, VNR). **España** presentó el suyo en **2018**, **2021** y **2024**.
+- El Secretario General publica anualmente el **Informe de los ODS**, con los datos de los indicadores mundiales.
+
+#### 10.5. La Agenda 2030 en España
+**Instrumentos de planificación**:
+- **Plan de Acción para la Implementación de la Agenda 2030** (aprobado en **2018**): primer instrumento, presentado en el examen voluntario de ese año.
+- **Estrategia de Desarrollo Sostenible 2030 (EDS)**, aprobada por el Consejo de Ministros el **8 de junio de 2021**, con el título "Un proyecto de país para hacer realidad la Agenda 2030". Identifica **ocho retos país** y sus correspondientes políticas aceleradoras:
+  - 1. Acabar con la **pobreza y la desigualdad**.
+  - 2. Hacer frente a la **emergencia climática y ambiental**.
+  - 3. Cerrar la **brecha de la desigualdad de género** y poner fin a la discriminación.
+  - 4. Superar las ineficiencias de un **sistema económico excesivamente concentrado y dependiente**.
+  - 5. Poner fin a la **precariedad laboral**.
+  - 6. Revertir la **crisis de los servicios públicos**.
+  - 7. Poner fin a la **injusticia global** y a las amenazas a los derechos humanos, a los principios democráticos y a la sostenibilidad del planeta.
+  - 8. **Revitalizar nuestro medio rural** y afrontar el **reto demográfico**.
+- Se elaboran **Informes de Progreso** anuales que se remiten a las Cortes.
+
+**Gobernanza**:
+- **Alto Comisionado para la Agenda 2030** (creado en **2018**, dependiente de Presidencia del Gobierno), sustituido en **2020** por una **Secretaría de Estado para la Agenda 2030**, integrada en el ministerio competente en derechos sociales (en la XV legislatura, el **Ministerio de Derechos Sociales, Consumo y Agenda 2030**).
+- **Comisión Delegada del Gobierno para la Agenda 2030**: órgano de coordinación interministerial al más alto nivel.
+- **Consejo de Desarrollo Sostenible**: órgano **asesor, de colaboración y cauce de participación de la sociedad civil** (organizaciones sociales, sindicatos, empresariales, academia) para la implementación de la Agenda.
+- **Conferencia Sectorial para la Agenda 2030**: órgano de cooperación entre la AGE, las **Comunidades Autónomas** y la **FEMP** (entidades locales).
+- **Comisión Mixta Congreso-Senado para la coordinación y seguimiento de la Estrategia Española para alcanzar los ODS**: control parlamentario.
+- El **Instituto Nacional de Estadística (INE)** publica los indicadores de la Agenda 2030 para España.
+
+**Integración en la acción pública**: los **Presupuestos Generales del Estado** incorporan desde 2021 un **informe de alineamiento con los ODS**, y las **memorias de análisis de impacto normativo (MAIN)** de los proyectos normativos deben incluir, entre otros, el **impacto** en relación con el cumplimiento de la Agenda 2030 cuando proceda. Las Comunidades Autónomas y entidades locales cuentan también con sus propias estrategias de localización de los ODS.
+
+#### 10.6. Relación entre ambos contenidos del tema
+Transparencia y Agenda 2030 se encuentran en el **ODS 16**, que incluye entre sus metas crear instituciones **eficaces y transparentes que rindan cuentas** (meta 16.6), garantizar la **adopción de decisiones inclusivas, participativas y representativas** (16.7) y garantizar el **acceso público a la información** y proteger las libertades fundamentales (16.10). La Ley 19/2013, el Portal de la Transparencia y los planes de Gobierno Abierto son, por tanto, parte de la contribución española al cumplimiento de ese objetivo.

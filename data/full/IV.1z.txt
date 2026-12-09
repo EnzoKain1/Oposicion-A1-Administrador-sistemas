@@ -1,0 +1,52 @@
+## IV.1
+### 4. Ampliación: detalles que suelen preguntarse
+- **cron:** los campos son **minuto, hora, día del mes, mes y día de la semana** (0-7, donde 0 y 7 son domingo), seguidos de la orden.
+  - `10 4 1 * * /root/scripts/backup.sh` se ejecuta a las **04:10 del día 1 de cada mes**; los asteriscos significan «cualquier mes» y «cualquier día de la semana».
+  - `0 */4 * * 3,7 script.sh` se ejecuta **cada 4 horas los miércoles y domingos**.
+  - Se edita con `crontab -e`. `at` programa una única ejecución.
+- **Enlace simbólico:** `ln -s destino nombre_enlace`, por ejemplo `ln -s test soft_link`. Sin `-s` se crea un enlace duro.
+- **Demonio (daemon):** proceso en **segundo plano**, desvinculado del terminal y normalmente **adoptado por init/systemd** (PID 1). Ejemplos: sshd, crond y httpd.
+- **Gestores de ventanas de Linux:** twm, fvwm, Openbox, Fluxbox, i3, Metacity, Mutter y KWin. **GTK** y Qt son bibliotecas gráficas, y GNOME, KDE o CDE son entornos de escritorio.
+- **Productos de directorio:** OpenLDAP, Microsoft Active Directory, 389 Directory Server, Oracle Internet Directory y NetIQ eDirectory. El Finder de Apple es un gestor de ficheros, no un directorio.
+- **Categorías de ataques** (clasificación DARPA/KDD): **DoS** (denegación de servicio), **Probe** (exploración), **R2L** (*remote to local*, acceso remoto no autorizado) y **U2R** (*user to root*, **escalada a privilegios de superusuario**).
+
+### 5. Profundización: administración de sistemas
+- **Estructura de directorios de Linux (FHS):**
+  - **/etc**, configuración; **/var**, datos variables como logs y colas; **/home**, usuarios; **/root**, el superusuario;
+  - **/bin** y **/sbin**, binarios esenciales; **/usr**, programas y bibliotecas; **/opt**, software adicional; **/tmp**, temporales;
+  - **/dev**, dispositivos; **/proc** y **/sys**, sistemas de ficheros virtuales del núcleo; **/boot**, el arranque.
+- **Usuarios en Linux:** /etc/passwd, /etc/shadow y /etc/group. Órdenes `useradd`, `usermod`, `passwd` y `chage`. UID 0 es root, y los UID de sistema son menores de 1000. sudo se configura en /etc/sudoers, que se edita con visudo.
+- **Permisos en Linux:**
+  - **rwx** para propietario, grupo y otros (en octal, r = 4, w = 2, x = 1);
+  - **SUID** (4000), **SGID** (2000) y **sticky bit** (1000);
+  - **umask**;
+  - **ACL** (setfacl y getfacl);
+  - **SELinux** y **AppArmor** (control de acceso obligatorio).
+- **Servicios con systemd:** `systemctl start/stop/enable/status`; unidades de tipo .service, .timer, .socket y .target; registros con `journalctl`.
+- **Paquetes:** **RPM** (rpm, dnf/yum) en Red Hat y SUSE; **DEB** (dpkg, apt) en Debian y Ubuntu.
+- **Órdenes de diagnóstico:**
+  - procesos: `ps`, `top` y htop, `kill`, `nice` y `renice`;
+  - recursos: `free`, `df`, `du`, `vmstat`, `iostat` y `sar`;
+  - ficheros y conexiones: `lsof`, `ss` y netstat;
+  - red: `ip` (sustituye a ifconfig y route), `ping`, `traceroute`, `dig` y `nslookup`;
+  - textos: `grep`, `sed`, `awk`, `find`, `tar`, `chmod`, `chown`, `crontab` y `rsync`.
+- **Arranque en Linux:** firmware (BIOS o UEFI), gestor de arranque (**GRUB2**), núcleo con initramfs y, por último, **systemd** (PID 1) con sus *targets*: multi-user.target y graphical.target, que sustituyen a los antiguos *runlevels*.
+- **Windows Server:**
+  - **Active Directory** (dominios, árboles, bosques, unidades organizativas, controladores de dominio, catálogo global y los **cinco roles FSMO**);
+  - **GPO** (directivas de grupo);
+  - DNS, DHCP, Hyper-V, IIS y WSUS;
+  - **PowerShell**;
+  - permisos **NTFS** frente a permisos de **recurso compartido**: se aplica el más restrictivo de los dos.
+- **Software de base:** sistemas operativos, SGBD, servidores de aplicaciones y web (**Apache httpd**, **Nginx**, **IIS**, Tomcat), *middleware*, monitorización, copias y antivirus. Su administración incluye la instalación, el **bastionado** (guías CCN-STIC de la serie 500 para Windows y 600 para otros productos), los **parches**, las **licencias** y el inventario.
+- **Virtualización y contenedores en servidor:** VMware vSphere, Hyper-V, KVM/Proxmox, Docker y Podman.
+
+### 6. Repaso de preguntas oficiales: productos de directorio
+- **Servicios de directorio** (LDAP):
+  - **Microsoft Active Directory**;
+  - **OpenLDAP**;
+  - **Apache Directory Server** (ApacheDS);
+  - **OpenDS** (Sun), continuado como **OpenDJ**;
+  - **389 Directory Server** (Red Hat) y **FreeIPA**;
+  - **Oracle Internet Directory** y **Oracle Unified Directory**;
+  - **eDirectory** (Novell).
+- **Apple Finder** no es un directorio de usuarios: es el gestor de archivos de macOS.

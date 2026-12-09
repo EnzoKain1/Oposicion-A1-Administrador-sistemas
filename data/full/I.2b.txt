@@ -1,0 +1,94 @@
+## I.2
+### 8. El Tribunal Constitucional
+#### 8.1. Naturaleza y regulación
+El **Tribunal Constitucional** es el **intérprete supremo de la Constitución**. Es independiente de los demás órganos constitucionales y está sometido solo a la Constitución y a su Ley Orgánica. Está regulado en el **Título IX** de la Constitución (**arts. 159 a 165**) y en la **Ley Orgánica 2/1979, del Tribunal Constitucional (LOTC)**. No forma parte del Poder Judicial: es un órgano constitucional que ejerce la **jurisdicción constitucional** en todo el territorio nacional, con sede en Madrid.
+
+#### 8.2. Composición (art. 159)
+El Tribunal Constitucional se compone de **12 miembros** nombrados por el **Rey**:
+- **4 a propuesta del Congreso**, por mayoría de **tres quintos** de sus miembros.
+- **4 a propuesta del Senado**, con idéntica mayoría. Desde la reforma de la LOTC de 2007, el Senado los elige entre los candidatos presentados por las **Asambleas legislativas de las comunidades autónomas**.
+- **2 a propuesta del Gobierno**.
+- **2 a propuesta del Consejo General del Poder Judicial**.
+
+Los miembros del Tribunal deben ser nombrados entre **Magistrados y Fiscales, Profesores de Universidad, funcionarios públicos y Abogados**, todos ellos **juristas de reconocida competencia con más de quince años de ejercicio profesional**.
+
+La condición de miembro del Tribunal Constitucional es **incompatible**: con todo mandato representativo; con los cargos políticos o administrativos; con el desempeño de funciones directivas en un partido político o en un sindicato y con el empleo al servicio de los mismos; con el ejercicio de las carreras judicial y fiscal; y con cualquier actividad profesional o mercantil. En lo demás, los miembros del Tribunal tienen las incompatibilidades propias de los miembros del Poder Judicial.
+
+Los miembros del Tribunal Constitucional son **independientes e inamovibles** en el ejercicio de su mandato. Son designados por un periodo de **nueve años** y se renuevan **por terceras partes cada tres años** (es decir, cada tres años se renuevan cuatro magistrados: los del Congreso, los del Senado, o los del Gobierno y el CGPJ). No pueden ser reelegidos inmediatamente, salvo que hubieran ocupado el cargo por un plazo no superior a tres años.
+
+#### 8.3. Organización (art. 160 y LOTC)
+- El **Presidente** del Tribunal Constitucional es **nombrado por el Rey** entre sus miembros, **a propuesta del mismo Tribunal en Pleno**, por un periodo de **tres años**. El Pleno elige también a un **Vicepresidente**.
+- El Tribunal actúa en **Pleno** (los 12 magistrados), en **Salas** (hay **dos Salas** de **seis** magistrados cada una; la primera la preside el Presidente del Tribunal y la segunda, el Vicepresidente) y en **Secciones** (hay **cuatro Secciones** de **tres** magistrados, que se encargan, entre otras cosas, de la admisión de los recursos de amparo).
+- El **Pleno** conoce de los recursos y cuestiones de inconstitucionalidad, de los conflictos de competencia y de los demás procesos de mayor relevancia; las **Salas**, de los recursos de amparo; y las **Secciones**, de los trámites de admisión.
+
+#### 8.4. Competencias (art. 161 y LOTC)
+El Tribunal Constitucional tiene jurisdicción en todo el territorio español y es competente para conocer:
+- a) Del **recurso de inconstitucionalidad contra leyes y disposiciones normativas con fuerza de ley** (leyes orgánicas y ordinarias, Estatutos de Autonomía, decretos-leyes, decretos legislativos, Reglamentos de las Cámaras, tratados, leyes autonómicas…). La declaración de inconstitucionalidad de una norma jurídica con rango de ley, interpretada por la jurisprudencia, afectará a esta, si bien la sentencia o sentencias recaídas no perderán el valor de cosa juzgada.
+- b) Del **recurso de amparo** por violación de los derechos y libertades referidos en el **art. 53.2**, en los casos y formas que la ley establezca.
+- c) De los **conflictos de competencia entre el Estado y las comunidades autónomas** o de los de estas entre sí.
+- d) De las demás materias que le atribuyan la Constitución o las leyes orgánicas: los **conflictos entre órganos constitucionales del Estado** (Gobierno, Congreso, Senado y CGPJ), los **conflictos en defensa de la autonomía local** (introducidos por la LO 7/1999), el **control previo de constitucionalidad de los tratados internacionales** (art. 95.2), el **recurso previo de inconstitucionalidad contra los proyectos de Estatutos de Autonomía** y sus reformas (reintroducido por la LO 12/2015) y la **impugnación por el Gobierno de disposiciones y resoluciones de las comunidades autónomas** (art. 161.2).
+
+Según el **art. 161.2**, el **Gobierno puede impugnar ante el Tribunal Constitucional las disposiciones y resoluciones adoptadas por los órganos de las comunidades autónomas**. La impugnación produce la **suspensión** de la disposición o resolución recurrida, pero el Tribunal, en su caso, debe **ratificarla o levantarla en un plazo no superior a cinco meses**.
+
+#### 8.5. Legitimación y plazos
+**Recurso de inconstitucionalidad (art. 162.1.a).** Están legitimados para interponerlo el **Presidente del Gobierno**, el **Defensor del Pueblo**, **50 diputados**, **50 senadores**, los **órganos colegiados ejecutivos de las comunidades autónomas** y, en su caso, las **Asambleas** de las mismas (estos dos últimos solo contra normas que afecten a su propio ámbito de autonomía). Se interpone en el plazo de **tres meses** a partir de la publicación de la ley o disposición impugnada, plazo que puede ampliarse hasta **nueve meses** cuando se reúne la Comisión Bilateral de Cooperación entre la Administración del Estado y la comunidad autónoma y se acuerda iniciar negociaciones para resolver las discrepancias. La admisión del recurso **no suspende** la vigencia ni la aplicación de la ley, salvo cuando el Presidente del Gobierno impugna una ley autonómica y lo invoca expresamente (art. 161.2).
+
+**Cuestión de inconstitucionalidad (art. 163).** Cuando un **órgano judicial** considere, en algún proceso, que una **norma con rango de ley aplicable al caso**, de cuya validez dependa el fallo, pueda ser contraria a la Constitución, planteará la cuestión ante el Tribunal Constitucional en los supuestos, en la forma y con los efectos que establezca la ley, que **en ningún caso serán suspensivos**. Se plantea una vez concluso el procedimiento y dentro del plazo para dictar sentencia, oídas las partes y el Ministerio Fiscal.
+
+**Recurso de amparo (art. 162.1.b).** Están legitimados **toda persona natural o jurídica que invoque un interés legítimo**, el **Defensor del Pueblo** y el **Ministerio Fiscal**. Los plazos de interposición dependen del origen de la vulneración:
+- Contra **decisiones o actos sin valor de ley de las Cortes** o de las Asambleas autonómicas (art. 42 LOTC): **tres meses** desde que sean firmes.
+- Contra **disposiciones, actos jurídicos, omisiones o simples vías de hecho del Gobierno o de las Administraciones** (art. 43 LOTC): **veinte días** siguientes a la notificación de la resolución recaída en el previo proceso judicial.
+- Contra **actos u omisiones de un órgano judicial** (art. 44 LOTC): **treinta días** a partir de la notificación de la resolución recaída en el proceso judicial.
+
+El recurso de amparo es **subsidiario**: hay que haber agotado los recursos en la vía judicial. Desde la reforma de 2007, la demanda debe justificar la **especial trascendencia constitucional** del recurso, y las Secciones deciden su admisión.
+
+#### 8.6. Las sentencias (art. 164)
+Las sentencias del Tribunal Constitucional se publican en el **Boletín Oficial del Estado** con los **votos particulares**, si los hubiere. Tienen el **valor de cosa juzgada a partir del día siguiente de su publicación** y **no cabe recurso alguno** contra ellas. Las que declaren la **inconstitucionalidad de una ley** o de una norma con fuerza de ley y todas las que no se limiten a la estimación subjetiva de un derecho tienen **plenos efectos frente a todos**. Salvo que en el fallo se disponga otra cosa, **subsistirá la vigencia de la ley en la parte no afectada por la inconstitucionalidad**. Las sentencias desestimatorias de recursos de inconstitucionalidad impiden plantear después otro recurso sobre la misma norma por el mismo motivo, pero no una cuestión de inconstitucionalidad.
+
+El art. 165 remite a una ley orgánica la regulación del funcionamiento del Tribunal, el estatuto de sus miembros, el procedimiento ante el mismo y las condiciones para el ejercicio de las acciones: la ya citada LOTC.
+
+### 9. El Defensor del Pueblo
+#### 9.1. Naturaleza y regulación
+El **Defensor del Pueblo** se configura en el **art. 54** de la Constitución como **alto comisionado de las Cortes Generales**, designado por estas para la **defensa de los derechos comprendidos en el Título I**, a cuyo efecto puede **supervisar la actividad de la Administración**, dando cuenta a las Cortes Generales. Su regulación se encuentra en la **Ley Orgánica 3/1981, del Defensor del Pueblo**. La figura se inspira en el **Ombudsman** de los países escandinavos.
+
+#### 9.2. Elección, requisitos y mandato
+- Es elegido por las **Cortes Generales** para un periodo de **cinco años**.
+- Una **Comisión Mixta Congreso-Senado** encargada de las relaciones con el Defensor del Pueblo propone a los Plenos el candidato o candidatos.
+- Es designado el candidato que obtenga una votación favorable de las **tres quintas partes** de los miembros del **Congreso** y que, posteriormente, sea **ratificado por el Senado** por esa misma mayoría en un plazo máximo de **veinte días**. Si no se alcanzan, la Comisión Mixta formula **sucesivas propuestas** en el plazo máximo de **un mes**, y entonces, conseguidos los **tres quintos del Congreso**, basta la **mayoría absoluta del Senado** (art. 2 LO 3/1981).
+- Puede ser elegido cualquier **español mayor de edad** que se encuentre en el **pleno disfrute de sus derechos civiles y políticos**.
+- Toma posesión ante las Mesas de ambas Cámaras reunidas conjuntamente, prestando juramento o promesa de fiel desempeño de su función.
+
+#### 9.3. Cese
+El Defensor del Pueblo cesa por alguna de las siguientes causas: **renuncia**; **expiración del plazo** de su nombramiento; **muerte o incapacidad sobrevenida**; **actuar con notoria negligencia** en el cumplimiento de las obligaciones y deberes del cargo; y haber sido **condenado, mediante sentencia firme, por delito doloso**. La vacante se declara por el Presidente del Congreso en los casos de muerte, renuncia y expiración; en los demás, se decide por mayoría de las tres quintas partes de los componentes de cada Cámara, previo debate y audiencia del interesado.
+
+#### 9.4. Prerrogativas e incompatibilidades
+El Defensor del Pueblo **no está sujeto a mandato imperativo alguno**, **no recibe instrucciones de ninguna autoridad** y desempeña sus funciones con **autonomía y según su criterio**. Goza de **inviolabilidad**: no puede ser detenido, expedientado, multado, perseguido o juzgado por las opiniones que formule o los actos que realice en el ejercicio de las competencias propias de su cargo. En los demás casos, mientras permanezca en el ejercicio de sus funciones, no puede ser detenido ni retenido sino en caso de **flagrante delito**, y la decisión sobre su inculpación, prisión, procesamiento y juicio corresponde exclusivamente a la **Sala de lo Penal del Tribunal Supremo**.
+
+La condición de Defensor del Pueblo es **incompatible** con todo mandato representativo, con todo cargo político o actividad de propaganda política, con la permanencia en el servicio activo de cualquier Administración pública, con la afiliación a un partido político o el desempeño de funciones directivas en un partido político, sindicato, asociación o fundación, y con el empleo al servicio de los mismos, con el ejercicio de las carreras judicial y fiscal y con cualquier actividad profesional, liberal, mercantil o laboral.
+
+#### 9.5. Los Adjuntos
+El Defensor del Pueblo está auxiliado por un **Adjunto Primero** y un **Adjunto Segundo**, en los que puede delegar sus funciones y que le sustituyen, por su orden, en el ejercicio de las mismas en los supuestos de imposibilidad temporal y en los de cese. Los nombra y separa el Defensor del Pueblo, previa conformidad de las Cámaras.
+
+#### 9.6. Competencias y procedimiento
+El Defensor del Pueblo puede iniciar y proseguir, **de oficio o a petición de parte**, cualquier investigación conducente al esclarecimiento de los actos y resoluciones de la **Administración pública y sus agentes** en relación con los ciudadanos, a la luz de lo dispuesto en el art. 103.1 de la Constitución (sometimiento pleno a la ley y al Derecho) y el respeto a los derechos del Título I. Sus atribuciones se extienden a la actividad de los ministros, autoridades administrativas, funcionarios y cualquier persona que actúe al servicio de las Administraciones públicas.
+
+- Puede dirigirse al Defensor del Pueblo **toda persona natural o jurídica que invoque un interés legítimo**, **sin restricción alguna**: no pueden constituir impedimento la nacionalidad, la residencia, el sexo, la minoría de edad, la incapacidad legal, el internamiento en un centro penitenciario o de reclusión o, en general, cualquier relación especial de sujeción o dependencia de una Administración o poder público. También pueden solicitar su intervención los diputados y senadores individualmente, las comisiones de investigación o relacionadas con la defensa general o parcial de los derechos y libertades públicas y, principalmente, la Comisión Mixta Congreso-Senado de relaciones con el Defensor del Pueblo.
+- Las **quejas** se presentan **firmadas por el interesado**, con indicación de su nombre, apellidos y domicilio, en escrito razonado, en papel común o por medios electrónicos, y en el plazo máximo de **un año** contado a partir del momento en que tuviera conocimiento de los hechos objeto de la misma. Todas las actuaciones son **gratuitas** para el interesado y **no es preceptiva la asistencia de abogado ni de procurador**.
+- El Defensor **rechaza las quejas anónimas** y puede rechazar aquellas en las que advierta mala fe, carencia de fundamento, inexistencia de pretensión o perjuicio al legítimo derecho de terceras personas. Sus decisiones no son susceptibles de recurso.
+- **No entra en el examen individual de las quejas sobre las que esté pendiente resolución judicial**, y suspende su actuación si se interpone demanda o recurso ante los tribunales, aunque puede seguir investigando los problemas generales planteados.
+- Los poderes públicos están **obligados a auxiliarle**, con carácter preferente y urgente, en sus investigaciones e inspecciones. La negativa o negligencia de un funcionario o de sus superiores puede ser objeto de un informe especial y, en su caso, constituir delito de desobediencia.
+
+#### 9.7. Resoluciones e informes
+El Defensor del Pueblo **no puede modificar ni anular actos y resoluciones de la Administración**. Sin embargo, puede formular a las autoridades y funcionarios **advertencias, recomendaciones, recordatorios de sus deberes legales y sugerencias** para la adopción de nuevas medidas, y estos están obligados a responder por escrito en un plazo no superior a un mes. Si como consecuencia de sus investigaciones llega al convencimiento de que el cumplimiento riguroso de una norma puede provocar situaciones injustas o perjudiciales, puede sugerir al órgano legislativo competente o a la Administración la **modificación de la norma**.
+
+El Defensor del Pueblo da cuenta anualmente a las Cortes Generales de la gestión realizada en un **informe anual** que presenta ante ellas cuando se hallen reunidas en periodo ordinario de sesiones. Cuando la gravedad o urgencia de los hechos lo aconsejen, puede presentar un **informe extraordinario** a las Diputaciones Permanentes de las Cámaras si estas no se encontraran reunidas.
+
+#### 9.8. Otras funciones
+Además de la supervisión de la Administración, el Defensor del Pueblo:
+- Está **legitimado para interponer el recurso de inconstitucionalidad y el recurso de amparo** (art. 162 de la Constitución).
+- Ejerce, desde 2009, como **Mecanismo Nacional de Prevención de la Tortura**, en cumplimiento del Protocolo Facultativo de la Convención de la ONU contra la Tortura, visitando lugares de privación de libertad.
+- Coordina sus actuaciones con los **comisionados parlamentarios autonómicos** (el Síndic de Greuges de Cataluña y de la Comunitat Valenciana, el Ararteko del País Vasco, el Justicia de Aragón, el Valedor do Pobo de Galicia, el Diputado del Común de Canarias, etc.), según la Ley 36/1985.
+- Atiende de forma especializada ámbitos como los derechos de los menores, de los extranjeros o de las personas privadas de libertad, a través de sus áreas de trabajo.
+
+### 10. Recapitulación
+Las **Cortes Generales**, formadas por un Congreso de 350 diputados elegido con un sistema proporcional y un Senado de representación territorial, ejercen la potestad legislativa, aprueban los Presupuestos y controlan al Gobierno. En este bicameralismo imperfecto, el Congreso tiene la posición preponderante: inviste y censura al Presidente, convalida los decretos-leyes y puede superar el veto del Senado. Sus miembros gozan de inviolabilidad, inmunidad y aforamiento. El **Tribunal Constitucional**, con doce magistrados nombrados por nueve años y renovados por tercios, es el intérprete supremo de la Constitución y resuelve los recursos y cuestiones de inconstitucionalidad, los recursos de amparo y los conflictos de competencia; sus sentencias tienen valor de cosa juzgada y efectos frente a todos. Por último, el **Defensor del Pueblo**, alto comisionado de las Cortes elegido por tres quintos para cinco años, supervisa a la Administración en defensa de los derechos del Título I mediante investigaciones, recomendaciones e informes, y puede acudir al Tribunal Constitucional.

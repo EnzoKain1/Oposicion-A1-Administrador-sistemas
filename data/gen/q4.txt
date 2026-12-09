@@ -1,0 +1,152 @@
+# 25
+Los cuatro principios de las WCAG son: || Perceptible, operable, comprensible y robusto || Accesible, usable, seguro y rápido || Visible, audible, táctil y legible || Simple, claro, breve y directo || POUR.
+Los niveles de conformidad de las WCAG son: || A, AA y AAA || Básico, medio y alto || 1, 2 y 3 || Bronce, plata y oro || El sector público exige el AA.
+La versión de las WCAG publicada en 2023 es la: || 2.2 || 2.1 || 3.0 || 2.0 || WCAG 2.2, octubre de 2023.
+El Real Decreto 1112/2018 transpone la: || Directiva (UE) 2016/2102 || Directiva 2019/882 || Directiva 2002/58 || Directiva 2009/24 || Accesibilidad de sitios web y aplicaciones del sector público.
+Los sitios web del sector público deben publicar: || Una declaración de accesibilidad || Un certificado AAA || Su código fuente || Una auditoría externa mensual || Art. 15 RD 1112/2018.
+El organismo que hace el seguimiento de la accesibilidad web en la AGE es: || El Observatorio de Accesibilidad Web de la SGAD || La AEPD || El CCN || La CNMC || Observatorio de Accesibilidad.
+El contraste mínimo AA para texto grande es: || 3:1 || 4,5:1 || 7:1 || 2:1 || Texto grande: 18 pt o 14 pt en negrita.
+El contraste mínimo AAA para texto normal es: || 7:1 || 4,5:1 || 3:1 || 10:1 || Nivel AAA.
+La Ley 11/2023 transpone el: || Acta Europea de Accesibilidad (Directiva 2019/882) || RGPD || ENS || Reglamento de IA || Aplicable desde el 28 de junio de 2025.
+Un lector de pantalla es: || Una tecnología de apoyo que convierte el contenido en voz o braille || Un monitor de alta resolución || Un navegador de texto || Un validador HTML || Por ejemplo, NVDA, JAWS o VoiceOver.
+Los subtítulos para personas sordas en contenidos multimedia son exigibles en el nivel: || A para contenido grabado || AAA solo || No son exigibles || AA solo en directo || Criterio 1.2.2 de WCAG.
+La usabilidad según ISO 9241-11 se define por: || Eficacia, eficiencia y satisfacción en un contexto de uso || Velocidad, coste y diseño || Accesibilidad y seguridad || Colores, tipografía y disposición || Norma de ergonomía.
+La ley de Hick establece que: || El tiempo de decisión aumenta con el número de opciones || El tiempo depende del tamaño del objetivo || La memoria a corto plazo retiene 7 elementos || Los usuarios leen en F || Ley de Hick-Hyman.
+Un test A/B consiste en: || Comparar dos versiones de un diseño con usuarios reales para ver cuál funciona mejor || Probar dos navegadores || Validar el código HTML || Medir el contraste || Experimento controlado.
+El diseño responsive consiste en: || Adaptar la interfaz a distintos tamaños de pantalla || Hacer la web más rápida || Usar solo texto || Diseñar solo para móviles || Media queries, rejillas flexibles.
+La evaluación heurística la realizan: || Expertos que revisan la interfaz según principios reconocidos || Usuarios finales sin guía || Herramientas automáticas únicamente || Programadores durante la compilación || Nielsen y Molich.
+El atributo HTML que indica el idioma de la página es: || lang || alt || title || dir || Por ejemplo, lang="es".
+La navegación solo con teclado es un requisito del principio: || Operable || Perceptible || Comprensible || Robusto || Criterio 2.1.1.
+# 26
+Las bases de datos NoSQL de tipo clave-valor almacenan: || Pares de clave y valor opacos || Documentos JSON con consultas complejas || Grafos de nodos y relaciones || Tablas relacionales || Redis, DynamoDB.
+Las bases de datos documentales almacenan: || Documentos semiestructurados como JSON o BSON || Solo pares clave-valor || Solo grafos || Tablas con esquema fijo || MongoDB, CouchDB.
+Las bases de datos de columnas anchas son por ejemplo: || Cassandra y HBase || MongoDB y Redis || Neo4j y JanusGraph || MySQL y PostgreSQL || Wide-column.
+Las bases de datos de grafos son adecuadas para: || Datos muy relacionados, como redes sociales o detección de fraude || Datos tabulares simples || Cachés || Logs || Neo4j usa el lenguaje Cypher.
+MapReduce consta de las fases: || Map y Reduce, con una fase intermedia de barajado (shuffle) || Extract y Load || Split y Merge solo || Read y Write || Modelo de Google, 2004.
+YARN en Hadoop se encarga de: || La gestión de recursos y la planificación de tareas del clúster || El almacenamiento distribuido || Las consultas SQL || La ingesta de logs || Yet Another Resource Negotiator.
+En HDFS, el nodo que almacena los metadatos del sistema de ficheros es: || NameNode || DataNode || ResourceManager || ZooKeeper || Los DataNode guardan los bloques.
+El factor de replicación por defecto en HDFS es: || 3 || 2 || 1 || 5 || Cada bloque se replica tres veces.
+Apache Hive permite: || Consultar datos de Hadoop con un lenguaje similar a SQL || Procesar flujos en tiempo real || Gestionar recursos del clúster || Almacenar grafos || HiveQL.
+El procesamiento en tiempo real de flujos de datos puede hacerse con: || Apache Flink o Spark Structured Streaming || HDFS || Hive || Sqoop || Stream processing.
+La V de veracidad en big data se refiere a: || La calidad y fiabilidad de los datos || La velocidad de generación || El volumen || La variedad de formatos || Una de las V ampliadas.
+El escalado horizontal en NoSQL consiste en: || Añadir más nodos al clúster || Añadir más CPU a un servidor || Comprimir los datos || Normalizar las tablas || Scale out.
+La consistencia eventual significa que: || Si no hay nuevas escrituras, todas las réplicas acabarán teniendo el mismo valor || Los datos son siempre consistentes inmediatamente || Nunca se sincronizan las réplicas || Solo se lee del nodo maestro || Modelo BASE.
+Un lakehouse combina: || Las ventajas del data lake y del data warehouse || OLTP y NoSQL || Big data y blockchain || ETL y BPM || Delta Lake, Iceberg.
+El formato de almacenamiento columnar muy usado en big data es: || Parquet || CSV || XML || JSON Lines || También ORC.
+En el teorema CAP, la P significa: || Tolerancia a particiones de red || Persistencia || Prioridad || Paralelismo || Partition tolerance.
+Elasticsearch es principalmente: || Un motor de búsqueda y análisis distribuido || Una base de datos relacional || Un sistema de ficheros || Un orquestador de contenedores || Basado en Apache Lucene.
+El lenguaje de consultas de Cassandra es: || CQL || SQL estándar completo || Cypher || MQL || Cassandra Query Language.
+# 27
+En ITIL 4, el sistema de valor del servicio incluye: || Principios rectores, gobernanza, cadena de valor, prácticas y mejora continua || Solo procesos de soporte || Estrategia, diseño, transición, operación y mejora || Incidencias y problemas solamente || ITIL 4 (2019).
+En ITIL, la gestión de incidencias busca: || Restablecer el servicio normal lo antes posible || Encontrar la causa raíz de todos los errores || Planificar la capacidad || Aprobar los cambios || La causa raíz es gestión de problemas.
+Un error conocido en ITIL es: || Un problema con causa raíz identificada o solución provisional || Una incidencia sin resolver || Un cambio fallido || Un evento de monitorización || Known error.
+El comité que asesora sobre la aprobación de cambios en ITIL es: || El CAB || El SLA || La CMDB || El OLA || Change Advisory Board.
+Un OLA es: || Un acuerdo interno entre grupos de la propia organización que soporta los SLA || Un contrato con un proveedor externo || Un acuerdo con el cliente || Un indicador de calidad || Operational Level Agreement.
+El RTO indica: || El tiempo máximo tolerable para restablecer el servicio || La pérdida máxima de datos tolerable || El tiempo entre fallos || El tiempo medio de reparación || Recovery Time Objective.
+Una copia diferencial guarda: || Los cambios desde la última copia completa || Los cambios desde la última copia de cualquier tipo || Todos los datos || Solo los ficheros borrados || La incremental guarda los cambios desde la última copia de cualquier tipo.
+La restauración más rápida corresponde a un esquema de: || Copias completas || Incrementales || Diferenciales || Sin copias || Solo requiere una copia.
+El MTBF es: || El tiempo medio entre fallos || El tiempo medio de reparación || El tiempo de recuperación objetivo || La pérdida de datos máxima || Mean Time Between Failures.
+La disponibilidad se calcula como: || MTBF / (MTBF + MTTR) || MTTR / MTBF || MTBF × MTTR || 1 - MTBF || Proporción de tiempo operativo.
+En Active Directory, la unidad organizativa (OU) sirve para: || Organizar objetos y aplicar directivas de grupo || Almacenar ficheros || Definir subredes IP || Crear bosques || Contenedor lógico.
+Las directivas de grupo (GPO) se aplican en el orden: || Local, sitio, dominio y unidad organizativa || Dominio, sitio, local y OU || OU, dominio, sitio y local || Sitio, local, OU y dominio || LSDOU.
+Kerberos usa por defecto el puerto: || 88 || 389 || 636 || 443 || LDAP usa 389 y LDAPS 636.
+La herramienta de automatización de configuración sin agente que usa SSH es: || Ansible || Puppet || Chef || SaltStack con agente || Ansible usa playbooks YAML.
+El protocolo NTP sirve para: || Sincronizar la hora de los equipos || Transferir ficheros || Gestionar correo || Asignar direcciones IP || Puerto UDP 123.
+En Linux, el gestor de servicios de la mayoría de distribuciones modernas es: || systemd || init.d únicamente || cron || udev || Con systemctl.
+La norma ISO/IEC 20000 trata de: || Gestión de servicios de TI || Seguridad de la información || Calidad del software || Continuidad del negocio || Certificable, alineada con ITIL.
+La norma ISO 22301 trata de: || Sistemas de gestión de la continuidad del negocio || Gestión de servicios TI || Gestión documental || Accesibilidad || Business continuity.
+# 28
+RAID 0 consiste en: || Distribución en bandas sin redundancia || Espejo || Paridad distribuida || Doble paridad || Striping: más rendimiento, ninguna tolerancia a fallos.
+RAID 10 combina: || Espejos y bandas || Paridad simple y doble || Bandas sin espejo || Discos SSD y HDD || Mínimo 4 discos.
+Con 6 discos de 2 TB en RAID 5, la capacidad útil es: || 10 TB || 12 TB || 8 TB || 6 TB || (n − 1) × capacidad.
+Con 6 discos de 2 TB en RAID 6, la capacidad útil es: || 8 TB || 10 TB || 12 TB || 6 TB || (n − 2) × capacidad.
+Fibre Channel es una tecnología usada en: || Redes SAN || Redes Wi-Fi || Redes WAN públicas || Bus USB || Alta velocidad para almacenamiento.
+NFS y SMB son protocolos de: || Compartición de ficheros en red (NAS) || Almacenamiento en bloque || Encaminamiento || Correo electrónico || NFS en Unix/Linux, SMB en Windows.
+El LUN masking sirve para: || Controlar qué servidores ven qué volúmenes de una cabina || Cifrar discos || Comprimir datos || Crear RAID || Junto con la zonificación de la SAN.
+El thin provisioning consiste en: || Asignar capacidad lógica mayor que la física, consumiéndola según se escribe || Reservar toda la capacidad desde el principio || Comprimir los discos || Replicar datos || Aprovisionamiento ligero.
+La replicación síncrona garantiza: || Un RPO de cero, a costa de la latencia y la distancia || Un RPO de horas || Más distancia sin latencia || Que no haga falta copia de seguridad || La escritura se confirma en ambos sitios.
+Un CPD Tier III según el Uptime Institute es: || De mantenimiento concurrente || Tolerante a fallos || Básico sin redundancia || Con componentes redundantes y una sola ruta || Tier IV es tolerante a fallos.
+Un PUE de 1,0 significaría que: || Toda la energía del CPD la consumen los equipos de TI || El CPD consume el doble de lo necesario || No hay equipos TI || El CPD es Tier IV || Valor ideal.
+Un hipervisor de tipo 2 se ejecuta: || Sobre un sistema operativo anfitrión || Directamente sobre el hardware || Dentro de un contenedor || En la BIOS || VirtualBox, VMware Workstation.
+La migración en caliente de máquinas virtuales entre servidores es, en VMware: || vMotion || vSAN || DRS || HA || Sin interrupción del servicio.
+La infraestructura hiperconvergente integra en cada nodo: || Cómputo, almacenamiento y red definidos por software || Solo almacenamiento || Solo red || Solo cómputo || HCI: Nutanix, vSAN.
+Los pasillos fríos y calientes en un CPD sirven para: || Separar el aire frío de entrada del aire caliente de salida y mejorar la refrigeración || Distribuir la electricidad || Organizar el cableado de red || Instalar los SAI || Con confinamiento.
+Un SAI de doble conversión (online): || Aísla completamente la carga de la red eléctrica || Solo actúa cuando falla la red || No tiene baterías || Es el menos fiable || Recomendado para CPD.
+El balanceo de carga por turnos se denomina: || Round robin || Least connections || IP hash || Weighted response || Asigna peticiones secuencialmente.
+El split brain en un clúster se evita con: || Un mecanismo de quórum o testigo || Más memoria || Discos SSD || Un segundo SAI || Evita que dos nodos se crean activos a la vez.
+# 29
+La norma 802.1D define: || El protocolo del árbol de expansión (STP) || Las VLAN || La seguridad Wi-Fi || PoE || Spanning Tree Protocol.
+RSTP corresponde al estándar: || 802.1w || 802.1s || 802.1Q || 802.1X || Rapid Spanning Tree; MSTP es 802.1s.
+En STP, el puente raíz se elige por: || El menor identificador de puente (prioridad y MAC) || La mayor velocidad || La mayor MAC || El primer switch encendido || Prioridad por defecto 32768.
+La agregación de enlaces se negocia con el protocolo: || LACP || STP || VTP || CDP || IEEE 802.3ad / 802.1AX.
+Un puerto troncal (trunk) en un switch: || Transporta tráfico de varias VLAN etiquetado || Pertenece a una sola VLAN || No admite etiquetas || Solo conecta impresoras || 802.1Q.
+Un hub reenvía las tramas: || Por todos los puertos || Solo al puerto de destino || Según la dirección IP || Según la VLAN || Dispositivo de capa 1.
+Cada puerto de un switch constituye: || Un dominio de colisión independiente || Un dominio de difusión independiente || Una VLAN distinta || Una subred IP || Los routers separan dominios de difusión.
+La longitud máxima de un enlace de par trenzado Ethernet (canal) es: || 100 metros || 50 metros || 185 metros || 500 metros || 90 m de enlace permanente + 10 m de latiguillos.
+El conector habitual del cable de par trenzado es: || RJ45 || RJ11 || LC || BNC || 8P8C.
+Wi-Fi 7 corresponde al estándar: || 802.11be || 802.11ax || 802.11ac || 802.11n || 2024.
+La banda de 2,4 GHz tiene, en Europa, como canales que no se solapan: || 1, 6 y 11 (o 1, 5, 9 y 13) || 1, 2 y 3 || 36, 40 y 44 || 1 a 13 sin solapamiento || Canales de 20 MHz.
+WEP es inseguro porque: || Usa RC4 con un vector de inicialización corto y claves estáticas || Usa AES || Requiere certificados || Usa 802.1X || Se rompe en minutos.
+El SSID es: || El nombre de la red inalámbrica || La dirección MAC del punto de acceso || El canal de radio || La clave de cifrado || Service Set Identifier.
+WPA2 usa el cifrado: || AES con CCMP || RC4 con TKIP solo || DES || 3DES || CCMP.
+El problema de la estación oculta en Wi-Fi se mitiga con: || RTS/CTS || STP || VLAN || PoE || Request to Send / Clear to Send.
+El cableado estructurado se rige, entre otras, por la norma: || ISO/IEC 11801 (y TIA-568) || ISO 9001 || ISO 27001 || IEEE 802.11 || También EN 50173.
+La fibra óptica multimodo OM4 se identifica con la cubierta de color: || Aguamarina o violeta || Amarillo || Naranja || Verde lima || La monomodo suele ser amarilla.
+Bluetooth opera en la banda de: || 2,4 GHz || 5 GHz || 900 MHz || 60 GHz || Con salto de frecuencia.
+# 30
+La distancia administrativa por defecto de OSPF en Cisco es: || 110 || 90 || 120 || 20 || EIGRP 90, RIP 120, eBGP 20.
+La distancia administrativa de una ruta estática es: || 1 || 0 || 5 || 110 || Las conectadas tienen 0.
+OSPF usa el algoritmo de: || Dijkstra (SPF) || Bellman-Ford || DUAL || Path vector || Estado de enlace.
+RIP usa el algoritmo de: || Bellman-Ford (vector de distancias) || Dijkstra || DUAL || Estado del enlace || Métrica de saltos.
+El área troncal en OSPF es el área: || 0 || 1 || 255 || 100 || Backbone; todas las demás se conectan a ella.
+BGP usa como transporte: || TCP, puerto 179 || UDP, puerto 520 || IP protocolo 89 || UDP, puerto 179 || OSPF usa IP 89 y RIP UDP 520.
+eBGP se establece entre routers de: || Distintos sistemas autónomos || El mismo sistema autónomo || La misma subred obligatoriamente || La misma área OSPF || iBGP dentro del mismo AS.
+EIGRP es un protocolo desarrollado originalmente por: || Cisco || Juniper || IETF desde su origen || Huawei || Publicado después como RFC informativo.
+En MPLS, el router de borde que asigna la etiqueta a la entrada es el: || LER || LSR de tránsito || CE || RR || Label Edge Router.
+CWDM se diferencia de DWDM en que: || Usa menos canales con mayor separación y menor coste || Usa más canales || Solo funciona en cobre || Permite más distancia || DWDM permite muchos canales y amplificación EDFA.
+Un sistema autónomo (AS) es: || Un conjunto de redes bajo una única administración y política de encaminamiento || Un router aislado || Un tipo de VLAN || Un protocolo de transporte || Identificado por un ASN.
+El protocolo de redundancia de puerta de enlace estándar del IETF es: || VRRP || HSRP || GLBP || STP || HSRP y GLBP son de Cisco.
+SD-WAN se caracteriza por: || La gestión centralizada y la selección dinámica del enlace por aplicación || El uso exclusivo de MPLS || No permitir Internet || Encaminamiento estático manual || WAN definida por software.
+Frame Relay identifica los circuitos virtuales mediante: || El DLCI || La etiqueta MPLS || La VLAN || La dirección MAC || Data Link Connection Identifier.
+La celda ATM tiene un tamaño de: || 53 bytes || 48 bytes || 64 bytes || 1500 bytes || 5 de cabecera y 48 de carga.
+La interconexión de las Administraciones Públicas españolas se realiza a través de: || La Red SARA || RedIRIS || ESPANIX || TESTA-ng exclusivamente || Gestionada por la SGAD.
+La regla de la coincidencia más larga hace que se elija: || La ruta con el prefijo más específico || La ruta con menor métrica siempre || La primera ruta configurada || La ruta por defecto || Longest prefix match.
+El protocolo de encaminamiento entre sistemas autónomos usado en Internet es: || BGP || OSPF || RIP || IS-IS || Border Gateway Protocol.
+# 31
+Un cortafuegos de filtrado de paquetes sin estado decide según: || Las cabeceras de cada paquete de forma aislada || El contenido de la aplicación || El estado de las conexiones || La identidad del usuario || Direcciones, puertos y protocolo.
+Un cortafuegos de nueva generación (NGFW) añade: || Control de aplicaciones, identificación de usuarios e IPS integrado || Solo filtrado por puertos || Solo NAT || Solo VPN || Next-Generation Firewall.
+La política recomendada en un cortafuegos es: || Denegar todo lo que no esté expresamente permitido || Permitir todo salvo lo prohibido || Permitir el tráfico saliente sin control || No registrar eventos || Default deny.
+Una VPN sitio a sitio conecta: || Redes completas de distintas sedes || Un usuario individual con la red corporativa || Dos aplicaciones web || Dos máquinas virtuales locales || LAN a LAN.
+El protocolo AH de IPsec proporciona: || Integridad y autenticación, sin cifrado || Cifrado sin autenticación || Solo compresión || Intercambio de claves || Protocolo IP 51; ESP es el 50.
+IKE usa por defecto el puerto: || UDP 500 || TCP 443 || UDP 1194 || TCP 22 || Y UDP 4500 con NAT-T.
+WireGuard es: || Un protocolo VPN moderno y sencillo con criptografía fija || Un cortafuegos de aplicaciones || Un IDS || Un protocolo de correo || Integrado en el núcleo de Linux.
+PPTP se considera: || Inseguro y obsoleto || El protocolo VPN más seguro || Un estándar de IPsec || Un protocolo de correo || Su autenticación MS-CHAPv2 está rota.
+Un IDS basado en firmas detecta: || Ataques conocidos comparando con patrones || Solo ataques desconocidos || Ningún ataque cifrado o no || Solo fallos de hardware || Pocos falsos positivos, pero no detecta ataques nuevos.
+Snort y Suricata son: || Sistemas de detección y prevención de intrusiones de código abierto || Cortafuegos de aplicaciones web || SIEM comerciales || Antivirus || NIDS/NIPS.
+La NAT estática se usa para: || Asociar permanentemente una dirección privada a una pública, por ejemplo para publicar un servidor || Compartir una IP entre muchos equipos || Asignar IP dinámicas || Resolver nombres || Uno a uno.
+En una arquitectura con dos cortafuegos, la DMZ se sitúa: || Entre el cortafuegos externo y el interno || Detrás del cortafuegos interno || Fuera del cortafuegos externo || En la red de usuarios || Subred apantallada.
+El ENS exige un perímetro seguro en la medida: || mp.com.1 || op.exp.1 || mp.if.1 || op.acc.1 || Protección de las comunicaciones.
+La autenticación de los usuarios en un acceso remoto según el ENS debe ser: || De doble factor || Solo con contraseña || Sin autenticación en redes internas || Con certificado autofirmado || Medidas op.acc.
+Un ataque de inundación SYN busca: || Agotar los recursos del servidor dejando conexiones TCP a medio abrir || Robar contraseñas || Interceptar tráfico cifrado || Inyectar SQL || Denegación de servicio.
+El sistema de alerta temprana del CCN-CERT para la red de las Administraciones es: || SAT SARA || LUCIA || PILAR || INES || También SAT-INET para Internet.
+ZTNA (Zero Trust Network Access) permite: || Acceder a aplicaciones concretas tras verificar identidad y postura del dispositivo || Acceder a toda la red sin control || Cifrar el disco || Filtrar spam || Alternativa a la VPN tradicional.
+Un servidor bastión es: || Un equipo fortificado expuesto que actúa como punto de acceso controlado || Un servidor de base de datos interno || Un switch de núcleo || Un punto de acceso Wi-Fi || Bastion host o servidor de salto.
+# 32
+El protocolo POP3 usa por defecto el puerto: || 110 || 143 || 25 || 587 || POP3S usa el 995.
+El puerto estándar de SMTP entre servidores es: || 25 || 587 || 465 || 110 || El 587 es para envío de clientes.
+DKIM sirve para: || Firmar los correos para que el receptor verifique el dominio y la integridad || Cifrar el contenido del correo || Indicar los servidores de correo || Filtrar virus || DomainKeys Identified Mail.
+DMARC permite al dominio: || Publicar qué hacer con los correos que no superen SPF y DKIM || Cifrar los correos || Recibir correo || Firmar los adjuntos || Políticas none, quarantine o reject.
+La diferencia principal entre IMAP y POP3 es que IMAP: || Mantiene los mensajes en el servidor y los sincroniza entre dispositivos || Descarga y borra los mensajes del servidor || Solo envía correo || No admite carpetas || Estándar actual.
+El protocolo de transporte de la voz en tiempo real en VoIP es: || RTP || SIP || SDP || H.245 || SIP es señalización.
+El códec G.729 ocupa: || 8 kbit/s || 64 kbit/s || 16 kbit/s || 32 kbit/s || G.711 ocupa 64 kbit/s.
+Según la UIT-T G.114, el retardo aceptable de un sentido para la voz es de hasta: || 150 ms || 400 ms || 50 ms || 1 segundo || Más de 400 ms es inaceptable.
+En SIP, la respuesta 180 significa: || Sonando (Ringing) || OK || Ocupado || No encontrado || Ocupado es 486.
+El elemento del IMS que es el primer punto de contacto del terminal es: || P-CSCF || S-CSCF || I-CSCF || HSS || Proxy-CSCF.
+La generación de telefonía móvil que introdujo el SMS y la voz digital fue: || 2G (GSM) || 1G || 3G || 4G || 1G era analógica.
+LTE es la tecnología de la generación: || 4G || 3G || 5G || 2G || Long Term Evolution.
+El 5G define los escenarios: || eMBB, URLLC y mMTC || GSM, GPRS y EDGE || HSPA, LTE y VoLTE || SMS, MMS y RCS || IMT-2020.
+La banda pionera del 5G en Europa es la de: || 3,5 GHz || 900 MHz || 2,4 GHz || 60 GHz || 3,4-3,8 GHz.
+VoLTE significa: || Voz sobre LTE mediante IMS || Voz sobre circuitos 2G || Voz sobre Wi-Fi || Videollamada 3G || Voice over LTE.
+EMM y UEM son la evolución de: || MDM || IMS || SIP || LTE || Gestión de movilidad empresarial y de puntos finales.
+El modelo en que la organización proporciona el dispositivo y permite un uso personal limitado es: || COPE || BYOD || CYOD || COBO || Corporate Owned, Personally Enabled.
+CoAP es un protocolo para IoT que funciona sobre: || UDP || TCP || HTTP/2 || SCTP || Constrained Application Protocol.

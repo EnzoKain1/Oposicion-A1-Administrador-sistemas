@@ -1,0 +1,145 @@
+## II.6
+### 1. Evolución de las arquitecturas de sistemas
+#### 1.1. De los sistemas centralizados a los distribuidos
+- **Arquitectura centralizada** (*host* o mainframe): toda la lógica, los datos y el proceso residen en un **ordenador central**, al que se accede desde **terminales tontos** (sin capacidad de proceso, como los IBM 3270) que solo muestran la información y envían las pulsaciones. Ventajas: control centralizado, seguridad, coherencia de los datos, fiabilidad. Inconvenientes: coste elevado, escalabilidad limitada al crecimiento vertical, interfaz pobre en modo texto, dependencia de un único proveedor.
+- **Arquitectura de ficheros compartidos** (*file sharing*): en las primeras redes locales, los ordenadores personales ejecutaban las aplicaciones y accedían a los **ficheros** de datos almacenados en un **servidor de ficheros**. Generaba mucho tráfico (se transferían ficheros completos) y problemas de concurrencia e integridad.
+- **Arquitectura cliente-servidor** (finales de los años ochenta y noventa): el proceso se **reparte** entre los **clientes**, que solicitan servicios, y los **servidores**, que los prestan, comunicándose a través de la red mediante un protocolo de petición-respuesta. Su aparición se vio favorecida por la difusión del PC, las redes locales, los SGBD relacionales con SQL y las interfaces gráficas.
+- **Arquitecturas multicapa** (n capas), **orientadas a servicios (SOA)**, **web**, de **microservicios**, **sin servidor** y **multidispositivo**, que son la evolución natural del modelo cliente-servidor.
+
+#### 1.2. Sistemas distribuidos
+Un **sistema distribuido** es un conjunto de ordenadores independientes, conectados en red, que se presenta a sus usuarios como un **sistema único y coherente** (Tanenbaum). Sus objetivos son compartir recursos, ofrecer **transparencia** (de acceso, ubicación, migración, replicación, concurrencia, fallos), **apertura** (interfaces estándar) y **escalabilidad**.
+
+Las **falacias de la computación distribuida** (Peter Deutsch y otros, Sun Microsystems) recuerdan los supuestos erróneos que se suelen hacer al diseñarlos: la red es fiable, la latencia es cero, el ancho de banda es infinito, la red es segura, la topología no cambia, hay un único administrador, el coste del transporte es cero y la red es homogénea.
+
+### 2. La arquitectura cliente-servidor
+#### 2.1. Concepto y características
+La **arquitectura cliente-servidor** es un modelo de **proceso cooperativo** en el que las tareas se reparten entre dos tipos de componentes:
+- **Cliente**: proceso que **inicia la comunicación**, **solicita servicios** y presenta los resultados al usuario. Es el elemento **activo**. Suele encargarse de la interfaz de usuario.
+- **Servidor**: proceso que **espera peticiones** (es **pasivo**), las **procesa** y **devuelve la respuesta**. Gestiona los recursos compartidos (datos, ficheros, impresoras, lógica de negocio) y atiende a **múltiples clientes concurrentemente**.
+
+**Características**:
+- **Servicio**: el servidor ofrece servicios bien definidos a través de una **interfaz**.
+- **Recursos compartidos**: el servidor gestiona recursos que comparten varios clientes.
+- **Protocolos asimétricos**: relación de muchos clientes a un servidor; el cliente siempre inicia el diálogo.
+- **Transparencia de ubicación**: el cliente no necesita saber dónde está el servidor (puede estar en la misma máquina o en otra).
+- **Heterogeneidad**: clientes y servidores pueden ejecutarse en plataformas, sistemas operativos y lenguajes distintos.
+- **Intercambio basado en mensajes**: la interacción se produce mediante el envío de mensajes de petición y respuesta.
+- **Encapsulación de servicios**: el servidor puede cambiar su implementación sin afectar a los clientes, siempre que mantenga la interfaz.
+- **Escalabilidad**: horizontal (más clientes o servidores) y vertical (servidores más potentes).
+- **Integridad**: los datos y la lógica se mantienen de forma centralizada en el servidor.
+
+**Componentes**: el **cliente** (*front-end*), el **servidor** (*back-end*) y el ***middleware***, es decir, el software intermedio que permite la comunicación entre ambos, ocultando la heterogeneidad de la red, los sistemas operativos y los lenguajes.
+
+#### 2.2. El middleware
+El **middleware** es la capa de software situada entre el sistema operativo y las aplicaciones, que proporciona servicios de **comunicación**, **acceso a datos**, **transacciones**, **seguridad** y **gestión** para las aplicaciones distribuidas. Tipos:
+- **Middleware de acceso a bases de datos**: ODBC, JDBC, ADO.NET, controladores nativos (ver tema II.5).
+- **Llamada a procedimiento remoto (RPC)**: el cliente invoca un procedimiento en un servidor remoto como si fuera local; los **stubs** (en el cliente) y **skeletons** (en el servidor) se encargan del empaquetado (*marshalling*) de los parámetros. Ejemplos: Sun RPC (ONC RPC), DCE RPC, y modernamente **gRPC** (Google).
+- **Middleware orientado a objetos** u **objetos distribuidos**: invocación de métodos de objetos remotos: **CORBA** (OMG, con el *Object Request Broker*, el lenguaje de definición de interfaces IDL y el protocolo IIOP), **Java RMI** (*Remote Method Invocation*), **DCOM** de Microsoft.
+- **Middleware orientado a mensajes (MOM)**: comunicación **asíncrona** mediante **colas de mensajes**, que desacopla emisor y receptor en el tiempo y garantiza la entrega; modelos **punto a punto** (colas) y **publicación/suscripción** (temas). Ejemplos: IBM MQ, **RabbitMQ**, ActiveMQ/Artemis, Microsoft MSMQ, y plataformas de *streaming* de eventos como **Apache Kafka**. Estándares: **AMQP**, **MQTT** (IoT), **JMS** (API de Java), STOMP.
+- **Monitores de procesamiento de transacciones (TP monitors)**: gestionan transacciones distribuidas, el reparto de carga y la recuperación (IBM **CICS**, Oracle Tuxedo).
+- **Servidores de aplicaciones**: plataformas que alojan la lógica de negocio y proporcionan servicios de transacciones, seguridad, conexiones a bases de datos y mensajería: servidores **Jakarta EE** (WildFly/JBoss EAP, Oracle WebLogic, IBM WebSphere/Open Liberty, Payara), **Apache Tomcat** (contenedor de servlets), IIS para .NET.
+- **Bus de servicios empresarial (ESB)** y plataformas de integración (ver apartado 5).
+
+#### 2.3. Tipos de servidores
+- **Servidor de ficheros**: comparte ficheros (NFS, SMB/CIFS).
+- **Servidor de bases de datos**: el cliente envía consultas SQL y recibe los resultados, en lugar de ficheros completos.
+- **Servidor de transacciones**: el cliente invoca transacciones (procedimientos remotos) que se ejecutan en el servidor como una unidad.
+- **Servidor de aplicaciones**: aloja la lógica de negocio.
+- **Servidor web**: sirve contenidos y aplicaciones mediante HTTP (Apache HTTP Server, NGINX, IIS).
+- **Servidor de groupware**, **de correo** (SMTP, IMAP), **de impresión**, **de nombres** (DNS), **de directorio** (LDAP, Active Directory), **de autenticación**, **de objetos**, **proxy**, **de streaming**, etc.
+
+#### 2.4. Clasificación según el reparto de funciones (Gartner)
+Toda aplicación tiene tres componentes lógicos: la **presentación** (interfaz de usuario), la **lógica de negocio o de aplicación** (reglas y procesos) y la **gestión de datos**. El **Gartner Group** clasificó las arquitecturas cliente-servidor según dónde se sitúe la frontera entre cliente y servidor:
+1. **Presentación distribuida**: el servidor ejecuta todo, incluida parte de la presentación; el cliente solo muestra la interfaz (por ejemplo, la reconversión de pantallas de mainframe a entornos gráficos, *screen scraping*, o los terminales X Window).
+2. **Presentación remota**: toda la **presentación** está en el cliente; la lógica y los datos, en el servidor (como un navegador web que solo muestra HTML).
+3. **Lógica distribuida** (o **proceso distribuido**): la **lógica de negocio** se reparte entre cliente y servidor.
+4. **Gestión de datos remota**: la presentación y la **lógica** están en el cliente; solo los **datos** en el servidor (el clásico **cliente pesado** que accede a un SGBD).
+5. **Base de datos distribuida**: los **datos** se reparten entre cliente y servidor.
+
+#### 2.5. Cliente ligero y cliente pesado
+- **Cliente pesado o grueso** (*fat/thick client*): ejecuta la presentación y gran parte de la **lógica de negocio** en el puesto del usuario; el servidor se limita a la base de datos. Ventajas: interfaz rica, menor carga del servidor, funcionamiento parcial sin conexión. Inconvenientes: **despliegue y actualización costosos** en cada puesto, requisitos de hardware, dependencia de la plataforma, más tráfico de red y menor seguridad.
+- **Cliente ligero o delgado** (*thin client*): el cliente apenas ejecuta la **presentación** (normalmente un **navegador web**) y la lógica reside en el servidor. Ventajas: **despliegue centralizado** (no hay que instalar nada en los puestos), independencia de la plataforma, mantenimiento sencillo, mayor seguridad. Inconvenientes: mayor carga de los servidores y dependencia de la red.
+- **Cliente enriquecido** (*rich client*): las **aplicaciones web ricas** (RIA) y las **aplicaciones de una sola página** (SPA, *Single Page Application*, construidas con React, Angular o Vue) ejecutan parte de la lógica de presentación en el navegador con JavaScript y se comunican con el servidor mediante API (REST, GraphQL), combinando la riqueza de la interfaz con el despliegue centralizado. Las **aplicaciones web progresivas** (PWA) añaden instalación y funcionamiento sin conexión.
+
+### 3. Arquitecturas multicapa
+#### 3.1. Capas lógicas y niveles físicos
+Conviene distinguir:
+- **Capas** (*layers*): separación **lógica** del código en responsabilidades (presentación, negocio, datos).
+- **Niveles** (*tiers*): separación **física** del despliegue en distintas máquinas o procesos.
+
+Una aplicación puede tener tres capas lógicas desplegadas en uno, dos o más niveles físicos.
+
+#### 3.2. Arquitectura de dos capas (*two-tier*)
+El cliente se comunica **directamente** con el servidor de base de datos. Dos variantes: con la lógica en el **cliente** (cliente pesado) o con la lógica en el **servidor** de base de datos (mediante **procedimientos almacenados** y disparadores).
+- **Ventajas**: sencillez, rapidez de desarrollo para aplicaciones pequeñas (herramientas RAD como Visual Basic, Delphi, PowerBuilder u Oracle Forms).
+- **Inconvenientes**: **escasa escalabilidad** (cada cliente mantiene una conexión con la base de datos), mantenimiento difícil (lógica dispersa en los clientes o atada al SGBD), despliegue costoso, seguridad limitada y fuerte acoplamiento.
+
+#### 3.3. Arquitectura de tres capas (*three-tier*)
+Introduce un **nivel intermedio** entre el cliente y la base de datos:
+1. **Capa de presentación** (interfaz de usuario): muestra la información y recoge las acciones del usuario. Normalmente un navegador web, una aplicación móvil o de escritorio.
+2. **Capa de negocio o de aplicación** (lógica de negocio): implementa las reglas, procesos y validaciones; se ejecuta en un **servidor de aplicaciones**.
+3. **Capa de datos** (persistencia): almacena y gestiona los datos en el **SGBD**.
+
+**Reglas**: cada capa solo se comunica con las **adyacentes**; la presentación nunca accede directamente a los datos.
+
+**Ventajas**:
+- **Escalabilidad**: cada capa puede escalar de forma independiente (por ejemplo, añadiendo servidores de aplicaciones detrás de un balanceador); el nivel intermedio gestiona **grupos de conexiones** a la base de datos.
+- **Mantenibilidad y reutilización**: la lógica está **centralizada** y puede ser reutilizada por distintos clientes (web, móvil).
+- **Seguridad**: la base de datos no es accesible directamente desde los clientes; la lógica se protege en el servidor.
+- **Flexibilidad**: se puede cambiar una capa (por ejemplo, el SGBD o la interfaz) sin afectar a las demás.
+- **Despliegue centralizado** y uso de clientes ligeros.
+- **Especialización** de los equipos de desarrollo.
+
+**Inconvenientes**: mayor **complejidad** de diseño, desarrollo y administración; más componentes que pueden fallar; **latencia** añadida por las comunicaciones entre niveles; mayor coste de infraestructura.
+
+#### 3.4. Arquitectura de n capas
+Divide aún más las responsabilidades. Una **aplicación web típica de n niveles** comprende:
+- **Cliente** (navegador o aplicación móvil).
+- **Servidor web** o **proxy inverso** (NGINX, Apache), a menudo con **balanceador de carga**, que sirve los contenidos estáticos y reenvía las peticiones dinámicas; y, en la zona perimetral, cortafuegos, **WAF** y red de distribución de contenidos (**CDN**).
+- **Servidor de aplicaciones** con la capa de presentación del servidor (controladores, API) y la **lógica de negocio**.
+- **Capa de integración o de servicios** (servicios web, bus de integración, pasarela de API).
+- **Capa de acceso a datos** (patrón **DAO**, repositorios, ORM).
+- **Servidores de datos**: bases de datos, cachés (Redis), sistemas de ficheros, almacenamiento de objetos, motores de búsqueda (Elasticsearch/OpenSearch).
+- **Sistemas externos** y heredados.
+
+En la seguridad perimetral, los servidores expuestos a Internet se sitúan en una **zona desmilitarizada (DMZ)**, separada por cortafuegos de la red interna donde residen los servidores de aplicaciones y de datos.
+
+#### 3.5. Patrones de arquitectura de software relacionados
+- **Modelo-Vista-Controlador (MVC)**: separa el **modelo** (datos y lógica), la **vista** (presentación) y el **controlador** (gestiona las entradas del usuario y coordina modelo y vista). Implementado en Spring MVC, ASP.NET MVC, Django (MTV), Ruby on Rails, Laravel. Variantes: **MVP** (*Model-View-Presenter*) y **MVVM** (*Model-View-ViewModel*, con enlace de datos bidireccional, en Angular, WPF o .NET MAUI).
+- **Arquitectura hexagonal** (puertos y adaptadores, Alistair Cockburn), **arquitectura limpia** (Robert C. Martin) y **arquitectura de cebolla**: sitúan el **dominio** de negocio en el centro, independiente de los frameworks, la interfaz y la base de datos, que se conectan mediante **puertos** (interfaces) y **adaptadores**.
+- **Diseño guiado por el dominio** (*Domain-Driven Design*, DDD, Eric Evans): modela el software a partir del dominio del negocio, con un **lenguaje ubicuo** compartido, **contextos delimitados** (*bounded contexts*), entidades, objetos de valor, agregados y eventos de dominio. Es la base para delimitar los microservicios.
+- **CQRS** (*Command Query Responsibility Segregation*): separa los modelos de escritura (comandos) y de lectura (consultas); se combina a menudo con el **abastecimiento de eventos** (*event sourcing*), en el que el estado se reconstruye a partir de la secuencia de eventos almacenados.
+- **Arquitectura dirigida por eventos** (*Event-Driven Architecture*, EDA): los componentes se comunican mediante la **producción y el consumo de eventos** de forma asíncrona y desacoplada, a través de un *broker* (Kafka, RabbitMQ).
+- **Monolito modular**: aplicación desplegada como una unidad, pero organizada internamente en módulos bien separados; alternativa más sencilla a los microservicios.
+- **Arquitectura entre pares** (*peer-to-peer*, P2P): todos los nodos actúan a la vez como clientes y servidores, sin un servidor central (BitTorrent, cadenas de bloques). Es la principal alternativa al modelo cliente-servidor.
+
+### 4. Arquitecturas multidispositivo
+#### 4.1. Concepto
+Las **arquitecturas multidispositivo** (o **multicanal** y **omnicanal**) permiten que los usuarios accedan a los mismos servicios desde **distintos tipos de dispositivos** (ordenadores, teléfonos móviles, tabletas, relojes, televisores, asistentes de voz, quioscos, dispositivos IoT) y **canales** (web, aplicación móvil, teléfono, presencial), con una experiencia **coherente** y **continuidad** entre ellos (empezar un trámite en el móvil y terminarlo en el ordenador).
+
+El principio fundamental es **separar los servicios de negocio (back-end), expuestos mediante API, de los clientes (front-end)** específicos de cada canal.
+
+#### 4.2. Enfoques para el desarrollo de los clientes
+- **Diseño web adaptativo** (*responsive web design*, Ethan Marcotte, 2010): una sola aplicación web cuya interfaz se **adapta automáticamente** al tamaño de la pantalla mediante **rejillas fluidas**, imágenes flexibles y **consultas de medios** (*media queries*) de CSS. Estrategia **mobile first**: diseñar primero para el móvil y ampliar para pantallas mayores.
+- **Diseño web adaptable por dispositivo** (*adaptive*): el servidor o el cliente detectan el dispositivo y sirven versiones o plantillas distintas.
+- **Aplicaciones nativas** (Android con Kotlin, iOS con Swift): máximo rendimiento y acceso a todas las funciones del dispositivo, pero hay que desarrollar y mantener una aplicación por plataforma.
+- **Aplicaciones multiplataforma** con un único código (**Flutter**, **React Native**, .NET MAUI, Kotlin Multiplatform) e **híbridas** (aplicación web dentro de un contenedor nativo: Ionic, Capacitor, Cordova).
+- **Aplicaciones web progresivas** (PWA): aplicaciones web que se **instalan** en el dispositivo, funcionan **sin conexión** gracias a los *service workers*, reciben notificaciones y acceden a algunas funciones del dispositivo, con un único desarrollo.
+- **Interfaces conversacionales**: asistentes virtuales y *chatbots*, canales de voz.
+
+#### 4.3. Componentes de la arquitectura multidispositivo
+- **Capa de API** como punto de entrada único: **API REST** o **GraphQL** (que permite a cada cliente pedir exactamente los datos que necesita), publicadas y protegidas mediante una **pasarela de API** (*API Gateway*), que gestiona la autenticación, la autorización, la limitación de tráfico (*rate limiting*), el enrutamiento, la caché, la transformación y la monitorización.
+- **Patrón BFF** (*Backend For Frontend*): un back-end específico para cada tipo de cliente (web, móvil), que adapta y agrega las llamadas a los servicios de negocio según sus necesidades.
+- **Gestión de identidades** centralizada con **inicio de sesión único (SSO)** y estándares **OAuth 2.0** (autorización delegada mediante *tokens* de acceso) y **OpenID Connect** (autenticación), con *tokens* **JWT**.
+- **Sincronización** de datos y funcionamiento sin conexión, **notificaciones push** (Firebase Cloud Messaging, Apple Push Notification service), **redes de distribución de contenidos** (CDN) y caché.
+- **Gestores de contenidos desacoplados** (*headless CMS*): el contenido se gestiona de forma centralizada y se sirve a los distintos canales mediante API.
+- **Seguridad**: protección de las API (OWASP API Security Top 10), almacenamiento seguro en el dispositivo, certificados, gestión de dispositivos móviles (MDM).
+
+#### 4.4. Ventajas e inconvenientes
+- **Ventajas**: mayor **alcance** y accesibilidad de los servicios, mejor **experiencia de usuario**, reutilización de la lógica de negocio a través de API, independencia entre los clientes y los servicios, posibilidad de abrir servicios a terceros (economía de las API).
+- **Inconvenientes**: complejidad y coste de desarrollar y probar en múltiples dispositivos y plataformas, **fragmentación**, coherencia de la experiencia, seguridad de las API expuestas, gestión de versiones de las API y de las aplicaciones instaladas.
+
+#### 4.5. La estrategia multicanal en la Administración
+- La **Ley 39/2015** reconoce el derecho de las personas físicas a **elegir el canal** de relación con la Administración (salvo los obligados a relacionarse electrónicamente) y el derecho a la **asistencia** en el uso de medios electrónicos.
+- El **Real Decreto 203/2021** regula los **canales de asistencia** (presencial, portales de internet y sedes electrónicas, redes sociales, telefónico, correo electrónico y cualquier otro canal que pueda establecerse) y obliga a que la información sea coherente y accesible desde cualquiera de ellos.
+- Ejemplos: el **Punto de Acceso General** (administracion.gob.es) y la **Carpeta Ciudadana**, accesibles desde web y como aplicación móvil; aplicaciones móviles de organismos (Agencia Tributaria, Seguridad Social, **miDGT** con el permiso de conducir digital, **MiDNI**, Mi Carpeta Ciudadana); la **Plataforma de Notificaciones** y la DEHú con avisos en múltiples canales; y la aplicación de las pautas de **accesibilidad** (RD 1112/2018) y de la **Guía de Comunicación Digital** de la AGE.

@@ -1,0 +1,248 @@
+# 25
+Las WCAG las publica: || El W3C a través de la WAI || La ISO || El CEN || La Comisión Europea || Web Accessibility Initiative.
+Las WCAG 2.0 se convirtieron en la norma: || ISO/IEC 40500 || ISO 9241 || EN 301 549 || ISO 27001 || En 2012.
+El criterio de éxito de WCAG que exige alternativa textual para contenido no textual es el: || 1.1.1 || 2.1.1 || 1.4.3 || 4.1.2 || Contenido no textual, nivel A.
+El criterio 1.4.3 de WCAG trata de: || El contraste mínimo || El contenido no textual || El teclado || El idioma de la página || Nivel AA.
+El criterio 2.4.7 de WCAG exige: || Que el foco del teclado sea visible || Subtítulos en directo || Contraste mejorado || Ausencia de destellos || Nivel AA.
+Para cumplir WCAG, el contenido no debe destellar más de: || Tres veces por segundo || Diez veces por segundo || Una vez por minuto || Cinco veces por segundo || Criterio 2.3.1, nivel A.
+El criterio de "redimensionar texto" exige poder ampliarlo hasta el: || 200 % sin pérdida de contenido ni funcionalidad || 150 % || 400 % con barras de desplazamiento || 120 % || Criterio 1.4.4, nivel AA.
+El criterio de "reajuste del contenido" (reflow) de WCAG 2.1 exige que el contenido se adapte a un ancho de: || 320 píxeles CSS sin desplazamiento horizontal || 1024 píxeles || 768 píxeles || 100 píxeles || Criterio 1.4.10, nivel AA.
+WCAG 2.2 añadió, entre otros, el criterio de: || Tamaño mínimo del objetivo táctil (24 × 24 píxeles CSS) || Contraste mínimo || Contenido no textual || Idioma de la página || Criterio 2.5.8, nivel AA.
+WCAG 2.2 eliminó el criterio: || 4.1.1 Procesamiento (parsing) || 1.1.1 Contenido no textual || 2.1.1 Teclado || 1.4.3 Contraste || Por considerarse obsoleto.
+El principio "robusto" de WCAG busca que el contenido: || Sea interpretado de forma fiable por distintos agentes de usuario y tecnologías de apoyo || Cargue rápido || Tenga buen contraste || Use pocos colores || Compatibilidad.
+El principio "comprensible" de WCAG incluye: || Texto legible, funcionamiento predecible y ayuda en la entrada de datos || Alternativas textuales || Acceso por teclado || Compatibilidad con lectores de pantalla || Principio 3.
+Un enlace "saltar al contenido principal" ayuda a cumplir el criterio de: || Evitar bloques (2.4.1) || Contraste (1.4.3) || Idioma (3.1.1) || Subtítulos (1.2.2) || Nivel A.
+Los formularios accesibles deben tener: || Etiquetas asociadas a cada campo || Solo marcadores de posición (placeholder) || Campos sin texto || CAPTCHA visuales obligatorios || Criterio 3.3.2.
+El RD 1112/2018 se aplica a: || Los sitios web y aplicaciones móviles del sector público || Solo las webs privadas || Solo las intranets de empresas || Los videojuegos || Accesibilidad del sector público.
+Según el RD 1112/2018, los ciudadanos pueden presentar: || Comunicaciones y quejas sobre accesibilidad || Recursos de amparo directamente || Denuncias penales || Solo felicitaciones || Procedimiento de reclamación.
+La revisión de la declaración de accesibilidad según el RD 1112/2018 debe ser: || Al menos anual || Cada cinco años || Solo una vez || Mensual || Actualización periódica.
+La Unidad responsable de accesibilidad de cada Ministerio: || Coordina y vela por el cumplimiento del RD 1112/2018 || Programa las webs || Sanciona a empresas || Certifica las WCAG || Art. 16 RD 1112/2018.
+La norma UNE-EN 301549 es la versión española de: || La EN 301 549 de requisitos de accesibilidad de productos y servicios TIC || La ISO 27001 || Las WCAG 3.0 || El RGPD || Adoptada por UNE.
+El diseño universal o diseño para todos busca: || Que los productos sean utilizables por todas las personas en la mayor medida posible || Diseñar solo para personas con discapacidad || Eliminar el diseño visual || Usar un único navegador || Principios de Ron Mace.
+La ley de Miller sugiere que la memoria a corto plazo retiene unos: || 7 ± 2 elementos || 20 elementos || 3 elementos exactos || 100 elementos || George Miller, 1956.
+El patrón de lectura en F describe: || Cómo los usuarios escanean el contenido web, de izquierda a derecha y de arriba abajo || Un tipo de formulario || Una norma de accesibilidad || Un tipo de fuente || Estudios de eye tracking.
+Una persona (persona) en diseño centrado en el usuario es: || Un arquetipo ficticio que representa a un grupo de usuarios || Un usuario real que firma un contrato || Un diseñador || Un tester || Alan Cooper.
+Un mapa de viaje del usuario (customer journey map) representa: || Las etapas e interacciones del usuario con un servicio || La arquitectura de red || Los requisitos técnicos || El presupuesto || Experiencia de usuario.
+Un wireframe es: || Un esquema básico de la estructura de una pantalla sin diseño visual detallado || La versión final de la web || Un tipo de cable || Un lenguaje de programación || Prototipo de baja fidelidad.
+Las pruebas de guerrilla en usabilidad son: || Pruebas rápidas e informales con usuarios accesibles || Pruebas de seguridad ofensivas || Auditorías legales || Pruebas de carga extrema || Bajo coste.
+El System Usability Scale (SUS) es: || Un cuestionario estandarizado de diez preguntas para medir la usabilidad percibida || Una norma ISO de accesibilidad || Un validador automático || Un tipo de lector de pantalla || John Brooke.
+Una de las heurísticas de Nielsen es: || Visibilidad del estado del sistema || Uso de colores corporativos || Carga en menos de un segundo || Uso obligatorio de iconos || Diez heurísticas.
+Otra heurística de Nielsen es: || Prevención de errores || Uso de animaciones || Inclusión de publicidad || Textos largos || Junto a consistencia y estándares, entre otras.
+Una herramienta automática de evaluación de accesibilidad web es: || WAVE o axe || Wireshark || Nmap || JMeter || Las automáticas no detectan todos los problemas.
+# 26
+El modelo de datos de Apache Spark se basa originalmente en: || RDD (Resilient Distributed Datasets) || Tablas relacionales normalizadas || Ficheros CSV || Cubos OLAP || Hoy también DataFrames y Datasets.
+En Spark, las transformaciones son: || Perezosas: no se ejecutan hasta que se invoca una acción || Inmediatas || Solo de escritura || Persistentes en disco siempre || Lazy evaluation.
+Spark MLlib es: || La biblioteca de aprendizaje automático de Spark || Un gestor de recursos || Un sistema de ficheros || Un lenguaje de consultas || Machine learning.
+En Kafka, un topic se divide en: || Particiones || Tablas || Columnas || Nodos maestros || Permiten el paralelismo.
+En Kafka, un grupo de consumidores permite: || Repartir las particiones de un topic entre varios consumidores || Producir mensajes || Replicar los brokers || Borrar mensajes || Consumer group.
+Apache ZooKeeper se usa para: || La coordinación de servicios distribuidos || Almacenar ficheros grandes || Ejecutar consultas SQL || Visualizar datos || Configuración, sincronización y elección de líder.
+Apache NiFi se usa para: || Automatizar flujos de datos entre sistemas || Entrenar modelos de IA || Gestionar contenedores || Almacenar grafos || Ingesta de datos.
+Apache Sqoop se usó para: || Transferir datos entre Hadoop y bases de datos relacionales || Procesar flujos en tiempo real || Visualizar datos || Gestionar recursos || Hoy retirado del Apache.
+Apache Flume se usa para: || Recoger y mover grandes volúmenes de logs || Ejecutar consultas SQL || Orquestar contenedores || Cifrar datos || Ingesta.
+HBase es: || Una base de datos de columnas anchas sobre HDFS || Un motor SQL || Un sistema de colas || Un orquestador || Inspirada en Bigtable.
+El tamaño de bloque por defecto en HDFS (versiones actuales) es: || 128 MB || 4 KB || 1 GB || 64 KB || En Hadoop 1 era 64 MB.
+La arquitectura Lambda en big data combina: || Una capa batch y una capa de velocidad (streaming) || Solo procesamiento batch || Solo bases de datos relacionales || Solo procesamiento en GPU || Más una capa de servicio.
+La arquitectura Kappa propone: || Procesar todo como flujos, sin capa batch separada || Solo procesamiento batch || Dos bases de datos replicadas || Un data warehouse clásico || Jay Kreps.
+El formato Avro se caracteriza por: || Ser un formato de serialización por filas con esquema || Ser columnar || No tener esquema || Ser solo texto plano || Muy usado con Kafka.
+En MongoDB, un conjunto de documentos se denomina: || Colección || Tabla || Fila || Esquema || Base de datos > colección > documento.
+MongoDB almacena los documentos en formato: || BSON || XML || CSV || YAML || JSON binario.
+En MongoDB, la replicación se organiza en: || Replica sets || Shards únicamente || Particiones de Kafka || Clústeres de HDFS || Un primario y secundarios.
+Redis admite estructuras de datos como: || Cadenas, listas, conjuntos, hashes y conjuntos ordenados || Solo cadenas || Solo tablas relacionales || Solo grafos || Base de datos en memoria.
+El lenguaje de consultas de Neo4j es: || Cypher || SQL || CQL || MQL || GQL es el estándar ISO de 2024.
+En una base de datos de grafos, las relaciones: || Son elementos de primera clase con propiedades || No existen || Se calculan con JOIN || Se guardan en tablas aparte siempre || Modelo de grafo de propiedades.
+El modelo de consistencia ajustable de Cassandra permite: || Elegir el nivel de consistencia por operación, como ONE o QUORUM || Solo consistencia fuerte || Solo consistencia eventual fija || Transacciones ACID completas || Tunable consistency.
+Cassandra utiliza una arquitectura: || Sin maestro, entre pares (peer-to-peer) || Maestro-esclavo || Cliente-servidor centralizado || De un solo nodo || Anillo con hash consistente.
+El hash consistente sirve para: || Repartir datos entre nodos minimizando la redistribución al añadir o quitar nodos || Cifrar datos || Comprimir datos || Firmar documentos || Usado en Cassandra y DynamoDB.
+Un almacén de series temporales está optimizado para: || Datos indexados por tiempo, como métricas o lecturas de sensores || Grafos sociales || Documentos JSON complejos || Imágenes || InfluxDB, TimescaleDB.
+La ciencia de datos combina: || Estadística, informática y conocimiento del dominio || Solo programación || Solo estadística || Solo bases de datos relacionales || Data science.
+Jupyter es: || Un entorno de cuadernos interactivos para código, texto y gráficos || Una base de datos || Un orquestador || Un lenguaje de programación || Muy usado en ciencia de datos.
+Pandas es: || Una biblioteca de Python para el análisis y manipulación de datos || Un SGBD NoSQL || Un framework web || Un lenguaje de consultas || DataFrame.
+La anonimización en big data sirve para: || Impedir la identificación de las personas en los conjuntos de datos || Acelerar el procesamiento || Comprimir los datos || Replicar los datos || Relevante para el RGPD.
+Los espacios de datos europeos buscan: || Compartir datos de forma segura y soberana entre organizaciones || Centralizar todos los datos en Bruselas || Prohibir compartir datos || Sustituir Internet || Estrategia Europea de Datos.
+La Ley de Gobernanza de Datos de la UE es el: || Reglamento (UE) 2022/868 || Reglamento (UE) 2016/679 || Reglamento (UE) 2023/2854 || Directiva 2019/1024 || Data Governance Act; el 2023/2854 es la Data Act.
+# 27
+ITIL 4 define siete principios rectores, entre ellos: || Centrarse en el valor || Documentarlo todo antes de actuar || Evitar la automatización || Trabajar en silos || También empezar donde se está, progresar iterativamente, colaborar, pensar de forma holística, mantenerlo simple y optimizar y automatizar.
+En ITIL 4, las cuatro dimensiones de la gestión de servicios son: || Organizaciones y personas, información y tecnología, socios y proveedores, y flujos de valor y procesos || Estrategia, diseño, transición y operación || Personas, procesos, productos y proveedores únicamente || Plan, Do, Check, Act || Four dimensions.
+La gestión de problemas en ITIL busca: || Reducir la probabilidad e impacto de incidencias identificando sus causas || Restablecer el servicio cuanto antes || Aprobar cambios || Gestionar contratos || Reactiva y proactiva.
+Una petición de servicio en ITIL es: || Una solicitud de un usuario de algo estándar, como información o acceso || Una interrupción no planificada || Un cambio de emergencia || Un error conocido || Service request.
+El centro de servicio al usuario (service desk) es: || El punto único de contacto entre el proveedor de servicios y los usuarios || El CPD || El comité de cambios || La base de datos de configuración || SPOC.
+Un cambio de emergencia en ITIL: || Debe implementarse lo antes posible, con un proceso de autorización acelerado || No requiere ninguna autorización || Es un cambio preaprobado de bajo riesgo || Se planifica a meses vista || ECAB.
+Un elemento de configuración (CI) es: || Cualquier componente que debe gestionarse para prestar un servicio || Solo un servidor físico || Un usuario final || Un contrato laboral || Configuration Item.
+La prioridad de una incidencia se determina habitualmente en función de: || El impacto y la urgencia || El orden de llegada || El nombre del usuario || El coste del equipo || Matriz de prioridad.
+El MTTR es: || El tiempo medio de reparación o restauración || El tiempo medio entre fallos || El objetivo de punto de recuperación || El tiempo de vida del equipo || Mean Time To Repair/Restore.
+Un plan de recuperación ante desastres (DRP) se centra en: || Restaurar la infraestructura y los sistemas TI tras un desastre || Formar al personal || Comprar equipos nuevos || Gestionar incidencias menores || Parte de la continuidad de negocio.
+El análisis de impacto en el negocio (BIA) sirve para: || Identificar los procesos críticos y el impacto de su interrupción || Calcular el valor ganado || Diseñar la red || Programar copias || Base para fijar RTO y RPO.
+Un centro de respaldo caliente (hot site) es: || Una instalación alternativa preparada para entrar en servicio casi de inmediato || Un local vacío con suministros básicos || Un CPD sin equipos || Una oficina de usuarios || Frente a warm y cold site.
+Las copias de seguridad inmutables sirven especialmente para: || Proteger frente al ransomware impidiendo modificar o borrar las copias || Acelerar la restauración || Comprimir datos || Cifrar el tráfico || WORM.
+LDAP usa por defecto el puerto: || 389 || 88 || 443 || 53 || 636 para LDAPS.
+En Active Directory, un bosque (forest) es: || El conjunto de uno o varios árboles de dominios que comparten esquema y catálogo global || Una unidad organizativa || Un grupo de usuarios || Una directiva || Límite de seguridad.
+El controlador de dominio de Active Directory: || Almacena una copia de la base de datos del directorio y autentica a los usuarios || Solo comparte impresoras || Es un servidor DNS externo || Es un cliente del dominio || Domain Controller.
+El catálogo global de Active Directory contiene: || Una copia parcial de todos los objetos del bosque para búsquedas || Las contraseñas en claro || Solo las GPO || Las copias de seguridad || Global Catalog.
+Los grupos de seguridad en Active Directory sirven para: || Asignar permisos a varios usuarios a la vez || Enviar correos exclusivamente || Crear dominios || Configurar la red física || También existen grupos de distribución.
+En Linux, el comando sudo permite: || Ejecutar órdenes con privilegios de otro usuario, normalmente root || Cambiar de directorio || Listar ficheros || Apagar la red || Configurado en /etc/sudoers.
+En Linux, journalctl sirve para: || Consultar los registros del sistema gestionados por systemd-journald || Editar ficheros || Gestionar paquetes || Configurar la red || Logs de systemd.
+En Debian y Ubuntu, el gestor de paquetes de alto nivel es: || apt || yum || dnf || pacman || dnf en Fedora y RHEL actuales.
+En Red Hat Enterprise Linux, el gestor de paquetes actual es: || dnf || apt || zypper || pacman || Sucesor de yum.
+PowerShell es: || Un shell y lenguaje de scripting de Microsoft orientado a objetos || Un editor de texto || Un antivirus || Un servidor web || Multiplataforma desde PowerShell Core.
+Una línea base de configuración (baseline) sirve para: || Definir el estado de configuración aprobado de un sistema || Medir el rendimiento de la red || Planificar el presupuesto || Etiquetar usuarios || Bastionado.
+El bastionado (hardening) de un servidor consiste en: || Reducir su superficie de ataque eliminando servicios y configurando de forma segura || Aumentar su memoria || Instalar más software || Abrir todos los puertos || Guías CCN-STIC de bastionado.
+La gestión de parches consiste en: || Identificar, probar e instalar las actualizaciones de software de forma controlada || Desinstalar programas || Comprar licencias || Hacer copias de seguridad || Patch management.
+WSUS es: || El servicio de Microsoft para gestionar actualizaciones de Windows en la organización || Un servidor web || Un antivirus || Un gestor de contraseñas || Windows Server Update Services.
+SNMP v3 añade respecto a v2c: || Autenticación y cifrado || Mayor velocidad || Soporte de UDP || Traps || v2c usa comunidades en claro.
+Las métricas de nivel de servicio se acuerdan en el: || SLA || CAB || BIA || DRP || Y se miden con indicadores.
+El proceso de gestión de la capacidad asegura que: || Los recursos TI se ajusten a la demanda actual y futura de forma rentable || Haya siempre el doble de servidores || Se restaure el servicio tras una incidencia || Se aprueben los cambios || Capacity management.
+# 28
+RAID 6 requiere como mínimo: || 4 discos || 3 discos || 2 discos || 5 discos || Doble paridad.
+RAID 1 con dos discos de 4 TB ofrece una capacidad útil de: || 4 TB || 8 TB || 2 TB || 6 TB || Espejo.
+La paridad en RAID 5 se distribuye: || Entre todos los discos || En un disco dedicado || Solo en el primer disco || No hay paridad || RAID 4 usa un disco dedicado.
+Un disco de reserva (hot spare) sirve para: || Sustituir automáticamente un disco que falla e iniciar la reconstrucción || Duplicar el rendimiento || Guardar copias de seguridad || Arrancar el sistema || Hot spare.
+NAS ofrece almacenamiento a nivel de: || Fichero || Bloque || Byte || Memoria || La SAN ofrece bloques.
+DAS significa: || Almacenamiento conectado directamente al servidor || Almacenamiento en red de ficheros || Almacenamiento en la nube || Almacenamiento de objetos || Direct Attached Storage.
+El almacenamiento de objetos se caracteriza por: || Guardar datos con metadatos e identificador único en un espacio plano, accesible por API || Ofrecer bloques al servidor || Ser una jerarquía de carpetas tradicional || Requerir Fibre Channel || Por ejemplo, la API S3.
+La zonificación (zoning) en una SAN Fibre Channel sirve para: || Controlar qué dispositivos pueden comunicarse entre sí en la red de almacenamiento || Repartir la electricidad || Cifrar discos || Crear RAID || Similar a las VLAN.
+Una snapshot (instantánea) de almacenamiento: || Captura el estado de un volumen en un instante, normalmente sin copiar todos los datos || Es una copia completa en cinta || Elimina los datos antiguos || Es un tipo de RAID || No sustituye a una copia de seguridad externa.
+La replicación asíncrona: || Confirma la escritura en el origen y replica después, permitiendo más distancia || Garantiza RPO cero || Requiere latencia nula || No transfiere datos || Puede perder los últimos datos.
+La cinta magnética (LTO) se usa sobre todo para: || Copias de seguridad y archivo a largo plazo de bajo coste || Almacenamiento primario de bases de datos || Memoria caché || Arranque del sistema || Linear Tape-Open.
+Una disponibilidad del 99,9 % equivale aproximadamente a una indisponibilidad anual de: || 8,76 horas || 52 minutos || 5 minutos || 3,65 días || "Tres nueves".
+Una disponibilidad del 99,99 % equivale aproximadamente a una indisponibilidad anual de: || 52,6 minutos || 8,76 horas || 5,26 minutos || 1 día || "Cuatro nueves".
+Un CPD Tier I según el Uptime Institute: || Tiene capacidad básica sin redundancia || Es tolerante a fallos || Es de mantenimiento concurrente || Tiene componentes redundantes N+1 || El Tier II añade componentes redundantes.
+La redundancia N+1 significa: || Hay un componente adicional además de los necesarios || Se duplica todo (2N) || No hay redundancia || Hay un componente menos || Por ejemplo, un SAI extra.
+La norma europea de diseño de CPD es la: || EN 50600 || EN 301 549 || EN 50173 exclusivamente || ISO 27001 || Infraestructuras de centros de datos.
+El suelo técnico en un CPD sirve para: || Distribuir el cableado y el aire frío bajo los equipos || Aumentar la altura del techo || Instalar las oficinas || Almacenar cintas || Falso suelo.
+La extinción de incendios en un CPD suele hacerse con: || Gases inertes o agentes limpios || Agua a presión en todo caso || Espuma || Arena || Para no dañar los equipos.
+Un grupo electrógeno en un CPD: || Proporciona energía durante cortes prolongados del suministro || Refrigera los servidores || Sustituye al SAI en los primeros milisegundos || Filtra el aire || El SAI cubre la transición.
+La virtualización completa permite: || Ejecutar sistemas operativos invitados sin modificar || Solo ejecutar contenedores || Ejecutar un único sistema operativo || Prescindir del hardware || Frente a la paravirtualización.
+La paravirtualización requiere: || Modificar el sistema operativo invitado para que coopere con el hipervisor || Hardware especial siempre || No usar hipervisor || Usar solo Windows || Xen popularizó la técnica.
+KVM es: || Un hipervisor integrado en el núcleo de Linux || Un hipervisor de Microsoft || Un emulador de consolas || Un sistema de ficheros || Kernel-based Virtual Machine.
+Hyper-V es el hipervisor de: || Microsoft || VMware || Oracle || Red Hat || Tipo 1.
+VMware ESXi es un hipervisor de tipo: || 1 || 2 || 3 || Contenedor || Bare metal.
+El sobreaprovisionamiento de memoria (memory overcommit) consiste en: || Asignar a las máquinas virtuales más memoria de la que tiene físicamente el host || Reservar toda la memoria para el host || Eliminar la memoria virtual || Usar solo discos SSD || Técnicas como ballooning.
+En un clúster activo-activo: || Todos los nodos atienden carga simultáneamente || Un nodo espera inactivo || No hay balanceo || Solo hay un nodo || Frente al activo-pasivo.
+Un balanceador de carga de capa 7 puede repartir el tráfico según: || El contenido de la petición, como la URL o las cabeceras HTTP || Solo la dirección IP de origen || Solo el puerto || La dirección MAC || Capa de aplicación.
+El algoritmo de balanceo "menos conexiones" (least connections) envía la petición: || Al servidor con menos conexiones activas || Al primer servidor siempre || De forma aleatoria || Al servidor más antiguo || Útil con sesiones de duración variable.
+La afinidad de sesión (sticky sessions) hace que: || Las peticiones de un mismo cliente vayan al mismo servidor || Todas las peticiones vayan al mismo servidor || Las sesiones se borren || No haya balanceo || Persistencia.
+Un CPD con PUE de 1,5 consume: || 1,5 veces la energía de los equipos TI en total || La mitad de la energía de TI || Solo energía renovable || Lo mismo que los equipos TI || El 0,5 extra es refrigeración, iluminación, pérdidas...
+# 29
+La subcapa LLC pertenece a la capa del modelo OSI: || De enlace de datos || Física || De red || De transporte || IEEE 802.2; la otra subcapa es MAC.
+Las direcciones MAC se representan habitualmente con: || 12 dígitos hexadecimales || 32 bits en decimal || 128 bits en hexadecimal || 8 dígitos decimales || 48 bits; los 24 primeros son el OUI.
+El OUI de una dirección MAC identifica: || Al fabricante || El país || La VLAN || El tipo de cable || Organizationally Unique Identifier.
+La dirección MAC de broadcast es: || FF:FF:FF:FF:FF:FF || 00:00:00:00:00:00 || 01:00:5E:00:00:00 || 7F:00:00:01:00:00 || Todos los bits a 1.
+Un switch aprende las direcciones MAC: || Leyendo la dirección de origen de las tramas que recibe || Leyendo la dirección IP de destino || Consultando un servidor DHCP || Por configuración manual obligatoria || Tabla CAM.
+Cuando un switch no conoce la MAC de destino: || Inunda la trama por todos los puertos salvo el de entrada || Descarta la trama || La devuelve al origen || Pregunta al router || Flooding.
+Un switch de capa 3 puede: || Encaminar entre VLAN además de conmutar || Solo conmutar tramas || Solo regenerar la señal || Actuar únicamente como hub || Enrutamiento entre VLAN.
+La VLAN nativa en 802.1Q es: || La que circula sin etiquetar por un enlace troncal || La VLAN 4095 || Una VLAN cifrada || La VLAN de voz || Por defecto, la VLAN 1.
+El identificador de VLAN (VID) en 802.1Q ocupa: || 12 bits || 8 bits || 16 bits || 4 bits || Hasta 4094 VLAN utilizables.
+El "router on a stick" consiste en: || Encaminar entre VLAN usando subinterfaces de un único enlace troncal || Usar un router inalámbrico || Conectar un router a un hub || Encaminar sin VLAN || Subinterfaces 802.1Q.
+En STP, los puertos que no forman parte del árbol quedan en estado: || Bloqueo || Reenvío || Raíz || Designado || Evitan bucles.
+Port security en un switch permite: || Limitar las direcciones MAC permitidas en un puerto || Cifrar el tráfico del puerto || Aumentar la velocidad || Crear VLAN automáticamente || Mitiga ataques de inundación MAC.
+El DHCP snooping protege frente a: || Servidores DHCP no autorizados || Bucles de capa 2 || Ataques de fuerza bruta || Spam || Puertos de confianza.
+El protocolo LLDP sirve para: || Descubrir dispositivos vecinos de forma estándar || Asignar direcciones IP || Evitar bucles || Agregar enlaces || IEEE 802.1AB; CDP es de Cisco.
+Ethernet 10GBASE-T funciona sobre: || Cable de par trenzado de cobre || Fibra monomodo exclusivamente || Cable coaxial || Radio || Cat 6A para 100 m.
+El modo full-duplex permite: || Transmitir y recibir a la vez || Solo transmitir || Transmitir por turnos || Duplicar la longitud del cable || Elimina las colisiones.
+El método de acceso de Ethernet clásica compartida es: || CSMA/CD || CSMA/CA || Token passing || TDMA || Con detección de colisiones.
+Wi-Fi 5 corresponde al estándar: || 802.11ac || 802.11n || 802.11ax || 802.11g || Banda de 5 GHz.
+Wi-Fi 6E amplía Wi-Fi 6 a la banda de: || 6 GHz || 60 GHz || 900 MHz || 3,5 GHz || Más espectro libre.
+OFDMA, introducido en Wi-Fi 6, permite: || Repartir un canal entre varios usuarios simultáneamente || Cifrar las tramas || Aumentar la potencia de emisión || Usar cable de cobre || Acceso múltiple por subportadoras.
+MU-MIMO permite: || Transmitir a varios dispositivos a la vez con múltiples antenas || Solo una antena por dispositivo || Cifrar con AES || Funcionar sin punto de acceso || Multi-User MIMO.
+Una red Wi-Fi en modo infraestructura usa: || Un punto de acceso que coordina las comunicaciones || Solo comunicación directa entre equipos || Cable Ethernet entre clientes || Satélites || El modo ad hoc no usa AP.
+WPA2-Enterprise autentica a los usuarios mediante: || 802.1X con un servidor RADIUS || Una clave compartida única || Direcciones MAC únicamente || WEP || Cada usuario con sus credenciales.
+WPA3-Personal usa SAE, que protege frente a: || Ataques de diccionario fuera de línea || Interferencias de radio || Pérdidas de cobertura || Ataques físicos || Simultaneous Authentication of Equals.
+eduroam es: || Un servicio de acceso Wi-Fi itinerante para la comunidad académica basado en 802.1X || Un estándar Wi-Fi nuevo || Un tipo de cable || Un protocolo de enrutamiento || Educación e investigación.
+Un controlador Wi-Fi (WLC) sirve para: || Gestionar de forma centralizada muchos puntos de acceso || Cifrar discos || Asignar IP públicas || Sustituir los switches || Wireless LAN Controller.
+Zigbee es un estándar inalámbrico basado en: || IEEE 802.15.4 || IEEE 802.11 || IEEE 802.3 || IEEE 802.16 || Bajo consumo, IoT.
+En el cableado estructurado, el subsistema horizontal conecta: || El repartidor de planta con las tomas de usuario || Edificios de un campus || Plantas de un edificio || Los CPD de distintas ciudades || El vertical o troncal une plantas.
+La fibra óptica multimodo usa normalmente núcleos de: || 50 o 62,5 micras || 9 micras || 125 micras || 1 milímetro || La monomodo, unas 9 micras.
+El conector de fibra LC se caracteriza por: || Ser pequeño (factor de forma reducido) y de enganche tipo pestaña || Ser de rosca grande || Usarse en cable coaxial || Ser solo para cobre || Muy usado en transceptores SFP.
+# 30
+Un router opera principalmente en la capa OSI: || 3 || 2 || 1 || 4 || Capa de red.
+La tabla de enrutamiento contiene: || Las redes de destino, la siguiente salto o interfaz y la métrica || Las direcciones MAC aprendidas || Las VLAN || Los usuarios conectados || Routing table.
+Una ruta estática se caracteriza por: || Configurarse manualmente y no adaptarse a cambios de topología || Aprenderse automáticamente || Usar siempre BGP || Tener distancia administrativa 120 || Simples y predecibles.
+Una ruta estática flotante es: || Una ruta estática de respaldo con distancia administrativa mayor que la principal || Una ruta que cambia de IP || Una ruta por defecto de IPv6 || Una ruta de multidifusión || Se usa si cae la principal.
+Un protocolo de vector de distancias envía a sus vecinos: || Su tabla de rutas periódicamente || El mapa completo de la topología || Solo mensajes de saludo || Nada || RIP.
+El horizonte dividido (split horizon) evita: || Anunciar una ruta por la misma interfaz por la que se aprendió || Fragmentar paquetes || Usar rutas estáticas || Crear VLAN || Previene bucles en vector de distancias.
+OSPF intercambia información de estado de enlace mediante: || LSA (Link State Advertisements) || Tablas de rutas completas periódicas || Mensajes ARP || Paquetes BGP UPDATE || Base de datos LSDB.
+En OSPF, el router designado (DR) se elige en: || Redes multiacceso como Ethernet || Enlaces punto a punto || Solo en el área 0 || Redes sin vecinos || Reduce las adyacencias.
+El router frontera de área en OSPF se denomina: || ABR || ASBR || DR || BDR || El ASBR conecta con otros sistemas autónomos.
+La versión de OSPF para IPv6 es: || OSPFv3 || OSPFv2 || OSPF6 || RIPng || RIPng es RIP para IPv6.
+IS-IS es un protocolo de: || Estado de enlace || Vector de distancias || Vector de rutas || Enrutamiento estático || Muy usado por operadores.
+BGP es un protocolo de tipo: || Vector de rutas (path vector) || Estado de enlace || Vector de distancias simple || Estático || Usa el atributo AS_PATH.
+El atributo AS_PATH de BGP sirve, entre otras cosas, para: || Evitar bucles y elegir rutas con menos sistemas autónomos || Cifrar las rutas || Asignar direcciones IP || Fijar la MTU || Lista de AS atravesados.
+La sumarización de rutas consiste en: || Anunciar varias redes contiguas como un único prefijo más corto || Sumar las métricas || Eliminar rutas por defecto || Duplicar las rutas || Reduce el tamaño de las tablas.
+Las redes 192.168.0.0/24 a 192.168.3.0/24 se pueden sumarizar como: || 192.168.0.0/22 || 192.168.0.0/23 || 192.168.0.0/16 || 192.168.0.0/21 || 4 redes /24 = /22.
+En MPLS, los routers del núcleo que conmutan etiquetas se denominan: || LSR || LER || CE || DR || Label Switching Router.
+El camino de etiquetas establecido en MPLS se denomina: || LSP || LDP || LSA || FEC || Label Switched Path; LDP distribuye las etiquetas.
+Una VPN MPLS de capa 3 permite: || Interconectar las sedes de un cliente con aislamiento de sus tablas de rutas (VRF) || Cifrar el tráfico de extremo a extremo por defecto || Conectar solo a Internet || Sustituir los switches de acceso || RFC 4364.
+GPON es una tecnología de: || Redes ópticas pasivas para acceso de fibra || Enrutamiento troncal || Redes Wi-Fi || Telefonía analógica || Usada en FTTH.
+En GPON, el equipo en la casa del cliente se denomina: || ONT || OLT || DSLAM || BRAS || La OLT está en la central.
+ADSL es asimétrico porque: || La velocidad de bajada es mayor que la de subida || Usa dos cables distintos || Solo funciona de noche || Solo transmite datos || Sobre par de cobre.
+La conmutación de paquetes, frente a la de circuitos: || Comparte los recursos de la red y no reserva un camino dedicado || Reserva un canal fijo durante toda la comunicación || Solo transmite voz || No usa direcciones || Más eficiente para datos.
+Un circuito virtual permanente (PVC) es: || Una conexión lógica preestablecida en redes como Frame Relay o ATM || Un cable físico dedicado || Una VLAN || Una ruta estática || Permanent Virtual Circuit.
+La QoS en redes sirve para: || Priorizar ciertos tipos de tráfico, como la voz, frente a otros || Cifrar el tráfico || Asignar direcciones || Ampliar la cobertura || Calidad de servicio.
+El campo DSCP de la cabecera IP se usa para: || Marcar el tráfico para la calidad de servicio (DiffServ) || Indicar el TTL || Fragmentar paquetes || Identificar el protocolo de transporte || 6 bits.
+El valor DSCP habitual para la voz es: || EF (Expedited Forwarding, 46) || 0 (Best Effort) || AF11 || CS1 || Mínima latencia.
+La red troncal TESTA-ng: || Interconecta las Administraciones de los Estados miembros y las instituciones de la UE || Es la red académica española || Es el punto neutro de Internet de Madrid || Es una red Wi-Fi pública || La Red SARA se conecta a ella.
+RedIRIS es: || La red académica y de investigación española || La red de las Administraciones Públicas || Un punto neutro de intercambio || Un operador de telefonía móvil || Gestionada por Red.es.
+Un punto neutro de intercambio de Internet (IXP) como ESPANIX permite: || Que los operadores intercambien tráfico directamente entre sí || Asignar dominios .es || Gestionar certificados || Ofrecer Wi-Fi público || Peering.
+La red 5G puede ofrecer conectividad WAN mediante: || Acceso inalámbrico fijo (FWA) o como enlace de respaldo || Solo cobre || Solo satélites geoestacionarios || Fibra exclusivamente || Fixed Wireless Access.
+# 31
+Un cortafuegos opera tradicionalmente en las capas: || 3 y 4, y los de aplicación también en la 7 || Solo la capa 1 || Solo la capa 2 || Solo la capa 7 siempre || Filtrado por IP y puerto.
+Una regla de cortafuegos se evalúa normalmente: || En orden, aplicando la primera que coincide || Todas a la vez sin orden || Solo la última || Al azar || El orden importa.
+La NAT de origen dinámica (masquerade) se usa para: || Que equipos con direcciones privadas salgan a Internet con la IP pública del cortafuegos || Publicar un servidor interno || Cifrar el tráfico || Asignar direcciones MAC || Source NAT.
+La redirección de puertos (port forwarding) permite: || Publicar un servicio interno a través de un puerto de la IP pública || Bloquear todo el tráfico || Cifrar la VPN || Asignar IP por DHCP || Destination NAT.
+iptables y nftables son: || Herramientas de filtrado de paquetes del núcleo Linux || Antivirus || Servidores VPN || IDS comerciales || nftables sustituye a iptables.
+Un proxy directo (forward proxy) sirve para: || Intermediar las peticiones de los usuarios internos hacia Internet, con filtrado y caché || Publicar servidores internos || Cifrar discos || Balancear servidores internos || Por ejemplo, Squid.
+Un proxy inverso puede realizar: || Terminación TLS, balanceo de carga y caché delante de los servidores || Navegación de los usuarios internos || Asignación de IP || Gestión de correo de usuarios || Nginx, HAProxy.
+Una VPN de acceso remoto conecta: || Un usuario individual con la red de la organización || Dos redes completas || Dos CPD || Un servidor con la nube pública exclusivamente || Client-to-site.
+Una VPN SSL/TLS se caracteriza por: || Usar TLS y poder funcionar a través de navegador o cliente ligero || Usar exclusivamente IPsec || No cifrar el tráfico || Funcionar solo en capa 2 || Por ejemplo, OpenVPN.
+En IPsec, el modo transporte: || Protege la carga útil manteniendo la cabecera IP original || Encapsula todo el paquete original || No cifra nada || Solo se usa entre redes || Habitual de extremo a extremo.
+Una asociación de seguridad (SA) en IPsec es: || Una relación unidireccional con los parámetros de seguridad acordados || Un certificado || Un usuario VPN || Una regla de cortafuegos || Se necesitan dos para tráfico bidireccional.
+NAT-T en IPsec sirve para: || Atravesar dispositivos NAT encapsulando ESP en UDP 4500 || Asignar IP a los clientes || Cifrar con AES || Autenticar con RADIUS || NAT Traversal.
+El split tunneling en una VPN significa que: || Solo el tráfico corporativo pasa por el túnel y el resto va directo a Internet || Todo el tráfico pasa por el túnel || El túnel se divide en dos cifrados || La VPN no funciona || Tiene implicaciones de seguridad.
+Un IDS basado en anomalías detecta: || Desviaciones respecto al comportamiento normal || Solo firmas conocidas || Solo virus de macro || Nada sin firmas || Puede detectar ataques nuevos con más falsos positivos.
+Un HIDS es: || Un sistema de detección de intrusiones que se ejecuta en un equipo concreto || Un IDS de red || Un cortafuegos perimetral || Un proxy || Host-based IDS, como OSSEC o Wazuh.
+Un falso positivo en un IDS es: || Una alerta sobre actividad legítima || Un ataque no detectado || Una alerta correcta || Un fallo de hardware || El falso negativo es un ataque no detectado.
+La segmentación de red sirve para: || Limitar la propagación de ataques separando la red en zonas || Aumentar el ancho de banda || Eliminar el cortafuegos || Asignar direcciones públicas || Con VLAN y cortafuegos internos.
+La microsegmentación aplica: || Políticas de seguridad granulares entre cargas de trabajo individuales || Una única regla a toda la red || Segmentación solo en el perímetro || VLAN sin control || Habitual en CPD y nube.
+Un ataque de amplificación DNS se basa en: || Enviar consultas pequeñas con IP falsificada que generan respuestas grandes hacia la víctima || Adivinar contraseñas || Inyectar SQL || Interceptar Wi-Fi || DDoS reflejado.
+La mitigación de DDoS puede incluir: || Servicios de limpieza de tráfico (scrubbing) y limitación de tasa || Desactivar el cortafuegos || Abrir más puertos || Publicar la IP del servidor || Anti-DDoS.
+El NAC (control de acceso a la red) sirve para: || Comprobar la identidad y el estado de seguridad de los dispositivos antes de darles acceso a la red || Traducir direcciones || Cifrar discos || Filtrar spam || Network Access Control.
+SASE combina: || Funciones de red (SD-WAN) y de seguridad en la nube (SWG, CASB, ZTNA, FWaaS) || Solo un cortafuegos local || Solo un antivirus || Solo una VPN IPsec || Secure Access Service Edge.
+Un CASB sirve para: || Controlar y proteger el uso de servicios en la nube por los usuarios || Encaminar paquetes || Gestionar discos || Asignar direcciones IP || Cloud Access Security Broker.
+Un SWG (Secure Web Gateway) sirve para: || Filtrar y proteger la navegación web de los usuarios || Publicar servidores web || Gestionar el DNS autoritativo || Conectar sedes || Secure Web Gateway.
+El protocolo RADIUS usa normalmente los puertos UDP: || 1812 y 1813 || 49 y 50 || 389 y 636 || 500 y 4500 || Autenticación y contabilidad.
+TACACS+ se diferencia de RADIUS en que: || Usa TCP (puerto 49) y separa autenticación, autorización y contabilidad || Usa UDP y no cifra nada || Es más antiguo y menos flexible || Solo sirve para Wi-Fi || Habitual en la administración de equipos de red.
+La medida del ENS de protección de la confidencialidad en las comunicaciones es: || mp.com.2 || mp.com.1 || mp.info.1 || op.acc.5 || Protección de las comunicaciones.
+La segregación de redes en el ENS se recoge en la medida: || mp.com.4 || mp.com.1 || op.exp.1 || mp.if.3 || Separación de flujos de información en la red.
+Un ataque de envenenamiento ARP permite: || Interceptar el tráfico de una red local suplantando direcciones MAC || Desbordar la tabla de rutas de BGP || Cifrar el tráfico || Asignar IP falsas por DNS || Man-in-the-middle en capa 2.
+El inicio de sesión único (SSO) permite: || Autenticarse una vez y acceder a varios sistemas || Usar una contraseña distinta en cada sistema || Prescindir de autenticación || Compartir contraseñas entre usuarios || Single Sign-On.
+# 32
+SMTPS (envío con TLS implícito) usa el puerto: || 465 || 587 || 25 || 993 || El 587 usa STARTTLS.
+IMAP sin cifrar usa el puerto: || 143 || 993 || 110 || 995 || 993 con TLS.
+STARTTLS permite: || Pasar a una conexión cifrada sobre un puerto inicialmente en claro || Iniciar una llamada VoIP || Firmar correos || Comprimir mensajes || Usado en SMTP, IMAP y POP3.
+El agente de transferencia de correo (MTA) es: || El servidor que encamina el correo entre dominios || El programa cliente del usuario || El buzón del usuario || El protocolo de lectura || Por ejemplo, Postfix o Exchange.
+El cliente de correo del usuario se denomina: || MUA (Mail User Agent) || MTA || MDA || MX || Por ejemplo, Outlook o Thunderbird.
+S/MIME permite: || Firmar y cifrar correos con certificados X.509 || Filtrar spam || Enviar correos más rápido || Recibir correo por POP3 || También PGP.
+Las cabeceras de un correo electrónico se definen principalmente en: || El RFC 5322 || El RFC 793 || El RFC 2616 || El RFC 1918 || Formato de mensajes de Internet.
+MIME permite en el correo electrónico: || Enviar adjuntos y contenidos no ASCII || Cifrar el mensaje || Autenticar el dominio || Reenviar automáticamente || Multipurpose Internet Mail Extensions.
+En SIP, la petición para iniciar una sesión es: || INVITE || REGISTER || BYE || ACK || BYE termina la sesión.
+En SIP, la petición REGISTER sirve para: || Que un terminal indique su ubicación actual al registrador || Iniciar una llamada || Terminar una llamada || Cancelar una petición || Asocia la dirección SIP a una IP.
+SDP en VoIP sirve para: || Describir los parámetros de la sesión multimedia, como códecs y puertos || Transportar la voz || Cifrar la señalización || Registrar terminales || Session Description Protocol.
+SRTP proporciona: || Cifrado y autenticación del flujo de medios RTP || Señalización segura || Traducción de direcciones || Calidad de servicio || Secure RTP.
+El jitter en VoIP es: || La variación del retardo entre paquetes || La pérdida total de paquetes || El retardo fijo || El ancho de banda || Se compensa con un búfer de jitter.
+La puntuación MOS mide: || La calidad percibida de la voz en una escala de 1 a 5 || El ancho de banda || El número de llamadas || La latencia en milisegundos || Mean Opinion Score.
+Un SBC (Session Border Controller) se usa para: || Proteger y controlar el tráfico VoIP en la frontera de la red || Cifrar discos || Gestionar el correo || Balancear servidores web || Session Border Controller.
+Una centralita IP de software libre muy conocida es: || Asterisk || Exchange || Postfix || Kamailio exclusivamente para correo || Asterisk.
+En la telefonía móvil 4G, la red de núcleo se denomina: || EPC (Evolved Packet Core) || 5GC || GSM Core || RNC || En 5G, el 5GC.
+En 4G LTE, la estación base se denomina: || eNodeB || gNodeB || BTS || NodeB || En 5G es gNodeB; en 3G NodeB; en 2G BTS.
+El 5G autónomo (SA) se diferencia del no autónomo (NSA) en que: || Usa un núcleo 5G propio sin depender del núcleo 4G || Solo usa frecuencias bajas || No permite datos || Necesita una red 3G || NSA se apoya en el EPC.
+El network slicing en 5G permite: || Crear redes lógicas virtuales con características distintas sobre la misma infraestructura || Dividir la antena físicamente || Usar solo una frecuencia || Eliminar el núcleo de red || Rebanado de red.
+URLLC en 5G se refiere a: || Comunicaciones ultrafiables y de baja latencia || Banda ancha móvil mejorada || Comunicaciones masivas de máquinas || Llamadas de voz tradicionales || Por ejemplo, para industria o vehículos.
+mMTC en 5G se refiere a: || Comunicaciones masivas de tipo máquina || Banda ancha móvil mejorada || Baja latencia || Voz sobre LTE || IoT a gran escala.
+La eSIM es: || Una SIM integrada en el dispositivo que se puede programar de forma remota || Una SIM de mayor tamaño || Una aplicación de mensajería || Un tipo de antena || Embedded SIM.
+LoRaWAN es una tecnología de: || Red de área amplia de bajo consumo (LPWAN) para IoT || Alta velocidad para vídeo || Red local cableada || Telefonía móvil 5G || Largo alcance y baja velocidad.
+NB-IoT es: || Una tecnología celular de banda estrecha para IoT || Un protocolo de correo || Un estándar Wi-Fi || Un tipo de fibra || Narrowband IoT, del 3GPP.
+En MQTT, el elemento que recibe y distribuye los mensajes es: || El broker || El publicador || El suscriptor || El gateway Zigbee || Modelo publicación/suscripción.
+El puerto por defecto de MQTT sin cifrar es: || 1883 || 8883 || 5683 || 502 || 8883 con TLS.
+Un gemelo digital es: || Una réplica virtual de un objeto o sistema físico alimentada con datos reales || Una copia de seguridad || Un tipo de SIM || Un usuario duplicado || Digital twin.
+En la gestión de dispositivos móviles, el borrado remoto permite: || Eliminar los datos de un dispositivo perdido o robado || Actualizar el sistema operativo || Localizar redes Wi-Fi || Reiniciar la red móvil || Remote wipe.
+Los contenedores corporativos en un dispositivo móvil (como Android Enterprise Work Profile) sirven para: || Separar los datos y aplicaciones corporativas de los personales || Aumentar la batería || Mejorar la cobertura || Instalar juegos || Útil en BYOD.

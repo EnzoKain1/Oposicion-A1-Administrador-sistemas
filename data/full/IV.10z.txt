@@ -1,0 +1,49 @@
+## IV.10
+### 7. Ampliación: detalles que suelen preguntarse
+- **Modulaciones xDSL:** **CAP** (*Carrierless Amplitude Phase*), **DMT** (*Discrete MultiTone*, la que usa ADSL normalizado) y QAM.
+- **Clases de servicio ATM:**
+  - **CBR:** tasa constante, como la voz sin comprimir.
+  - **VBR-RT:** tasa variable en **tiempo real**, como el **vídeo y la voz comprimidos**.
+  - **VBR-NRT:** tasa variable sin tiempo real.
+  - **ABR:** tasa disponible.
+  - **UBR:** sin garantías.
+- **ATM:** transmite **celdas de tamaño fijo** (53 bytes) en un **flujo continuo a intervalos regulares**, y orientado a conexión mediante circuitos virtuales.
+- **Tipos de encaminamiento:**
+  - **estático o fijo**;
+  - **por inundación**;
+  - **adaptativo centralizado**: un nodo central calcula las rutas;
+  - **adaptativo distribuido**: cada nodo ejecuta el algoritmo **con los datos más recientes** que recibe de sus vecinos, como en los protocolos de vector de distancias y de estado de enlace;
+  - **adaptativo aislado**: cada nodo decide solo con información local.
+
+### 8. Profundización: redes de área extensa y encaminamiento
+- **Tecnologías WAN, de la más antigua a la más moderna:** líneas dedicadas (E1 de 2,048 Mbit/s y T1 de 1,544 Mbit/s), **RDSI** (acceso básico 2B+D a 144 kbit/s, acceso primario 30B+D en Europa), **X.25**, **Frame Relay** (DLCI, CIR), **ATM** (celdas de 53 bytes, VPI/VCI), **SDH** (STM-1 a 155 Mbit/s, STM-4, STM-16, STM-64) y SONET, **MPLS**, **Metro Ethernet**, **SD-WAN** y **SASE**.
+- **Estructura de MPLS:**
+  - la **etiqueta** ocupa 32 bits: 20 de etiqueta, 3 de clase de tráfico, el bit S de fondo de pila y 8 de TTL;
+  - se inserta entre la capa 2 y la 3 (es la «capa 2,5»);
+  - la **FEC** agrupa los paquetes que se tratan igual;
+  - los routers pueden ser **LER** (de borde: añaden y quitan etiquetas) o **LSR** (del núcleo: intercambian etiquetas);
+  - los caminos se llaman **LSP** y las etiquetas se distribuyen con **LDP** o RSVP-TE;
+  - el ***penultimate hop popping*** quita la etiqueta en el penúltimo salto;
+  - **aplicaciones:** VPN de capa 3 (**VRF**, MP-BGP, RD y RT), VPN de capa 2 (VPLS, pseudohilos) e **ingeniería de tráfico**.
+#### Protocolos de encaminamiento
+- **RIP:** v1 con clases y difusión; **v2** sin clases, con multidifusión a 224.0.0.9 y autenticación; **RIPng** para IPv6. Métrica de **saltos** con un máximo de 15 (16 significa infinito). Actualiza cada 30 s y usa el puerto UDP 520.
+- **OSPF:**
+  - estado de enlace con el algoritmo de Dijkstra; métrica de **coste** = ancho de banda de referencia / ancho de banda de la interfaz;
+  - paquetes **Hello**, DBD, LSR, LSU y LSAck; protocolo IP 89; multidifusión a 224.0.0.5 y .6;
+  - **áreas** (troncal, *stub*, *totally stubby* y NSSA);
+  - routers **ABR** y **ASBR**, **DR** y **BDR**;
+  - tipos de **LSA**: 1 router, 2 red, 3 resumen, 5 externo.
+- **IS-IS:** estado de enlace, propio de operadores, sobre CLNS y con niveles L1 y L2.
+- **EIGRP:** de Cisco, híbrido avanzado con el algoritmo **DUAL**; usa sucesor y sucesor factible; métrica compuesta de ancho de banda y retardo.
+- **BGP-4:**
+  - **vector de rutas**, sobre TCP 179;
+  - **eBGP** entre sistemas autónomos e **iBGP** dentro de uno (que necesita malla completa, reflectores de rutas o confederaciones);
+  - **atributos** y orden de decisión simplificado: *weight* (Cisco), **LOCAL_PREF**, rutas propias, **AS_PATH** más corto, ORIGIN, **MED** y eBGP antes que iBGP;
+  - los **ASN** tienen 16 o 32 bits; los privados son 64512-65534;
+  - la **seguridad de BGP** se refuerza con **RPKI** (validación del origen de las rutas).
+- **Distancias administrativas en Cisco:**
+  - conectada, 0; **estática, 1**;
+  - **eBGP, 20**; EIGRP interno, 90;
+  - **OSPF, 110**; IS-IS, 115; **RIP, 120**;
+  - EIGRP externo, 170; **iBGP, 200**.
+- **Redes WAN en la Administración:** la **Red SARA** (Sistemas de Aplicaciones y Redes para las Administraciones), que conecta la AGE, las comunidades autónomas y las entidades locales y enlaza con **TESTA-ng** (sTESTA) de la UE; la **Red Corporativa Multiservicio** del servicio unificado de telecomunicaciones de la AGE; y **RedIRIS** para universidades e investigación.

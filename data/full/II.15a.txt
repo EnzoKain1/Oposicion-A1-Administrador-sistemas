@@ -1,0 +1,108 @@
+## II.15
+### 1. El proyecto informático
+#### 1.1. Concepto
+Un **proyecto** es un **esfuerzo temporal** que se lleva a cabo para crear un **producto, servicio o resultado único** (definición del **PMBOK**). Sus características son la **temporalidad** (tiene un inicio y un final definidos), la **unicidad** del resultado, la **elaboración progresiva** (se detalla a medida que avanza) y el uso de **recursos limitados**. Un **proyecto informático** o de **sistemas de información** tiene por objeto desarrollar, adquirir, implantar o evolucionar un sistema de información o una infraestructura tecnológica.
+
+La **dirección de proyectos** es la aplicación de **conocimientos, habilidades, herramientas y técnicas** a las actividades del proyecto para cumplir sus requisitos. Su reto clásico es equilibrar las restricciones del **triángulo de hierro**: **alcance**, **tiempo** y **coste**, con la **calidad** en el centro (a las que se añaden los **riesgos**, los **recursos** y la satisfacción de los **interesados**). Cualquier cambio en uno de los vértices afecta a los demás.
+
+**Ciclo de vida del proyecto** (grupos de procesos del PMBOK): **inicio**, **planificación**, **ejecución**, **seguimiento y control**, y **cierre**.
+
+#### 1.2. Marcos de referencia para la gestión de proyectos
+- **PMBOK** (*Project Management Body of Knowledge*), del **PMI** (*Project Management Institute*): la **6.ª edición** (2017) se organizaba en **5 grupos de procesos** y **10 áreas de conocimiento** (integración, **alcance**, **cronograma**, **costes**, calidad, recursos, comunicaciones, **riesgos**, adquisiciones e interesados) con 49 procesos; la **7.ª edición** (2021) pasó a un enfoque basado en **12 principios** y **8 dominios de desempeño** (interesados, equipo, enfoque de desarrollo y ciclo de vida, **planificación**, trabajo del proyecto, entrega, **medición** e incertidumbre), compatible con los enfoques predictivos y ágiles; la **8.ª edición** (2025) recupera parte de la orientación a procesos. Certificación **PMP**.
+- **PRINCE2** (*PRojects IN Controlled Environments*, AXELOS/PeopleCert, Reino Unido): metodología basada en **7 principios** (justificación continua del negocio, aprender de la experiencia, roles definidos, gestión por fases, gestión por excepción, enfoque en los productos y adaptación), **7 temas** (caso de negocio, organización, calidad, planes, riesgo, cambio y progreso) y **7 procesos**.
+- **ISO 21502:2020** (orientación sobre la dirección de proyectos) e **IPMA** (*International Project Management Association*, con su modelo de competencias ICB).
+- **Métrica v3**: metodología de planificación, desarrollo y mantenimiento de sistemas de información de las **Administraciones públicas españolas** (Consejo Superior de Administración Electrónica, 2001), que incluye la **interfaz de Gestión de Proyectos** (GP) y el **Estudio de Viabilidad del Sistema** (EVS).
+- **Marcos ágiles**: **Scrum**, **Kanban**, **SAFe** (*Scaled Agile Framework*) para grandes organizaciones, y **PMI-ACP**.
+
+### 2. Análisis de viabilidad
+#### 2.1. Concepto y dimensiones
+El **análisis** o **estudio de viabilidad** tiene por objeto determinar, **antes de comprometer los recursos**, si un proyecto es **factible y conveniente**, analizando un conjunto concreto de necesidades y proponiendo una **solución** a corto plazo que tenga en cuenta las restricciones **económicas, técnicas, legales y operativas**. Su resultado ayuda a la dirección a **decidir** si se continúa con el proyecto, con qué alternativa, o se abandona.
+
+**Dimensiones de la viabilidad** (modelo **TELOS** y similares):
+- **Viabilidad técnica**: si existe la **tecnología** necesaria, si la organización dispone de los conocimientos y la infraestructura para implantarla, y si la solución cumple los requisitos de rendimiento, seguridad, escalabilidad e **interoperabilidad**.
+- **Viabilidad económica**: si los **beneficios** esperados superan los **costes**; se analiza mediante el **análisis coste-beneficio** y las técnicas de evaluación de inversiones (VAN, TIR, plazo de recuperación, ROI) y la disponibilidad presupuestaria.
+- **Viabilidad legal**: si el proyecto cumple la **normativa** (protección de datos, ENS, ENI, accesibilidad, contratación pública, propiedad intelectual).
+- **Viabilidad operativa u organizativa**: si la solución será **aceptada y utilizada** por la organización y sus usuarios, si encaja con los procesos y la cultura, y si se dispone del personal y de la capacidad de gestión del cambio.
+- **Viabilidad temporal o de calendario** (*schedule*): si el proyecto puede completarse en el **plazo** requerido.
+- A veces se añaden la viabilidad **política o estratégica** (alineación con los objetivos y prioridades), **social** y **medioambiental** (sostenibilidad, consumo energético).
+
+#### 2.2. El Estudio de Viabilidad del Sistema en Métrica v3
+**Métrica v3** incluye el proceso **EVS** (*Estudio de Viabilidad del Sistema*), primer proceso del desarrollo, cuyo objetivo es analizar un conjunto concreto de necesidades para **proponer una solución a corto plazo** que tenga en cuenta las restricciones económicas, técnicas, legales y operativas. Sus actividades son:
+1. **EVS 1 – Establecimiento del alcance del sistema**: estudio de la **solicitud**, identificación del **alcance** y de los **usuarios participantes**, especificación del **catálogo de requisitos** generales y de las restricciones, y determinación del **comité de dirección**.
+2. **EVS 2 – Estudio de la situación actual**: valoración de los **sistemas de información existentes** (si procede), identificando sus problemas y limitaciones y su posible reutilización.
+3. **EVS 3 – Definición de requisitos del sistema**: identificación detallada de las directrices técnicas y de gestión y de los **requisitos** del sistema, y su priorización.
+4. **EVS 4 – Estudio de alternativas de solución**: **preselección** de alternativas, descomposición inicial del sistema en subsistemas y elaboración de **alternativas** de solución que cubran los requisitos (desarrollo a medida, adquisición de un producto estándar, reutilización de soluciones de otras Administraciones —Centro de Transferencia de Tecnología—, servicios en la nube, soluciones mixtas).
+5. **EVS 5 – Valoración de las alternativas**: estudio de la **inversión**, del **impacto** en la organización, de los **costes y beneficios**, de los **riesgos** de cada alternativa y planificación de su implantación.
+6. **EVS 6 – Selección de la solución**: presentación de las alternativas al **comité de dirección**, debate, convenio de la **solución** y aprobación.
+El resultado incluye el **plan de proyecto** de la alternativa elegida y sirve de entrada al **Análisis del Sistema de Información** (ASI).
+
+#### 2.3. Análisis coste-beneficio
+El **análisis coste-beneficio** (ACB) compara de forma sistemática los **costes** y los **beneficios** de cada alternativa a lo largo de su **ciclo de vida**, expresándolos en lo posible en **términos monetarios**, para determinar si el proyecto es rentable y cuál es la mejor alternativa.
+
+**Costes**:
+- **De desarrollo o adquisición** (inversión inicial, CAPEX): hardware, software (licencias), desarrollo (personal propio o contratado), consultoría, infraestructura, comunicaciones, **migración de datos**, **formación**, **gestión del cambio**, implantación, pruebas.
+- **De operación y mantenimiento** (gastos recurrentes, OPEX): personal de operación y soporte, **mantenimiento** correctivo, adaptativo y evolutivo, suscripciones y licencias anuales, servicios en la nube, energía, comunicaciones, seguridad, copias de seguridad, sustitución de equipos.
+- **Costes ocultos o indirectos**: tiempo de los usuarios, pérdida de productividad durante la transición, coste de oportunidad, coste de la salida o de la reversibilidad.
+- **Coste total de propiedad** (**TCO**, *Total Cost of Ownership*, concepto popularizado por **Gartner**): suma de **todos los costes directos e indirectos** de un activo tecnológico durante **todo su ciclo de vida** (adquisición, implantación, operación, soporte, actualización y retirada), y no solo el precio de compra. Es esencial para comparar alternativas como la adquisición frente al pago por uso en la nube, o el software propietario frente al libre.
+
+**Beneficios**:
+- **Tangibles** (cuantificables económicamente): **reducción de costes** (personal, papel, envíos, mantenimiento de sistemas antiguos, licencias), **aumento de ingresos** o de recaudación, mejoras de **productividad**, reducción de errores, reducción del tiempo de tramitación.
+- **Intangibles** (difíciles de cuantificar): mejora de la **calidad del servicio** y de la **satisfacción** de los ciudadanos, mejor **toma de decisiones**, mayor **transparencia**, **seguridad**, cumplimiento normativo, imagen y reputación, satisfacción de los empleados, sostenibilidad. Pueden valorarse con técnicas indirectas (disposición a pagar, ahorro de tiempo de los ciudadanos valorado económicamente) o mediante **análisis multicriterio**.
+- En el **sector público**, los beneficios son a menudo **sociales** (valor público): el **análisis coste-beneficio social** incluye los ahorros de tiempo y costes de los **ciudadanos y las empresas** (cargas administrativas evitadas), cuantificables con el **Método Simplificado de Medición de Cargas Administrativas** del Gobierno.
+
+### 3. Técnicas de evaluación de alternativas
+#### 3.1. Técnicas financieras de evaluación de inversiones
+Estas técnicas valoran económicamente las alternativas a partir de los **flujos de caja** (cobros menos pagos, o beneficios menos costes) que generan en cada periodo.
+
+- **Valor del dinero en el tiempo**: un euro hoy vale más que un euro en el futuro (por la posibilidad de invertirlo, la inflación y el riesgo). Para comparar cantidades de distintos periodos se **actualizan** (descuentan) a valor presente con una **tasa de descuento** (*k*, coste de oportunidad del capital): **VA = F / (1 + k)^t**.
+
+- **Plazo de recuperación** (*payback*, ***pay-back period***): **tiempo necesario para recuperar la inversión inicial** con los flujos de caja que genera el proyecto. Se preferirá la alternativa que **antes** recupere la inversión.
+  - **Ventajas**: sencillo, intuitivo, útil como medida del **riesgo** y de la **liquidez**.
+  - **Inconvenientes**: en su versión simple **no tiene en cuenta el valor del dinero en el tiempo** y **ignora los flujos posteriores** al plazo de recuperación (no mide la rentabilidad total). El **plazo de recuperación descontado** corrige el primer inconveniente utilizando flujos actualizados.
+  - Ejemplo: una inversión de 100 000 € que genera 40 000 € al año se recupera en 2,5 años.
+
+- **Valor actual neto** (**VAN**, *Net Present Value*, **NPV**): **suma de los flujos de caja actualizados** a una tasa de descuento, **menos la inversión inicial**:
+  - **Fórmula**: **VAN = −I₀ + Σ Fₜ / (1 + k)^t**, para t = 1 a n.
+  - **Criterio**: si **VAN > 0**, el proyecto es **rentable** (genera más valor que el coste del capital) y se acepta; si **VAN < 0**, se rechaza; si **VAN = 0**, es indiferente. Entre varias alternativas, se elige la de **mayor VAN**.
+  - **Ventajas**: tiene en cuenta el **valor del dinero en el tiempo** y **todos los flujos** del proyecto; mide la **creación de valor en términos absolutos** (euros). Es el criterio **teóricamente más correcto**.
+  - **Inconvenientes**: requiere fijar la **tasa de descuento**, cuya elección es subjetiva y condiciona el resultado; no informa de la rentabilidad relativa ni del tamaño de la inversión.
+  - Ejemplo: inversión de 100 000 € con flujos de 40 000 € anuales durante 3 años y una tasa del 5 %: VAN = −100 000 + 40 000/1,05 + 40 000/1,05² + 40 000/1,05³ ≈ −100 000 + 38 095 + 36 281 + 34 554 ≈ **8 930 €** > 0, por lo que es rentable.
+
+- **Tasa interna de rentabilidad** (**TIR**, *Internal Rate of Return*, **IRR**): **tasa de descuento que hace que el VAN sea igual a cero**; representa la **rentabilidad porcentual** que proporciona la inversión.
+  - **Criterio**: se acepta el proyecto si la **TIR es mayor que la tasa de descuento** (coste del capital o rentabilidad mínima exigida); entre varios, se prefiere el de mayor TIR (con matices).
+  - **Ventajas**: se expresa en **porcentaje**, es fácil de comunicar y de comparar con el coste de la financiación, y no requiere fijar previamente la tasa de descuento.
+  - **Inconvenientes**: puede haber **varias TIR** (o ninguna) cuando los flujos cambian de signo más de una vez; supone implícitamente que los flujos se **reinvierten a la propia TIR**; puede dar una **ordenación distinta del VAN** al comparar proyectos de distinto tamaño o duración (en caso de conflicto, prevalece el **VAN**). La **TIR modificada** (TIRM) corrige algunos de estos problemas.
+
+- **Retorno de la inversión** (**ROI**, *Return On Investment*): **ROI = (beneficio obtenido − inversión) / inversión × 100**. Mide la rentabilidad en porcentaje de forma sencilla, pero en su versión básica no considera el valor del dinero en el tiempo. En los proyectos TIC se usa mucho para justificar las inversiones.
+
+- **Índice de rentabilidad** (o **relación beneficio/coste**): cociente entre el **valor actual de los flujos** y la **inversión inicial**; se acepta si es **mayor que 1**. Útil para **priorizar** proyectos cuando el presupuesto es **limitado** (racionamiento de capital).
+
+- **Valor anual equivalente** y **coste anual equivalente**: convierten el VAN o los costes en una cuantía anual constante, útil para comparar alternativas de **distinta duración**.
+
+- **Análisis coste-eficacia**: cuando los beneficios no pueden monetizarse, compara el **coste por unidad de resultado** (por ejemplo, coste por trámite o por ciudadano atendido) de las alternativas que alcanzan un mismo objetivo; se elige la de **menor coste** para el nivel de eficacia requerido.
+
+#### 3.2. Técnicas de análisis multicriterio
+Se utilizan cuando las alternativas deben valorarse según **varios criterios** heterogéneos, **cuantitativos y cualitativos** (técnicos, económicos, funcionales, de riesgo, estratégicos), que no pueden reducirse a una única medida monetaria.
+
+- **Método de ponderación lineal** (*scoring*, **suma ponderada**): se definen los **criterios** de evaluación y se asigna a cada uno un **peso** según su importancia (de modo que sumen 100 % o 1); se **puntúa** cada alternativa en cada criterio con una escala común (por ejemplo, de 0 a 10); se calcula la **puntuación total ponderada** de cada alternativa (suma de puntuaciones por pesos) y se elige la de **mayor puntuación**. Es el método más sencillo y utilizado, y es la base de los **criterios de adjudicación** en la contratación pública. Inconveniente: la subjetividad en la asignación de pesos y la **compensación** entre criterios (una puntuación muy baja en un criterio puede compensarse con otras altas), lo que se evita fijando **umbrales mínimos** (criterios eliminatorios).
+- **Proceso analítico jerárquico** (**AHP**, *Analytic Hierarchy Process*, **Thomas Saaty**, década de 1970): estructura el problema en una **jerarquía** (objetivo, criterios, subcriterios y alternativas) y obtiene los pesos y las valoraciones mediante **comparaciones por pares** con una escala de **1 a 9** (1: igual importancia; 3: moderadamente más importante; 5: fuertemente; 7: muy fuertemente; 9: extremadamente), construyendo **matrices de comparación** de las que se calculan los pesos (mediante el **autovector principal**). Permite comprobar la **coherencia** de los juicios con el **índice** y la **razón de consistencia** (que debe ser inferior a **0,1**). Es muy usado en las decisiones con criterios cualitativos.
+- **Métodos de sobreclasificación** (*outranking*): **ELECTRE** (Bernard Roy) y **PROMETHEE**, que comparan las alternativas por pares estableciendo relaciones de preferencia, indiferencia o incomparabilidad, con índices de **concordancia** y **discordancia**; no son totalmente compensatorios.
+- **Métodos de punto ideal**: **TOPSIS** (elige la alternativa más cercana a la solución ideal y más alejada de la anti-ideal), programación por compromiso.
+- **Teoría de la utilidad multiatributo** (**MAUT**): funciones de utilidad para cada criterio que se agregan en una utilidad global.
+- **Métodos lexicográficos**: se ordenan los criterios por importancia y se elige según el más importante; solo se pasa al siguiente en caso de empate.
+- **Métodos satisfacientes** o **conjuntivos**: se descartan las alternativas que no alcanzan un **umbral mínimo** en algún criterio.
+
+#### 3.3. Técnicas de decisión en condiciones de riesgo e incertidumbre
+- **Decisión en condiciones de riesgo** (se conocen las probabilidades de los escenarios): criterio del **valor monetario esperado** (suma de los resultados de cada escenario ponderados por su probabilidad) y **árboles de decisión**, que representan gráficamente las decisiones (nodos cuadrados), los sucesos inciertos (nodos circulares) con sus probabilidades y los resultados, y se resuelven hacia atrás calculando los valores esperados.
+- **Decisión en condiciones de incertidumbre** (no se conocen las probabilidades): criterio **pesimista** o de **Wald** (**maximin**: elegir la alternativa cuyo peor resultado sea el mejor), **optimista** (**maximax**), de **Hurwicz** (combinación ponderada del mejor y el peor resultado con un coeficiente de optimismo), de **Laplace** (equiprobabilidad de los escenarios) y de **Savage** (**minimax del arrepentimiento**: minimizar la máxima pérdida de oportunidad).
+- **Análisis de sensibilidad**: estudia cómo **varía el resultado** (por ejemplo, el VAN) al modificar las **variables clave** (costes, beneficios, tasa de descuento, plazo), identificando las más críticas y el **punto de equilibrio**. El **análisis de escenarios** evalúa combinaciones de variables (escenario **optimista**, **más probable** y **pesimista**).
+- **Simulación de Montecarlo**: genera miles de escenarios aleatorios a partir de las **distribuciones de probabilidad** de las variables inciertas para obtener la **distribución** del resultado (por ejemplo, la probabilidad de que el VAN sea negativo).
+
+#### 3.4. Otras técnicas de apoyo a la decisión
+- **Análisis DAFO** (debilidades, amenazas, fortalezas y oportunidades; en inglés **SWOT**): análisis estratégico de la situación interna y externa.
+- **Análisis de brechas** (*gap analysis*): diferencia entre la situación actual y la deseada.
+- **Matriz de decisión** y **matriz de priorización** (impacto/esfuerzo, **MoSCoW** para priorizar requisitos: *Must have*, *Should have*, *Could have*, *Won't have*).
+- **Caso de negocio** (*business case*): documento que justifica el proyecto, recogiendo las razones, las alternativas consideradas, los costes, los beneficios esperados, los riesgos, el calendario y la recomendación; en PRINCE2 se revisa durante todo el proyecto (**justificación continua**).
+- **Pruebas de concepto** (PoC) y **prototipos**, para reducir la incertidumbre técnica antes de decidir.
+- **Comparación con el mercado** (*benchmarking*) y consultas preliminares al mercado (previstas en la Ley de Contratos del Sector Público).
+- **Decisión de "hacer o comprar"** (*make or buy*): desarrollo propio frente a adquisición o externalización, considerando el coste, el conocimiento, el control, la estrategia y los riesgos; y en la Administración, la obligación de **consultar el directorio de soluciones reutilizables** (art. 157 de la Ley 40/2015).

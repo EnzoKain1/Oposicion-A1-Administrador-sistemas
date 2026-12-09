@@ -1,0 +1,68 @@
+## II.2
+### 11. Ampliación: detalles que suelen preguntarse
+#### 11.1. Memoria virtual
+- **Bit sucio (dirty bit o bit de modificación):** indica que la página se ha **modificado** desde que se cargó. Si hay que reemplazarla, el sistema operativo sabe que debe **escribirla en disco**. Si el bit está a 0, basta con descartarla.
+- Otros bits de la tabla de páginas: **presencia/validez** (la página está en memoria), **referencia** (usada recientemente, base del algoritmo del reloj) y **protección** (lectura, escritura, ejecución).
+- **Fallo de página:** se referencia una página que **no está cargada en memoria**. Se produce una excepción y el sistema la trae del disco; si no hay marco libre, aplica el algoritmo de reemplazo.
+- **Paginación por demanda:** las páginas solo se llevan a RAM **cuando se referencian**. La **prepaginación** carga por anticipado páginas que probablemente se usarán.
+- **Fragmentación:** la **paginación** produce fragmentación **interna** (en la última página del proceso) pero no externa. La **segmentación** produce fragmentación **externa** pero no interna.
+- **Swapping (intercambio):** pasar procesos completos entre memoria y disco. A mayor intercambio, **mayor sobrecarga** (overhead), y en el extremo aparece la hiperpaginación.
+#### 11.2. Windows, Linux y otros sistemas
+- El núcleo de **Windows** es apropiativo y multihilo. **No tiene un hilo central de planificación**: el código del planificador (*dispatcher*) se ejecuta en el contexto del hilo que provoca el evento. Planifica **hilos**, no procesos, con **32 niveles de prioridad**: 0 para el hilo de páginas cero, 1-15 variables y 16-31 de tiempo real.
+- Autenticación en Windows 10: **Kerberos** (en dominio), **NTLM** (heredado), **Windows Hello** (PIN y biometría) y otros proveedores de credenciales. **DirectAccess** no es un método de autenticación, sino una tecnología de **conectividad remota** tipo VPN.
+- **grep** busca líneas que coinciden con un patrón (expresión regular) en ficheros o en la entrada estándar. Opciones habituales: `-i` (sin distinguir mayúsculas), `-r` (recursivo), `-v` (invierte la búsqueda), `-n` (número de línea) y `-c` (cuenta).
+- **MeeGo:** sistema operativo basado en Linux, auspiciado por la **Linux Foundation** (fusión de Moblin de Intel y Maemo de Nokia), para netbooks, tabletas, móviles y sistemas de vehículos. Sus sucesores fueron Tizen y Sailfish OS.
+- **JCL (Job Control Language):** lenguaje de control de trabajos de los mainframes de IBM (z/OS). Las sentencias empiezan por **//** en las columnas 1 y 2, se escriben en **mayúsculas** y tienen campos de nombre, operación (JOB, EXEC, DD), parámetros y comentarios. Las principales son **JOB** (define el trabajo), **EXEC** (ejecuta un programa o procedimiento) y **DD** (define los ficheros).
+- **Partición activa:** la marcada como **arrancable** en un disco MBR, desde la que **se inicia el equipo**. En GPT/UEFI se usa la partición de sistema EFI.
+- **JCL, sentencia DD:** el parámetro **DCB** (*Data Control Block*) describe el fichero: formato de registro (RECFM), longitud de registro (LRECL) y tamaño de bloque (BLKSIZE). Otros parámetros son DSN (nombre del fichero) y DISP (disposición).
+
+### 12. Profundización: planificación, memoria y sistemas de ficheros
+#### 12.1. Planificación de procesos
+- **Criterios de planificación:** utilización de la CPU, productividad (*throughput*), **tiempo de retorno** (desde la llegada hasta el fin), **tiempo de espera** (en la cola de listos) y **tiempo de respuesta** (hasta la primera respuesta).
+- **Algoritmos:**
+  - **FCFS:** no expropiativo; provoca el **efecto convoy**.
+  - **SJF:** óptimo en tiempo medio de espera.
+  - **SRTF:** SJF expropiativo.
+  - **Prioridades:** con riesgo de **inanición**, que se resuelve con **envejecimiento**.
+  - **Round Robin:** con *quantum*.
+  - **Colas multinivel** y **colas multinivel con realimentación.**
+  - **Lotería** y **CFS** de Linux, que usa un árbol rojo-negro con «tiempo virtual» y que desde el núcleo 6.6 se ha sustituido por **EEVDF**.
+- **Tiempo real:** **Rate Monotonic** (prioridad fija según el periodo) y **EDF** (*Earliest Deadline First*, prioridad dinámica según el plazo).
+#### 12.2. Sincronización e interbloqueo
+- **Condiciones de Coffman**, necesarias a la vez para que haya interbloqueo: **exclusión mutua**, **retención y espera**, **no expropiación** y **espera circular**.
+- **Estrategias:** prevenir (romper una condición), evitar (**algoritmo del banquero**, estado seguro), detectar y recuperar, o ignorar (algoritmo del avestruz).
+- **Problemas clásicos:** productor-consumidor, lectores-escritores, filósofos comensales y barbero dormilón.
+#### 12.3. Memoria
+- **Asignación contigua:** **primer ajuste**, **mejor ajuste**, **peor ajuste** y siguiente ajuste. Produce fragmentación externa, que se resuelve **compactando**.
+- **Paginación:** la dirección lógica se divide en **número de página y desplazamiento**. Con páginas de 4 KB, los 12 bits menos significativos son el desplazamiento. Las tablas pueden ser multinivel, **invertidas** o *hash*.
+- **Algoritmos de reemplazo:**
+  - **FIFO** (con la **anomalía de Belady**);
+  - **óptimo** (OPT), teórico;
+  - **LRU**;
+  - **reloj** o segunda oportunidad;
+  - LFU y NRU.
+- **Copia en escritura (*copy-on-write*):** tras un fork(), padre e hijo comparten las páginas hasta que uno escribe.
+#### 12.4. Sistemas de ficheros y E/S
+- **Asignación de bloques:**
+  - **contigua**;
+  - **enlazada**, como la tabla **FAT**;
+  - **indexada**, con **inodos** en Unix: 12 punteros directos, uno indirecto simple, uno doble y uno triple.
+- **Sistemas de ficheros:**
+  - **FAT32:** ficheros de hasta 4 GB.
+  - **exFAT:** para memorias USB.
+  - **NTFS:** con la MFT y *journaling*.
+  - **ext4:** extents y *journaling*.
+  - **XFS.**
+  - **Btrfs** y **ZFS:** copia en escritura e instantáneas.
+  - **APFS** (Apple).
+  - **ISO 9660** (CD); su nivel 3 admite ficheros grandes fragmentados.
+  - **UDF** (DVD y Blu-ray).
+- **Planificación de disco:** FCFS, **SSTF**, **SCAN** (ascensor), **C-SCAN**, LOOK y C-LOOK. En SSD pierde importancia, y Linux usa *none* o *mq-deadline*.
+- **RAID por software** y **LVM** (volúmenes lógicos) en Linux.
+
+### 13. Repaso de preguntas oficiales: distribuciones Linux y otros Unix
+- **Familia Debian:** Debian, **Ubuntu** y sus variantes (**Kubuntu** con KDE, **Xubuntu** con Xfce, Lubuntu) y **Linux Mint**.
+- **Familia Red Hat:** **RHEL**, **Fedora**, CentOS Stream, **Rocky Linux**, **AlmaLinux** y Oracle Linux.
+- **Familia SUSE:** SLES y openSUSE.
+- **Otras:** **Slackware** (1993, la más antigua que sigue mantenida), **Arch Linux** y **Gentoo**.
+- **Unix que no son Linux:** **IRIX** (SGI), **AIX** (IBM), **HP-UX**, **Solaris** (Sun y Oracle), los BSD (**FreeBSD**, OpenBSD, NetBSD) y **macOS** (núcleo Darwin/XNU).

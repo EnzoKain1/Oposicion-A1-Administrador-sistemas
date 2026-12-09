@@ -1,0 +1,70 @@
+## III.4
+### 1. Modelado de datos y metodologías
+#### 1.1. Conceptos
+- **Base de datos**: colección de datos **interrelacionados**, almacenados **sin redundancias perjudiciales** o innecesarias, que sirven a **múltiples aplicaciones** y usuarios, de forma que los datos sean **independientes** de los programas que los usan, con un método común y controlado para añadir, modificar y recuperar los datos.
+- **Sistema gestor de bases de datos (SGBD)**: conjunto de programas que permite **definir, construir, manipular y compartir** bases de datos entre varios usuarios y aplicaciones, garantizando la **integridad**, la **seguridad**, la **concurrencia** y la **recuperación** ante fallos.
+- **Modelo de datos**: conjunto de **conceptos**, **reglas** y **convenciones** que permiten describir los datos, sus relaciones, su semántica y sus restricciones de consistencia. Componentes: **estructuras** (estática: objetos permitidos), **restricciones** (inherentes al modelo y de usuario o semánticas) y **operaciones** (dinámica: manipulación de los datos).
+- **Arquitectura ANSI/SPARC** (**1975-1978**) de **tres niveles** (o esquemas):
+  - **Nivel externo** (esquemas externos o **vistas** de usuario): la parte de la base de datos que interesa a cada usuario o aplicación.
+  - **Nivel conceptual** (esquema **conceptual** o lógico global): describe la **estructura de toda la base de datos** para la comunidad de usuarios (entidades, tipos de datos, relaciones, restricciones), ocultando los detalles físicos.
+  - **Nivel interno** (esquema **interno** o físico): describe cómo se **almacenan físicamente** los datos (estructuras de almacenamiento, índices, caminos de acceso).
+  - Las **correspondencias** (*mappings*) entre niveles proporcionan la **independencia de los datos**: **independencia lógica** (poder modificar el esquema conceptual sin tener que cambiar los esquemas externos ni los programas) e **independencia física** (poder modificar el esquema interno sin cambiar el conceptual ni los externos).
+- **Lenguajes del SGBD**: **DDL** (*Data Definition Language*, definición de los esquemas: CREATE, ALTER, DROP), **DML** (*Data Manipulation Language*, manipulación: SELECT, INSERT, UPDATE, DELETE; **procedimentales** o navegacionales y **no procedimentales** o declarativos), **DCL** (*Data Control Language*, control de acceso: GRANT, REVOKE) y **TCL** (control de transacciones: COMMIT, ROLLBACK, SAVEPOINT).
+- **Diccionario de datos** (catálogo): metadatos que describen la base de datos.
+- **Administrador de la base de datos (DBA)**: responsable del diseño físico, la seguridad, el rendimiento, las copias de seguridad y la recuperación; **administrador de datos (DA)**: responsable de la política de datos de la organización y del diseño conceptual y lógico.
+
+#### 1.2. Clasificación de los modelos de datos
+- **Modelos conceptuales** (de alto nivel o semánticos): describen la realidad con **independencia del SGBD** y de su implementación; orientados a la comunicación con los usuarios. Ejemplos: **modelo entidad-relación (E/R)** y **E/R extendido**, **diagramas de clases UML**, modelos semánticos (RM/T, SDM), **ORM** (*Object Role Modeling*).
+- **Modelos lógicos** (de implementación o convencionales): dependen del **tipo** de SGBD, aunque no de un producto concreto:
+  - **Jerárquico** (IBM **IMS**, años 60): datos organizados en **árboles** (relaciones padre-hijo 1:N); un hijo solo tiene un padre; acceso navegacional; dificultad para representar las relaciones N:M (redundancia o registros virtuales).
+  - **En red** (**CODASYL**/DBTG, **1969-1971**; IDMS): datos organizados en **grafos**, con **registros** y **conjuntos** (*sets*: relaciones 1:N entre un registro propietario y registros miembros); un registro puede tener varios propietarios; acceso navegacional mediante punteros.
+  - **Relacional** (**E. F. Codd**, IBM, **1970**, *A Relational Model of Data for Large Shared Data Banks*): datos organizados en **relaciones** (tablas); basado en la **teoría de conjuntos** y la **lógica de predicados**; acceso **declarativo** (SQL). Es el modelo dominante.
+  - **Orientado a objetos** (ODMG): objetos con identidad, encapsulamiento, herencia; y **objeto-relacional** (SQL:1999 y posteriores: tipos definidos por el usuario, herencia de tablas, referencias, colecciones), como en PostgreSQL u Oracle.
+  - **NoSQL** (clave-valor, documentales, columnares, de grafos; ver tema III.15) y **multidimensional** (OLAP).
+- **Modelos físicos**: describen el almacenamiento (ficheros, índices, bloques, particiones) en un SGBD concreto.
+
+#### 1.3. Metodologías de diseño de bases de datos
+El diseño de una base de datos se realiza en **tres fases** (precedidas del análisis de requisitos):
+1. **Análisis de requisitos**: identificar las necesidades de **información** y de **procesamiento** de los usuarios (entidades, datos, volúmenes, transacciones, consultas frecuentes, requisitos de seguridad y rendimiento).
+2. **Diseño conceptual**: obtener un **esquema conceptual** (habitualmente en el **modelo E/R** o con un diagrama de clases UML) que represente fielmente la realidad, **independiente del SGBD** y de las consideraciones físicas. Estrategias: **descendente** (*top-down*: de los conceptos generales a los detalles, refinando), **ascendente** (*bottom-up*: de los atributos a las entidades y relaciones), **de dentro hacia fuera** (*inside-out*: desde los conceptos más importantes, extendiéndose) y **mixta**. Para sistemas grandes, se diseñan **vistas** por áreas o usuarios y después se **integran** (resolviendo conflictos de nombres —sinónimos y homónimos— y estructurales).
+3. **Diseño lógico**: transformar el esquema conceptual en un **esquema lógico** según el modelo del SGBD elegido (normalmente el **relacional**), aplicando las **reglas de transformación** y la **normalización**, y validándolo frente a las transacciones de los usuarios.
+4. **Diseño físico**: determinar las **estructuras de almacenamiento** y los **métodos de acceso** en el SGBD concreto (tablas, tipos de datos, **índices**, **particiones**, agrupamientos, **desnormalización** controlada, vistas materializadas, parámetros de almacenamiento, seguridad), para conseguir un **rendimiento** adecuado.
+- En **Métrica v3**: el **modelo conceptual de datos** en el EVS y el PSI; el **modelo lógico de datos normalizado** en el **ASI 6** (elaboración del modelo de datos, en el desarrollo estructurado; con técnicas de **modelo entidad/relación extendido** y **normalización**); el **diseño físico de datos** en el **DSI 6** (con las técnicas de **reglas de obtención del modelo físico a partir del lógico** y **optimización**), y el diseño de la **migración y carga inicial de datos** en el DSI 9.
+
+### 2. El modelo entidad-relación
+#### 2.1. El modelo E/R básico
+Propuesto por **Peter P. Chen** en **1976** (*The Entity-Relationship Model: Toward a Unified View of Data*). Elementos:
+- **Entidad**: objeto del mundo real, concreto o abstracto, **distinguible** de los demás, sobre el que se quiere almacenar información (por ejemplo, EMPLEADO, EXPEDIENTE). Se distingue entre **tipo de entidad** (el conjunto o clase) y **ocurrencia** o instancia (cada objeto concreto). Se representa con un **rectángulo**.
+  - **Entidad fuerte** (regular): tiene existencia propia e identificador propio.
+  - **Entidad débil**: su existencia **depende** de otra entidad (fuerte), con la que se relaciona mediante una **relación de dependencia**. Puede ser **dependencia en existencia** (las ocurrencias de la entidad débil no pueden existir sin la ocurrencia de la entidad fuerte, pero se identifican por sí mismas) o **dependencia en identificación** (además, la entidad débil **no puede identificarse** por sus propios atributos y necesita la clave de la entidad fuerte; por ejemplo, LÍNEA de una FACTURA). Se representa con un **rectángulo doble**.
+- **Atributo**: propiedad o característica de una entidad o relación (por ejemplo, NIF, nombre). Toma valores de un **dominio** (conjunto de valores válidos). Tipos:
+  - **Simples** (atómicos) o **compuestos** (divisibles en otros: dirección = calle + número + código postal).
+  - **Monovaluados** o **multivaluados** (pueden tomar varios valores: teléfonos), representados con doble elipse.
+  - **Almacenados** o **derivados** (calculables a partir de otros: edad a partir de la fecha de nacimiento), representados con elipse discontinua.
+  - **Obligatorios** u **opcionales** (pueden tomar valores nulos).
+  - **Identificador** (**clave**): atributo o conjunto de atributos que identifica **de forma única** cada ocurrencia de la entidad (subrayado). **Claves candidatas** (identificadores mínimos posibles), **clave primaria** (la elegida) y **claves alternativas** (las demás candidatas).
+  - Se representan con **elipses** (notación de Chen) o dentro del rectángulo.
+- **Relación** (interrelación): **asociación** entre dos o más entidades (por ejemplo, EMPLEADO *trabaja en* DEPARTAMENTO). Se representa con un **rombo**. Puede tener **atributos propios** (por ejemplo, la fecha de incorporación).
+  - **Grado**: número de entidades que participan. **Unaria** o reflexiva (grado 1: una entidad consigo misma, por ejemplo, EMPLEADO *supervisa a* EMPLEADO, con **roles** distintos), **binaria** (grado 2, la más habitual), **ternaria** (grado 3) y **n-aria**.
+  - **Tipo de correspondencia** (**cardinalidad máxima** de la relación): **uno a uno (1:1)**, **uno a muchos (1:N)** y **muchos a muchos (N:M)**.
+  - **Cardinalidades** (mínima y máxima) de cada entidad en la relación (**participación**): número mínimo y máximo de ocurrencias de una entidad que pueden relacionarse con **una** ocurrencia de la otra: **(0,1)**, **(1,1)**, **(0,N)**, **(1,N)**. La cardinalidad mínima 0 indica **participación opcional** (parcial) y la 1 **participación obligatoria** (total).
+
+#### 2.2. El modelo E/R extendido (EER)
+Añade conceptos semánticos (Teorey, Elmasri y Navathe, Batini, Ceri y Navathe):
+- **Generalización/especialización** (jerarquías **ES-UN**, *IS-A*): una entidad **supertipo** (superclase, por ejemplo, EMPLEADO) se **especializa** en varios **subtipos** (subclases, por ejemplo, FUNCIONARIO y LABORAL), que **heredan** sus atributos y relaciones y pueden tener atributos y relaciones propios. Se representa con un triángulo. **Restricciones**:
+  - **Disjunta** (exclusiva: una ocurrencia del supertipo pertenece a **un solo** subtipo) o **solapada** (inclusiva: puede pertenecer a **varios** subtipos).
+  - **Total** (toda ocurrencia del supertipo pertenece a algún subtipo) o **parcial** (puede haber ocurrencias del supertipo que no pertenecen a ningún subtipo).
+  - Combinaciones: **exclusiva total**, **exclusiva parcial**, **inclusiva total** e **inclusiva parcial**.
+  - **Especialización** (proceso descendente: definir subclases a partir de una superclase) y **generalización** (proceso ascendente: abstraer una superclase a partir de entidades con características comunes). **Atributo discriminante**: el que determina a qué subtipo pertenece cada ocurrencia.
+- **Agregación**: tratar una **relación** (con las entidades que relaciona) como una **entidad de nivel superior** que puede participar en otras relaciones (por ejemplo, la relación EMPLEADO-PROYECTO, que se relaciona con MÁQUINA). También se habla de agregación **compuesto/componente** (todo-parte).
+- **Restricciones entre relaciones**: de **exclusión** (una ocurrencia solo puede participar en una de varias relaciones), de **inclusión** (para participar en una relación debe participar en otra), de **exclusividad** y de **inclusividad**.
+- **Categorías** (unión): subclase que es un subconjunto de la unión de varias superclases distintas.
+- **Notaciones**: **Chen** (original), **de pata de gallo** (*crow's foot*, **Martin** / Information Engineering, muy usada en las herramientas CASE), **IDEF1X** (estándar federal de EE. UU.), **Barker** (Oracle), **UML** (diagramas de clases con multiplicidades 0..1, 1, 0..*, 1..*), y la notación de **Métrica v3** (basada en el E/R extendido).
+
+#### 2.3. Proceso de construcción del esquema conceptual
+1. Identificar las **entidades** (sustantivos relevantes en los requisitos, con atributos propios).
+2. Identificar las **relaciones** entre ellas (verbos), su grado y sus cardinalidades.
+3. Identificar los **atributos** de las entidades y relaciones, sus dominios y los **identificadores**.
+4. Identificar las **jerarquías** de generalización/especialización y las entidades débiles.
+5. **Validar** el esquema: ausencia de **redundancias** (relaciones derivables de otras, que pueden eliminarse salvo justificación), **trampas de conexión** (**trampa de abanico**, *fan trap*: dos relaciones 1:N salen de la misma entidad y el camino entre las ocurrencias es ambiguo; **trampa de abismo**, *chasm trap*: el camino entre dos entidades pasa por una relación de participación opcional y se pierde información), comprobación frente a las **transacciones** de los usuarios y revisión con los usuarios.
+6. Documentar las **restricciones de integridad** y las reglas de negocio que no se expresan en el diagrama.

@@ -1,0 +1,96 @@
+19|El modelo de ciclo de vida en espiral, propuesto por Boehm, se caracteriza por:|No tener fases|Incorporar el análisis de riesgos en cada ciclo|Ser estrictamente secuencial|No admitir prototipos|B|Cada vuelta: objetivos, riesgos, desarrollo y planificación.
+19|En Métrica v3, el proceso de Análisis del Sistema de Información se denomina:|EVS|ASI|DSI|CSI|B|EVS: viabilidad; DSI: diseño; CSI: construcción.
+19|¿Cuál NO es una interfaz de Métrica v3?|Gestión de Proyectos|Seguridad|Aseguramiento de la Calidad|Gestión de Incidencias|D|La cuarta es Gestión de la Configuración.
+19|El proceso de Métrica v3 dedicado a la implantación y aceptación del sistema es:|IAS|MSI|PSI|CSI|A|MSI es el mantenimiento.
+19|En Scrum, el responsable de maximizar el valor del producto y gestionar el Product Backlog es:|Scrum Master|Product Owner|Developers|Project Manager|B|El Scrum Master facilita y elimina impedimentos.
+19|La duración del Daily Scrum es:|5 minutos|15 minutos|30 minutos|1 hora|B|Según la Guía Scrum.
+19|La duración máxima de un sprint es:|1 semana|2 semanas|1 mes|3 meses|C|Un mes o menos.
+19|Kanban se caracteriza por:|Sprints de duración fija|Limitar el trabajo en curso (WIP) y visualizar el flujo|Roles fijos obligatorios|Planificación cerrada al inicio|B|Método de flujo continuo.
+19|La programación en parejas es una práctica de:|Cascada|Extreme Programming (XP)|Métrica v3|PRINCE2|B|XP también incluye TDD e integración continua.
+19|En el modelo en V:|No hay pruebas|Cada fase de desarrollo tiene su fase de prueba correspondiente|Se itera sin fases|Solo se prueba al final sin relación con fases|B|Por ejemplo, requisitos frente a pruebas de aceptación.
+19|Según el Manifiesto Ágil, se valora más:|Los procesos y herramientas que las personas|La documentación exhaustiva que el software funcionando|Responder ante el cambio que seguir un plan|La negociación contractual que la colaboración|C|Los otros tres están invertidos.
+19|El modelo en cascada es adecuado sobre todo cuando:|Los requisitos son estables y están bien definidos|Los requisitos cambian mucho|Se necesita entregar cada semana|No hay cliente|A|Es secuencial y no gestiona bien el cambio.
+20|Las actividades del camino crítico tienen una holgura:|Máxima|Cero|Negativa siempre|Igual a la duración|B|Un retraso en ellas retrasa todo el proyecto.
+20|En PERT, el tiempo esperado de una actividad se calcula como:|(o + m + p) / 3|(o + 4m + p) / 6|(o + 2m + p) / 4|(p − o) / 6|B|o: optimista, m: más probable, p: pesimista.
+20|El diagrama de Gantt representa:|Las dependencias de red sin tiempo|Las actividades sobre una escala temporal|La estructura organizativa|Los riesgos|B|Barras horizontales sobre un calendario.
+20|La técnica de puntos de función fue propuesta por:|Boehm|Albrecht|Brooks|Deming|B|Mide el tamaño funcional del software.
+20|COCOMO es un modelo de:|Estimación de esfuerzo y coste del software|Calidad de procesos|Gestión de riesgos|Pruebas|A|Constructive Cost Model, de Boehm.
+20|La EDT (WBS) es:|Un cronograma|La descomposición jerárquica del trabajo del proyecto|Un registro de riesgos|Un acta de constitución|B|Estructura de Desglose del Trabajo.
+20|En la gestión del valor ganado, el índice de rendimiento del coste (CPI) es:|EV / AC|EV / PV|AC / EV|PV / AC|A|CPI menor que 1 indica sobrecoste.
+20|Un SPI = EV / PV menor que 1 indica que el proyecto va:|Adelantado|Retrasado|Por debajo del presupuesto|Según lo previsto|B|Índice de rendimiento del cronograma.
+20|La ley de Brooks afirma que:|El trabajo se expande hasta ocupar el tiempo disponible|Añadir personas a un proyecto retrasado lo retrasa más|El 80% de los errores está en el 20% del código|Los sistemas reflejan la estructura de la organización|B|La primera es la ley de Parkinson; la última, la de Conway.
+20|Una matriz RACI sirve para:|Estimar costes|Asignar responsabilidades por actividad|Medir la calidad|Calcular el camino crítico|B|Responsable, Aprobador, Consultado, Informado.
+20|PMBOK es la guía de buenas prácticas de gestión de proyectos del:|PMI|ISO|OGC|IEEE|A|Project Management Institute.
+20|La triple restricción de un proyecto se refiere a:|Alcance, tiempo y coste|Calidad, riesgo y personas|Hardware, software y red|Análisis, diseño y pruebas|A|Cambiar una afecta a las otras.
+21|¿Cuál es un requisito no funcional?|El sistema permitirá dar de alta usuarios|El sistema responderá en menos de 2 segundos|El sistema generará facturas|El sistema enviará notificaciones|B|Rendimiento, seguridad y usabilidad son no funcionales.
+21|En la priorización MoSCoW, la M significa:|Must have|May have|More|Minimum|A|Must, Should, Could, Won't.
+21|¿Cuántos tipos de diagramas define UML 2.5?|9|12|14|16|C|7 de estructura y 7 de comportamiento.
+21|El diagrama de secuencia es un diagrama de:|Estructura|Interacción|Despliegue|Paquetes|B|Muestra mensajes entre objetos en el tiempo.
+21|En casos de uso, la relación «include» indica:|Comportamiento opcional|Comportamiento que se incluye siempre|Herencia entre actores|Dependencia de hardware|B|«extend» indica comportamiento opcional o condicional.
+21|La composición en UML se representa con:|Un rombo vacío|Un rombo relleno|Una flecha con triángulo|Una línea discontinua|B|La parte no existe sin el todo.
+21|La agregación en UML se representa con:|Un rombo vacío|Un rombo relleno|Un círculo|Una flecha abierta discontinua|A|Relación todo-parte débil.
+21|La herencia (generalización) se representa con:|Un rombo relleno|Una línea con triángulo hueco apuntando a la superclase|Una línea discontinua con flecha abierta|Un círculo relleno|B|La línea discontinua con triángulo hueco es la realización.
+21|El diagrama UML que muestra los nodos físicos y los artefactos desplegados es el de:|Componentes|Despliegue|Clases|Paquetes|B|Representa la arquitectura de ejecución.
+21|En un diagrama de clases, el símbolo # indica visibilidad:|Pública|Privada|Protegida|De paquete|C|+ público, − privado, ~ paquete.
+21|La multiplicidad 0..* significa:|Exactamente uno|Cero o uno|Cero o muchos|Uno o muchos|C|1..* sería uno o muchos.
+21|Las sesiones JAD son una técnica de:|Pruebas|Obtención de requisitos en grupo con usuarios y desarrolladores|Estimación|Despliegue|B|Joint Application Design.
+22|Una tabla está en 1FN si:|No tiene dependencias transitivas|Todos sus atributos son atómicos|Todo determinante es clave candidata|No tiene dependencias parciales|B|Primera forma normal.
+22|Una tabla está en 2FN si está en 1FN y:|No tiene dependencias parciales de la clave|No tiene dependencias transitivas|Tiene una sola columna|No tiene claves foráneas|A|Cada atributo no clave depende de toda la clave.
+22|La 3FN elimina:|Grupos repetitivos|Dependencias parciales|Dependencias transitivas|Dependencias multivaluadas|C|Atributos no clave que dependen de otros no clave.
+22|Una tabla está en FNBC si:|Todo determinante es clave candidata|Tiene clave primaria compuesta|No tiene NULL|Está desnormalizada|A|Forma Normal de Boyce-Codd.
+22|Una relación N:M en el modelo E/R se transforma en el modelo relacional en:|Una clave foránea en una de las tablas|Una tabla intermedia con las claves de ambas|Una sola tabla|Una vista|B|La tabla intermedia puede tener atributos propios.
+22|Una pila sigue la política:|FIFO|LIFO|Por prioridad|Aleatoria|B|Último en entrar, primero en salir. La cola es FIFO.
+22|La búsqueda binaria tiene complejidad:|O(1)|O(log n)|O(n)|O(n log n)|B|Requiere que los datos estén ordenados.
+22|El peor caso de Quicksort es:|O(n log n)|O(n²)|O(n)|O(log n)|B|Su caso medio es O(n log n).
+22|Mergesort tiene complejidad:|O(n²) en el peor caso|O(n log n) en todos los casos|O(n) en el mejor caso|O(log n)|B|Además es estable.
+22|Un árbol AVL es:|Un árbol binario de búsqueda autoequilibrado|Un árbol de grado 3|Un grafo con ciclos|Una tabla hash|A|La diferencia de alturas de los subárboles es como máximo 1.
+22|El recorrido en inorden de un árbol binario de búsqueda devuelve los elementos:|En orden aleatorio|Ordenados de menor a mayor|Por niveles|En orden inverso de inserción|B|Izquierda, raíz, derecha.
+22|El algoritmo de Dijkstra calcula caminos mínimos en grafos:|Con pesos negativos|Sin pesos negativos|Solo no dirigidos|Solo sin ciclos|B|Para pesos negativos se usa Bellman-Ford.
+23|Las pruebas de caja blanca se basan en:|La especificación funcional|La estructura interna del código|La opinión del usuario|El rendimiento|B|Las de caja negra se basan en entradas y salidas.
+23|La complejidad ciclomática de McCabe se calcula como:|V(G) = E − N + 2|V(G) = N − E + 2|V(G) = E + N|V(G) = E × N|A|E: aristas; N: nodos del grafo de flujo.
+23|Las pruebas de regresión comprueban que:|El sistema soporta carga|Los cambios no han roto funcionalidades que ya funcionaban|El usuario acepta el sistema|El código cumple el estilo|B|Se automatizan en integración continua.
+23|La partición en clases de equivalencia es una técnica de:|Caja blanca|Caja negra|Pruebas de carga|Revisión de código|B|Junto con el análisis de valores límite.
+23|El ciclo de TDD es:|Código, prueba, despliegue|Rojo, verde, refactorizar|Diseño, código, prueba|Prueba, despliegue, monitorización|B|Se escribe primero una prueba que falla.
+23|¿Cuál NO es una característica de calidad de ISO/IEC 25010?|Mantenibilidad|Portabilidad|Fiabilidad|Rentabilidad|D|Incluye además adecuación funcional, eficiencia, compatibilidad, usabilidad y seguridad.
+23|El nivel 2 de madurez de CMMI es:|Inicial|Gestionado|Definido|En optimización|B|1 Inicial, 2 Gestionado, 3 Definido, 4 Gestionado cuantitativamente, 5 En optimización.
+23|La diferencia entre entrega continua y despliegue continuo es que en el despliegue continuo:|No hay pruebas|Cada cambio validado llega a producción automáticamente|Se despliega una vez al año|Lo aprueba siempre un comité|B|En la entrega continua el paso a producción es manual.
+23|SonarQube es una herramienta de:|Gestión de proyectos|Análisis estático de calidad de código|Orquestación de contenedores|Monitorización de red|B|Detecta bugs, vulnerabilidades y deuda técnica.
+23|Jenkins es una herramienta de:|Control de versiones|Integración y entrega continua|Base de datos|Gestión de incidencias|B|Automatiza la construcción, las pruebas y los despliegues.
+23|Las pruebas de aceptación las valida principalmente:|El programador|El usuario o cliente|El administrador de sistemas|El auditor externo|B|Comprueban que el sistema cumple sus necesidades.
+23|En Git, la operación que reescribe commits sobre otra base para un historial lineal es:|merge|rebase|clone|fetch|B|merge crea un commit de fusión.
+24|¿Cuál de estos métodos HTTP NO es idempotente?|GET|PUT|DELETE|POST|D|Repetir un POST puede crear varios recursos.
+24|El código HTTP 201 significa:|OK|Created|No Content|Moved Permanently|B|Se ha creado un recurso.
+24|El código HTTP 403 significa:|No autenticado|Prohibido|No encontrado|Error interno|B|401 es no autenticado; 404 no encontrado.
+24|Una característica de REST es:|Estado de sesión en el servidor|Comunicación sin estado (stateless)|Uso obligatorio de XML|Uso obligatorio de WSDL|B|Cada petición contiene toda la información necesaria.
+24|Los servicios SOAP describen su interfaz mediante:|OpenAPI|WSDL|JSON Schema|GraphQL|B|SOAP usa mensajes XML.
+24|Java EE pasó a llamarse Jakarta EE al transferirse a:|Apache Software Foundation|Eclipse Foundation|Linux Foundation|Oracle|B|Desde 2018.
+24|La especificación de persistencia objeto-relacional en Jakarta EE es:|JMS|JPA|JSF|JAX-RS|B|JAX-RS es para servicios REST.
+24|En .NET, el entorno de ejecución que gestiona el código es:|JVM|CLR|V8|LLVM|B|Common Language Runtime.
+24|El patrón MVC separa:|Modelo, Vista y Controlador|Memoria, Variables y Clases|Módulo, Versión y Control|Mensajes, Vistas y Colas|A|Datos, presentación y lógica de control.
+24|El patrón que garantiza una única instancia de una clase es:|Factory|Singleton|Observer|Adapter|B|Patrón creacional del GoF.
+24|La «S» de SOLID significa:|Sustitución|Responsabilidad única|Segregación|Simplicidad|B|Single Responsibility Principle.
+24|El atributo de cookie que impide su acceso desde JavaScript es:|Secure|HttpOnly|SameSite|Domain|B|Secure obliga a enviarla solo por HTTPS.
+25|La norma que regula la accesibilidad de los sitios web y apps móviles del sector público es:|RD 1494/2007|RD 1112/2018|RD 4/2010|RD 311/2022|B|Transpone la Directiva (UE) 2016/2102.
+25|¿Cuál NO es un principio de las WCAG?|Perceptible|Operable|Comprensible|Escalable|D|El cuarto es Robusto.
+25|El nivel de conformidad WCAG exigido habitualmente al sector público es:|A|AA|AAA|Ninguno|B|A través de la norma UNE-EN 301 549.
+25|El contraste mínimo del nivel AA para texto normal es:|3:1|4,5:1|7:1|10:1|B|3:1 para texto grande; 7:1 en AAA.
+25|Las imágenes con información deben tener:|Un título en mayúsculas|Un texto alternativo|Un borde|Un enlace|B|Atributo alt en HTML.
+25|WAI-ARIA sirve para:|Validar HTML|Añadir semántica de accesibilidad a componentes dinámicos|Comprimir imágenes|Medir el rendimiento|B|Roles, estados y propiedades.
+25|La norma europea de requisitos de accesibilidad para productos y servicios TIC es:|UNE-EN 301 549|ISO 9241-210|ISO 25010|EN 50600|A|Referencia para el cumplimiento del RD 1112/2018.
+25|Las heurísticas de usabilidad más conocidas son de:|Nielsen|Fitts|Miller|Norman exclusivamente|A|Diez principios de Jakob Nielsen.
+25|La ley de Fitts relaciona el tiempo para alcanzar un objetivo con:|Su color|Su distancia y su tamaño|El número de opciones|La edad del usuario|B|Objetivos grandes y cercanos son más rápidos.
+25|Según Nielsen, ¿con cuántos usuarios se detecta la mayoría de problemas en un test de usabilidad?|1|5|20|100|B|Unos 5 usuarios por ronda.
+25|La norma de diseño centrado en el ser humano para sistemas interactivos es:|ISO 9241-210|ISO 27001|ISO 9001|ISO 20000|A|Parte de la serie ISO 9241.
+25|La técnica en la que los usuarios agrupan tarjetas de contenidos para diseñar la arquitectura de información es:|Card sorting|Eye tracking|Test A/B|Análisis heurístico|A|Puede ser abierta o cerrada.
+26|Las tres V clásicas del Big Data son:|Volumen, velocidad y variedad|Valor, veracidad y visión|Volumen, validez y versión|Velocidad, virtualización y valor|A|A veces se añaden veracidad y valor.
+26|HDFS es:|Una base de datos relacional|El sistema de ficheros distribuido de Hadoop|Un lenguaje de consulta|Un motor de streaming|B|Divide los ficheros en bloques replicados.
+26|La ventaja principal de Apache Spark frente a MapReduce es:|Usa solo disco|El procesamiento en memoria|No es distribuido|Solo funciona con SQL|B|Mucho más rápido en cargas iterativas.
+26|Apache Kafka es una plataforma de:|Streaming de eventos distribuida|Base de datos documental|Visualización|Virtualización|A|Basada en topics y particiones.
+26|El teorema CAP dice que un sistema distribuido no puede garantizar a la vez:|Coste, agilidad y precisión|Consistencia, disponibilidad y tolerancia a particiones|Cifrado, autenticación y privacidad|Concurrencia, atomicidad y persistencia|B|Teorema de Brewer.
+26|BASE, frente a ACID, propone:|Consistencia inmediata|Consistencia eventual|Transacciones estrictas|Bloqueos globales|B|Basically Available, Soft state, Eventual consistency.
+26|MongoDB es una base de datos:|Clave-valor|Documental|Orientada a grafos|Relacional|B|Almacena documentos BSON (similar a JSON).
+26|Neo4j es una base de datos:|Documental|Columnar|Orientada a grafos|Clave-valor|C|Nodos y relaciones.
+26|Redis es principalmente una base de datos:|Clave-valor en memoria|Documental en disco|De grafos|Relacional|A|Muy usada como caché.
+26|Cassandra es una base de datos:|De grafos|De familias de columnas|Documental|Relacional|B|Diseñada para alta disponibilidad y escritura masiva.
+26|Un data lake se caracteriza por:|Almacenar solo datos estructurados|Almacenar datos en bruto de cualquier formato|No permitir análisis|Ser una base de datos relacional|B|Esquema en la lectura (schema-on-read).
+26|El sharding consiste en:|Replicar todos los datos en todos los nodos|Repartir los datos horizontalmente entre varios nodos|Cifrar los datos|Comprimir tablas|B|Particionado horizontal.

@@ -1,0 +1,141 @@
+## II.8
+### 1. Arquitecturas de comunicaciones por capas
+#### 1.1. Necesidad y conceptos
+La comunicación entre sistemas heterogéneos es un problema complejo que se aborda **dividiéndolo en capas o niveles**, cada uno de los cuales resuelve una parte del problema y ofrece **servicios** a la capa superior apoyándose en los de la inferior. Una **arquitectura de red** es el conjunto de capas y protocolos.
+
+**Conceptos básicos**:
+- **Capa** (*layer*) o **nivel**: conjunto de funciones relacionadas. Cada capa N **ofrece servicios** a la capa N+1 y **utiliza los servicios** de la capa N-1, ocultando los detalles de su implementación.
+- **Entidades**: elementos activos de cada capa (procesos, módulos hardware). Las entidades de la misma capa en distintos sistemas se denominan **entidades pares** (*peer entities*).
+- **Protocolo**: conjunto de **reglas y formatos** que rigen la comunicación **entre entidades pares** de la misma capa en distintos sistemas (**comunicación horizontal y virtual**). Define la **sintaxis** (formato de los datos), la **semántica** (significado de los campos y acciones) y la **temporización** (secuencia y sincronización).
+- **Servicio**: conjunto de funciones que una capa ofrece a la superior (**comunicación vertical** dentro del mismo sistema).
+- **Interfaz**: frontera entre dos capas adyacentes, por la que se accede a los servicios.
+- **Punto de acceso al servicio (SAP)**: lugar de la interfaz donde la capa superior accede a los servicios de la inferior; se identifica por una **dirección** (por ejemplo, un puerto TCP o una dirección IP).
+- **Primitivas de servicio**: operaciones mediante las que se solicita y presta un servicio: **solicitud** (*request*), **indicación** (*indication*), **respuesta** (*response*) y **confirmación** (*confirm*). Un servicio es **confirmado** si usa las cuatro, y **no confirmado** si solo usa solicitud e indicación.
+- **Unidades de datos**: la **PDU** (*Protocol Data Unit*, unidad de datos del protocolo) es la información que intercambian las entidades pares, formada por la **información de control del protocolo (PCI)**, es decir, la **cabecera** (y, en su caso, la cola), y los **datos de usuario**, que son la **SDU** (*Service Data Unit*) recibida de la capa superior. Las capas pueden **segmentar** o agrupar las SDU.
+- **Encapsulación**: en el sistema emisor, cada capa añade su cabecera a los datos recibidos de la capa superior y los pasa a la inferior; en el receptor, cada capa retira su cabecera (**desencapsulación**) y entrega los datos a la superior.
+- **Servicios orientados a conexión** (con establecimiento, transferencia y liberación de la conexión, como una llamada telefónica: TCP) y **no orientados a conexión** (cada unidad se envía independientemente, como el correo postal: IP, UDP). Servicios **fiables** (con confirmación y recuperación de errores) y **no fiables**.
+
+**Ventajas del modelo por capas**: reduce la **complejidad**, facilita el **diseño, la estandarización y la interoperabilidad**, permite **modificar** una capa sin afectar a las demás y favorece la especialización de los fabricantes.
+
+#### 1.2. Organismos de normalización
+- **ISO** (*International Organization for Standardization*) y la **IEC**, que trabajan juntas en tecnologías de la información (comité JTC 1).
+- **UIT-T** (*Unión Internacional de Telecomunicaciones*, sector de normalización de las telecomunicaciones; antes CCITT), que publica **recomendaciones** (series X para redes de datos, como X.25, X.400, X.500, X.509; serie H para multimedia; serie G para transmisión).
+- **IEEE** (*Institute of Electrical and Electronics Engineers*): normas de redes locales y metropolitanas, comité **802** (802.3 Ethernet, 802.11 Wi-Fi, 802.1Q VLAN, 802.1X).
+- **IETF** (*Internet Engineering Task Force*): elabora los estándares de Internet publicados como **RFC** (*Request For Comments*), bajo la supervisión del **IAB** (*Internet Architecture Board*) y la **Internet Society (ISOC)**. Su lema: "consenso aproximado y código que funciona".
+- **IANA** (*Internet Assigned Numbers Authority*), integrada en **ICANN**: asigna los bloques de direcciones IP, los números de sistema autónomo, los puertos bien conocidos y gestiona la raíz del DNS; delega en los **registros regionales de Internet (RIR)**: **RIPE NCC** (Europa, Oriente Medio y Asia central), ARIN, APNIC, LACNIC y AFRINIC.
+- **W3C** (estándares web), **ETSI** (Instituto Europeo de Normas de Telecomunicación), **3GPP** (redes móviles), **ANSI**, **EIA/TIA** (cableado).
+
+### 2. El modelo de referencia OSI
+#### 2.1. Origen y finalidad
+El **modelo de referencia para la Interconexión de Sistemas Abiertos** (*Open Systems Interconnection*, **OSI**) fue desarrollado por la **ISO** y publicado en **1984** como norma **ISO 7498** (actualmente **ISO/IEC 7498-1:1994**, equivalente a la recomendación **UIT-T X.200**). Un **sistema abierto** es aquel que puede comunicarse con otros sistemas siguiendo normas comunes, con independencia del fabricante.
+
+El modelo OSI es un **modelo de referencia conceptual**: define **qué** funciones debe realizar cada capa, pero **no especifica los protocolos** concretos (la ISO desarrolló después protocolos OSI específicos, que tuvieron escasa implantación frente a TCP/IP). Su valor es fundamentalmente **didáctico** y como **marco de referencia** para describir y comparar arquitecturas y equipos de red.
+
+**Principios** de su diseño: crear una capa cuando se necesite un nivel de abstracción diferente; cada capa debe realizar una función bien definida; las funciones se eligen pensando en definir protocolos normalizados; los límites entre capas se eligen para minimizar el flujo de información a través de las interfaces; y el número de capas debe ser suficiente para no mezclar funciones distintas, pero no tan grande que la arquitectura sea difícil de manejar. El resultado fueron **siete capas**.
+
+#### 2.2. Las siete capas del modelo OSI
+De abajo arriba (para recordarlas se usa la regla mnemotécnica *"Please Do Not Throw Sausage Pizza Away"*: *Physical, Data link, Network, Transport, Session, Presentation, Application*):
+
+**Capa 1. Física** (*Physical*):
+- Se ocupa de la **transmisión de bits** en bruto a través de un **medio físico**.
+- Define las características **mecánicas** (conectores, cables), **eléctricas u ópticas** (niveles de tensión, codificación de las señales), **funcionales** (función de cada pin) y **de procedimiento** (secuencia de eventos) de la interfaz.
+- Aspectos: medios de transmisión (cable de par trenzado, coaxial, fibra óptica, radio), **codificación** (NRZ, Manchester, 4B/5B, PAM), **modulación**, **velocidad de transmisión**, **modo** (símplex, semidúplex, dúplex), **topología física**, sincronización de bits.
+- **Unidad de datos**: el **bit**. **Dispositivos**: **repetidores**, **concentradores** (*hubs*), módems, transceptores.
+- Normas: EIA/TIA-568 (cableado), RS-232, V.24, partes físicas de IEEE 802.3 y 802.11.
+
+**Capa 2. Enlace de datos** (*Data Link*):
+- Proporciona una **transmisión fiable entre dos nodos adyacentes** (directamente conectados), transformando el medio físico en un enlace sin errores para la capa de red.
+- Funciones: **entramado** (*framing*, delimitación de las tramas), **direccionamiento físico** (**direcciones MAC**), **detección de errores** (códigos de redundancia cíclica, **CRC**, y a veces corrección), **control de flujo** (parada y espera, **ventana deslizante**), **control de acceso al medio** compartido.
+- En las redes locales IEEE 802 se divide en dos subcapas: **LLC** (*Logical Link Control*, **IEEE 802.2**, control lógico del enlace, interfaz con la capa de red) y **MAC** (*Medium Access Control*, control de acceso al medio: **CSMA/CD** en Ethernet clásica, **CSMA/CA** en Wi-Fi, paso de testigo).
+- **Unidad de datos**: la **trama** (*frame*). **Dispositivos**: **puentes** (*bridges*) y **conmutadores** (*switches*) de nivel 2, tarjetas de red.
+- Protocolos: **Ethernet** (IEEE 802.3), Wi-Fi (802.11), **PPP**, HDLC, Frame Relay, ATM (capa de adaptación), **VLAN** (802.1Q), **STP** (*Spanning Tree Protocol*, 802.1D, que evita los bucles en redes conmutadas, y sus variantes RSTP y MSTP), **ARP** (que algunos autores sitúan entre las capas 2 y 3).
+
+**Capa 3. Red** (*Network*):
+- Se encarga de **encaminar los paquetes desde el origen hasta el destino** a través de **múltiples redes** intermedias, decidiendo la **ruta**.
+- Funciones: **direccionamiento lógico** (direcciones IP), **encaminamiento** (*routing*), **reenvío** de paquetes, **fragmentación** y reensamblado, **control de congestión**, interconexión de redes heterogéneas.
+- **Unidad de datos**: el **paquete** (o datagrama). **Dispositivos**: **encaminadores** (*routers*) y conmutadores de nivel 3.
+- Protocolos: **IP** (IPv4, IPv6), **ICMP**, **IPsec**, protocolos de encaminamiento (OSPF, IS-IS, BGP), X.25 (nivel de paquete), y el protocolo OSI **CLNP**.
+
+**Capa 4. Transporte** (*Transport*):
+- Proporciona una **comunicación de extremo a extremo** (*end-to-end*) entre los **procesos** de las máquinas origen y destino, **independiente de la red** subyacente. Es la primera capa de extremo a extremo: las capas inferiores se ejecutan también en los equipos intermedios.
+- Funciones: **direccionamiento de procesos** (puertos), **segmentación** y reensamblado, **control de errores y de flujo de extremo a extremo**, entrega **ordenada** y **sin duplicados**, **multiplexación** de varias conexiones, establecimiento y liberación de **conexiones**, **control de congestión**.
+- **Unidad de datos**: el **segmento** (TCP) o datagrama (UDP); en OSI, la TPDU.
+- Protocolos: **TCP**, **UDP**, SCTP, QUIC; en OSI, las **clases de transporte TP0 a TP4** (TP4, la más completa, para redes no fiables).
+- **Dispositivos**: cortafuegos con inspección de estado, balanceadores de nivel 4.
+
+**Capa 5. Sesión** (*Session*):
+- **Establece, gestiona y finaliza las sesiones** (diálogos) entre las aplicaciones.
+- Funciones: **control del diálogo** (quién transmite en cada momento: dúplex o semidúplex, mediante **testigos**), **sincronización** mediante **puntos de control** (*checkpoints*) que permiten reanudar una transferencia interrumpida desde el último punto, gestión de la actividad.
+- Ejemplos: NetBIOS, RPC, sesiones de SQL y de SMB, PPTP; en TCP/IP sus funciones las asumen las aplicaciones.
+
+**Capa 6. Presentación** (*Presentation*):
+- Se ocupa de la **sintaxis y la semántica** de la información transmitida, para que sistemas con distintas representaciones internas de los datos puedan entenderse.
+- Funciones: **traducción** de formatos y códigos (ASCII, EBCDIC, Unicode, orden de los bytes), **representación común** de las estructuras de datos (**ASN.1**, *Abstract Syntax Notation One*, con sus reglas de codificación **BER/DER**; XDR; hoy XML, JSON), **compresión** y **cifrado**.
+- Ejemplos: ASN.1, formatos MIME, JPEG, MPEG; TLS realiza funciones de presentación (cifrado), aunque suele ubicarse entre transporte y aplicación.
+
+**Capa 7. Aplicación** (*Application*):
+- Proporciona los **servicios de red a los procesos de aplicación** del usuario; es la interfaz con el usuario y las aplicaciones.
+- Protocolos OSI: **FTAM** (transferencia y gestión de ficheros), **X.400** (correo electrónico/MHS), **X.500** (directorio, del que deriva LDAP), **VT** (terminal virtual), CMIP (gestión), **TP** (procesamiento distribuido de transacciones); en TCP/IP: HTTP, SMTP, DNS, FTP, SSH, SNMP…
+- **Dispositivos**: pasarelas (*gateways*) de aplicación, proxies, cortafuegos de aplicación (WAF), balanceadores de nivel 7.
+
+#### 2.3. Agrupación de las capas
+- **Capas inferiores** u orientadas a la **red** (1 a 3): se ocupan de la transmisión de datos a través de la red; se implementan también en los nodos intermedios.
+- **Capa de transporte** (4): enlace entre ambos grupos; la primera de extremo a extremo.
+- **Capas superiores** u orientadas a la **aplicación** (5 a 7): se ocupan de los aspectos relacionados con las aplicaciones; solo se implementan en los sistemas finales.
+
+**Correspondencia entre capas, unidades de datos y dispositivos**:
+- **Física**: bit; repetidor, concentrador.
+- **Enlace**: trama; puente, conmutador.
+- **Red**: paquete; encaminador.
+- **Transporte**: segmento; cortafuegos de estado.
+- **Sesión, presentación y aplicación**: mensaje o datos; pasarela de aplicación.
+
+#### 2.4. Críticas al modelo OSI
+Tanenbaum resume las razones de su fracaso comercial frente a TCP/IP: **mal momento** (llegó cuando TCP/IP ya estaba implantado en universidades e Internet), **mala tecnología** (siete capas desequilibradas: las de sesión y presentación casi vacías, y las de enlace y red sobrecargadas; funciones repetidas en varias capas, como el control de errores y de flujo), **malas implementaciones** (complejas e ineficientes) y **mala política** (percibido como una imposición burocrática de los gobiernos y las operadoras europeas). Aun así, su **terminología** (capas, PDU, servicios, "nivel 2", "nivel 3", "nivel 7") se usa universalmente.
+
+### 3. El modelo TCP/IP
+#### 3.1. Origen
+El **modelo TCP/IP** (también llamado **arquitectura de Internet** o modelo DoD) surgió de **ARPANET**, la red financiada por la agencia **ARPA/DARPA** del Departamento de Defensa de Estados Unidos desde **1969**. **Vint Cerf y Bob Kahn** diseñaron los protocolos **TCP e IP** (artículo de 1974), y el **1 de enero de 1983** ARPANET adoptó oficialmente TCP/IP. Su inclusión en el UNIX **BSD** de Berkeley contribuyó decisivamente a su difusión, y es la arquitectura sobre la que funciona **Internet**.
+
+A diferencia de OSI, en TCP/IP **los protocolos surgieron primero** y el modelo se describió después; por eso el modelo se ajusta perfectamente a sus protocolos, pero es poco útil para describir otras arquitecturas. Sus principios de diseño son: **interconexión de redes heterogéneas**, **robustez** ante fallos (red sin un punto central de control), conmutación de **paquetes** sin conexión en la red, **inteligencia en los extremos** (*end-to-end principle*: la red es sencilla y las funciones complejas, como la fiabilidad, las realizan los equipos finales) y el **principio de robustez** de Postel ("sé conservador en lo que envías y liberal en lo que aceptas").
+
+#### 3.2. Capas del modelo TCP/IP
+El modelo original (**RFC 1122**, 1989) define **cuatro capas**:
+1. **Capa de acceso a la red** (enlace o interfaz de red, *link layer*): se ocupa de la transmisión de los paquetes IP a través de la **red física** concreta. TCP/IP no define protocolos propios en esta capa, sino que utiliza los de cada tecnología (Ethernet, Wi-Fi, PPP, fibra, redes móviles). Incluye **ARP** y NDP. Equivale a las capas **física y de enlace** de OSI.
+2. **Capa de internet** (red): **encaminamiento** de **datagramas** desde el origen hasta el destino a través de las redes interconectadas, mediante un servicio **no orientado a conexión** y **no fiable** ("de mejor esfuerzo", *best effort*). Protocolos: **IP** (IPv4 e IPv6), **ICMP**, **IGMP**, IPsec. Equivale a la capa de **red** de OSI.
+3. **Capa de transporte**: comunicación de **extremo a extremo** entre procesos. Protocolos: **TCP** (orientado a conexión y fiable), **UDP** (sin conexión y no fiable), SCTP. Equivale a la capa de **transporte** de OSI.
+4. **Capa de aplicación**: los protocolos de las aplicaciones (HTTP, DNS, SMTP, FTP, SSH, SNMP…), que asumen también las funciones de **sesión y presentación** de OSI.
+
+Muchos autores (Tanenbaum, Kurose y Ross) utilizan un **modelo híbrido de cinco capas**, que separa la capa de acceso a la red en **física** y **enlace**: física, enlace, red, transporte y aplicación. Es el modelo más usado en la enseñanza.
+
+#### 3.3. Comparación entre OSI y TCP/IP
+- **Número de capas**: OSI tiene **siete**; TCP/IP, **cuatro** (o cinco en el modelo híbrido).
+- **Naturaleza**: OSI es un **modelo de referencia** teórico que se definió **antes** que sus protocolos; TCP/IP es un **modelo práctico** que se describió **después** de los protocolos.
+- **Distinción de conceptos**: OSI distingue claramente **servicios, interfaces y protocolos**; TCP/IP no lo hace con precisión.
+- **Sesión y presentación**: OSI las define como capas separadas; en TCP/IP sus funciones se integran en la capa de **aplicación**.
+- **Capas inferiores**: OSI define las capas física y de enlace; TCP/IP solo una capa de acceso a la red, sin especificar.
+- **Capa de red**: OSI admite servicios **con y sin conexión**; TCP/IP solo **sin conexión** (IP).
+- **Capa de transporte**: OSI solo ofrece servicio **orientado a conexión** (en su versión original); TCP/IP ofrece **ambos** (TCP y UDP), lo que da flexibilidad a las aplicaciones.
+- **Implantación**: TCP/IP es el estándar de facto de **Internet** y de prácticamente todas las redes; OSI apenas se implantó, pero se usa como **referencia** y vocabulario.
+
+### 4. Capa de acceso a la red: Ethernet y redes locales
+#### 4.1. Ethernet (IEEE 802.3)
+- Tecnología de red local dominante, creada en **Xerox PARC** (Robert Metcalfe, 1973) y normalizada como **IEEE 802.3**.
+- **Trama Ethernet II/802.3**: **preámbulo** (7 bytes) y delimitador de inicio (1 byte), **dirección MAC de destino** (6 bytes), **dirección MAC de origen** (6 bytes), **etiqueta 802.1Q** opcional (4 bytes, con el identificador de VLAN y la prioridad), campo **tipo/longitud** (*EtherType*, 2 bytes: 0x0800 para IPv4, 0x86DD para IPv6, 0x0806 para ARP), **datos** (entre **46 y 1500 bytes**: la **MTU** estándar de Ethernet es de **1500 bytes**; las **tramas jumbo** llegan a unos 9000) y **FCS** (*Frame Check Sequence*, 4 bytes con un CRC-32). Tamaño de trama entre 64 y 1518 bytes (1522 con etiqueta VLAN).
+- **Direcciones MAC**: identificadores de **48 bits** (6 bytes), expresados en hexadecimal (`00:1A:2B:3C:4D:5E`). Los **24 primeros bits** identifican al **fabricante** (**OUI**, *Organizationally Unique Identifier*, asignado por el IEEE) y los 24 restantes, la interfaz. Tipos: **unidifusión** (*unicast*), **multidifusión** (*multicast*, bit menos significativo del primer byte a 1) y **difusión** (*broadcast*, `FF:FF:FF:FF:FF:FF`).
+- **CSMA/CD** (*Carrier Sense Multiple Access with Collision Detection*): método de acceso de la Ethernet **semidúplex** sobre medio compartido: escuchar antes de transmitir, detectar las colisiones y retransmitir tras un tiempo aleatorio (**retroceso exponencial binario**). En las redes actuales, **conmutadas y dúplex**, no hay colisiones y CSMA/CD ya no se usa.
+- **Velocidades y medios**: 10BASE-T (10 Mbps), **Fast Ethernet** 100BASE-TX (100 Mbps), **Gigabit Ethernet** 1000BASE-T (sobre cable de categoría 5e/6) y 1000BASE-SX/LX (fibra), **10 Gigabit** (10GBASE-T sobre categoría 6A, 10GBASE-SR/LR sobre fibra), 25, 40, 100, **400 y 800 Gigabit Ethernet** en centros de datos. **Power over Ethernet** (**PoE**, IEEE 802.3af/at/bt) suministra alimentación por el cable de datos.
+- **Cableado estructurado** (normas **ANSI/TIA-568** e **ISO/IEC 11801**): cable de **par trenzado** (UTP, FTP, S/FTP) de **categorías 5e, 6, 6A, 7 y 8**, con conectores **RJ-45** y una longitud máxima de **100 metros** por segmento; **fibra óptica** **multimodo** (OM3, OM4, OM5; distancias cortas, con láseres VCSEL) y **monomodo** (OS2; largas distancias).
+
+#### 4.2. Conmutación y redes virtuales
+- **Conmutador** (*switch*): dispositivo de nivel 2 que **aprende** las direcciones MAC de los equipos conectados a cada puerto (tabla de direcciones MAC o **CAM**) y reenvía cada trama **solo por el puerto** donde está el destino, creando un **dominio de colisión por puerto**. Todos los puertos de un conmutador forman un único **dominio de difusión** (salvo que se usen VLAN). Modos de conmutación: **almacenamiento y reenvío** (*store-and-forward*), **corte** (*cut-through*) y libre de fragmentos.
+- **VLAN** (*Virtual LAN*, **IEEE 802.1Q**): segmentación **lógica** de una red física en varios **dominios de difusión** independientes, agrupando los equipos por función o departamento con independencia de su ubicación física. Mejora la seguridad y el rendimiento. Las tramas se **etiquetan** (*tagging*) con un **identificador de VLAN** de 12 bits (hasta 4094 VLAN) en los **enlaces troncales** (*trunks*); los **puertos de acceso** pertenecen a una sola VLAN. La comunicación **entre VLAN** requiere un **encaminador** o un **conmutador de nivel 3**. **VXLAN** (RFC 7348) extiende las redes de nivel 2 sobre redes IP con identificadores de 24 bits (16 millones de segmentos), para los centros de datos y la nube.
+- **Spanning Tree Protocol** (STP, IEEE 802.1D; RSTP 802.1w; MSTP 802.1s): evita los **bucles** en redes conmutadas con enlaces redundantes, bloqueando los enlaces necesarios para formar un **árbol** a partir de un **puente raíz**.
+- **Agregación de enlaces** (**LACP**, IEEE 802.3ad/802.1AX): combina varios enlaces físicos en uno lógico para aumentar el ancho de banda y la redundancia.
+- **Control de acceso a la red** (**IEEE 802.1X**): autenticación de los dispositivos antes de permitirles el acceso a un puerto, con un servidor **RADIUS**.
+
+#### 4.3. Redes inalámbricas (IEEE 802.11)
+- **Wi-Fi**: familia de normas **IEEE 802.11** para redes locales inalámbricas, certificadas por la Wi-Fi Alliance. Método de acceso **CSMA/CA** (con evitación de colisiones, ya que en el medio inalámbrico no pueden detectarse).
+- **Generaciones**: 802.11b (11 Mbps, 2,4 GHz), 802.11a/g (54 Mbps), **802.11n** (**Wi-Fi 4**, MIMO, hasta 600 Mbps), **802.11ac** (**Wi-Fi 5**, 5 GHz, varios Gbps), **802.11ax** (**Wi-Fi 6**, con **OFDMA** y mejor eficiencia en entornos densos; **Wi-Fi 6E** añade la banda de **6 GHz**) y **802.11be** (**Wi-Fi 7**, canales de 320 MHz, operación multienlace, MLO).
+- **Seguridad**: **WEP** (inseguro, obsoleto), **WPA** y **WPA2** (con cifrado **AES-CCMP**; versiones **Personal**, con clave compartida, y **Enterprise**, con autenticación **802.1X/EAP** y servidor RADIUS) y **WPA3** (con autenticación **SAE**, que resiste los ataques de diccionario, y cifrado de 192 bits en la versión Enterprise).
+- **Otras redes inalámbricas**: **Bluetooth** (IEEE 802.15.1, redes de área personal), Zigbee (802.15.4, IoT), redes móviles **4G/LTE** y **5G** (3GPP).

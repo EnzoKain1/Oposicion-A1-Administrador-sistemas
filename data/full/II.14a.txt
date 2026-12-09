@@ -1,0 +1,88 @@
+## II.14
+### 1. Software libre y software propietario
+#### 1.1. Conceptos básicos
+- **Programa de ordenador**: toda **secuencia de instrucciones o indicaciones** destinadas a ser utilizadas, directa o indirectamente, en un sistema informático para realizar una función o una tarea o para obtener un resultado determinado, cualquiera que sea su forma de expresión y fijación (art. 96 del Texto Refundido de la Ley de Propiedad Intelectual). Incluye la **documentación preparatoria** y la **documentación técnica y los manuales de uso**.
+- **Código fuente**: el programa escrito en un lenguaje de programación legible por las personas. **Código objeto** o **ejecutable** (binario): el resultado de compilarlo, ejecutable por la máquina pero difícilmente comprensible.
+- **Licencia de software**: **contrato** por el que el **titular de los derechos** de autor (licenciante) **autoriza** al usuario (licenciatario) a utilizar el programa en determinadas **condiciones**, sin transmitirle la propiedad. Define qué puede hacer el usuario (usar, copiar, modificar, distribuir), con qué limitaciones y bajo qué obligaciones. Sin licencia, rige la regla general de los **derechos exclusivos** del autor: todo lo que no está expresamente autorizado está prohibido.
+
+#### 1.2. Software propietario
+El **software propietario** (también llamado **privativo** o **no libre**) es aquel cuyo titular **restringe** el uso, la copia, la modificación o la redistribución del programa, y normalmente **no facilita el código fuente**. El usuario adquiere una **licencia de uso** limitada, no la propiedad del software.
+
+**Características**:
+- **Código fuente cerrado**, protegido como **secreto empresarial**; solo se distribuye el ejecutable.
+- **Restricciones** en el número de usuarios, equipos o instalaciones, en la copia y en la redistribución; prohibición de modificar, descompilar o aplicar **ingeniería inversa** (salvo en los casos que autoriza la ley).
+- El **soporte, las actualizaciones y la evolución** dependen exclusivamente del **fabricante**.
+- Habitualmente, **de pago** (aunque también hay software propietario gratuito).
+
+**Ventajas** que suelen atribuírsele: **soporte técnico** profesional y garantías contractuales, **integración** y facilidad de uso, documentación y formación, existencia de un **responsable** claro, compatibilidad con estándares de facto del mercado, certificaciones. **Inconvenientes**: **coste** de las licencias, **dependencia del proveedor** (*vendor lock-in*) y dificultad para cambiar, imposibilidad de **auditar** el código y de adaptarlo, riesgo de **discontinuidad** del producto, formatos propietarios.
+
+**Modalidades de distribución y comercialización**:
+- **Licencia perpetua**: pago único por el derecho a usar una versión indefinidamente (normalmente con un contrato opcional de mantenimiento).
+- **Suscripción**: pago periódico por el derecho de uso y las actualizaciones (modelo dominante actual, como Microsoft 365 o Adobe Creative Cloud).
+- **Software como servicio** (**SaaS**): el software se usa a través de Internet sin instalarse, con pago por uso o suscripción.
+- **Software de prueba** (*trialware*, *demoware*): versión limitada en el tiempo o en las funciones.
+- **Shareware**: software que se distribuye gratuitamente para su **evaluación**, pero cuyo uso continuado requiere el **pago** de una licencia.
+- **Freeware**: software **gratuito**, pero **sin acceso al código fuente** ni permiso para modificarlo; **no es software libre** (por ejemplo, muchos lectores de documentos o utilidades).
+- **Freemium**: versión básica gratuita y funciones avanzadas de pago.
+- **Adware**: gratuito a cambio de mostrar publicidad.
+- **Software OEM**: preinstalado por el fabricante del equipo y vinculado a él.
+- **Licencias por volumen** para organizaciones (en la AGE, los acuerdos corporativos con los grandes fabricantes).
+- **Métricas de licenciamiento**: por **usuario nombrado**, por **dispositivo**, por **usuarios concurrentes**, por **procesador** o **núcleo** (habitual en bases de datos y servidores), por instancia o por consumo.
+- **CLUF** o **EULA** (*End User License Agreement*, contrato de licencia de usuario final): las condiciones que el usuario acepta al instalar el programa (licencias *shrink-wrap* y *click-wrap*).
+
+#### 1.3. Software libre
+**Definición de la Free Software Foundation**: el concepto de **software libre** fue formulado por **Richard Stallman**, que en **1983** inició el **proyecto GNU** (*GNU's Not Unix*) para crear un sistema operativo completamente libre y en **1985** creó la **Free Software Foundation (FSF)**. Un programa es **software libre** si sus usuarios tienen las **cuatro libertades esenciales**:
+- **Libertad 0**: la libertad de **ejecutar** el programa como se desee, **con cualquier propósito**.
+- **Libertad 1**: la libertad de **estudiar** cómo funciona el programa y **modificarlo** para adaptarlo a sus necesidades. El **acceso al código fuente** es condición necesaria.
+- **Libertad 2**: la libertad de **redistribuir copias** para ayudar a otros.
+- **Libertad 3**: la libertad de **distribuir copias de las versiones modificadas** a terceros, para que toda la comunidad se beneficie de las mejoras. También requiere el acceso al código fuente.
+
+Lo esencial es la **libertad**, no el precio: "**libre**" se refiere a "libertad de expresión", no a "barra libre" (en inglés, *free as in freedom, not as in free beer*). El software libre puede **venderse** y existen numerosos **modelos de negocio** basados en él.
+
+**Software de código abierto** (*open source*): término adoptado en **1998** por la **Open Source Initiative (OSI)**, fundada por **Eric S. Raymond** y **Bruce Perens**, con un enfoque más **pragmático** y orientado a las empresas, que pone el acento en las **ventajas prácticas** del modelo de desarrollo abierto (calidad, fiabilidad, rapidez de desarrollo) más que en las cuestiones éticas. La **Open Source Definition** (basada en las directrices del software libre de Debian) establece **diez criterios** que debe cumplir una licencia de código abierto:
+1. **Libre redistribución**, sin exigir el pago de regalías.
+2. **Acceso al código fuente**.
+3. Se permiten las **obras derivadas** bajo las mismas condiciones.
+4. **Integridad del código fuente del autor** (se puede exigir que las modificaciones se distribuyan como parches o con otro nombre).
+5. **No discriminación contra personas o grupos**.
+6. **No discriminación contra ámbitos de actividad** (por ejemplo, el uso comercial).
+7. **Distribución de la licencia**: los derechos se aplican a todos los que reciben el programa sin necesidad de licencias adicionales.
+8. La licencia **no debe ser específica de un producto**.
+9. La licencia **no debe restringir otro software** distribuido junto con el licenciado.
+10. La licencia debe ser **tecnológicamente neutral**.
+
+En la práctica, el software libre y el de código abierto designan casi siempre los **mismos programas** y licencias; por ello se usan los términos **FOSS** (*Free and Open Source Software*) o **FLOSS** (*Free/Libre and Open Source Software*). La OSI y la FSF mantienen listas de las licencias que aprueban.
+
+**Otros conceptos relacionados**:
+- **Software de dominio público**: aquel sobre el que el autor ha **renunciado a sus derechos** patrimoniales o cuyos derechos han **expirado**; puede usarse sin restricciones. En el Derecho español, los **derechos morales son irrenunciables**, por lo que se utilizan licencias que se aproximan al dominio público (como **CC0** o la **Unlicense**).
+- **Copyleft**: técnica jurídica, inventada por Stallman, que utiliza los **derechos de autor** para **garantizar que el software siga siendo libre**: las versiones modificadas y las obras derivadas deben distribuirse **bajo la misma licencia** (o compatible), impidiendo que alguien las convierta en software propietario. Su lema: "**copyleft: todos los derechos invertidos**".
+- **Software *source available*** (de código disponible): el código es visible, pero la licencia **no cumple** la definición de software libre (por ejemplo, prohíbe el uso comercial o en servicios en la nube competidores: licencias como la **Business Source License** o la **SSPL**, adoptadas por empresas como HashiCorp, Elastic o MongoDB, lo que dio lugar a bifurcaciones libres como **OpenTofu** u **OpenSearch**).
+- **Software abandonado** (*abandonware*): software cuyo titular ya no lo comercializa ni mantiene, pero que sigue protegido por los derechos de autor.
+
+#### 1.4. Características y modelo de desarrollo del software libre
+- **Desarrollo colaborativo y abierto**: comunidades de desarrolladores distribuidos por todo el mundo (voluntarios y, cada vez más, empleados de empresas), coordinados a través de **repositorios** públicos (**GitHub**, **GitLab**, Codeberg), listas de correo y herramientas de seguimiento de incidencias.
+- El ensayo de Eric S. Raymond ***La catedral y el bazar*** (1997) contrapone el modelo de desarrollo **centralizado y cerrado** ("**catedral**") al **abierto y descentralizado** ("**bazar**", como Linux), y formula la **ley de Linus**: "con suficientes ojos, todos los errores son superficiales".
+- **Gobernanza**: proyectos dirigidos por un **dictador benevolente** (Linux, con Linus Torvalds), por **meritocracias** y comités, o por **fundaciones** que aportan neutralidad, protección jurídica y financiación: **Linux Foundation** (que aloja la CNCF, OpenSSF, y otros proyectos), **Apache Software Foundation**, **Eclipse Foundation**, **Python Software Foundation**, **OpenJS Foundation**, la **FSF** y la **FSFE** (*Free Software Foundation Europe*).
+- **Bifurcación** (*fork*): posibilidad de que una parte de la comunidad cree un proyecto independiente a partir del código existente, cuando hay desacuerdos (por ejemplo, **LibreOffice** a partir de OpenOffice, **MariaDB** a partir de MySQL, OpenTofu de Terraform).
+- **Modelos de negocio**: **suscripciones** de soporte y mantenimiento (Red Hat, SUSE, Canonical), **servicios** profesionales (consultoría, implantación, formación, personalización), **doble licencia** (versión libre con copyleft y licencia comercial para quien no quiera cumplirlo), **núcleo abierto** (*open core*: una versión libre y extensiones propietarias de pago), **software como servicio** basado en software libre, **certificación**, **donaciones** y patrocinios, financiación pública.
+
+#### 1.5. Ventajas e inconvenientes del software libre
+**Ventajas**:
+- **Ahorro en el coste de las licencias** (aunque hay que considerar el **coste total de propiedad**, TCO, que incluye la implantación, la formación, el soporte y la migración).
+- **Independencia tecnológica** del proveedor y **libertad de elección**: cualquier empresa puede dar soporte, adaptar o mantener el software; se evita la dependencia de un único fabricante.
+- **Transparencia y auditabilidad**: el código puede **inspeccionarse** para verificar su funcionamiento, su seguridad y la ausencia de puertas traseras, lo que favorece la **confianza** y la **soberanía tecnológica**.
+- **Seguridad**: las vulnerabilidades pueden ser detectadas y corregidas por la comunidad con rapidez (aunque la transparencia no garantiza por sí sola la seguridad, como demostraron vulnerabilidades como **Heartbleed** en OpenSSL o el ataque a **XZ Utils**).
+- **Adaptabilidad** y **personalización** a las necesidades concretas.
+- **Reutilización** y colaboración: las soluciones desarrolladas pueden compartirse entre organizaciones (por ejemplo, entre Administraciones), evitando duplicar esfuerzos y costes.
+- **Uso de estándares abiertos** e **interoperabilidad**, y **perdurabilidad** de la información y del software (no depende de la supervivencia del fabricante).
+- **Fomento de la industria local** y del conocimiento.
+- **Calidad** y **innovación**: buena parte de la infraestructura de Internet, de la nube y de la inteligencia artificial se basa en software libre (Linux, Apache, NGINX, Kubernetes, PostgreSQL, Python, PyTorch).
+
+**Inconvenientes**:
+- Posible **falta de soporte** garantizado o de un responsable claro, si no se contrata a una empresa.
+- **Dispersión** y **fragmentación** de versiones y proyectos.
+- Algunos productos tienen menor **usabilidad**, documentación o funcionalidad que sus equivalentes propietarios en ciertos ámbitos (programas especializados).
+- **Costes de migración** y de **formación** de los usuarios y técnicos, y resistencia al cambio.
+- **Compatibilidad** con los formatos y aplicaciones propietarios dominantes.
+- **Sostenibilidad** de los proyectos mantenidos por pocas personas sin financiación, que puede derivar en riesgos de seguridad en la **cadena de suministro**.
+- Necesidad de **gestionar el cumplimiento de las licencias**, especialmente las de copyleft, en los productos que se distribuyen.

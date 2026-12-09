@@ -1,0 +1,46 @@
+## I.10
+### 5. Ampliación: detalles que suelen preguntarse
+#### 5.1. El Real Decreto 1125/2024
+- Regula la **organización y los instrumentos operativos para la administración digital** de la AGE y sus organismos, y sustituye al RD 806/2014.
+- Los **medios y servicios compartidos** declarados como tales son de uso **obligatorio y sustitutivo** respecto a los medios y servicios particulares de cada departamento (art. 9.2).
+- Prevé órganos de gobernanza digital, como la **Comisión de Estrategia TIC** y las **Comisiones Ministeriales de Administración Digital**, y la planificación mediante planes de acción departamentales.
+#### 5.2. Soluciones del Catálogo de Servicios de Administración Digital
+- **FIRe:** solución de firma que unifica la firma con certificado local y en la nube. Tiene dos componentes: el **servidor/componente central FIRe** y el **API FIRe**, que son bibliotecas integrables en las aplicaciones.
+- **Registro Electrónico Común (REC):** permite presentar escritos dirigidos a la **AGE y a sus organismos públicos** vinculados o dependientes cuando no tienen un procedimiento específico.
+- **Apodera (Registro Electrónico de Apoderamientos):** inscribe y gestiona las **representaciones** que los interesados otorgan a terceros para actuar en su nombre ante la Administración.
+- **Carpeta Ciudadana:** se accede con los sistemas de identificación del art. 9 de la Ley 39/2015, como Cl@ve o un certificado. Muestra notificaciones, registros, expedientes y datos del ciudadano en poder de la Administración.
+- Utilidades para portales y servicios públicos: **PLATA** (plataforma de traducción automática), **OAW** (Observatorio de Accesibilidad Web) y **EGEO**, entre otras.
+#### 5.3. Retos de gestión
+- El uso de **dispositivos móviles** y las estrategias **BYOD** son un reto creciente de seguridad y gestión. Se abordan con soluciones MDM/UEM, contenedores corporativos y políticas de uso.
+- **Integridad referencial:** en una base de datos con una tabla de provincias y otra de municipios que las referencia, una provincia solo puede borrarse si no tiene municipios asociados, salvo que la clave ajena tenga ON DELETE CASCADE.
+
+### 6. Profundización: órganos, servicios comunes y plataformas
+- **Órganos de gobernanza digital en la AGE:**
+  - **Comisión de Estrategia TIC (CETIC, art. 3 del RD 1125/2024):** la preside el **Ministro para la Transformación Digital y de la Función Pública**; la vicepresidencia primera es de la Secretaría de Estado de Función Pública y la segunda, de la de Digitalización e Inteligencia Artificial.
+  - **Comisiones Ministeriales de Administración Digital (CMAD):** una por ministerio, presididas por el Subsecretario.
+  - **Comité de Dirección de las TIC (CDTIC):** presidido por la Dirección de la Agencia, con los responsables TIC de los ministerios.
+  - **Unidades TIC** de los departamentos.
+  - **Agencia Estatal de Administración Digital (AEAD):** la creó la DA 117.ª de la **Ley 22/2021** (PGE 2022); su Estatuto es el **RD 1118/2024** y se constituyó el **21 de febrero de 2025**, cuando se suprimió la **SGAD**. Su **Presidencia** corresponde a la **Secretaría de Estado de Función Pública**, y la gestión ordinaria, a su **Dirección**. Presta los **servicios comunes**.
+- **Cooperación interadministrativa:**
+  - **Comisión Sectorial de Administración Electrónica (CSAE)** (**disposición adicional 9.ª de la Ley 40/2015**), dependiente de la **Conferencia Sectorial de Administración Pública**: órgano técnico de cooperación entre la AGE, las comunidades autónomas y las entidades locales (estas, a través de la FEMP). Sustituye al antiguo Comité Sectorial de la Ley 11/2007;
+  - **convenios** de adhesión a las plataformas de la AGE;
+  - **transferencia de tecnología**: las aplicaciones se ponen a disposición de otras Administraciones a través del **CTT** (arts. 157 y 158 Ley 40/2015).
+- **Servicios comunes y plataformas** (los que la CETIC declara **transversales** son de uso obligatorio y sustitutivo en la AGE, art. 9 del RD 1125/2024, que derogó el RD 806/2014):
+  - **Cl@ve:** identificación con Cl@ve PIN, Cl@ve Permanente, certificados y DNIe, y **Cl@ve Firma** (firma centralizada en la nube);
+  - **@firma**, **TS@** (sellado de tiempo) y **VALIDe** (validación de firmas y certificados);
+  - **Port@firmas** y **AutoFirma**;
+  - **ORVE/SIR** (Sistema de Interconexión de Registros) y **GEISER** (registro como servicio);
+  - **Notific@** y **DEHú**;
+  - **Plataforma de Intermediación de Datos (PID)**, que da efecto al derecho a **no aportar documentos** que ya tiene la Administración (art. 28 Ley 39/2015);
+  - **Red SARA**, red privada que conecta las AAPP y se enlaza con la red europea **TESTA**;
+  - **FACe** (punto general de entrada de facturas) y **FACeB2B**;
+  - **InSide** (expediente y documento electrónico conforme al ENI) y **Archive** (archivo definitivo);
+  - **SIA** (Sistema de Información Administrativa: inventario de procedimientos y servicios);
+  - **DIR3** (directorio común de unidades y oficinas);
+  - **Acc@des** (sistema de acceso a las sedes) y **Pasarela de Pagos**;
+  - **Carpeta Ciudadana**, **@podera** y **Habilit@** (registro de funcionarios habilitados);
+  - **eIDAS Nodo español**, que permite usar identificaciones electrónicas de otros Estados miembros de la UE.
+- **Interoperabilidad europea:**
+  - **Reglamento (UE) 2024/903**, de una Europa Interoperable: crea el **Consejo Europeo de Interoperabilidad** y obliga a hacer **evaluaciones de interoperabilidad**;
+  - **Reglamento (UE) 2018/1724**, de la **Pasarela Digital Única** (Single Digital Gateway), con su sistema técnico **OOTS** («solo una vez»);
+  - **Reglamento (UE) 2024/1183 (eIDAS 2)**, que crea la **Cartera Europea de Identidad Digital** (EUDI Wallet).

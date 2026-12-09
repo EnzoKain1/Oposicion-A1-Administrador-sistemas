@@ -1,0 +1,73 @@
+## I.8
+#### 3.4. Potestad sancionadora y responsabilidad patrimonial (arts. 25 a 37)
+- **Principios de la potestad sancionadora**:
+  - **Legalidad** (art. 25): reconocida por una **norma con rango de ley** y ejercida por el órgano que la tenga atribuida; no se aplica a la potestad **disciplinaria** sobre el personal ni a las relaciones **contractuales**.
+  - **Irretroactividad** (art. 26): se aplican las normas vigentes al cometerse los hechos, salvo las **más favorables** al infractor.
+  - **Tipicidad** (art. 27): solo son infracciones las previstas en una **ley**; **sin aplicación analógica**.
+  - **Responsabilidad** (art. 28): solo pueden sancionarse las personas responsables a título de **dolo o culpa**.
+  - **Proporcionalidad** (art. 29): la infracción no debe resultar más beneficiosa que cumplir la norma. Criterios de graduación: **culpabilidad** o intencionalidad, **continuidad**, **perjuicios causados** y **reincidencia** (más de una infracción de la misma naturaleza en **un año**, declarada por resolución firme).
+  - **Non bis in idem** (art. 31): no se sancionan hechos ya sancionados penal o administrativamente con **identidad de sujeto, hecho y fundamento**.
+- **Prescripción** (art. 30), salvo plazos distintos en la ley:
+  - **Infracciones**: muy graves, **3 años**; graves, **2 años**; leves, **6 meses**.
+  - **Sanciones**: muy graves, **3 años**; graves, **2 años**; leves, **1 año**.
+  - La de las infracciones se cuenta desde su **comisión** (o desde que cesa, si es continuada) y se **interrumpe** al iniciarse el procedimiento con conocimiento del interesado. La de las sanciones, desde que la resolución sea **ejecutable** o venza el plazo para recurrirla.
+- **Responsabilidad patrimonial** (arts. 32 a 37):
+  - Los particulares tienen derecho a ser **indemnizados** por toda **lesión** en sus bienes y derechos derivada del **funcionamiento normal o anormal** de los servicios públicos, salvo **fuerza mayor** o daños que tengan el **deber jurídico de soportar** (**responsabilidad objetiva**).
+  - El daño debe ser **efectivo, evaluable económicamente e individualizado**. No se indemnizan los daños **imprevisibles o inevitables según el estado de la ciencia o la técnica** en el momento en que se produjeron.
+  - Incluye la responsabilidad del **Estado legislador**, por leyes **declaradas inconstitucionales** o **contrarias al Derecho de la UE**, con los requisitos del art. 32.
+  - La reclamación **prescribe al año** desde el hecho o desde que se manifestó el daño (en daños físicos o psíquicos, desde la curación o la fijación de las secuelas).
+  - Se reclama **directamente a la Administración**, que después ejerce de oficio la **acción de regreso** contra su personal en caso de **dolo, culpa o negligencia graves** (art. 36). La cuantía se calcula al **día en que se produjo la lesión**.
+
+#### 3.5. Funcionamiento electrónico y convenios (arts. 38 a 53)
+- **Funcionamiento electrónico** (arts. 38 a 46 bis):
+  - **Sede electrónica**: dirección electrónica de titularidad pública, cuyo titular responde de la integridad, veracidad y actualización de la información.
+  - **Portal de internet**: punto de acceso a la información publicada y a la sede.
+  - **Identificación de las Administraciones**: **sello electrónico** con certificado cualificado y **código seguro de verificación (CSV)**.
+  - **Actuación administrativa automatizada** (art. 41): realizada **íntegramente por medios electrónicos sin intervención directa de un empleado público**. Exige designar previamente el órgano responsable de las especificaciones, la programación, el mantenimiento, la supervisión y la **auditoría** del sistema y de su **código fuente**, y el responsable a efectos de **impugnación**. Se firma con **sello electrónico** o **CSV**.
+  - Otros elementos: **firma del personal** (art. 43), **intercambio de datos en entornos cerrados** (art. 44) y **archivo electrónico** (art. 46).
+  - El art. **46 bis** (RD-ley 14/2019) obliga a ubicar **en la UE** los sistemas del **censo electoral**, los **padrones**, los datos **fiscales**, de **Seguridad Social** y de **salud**, sin transferencias a terceros países salvo **decisión de adecuación**.
+  - La **interoperabilidad** y la **seguridad** se desarrollan en el **ENI** y el **ENS** (art. 156).
+- **Convenios** (arts. 47 a 53):
+  - Son **acuerdos con efectos jurídicos** para un **fin común**, entre Administraciones o con sujetos privados. No lo son los **protocolos generales de actuación** (meras declaraciones de intención sin compromisos exigibles). No pueden tener por objeto prestaciones de **contratos**.
+  - Duración **máxima de cuatro años**, prorrogable hasta **cuatro más**.
+  - En la AGE, son eficaces tras su inscripción en el **Registro Electrónico estatal de Órganos e Instrumentos de Cooperación** y su publicación en el **BOE**.
+
+#### 3.6. La Administración General del Estado (Título I)
+- **Principios y estructura** (art. 54): **desconcentración funcional y territorial**. La AGE comprende la **organización central** (Ministerios y servicios comunes), la **territorial** y la **exterior**.
+- **Órganos** (art. 55):
+  - **Superiores**: **Ministros** y **Secretarios de Estado**.
+  - **Directivos**: **Subsecretarios** y **Secretarios generales**; **Secretarios generales técnicos** y **Directores generales**; **Subdirectores generales**. En la organización territorial, los **Delegados del Gobierno** (rango de **Subsecretario**) y los **Subdelegados** (nivel de **Subdirector general**); en el exterior, los **embajadores** y representantes permanentes.
+  - Todos son **altos cargos** salvo los **Subdirectores generales** y asimilados (Ley 3/2015).
+- **Nombramiento**:
+  - Secretarios de Estado, Subsecretarios, Secretarios generales, Secretarios generales técnicos y Directores generales: por **real decreto** del Consejo de Ministros.
+  - **Subsecretarios, Secretarios generales técnicos y Directores generales**: entre **funcionarios de carrera del subgrupo A1**. Para los Directores generales cabe excepción motivada en el real decreto de estructura.
+  - **Subdirectores generales**: por el **Ministro o Secretario de Estado**, entre funcionarios **A1**.
+- **Ministerios** (art. 57 y ss.):
+  - El **Ministro** es el jefe superior del departamento.
+  - La **Subsecretaría** asume la jefatura de los **servicios comunes** e integra la **Secretaría General Técnica**.
+  - Las **Secretarías de Estado** dirigen sus Direcciones Generales.
+  - Las **Direcciones Generales** gestionan áreas homogéneas y se organizan en **Subdirecciones Generales**.
+  - La estructura de cada departamento se aprueba por **real decreto**.
+- **Organización territorial** (arts. 69 a 80): los **Delegados del Gobierno** representan al Gobierno en cada comunidad autónoma y dirigen la AGE en ella; se nombran por **real decreto** a propuesta del Presidente. Los **Subdelegados** en cada provincia los nombra el Delegado por **libre designación** entre funcionarios **A1**.
+- **Exterior**: embajadas, representaciones permanentes y **oficinas consulares** (Ley 2/2014, de la Acción y del Servicio Exterior del Estado).
+
+#### 3.7. Sector público institucional y relaciones interadministrativas (Títulos II y III)
+- **Sector público institucional estatal** (art. 84):
+  - **Organismos públicos**:
+  - **Organismos autónomos** (art. 98): actividades **propias de la Administración** (fomento, prestaciones, servicios públicos); régimen de **Derecho administrativo**.
+  - **Entidades públicas empresariales** (art. 103): financiadas mayoritariamente con **ingresos de mercado**; régimen de **Derecho privado**, salvo en la formación de su voluntad y el ejercicio de potestades.
+  - **Agencias estatales**: suprimidas por la Ley 40/2015 y **reintroducidas** por la **Ley 11/2020** (arts. 108 bis a sexies).
+  - **Autoridades administrativas independientes** (art. 109): **regulación o supervisión** con **independencia funcional** (CNMC, Consejo de Transparencia, AEPD, AIReF, AESIA).
+  - **Sociedades mercantiles estatales** (art. 111): participación de la AGE **superior al 50 %**; **sin ejercicio de autoridad pública**.
+  - **Consorcios** (art. 118): entre varias Administraciones, o con entidades privadas, para actividades de interés común.
+  - **Fundaciones del sector público** (art. 128).
+  - **Fondos sin personalidad jurídica** (art. 137).
+  - **Universidades públicas no transferidas**.
+- **Creación y control**: los organismos públicos se crean por **ley** (art. 91), con un **plan de actuación** previo. Están sometidos al **control de eficacia** del Ministerio de adscripción y a la **supervisión continua** de Hacienda, a través de la IGAE (art. 85). Se inscriben en el **INVENTE** (art. 82). Los **medios propios** (art. 86) reciben **encargos** conforme a la Ley 9/2017.
+- **Relaciones interadministrativas** (arts. 140 a 158):
+  - **Principios**: **lealtad institucional**, respeto a las competencias, **colaboración**, **cooperación** (compromisos voluntarios para una acción común), **coordinación** (la AGE garantiza la coherencia de las actuaciones), eficiencia, responsabilidad, igualdad de derechos y solidaridad interterritorial.
+  - **Órganos de cooperación**:
+  - **Conferencia de Presidentes** (art. 146).
+  - **Conferencias Sectoriales** (art. 147): el Ministro del ramo y los consejeros autonómicos; adoptan **acuerdos**, obligatorios para quienes votan a favor, y **recomendaciones**.
+  - **Comisiones Bilaterales de Cooperación** (art. 153) y **Comisiones Territoriales de Coordinación** (art. 154).
+  - **Técnicas de colaboración**: suministro de información, **asistencia y auxilio**, sistemas de información y plataformas comunes, y **reutilización de sistemas y aplicaciones** a través del **Centro de Transferencia de Tecnología** (art. 157).

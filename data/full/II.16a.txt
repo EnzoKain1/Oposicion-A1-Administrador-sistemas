@@ -1,0 +1,107 @@
+## II.16
+### 1. Sistemas de gestión documental
+#### 1.1. Conceptos
+- **Documento**: información de cualquier naturaleza registrada en un soporte, producida o recibida por una organización en el ejercicio de sus actividades. El **documento electrónico** es la información de cualquier naturaleza en forma electrónica, archivada en un soporte electrónico según un formato determinado y susceptible de identificación y tratamiento diferenciado (Ley 39/2015 y NTI). Un **documento administrativo electrónico** debe contener la información, los datos de identificación, una referencia temporal, los **metadatos mínimos** y las **firmas** electrónicas que correspondan (art. 26 de la Ley 39/2015).
+- **Gestión documental**: conjunto de **normas, técnicas, procesos y herramientas** que permiten gestionar de forma eficiente y sistemática el **ciclo de vida de los documentos**: su **creación o captura**, **clasificación**, **descripción**, **almacenamiento**, **acceso**, **uso**, **conservación** y, en su caso, **eliminación** o **transferencia** al archivo, garantizando su **autenticidad, integridad, fiabilidad y disponibilidad**.
+- **Sistema de gestión documental** (*Document Management System*, **DMS**): sistema informático que soporta estas funciones. En un sentido más amplio, **gestión de contenidos empresariales** (*Enterprise Content Management*, **ECM**), hoy también denominada **servicios de contenido** (*Content Services*, según Gartner), abarca la gestión de **todo tipo de contenido** no estructurado de la organización (documentos, imágenes, correos, registros, contenido web, multimedia) a lo largo de su ciclo de vida, integrado con los procesos de negocio.
+- **Gestión de documentos de archivo** (*Records Management*): gestión de los documentos que constituyen **evidencia** de las actividades de la organización, con especial atención a su valor probatorio, a su **conservación** y a la aplicación de los **calendarios de conservación** (selección, transferencia y eliminación).
+
+#### 1.2. Funcionalidades de un sistema de gestión documental
+- **Captura e ingreso** de los documentos desde diversas fuentes: creación desde aplicaciones ofimáticas, **digitalización** (escaneado) de los documentos en papel con reconocimiento óptico de caracteres (**OCR**) y extracción automática de datos (**ICR**, **IDP**, *Intelligent Document Processing* con IA), importación de correos electrónicos y ficheros, captura desde las aplicaciones de negocio mediante API.
+- **Indexación y metadatos**: asociación a cada documento de **metadatos** descriptivos (título, autor, fecha, tipo documental, asunto, expediente, clasificación, nivel de acceso) que permiten su **identificación**, **búsqueda** y **gestión**, de forma manual o automática.
+- **Clasificación** según un **cuadro de clasificación** (estructura jerárquica basada en las funciones y actividades de la organización) y agrupación en **expedientes**.
+- **Almacenamiento** en un **repositorio** seguro y centralizado (base de datos para los metadatos y sistema de ficheros o almacenamiento de objetos para los contenidos), con gestión de los **formatos**.
+- **Control de versiones**: registro de las sucesivas **versiones** de un documento, con posibilidad de consultarlas y recuperarlas; mecanismos de **bloqueo** (***check-out*** y ***check-in***) para evitar las modificaciones simultáneas.
+- **Búsqueda y recuperación**: por metadatos, por **texto completo** (en el contenido indexado) y por facetas; búsqueda **semántica** con IA.
+- **Control de acceso y seguridad**: permisos por usuarios, grupos y roles a nivel de carpeta y de documento, **cifrado**, registro de **auditoría** de todas las acciones (quién accedió o modificó qué y cuándo), integración con el directorio corporativo, protección de la información (**IRM**).
+- **Flujos de trabajo** (*workflow*) para la revisión, aprobación, firma y distribución de los documentos.
+- **Firma electrónica** e integración con las plataformas de firma y de **sellado de tiempo**.
+- **Colaboración**: edición compartida, comentarios, notificaciones, compartición con usuarios internos y externos.
+- **Gestión del ciclo de vida y de la conservación**: aplicación de las **políticas de conservación** y de los **calendarios** (plazos de conservación y de eliminación), **retención legal** (*legal hold*), **transferencia** al archivo y **eliminación** segura y documentada.
+- **Preservación a largo plazo**: uso de **formatos** adecuados para la conservación (**PDF/A**, ISO 19005), migración de formatos y renovación de las firmas (**firma longeva**) para mantener su validez en el tiempo.
+- **Integración** con las aplicaciones de gestión, el correo, las herramientas ofimáticas y de colaboración, mediante API y estándares como **CMIS**.
+
+#### 1.3. Normas y estándares
+- **ISO 15489-1:2016** (*Información y documentación – Gestión de documentos*): norma de referencia internacional, que establece los **conceptos y principios** para la creación, captura y gestión de los documentos. Define las **características** de un documento fiable: **autenticidad** (es lo que afirma ser, ha sido creado o enviado por quien afirma y en el momento que afirma), **fiabilidad** (su contenido es una representación completa y exacta de las actividades que testimonia), **integridad** (está completo y sin alterar) y **disponibilidad** (puede ser localizado, recuperado, presentado e interpretado).
+- **ISO 30300** y **30301**: **sistemas de gestión para los documentos** (fundamentos y vocabulario, y requisitos), que permiten implantar y **certificar** un sistema de gestión documental con la estructura de los sistemas de gestión ISO.
+- **ISO 23081**: **metadatos** para la gestión de documentos.
+- **ISO 14721** (**OAIS**, *Open Archival Information System*): modelo de referencia para los **sistemas de archivo** de preservación digital a largo plazo, con los paquetes de información de **envío** (SIP), de **archivo** (AIP) y de **difusión** (DIP).
+- **ISO 16175** (requisitos funcionales de los sistemas de gestión de documentos) y el modelo europeo **MoReq2010** (*Model Requirements for the Management of Electronic Records*).
+- **ISO 19005** (**PDF/A**: subconjunto de PDF para el archivo a largo plazo, sin dependencias externas, con las fuentes incrustadas), **ISO 32000** (PDF).
+- **CMIS** (*Content Management Interoperability Services*, estándar de **OASIS**): interfaz y modelo de datos estándar para la **interoperabilidad** entre los gestores documentales de distintos fabricantes, con enlaces a servicios web y REST/JSON.
+- **ODF** (ISO/IEC 26300) y **OOXML** (ISO/IEC 29500) para los documentos ofimáticos.
+
+#### 1.4. La gestión documental en la Administración española
+**Marco normativo**:
+- **Ley 39/2015**: **documentos administrativos electrónicos** (art. 26), **copias auténticas** (art. 27), **expediente administrativo electrónico** (art. 70: conjunto ordenado de documentos y actuaciones, con un **índice electrónico** foliado y firmado) y obligación de mantener un **archivo electrónico único** de los documentos de los procedimientos finalizados (art. 17), en un formato que garantice la autenticidad, la integridad y la conservación.
+- **Ley 40/2015** (art. 46): los documentos se conservarán en soportes electrónicos y en un formato que permita garantizar su autenticidad, integridad y conservación, y las medidas de seguridad del **ENS**.
+- **Real Decreto 203/2021**: regula el **archivo electrónico**, el documento y el expediente electrónicos, la **digitalización** y las **copias auténticas**.
+- **Ley 16/1985 del Patrimonio Histórico Español** y **Real Decreto 1708/2011**, que establece el **Sistema Español de Archivos** y regula el sistema de archivos de la AGE, con las **Comisiones Calificadoras de Documentos Administrativos** y la **Comisión Superior Calificadora de Documentos Administrativos**, que aprueban los **calendarios de conservación** y la **eliminación** de los documentos.
+- **Esquema Nacional de Interoperabilidad** (RD 4/2010), capítulo X, sobre la **recuperación y conservación del documento electrónico**, y sus **Normas Técnicas de Interoperabilidad**:
+  - **NTI de Documento electrónico**: componentes del documento electrónico (**contenido**, **firma** electrónica y **metadatos mínimos obligatorios**: versión de la NTI, **identificador**, **órgano**, **fecha de captura**, **origen** (ciudadano o Administración), **estado de elaboración**, **formato**, **tipo documental**, **tipo de firma**) y su estructura para el intercambio (formato **XML** conforme a un esquema XSD; o el fichero de contenido con sus metadatos).
+  - **NTI de Expediente electrónico**: componentes del expediente (**documentos**, **índice electrónico** firmado que garantiza su integridad, **firma** del índice y **metadatos**: identificador, órgano, fechas de apertura, clasificación, estado, interesados, tipo de firma) y su intercambio.
+  - **NTI de Digitalización de documentos**: requisitos de las **imágenes electrónicas** obtenidas al digitalizar documentos en papel: formatos (**PDF**, **PDF/A**, **PNG**, **JPEG**, **TIFF**), **resolución mínima de 200 píxeles por pulgada**, fidelidad al original, metadatos y firma de la imagen.
+  - **NTI de Procedimientos de copiado auténtico y conversión** entre documentos electrónicos.
+  - **NTI de Política de gestión de documentos electrónicos**: cada organización debe aprobar una **política de gestión de documentos electrónicos** que defina los procesos de gestión (captura, registro, clasificación, descripción, acceso, calificación —valoración, dictamen de la autoridad calificadora, transferencia, eliminación—, conservación y destrucción), los actores y responsables, la formación, la supervisión y la auditoría.
+  - **NTI de Política de firma electrónica y de certificados**, **Catálogo de estándares** (formatos admitidos), **Modelo de datos para el intercambio de asientos entre las entidades registrales** (**SICRES 3.0**) y **NTI de Reutilización de recursos de información**.
+  - **Esquema de Metadatos para la Gestión del Documento Electrónico** (**e-EMGDE**), que desarrolla los metadatos complementarios de gestión documental.
+- **Modelo de Política de gestión de documentos electrónicos** de la AGE y guías de aplicación de las NTI.
+
+**Servicios comunes de la AGE para la gestión documental** (disponibles en el **Centro de Transferencia de Tecnología**):
+- **InSide** (*Infraestructura y Sistemas de Documentación Electrónica*): sistema para la **gestión de documentos y expedientes electrónicos conforme al ENI**, que permite generar, validar, almacenar, firmar e intercambiar documentos y expedientes electrónicos (incluida la remisión de expedientes a los órganos judiciales, a través de la **Plataforma de Remisión de Expedientes**).
+- **Archive**: aplicación web de **archivo definitivo** de expedientes y documentos electrónicos, que cumple la normativa de archivo y las NTI, con funciones de transferencia, conservación, calificación y eliminación.
+- **GEISER** (*Gestión Integrada de Servicios de Registro*) y **ORVE** (Oficina de Registro Virtual): registro electrónico con **digitalización** de los documentos presentados en papel e intercambio de los asientos por el **SIR** (*Sistema de Interconexión de Registros*).
+- **Gestión de expedientes** (soluciones de tramitación reutilizables del CTT), **Portafirmas** (firma electrónica de documentos por los empleados públicos), **Notific@** y la **DEHú** (notificaciones), **CSV** (verificación de documentos mediante el **código seguro de verificación**).
+
+**Productos de gestión documental y ECM**: comerciales, como **OpenText** (Documentum, Content Suite), **Microsoft SharePoint** y Microsoft 365, **IBM FileNet**, **Hyland** (OnBase, y **Alfresco**, que también tiene versión comunitaria), Box; de código abierto, **Alfresco Community**, **Nuxeo**, Mayan EDMS, OpenKM; y para el archivo, **Archivematica** y **AtoM** (preservación y descripción archivística).
+
+### 2. Sistemas de gestión de contenidos
+#### 2.1. Concepto
+Un **sistema de gestión de contenidos** (*Content Management System*, **CMS**) es una aplicación que permite **crear, editar, organizar, publicar y mantener** el **contenido** de un sitio web (o de otros canales) de forma sencilla, sin necesidad de conocimientos técnicos de programación, **separando el contenido de su presentación** (que se define mediante **plantillas** o **temas**). Facilita la **gestión descentralizada** del contenido por distintos autores con un control de su calidad y coherencia.
+
+#### 2.2. Funcionalidades
+- **Creación y edición** de contenidos mediante **editores visuales** (WYSIWYG) o por bloques, con imágenes, vídeos y documentos.
+- **Gestión de la estructura** del sitio y de la **navegación** (menús, taxonomías, categorías, etiquetas).
+- **Plantillas** y **temas** que definen el diseño y la presentación, de forma coherente en todo el sitio y **adaptable** a los dispositivos.
+- **Flujos de trabajo editoriales**: redacción, revisión, aprobación y **publicación** (incluida la **programada** y la **caducidad** de los contenidos).
+- **Gestión de usuarios, roles y permisos** (administrador, editor, autor, colaborador).
+- **Control de versiones** de los contenidos.
+- **Gestión de recursos multimedia** (*Digital Asset Management*, DAM).
+- **Multilingüismo** (fundamental en la Administración, con las lenguas cooficiales).
+- **Búsqueda** interna.
+- **SEO**: URL amigables, metadatos, mapas del sitio.
+- **Accesibilidad** (cumplimiento de WCAG y del RD 1112/2018).
+- **Extensibilidad** mediante **módulos** o **complementos** (*plugins*): formularios, comercio electrónico, foros, encuestas, calendarios.
+- **Sindicación** de contenidos (RSS), integración con las redes sociales.
+- **Analítica** del uso y **personalización** de los contenidos según el usuario.
+
+#### 2.3. Tipos de CMS
+- **Tradicionales o acoplados** (*coupled*): el mismo sistema gestiona el contenido (*back-end*) y genera las páginas que se muestran (*front-end*). Ejemplos de código abierto: **WordPress** (el más utilizado del mundo, en una gran parte de los sitios web; escrito en PHP), **Drupal** (muy flexible y robusto, muy usado en la Administración y en grandes portales), **Joomla**, **Liferay** (portal empresarial en Java), **Plone**, **TYPO3**. Comerciales: **Adobe Experience Manager**, **Sitecore**, OpenText.
+- **Desacoplados** (*headless* o "sin cabeza"): solo gestionan el **contenido** y lo exponen mediante **API** (REST o GraphQL), para que lo consuman distintos *front-end* (web, aplicaciones móviles, quioscos, asistentes de voz): arquitectura **omnicanal**. Ejemplos: **Strapi**, Contentful, Sanity, Directus; y los CMS tradicionales en modo *headless* (Drupal, WordPress con su API).
+- **Generadores de sitios estáticos** (Hugo, Jekyll, Eleventy) y la arquitectura **Jamstack**: las páginas se generan previamente y se sirven desde una CDN, con gran rendimiento y seguridad.
+- **Gestores de portales** (portales del empleado, intranets, con personalización y SSO) y **plataformas de experiencia digital** (*Digital Experience Platforms*, DXP), que integran CMS, personalización, comercio y analítica.
+- **CMS especializados**: de **formación** (LMS, como **Moodle**), de **wikis** (MediaWiki, Confluence), de **comercio electrónico** (Magento/Adobe Commerce, PrestaShop, WooCommerce), de **blogs**, de **repositorios institucionales** (DSpace).
+
+**Aspectos de seguridad**: los CMS son un objetivo frecuente de los ataques, por lo que es fundamental mantener **actualizados** el núcleo y los complementos, limitar los complementos a los necesarios y de fuentes fiables, aplicar el **bastionado** (guías del CCN), proteger el acceso de administración (MFA) y usar cortafuegos de aplicaciones web.
+
+En la **Administración**, los portales y sedes deben cumplir los requisitos de **accesibilidad**, **multilingüismo**, **transparencia** y **seguridad**, y la **Guía de Comunicación Digital para la AGE** establece criterios comunes de diseño, contenidos y gestión de los sitios web (identidad visual, dominios **.gob.es**, estructura, accesibilidad, redes sociales).
+
+### 3. Sindicación de contenidos
+#### 3.1. Concepto
+La **sindicación de contenidos** (*web syndication*) es la **redifusión** del contenido de un sitio web para que pueda ser **consumido desde otros sitios o aplicaciones**. El sitio publica un **canal** o **fuente** (*feed*): un fichero en formato **XML** (o JSON), con una URL fija, que contiene un **resumen estructurado** de sus **contenidos más recientes** (título, enlace, resumen, fecha, autor). Los usuarios se **suscriben** a las fuentes que les interesan mediante un **agregador** o **lector de fuentes** (*feed reader*), que las consulta periódicamente y les muestra las **novedades** de todas ellas en un único lugar, sin necesidad de visitar cada sitio.
+
+**Ventajas**: el usuario recibe la información de forma **automática** y **centralizada**, sin necesidad de facilitar su correo electrónico (privacidad) y sin publicidad ni algoritmos de terceros; el editor **difunde** sus contenidos y puede **integrarlos** en otros sitios; facilita la **automatización** (integración de noticias en portales, notificaciones, publicación de ***podcasts***).
+
+#### 3.2. Formatos
+- **RSS**: con varias versiones y significados de las siglas:
+  - **RSS 0.9x** (Netscape, 1999, *Rich Site Summary*).
+  - **RSS 1.0** (*RDF Site Summary*, 2000): basado en **RDF**, de la web semántica.
+  - **RSS 2.0** (*Really Simple Syndication*, **2002**, Dave Winer; mantenido por el **RSS Advisory Board** y publicado bajo licencia de Harvard): el más utilizado. Estructura: elemento raíz `<rss version="2.0">`, un `<channel>` con su título (`<title>`), enlace (`<link>`), descripción (`<description>`), idioma y fecha, y varios `<item>` (elementos o entradas), cada uno con `<title>`, `<link>`, `<description>`, `<pubDate>`, `<guid>` (identificador único), `<author>`, `<category>` y `<enclosure>` (fichero adjunto, como el audio de un *podcast*).
+- **Atom**: formato desarrollado por el **IETF** para superar las ambigüedades de RSS, normalizado como **RFC 4287** (*Atom Syndication Format*, **2005**), con el protocolo complementario **AtomPub** (*Atom Publishing Protocol*, **RFC 5023**) para **publicar y editar** contenidos en la web. Elementos: `<feed>` (con `<title>`, `<id>`, `<updated>`, `<author>`, `<link>`) y `<entry>` (entradas con `<title>`, `<id>`, `<updated>`, `<summary>`, `<content>`, `<link>`). Es más riguroso: exige identificadores únicos y fechas de actualización, distingue los tipos de contenido (texto, HTML, XHTML) y admite espacios de nombres.
+- **JSON Feed** (2017): alternativa equivalente en formato JSON.
+- **Descubrimiento automático**: los sitios indican la existencia de sus fuentes en la cabecera HTML (`<link rel="alternate" type="application/rss+xml" href="...">`), y se representan con el icono naranja característico.
+- **Lectores y agregadores**: Feedly, Inoreader, NetNewsWire, Thunderbird; plataformas de *podcasts*; servicios de automatización.
+- **Protocolos de notificación en tiempo real**: **WebSub** (antes PubSubHubbub, recomendación del W3C), que avisa a los suscriptores en cuanto hay contenido nuevo sin necesidad de consultar periódicamente.
+- **OPML** (*Outline Processor Markup Language*): formato XML para **exportar e importar listas de suscripciones** entre lectores.
+
+**Usos en la Administración**: el **BOE** ofrece fuentes RSS de sus secciones y de las disposiciones; los portales de las Administraciones publican **noticias**, **convocatorias** (empleo público, becas, subvenciones —la **Base de Datos Nacional de Subvenciones**—), **licitaciones** (la **Plataforma de Contratación del Sector Público** ofrece fuentes **Atom** con las licitaciones como datos abiertos) y **datos abiertos** (catálogo de datos.gob.es).

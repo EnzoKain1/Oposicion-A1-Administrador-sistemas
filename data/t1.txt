@@ -1,0 +1,158 @@
+## I.1 | 1 | La Constitución Española de 1978. Derechos y deberes fundamentales. Su garantía y suspensión. La Corona: funciones constitucionales del Rey.
+### Aprobación y estructura
+- Aprobada por las Cortes el 31/10/1978, ratificada en **referéndum el 6/12/1978**, sancionada el 27/12 y publicada y en vigor el **29/12/1978**.
+- Preámbulo, **Título Preliminar + 10 títulos**, **169 artículos**, 4 disposiciones adicionales, 9 transitorias, 1 derogatoria y 1 final.
+- Art. 1: España es un **Estado social y democrático de Derecho**. Valores superiores: libertad, justicia, igualdad y pluralismo político. Forma política: **Monarquía parlamentaria**.
+### Derechos y deberes (Título I)
+- Capítulo I: españoles y extranjeros. Mayoría de edad a los **18 años** (art. 12).
+- Capítulo II: art. 14 (igualdad), Sección 1ª **derechos fundamentales y libertades públicas** (arts. 15-29) y Sección 2ª derechos y deberes de los ciudadanos (arts. 30-38).
+- Capítulo III: **principios rectores** de la política social y económica (arts. 39-52). Solo se alegan ante los tribunales según las leyes que los desarrollen.
+### Garantías y suspensión
+- Art. 53: los derechos del Capítulo II vinculan a todos los poderes; solo por **ley** (que respete su contenido esencial) puede regularse su ejercicio.
+- Art. 53.2: procedimiento **preferente y sumario** ante los tribunales ordinarios y **recurso de amparo** ante el TC (art. 14, Sección 1ª y objeción de conciencia).
+- Art. 54: **Defensor del Pueblo**. Art. 55: **suspensión** de derechos en los estados de **excepción y sitio** (no en el de alarma), y suspensión individual por terrorismo.
+### La Corona (Título II, arts. 56-65)
+- El Rey es el **Jefe del Estado**, símbolo de su unidad y permanencia. Su persona es **inviolable** y no está sujeta a responsabilidad; sus actos han de ser **refrendados** (art. 64) por el Presidente del Gobierno o los ministros.
+- Art. 62: sancionar y promulgar las leyes; convocar y disolver las Cortes y convocar elecciones; convocar referéndum; proponer candidato a Presidente del Gobierno; nombrar y separar a los miembros del Gobierno a propuesta del Presidente; expedir decretos del Consejo de Ministros; mando supremo de las Fuerzas Armadas; ejercer el derecho de gracia (sin indultos generales); Alto Patronazgo de las Reales Academias.
+- Art. 63: acredita a los embajadores; manifiesta el consentimiento del Estado en los tratados; declara la guerra y hace la paz previa autorización de las Cortes.
+- Sucesión: orden regular de primogenitura y representación (art. 57).
+
+## I.2 | 1 | Las Cortes Generales: atribuciones del Congreso de los Diputados y del Senado. El Tribunal Constitucional: composición y atribuciones. El Defensor del Pueblo.
+### Cortes Generales (Título III)
+- Representan al pueblo español; **bicamerales**: Congreso y Senado. Ejercen la potestad legislativa, aprueban los Presupuestos y controlan al Gobierno (art. 66).
+- **Congreso**: entre **300 y 400** diputados (la LOREG fija 350), circunscripción provincial, sistema proporcional, **4 años**.
+- **Senado**: cámara de **representación territorial**; senadores elegidos por provincia más los designados por las CCAA.
+- Competencias propias del Congreso: **investidura**, **moción de censura**, **cuestión de confianza** y **convalidación de decretos-ley**. El Senado: autorizar las medidas del art. 155.
+- Leyes orgánicas: mayoría absoluta del Congreso en votación final (art. 81). Iniciativa legislativa popular: 500.000 firmas (art. 87.3).
+- Decretos legislativos: delegación de las Cortes al Gobierno (arts. 82-85).
+### Tribunal Constitucional (Título IX, arts. 159-165)
+- **12 magistrados**: 4 a propuesta del Congreso y 4 del Senado (por **3/5**), 2 del Gobierno y 2 del CGPJ. Mandato de **9 años**, renovación por **tercios cada 3 años**.
+- Competencias: recurso y cuestión de **inconstitucionalidad**, recurso de **amparo**, **conflictos de competencia** y control previo de tratados.
+- Legitimados para el recurso de inconstitucionalidad: Presidente del Gobierno, Defensor del Pueblo, **50 diputados**, **50 senadores** y órganos de las CCAA.
+### Defensor del Pueblo
+- Alto comisionado de las Cortes para la defensa de los derechos del Título I (art. 54; **LO 3/1981**).
+- Elegido por las Cortes por **3/5** de cada Cámara para **5 años**. Puede interponer recurso de inconstitucionalidad y de amparo.
+
+## I.3 | 1 | El Gobierno: composición, nombramiento y cese. Las funciones del Gobierno. Relaciones entre el Gobierno y las Cortes Generales.
+### Composición y funciones
+- Título IV CE (arts. 97-107) y **Ley 50/1997, del Gobierno**.
+- Composición (art. 98): **Presidente**, Vicepresidentes en su caso, **Ministros** y demás miembros que establezca la ley.
+- Funciones (art. 97): dirige la **política interior y exterior**, la **Administración civil y militar** y la **defensa del Estado**; ejerce la **función ejecutiva** y la **potestad reglamentaria**.
+### Nombramiento y cese
+- Investidura (art. 99): el Rey propone candidato tras consultar a los grupos; el Congreso lo elige por **mayoría absoluta** en primera votación o **simple** en una segunda (48 horas después). Si en **2 meses** desde la primera votación nadie obtiene la confianza, el Rey disuelve las Cortes.
+- Los ministros los nombra y separa el Rey a propuesta del Presidente (art. 100).
+- Cese (art. 101): tras elecciones generales, por pérdida de la confianza parlamentaria y por dimisión o fallecimiento del Presidente. El Gobierno cesante sigue **en funciones**.
+### Relaciones con las Cortes (Título V)
+- El Gobierno responde **solidariamente** ante el Congreso (art. 108).
+- Instrumentos de control: preguntas e **interpelaciones** (art. 111), comisiones de investigación.
+- **Cuestión de confianza** (art. 112): la plantea el Presidente; se otorga por mayoría simple.
+- **Moción de censura** (art. 113): 1/10 de los diputados con candidato; mayoría absoluta; mociones alternativas en los 2 primeros días.
+- **Decretos-leyes** (art. 86): extraordinaria y urgente necesidad; convalidación en 30 días.
+- Disolución anticipada (art. 115): la decide el Presidente, salvo con una moción de censura en trámite.
+
+## I.4 | 2 | La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno. La Agenda 2030 y los Objetivos de Desarrollo Sostenible.
+### Ley 19/2013
+- Tres ejes: **publicidad activa**, **derecho de acceso** a la información pública y **buen gobierno**.
+- Publicidad activa: información institucional, organizativa, de planificación, jurídica, económica, presupuestaria y estadística, publicada en sedes y en el **Portal de la Transparencia**.
+- La solicitud de acceso **no necesita motivarse** (art. 17.3).
+- Plazo para resolver: **1 mes**, ampliable otro mes (art. 20.1). Silencio: **desestimatorio** (art. 20.4).
+- Límites del art. 14: seguridad nacional, defensa, relaciones exteriores, seguridad pública, prevención de ilícitos, intereses económicos y comerciales, secreto profesional, propiedad intelectual y protección del medio ambiente, entre otros; además, protección de datos (art. 15).
+- Reclamación ante el **Consejo de Transparencia y Buen Gobierno**: potestativa y previa al contencioso, en **1 mes** (art. 24).
+### Agenda 2030
+- Aprobada por la Asamblea General de la **ONU en septiembre de 2015**.
+- **17 Objetivos de Desarrollo Sostenible** y **169 metas**.
+- Las «5 P»: personas, planeta, prosperidad, paz y alianzas (partnership).
+- Los ODS **no son jurídicamente obligatorios**; cada país los aplica mediante sus propias estrategias y rinde cuentas en el Foro Político de Alto Nivel.
+- Ejemplos: ODS 1 fin de la pobreza, ODS 4 educación de calidad, ODS 5 igualdad de género, ODS 9 industria, innovación e infraestructura, ODS 13 acción por el clima, ODS 16 paz, justicia e instituciones sólidas.
+
+## I.5 | 2 | Políticas de igualdad y contra la violencia de género. Políticas de igualdad de trato y no discriminación de las personas LGTBI. Discapacidad y dependencia: régimen jurídico.
+### Igualdad y violencia de género
+- **LO 3/2007**, igualdad efectiva de mujeres y hombres: composición equilibrada (ningún sexo **por encima del 60% ni por debajo del 40%**), informe de impacto de género (art. 19), planes de igualdad.
+- **LO 1/2004**: medidas de protección integral contra la violencia de género (derechos laborales y de Seguridad Social de las víctimas, tutela institucional y judicial).
+### Igualdad de trato y LGTBI
+- **Ley 15/2022**: igualdad de trato y no discriminación; crea la **Autoridad Independiente para la Igualdad de Trato y la No Discriminación**.
+- **Ley 4/2023**: igualdad real y efectiva de las personas trans y garantía de los derechos de las personas LGTBI.
+### Discapacidad
+- **RDL 1/2013**: Ley General de derechos de las personas con discapacidad y de su inclusión social. Se considera persona con discapacidad a quien tiene reconocido un grado **igual o superior al 33%**.
+- Referente internacional: **Convención de la ONU de 2006** sobre los derechos de las personas con discapacidad.
+- Empleo público (TREBEP, art. 59): reserva de al menos el **7%** de las plazas, con un **2%** para discapacidad intelectual.
+### Dependencia
+- **Ley 39/2006**, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia; crea el **Sistema para la Autonomía y Atención a la Dependencia (SAAD)**.
+- Grados (art. 26): **Grado I, dependencia moderada**; **Grado II, dependencia severa**; **Grado III, gran dependencia**.
+- Prestaciones: servicios (teleasistencia, ayuda a domicilio, centros de día y de noche, atención residencial) y prestaciones económicas.
+
+## I.6 | 5 | La sociedad de la información. La Agenda Digital para España. Identidad y firma electrónica: régimen jurídico. Reglamento eIDAS. El DNI electrónico.
+### Sociedad de la información
+- **Ley 34/2002 (LSSI)**: servicios de la sociedad de la información y comercio electrónico. Obliga a los prestadores a identificarse en su web, regula las comunicaciones comerciales y las cookies.
+- Agenda digital: la estrategia **España Digital 2025**, actualizada como **España Digital 2026**, con ejes como conectividad, 5G, competencias digitales, ciberseguridad, transformación digital del sector público y economía del dato e IA.
+### eIDAS y firma electrónica
+- **Reglamento (UE) 910/2014** (eIDAS), modificado por el **2024/1183** (cartera europea de identidad digital). En España, **Ley 6/2020** de servicios electrónicos de confianza.
+- Firma simple, **avanzada** y **cualificada**. Solo la cualificada equivale a la manuscrita (art. 25.2).
+- Cualificada = avanzada + **certificado cualificado** + **dispositivo cualificado** de creación de firma.
+- **Sello electrónico** para personas jurídicas; **sello de tiempo** para acreditar la fecha.
+- Certificados **X.509**; revocación por **CRL** y **OCSP**. Formatos XAdES, PAdES y CAdES. Vigencia máxima de los certificados cualificados: **5 años** (Ley 6/2020).
+### DNI electrónico
+- Tarjeta de **policarbonato** con chip que contiene certificados de **autenticación** y de **firma**.
+- El DNIe 3.0 y 4.0 incorporan **NFC** para usarlo con el móvil. Los certificados los emite la Dirección General de la Policía.
+
+## I.7 | 4 | La protección de datos personales y su régimen jurídico: principios, derechos, responsable y encargado del tratamiento, delegado y autoridades de protección de datos. Derechos digitales. Reglamento europeo de Inteligencia Artificial y adaptación del ordenamiento jurídico español al mismo.
+### RGPD y LOPDGDD
+- **Reglamento (UE) 2016/679** (RGPD), aplicable desde el 25/05/2018. En España, **LO 3/2018** (LOPDGDD).
+- Principios (art. 5): licitud, lealtad y transparencia; limitación de la finalidad; **minimización**; exactitud; limitación del plazo de conservación; integridad y confidencialidad; **responsabilidad proactiva**.
+- Derechos: acceso, rectificación, supresión, limitación, **portabilidad**, oposición y a no ser objeto de decisiones automatizadas. Respuesta en **1 mes**, prorrogable 2.
+- **Responsable**: decide fines y medios. **Encargado**: trata datos por cuenta del responsable, con un contrato (art. 28).
+- **DPD** obligatorio en organismos públicos (art. 37). **EIPD** si hay alto riesgo (art. 35). Brechas: aviso a la autoridad en **72 horas**.
+- Autoridades: **AEPD** y autonómicas; a nivel europeo, el Comité Europeo de Protección de Datos. Multas de hasta 20 M€ o el 4%.
+- Edad de consentimiento de menores: **14 años**.
+### Derechos digitales (Título X LOPDGDD)
+- Neutralidad de Internet, acceso universal, seguridad digital, educación digital, **derecho al olvido** en buscadores y redes sociales, portabilidad en redes sociales, **testamento digital**, **desconexión digital** e intimidad frente a dispositivos de videovigilancia y geolocalización en el trabajo.
+### Reglamento de IA
+- **Reglamento (UE) 2024/1689**, en vigor desde el 1/08/2024 con aplicación escalonada (prohibiciones desde el 2/02/2025).
+- Riesgo **inaceptable** (prohibido: puntuación social, manipulación), **alto** (evaluación de conformidad, supervisión humana), **limitado** (transparencia: chatbots, deep fakes) y **mínimo**.
+- En España supervisa la **AESIA** (A Coruña). Multas de hasta 35 M€ o el 7%.
+
+## I.8 | 3 | Las leyes de Procedimiento Administrativo Común de las Administraciones Públicas y de Régimen Jurídico del Sector Público. El texto refundido del Estatuto Básico del Empleado Público.
+### Ley 39/2015
+- Obligados a relacionarse electrónicamente (art. 14.2): personas jurídicas, entidades sin personalidad, profesionales colegiados, sus representantes y empleados públicos.
+- Plazos en días **hábiles** (sin sábados, domingos ni festivos). Plazo máximo de resolución: el de la norma (máximo **6 meses**) o **3 meses** si no lo fija.
+- Silencio en procedimientos a solicitud: **estimatorio** como regla (art. 24). Subsanación **10 días**; audiencia **10-15 días**; información pública mínimo **20 días**.
+- Notificación electrónica rechazada a los **10 días naturales** sin acceder.
+- Recursos: **alzada** (1 mes), **reposición** potestativo (1 mes) y **extraordinario de revisión**.
+- Nulidad de pleno derecho (art. 47) y anulabilidad (art. 48).
+### Ley 40/2015
+- Principios de actuación, órganos administrativos y **colegiados**, competencia, abstención y recusación, **convenios**, sector público institucional y **actuación administrativa automatizada** (sello de órgano, CSV).
+- Sede electrónica (art. 38) y reutilización de sistemas (arts. 157-158).
+### TREBEP (RDL 5/2015)
+- Clases de personal: **funcionarios de carrera**, **funcionarios interinos**, **personal laboral** (fijo, indefinido o temporal) y **personal eventual**.
+- Grupos: **A** (A1 y A2), **B** y **C** (C1 y C2). El A2 exige título de Grado.
+- Acceso: igualdad, mérito, capacidad y publicidad. Sistemas: oposición, concurso-oposición y, excepcionalmente, concurso.
+- Situaciones: servicio activo, servicios especiales, servicio en otras Administraciones, **excedencia** y suspensión de funciones.
+- Faltas muy graves, graves y leves. Prescripción: muy graves **3 años**, graves **2 años**, leves **6 meses**.
+- Código de conducta: principios éticos y de conducta (arts. 52-54).
+
+## I.9 | 6 | Instrumentos para el acceso electrónico a las Administraciones públicas: sedes electrónicas, canales y punto de acceso, identificación y autenticación. Datos abiertos. Normativa vigente de reutilización de la información del sector público. La gestión electrónica de los procedimientos administrativos. Esquema Nacional de Seguridad (ENS). Esquema Nacional de Interoperabilidad (ENI). Normas técnicas de interoperabilidad. Guías CCN-STIC serie 800.
+### Acceso electrónico
+- **Sede electrónica** (art. 38 Ley 40/2015): dirección electrónica cuya titularidad corresponde a una Administración; responsable de la integridad, veracidad y actualización de su información.
+- **Punto de Acceso General** (administracion.gob.es) y **Carpeta Ciudadana**. Canales: presencial, telefónico y electrónico.
+- Identificación (art. 9 Ley 39/2015) y firma (art. 10): certificados cualificados, sellos y sistemas de clave concertada como **Cl@ve**. **RD 203/2021**: Reglamento de actuación y funcionamiento del sector público por medios electrónicos.
+### Datos abiertos y reutilización
+- **Ley 37/2007** de reutilización de la información del sector público, modificada para incorporar la **Directiva (UE) 2019/1024** de datos abiertos.
+- Portal nacional: **datos.gob.es** (Iniciativa Aporta). Datos de alto valor, formatos abiertos y licencias abiertas.
+### ENS (RD 311/2022)
+- Dimensiones: confidencialidad, integridad, trazabilidad, autenticidad y disponibilidad. Categorías **BÁSICA, MEDIA y ALTA**.
+- Conformidad: autoevaluación (BÁSICA) o auditoría formal (MEDIA y ALTA), al menos **cada 2 años**.
+- Las **guías CCN-STIC serie 800** desarrollan el ENS (por ejemplo, la 803 valoración de sistemas, la 808 auditoría, la 817 gestión de ciberincidentes).
+### ENI (RD 4/2010)
+- Dimensiones organizativa, semántica y técnica. Se desarrolla con las **Normas Técnicas de Interoperabilidad**: documento electrónico, expediente electrónico, digitalización, política de firma, copiado auténtico, intermediación de datos, etc.
+
+## I.10 | 6 | Instrumentos y órganos para la cooperación entre Administraciones públicas en materia de Administración electrónica. Infraestructuras y servicios comunes. Plataformas de validación e interconexión de redes.
+### Cooperación
+- La **Comisión Sectorial de Administración Electrónica** es el órgano técnico de cooperación de la AGE, las CCAA y las entidades locales en administración electrónica.
+- Ley 40/2015: deber de colaboración, **reutilización de sistemas** (art. 157) y **transferencia de tecnología** a través del **CTT** (art. 158).
+- La Secretaría General de Administración Digital (SGAD) ofrece un **catálogo de servicios comunes** para todas las Administraciones.
+### Infraestructuras y servicios comunes
+- **Red SARA**: red que interconecta las Administraciones españolas, enlazada con la europea **TESTA**.
+- Identificación y firma: **Cl@ve**, **@firma** (plataforma de validación de certificados y firmas) y **VALIDe**.
+- Registros y notificaciones: **SIR** (interconexión de registros), **ORVE/GEISER**, **Notific@** y Dirección Electrónica Habilitada única (DEHú).
+- Intercambio de datos: **Plataforma de Intermediación de Datos** (el ciudadano no aporta documentos que ya tiene la Administración).
+- Otros: **DIR3** (directorio de unidades), **FACe** (facturas electrónicas), **Inside** (documento y expediente electrónico ENI), **Archive** (archivo electrónico), Carpeta Ciudadana.

@@ -1,0 +1,248 @@
+# 9
+Los estados básicos de un proceso son: || Nuevo, listo, en ejecución, bloqueado y terminado || Activo e inactivo || Compilado, enlazado y cargado || Abierto, leído y cerrado || Diagrama de cinco estados.
+El bloque de control de proceso (PCB) contiene: || La información que el SO necesita para gestionar el proceso || Solo el código del programa || El contenido de la caché || La tabla de rutas de red || Estado, registros, PID, memoria, ficheros abiertos.
+Un proceso zombi en Unix es: || Un proceso terminado cuyo padre aún no ha recogido su estado de salida || Un proceso que consume toda la CPU || Un proceso sin terminal || Un proceso huérfano adoptado por init || Se recoge con wait().
+Un proceso huérfano en Unix: || Es adoptado por init o systemd (PID 1) || Se destruye inmediatamente || Se convierte en zombi para siempre || Bloquea el sistema || Su padre ha terminado antes.
+La llamada exec() en Unix: || Sustituye la imagen del proceso actual por un nuevo programa || Crea un proceso hijo || Termina el proceso || Espera al hijo || fork() crea; exec() reemplaza.
+El planificador a corto plazo decide: || Qué proceso listo pasa a ejecutarse en la CPU || Qué procesos se admiten en el sistema || Qué procesos se sacan a disco || El orden de las peticiones a disco || Dispatcher.
+El algoritmo SRTF es: || La versión expropiativa de SJF || Una variante de FCFS || Round Robin con prioridades || Un algoritmo de reemplazo de páginas || Shortest Remaining Time First.
+En Round Robin, si el quantum es muy grande, el algoritmo se comporta como: || FCFS || SJF || Prioridades || LRU || Si es muy pequeño, aumenta la sobrecarga por cambios de contexto.
+Las colas multinivel con realimentación permiten: || Que los procesos cambien de cola según su comportamiento || Una única cola FIFO || Solo procesos de tiempo real || Evitar los cambios de contexto || Multilevel feedback queue.
+Un mutex es: || Un mecanismo de exclusión mutua para proteger una sección crítica || Un tipo de proceso || Un algoritmo de planificación || Una partición de disco || Mutual exclusion.
+La espera activa (busy waiting) consiste en: || Comprobar repetidamente una condición consumiendo CPU || Bloquear el proceso hasta un evento || Dormir un tiempo fijo || Suspender el proceso a disco || Spinlock.
+Un monitor, como mecanismo de sincronización, fue propuesto por: || Hoare y Brinch Hansen || Dijkstra en solitario || Coffman || Peterson || Con variables de condición.
+El problema de los filósofos comensales ilustra: || Interbloqueo e inanición en la asignación de recursos compartidos || La paginación || La planificación de disco || La fragmentación externa || Propuesto por Dijkstra.
+El algoritmo de Peterson resuelve: || La exclusión mutua entre dos procesos || El interbloqueo entre n procesos || La planificación de la CPU || El reemplazo de páginas || Solución por software.
+La espera circular es: || Una de las condiciones necesarias del interbloqueo || Un algoritmo de planificación || Una técnica de paginación || Un tipo de semáforo || Junto con exclusión mutua, retención y espera y no expropiación.
+El algoritmo LRU reemplaza: || La página que lleva más tiempo sin usarse || La página que entró antes || La página que se usará más tarde || Una página al azar || Least Recently Used.
+El algoritmo del reloj (segunda oportunidad) es una aproximación a: || LRU || FIFO puro || OPT || Aleatorio || Usa el bit de referencia.
+El conjunto de trabajo (working set) de un proceso es: || El conjunto de páginas que referencia en un intervalo reciente || Todas sus páginas en disco || Sus ficheros abiertos || Su pila || Modelo de Denning; ayuda a evitar la hiperpaginación.
+La fragmentación externa se produce en: || La asignación contigua de memoria y la segmentación || La paginación pura || La memoria caché || Los registros || Huecos libres no contiguos.
+El algoritmo de planificación de disco SSTF atiende: || La petición más cercana a la posición actual del cabezal || Las peticiones por orden de llegada || Barriendo de un extremo al otro || Solo las lecturas || Shortest Seek Time First.
+El algoritmo de planificación de disco SCAN se conoce también como: || Algoritmo del ascensor || FCFS || Round Robin || LRU || El cabezal barre en un sentido y luego en el otro.
+En Linux, la orden que cambia el propietario de un fichero es: || chown || chmod || chgrp || umask || chgrp cambia el grupo.
+Con umask 022, los nuevos ficheros se crean normalmente con permisos: || 644 || 755 || 777 || 600 || 666 menos 022; los directorios con 755.
+En Linux, el fichero /etc/passwd contiene: || La información de las cuentas de usuario || Las contraseñas cifradas || La configuración de red || Los grupos únicamente || Las contraseñas están en /etc/shadow.
+La señal de Unix que termina un proceso y no puede capturarse es: || SIGKILL (9) || SIGTERM (15) || SIGHUP (1) || SIGINT (2) || SIGTERM sí puede capturarse.
+El comando de Linux para ver el espacio libre en los sistemas de ficheros montados es: || df || du || free || ls -l || du muestra el espacio usado por directorios.
+Un enlace duro (hard link) en Unix: || Apunta al mismo inodo que el fichero original || Es un fichero que contiene la ruta de otro || Puede apuntar a directorios libremente || Deja de funcionar si se borra el original || El simbólico contiene una ruta.
+El sistema de ficheros por defecto de la mayoría de distribuciones Linux ha sido: || ext4 || NTFS || FAT32 || APFS || También XFS o Btrfs en algunas.
+Un sistema de ficheros con journaling: || Registra los cambios antes de aplicarlos para recuperarse tras un fallo || No permite escribir || Cifra todos los datos || Elimina la fragmentación || ext4, NTFS, XFS.
+Un micronúcleo (microkernel) se caracteriza por: || Mantener en el núcleo solo los servicios mínimos y el resto en espacio de usuario || Incluir todos los controladores en el núcleo || No tener planificador || No usar memoria virtual || Por ejemplo, Minix o QNX.
+# 10
+La programación estructurada se basa en las estructuras: || Secuencia, selección e iteración || Herencia, encapsulación y polimorfismo || Funciones puras y recursión || Hechos, reglas y consultas || Teorema de Böhm-Jacopini.
+En la programación orientada a objetos, una clase es: || Una plantilla que define atributos y métodos de los objetos || Una instancia concreta || Una variable global || Un tipo de bucle || El objeto es la instancia.
+Un constructor es: || Un método especial que inicializa un objeto al crearlo || Un método que destruye el objeto || Una variable de clase || Una interfaz || Tiene el nombre de la clase en Java.
+En Java, el modificador de acceso más restrictivo es: || private || protected || public || El de paquete (sin modificador) || private solo es visible en la propia clase.
+En Java, un atributo static: || Pertenece a la clase y lo comparten todas sus instancias || Pertenece a cada objeto por separado || No puede modificarse nunca || Es privado obligatoriamente || Variable de clase.
+En Java, la clase de la que heredan todas las demás es: || Object || Class || Base || Main || java.lang.Object.
+La palabra clave de Java para heredar de una clase es: || extends || implements || inherits || super || implements se usa para interfaces.
+En Java, un tipo genérico como List<String> sirve para: || Indicar el tipo de los elementos y comprobarlo en compilación || Crear listas sin tipo || Acelerar la ejecución || Serializar objetos || Genéricos.
+En Java, la interfaz Comparable define el método: || compareTo || equals || compare || hashCode || Comparator define compare.
+En Java, String es: || Inmutable || Mutable || Un tipo primitivo || Un array de bytes modificable || Para cadenas mutables se usa StringBuilder.
+En C, el operador & aplicado a una variable devuelve: || Su dirección de memoria || Su valor || Su tamaño || Un AND lógico || El * desreferencia un puntero.
+En C, la función sizeof devuelve: || El tamaño en bytes de un tipo o variable || El número de elementos de una lista enlazada || La longitud de una cadena sin el terminador || La dirección de memoria || Es un operador evaluado normalmente en compilación.
+En C, las cadenas de caracteres terminan con: || El carácter nulo '\0' || Un salto de línea || Un espacio || El carácter EOF || strlen no cuenta el '\0'.
+En Python, la indentación: || Forma parte de la sintaxis y delimita los bloques || Es opcional || Solo sirve para comentarios || Se ignora || No hay llaves.
+En Python, un diccionario almacena: || Pares clave-valor || Solo valores ordenados por índice || Elementos sin repetir sin clave || Caracteres || dict.
+En JavaScript, el operador === compara: || Valor y tipo sin conversión || Solo el valor con conversión de tipos || Solo referencias de objetos || Longitudes || == aplica conversión de tipos.
+El lenguaje de programación COBOL está orientado a: || Aplicaciones de gestión empresarial || Programación de sistemas operativos || Inteligencia artificial lógica || Cálculo científico || Common Business-Oriented Language.
+FORTRAN se diseñó principalmente para: || Cálculo científico y numérico || Gestión empresarial || Páginas web || Bases de datos || Formula Translation.
+Lisp es un lenguaje del paradigma: || Funcional || Lógico || Orientado a objetos puro || Imperativo de bajo nivel || List Processing, de McCarthy.
+El acoplamiento entre módulos debe ser: || Bajo || Alto || Nulo siempre || Indiferente || Con alta cohesión.
+La cohesión de un módulo debe ser: || Alta || Baja || Nula || Indiferente || Cada módulo con una responsabilidad clara.
+El principio de responsabilidad única (SRP) forma parte de: || SOLID || ACID || CRUD || GRASP exclusivamente || Single Responsibility, Open/Closed, Liskov, Interface Segregation, Dependency Inversion.
+El principio abierto/cerrado indica que las entidades de software deben estar: || Abiertas a la extensión y cerradas a la modificación || Abiertas a la modificación y cerradas a la extensión || Cerradas a todo cambio || Abiertas a todo cambio || Bertrand Meyer.
+El principio de sustitución de Liskov dice que: || Los objetos de una subclase deben poder sustituir a los de la clase base sin alterar el comportamiento correcto || Las clases deben ser pequeñas || No se debe usar herencia || Las interfaces deben ser grandes || La L de SOLID.
+La inversión de dependencias propone que: || Los módulos de alto nivel dependan de abstracciones, no de implementaciones || Los de bajo nivel controlen a los de alto nivel || No existan interfaces || Todo dependa de una clase base || La D de SOLID.
+La inyección de dependencias consiste en: || Proporcionar a un objeto sus dependencias desde fuera en lugar de crearlas él mismo || Inyectar código SQL || Copiar librerías al proyecto || Heredar de varias clases || Usada por Spring.
+Un análisis léxico en un compilador produce: || Tokens || Un árbol sintáctico || Código objeto || Código intermedio optimizado || Lo usa después el analizador sintáctico.
+El enlazador (linker) se encarga de: || Unir los módulos objeto y las bibliotecas en un ejecutable || Analizar la sintaxis || Ejecutar el programa línea a línea || Depurar el código || Enlace estático o dinámico.
+Una closure (clausura) es: || Una función que recuerda las variables del ámbito en el que se definió || Un bucle infinito || Un tipo de excepción || Una clase final || Habitual en JavaScript o Python.
+Rust se caracteriza por: || Seguridad de memoria sin recolector de basura mediante propiedad y préstamos || Ser interpretado || No tener tipos || Estar orientado solo a la web || Ownership y borrowing.
+# 11
+El modelo relacional fue propuesto por: || Edgar F. Codd || Peter Chen || Charles Bachman || Ralph Kimball || En 1970.
+En el modelo relacional, una tupla es: || Una fila de una relación || Una columna || Una tabla || Una clave || Los atributos son las columnas.
+El grado de una relación es: || Su número de atributos || Su número de filas || Su número de claves || Su número de índices || La cardinalidad es el número de tuplas.
+Una clave candidata es: || Un conjunto mínimo de atributos que identifica de forma única cada tupla || Cualquier atributo || Una clave foránea || Un índice secundario || Una de ellas se elige como primaria.
+La integridad de entidad exige que: || La clave primaria no tenga valores nulos || Las claves foráneas sean nulas || No haya índices || Todas las columnas sean únicas || La referencial afecta a las claves foráneas.
+En álgebra relacional, la selección (σ) obtiene: || Las tuplas que cumplen una condición || Un subconjunto de columnas || La unión de dos relaciones || El producto cartesiano || La proyección (π) obtiene columnas.
+En álgebra relacional, la proyección (π) obtiene: || Un subconjunto de atributos || Las filas que cumplen una condición || La intersección || La división || Elimina duplicados.
+La sentencia SQL para insertar filas es: || INSERT INTO || ADD ROW || UPDATE || PUT INTO || DML.
+La sentencia SQL para modificar datos existentes es: || UPDATE || ALTER || MODIFY || CHANGE || ALTER modifica la estructura.
+TRUNCATE TABLE: || Elimina todas las filas manteniendo la estructura de la tabla || Elimina la tabla completa || Elimina filas con condición || Elimina solo índices || DROP elimina la tabla; DELETE puede filtrar.
+El operador IN en SQL: || Comprueba si un valor está dentro de una lista o subconsulta || Compara cadenas con patrones || Une tablas || Ordena resultados || WHERE x IN (...).
+El operador BETWEEN en SQL: || Comprueba si un valor está en un rango, incluyendo los extremos || Excluye los extremos || Une dos tablas || Compara patrones || BETWEEN a AND b.
+EXISTS en SQL devuelve verdadero cuando: || La subconsulta devuelve al menos una fila || La subconsulta no devuelve filas || Hay valores nulos || La tabla existe en el catálogo || NOT EXISTS para lo contrario.
+Una función de ventana como ROW_NUMBER() OVER (...): || Calcula valores sobre un conjunto de filas relacionadas sin agruparlas || Agrupa las filas como GROUP BY || Elimina duplicados || Crea una tabla temporal || Window functions.
+Una CTE en SQL se define con la cláusula: || WITH || DEFINE || CREATE TEMP || AS ONLY || Common Table Expression.
+El valor NULL en SQL comparado con = NULL devuelve: || Desconocido, por lo que no se cumple la condición || Verdadero || Falso siempre || Un error || Hay que usar IS NULL.
+CHECK en SQL es: || Una restricción que valida una condición sobre los valores de una columna || Un tipo de índice || Una transacción || Un disparador || Restricción de dominio.
+La segunda forma normal exige estar en 1FN y además: || Que los atributos no clave dependan de toda la clave primaria || Que no haya dependencias transitivas || Que no haya dependencias multivaloradas || Que todos los atributos sean claves || Elimina dependencias parciales.
+La tercera forma normal elimina: || Las dependencias transitivas de atributos no clave || Las dependencias parciales || Los grupos repetitivos || Las dependencias multivaloradas || 3FN.
+La forma normal de Boyce-Codd exige que: || Todo determinante sea clave candidata || No haya nulos || Todas las tablas tengan dos columnas || No existan índices || FNBC, más estricta que la 3FN.
+Un índice clúster (agrupado) determina: || El orden físico de almacenamiento de las filas || Solo una copia de una columna || El orden de las columnas || Los permisos || Solo puede haber uno por tabla.
+El plan de ejecución de una consulta lo genera: || El optimizador del SGBD || El usuario manualmente siempre || El sistema operativo || El servidor web || EXPLAIN permite verlo.
+El bloqueo en dos fases (2PL) garantiza: || La serializabilidad de las transacciones || La ausencia total de interbloqueos || La durabilidad || El aislamiento READ UNCOMMITTED || Fase de crecimiento y de decrecimiento.
+El registro de transacciones (log) sirve para: || Recuperar la base de datos tras un fallo || Acelerar las consultas || Almacenar índices || Gestionar usuarios || Write-ahead logging.
+Un punto de control (checkpoint) en un SGBD: || Escribe en disco las páginas modificadas para acortar la recuperación || Elimina transacciones || Crea una copia de seguridad completa || Bloquea la base de datos || Reduce el trabajo de recuperación.
+Una lectura no repetible ocurre cuando: || Una transacción lee dos veces la misma fila y obtiene valores distintos || Se leen datos no confirmados || Aparecen filas nuevas || Se pierde una actualización || Lo evita REPEATABLE READ.
+PostgreSQL es: || Un SGBD relacional de código abierto || Un SGBD NoSQL documental || Un lenguaje de programación || Un servidor web || Licencia PostgreSQL.
+JDBC es: || La API de Java para conectarse a bases de datos || Un SGBD || Un lenguaje de consultas || Un motor de búsqueda || ODBC es su equivalente general.
+Un ORM sirve para: || Mapear objetos de un lenguaje a tablas relacionales || Optimizar índices || Replicar bases de datos || Cifrar datos || Por ejemplo, Hibernate o Entity Framework.
+El diccionario de datos o catálogo de un SGBD contiene: || Los metadatos sobre la estructura de la base de datos || Los datos de los usuarios finales || Las copias de seguridad || El log de transacciones || En SQL estándar, INFORMATION_SCHEMA.
+# 12
+La arquitectura de tres niveles ANSI/SPARC define los niveles: || Externo, conceptual e interno || Físico, lógico y de red || Cliente, servidor y base de datos || OLTP, OLAP y ETL || Para bases de datos.
+Un data lake almacena: || Datos en bruto en su formato original, estructurados o no || Solo datos agregados || Solo tablas relacionales normalizadas || Solo cubos OLAP || Esquema en lectura.
+El área de staging en un data warehouse sirve para: || Almacenar temporalmente los datos extraídos antes de transformarlos y cargarlos || Presentar informes al usuario || Guardar copias de seguridad || Alojar los cubos finales || Área de preparación.
+El Operational Data Store (ODS) es: || Un almacén intermedio de datos operacionales integrados y actuales || Un cubo OLAP || Un data mart departamental || Un sistema transaccional de origen || Usado para informes operativos.
+La operación OLAP pivot (rotar): || Cambia la orientación de las dimensiones en la vista || Agrega datos || Filtra un valor || Añade detalle || Rotación.
+La operación dice (dado) en OLAP: || Selecciona un subcubo filtrando por valores de varias dimensiones || Rota el cubo || Agrega a un nivel superior || Desglosa un nivel || A diferencia de slice, que fija una sola dimensión.
+Una clave subrogada en un data warehouse es: || Un identificador artificial sin significado de negocio || La clave del sistema de origen || Una clave foránea a otra base de datos || Una clave compuesta natural || Facilita las dimensiones lentamente cambiantes.
+Una dimensión lentamente cambiante de tipo 3 guarda: || El valor actual y el valor anterior en columnas distintas || Todo el historial en filas nuevas || Solo el valor actual || Nada || Historial limitado.
+Una métrica semiaditiva es: || La que puede sumarse por algunas dimensiones pero no por otras, como un saldo en el tiempo || La que no se puede sumar nunca || La que siempre se suma || Una métrica calculada en tiempo real || Los saldos no se suman en el tiempo.
+Una dimensión degenerada es: || Un atributo de dimensión almacenado en la tabla de hechos sin tabla propia || Una dimensión vacía || Una dimensión que no cambia || Una tabla duplicada || Por ejemplo, el número de factura.
+Una tabla de hechos sin hechos (factless) registra: || La ocurrencia de eventos sin medidas numéricas || Solo medidas agregadas || Datos de staging || Dimensiones || Por ejemplo, asistencia a cursos.
+El bus de datos de Kimball se basa en: || Dimensiones conformadas compartidas entre data marts || Un data warehouse normalizado central || Un único cubo OLAP || La desnormalización total || Matriz de bus.
+La minería de datos se integra en el proceso: || KDD (descubrimiento de conocimiento en bases de datos) || ETL || OLTP || CRUD || Knowledge Discovery in Databases.
+CRISP-DM es: || Una metodología para proyectos de minería de datos || Un algoritmo de clustering || Un lenguaje de consulta || Un tipo de data mart || Fases: comprensión del negocio y de los datos, preparación, modelado, evaluación e implantación.
+El algoritmo Apriori se usa para: || Descubrir reglas de asociación || Clasificación supervisada || Regresión || Reducción de dimensionalidad || Análisis de la cesta de la compra.
+En una regla de asociación, el soporte mide: || La frecuencia con que aparecen juntos los elementos en el conjunto de datos || La probabilidad condicionada del consecuente || El tiempo de cálculo || El número de reglas || La confianza mide la probabilidad condicionada.
+El análisis predictivo responde a la pregunta: || ¿Qué es probable que ocurra? || ¿Qué ocurrió? || ¿Por qué ocurrió? || ¿Qué debemos hacer? || Descriptivo, diagnóstico, predictivo, prescriptivo.
+El análisis prescriptivo responde a la pregunta: || ¿Qué se debe hacer? || ¿Qué ocurrió? || ¿Qué pasará? || ¿Cuánto costó? || Recomienda acciones.
+Un cuadro de mando operativo se centra en: || El seguimiento diario de procesos e indicadores operativos || La estrategia a largo plazo exclusivamente || Los estados financieros anuales || El diseño de bases de datos || Frente al estratégico.
+La calidad del dato incluye, entre otras, las dimensiones: || Exactitud, completitud, consistencia y actualidad || Volumen y velocidad solamente || Cifrado y firma || Compresión y particionado || Data quality.
+La gobernanza del dato se ocupa de: || Las políticas, responsabilidades y procesos para gestionar los datos como activo || La programación de ETL || El diseño gráfico de informes || La instalación de servidores || Data governance.
+Los datos maestros (MDM) son: || Las entidades de negocio clave compartidas, como clientes o productos || Los datos transaccionales || Los logs del sistema || Los datos temporales || Master Data Management.
+El linaje del dato (data lineage) describe: || El origen de los datos y las transformaciones que han sufrido || El tamaño de los datos || Los permisos de acceso || La velocidad de consulta || Trazabilidad.
+DAX es: || El lenguaje de fórmulas de Power BI y Analysis Services tabular || Un lenguaje de bases de datos NoSQL || Un formato de fichero || Un estándar de OLAP de Oracle || Data Analysis Expressions.
+Una vista materializada: || Almacena físicamente el resultado de una consulta || No almacena datos || Es una tabla temporal || Es un índice || Mejora el rendimiento de las consultas analíticas.
+En un esquema de constelación de hechos: || Varias tablas de hechos comparten dimensiones || Hay una única tabla de hechos || Las dimensiones están normalizadas obligatoriamente || No hay dimensiones || Galaxy schema.
+El reporting ad hoc permite: || Que el usuario cree sus propias consultas e informes sin depender de TI || Ejecutar solo informes predefinidos || Cargar datos en el almacén || Programar procesos ETL || Autoservicio.
+Los datos abiertos de la AGE se publican en: || datos.gob.es || transparencia.gob.es || boe.es || administracion.gob.es || Iniciativa Aporta.
+La Data Vault es: || Una metodología de modelado de almacenes con hubs, links y satellites || Una caja fuerte de datos cifrados || Un tipo de cubo OLAP || Un SGBD NoSQL || Dan Linstedt.
+La analítica en tiempo real procesa: || Los datos según se generan, con baja latencia || Solo datos históricos || Datos en lotes nocturnos exclusivamente || Datos en papel || Streaming analytics.
+# 13
+Una imagen Docker se compone de: || Capas de solo lectura superpuestas || Un único fichero ejecutable || Un sistema operativo completo con núcleo propio || Un disco virtual VMDK || Sistema de ficheros por capas.
+La instrucción del Dockerfile que indica la imagen base es: || FROM || BASE || IMAGE || START || Primera instrucción habitual.
+La instrucción del Dockerfile que define el comando por defecto al arrancar el contenedor es: || CMD || RUN || COPY || EXPOSE || RUN se ejecuta al construir la imagen.
+El comando que construye una imagen a partir de un Dockerfile es: || docker build || docker run || docker push || docker create || docker run lanza contenedores.
+Un volumen en Docker sirve para: || Persistir datos fuera del ciclo de vida del contenedor || Aumentar la CPU || Exponer puertos || Construir imágenes || Los datos del contenedor se pierden al borrarlo.
+Podman se diferencia de Docker en que: || Funciona sin demonio central y facilita contenedores sin root || No es compatible con imágenes OCI || Solo funciona en Windows || Es un orquestador como Kubernetes || Daemonless.
+En Kubernetes, el plano de control incluye: || kube-apiserver, etcd, kube-scheduler y kube-controller-manager || kubelet y kube-proxy || Solo los pods || Docker Hub || Control plane.
+kube-proxy se encarga de: || Las reglas de red de los Services en cada nodo || Planificar los pods || Guardar el estado del clúster || Construir imágenes || Componente de nodo.
+kubectl es: || La herramienta de línea de órdenes para gestionar Kubernetes || Un componente del plano de control || Un registro de imágenes || Un runtime de contenedores || Habla con el API server.
+Un ReplicaSet garantiza: || Que haya en todo momento el número indicado de réplicas de un pod || Que exista un pod en cada nodo || La persistencia de datos || El balanceo externo || Normalmente lo gestiona un Deployment.
+Un Namespace en Kubernetes sirve para: || Separar lógicamente recursos dentro de un mismo clúster || Asignar direcciones IP públicas || Cifrar los secretos || Construir imágenes || Aislamiento lógico.
+Un Service de tipo NodePort: || Expone el servicio en un puerto de cada nodo || Solo es accesible dentro del clúster || Crea un balanceador externo del proveedor || Asigna un nombre DNS externo || ClusterIP, NodePort, LoadBalancer.
+Un PersistentVolumeClaim es: || Una solicitud de almacenamiento persistente por parte de un pod || Un tipo de pod || Una regla de red || Un secreto || Se enlaza a un PersistentVolume.
+Las sondas liveness en Kubernetes sirven para: || Detectar si un contenedor debe reiniciarse || Saber si puede recibir tráfico || Escalar el número de pods || Planificar pods || Las readiness indican si está listo para tráfico.
+Un Job en Kubernetes: || Ejecuta pods hasta completar una tarea || Mantiene pods siempre en ejecución || Expone servicios || Guarda configuración || CronJob para tareas periódicas.
+GitOps consiste en: || Usar un repositorio Git como fuente de verdad del estado deseado de la infraestructura || Programar solo en Git || Sustituir Kubernetes || Hacer copias de seguridad en Git || Por ejemplo, Argo CD o Flux.
+Las aplicaciones de doce factores (twelve-factor) recomiendan: || Guardar la configuración en variables de entorno || Guardar la configuración en el código || Usar sesiones en memoria local persistente || Desplegar manualmente || Metodología para apps en la nube.
+La comunicación asíncrona entre microservicios suele hacerse con: || Colas o brokers de mensajes como Kafka o RabbitMQ || Llamadas REST síncronas exclusivamente || Ficheros compartidos || Bases de datos compartidas || Desacopla los servicios.
+El patrón Database per service implica que: || Cada microservicio gestiona su propia base de datos || Todos comparten una base de datos || No hay bases de datos || Solo se usan bases NoSQL || Bajo acoplamiento.
+El patrón CQRS separa: || Las operaciones de lectura de las de escritura || El front-end del back-end || La red de la aplicación || Los datos de los logs || Command Query Responsibility Segregation.
+El Event Sourcing consiste en: || Almacenar el estado como una secuencia de eventos || Guardar solo el estado final || Enviar correos por eventos || Monitorizar eventos del sistema operativo || Se reconstruye el estado reproduciendo los eventos.
+Un sidecar es: || Un contenedor auxiliar desplegado junto al principal en el mismo pod || Un tipo de nodo maestro || Una base de datos || Un balanceador externo || Patrón usado por las service mesh.
+La observabilidad se apoya en tres pilares: || Logs, métricas y trazas || CPU, memoria y disco || Código, pruebas y despliegue || Red, almacenamiento y cómputo || OpenTelemetry los estandariza.
+Prometheus es: || Un sistema de monitorización y alertas basado en métricas || Un orquestador de contenedores || Un registro de imágenes || Un service mesh || Con Grafana para visualizar.
+El despliegue blue-green consiste en: || Tener dos entornos idénticos y conmutar el tráfico del antiguo al nuevo || Desplegar a un pequeño porcentaje de usuarios || Actualizar pods uno a uno || Desplegar solo de noche || El canary despliega a un subconjunto.
+El despliegue canary consiste en: || Dirigir una parte pequeña del tráfico a la nueva versión antes de generalizarla || Duplicar todo el entorno || Parar el servicio y actualizar || Desplegar sin pruebas || Reduce el riesgo.
+La estrategia de actualización por defecto de un Deployment es: || RollingUpdate || Recreate || Blue-green || Canary || Sustituye los pods gradualmente.
+Un registro privado de imágenes de contenedores permite: || Almacenar y distribuir imágenes internas de la organización || Ejecutar contenedores || Orquestar clústeres || Monitorizar aplicaciones || Por ejemplo, Harbor.
+El escaneo de vulnerabilidades de imágenes de contenedores puede hacerse con: || Trivy o Clair || Helm || etcd || kubelet || Seguridad de la cadena de suministro.
+La API REST es el estilo de comunicación síncrona más habitual entre microservicios junto con: || gRPC || SMTP || FTP || SNMP || gRPC usa HTTP/2 y Protocol Buffers.
+# 14
+El modelo TCP/IP tiene normalmente: || Cuatro capas || Siete capas || Cinco capas obligatoriamente || Tres capas || Acceso a red, Internet, transporte y aplicación.
+La capa de red del modelo OSI es la: || 3 || 2 || 4 || 5 || La 2 es enlace y la 4 transporte.
+La PDU de la capa de transporte TCP se denomina: || Segmento || Trama || Paquete || Bit || En UDP, datagrama.
+La cabecera mínima de IPv4 ocupa: || 20 bytes || 40 bytes || 8 bytes || 60 bytes || Hasta 60 con opciones.
+La cabecera UDP ocupa: || 8 bytes || 20 bytes || 40 bytes || 4 bytes || Puertos, longitud y suma de control.
+La ventana deslizante de TCP se usa para: || El control de flujo || El encaminamiento || La resolución de nombres || La fragmentación IP || El receptor anuncia cuánto puede recibir.
+El algoritmo de arranque lento (slow start) de TCP forma parte de: || El control de congestión || El control de flujo del receptor || El establecimiento de conexión || El cierre de conexión || Con la ventana de congestión.
+El cierre ordenado de una conexión TCP se hace con segmentos: || FIN y ACK || SYN || RST únicamente || PSH || RST la aborta.
+La dirección de broadcast de la red 192.168.1.0/24 es: || 192.168.1.255 || 192.168.1.0 || 192.168.1.1 || 192.168.255.255 || Todos los bits de host a 1.
+Una subred /30 tiene: || 2 hosts utilizables || 4 hosts utilizables || 6 hosts utilizables || 1 host utilizable || Habitual en enlaces punto a punto; /31 también se usa.
+La red 172.16.0.0/12 abarca: || De 172.16.0.0 a 172.31.255.255 || De 172.16.0.0 a 172.16.255.255 || De 172.0.0.0 a 172.255.255.255 || De 172.16.0.0 a 172.24.255.255 || RFC 1918.
+Las direcciones 169.254.0.0/16 se usan para: || Autoconfiguración de enlace local (APIPA) || Redes privadas de empresa || Multidifusión || Loopback || Cuando falla DHCP.
+Las direcciones IPv4 de clase D se usan para: || Multidifusión || Redes grandes || Uso experimental || Loopback || 224.0.0.0 a 239.255.255.255.
+CIDR significa: || Encaminamiento entre dominios sin clases || Control de interfaces de red || Cifrado de identificadores || Clasificación IP por regiones || Classless Inter-Domain Routing.
+Las direcciones únicas locales (ULA) de IPv6 empiezan por: || fc00::/7 (en la práctica fd00::/8) || fe80::/10 || 2000::/3 || ff00::/8 || Equivalentes a las privadas.
+Las direcciones IPv6 multicast empiezan por: || ff00::/8 || fe80::/10 || 2000::/3 || ::1 || IPv6 no tiene broadcast.
+SLAAC permite en IPv6: || Que un equipo se autoconfigure su dirección a partir de los anuncios del router || Asignar direcciones IPv4 || Resolver nombres || Cifrar el tráfico || Stateless Address Autoconfiguration.
+En IPv6, la función de ARP la realiza: || NDP (Neighbor Discovery) sobre ICMPv6 || DHCPv6 || DNS || RARP || Neighbor Solicitation y Advertisement.
+La técnica de transición que encapsula IPv6 dentro de IPv4 se denomina: || Túnel 6in4 || Dual stack || NAT64 || SLAAC || Dual stack ejecuta ambos protocolos.
+El registro DNS que indica el servidor de nombres autorizado de una zona es: || NS || MX || A || PTR || PTR es para resolución inversa.
+El registro DNS CNAME sirve para: || Definir un alias de otro nombre || Indicar el servidor de correo || Asociar un nombre a una IPv4 || Firmar la zona || Canonical name.
+DNSSEC proporciona: || Autenticación del origen e integridad de las respuestas DNS || Cifrado de las consultas DNS || Balanceo de carga || Asignación de IP || Firmas digitales; DoH y DoT cifran.
+El puerto estándar de SSH es: || 22 || 23 || 21 || 25 || Telnet usa el 23.
+El puerto estándar de HTTP es: || 80 || 8080 obligatoriamente || 443 || 21 || 443 para HTTPS.
+DHCP usa los puertos UDP: || 67 (servidor) y 68 (cliente) || 53 y 54 || 20 y 21 || 161 y 162 || SNMP usa 161 y 162.
+SNMP se utiliza para: || La gestión y monitorización de dispositivos de red || Transferir ficheros || Enviar correo || Resolver nombres || Simple Network Management Protocol.
+El comando traceroute (tracert) se basa en: || El incremento del TTL y los mensajes ICMP de tiempo excedido || El protocolo ARP || El protocolo DNS || La fragmentación || Muestra los saltos.
+La MTU típica de Ethernet es de: || 1500 bytes || 576 bytes || 9000 bytes siempre || 65535 bytes || Las jumbo frames llegan a unos 9000.
+El protocolo que asigna automáticamente direcciones IP es: || DHCP || ARP || DNS || ICMP || Dynamic Host Configuration Protocol.
+HTTP/2 introduce, entre otras mejoras: || Multiplexación de varias peticiones sobre una sola conexión || Transporte sobre UDP || Eliminación de las cabeceras || Cifrado obligatorio por norma || HTTP/3 usa QUIC.
+# 15
+3DES aplica el cifrado DES: || Tres veces con dos o tres claves || Una vez con una clave más larga || Con bloques de 256 bits || De forma asimétrica || Hoy desaconsejado.
+ChaCha20 es: || Un cifrado simétrico de flujo || Un cifrado asimétrico || Una función hash || Un protocolo de intercambio de claves || Usado en TLS 1.3 con Poly1305.
+El modo de operación GCM proporciona: || Confidencialidad y autenticación del mensaje || Solo confidencialidad || Solo integridad || Intercambio de claves || Cifrado autenticado.
+SHA-3 se basa en: || La construcción de esponja Keccak || La estructura Merkle-Damgård de SHA-2 || El algoritmo MD5 || El cifrado AES || Estandarizado por el NIST en 2015.
+Una sal (salt) en el almacenamiento de contraseñas sirve para: || Evitar ataques con tablas precalculadas y que dos contraseñas iguales tengan el mismo resumen || Cifrar la contraseña de forma reversible || Acelerar la verificación || Comprimir la contraseña || Se guarda junto al resumen.
+Las funciones adecuadas para almacenar contraseñas son: || bcrypt, scrypt o Argon2 || MD5 o SHA-1 || AES o 3DES || Base64 || Lentas y con sal a propósito.
+Una autoridad de certificación firma: || Los certificados que emite con su clave privada || Los documentos de los usuarios || Las contraseñas || Los correos de los usuarios || Se verifica con su clave pública.
+TLS 1.3 elimina: || El intercambio de claves RSA estático y los cifrados obsoletos || El cifrado simétrico || Los certificados || El handshake || Solo admite intercambios con secreto perfecto hacia adelante.
+El secreto perfecto hacia adelante (PFS) garantiza que: || El compromiso de la clave privada a largo plazo no permite descifrar sesiones pasadas || Las contraseñas no caducan || Los certificados duran más || Se puede descifrar todo el tráfico antiguo || Con Diffie-Hellman efímero.
+Un ataque de intermediario se conoce como: || Man-in-the-Middle || Denegación de servicio || Fuerza bruta || Phishing || MitM.
+Un ataque de denegación de servicio distribuido (DDoS) se lanza desde: || Muchos equipos, a menudo una botnet || Un único equipo || El propio servidor atacado || Un cortafuegos || Distributed Denial of Service.
+El spoofing consiste en: || Suplantar la identidad de otro, como una dirección IP o un remitente || Cifrar los datos || Escanear puertos || Borrar registros || IP, MAC, DNS o email spoofing.
+Un keylogger es: || Un programa o dispositivo que registra las pulsaciones del teclado || Un gestor de contraseñas || Un tipo de cortafuegos || Un antivirus || Malware espía.
+Un rootkit es: || Malware que oculta su presencia y mantiene acceso privilegiado || Un programa de copia de seguridad || Un gestor de arranque legítimo || Una herramienta de cifrado de disco || Difícil de detectar.
+La ingeniería social consiste en: || Manipular a las personas para que revelen información o realicen acciones || Programar redes sociales || Analizar el tráfico de red || Diseñar organizaciones || Phishing, pretexting, baiting.
+Una amenaza persistente avanzada (APT) es: || Un ataque dirigido, sofisticado y prolongado en el tiempo || Un virus de macro antiguo || Un error de configuración || Un ataque de fuerza bruta simple || Advanced Persistent Threat.
+La norma ISO/IEC 27002 contiene: || Un catálogo de controles de seguridad de la información || Los requisitos certificables del SGSI || La gestión de riesgos || La continuidad de negocio || La 27001 es la certificable.
+La versión de 2022 de la ISO/IEC 27002 agrupa los controles en: || Organizacionales, de personas, físicos y tecnológicos || 14 dominios || 7 cláusulas || Funciones del NIST CSF || 93 controles.
+La norma ISO/IEC 27005 trata de: || La gestión de riesgos de seguridad de la información || Los controles de la nube || La auditoría del SGSI || La continuidad de negocio || Riesgos.
+El riesgo se define habitualmente en función de: || La probabilidad de una amenaza y su impacto || El coste de los equipos || El número de usuarios || El tamaño de la red || Riesgo = probabilidad × impacto.
+El riesgo residual es: || El que queda tras aplicar las salvaguardas || El riesgo antes de cualquier medida || El riesgo aceptado por ley || El riesgo de terceros || Debe ser aceptado por la dirección.
+El análisis de vulnerabilidades se diferencia del test de intrusión en que: || Identifica debilidades sin explotarlas || Explota las debilidades para comprobar su impacto || Solo analiza contraseñas || No usa herramientas || El pentest explota.
+El estándar CVSS sirve para: || Puntuar la gravedad de las vulnerabilidades || Identificar vulnerabilidades de forma única || Cifrar comunicaciones || Gestionar parches || Common Vulnerability Scoring System; el CVE las identifica.
+El marco MITRE ATT&CK describe: || Tácticas y técnicas de los atacantes || Normas de cifrado || Licencias de software || Requisitos legales del ENS || Base de conocimiento de comportamiento adversario.
+Un SIEM sirve para: || Recopilar y correlacionar eventos de seguridad de múltiples fuentes || Cifrar el disco || Filtrar spam exclusivamente || Gestionar contraseñas || Security Information and Event Management.
+El estándar FIPS 197 define: || AES || DES || SHA-256 || RSA || Publicado por el NIST en 2001.
+El esquema de Zero Trust se basa en: || No confiar por defecto y verificar siempre cada acceso || Confiar en toda la red interna || Eliminar la autenticación || Usar solo VPN || NIST SP 800-207.
+El OWASP Top 10 recoge: || Los riesgos de seguridad más críticos de las aplicaciones web || Los 10 mejores antivirus || Las 10 normas ISO principales || Los 10 lenguajes más seguros || Open Worldwide Application Security Project.
+La esteganografía consiste en: || Ocultar información dentro de otro contenido aparentemente inocuo || Cifrar con clave pública || Resumir datos || Comprimir ficheros || Por ejemplo, en imágenes.
+El algoritmo de firma poscuántica ML-DSA deriva de: || CRYSTALS-Dilithium || RSA || ECDSA || SPHINCS+ || FIPS 204; ML-KEM deriva de Kyber.
+# 16
+La libertad 2 del software libre es la de: || Redistribuir copias para ayudar a otros || Estudiar el programa || Ejecutar el programa || Distribuir versiones modificadas || Según la FSF.
+La libertad 3 del software libre es la de: || Distribuir copias de versiones modificadas || Ejecutar el programa || Estudiar el código || Vender el programa sin código || Requiere acceso al código fuente.
+La Free Software Foundation fue fundada por: || Richard Stallman || Linus Torvalds || Eric Raymond || Bruce Perens || En 1985.
+El proyecto GNU se inició en: || 1983 || 1991 || 1998 || 1975 || Anunciado por Stallman.
+La Open Source Initiative se fundó en: || 1998 || 1983 || 1991 || 2005 || Bruce Perens y Eric Raymond.
+El núcleo Linux se distribuye bajo la licencia: || GPLv2 || MIT || Apache 2.0 || BSD || Linus Torvalds, 1991.
+La licencia Apache 2.0 es: || Permisiva, con concesión explícita de patentes || Copyleft fuerte || Propietaria || De dominio público || Compatible con GPLv3.
+La licencia BSD de 3 cláusulas prohíbe: || Usar el nombre de los autores para promocionar productos derivados sin permiso || Cualquier uso comercial || Modificar el código || Distribuir binarios || Licencia permisiva.
+La licencia MPL 2.0 es de tipo: || Copyleft débil a nivel de fichero || Copyleft fuerte || Permisiva sin condiciones || Dominio público || Mozilla Public License.
+La GPLv3 añadió, respecto a la GPLv2: || Protección frente a la tivoización y cláusulas sobre patentes || La eliminación del copyleft || La obligación de pagar regalías || La prohibición del uso comercial || Publicada en 2007.
+La EUPL versión 1.2 es: || Una licencia copyleft con lista de licencias compatibles || Una licencia permisiva || Una licencia propietaria de la UE || Una licencia Creative Commons || European Union Public Licence.
+El código fuente de las aplicaciones de las Administraciones puede declararse de fuente abierta según: || El artículo 157 de la Ley 40/2015 || El artículo 5 de la Ley 19/2013 || El RGPD || La LPI exclusivamente || Reutilización de sistemas y aplicaciones.
+Las Administraciones deben consultar, antes de adquirir o desarrollar una aplicación, si existen soluciones disponibles para su reutilización, según: || El artículo 157.3 de la Ley 40/2015 || La Ley 39/2015 || El ENS || La LOPDGDD || Directorio general de aplicaciones.
+Los derechos de explotación de una obra comprenden: || Reproducción, distribución, comunicación pública y transformación || Solo la paternidad || Solo la integridad || El derecho de voto || Art. 17 LPI.
+Los programas de ordenador se protegen en la LPI en el: || Título VII del Libro I || Título I del Libro II || Libro III || Título Preliminar || Arts. 95 a 104 LPI.
+La protección de los programas de ordenador como obras literarias se establece en: || La Directiva 2009/24/CE y la LPI || El Convenio de Patente Europea exclusivamente || El RGPD || La Ley de Marcas || Directiva de programas de ordenador.
+La descompilación de un programa se permite sin autorización cuando: || Es indispensable para obtener la información necesaria para la interoperabilidad || Se quiere copiar el programa || Se quiere venderlo || Nunca se permite || Art. 100.5 LPI.
+El usuario legítimo puede hacer sin autorización: || Una copia de seguridad cuando sea necesaria para la utilización || Copias ilimitadas para vender || Distribuir el programa || Cambiar la licencia || Art. 100.2 LPI.
+La duración de los derechos de un programa cuyo autor es una persona jurídica es de: || 70 años desde su divulgación lícita o creación si no se divulgó || 50 años || 25 años || 100 años || Art. 98 LPI.
+Las bases de datos con inversión sustancial tienen un derecho específico sui generis que dura: || 15 años || 70 años || 25 años || 5 años || Art. 136 LPI.
+Una marca registrada protege: || Signos distintivos de productos o servicios || El código fuente || Las ideas || Los algoritmos || Ley 17/2001 de Marcas.
+Las patentes en España tienen una duración de: || 20 años desde la solicitud || 10 años || 70 años || 50 años || Ley 24/2015.
+La Oficina Española de Patentes y Marcas tiene las siglas: || OEPM || EUIPO || OMPI || SGAE || La EUIPO es la oficina de la UE para marcas.
+La Organización Mundial de la Propiedad Intelectual tiene las siglas: || OMPI (WIPO) || OEPM || OMC || EUIPO || Organismo de la ONU.
+La licencia Creative Commons BY-SA exige: || Reconocer la autoría y compartir las obras derivadas con la misma licencia || Solo reconocer la autoría || No hacer uso comercial || No crear obras derivadas || Share Alike.
+La licencia Creative Commons con la condición ND prohíbe: || Las obras derivadas || El uso comercial || La redistribución || La atribución || No Derivatives.
+El shareware es: || Software que se distribuye gratuitamente para probarlo, con pago posterior para seguir usándolo o tener todas las funciones || Software libre con copyleft || Software de dominio público || Código abierto permisivo || Modelo de distribución.
+La compatibilidad de licencias significa que: || Pueden combinarse códigos bajo ambas licencias respetando sus condiciones || Todas las licencias son iguales || Se puede cambiar la licencia libremente || Las licencias no tienen condiciones || Por ejemplo, Apache 2.0 es compatible con GPLv3.
+Un CLA (Contributor License Agreement) es: || Un acuerdo por el que un colaborador cede o licencia derechos sobre sus contribuciones a un proyecto || Una licencia de usuario final || Un contrato de mantenimiento || Un tipo de patente || Habitual en grandes proyectos.
+La Ley 37/2007 regula: || La reutilización de la información del sector público || La propiedad intelectual || La firma electrónica || La protección de datos || Modificada para transponer la Directiva de datos abiertos.

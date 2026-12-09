@@ -1,0 +1,63 @@
+## IV.7
+### 5. Ampliación: detalles que suelen preguntarse
+#### 5.1. Cableado y fibra (ISO/IEC 11801)
+- **Clases de enlace y categorías de cable:**
+
+- **D**: cable de categoría 5e, hasta 100 MHz
+- **E**: cable de categoría 6, hasta **250 MHz**
+- **EA**: cable de categoría 6A, hasta **500 MHz**
+- **F**: cable de categoría 7, hasta 600 MHz
+- **FA**: cable de categoría 7A, hasta 1.000 MHz
+- **I y II**: cable de categoría 8, hasta 2.000 MHz
+
+- **1000BASE-T** usa los **cuatro pares** de un cable UTP **categoría 5** (mejor 5e).
+- **Nomenclatura del apantallamiento:** **U/UTP** sin pantalla. **F/UTP** con pantalla global de lámina. **S/FTP** con malla global y lámina en **cada par**, es decir, pares y cable apantallados.
+- **Diafonía (crosstalk):** interferencia entre pares adyacentes. Se reduce **trenzando** los pares con pasos distintos y **apantallándolos**.
+- **Tipos de fibra:**
+  - Multimodo: **OM1** (62,5 µm), **OM2**, **OM3**, **OM4** (50 µm, optimizadas para láser a 850 nm) y **OM5** (banda ancha, varias longitudes de onda).
+  - Monomodo: **OS1** y **OS2**, que trabajan a **1310 y 1550 nm**. Es falso que la OS1 trabaje a 850 nm.
+#### 5.2. xDSL, cable y televisión
+- **Recomendaciones ITU-T de xDSL:**
+  - ADSL: **G.992.1**.
+  - ADSL2: G.992.3.
+  - **ADSL2+: G.992.5**.
+  - VDSL2: **G.993.2**.
+  - Las modulaciones xDSL son **DMT**, **CAP** y QAM.
+- **DOCSIS:** estándar de **datos sobre redes de cable** (CATV/HFC).
+- **TDT:** en Europa y España el estándar es **DVB-T**, con migración a **DVB-T2**. Usa modulación **COFDM** en la banda **UHF**: originalmente 470-862 MHz y hoy 470-694 MHz, tras liberar los dividendos digitales para el 4G y el 5G.
+#### 5.3. Satélites y codificación
+- **Órbita geoestacionaria (GEO):** a **35.786 km** sobre el ecuador, con un periodo de **23 h 56 min** (un día sidéreo), de modo que el satélite parece fijo. Las órbitas **LEO** están entre 160 y 2.000 km (Starlink) y las **MEO** entre 2.000 y 35.786 km (GPS, Galileo).
+- **Reglas de codificación de ASN.1:** **BER**, CER y DER en **ITU-T X.690**; PER en X.691; **XER** (XML) en **X.693**. La notación ASN.1 se define en X.680.
+- **Tipos de antena parabólica para satélite:** de **foco primario**, **offset** (foco desplazado), **Cassegrain** y **Gregoriana** (de doble reflector). También hay antenas planas.
+
+### 6. Profundización: transmisión y medios
+- **Conceptos de transmisión:**
+  - **teorema de Nyquist:** la velocidad máxima sin ruido es C = 2B·log₂M;
+  - **Shannon-Hartley:** la capacidad con ruido es **C = B·log₂(1 + S/N)**;
+  - la relación señal/ruido en dB es 10·log₁₀(S/N);
+  - **atenuación**, **distorsión**, **ruido** (térmico, impulsivo) y **diafonía** (NEXT y FEXT);
+  - en la práctica, el ancho de banda se expresa en Hz y la velocidad en bit/s, y la **velocidad de modulación** en baudios.
+- **Modulaciones:**
+  - analógicas: AM, FM y PM;
+  - digitales: **ASK**, **FSK**, **PSK** (BPSK, QPSK) y **QAM** (16, 64, 256, 1024 y 4096-QAM, esta en Wi-Fi 7);
+  - **OFDM** (multiportadora, usada en Wi-Fi, LTE, DVB-T y ADSL con DMT).
+- **Codificaciones de línea:** NRZ, **Manchester** (10BASE-T), 4B/5B, 8B/10B, 64B/66B (10 Gbit Ethernet) y PAM-4.
+- **Multiplexación:** por frecuencia (**FDM**), por tiempo (**TDM**), por longitud de onda (**WDM**: CWDM y DWDM), por código (**CDMA**) y **OFDMA**.
+- **Modos de transmisión:** **símplex**, **semidúplex** y **dúplex**. Transmisión **síncrona** o **asíncrona**, y **serie** o **paralelo**.
+- **Medios guiados:**
+  - **par trenzado**, con categorías hasta la 8 (2.000 MHz y 25/40 GBASE-T en 30 m);
+  - **coaxial**;
+  - **fibra óptica:** la **monomodo** (OS2) usa láser en las ventanas de 1310 y 1550 nm y llega a decenas o cientos de kilómetros; la **multimodo** (OM3/OM4) usa VCSEL a 850 nm y llega a unos cientos de metros. La dispersión modal limita la multimodo.
+  - **Conectores de fibra:** LC, SC, ST, MTP/MPO (multifibra).
+- **Medios no guiados:**
+  - radio, **microondas** terrestres (radioenlaces con visión directa), satélite (GEO, MEO, LEO) e **infrarrojos**;
+  - **bandas de frecuencia:** VLF, LF, MF, HF, **VHF** (30-300 MHz), **UHF** (300 MHz-3 GHz), **SHF** (3-30 GHz) y EHF;
+  - la gestión del espectro en España corresponde a la **SETID** (Secretaría de Estado de Telecomunicaciones), con el **CNAF** como cuadro de atribución de frecuencias.
+- **Cableado estructurado (ISO/IEC 11801, TIA-568, EN 50173):**
+  - subsistemas de **campus**, **vertical** (troncal o *backbone*) y **horizontal** (planta);
+  - **área de trabajo**;
+  - **cuarto de equipos** y **armarios de planta** (*racks*);
+  - los **90 m del enlace permanente** más 10 m de latiguillos;
+  - esquemas de conexión **T568A** y **T568B** (cable directo o cruzado);
+  - **certificación** del cableado con analizadores (*mapa de hilos*, atenuación, NEXT, pérdida de retorno).
+- **Ley 11/2022, General de Telecomunicaciones:** regula el **ICT** (infraestructura común de telecomunicaciones en edificios), la gestión del espectro y los derechos de los usuarios. El organismo regulador de mercados es la **CNMC**.

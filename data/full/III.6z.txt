@@ -1,0 +1,38 @@
+## III.6
+### 8. Ampliación: detalles que suelen preguntarse
+- **CI/CD:** *Continuous Integration* y *Continuous Delivery* (o *Deployment*). Su ventaja es **reducir la intervención manual**, con lanzamientos más rápidos, frecuentes y fiables.
+- **Subversion (SVN):** el **trunk** es la línea principal de desarrollo, las **branches** son líneas paralelas (funcionalidades, versiones) y los **tags** son instantáneas fijas, como una versión publicada.
+- **MLOps:** un fallo típico es optimizar solo las métricas *offline* sin **monitorizar la deriva de los datos (*data drift*)** ni el rendimiento real en producción. Una buena práctica es reentrenar y validar automáticamente con alertas.
+- **CodePro AnalytiX:** herramienta de Google para Eclipse que **audita el código**, calcula **métricas**, genera **pruebas JUnit** y analiza dependencias.
+
+### 9. Profundización: construcción, despliegue y DevOps
+- **Herramientas de construcción y gestión de dependencias:**
+  - Java: **Maven** (pom.xml, ciclo de vida validate, compile, test, package, verify, install y deploy, y repositorio Maven Central), **Gradle** (Groovy o Kotlin) y Ant;
+  - .NET: **MSBuild** y dotnet CLI con **NuGet**;
+  - JavaScript: **npm**, yarn y pnpm;
+  - Python: **pip** y Poetry;
+  - C y C++: **make** y CMake.
+- **Repositorios de artefactos:** Nexus, Artifactory y GitLab Package Registry.
+- **Control de versiones:**
+  - **Git**, distribuido: comandos `add`, `commit`, `push`, `pull` (que es `fetch` más `merge`), `branch`, `merge`, `rebase`, `cherry-pick`, `revert` (deshace con un commit nuevo), `reset` (mueve la rama) y `tag`;
+  - **SVN**, centralizado;
+  - flujos de trabajo **GitFlow**, **GitHub Flow** y **trunk-based**;
+  - versionado semántico **SemVer**: MAYOR.MENOR.PARCHE.
+- **Integración y entrega continuas:**
+  - **integración continua:** cada cambio se compila y se prueba automáticamente;
+  - **entrega continua:** el software siempre está listo para desplegarse, pero el paso a producción es manual;
+  - **despliegue continuo:** el paso a producción también es automático;
+  - herramientas: Jenkins, **GitLab CI**, **GitHub Actions**, Azure DevOps, Tekton y Argo CD.
+- **Estrategias de despliegue:** *recreate*, actualización progresiva (*rolling*), **azul-verde** (*blue-green*), **canario** (*canary*), *feature flags* y *dark launches*.
+- **Infraestructura como código:** **Terraform** y OpenTofu (declarativos), **Ansible** (sin agente), Puppet y Chef (con agente), CloudFormation y Bicep. Principios: **inmutabilidad**, **idempotencia** y control de versiones.
+- **DevOps:**
+  - **CALMS**: cultura, automatización, *lean*, medición y compartir;
+  - **las tres vías** (*The Phoenix Project*): flujo, retroalimentación y aprendizaje continuo;
+  - las cuatro **métricas DORA**: frecuencia de despliegue, tiempo de entrega de los cambios, tasa de fallos de los cambios y tiempo de recuperación;
+  - **DevSecOps**, que «desplaza a la izquierda» la seguridad con SAST, DAST, SCA y escaneo de imágenes;
+  - **SRE**, con SLI, SLO y presupuesto de errores.
+- **Documentación:**
+  - manuales de **usuario**, de **explotación**, de instalación y técnicos o de mantenimiento;
+  - documentación del código con **Javadoc**, **Doxygen**, Sphinx y **OpenAPI** para las API;
+  - normas: la serie **ISO/IEC/IEEE 26511-26515** y **IEEE 1063** (documentación de usuario).
+- **Formación:** se analizan las necesidades y se elige la modalidad (presencial, en línea o mixta), los formadores (formación de formadores) y los materiales, y después se **evalúa**. Un modelo de evaluación de referencia es el de **Kirkpatrick**, con cuatro niveles: reacción, aprendizaje, comportamiento y resultados.

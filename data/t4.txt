@@ -1,0 +1,202 @@
+## IV.1 | 27 | Administración del sistema operativo y software de base.
+### Tareas del administrador
+- Instalación y configuración del sistema, **gestión de usuarios y grupos**, permisos y cuotas.
+- Gestión de servicios y procesos (systemd en Linux, servicios de Windows), arranque y particiones (la **partición activa** es desde la que arranca el sistema).
+- **Actualizaciones y parches**, gestión de paquetes (apt, dnf, WSUS), registro de eventos (**syslog**, Visor de eventos).
+- Automatización con **scripts** (Bash, PowerShell) y tareas programadas (**cron**, Programador de tareas). Ejemplo cron: `0 */4 * * 3,0 script` = cada 4 horas los miércoles y domingos.
+### Software de base
+- Software de base: sistema operativo, controladores, utilidades, compiladores, SGBD, servidores de aplicaciones y middleware.
+- Herramientas: **vi** (dd borra la línea actual), comandos de rendimiento (top, vmstat, **iostat**, **sar**, df).
+- Directorio y autenticación centralizados: **Active Directory**, LDAP (389), Kerberos.
+- Gestión centralizada de servidores: Red Hat Satellite, Spacewalk, Landscape.
+
+## IV.2 | 27 | Administración de sistemas de gestión de bases de datos.
+### Funciones del DBA
+- Instalación, creación de bases de datos y **espacios de almacenamiento**, gestión de **usuarios, roles y privilegios** (GRANT/REVOKE).
+- **Copias de seguridad**: en frío (base de datos parada) o en caliente; completas, incrementales y de logs de transacciones. Recuperación a un punto en el tiempo.
+- **Ajuste del rendimiento** (tuning): índices, estadísticas, planes de ejecución, memoria y particionado.
+- **Alta disponibilidad**: replicación, clústeres, espejado (Oracle RAC, Data Guard, Always On).
+- Seguridad y auditoría: cifrado de datos, registro de accesos.
+### Conceptos
+- **Diccionario de datos** o catálogo del sistema. **Log de transacciones** para garantizar la durabilidad y recuperar.
+- Gestión de la concurrencia: bloqueos, interbloqueos y niveles de aislamiento.
+- En Oracle, el fichero **tnsnames.ora** define los alias de conexión.
+
+## IV.3 | 27 | Mantenimiento de equipos e instalaciones. Tipos de mantenimiento. Gestión de incidencias. Procedimientos de backup y recuperación.
+### Mantenimiento
+- Tipos: **correctivo**, **preventivo**, **predictivo** (según el estado medido) y **evolutivo/perfectivo**.
+- Indicadores: **MTBF** (tiempo medio entre fallos), **MTTR** (tiempo medio de reparación), MTTF. Disponibilidad = MTBF / (MTBF + MTTR).
+### Gestión de incidencias (ITIL)
+- **Incidente**: interrupción o degradación del servicio. **Problema**: causa de uno o varios incidentes.
+- Registro, clasificación, priorización (impacto × urgencia), diagnóstico, escalado, resolución y cierre. Centro de servicio (**service desk**).
+- **SLA** con el cliente, OLA interno, UC con proveedores.
+### Backup y recuperación
+- Copia **completa**, **incremental** (desde la última de cualquier tipo) y **diferencial** (desde la última completa).
+- **RPO**: pérdida máxima de datos. **RTO**: tiempo máximo de recuperación. **MTD**: tiempo máximo tolerable de parada. ROL: nivel mínimo de operación aceptable.
+- **Regla 3-2-1**: 3 copias, 2 soportes, 1 fuera. Probar las restauraciones periódicamente.
+
+## IV.4 | 27 | Gestión de la configuración. Control de cambios y de versiones. Técnicas y herramientas de operación automática. Evaluación y monitorización del rendimiento de sistemas, infraestructuras y servicios. Gestión de la capacidad. Herramientas y técnicas utilizables.
+### Configuración y cambios
+- **Gestión de la configuración**: identificar y controlar los elementos de configuración (CI) y sus relaciones en la **CMDB**.
+- **Control de cambios**: solicitud, evaluación, aprobación (CAB), implantación y revisión. Cambio **estándar** (preautorizado), normal y de emergencia.
+- Control de versiones: Git, Subversion. Líneas base y entornos separados (desarrollo, preproducción y producción).
+### Operación automática
+- **Infraestructura como código** y herramientas: **Ansible**, Puppet, Chef, Terraform. Orquestación y planificadores de trabajos (en mainframe, **JCL**, cuyas sentencias empiezan por //).
+### Rendimiento y capacidad
+- Medidas: **productividad (throughput)**, tiempo de respuesta, utilización, overhead.
+- Técnicas: monitorización, **benchmarks** (SPEC, TPC), simulación y modelos analíticos.
+- Herramientas: **Nagios**, **Zabbix**, Centreon, Prometheus, Grafana; **SNMP**.
+- **Gestión de la capacidad** (ITIL): asegurar que la capacidad cubre la demanda actual y futura a un coste justificado.
+
+## IV.5 | 28 | Almacenamiento de datos: arquitectura, tipos, componentes, protocolos, gestión y administración. Virtualización del almacenamiento.
+### Arquitecturas
+- **DAS** (directo al servidor), **NAS** (acceso a **ficheros** por red: NFS, SMB/CIFS) y **SAN** (acceso por **bloques**: Fibre Channel, **iSCSI**, FCoE).
+- Almacenamiento de **objetos** (API S3) para grandes volúmenes no estructurados.
+### Componentes y tecnologías
+- Discos HDD (técnicas como Zoned Bit Recording) y **SSD/NVMe**; interfaces **SATA III (600 MB/s)** y SAS; cintas LTO para copias.
+- **RAID 0** (bandas), **RAID 1** (espejo), **RAID 5** (paridad distribuida, mínimo 3 discos, tolera 1 fallo), **RAID 6** (doble paridad, tolera 2), RAID 10.
+### Gestión y virtualización
+- Gestión: **thin provisioning**, snapshots, replicación síncrona y asíncrona, **deduplicación** y compresión, almacenamiento por niveles (tiering).
+- **Virtualización del almacenamiento**: abstraer varios dispositivos físicos en un único pool lógico gestionado de forma centralizada.
+
+## IV.6 | 28 | Planificación física y dimensionamiento de un centro de procesamiento de datos. Virtualización y consolidación de servidores y recursos. Vulnerabilidades, riesgo y protección. Sistemas de alta disponibilidad y balanceo de carga. Recuperación ante desastres.
+### CPD
+- Ubicación, suelo técnico, climatización (pasillos frío y caliente), SAI y grupo electrógeno, detección y extinción de incendios.
+- Clasificación **TIA-942 / Uptime**: Tier I básico, II componentes redundantes, III mantenible de forma concurrente, **IV tolerante a fallos**.
+- Eficiencia energética: **PUE** = energía total / energía TI (ideal 1). **DCiE** = 1/PUE (ideal 100%).
+- Clases de fuego: A sólidos, B líquidos, C gases, **D metales**.
+### Virtualización y consolidación
+- Hipervisor **tipo 1** (ESXi, Hyper-V, KVM) y **tipo 2** (VirtualBox). Consolidar servidores para ahorrar espacio y energía. **VDI** para escritorios.
+### Alta disponibilidad y balanceo
+- Clústeres **activo-pasivo** (failover) y **activo-activo**. Balanceadores de carga (round robin, menos conexiones).
+- Disponibilidad: 99,9% ≈ 8,8 h/año; 99,99% ≈ 53 min; **99,999% ≈ 5 min**.
+### Recuperación ante desastres
+- **Plan de Recuperación ante Desastres (DRP)** dentro del Plan de Continuidad de Negocio. **BIA**: análisis de impacto.
+- Centros de respaldo: **sala blanca o cold site** (solo infraestructura), **warm site** y **hot site** (réplica lista). RPO y RTO.
+
+## IV.7 | 29 | Medios de transmisión guiados y no guiados (inalámbricos): tipos y parámetros significativos. Elementos de cableado estructurado.
+### Medios guiados
+- **Par trenzado**: UTP (sin apantallar), FTP (apantallado global), **S/FTP** (cada par y el conjunto apantallados). Categorías: Cat 5e (1 Gbps), Cat 6 (250 MHz), **Cat 6A (500 MHz, 10 Gbps a 100 m)**, Cat 8.
+- **Coaxial**: 2 conductores (central y malla).
+- **Fibra óptica**: **monomodo** (9/125 µm, larga distancia) y **multimodo** (OM3 y OM4: 50/125 µm). Conectores LC, SC; pulido **UPC** y **APC** (en ángulo de 8°).
+### Medios no guiados
+- Radio, microondas terrestres, **satélite** (órbita **GEO a 35.786 km**; GPS en MEO, unos 20.200 km; LEO) e infrarrojos.
+### Parámetros
+- Ancho de banda, **atenuación**, **diafonía** (crosstalk; se reduce trenzando más, apantallando, separando pares y bajando la frecuencia), ruido, retardo y distorsión.
+### Cableado estructurado
+- Normas **ISO/IEC 11801**, TIA-568 y EN 50173. Subsistemas: **campus**, **vertical** (backbone) y **horizontal**.
+- Canal horizontal: máximo **100 m** (90 m de enlace permanente más latiguillos).
+
+## IV.8 | 29 | Redes locales. Tipología, protocolos y técnicas de transmisión. Métodos de acceso. Dispositivos de interconexión. Seguridad. Normativa Reguladora.
+### Tipología y protocolos
+- Topologías: bus, anillo, **estrella** (la habitual), malla.
+- **Ethernet IEEE 802.3**: MAC de 48 bits; 100 Mbps, 1 Gbps, 10 Gbps. **PoE** (802.3af, at, bt).
+### Métodos de acceso
+- **CSMA/CD** (Ethernet clásica), **CSMA/CA** (Wi-Fi) y paso de testigo (Token Ring).
+### Dispositivos
+- **Repetidor/hub** (capa 1), **puente/bridge** y **switch** (capa 2, conmuta por MAC), **router** (capa 3).
+- **VLAN 802.1Q**, **STP 802.1D** (evita bucles), agregación de enlaces (LACP).
+### Seguridad y normativa
+- **802.1X** con RADIUS (control de acceso por puerto), port security, segmentación por VLAN.
+- Normativa: estándares **IEEE 802** (802.3 Ethernet, 802.11 Wi-Fi, 802.1 gestión y puentes).
+
+## IV.9 | 29 | Administración de redes locales. Gestión de usuarios y dispositivos. Monitorización y control de tráfico. Gestión SNMP.
+### Gestión de usuarios y dispositivos
+- Servicios de directorio (**Active Directory**, LDAP), DHCP y DNS internos, **802.1X**, inventario de dispositivos y NAC (control de acceso a red).
+### Monitorización y control de tráfico
+- **NetFlow/sFlow/IPFIX** (flujos), **RMON**, analizadores de tráfico (Wireshark), port mirroring.
+- **QoS** para priorizar tráfico; limitación de ancho de banda.
+### SNMP
+- Componentes: **gestor (NMS)**, **agentes** en los dispositivos y la **MIB** (base de información de gestión con los parámetros).
+- Operaciones: Get, GetNext, GetBulk, Set y **Trap**. Puertos **UDP 161** (consultas) y **162** (traps).
+- **SNMPv3** añade seguridad con el modelo **USM** (autenticación y cifrado) y control de acceso VACM.
+
+## IV.10 | 30 | Redes de área extensa. Tecnologías WDM y MPLS SD-WAN. Protocolos de encaminamiento.
+### Tecnologías WAN
+- Conmutación de **circuitos** (camino dedicado, como la telefonía) y de **paquetes**.
+- Históricas: **X.25** (interfaz DTE-DCE en redes de paquetes), Frame Relay, ATM, RDSI (canales B y D). Acceso: xDSL (**ADSL2+ G.992.5**, hasta 24 Mbps; **VDSL2 G.993.2**), cable **HFC** (estándar **DOCSIS**), **FTTH**.
+- **WDM**: multiplexación por longitud de onda en fibra; **CWDM** (pocos canales, más separados) y **DWDM** (muchos canales, larga distancia).
+- **MPLS**: reenvío por **etiquetas**; VPN de nivel 2 y 3 e ingeniería de tráfico.
+- **SD-WAN**: control centralizado por software y uso de varios enlaces según políticas.
+### Encaminamiento
+- **IGP**: **RIP** (vector distancia, saltos; 16 = inalcanzable), **OSPF** (estado de enlace, Dijkstra, métrica de coste), IS-IS. **EGP**: **BGP** (vector de rutas, entre sistemas autónomos).
+- Prefijo más largo; ruta por defecto 0.0.0.0/0; redundancia de puerta de enlace con **HSRP**/VRRP.
+- Control de congestión: cubeta con fichas (token bucket), paquetes de estrangulamiento, control de admisión.
+
+## IV.11 | 29 | Redes inalámbricas. Protocolos. Características funcionales y técnicas. Sistemas de expansión del espectro. Sistemas de acceso. Modos de operación. Seguridad. Normativa reguladora.
+### Protocolos
+- **IEEE 802.11**: Wi-Fi 4 (802.11n), Wi-Fi 5 (802.11ac), **Wi-Fi 6/6E (802.11ax)**, Wi-Fi 7 (802.11be). Bandas de 2,4, 5 y 6 GHz.
+- Otras: **Bluetooth** (802.15.1; piconet y scatternet), Zigbee (802.15.4), **WiMAX** (802.16), WRAN (**802.22**), **NFC** (13,56 MHz; modos activo y pasivo).
+### Espectro expandido y acceso
+- **FHSS** (salto en frecuencia), **DSSS** (secuencia directa) y **OFDM**.
+- Acceso al medio **CSMA/CA** con RTS/CTS.
+### Modos de operación
+- **Infraestructura** (con punto de acceso) y **ad hoc** (equipo a equipo). Malla (mesh).
+### Seguridad
+- WEP (obsoleto), WPA, **WPA2** (AES-CCMP), **WPA3** (**SAE**, con forward secrecy). Modos Personal (clave compartida) y Enterprise (**802.1X**).
+### Normativa
+- Bandas de uso común sin licencia; en España las regula el **Cuadro Nacional de Atribución de Frecuencias (CNAF)**.
+
+## IV.12 | 31 | La seguridad en redes. Seguridad perimetral. Control de accesos. Técnicas criptográficas y protocolos seguros. Mecanismos de firma digital. Redes privadas virtuales. Seguridad en el puesto del usuario.
+### Seguridad perimetral
+- Cortafuegos de paquetes, **stateful** y **NGFW**. **DMZ** para los servicios expuestos. **IDS/IPS**, **WAF**, proxy inverso.
+- **Zero Trust**: no confiar por defecto y verificar cada acceso. **SIEM** y honeypots. **DDoS**.
+### Control de accesos
+- Identificación, autenticación (multifactor), autorización y registro (**AAA**: RADIUS, TACACS+). **802.1X**.
+### Criptografía y protocolos seguros
+- Simétrica (**AES**), asimétrica (**RSA**, ECC), hash (**SHA-256**), **Diffie-Hellman**.
+- **TLS/SSL**: subprotocolos Handshake, Change Cipher Spec, Alert y **Record** (el de nivel más bajo, que encapsula a los demás). SSH, HTTPS, SFTP, **FTPS** (puertos 989/990).
+### Firma digital
+- Se firma el **hash** con la **clave privada**; se verifica con la pública, dentro de una **PKI** con certificados X.509.
+### VPN
+- **IPsec**: **AH** (integridad, sin cifrado), **ESP** (con cifrado), **IKE** (negociación); modo **transporte** y modo **túnel**. VPN SSL/TLS para usuarios remotos.
+### Puesto de usuario
+- Antimalware y **EDR**, actualizaciones, cifrado de disco, mínimo privilegio, bastionado (guías CCN-STIC), control de dispositivos USB.
+
+## IV.13 | 14 | La red Internet: arquitectura de red. Principios de funcionamiento. Servicios: evolución, estado actual y perspectivas de futuro. Internet de las Cosas (IoT).
+### Arquitectura y gobierno
+- Red de redes de **sistemas autónomos** interconectados con **BGP** y puntos neutros (en España, ESpanix).
+- Organismos: **IETF** (estándares, publicados como **RFC**), IAB, **IANA**/ICANN (direcciones, dominios), ISOC, **W3C** (web).
+### Funcionamiento
+- Conmutación de paquetes IP, servicio de mejor esfuerzo, extremo a extremo. **DNS** jerárquico (registros A, AAAA, MX, CNAME, PTR). Transición a **IPv6**.
+### Servicios y evolución
+- Web (HTTP/1.1, HTTP/2, **HTTP/3**), correo, FTP, streaming, CDN, cloud. Web 2.0 (participativa, redes sociales) y web semántica.
+### Internet de las Cosas
+- Dispositivos conectados con sensores y actuadores. Protocolos ligeros: **MQTT** (publicación/suscripción con broker), **CoAP**; redes LPWAN (LoRaWAN, NB-IoT).
+- Ciudades inteligentes: la norma **UNE 178104** define la plataforma de ciudad (capas de captación, adquisición/interconexión, conocimiento y servicios).
+
+## IV.14 | 32 | Redes de nueva generación y servicios convergentes (NGN/IMS). VoIP, ToIP y comunicaciones unificadas. Convergencia telefonía fija-telefonía móvil.
+### NGN e IMS
+- **NGN** (Next Generation Network): red de paquetes basada en IP que separa transporte y servicios para ofrecer voz, datos y vídeo.
+- **IMS** (IP Multimedia Subsystem, del 3GPP): arquitectura de control de sesiones multimedia basada en **SIP**. **TISPAN** (ETSI) adaptó IMS a redes fijas.
+### VoIP y ToIP
+- **VoIP**: voz sobre IP; **ToIP**: el servicio telefónico completo sobre IP.
+- Señalización: **SIP** (5060), **H.323** (ITU-T, con **gatekeeper** para controlar el acceso), **MGCP** y Megaco/H.248 (control de pasarelas).
+- Transporte: **RTP/RTCP**. Códecs ITU-T: **G.711** (64 kbps, ley A y ley µ), G.729 (8 kbps), G.722.
+- Calidad: **MOS** (puntuación de opinión media), latencia, **jitter** (variación del retardo) y pérdida de paquetes.
+### Comunicaciones unificadas y convergencia
+- **Comunicaciones unificadas**: voz, vídeo, mensajería, presencia y colaboración en una misma plataforma (Teams, Webex).
+- **Convergencia fijo-móvil**: un único número y servicio en fijo y móvil (por ejemplo, VoWiFi y VoLTE).
+
+## IV.15 | 32 | Sistemas de comunicaciones móviles. Generaciones de tecnologías de telefonía móvil. Soluciones de gestión de dispositivos móviles (MDM, EMM, UEM).
+### Generaciones
+- **1G**: analógica (en España, TMA). **2G**: **GSM**, digital (900 y 1800 MHz); **2.5G**: GPRS y EDGE.
+- **3G**: **UMTS** (en España, 900 y 2100 MHz); **HSPA** (HSDPA hasta 14,4 Mbps).
+- **4G**: **LTE** y LTE-Advanced, todo IP (voz con VoLTE).
+- **5G**: **NR**; casos de uso eMBB (banda ancha), URLLC (baja latencia) y mMTC (muchos dispositivos IoT). En España, bandas de 700 MHz, 3,5 GHz y 26 GHz.
+- Telefonía inalámbrica doméstica: **DECT** (1880-1900 MHz en Europa).
+### Gestión de dispositivos
+- **MDM**: gestión del dispositivo (configuración, políticas, borrado remoto). **MAM**: gestión de aplicaciones. **MCM**: contenidos.
+- **EMM** = MDM + MAM + MCM. **UEM**: gestión unificada de móviles, portátiles y PC.
+- Modelos de uso: corporativo, **BYOD** (dispositivo propio) y COPE.
+
+## IV.16 | 32 | Sistemas de videoconferencia. Protocolos. Dimensionamiento y calidad de servicio en las comunicaciones y acondicionamiento de salas y equipos.
+### Protocolos y códecs
+- **H.323** (ITU-T) y **SIP** (IETF) para señalización; **WebRTC** para videoconferencia en el navegador sin plugins.
+- Códecs de vídeo: **H.264/AVC**, **H.265/HEVC**, VP8/VP9, **AV1**. (AVI es un formato contenedor, no un códec.)
+- **MCU**: unidad de control multipunto que mezcla las conferencias; también arquitecturas SFU.
+### Dimensionamiento y calidad
+- Ancho de banda según resolución y participantes (aproximadamente 1-4 Mbps por flujo HD).
+- **QoS**: modelos **best effort**, **IntServ** y **DiffServ**. Parámetros: latencia (recomendable por debajo de 150 ms en un sentido, ITU-T G.114), **jitter** y pérdida de paquetes.
+### Salas y equipos
+- Acústica (evitar reverberación), iluminación frontal homogénea, posición de cámaras y micrófonos, pantallas y cancelación de eco.

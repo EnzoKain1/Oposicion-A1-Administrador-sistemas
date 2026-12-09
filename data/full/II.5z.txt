@@ -1,0 +1,57 @@
+## II.5
+### 7. Ampliación: detalles que suelen preguntarse
+- **ACID:** **A**tomicidad, **C**onsistencia, a**I**slamiento (Isolation) y **D**urabilidad o persistencia. La atomicidad y la durabilidad se garantizan con el **fichero diario** (*log* o *journal*) de transacciones, que permite deshacer y rehacer operaciones.
+- **CODASYL** (*Conference on Data Systems Languages*): definió el **modelo en red** de bases de datos (DBTG, 1971) y también promovió COBOL.
+- **Tipos de sentencias SQL:**
+  - **DDL**, definición: CREATE, ALTER y **DROP** (para eliminar una tabla se usa DROP, que es DDL).
+  - **DML**, manipulación: SELECT, INSERT, UPDATE y DELETE.
+  - **DCL**, control: **GRANT** y REVOKE.
+  - **TCL**, transacciones: COMMIT, ROLLBACK y SAVEPOINT.
+- **Marcos de acceso a datos relacionales:** JDBC, JPA/Hibernate, MyBatis (antes iBATIS) y Spring Data en Java; ADO.NET, Entity Framework y LINQ to SQL en .NET.
+- **SQLMetal** es la herramienta de línea de órdenes que genera código y mapeo para **LINQ to SQL**.
+- **Entity Framework** usa tres lenguajes XML, reunidos en el fichero **EDMX**: **CSDL** (modelo conceptual), **SSDL** (modelo de almacenamiento) y **MSL** (mapeo).
+- **JDBC** es la API estándar de Java para ejecutar SQL contra cualquier base de datos mediante un controlador (*driver*).
+- **Tipos primitivos de UML 2.3:** **Integer**, **Boolean**, **String** y **UnlimitedNatural**; UML 2.4 añadió **Real**. *Char* no es un tipo primitivo de UML.
+- **Sistemas de control de versiones:** **centralizados**, con un único repositorio central (CVS, Subversion), y **distribuidos**, donde cada copia es un repositorio completo (Git, Mercurial).
+- **Vaciar un fichero en Linux:** `> fichero`, `: > fichero`, `cat /dev/null > fichero` o `truncate -s 0 fichero`. En cambio, `| > fichero` es un error de sintaxis.
+
+### 8. Profundización: SQL avanzado y SGBD
+- **Orden lógico de evaluación de una consulta:** FROM y JOIN, después WHERE, GROUP BY, HAVING, SELECT, DISTINCT, ORDER BY y, por último, LIMIT/FETCH. Por eso un alias del SELECT no se puede usar en el WHERE.
+- **Tipos de JOIN:**
+  - INNER;
+  - LEFT, RIGHT y FULL OUTER;
+  - CROSS (producto cartesiano);
+  - NATURAL (por columnas con el mismo nombre);
+  - SELF JOIN (una tabla consigo misma).
+- **Operadores de conjuntos:** UNION (elimina duplicados), UNION ALL, INTERSECT y EXCEPT (MINUS en Oracle).
+- **Subconsultas:** escalares, de lista (IN, ANY/SOME, ALL), correlacionadas y EXISTS. `NOT IN` con un NULL en la lista no devuelve filas: es una trampa clásica.
+- **Funciones de agregación:** COUNT, SUM, AVG, MIN y MAX. `COUNT(*)` cuenta filas y `COUNT(col)` ignora los NULL.
+- **Funciones de ventana:** ROW_NUMBER, RANK, DENSE_RANK, LAG, LEAD y NTILE, con `OVER (PARTITION BY … ORDER BY …)`.
+- **CTE (`WITH`)**, incluidas las **recursivas** para jerarquías.
+- **Restricciones:** NOT NULL, UNIQUE, PRIMARY KEY, FOREIGN KEY (con ON DELETE/UPDATE CASCADE, SET NULL, SET DEFAULT, RESTRICT o NO ACTION), CHECK y DEFAULT.
+- **Vistas:** son actualizables solo si se basan en una tabla sin agregación ni DISTINCT. `WITH CHECK OPTION` impide insertar filas que la vista no vería.
+- **SQL procedimental:**
+  - PL/SQL (Oracle), Transact-SQL (SQL Server) y PL/pgSQL (PostgreSQL);
+  - procedimientos, funciones, disparadores (BEFORE, AFTER e INSTEAD OF; por fila o por sentencia) y cursores.
+- **Versiones del estándar SQL:**
+  - SQL-86 y SQL-89;
+  - **SQL-92** (SQL2);
+  - **SQL:1999** (SQL3: disparadores, recursividad, objetos);
+  - SQL:2003 (XML, funciones de ventana);
+  - SQL:2011 (temporales);
+  - SQL:2016 (JSON);
+  - **SQL:2023** (propiedades de grafos, SQL/PGQ).
+- **Las 12 reglas de Codd** (en realidad 13, numeradas del 0 al 12): definen cuándo un SGBD es relacional, con la regla de información, el acceso garantizado, el tratamiento sistemático de los nulos, el catálogo dinámico relacional y la independencia física y lógica, entre otras.
+- **Principales SGBD:** Oracle, SQL Server, IBM Db2, MySQL y MariaDB, PostgreSQL y SQLite (embebido).
+- **Acceso a datos:** ODBC (estándar de Microsoft basado en SQL CLI), JDBC, OLE DB y ADO.NET.
+
+### 9. Repaso de preguntas oficiales: herramientas cliente de bases de datos
+- **Clientes y herramientas de administración:**
+  - **HeidiSQL**: cliente gráfico gratuito para MySQL, MariaDB, SQL Server, PostgreSQL y SQLite;
+  - **phpMyAdmin** (web, MySQL y MariaDB);
+  - **MySQL Workbench**;
+  - **pgAdmin** (PostgreSQL);
+  - **SQL Server Management Studio** (SSMS);
+  - **Oracle SQL Developer** y **Toad**;
+  - **DBeaver** (multi-SGBD).
+- **SGBD conocidos:** relacionales como Oracle, SQL Server, MySQL, **MariaDB**, PostgreSQL, Db2 y SQLite; NoSQL como **MongoDB**, Cassandra, Redis y Neo4j. «MarcoDB» no existe.
