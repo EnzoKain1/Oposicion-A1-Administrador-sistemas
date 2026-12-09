@@ -547,7 +547,7 @@ function ui(){const p=!au.paused;ico.setAttribute('d',p?PAUSE:PLAY);pp.setAttrib
 function show(on){pl.hidden=!on;document.body.classList.toggle('has-pl',on)}
 function meta(title){if(!('mediaSession' in navigator))return;try{navigator.mediaSession.metadata=new MediaMetadata({title,artist:'Tests GSI A2',album:'Vídeos narrados'})}catch(e){}}
 function open(f,title,t0,auto){
- if(file!==f){file=f;au.src='videos/'+f+'.m4a';au.playbackRate=SPEEDS[si];au.defaultPlaybackRate=SPEEDS[si]}
+ if(file!==f){file=f;au.src='videos/'+f+'.mp3';au.playbackRate=SPEEDS[si];au.defaultPlaybackRate=SPEEDS[si]}
  tt.textContent=title;show(true);meta(title);
  const start=t0!=null?t0:(pos[f]||0);
  const go=()=>{try{au.currentTime=start}catch(e){}if(auto!==false)au.play().catch(()=>ui())};
