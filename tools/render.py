@@ -1,5 +1,7 @@
 import json, os, sys, textwrap
 from PIL import Image, ImageDraw, ImageFont
+import sys as _s; _s.path.insert(0,'/home/claude/video')
+from diag import DIAG, G
 exec(open('/home/claude/video/full.py').read())
 PART = 1
 S = PARTS[PART]
@@ -65,6 +67,30 @@ def frame(i, k):
     for ln in wrap(d, s['title'], f_title, maxw):
         d.text((x0, ty), ln, font=f_title, fill=INK); ty += 74
     ty += 30
+    if s['title'] in DIAG:
+        top = ty - 10; bottom = H - 175
+        aw, ah = 1320, 640
+        sc = min(1.0, (bottom - top) / ah, (W - x0 - 60) / aw)
+        layer = Image.new('RGBA', (aw, ah), (0, 0, 0, 0))
+        DIAG[s['title']](G(layer, 0, 0, aw, ah, k))
+        if sc < 1: layer = layer.resize((int(aw * sc), int(ah * sc)), Image.LANCZOS)
+        ox = x0 - 20 + ((W - x0 - 60) - layer.width) // 2
+        im.paste(layer, (ox, top), layer)
+        d = ImageDraw.Draw(im)
+        if k > 0:
+            txt = s['items'][k - 1][0]
+            cy0 = H - 150
+            d.rounded_rectangle([x0 - 24, cy0, W - 90, H - 40], radius=16, fill=CARD)
+            d.rectangle([x0 - 24, cy0, x0 - 14, H - 40], fill=AMBER)
+            fz = f_item_b
+            lines = wrap(d, txt, fz, W - 90 - x0 - 40)
+            if len(lines) > 2:
+                fz = font('FiraSans-Medium.ttf', 32) if os.path.exists(F+'FiraSans-Medium.ttf') else font('FiraSans-SemiBold.ttf', 32)
+                lines = wrap(d, txt, fz, W - 90 - x0 - 40)
+            lh = fz.size + 10; yy = cy0 + (H - 40 - cy0) / 2 - len(lines) * lh / 2
+            for ln in lines:
+                d.text((x0 + 10, yy), ln, font=fz, fill=INK); yy += lh
+        return im
     # puntos
     for j in range(k):
         txt = s['items'][j][0]
