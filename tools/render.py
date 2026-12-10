@@ -2,9 +2,9 @@ import json, os, sys, textwrap
 from PIL import Image, ImageDraw, ImageFont
 import sys as _s; _s.path.insert(0,'/home/claude/video')
 TOPIC = os.environ.get('TOPIC', 'IV.1')
-if TOPIC == 'IV.2':
-    from diag2 import DIAG; from diag import G
-    exec(open('/home/claude/video/iv2.py').read())
+if TOPIC != 'IV.1':
+    _n = TOPIC.split('.')[1]; import importlib; DIAG = importlib.import_module('diag' + _n).DIAG; from diag import G
+    exec(open(f'/home/claude/video/iv{_n}.py').read())
 else:
     from diag import DIAG, G
     exec(open('/home/claude/video/full.py').read())
