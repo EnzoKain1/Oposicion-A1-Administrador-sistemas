@@ -317,7 +317,7 @@ function renderImport(){
  </details>
  <div class="msg" id="exmsg" role="status"></div>
  <div id="preview"></div>
- ${Object.keys(srcs).length?`<h2>Importadas<small>${st.imp.length} preguntas oficiales sin repetir${st.dup?` · ${st.dup} repetidas eliminadas`:''}</small></h2><div class="list">${Object.entries(srcs).map(([k,n])=>`<div class="row"><div><b>${esc(k)}</b><span>${n} preguntas</span></div><button class="go" data-delsrc="${esc(k)}">Borrar</button></div>`).join('')}</div>`:''}
+ ${Object.keys(srcs).length?`<h2>Importadas<small>${st.imp.length} preguntas oficiales sin repetir${st.dup?` · ${st.dup} repetidas eliminadas`:''}${st.imp.filter(q=>!q.e).length?` · ${st.imp.filter(q=>!q.e).length} sin explicación`:''}</small></h2>${st.imp.filter(q=>!q.e).length?`<p><button class="btn" data-expimp="1">Descargar las preguntas sin explicación</button></p>`:''}<div class="list">${Object.entries(srcs).map(([k,n])=>`<div class="row"><div><b>${esc(k)}</b><span>${n} preguntas</span></div><button class="go" data-delsrc="${esc(k)}">Borrar</button></div>`).join('')}</div>`:''}
  <details class="alt"><summary>Añadir preguntas sueltas en texto</summary>
  <pre>Tema: 11
 ¿Qué cláusula filtra grupos en SQL?
@@ -380,6 +380,9 @@ const KWR=Object.fromEntries(Object.entries(KW).map(([t,l])=>[t,l.split(',').map
 const OVR={"8hy3ic":17,"1t5q4f":8,"v7tsma":32,"as95k7":20,"7iazmq":24,"u1iz3s":19,"4icwwm":24,"1fstw5y":27,"d7ax6a":30,"1xi4l1w":14,"1claup1":28,"jaxrcj":14,"zc8wmt":30,"urizgl":32,"tna4x7":32,"wo855f":32,"19r63jf":23,"1kvq274":3,"1bgpxvr":8,"wr74gs":23,"9wd4sb":12,"8drsz5":12,"1mlwzb2":17,"n98v90":24,"sgqdnj":23,"1xx93hq":23,"t7pz5r":9,"1g4031m":11,"1hbif9g":27,"1snf8qn":28,"19t3sxi":15,"erit48":32,"ujnp8c":30,"7h0gon":32,"1rn3k31":32,"v98om8":32,"1r6e8rz":2,"1g2yi8n":17,"o3q95w":8,"12kn3zj":8,"xkqcky":10,"1k3fmne":12,"17nrlmh":9,"6bxf4s":30,"1mzyzwl":6,"1yn10bb":12,"1bn0tu9":8,"tqcy3":29,"vqa26a":29,"1cplbsn":15,"m5ldrc":30,"14vcp3e":14,"g7bbgk":6,"31ipuz":28,"1rr7k90":10,"z8fj9b":13,"176xrk5":24,"1c7277g":27,"1e2ssgm":32,"u9owfn":18,"1mg01ac":2,"11c32aa":20,"1mv5ql0":8,"5mja1g":21,"6v9wis":21,"1haunxj":23,"mzj25":23,"38lg45":11,"s5ic54":23,"5nh3co":29,"1ex2ei9":29,"1cl99yj":32,"qd7ipl":30,"4wwdn4":2,"dviz10":19,"1rsbxz7":11,"19geoz2":19,"1yrx3bn":24,"2tz7ab":24,"65f6xu":25,"d4ju8f":22,"13yvzrj":24,"cypg2j":32,"1j59krc":17,"14falb6":22,"jjcbac":23,"8k0cqv":29,"1k1ukol":32,"efwoh":28,"1r40ib9":2,"1bxoaye":24,"1nrbjuo":27,"1dh3kd1":10,"1pb98f1":10,"1vp7pk4":26,"16l32qs":29,"v1jhy3":32,"mfg4gj":6,"1d5f9py":2,"n5hg9x":8,"1f1rtqe":22,"59pjub":23,"1wbypfn":32,"4eublv":32,"emclr6":1,"y6b2vu":5,"1wnp55d":9,"kg2dwb":15,"19kcqgv":27,"1h8nqrm":15,"qxk9ml":19,"5rhp7f":21,"1qfr3vf":21,"116nmtr":24,"11v6oh5":8,"12etniz":23,"10zk17a":15,"1x3f6hq":8,"y8v9yg":30,"vxapgc":14,"ztkgsy":30,"4dme1n":32,"drf4gk":32,"19ehody":29,"2ay9fd":32,"nomg4q":29,"1i2q17s":16,"k5ftlr":4,"p8yfg":9,"1rf9q5e":27,"5cod9j":8,"1pd776y":8,"qkw84a":24,"sd4wm5":10,"nsgg9b":24,"1rno2pg":21,"146h3h2":22,"1fwpzw0":21,"1xkyi2b":22,"u4xcqf":23,"yj2e2q":27,"1f2yctq":14,"4pt94n":24,"14g0kdc":32,"jjjrul":32,"16axoea":32,"1kfxdvt":30,"1d6aorz":29,"114tvut":15,"bszvic":2,"1kslmhf":17,"1ry9s6a":17,"1vm9d4b":8,"1wm9gzg":9,"j4vxiu":24,"q8epjw":11,"nckg3n":32,"1rn2bh8":32,"kpi4kp":24,"1trev0h":24,"1wqjd3q":23,"1lru539":22,"1539l8c":21,"1amn993":27,"nvngfm":27,"45wy4v":23,"kk5kgy":25,"7okwgs":17,"1iy3yas":10,"1ivtzdc":19,"179i4jr":23,"4y32g1":9,"jkm7af":30,"qx7dg2":30,"13w6coe":29,"di9dv5":29,"1szitji":30,"1ybrvov":14,"1rcgwgr":28,"5caura":30,"lnpbht":30,"1lmm75x":24,"1i48ghl":29,"kj4rky":32,"17vgr8r":32,"olvm8v":17,"1kg6e8w":16,"1h95zg9":3,"acinr9":8,"13s1tnl":8,"zofcyj":9,"ioinrb":21,"menfju":22,"1tn2h9x":22,"13ahmko":22,"hrwibi":22,"dad08e":21,"ylmsyg":22,"109sjrf":22,"q9qt":25,"zefoxf":23,"viompk":11,"1jixxmw":15,"y91py5":23,"1phcsl3":29,"dus1rq":28,"1syx5oc":8,"hksohl":30,"dm4tpy":30,"1famemv":30,"10cd81j":32,"zvjz0z":32,"1ucfu5f":32,"xx1vrm":32,"18s6rwx":29,"wmy5dd":17,"7rufuh":16,"wuk18a":2,"7ts4kn":14,"l3yqyt":9,"dh5wyj":8,"ifkztf":24,"q5jkdh":23,"4znc32":25,"1m5nfzq":9,"sgjiyf":27,"17q7oqi":11,"1vepys7":29,"1rmt6yx":32,"kd73i2":32,"5wxktm":32,"1pjey46":30,"zx2451":9,"1qbf7kk":24,"ph77mq":16,"j8bd2i":4,"137p1pa":5,"1p9men4":3,"wn0cn":8,"1s8cety":8,"12v4xgf":14,"bsxstw":19,"1hpbncx":23,"i3hlin":11,"gfz3vr":17,"1ix4w4u":10,"1ivfs5a":28,"e6hk0u":27,"1fmleag":30,"1fi2l8t":14,"1sq8mx7":14,"1j0m202":32,"1pfj3za":8};
 const qh=s=>{s=norm(s).replace(/[^a-z0-9]/g,'');let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(36)};
 const dkey=q=>qh(q.q+'|'+q.o.join('|'));
+const pfx=s=>norm(s).replace(/[^a-z0-9]/g,'').slice(0,70);
+function fillExp(){const A=new Map(),B=new Map();for(const q of DB.questions)if(q.e){A.set(qh(q.q),q);const k=pfx(q.q);if(k.length>=30)B.set(k,q)}
+ for(const q of st.imp){if(q.e)continue;const m=A.get(qh(q.q))||B.get(pfx(q.q));if(m&&norm(m.o[m.a]).replace(/[^a-z0-9]/g,'')===norm(q.o[q.a]||'').replace(/[^a-z0-9]/g,''))q.e=m.e}}
 function dedupe(){const BK=new Map(DB.questions.filter(q=>q.of).map(q=>[dkey(q),q.id])),seen=new Set(),keep=[];let rm=0,mv=0;const yr=q=>{const m=(q.src||'').match(/(20\d\d)/);return m?+m[1]:0};
  for(const q of [...st.imp].sort((a,b)=>yr(b)-yr(a))){const k=dkey(q);
   if(BK.has(k)){const b=BK.get(k);if(st.err[q.id])st.err[b]=1;const x=st.stat[q.id];if(x){const y=st.stat[b]||{ok:0,ko:0};st.stat[b]={...y,ok:y.ok+x.ok,ko:y.ko+x.ko}}delete st.err[q.id];delete st.stat[q.id];mv++;continue}
@@ -471,7 +474,7 @@ function renderQuiz(){
  <div class="opts">${it.ord.map((oi,k)=>{let c='';if(ans){if(oi===q.a)c='ok';else if(k===it.pick)c='ko';else c='dim'}
   return `<button class="opt ${c}" data-k="${k}" ${ans?'disabled':''}><span class="bub">${'ABCD'[k]}</span><span>${esc(q.o[oi])}</span></button>`}).join('')}</div>
  ${ans?(()=>{const good=it.ord[it.pick]===q.a;const L='ABCD'[it.ord.indexOf(q.a)];
-  return `<div class="fb ${good?'ok':'ko'}" role="status"><strong>${good?'Correcta':'Incorrecta: la buena es la '+L}</strong>${esc(q.e||'')}</div>
+  return `<div class="fb ${good?'ok':'ko'}" role="status"><strong>${good?'Correcta':'Incorrecta: la buena es la '+L}</strong>${q.e?esc(q.e):'<em>Esta pregunta la importaste tú y aún no tiene explicación. En «Importar» puedes descargarlas para que se las añadan.</em>'}</div>
   <div class="next"><button class="btn" id="nextq">${quiz.i+1<n?'Siguiente':'Ver resultado'}</button></div>`})():''}`;
  if(ans)document.getElementById('nextq').focus()}
 
@@ -517,6 +520,7 @@ app.addEventListener('click',e=>{
    const items=e.qs.filter(q=>e.k.key[q.n]>=0).map((q,i)=>{const c=classify(q,99);if(!c.sure)un++;return{id:base+i,t:c.t,q:q.q,o:q.o,a:e.k.key[q.n],e:'',src:e.name}});
    st.imp=st.imp.filter(q=>q.src!==e.name).concat(items);tot+=items.length;names.push(e.name)}
   save();const rmd=dedupe();pend=null;render();document.getElementById('exmsg').textContent=`${tot-rmd} preguntas importadas de ${names.length} exámenes${rmd?` (${rmd} repetidas con otros exámenes no se han duplicado)`:''}.${un?` ${un} no encajaban claramente en ningún tema: están en «Sin tema asignado».`:''}`}
+ else if(e.target.dataset.expimp){const L=st.imp.filter(q=>!q.e).map(q=>({id:q.id,src:q.src||'',q:q.q,o:q.o,a:q.a}));const u=URL.createObjectURL(new Blob([JSON.stringify(L,null,1)],{type:'application/json'}));const a=document.createElement('a');a.href=u;a.download='preguntas-sin-explicacion.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)}
  else if(e.target.dataset.delsrc!=null){const k=e.target.dataset.delsrc;const ids=new Set(st.imp.filter(q=>(q.src||'Pegadas a mano')===k).map(q=>q.id));
   for(const x in st.err)if(ids.has(x))delete st.err[x];for(const x in st.stat)if(ids.has(x))delete st.stat[x];st.imp=st.imp.filter(q=>!ids.has(q.id));save();render()}
 });
@@ -529,7 +533,7 @@ document.addEventListener('keydown',e=>{if(!quiz||quiz.done||/TEXTAREA|SELECT/.t
  const k='abcd1234'.indexOf(e.key.toLowerCase());const it=quiz.items[quiz.i];
  if(k>=0&&it.pick==null)pick(k%4);else if(e.key==='Enter'&&it.pick!=null){const b=document.getElementById('nextq');if(b&&document.activeElement!==b)b.click()}});
 
-fetch('questions.json').then(r=>r.json()).then(d=>{DB=d;{let ch=0;for(const q of st.imp)if(q.t===99){const o=OVR[qh(q.q)];if(o){q.t=o;ch++}}if(ch)save()}dedupe();DB.topics.push({id:99,b:0,n:'Sin tema asignado'});render()}).catch(()=>{app.innerHTML='<div class="empty">No se pudieron cargar las preguntas. Recarga la página.</div>'});
+fetch('questions.json?v=20261210b',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DB=d;{let ch=0;for(const q of st.imp)if(q.t===99){const o=OVR[qh(q.q)];if(o){q.t=o;ch++}}if(ch)save()}dedupe();fillExp();DB.topics.push({id:99,b:0,n:'Sin tema asignado'});render()}).catch(()=>{app.innerHTML='<div class="empty">No se pudieron cargar las preguntas. Recarga la página.</div>'});
 }
 </script>
 <script>
