@@ -1,6 +1,6 @@
 import wave, os, hashlib
 from piper_tts import PiperVoice
-exec(open('/home/claude/video/full.py').read())
+exec(open(os.environ.get('SCRIPT','/home/claude/video/full.py')).read())
 v=PiperVoice.load('/tmp/tts/vits-piper-es_ES-davefx-medium/es_ES-davefx-medium.onnx')
 os.makedirs('aud2',exist_ok=True); n=0
 for p in PARTS.values():

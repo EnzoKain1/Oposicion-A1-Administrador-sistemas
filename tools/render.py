@@ -1,8 +1,14 @@
 import json, os, sys, textwrap
 from PIL import Image, ImageDraw, ImageFont
 import sys as _s; _s.path.insert(0,'/home/claude/video')
-from diag import DIAG, G
-exec(open('/home/claude/video/full.py').read())
+TOPIC = os.environ.get('TOPIC', 'IV.1')
+if TOPIC == 'IV.2':
+    from diag2 import DIAG; from diag import G
+    exec(open('/home/claude/video/iv2.py').read())
+else:
+    from diag import DIAG, G
+    exec(open('/home/claude/video/full.py').read())
+    TCODE='IV.1'; TL1='Administración del SO'; TL2='y del software de base'
 PART = 1
 S = PARTS[PART]
 W, H = 1920, 1080
@@ -38,9 +44,9 @@ def frame(i, k):
     im = Image.new('RGB', (W, H), BG); d = ImageDraw.Draw(im)
     # raíl izquierdo
     d.rectangle([0, 0, RAIL_W, H], fill=RAIL)
-    d.text((56, 60), 'IV.1', font=f_tag, fill=AMBER)
-    d.text((60, 180), 'Administración del SO', font=f_small, fill='#B9C6CF')
-    d.text((60, 214), 'y del software de base', font=f_small, fill='#B9C6CF')
+    d.text((56, 60), TCODE, font=f_tag, fill=AMBER)
+    d.text((60, 180), TL1, font=f_small, fill='#B9C6CF')
+    d.text((60, 214), TL2, font=f_small, fill='#B9C6CF')
     d.text((60, 248), f'Parte {PART} de 2', font=f_small, fill=AMBER)
     # índice de secciones
     y = 320
