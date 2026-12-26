@@ -1,0 +1,300 @@
+@@ fuentes
+# Jerarquía, competencia y vigencia
+Tres criterios resuelven los conflictos entre normas:
+- **Jerarquía**: la superior prevalece y la inferior contraria es inválida (art. 9.3 CE y art. 1.2 del Código Civil).
+- **Competencia**: cada norma en su materia. Una ley estatal no desplaza a una autonómica en lo que es exclusivo de la comunidad, aunque tengan el mismo rango.
+- **Temporalidad y especialidad**: la posterior deroga a la anterior del mismo rango; la especial se aplica con preferencia a la general.
+Artículo **9.3 CE**: legalidad, jerarquía normativa, publicidad, **irretroactividad** de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, seguridad jurídica, responsabilidad e **interdicción de la arbitrariedad**.
+Entrada en vigor: a los **veinte días** de la publicación completa en el BOE, si la norma no dice otra cosa (art. 2.1 del Código Civil). Las leyes y reglamentos estatales que imponen obligaciones a quienes desarrollan una actividad económica prevén, salvo excepciones, su comienzo el **2 de enero o el 1 de julio**.
+**Derogación** expresa o tácita. Derogar una ley **no hace revivir** la que ella derogó.
+# Ley orgánica: lo que entra y lo que no
+Artículo **81**: desarrollo de los **derechos fundamentales y libertades públicas**, estatutos de autonomía, régimen electoral general y las demás previstas en la Constitución, como el Tribunal Constitucional, el Defensor del Pueblo, el Consejo de Estado, el Poder Judicial, los estados excepcionales o la cesión de competencias a la Unión.
+Los derechos fundamentales a estos efectos son los de los artículos **15 a 29**. El derecho a la vivienda, del artículo 47, no exige ley orgánica.
+**Ley orgánica y ordinaria** no se relacionan por jerarquía, sino por **materia y procedimiento**. Una ley orgánica puede contener preceptos sin ese carácter y debe identificarlos, para que una ley ordinaria pueda cambiarlos.
+No cabe en ella la delegación legislativa, el decreto-ley, la aprobación en comisión ni la iniciativa popular.
+# Tramitar una ley, paso a paso
+- **Iniciativa**: Gobierno (**proyecto**), Congreso y Senado (**proposición**), asambleas autonómicas y pueblo, con **500.000 firmas**. La popular se excluye en materias orgánicas, tributarias, internacionales y prerrogativa de gracia.
+- **Congreso**: publicación, enmiendas, ponencia, comisión y Pleno. En comisión con competencia legislativa plena si procede.
+- **Senado**: **dos meses** para vetar o enmendar; **veinte días naturales** si es urgente. Veto por **mayoría absoluta**. El Congreso lo levanta por mayoría absoluta, o por **mayoría simple** pasados dos meses.
+- **Rey**: sanciona en **quince días**, promulga y ordena publicar.
+Para una ley orgánica, el Congreso vota el conjunto y necesita **176** votos.
+# Delegación legislativa
+La delegación debe ser **expresa**, para materia **concreta** y con **plazo**. Se **agota** con su uso. No cabe la tácita, la indefinida ni la subdelegación a autoridades distintas del Gobierno.
+- **Ley de bases**: para un texto **articulado**. No puede autorizar a modificar la propia ley de bases ni a dictar normas retroactivas.
+- **Ley ordinaria**: para **refundir** textos. Debe decir si solo se formula un texto único o si se puede regularizar, aclarar y armonizar.
+Resultado: **Real Decreto Legislativo**. Ejemplos: el TREBEP (RDLeg 5/2015), el Estatuto de los Trabajadores (RDLeg 2/2015) y la ley de propiedad intelectual (RDLeg 1/1996).
+Exceso en la delegación, llamado **ultra vires**: pueden controlarlo el Tribunal Constitucional y también los tribunales ordinarios.
+# Decreto-ley
+Requiere **extraordinaria y urgente necesidad**. No puede afectar al ordenamiento de las **instituciones básicas** del Estado, a los derechos y deberes del título I, al régimen de las comunidades autónomas ni al derecho electoral general.
+El **Congreso**, y no el Senado, lo convalida o deroga en **treinta días** desde su promulgación, por votación de totalidad. Durante ese plazo puede tramitarlo como **proyecto de ley** por urgencia. Si las Cortes están disueltas, actúa la **Diputación Permanente**.
+Caso real útil: el RDL 16/2025 fue derogado por el Congreso en enero de 2026. Las relaciones nacidas mientras estuvo vigente conservan sus efectos.
+# Reglamento
+- **Ejecutivo**: desarrolla una ley. Exige dictamen del **Consejo de Estado** en el ámbito estatal. **Independiente** u organizativo: ordena la propia Administración. **De necesidad**: situaciones excepcionales.
+- Rango: **Real Decreto** del Presidente o del Consejo de Ministros, y después **orden ministerial**.
+- Límites materiales: no regular materias reservadas a la ley, no tipificar delitos ni infracciones, no crear tributos ni prestaciones personales obligatorias.
+- **Inderogabilidad singular**: una resolución particular no puede ir contra un reglamento, aunque la dicte un órgano superior al que lo aprobó.
+**Circulares e instrucciones** dirigen a los subordinados; no son reglamentos. Incumplirlas no invalida por sí solo el acto, aunque puede dar lugar a responsabilidad disciplinaria.
+**Control**: el reglamento ilegal es **nulo de pleno derecho**. Vías: recurso directo ante lo contencioso, recurso **indirecto** contra el acto que lo aplica, cuestión de ilegalidad, e inaplicación por los jueces. No cabe recurso **administrativo** directo contra disposiciones generales.
+# Elaborar una norma en la AGE
+Ley 50/1997 y título VI de la Ley 39/2015. Principios de **buena regulación**: necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia.
+- **Plan Anual Normativo**.
+- **Consulta pública previa**, no menor de quince días naturales, sobre problema, necesidad, objetivos y alternativas.
+- Redacción y **Memoria del Análisis de Impacto Normativo** (MAIN): oportunidad, contenido, competencias, impacto económico y presupuestario, cargas, género y otros.
+- Informes: secretaría general técnica, ministerios afectados y dictámenes preceptivos.
+- **Audiencia e información pública**: quince días hábiles; siete si se justifica la urgencia.
+- Comisión General de Secretarios de Estado y Subsecretarios, Consejo de Ministros y publicación.
+Caso TI: si un real decreto obliga a cambiar aplicaciones, el equipo técnico debe aportar a la MAIN el coste, los plazos y el efecto en protección de datos.
+# Tratados, jurisprudencia y otras fuentes
+- **Artículo 93**: atribuyen competencias constitucionales; **ley orgánica**.
+- **Artículo 94.1**: requieren **autorización de las Cortes** los políticos, militares, los que afectan a la integridad territorial o a los derechos del título I, los que implican obligaciones financieras y los que modifican leyes. De los demás se **informa** a las Cámaras.
+- **Artículo 95**: si el tratado contradice la Constitución, hay que **reformarla antes**. El Gobierno o una Cámara pueden consultar al Tribunal Constitucional.
+- **Artículo 96**: publicado oficialmente en España, forma parte del ordenamiento interno. Sus normas prevalecen sobre cualquier otra interna, salvo las de rango constitucional, según la Ley 25/2014.
+**Jurisprudencia**: **complementa** el ordenamiento con la doctrina reiterada del Tribunal Supremo. **Doctrina científica**: opiniones de autores, sin valor vinculante.
+# Practicar con enunciados
+- «Un real decreto crea una tasa». Inválido: **reserva de ley**.
+- «El Gobierno aprueba por decreto-ley el régimen electoral». **No puede**.
+- «El Senado rechaza convalidar un decreto-ley». No tiene esa función.
+- «Una orden ministerial contradice un real decreto». **Nula** por jerarquía.
+- «Una ley ordinaria posterior cambia una orgánica en materia orgánica». Inconstitucional.
+- «El director general niega una ayuda con un requisito que las bases no incluyen». Infringe la inderogabilidad singular.
+> Decreto-ley: Congreso y 30 días.
+> Delegación: expresa, concreta y con plazo.
+> Ley orgánica y ordinaria se distinguen por materia.
+> El reglamento ilegal es nulo de pleno derecho.
+> Vacatio legis general: veinte días.
+@@ infoadm
+# Marco normativo que conviene citar
+- **Real Decreto 208/1996**: servicios de información administrativa y atención al ciudadano en la AGE.
+- **Real Decreto 951/2005**: marco general de mejora de la calidad; regula quejas y sugerencias y las cartas de servicios.
+- **Ley 39/2015**, artículos **13** (derechos de las personas), **12** (asistencia en medios electrónicos), **16** (registros) y **53** (derechos del interesado).
+- **Real Decreto 203/2021**: actuación electrónica. **Ley 19/2013**: transparencia. **LO 4/2001**: derecho de petición. **LO 3/1981**: Defensor del Pueblo.
+# Información general y particular, frente a frente
+**General**: identificación y localización de unidades, requisitos de procedimientos, ayudas, plazos y publicaciones. Se da a **cualquiera**, sin exigir motivo ni identidad.
+**Particular**: estado o contenido de un procedimiento en curso e identidad de quien lo tramita. Solo a quienes tengan la condición de **interesados** o a sus **representantes**. También puede referirse a datos personales propios.
+Ejemplos: «¿qué documentos necesito para la beca?», general. «¿Han admitido mi beca?», particular. «¿Le han dado la beca a mi vecina?», particular y ajena: **no** se informa, salvo lo que esté publicado.
+Funciones de la atención personalizada, según el RD 208/1996: **recepción y acogida**, **orientación e información**, **gestión** en relación con procedimientos, recepción de **iniciativas o sugerencias**, recepción de **quejas y reclamaciones** y **asistencia en el ejercicio del derecho de petición**.
+La información orienta: no es una resolución, no crea derechos ni expectativas y **no puede recurrirse**.
+# Unidades y oficinas
+- **Unidades departamentales** de información en cada ministerio y organismo.
+- **Oficinas de Asistencia en Materia de Registros** (OAMR): registran, digitalizan, expiden recibos y copias auténticas, identifican y firman mediante **funcionario habilitado**, otorgan apoderamiento presencial, practican notificaciones en comparecencia y facilitan el código DIR3 del destino.
+- **Oficinas de información** de los delegados y subdelegados del Gobierno.
+- **060**: teléfono y red de información; el portal es el **Punto de Acceso General**, `administracion.gob.es`.
+- **Comisión Interministerial de Información Administrativa**: coordina.
+La OAMR debe estar en una **relación pública** y actualizada, con códigos y horarios, en la sede o punto de acceso.
+# Derechos que se invocan en ventanilla
+Artículo **13** de la Ley 39/2015, para **todas las personas**:
+- Comunicarse a través del Punto de Acceso General; ser **asistidas** en el uso de medios electrónicos; usar las lenguas oficiales en su territorio.
+- Acceder a información pública, archivos y registros; ser tratadas con **respeto y deferencia**; exigir responsabilidades.
+- Obtener y utilizar medios de identificación y firma; protección de datos.
+Artículo **53**, para el **interesado**:
+- Conocer el **estado** del procedimiento, el sentido del silencio y el órgano competente; acceder y obtener **copia**.
+- Identificar a las autoridades y al personal responsable.
+- **No presentar originales** salvo excepción; no presentar datos o documentos **no exigidos** o ya aportados a cualquier Administración.
+- Alegar, usar medios de defensa y aportar documentos antes del trámite de audiencia; obtener información sobre requisitos; actuar con **asesor**; cumplir obligaciones de pago por medios electrónicos.
+# Obligados a relacionarse por medios electrónicos
+Artículo **14.2**: **personas jurídicas**; entidades sin personalidad jurídica; profesionales de **colegiación obligatoria** en su actividad profesional, con notarios y registradores; **representantes** de un obligado; y **empleados públicos** en los trámites que hagan por su condición.
+Las personas físicas **eligen** y pueden cambiar de canal en cualquier momento. Una norma puede obligar a colectivos con capacidad económica, técnica o profesional acreditada.
+Si un obligado presenta en papel, la Administración le **requiere** que subsane electrónicamente, y vale como fecha la de la **subsanación**.
+# Queja, reclamación, recurso y petición
+- **Queja**: trato, demoras, mal funcionamiento. No cambia una resolución ni paraliza plazos. Respuesta en **veinte días hábiles** en la AGE. Si no llega, puede acudirse a la **Inspección General de Servicios**.
+- **Sugerencia**: propuesta de mejora.
+- **Recurso**: pretende anular o modificar un acto. Plazos legales.
+- **Petición** (art. 29 CE): cualquier persona, individual o colectivamente, por escrito, sobre asuntos de la competencia del destinatario, cuando no exista un procedimiento específico. Los miembros de las Fuerzas Armadas y cuerpos con disciplina militar, solo **individualmente**. Acuse de recibo en **diez días**. Inadmisión motivada en **cuarenta y cinco días hábiles**. Respuesta en **tres meses**.
+- **Defensor del Pueblo**: gratis, sin abogado, en el plazo de **un año** desde que se conocen los hechos. Supervisa, sugiere y recomienda; **no anula** actos. No entra en asuntos pendientes de resolución judicial.
+Caso: «Llevo dos horas esperando y además me han denegado la ayuda». Dos vías: **queja** por la espera y **recurso** por la denegación, con el plazo que figure en la notificación. Hay que avisar de que la queja **no detiene** el plazo del recurso.
+# Acceso a la información pública, trámite completo
+La solicitud puede presentarse por cualquier medio que deje constancia de la **identidad**, la información pedida y una dirección de contacto. **No hay que motivarla**. Si no está clara, se piden aclaraciones en **diez días**.
+Límites del artículo 14: seguridad nacional, defensa, relaciones exteriores, seguridad pública, investigación de ilícitos, igualdad de partes en procesos, inspección y control, intereses económicos, política monetaria, secreto profesional, confidencialidad de decisiones y medio ambiente. Se aplican de forma **justificada y proporcionada**, con prueba del daño y del interés público.
+Datos personales, artículo 15: los especialmente protegidos necesitan consentimiento o norma con rango de ley; los meramente identificativos de la organización se facilitan en general; el resto se **pondera**. Si se **disocian**, no hay obstáculo.
+Inadmisión, artículo 18: información en curso de elaboración, auxiliar o de apoyo, que exija **reelaboración**, dirigida a órgano que no la tiene y se desconoce el competente, o manifiestamente repetitiva o abusiva.
+Resolución en **un mes**, ampliable otro. Reclamación potestativa ante el **Consejo de Transparencia y Buen Gobierno** en un mes, que resuelve en **tres**. Es gratuita, salvo copias o cambio de formato.
+# Cartas de servicios y calidad
+Contenido: servicios, derechos, normativa, forma de participar, **compromisos medibles**, indicadores, sistemas de aseguramiento, **medidas de subsanación** e información de contacto. Las aprueba el **subsecretario** del departamento y se publican en el BOE mediante resolución. El incumplimiento **no da lugar** a responsabilidad patrimonial por sí solo.
+Compromiso bien escrito: «responderemos el 90 % de las consultas en 48 horas». Mal escrito: «responderemos lo antes posible».
+# Practicar con enunciados
+- «Para pedir información general hay que mostrar el DNI». Falso.
+- «Una queja interrumpe el plazo para recurrir». Falso.
+- «El Defensor del Pueblo puede anular una multa». Falso.
+- «Una sociedad limitada puede presentar en papel si lo prefiere». Falso: está obligada.
+- «Se deniega el acceso porque no se explicó para qué se quería la información». Mal denegado.
+- «Un jubilado pide ayuda para firmar una solicitud electrónica». Le asiste un **funcionario habilitado**, con su identificación y **consentimiento expreso**.
+> General, para cualquiera; particular, para el interesado.
+> La queja no es un recurso ni detiene plazos.
+> Queja en la AGE: veinte días hábiles.
+> Petición: acuse en diez días y respuesta en tres meses.
+> Transparencia: un mes, sin motivar.
+@@ atenc
+# Qué se espera de quien atiende
+Fases de una atención completa: **acogida, escucha, gestión y despedida**.
+- **Acogida**: saludo, contacto visual, disponibilidad. Los primeros segundos condicionan el resto.
+- **Escucha**: dejar hablar, preguntar, **reformular** para confirmar que se ha entendido.
+- **Gestión**: resolver, informar de pasos y plazos, o derivar con datos concretos.
+- **Despedida**: comprobar que no queda nada pendiente, resumir y agradecer.
+Actitudes: amabilidad, **empatía**, profesionalidad, discreción, paciencia y **asertividad**, que consiste en expresar la posición propia con claridad y respeto. No es agresiva ni pasiva.
+Ejemplo asertivo ante quien exige saltarse la cola: «Entiendo que tiene prisa. Hay tres personas antes que usted; en cuanto terminen le atiendo. Si prefiere, puedo darle cita para mañana a las nueve».
+# Comunicación: elementos y barreras
+**Elementos**: emisor, receptor, mensaje, código, canal, contexto y retroalimentación. **Codificar** es convertir la idea en mensaje; **descodificar**, interpretarlo. **Ruido** es todo lo que estorba.
+- **Verbal**: palabras. **Paraverbal**: tono, volumen, ritmo, silencios. **No verbal**: gestos, postura, mirada, distancia.
+- **Proxémica**: uso del espacio. **Kinésica**: gestos y movimientos. **Paralingüística**: cualidades de la voz.
+Distancias de Hall, orientativas: íntima, hasta 45 cm; personal, hasta 1,20 m; **social**, de 1,20 a 3,60 m; pública, más allá.
+**Barreras**: físicas (mampara, ruido), semánticas (tecnicismos), psicológicas (prejuicios, enfado), fisiológicas (pérdida auditiva), administrativas (trámite confuso). Cada una pide un remedio distinto: a una barrera semántica no se responde hablando más alto, sino **más claro**.
+# Escucha y preguntas
+**Escucha activa**: atender, mostrarlo y comprobar. Señales: asentir, resumir, no interrumpir. Errores: dar consejos antes de tiempo, juzgar, acabar las frases, mirar el móvil.
+- **Preguntas abiertas**: «¿qué ha ocurrido?». **Cerradas**: «¿tiene la notificación?». **De control**: «entonces, ¿la recibió el lunes?». **Alternativas**: «¿prefiere martes o jueves?».
+Orden útil: abierta para entender, cerradas para concretar y de control para confirmar.
+# Teléfono, correo y chat
+**Teléfono**: descolgar antes del tercer tono, identificarse con organismo y nombre, sonreír al hablar, tomar nota, no dejar en espera sin avisar y volver antes de un minuto. En una transferencia: explicar el motivo, dar el número y **contar el caso** a quien recibe la llamada, para que la persona no lo repita.
+No se facilitan datos personales sin verificar la identidad por el sistema previsto. El número de DNI por sí solo **no acredita** que quien llama sea su titular.
+**Correo**: asunto concreto, saludo, respuesta en la primera línea, pasos numerados, enlace oficial y firma con unidad. Revisar destinatarios; **copia oculta** cuando se escriba a varias personas que no se conocen.
+**Chat**: frases cortas, una pregunta cada vez, avisar de las esperas. No pedir contraseñas. Si el caso contiene datos sensibles, llevarlo a un canal con identificación.
+**Cita previa**: ordena la demanda y no puede ser la única forma de presentar un escrito urgente que vence ese día; conviene ofrecer registro electrónico u otra oficina.
+# Personas en conflicto
+Secuencia: **escuchar** sin interrumpir, **reconocer** la emoción («veo que esto le ha causado un problema»), **concretar** los hechos, **proponer** lo posible, **acordar** y **cerrar**. No se pide calma con la orden «cálmese», que suele irritar más.
+- **Quien se queja**: datos, disculpa si procede y vía formal.
+- **Agresividad verbal**: tono bajo, límites claros («quiero ayudarle; para ello necesito que no me insulte»). Si sigue, avisar al responsable.
+- **Amenaza o agresión**: seguridad propia primero, activar el protocolo, llamar a seguridad o al **112** y dejar constancia. Los funcionarios en ejercicio de sus funciones tienen protección penal como **autoridad o sus agentes** según los casos.
+- **Quien habla mucho**: reconducir con preguntas cerradas. **Quien duda**: ofrecer dos opciones. **Quien desconfía**: enseñar la norma o la pantalla con la información pública.
+# Discapacidad: marco y trato
+**Convención de la ONU** sobre los derechos de las personas con discapacidad, de **2006**, ratificada por España en 2008. **Real Decreto Legislativo 1/2013**: ley general; reconoce la condición con un grado igual o superior al **33 %**. **Ley 8/2021**: sustituye la incapacitación por **medidas de apoyo** al ejercicio de la capacidad jurídica. **Ley 27/2007**: lengua de signos española y catalana y medios de apoyo a la comunicación oral. **Artículo 49 CE**: redacción de 2024.
+Principios: vida independiente, normalización, **accesibilidad universal**, **diseño para todas las personas**, diálogo civil y transversalidad.
+- Se dice **persona con discapacidad**. No «minusválido», «disminuido», «sufre» o «padece».
+- Se habla **a la persona**, no al acompañante ni al intérprete.
+- Se **ofrece** ayuda, se espera respuesta y se pregunta cómo.
+**Visual**: identificarse al llegar y avisar al marcharse; describir con referencias («a su derecha, a dos metros»), no con «ahí»; ofrecer el brazo y caminar medio paso por delante; leer el documento completo si lo pide. El **perro guía** entra en las oficinas y no se le distrae.
+**Auditiva**: de frente, con luz en la cara, vocalizando sin exagerar ni gritar; escribir lo esencial; bucle magnético; intérprete de lengua de signos o servicio de videointerpretación.
+**Física**: mostrador a dos alturas, sala accesible; no apoyarse en la silla de ruedas; retirar obstáculos.
+**Intelectual y del desarrollo**: frases cortas, una idea cada vez, ejemplos, **lectura fácil** y tiempo. Tratar a una persona adulta como adulta.
+**Psicosocial**: calma, entorno tranquilo, sin juicios. **Autismo**: lenguaje literal, anticipar pasos y evitar ruido.
+**Sordoceguera**: avisar con un toque suave en el brazo; comunicación táctil o guía-intérprete.
+Símbolos frecuentes: oreja cruzada (bucle o prestación auditiva), silla de ruedas, lectura fácil y **girasol** (discapacidades no visibles).
+# Lenguaje claro
+Escribe para que la persona encuentre, entienda y use la información a la primera.
+- Antes: «Se pone en su conocimiento que deberá proceder a la subsanación de las deficiencias advertidas».
+- Después: «Falta su certificado de empadronamiento. Envíelo antes del 14 de marzo en la sede o en una oficina de registro. Si no lo hace, archivaremos su solicitud».
+Reglas: idea principal al principio, frases de unas veinte palabras, voz activa, verbos en vez de sustantivos, siglas explicadas, listas para requisitos y fecha exacta en los plazos. La claridad **no sustituye** a los elementos que la ley exige en una notificación: texto íntegro, si agota la vía, recursos, órgano y plazo.
+# Medir la atención
+- **Tiempo de espera** y de atención; **resolución en el primer contacto**; tasa de abandono de llamadas; citas no atendidas; quejas por cada mil atenciones; satisfacción.
+- Ejemplo: 1.200 llamadas entrantes, 960 atendidas. Abandono: 240 / 1.200 = **20 %**. Si 720 se resolvieron sin segunda llamada, resolución en el primer contacto: 720 / 960 = **75 %**.
+No conviene premiar solo la rapidez: baja el tiempo medio y suben las segundas visitas.
+> Acogida, escucha, gestión y despedida.
+> Se habla a la persona, nunca al acompañante.
+> Se ofrece ayuda y se espera respuesta.
+> Asertividad: claridad con respeto.
+> Barrera semántica: hablar más claro, no más alto.
+@@ docreg
+# Marco legal
+- **Ley 39/2015**: artículo **16** (registros), **17** (archivo electrónico único), **26** (documento público administrativo), **27** (copias), **28** (documentos del interesado), **66** (solicitudes), **70** (expediente).
+- **Real Decreto 203/2021**; **ENI**, RD 4/2010, y sus normas técnicas; **Ley 16/1985**, del Patrimonio Histórico Español; **RD 1708/2011**, Sistema Español de Archivos; **RD 1164/2002**, eliminación de documentos.
+# Documento administrativo
+Es el soporte de los actos de la Administración. Características: produce **efectos**, lo emite un **órgano** administrativo y su emisión es **válida** porque cumple requisitos.
+Funciones: **constancia** y **comunicación**.
+- **De decisión**: acuerdos y **resoluciones**.
+- **De transmisión**: **notificación** (a interesados), **publicación**, **oficio** (entre órganos o hacia fuera), **nota interior** (dentro de una unidad), carta.
+- **De constancia**: **acta** (sesiones), **certificado** (hechos que constan) y **diligencia** (hechos del expediente).
+- **De juicio**: **informe** (opinión técnica o jurídica). Son **facultativos y no vinculantes** salvo norma en contra; se emiten en **diez días** si no hay otro plazo.
+- **Del ciudadano**: solicitud, denuncia, alegaciones, recurso, declaración responsable y comunicación.
+Diferencias que se preguntan: el **certificado** da fe ante terceros; la **diligencia** queda en el expediente. El **acuerdo** suele iniciar o impulsar; la **resolución** pone fin.
+# Requisitos del documento electrónico público
+Artículo **26.2**: información archivada en soporte electrónico según formato; **datos de identificación**; **referencia temporal**; **metadatos mínimos**; y **firmas** cuando correspondan. Los meramente informativos o que no forman parte de un expediente **no requieren firma**, aunque sí indicar su origen.
+Metadatos mínimos según la norma técnica: versión, identificador, órgano, fecha de captura, origen (ciudadano o Administración), estado de elaboración, nombre de formato, tipo documental y tipo de firma.
+**Estado de elaboración**: original, copia auténtica con cambio de formato, copia auténtica de papel, copia parcial auténtica y otros.
+# Copias
+- **Auténtica**: realizada por el órgano competente; garantiza la identidad de quien la hizo y el contenido. Tiene la **misma validez** que el original.
+- **De papel a electrónico**: imagen digitalizada con metadatos que acreditan su condición de copia.
+- **De electrónico a papel**: incluye **código seguro de verificación** u otro sistema de cotejo.
+- **Cambio de formato**: también puede ser auténtica.
+La Administración debe expedir copia auténtica de los documentos **en papel que presente** el interesado para incorporarlos al expediente. Los originales se **devuelven**, salvo que la norma exija su custodia o sean objetos o soportes no digitalizables.
+Ejemplo: una ciudadana entrega su título para una convocatoria. La oficina lo digitaliza, genera copia electrónica auténtica y le devuelve el papel en el acto.
+# Expediente
+Artículo **70**: conjunto **ordenado** de documentos y actuaciones que sirven de antecedente y fundamento a la resolución, y diligencias para ejecutarla. Tiene formato **electrónico** y consta de **índice numerado** y autenticado, foliado, con copia certificada de la resolución.
+**No forma parte** la información auxiliar o de apoyo: notas, borradores, opiniones, resúmenes, comunicaciones e informes internos, salvo informes preceptivos o facultativos solicitados antes de la resolución.
+El **foliado electrónico** lo garantiza el índice firmado. Remitir un expediente a un tribunal exige enviarlo completo, foliado, autenticado y con índice.
+# Registro
+Artículo **16**: cada Administración tiene un **Registro Electrónico General**. Los de los organismos deben ser interoperables.
+- **Asientos** en orden temporal de recepción o salida, con fecha del día. Tras el asiento, el documento se envía **sin dilación** a su destino.
+- Cada asiento contiene **número, epígrafe de naturaleza, fecha y hora, identificación del interesado, órgano remitente y destino** y, en su caso, referencia al contenido.
+- El registro emite **recibo**: copia autenticada con fecha, hora y número, y acreditación de los documentos adjuntos.
+**Dónde presentar**: registro electrónico de cualquier Administración u organismo del sector público; **Correos**; **representaciones diplomáticas y consulares**; **oficinas de asistencia en materia de registros**; y otros lugares que fije la ley.
+Presentar en Correos: sobre **abierto**, para que se selle la primera hoja del documento antes de certificar. Vale la fecha del sello.
+**Cómputo**: el registro electrónico funciona **todos los días, las 24 horas**. Lo presentado en día inhábil se entiende recibido en la **primera hora del primer día hábil siguiente**, salvo norma que permita recibir en inhábil. Rige la fecha y hora oficial de la **sede**.
+Ejemplo: solicitud enviada el domingo a las 18:00. Asiento con esa hora real; a efectos de plazo, **lunes a las 0:00:01**, si es hábil.
+**SIR**, Sistema de Interconexión de Registros, y norma **SICRES** intercambian asientos entre Administraciones. **DIR3** da los códigos de unidades. **GEISER** es una solución de registro en la nube, e **InSide** gestiona expedientes y documentos.
+# Archivo
+Dos sentidos: el **conjunto orgánico** de documentos y la **institución** que los reúne, conserva, organiza y difunde.
+Ciclo de vida, teoría de las **tres edades**:
+- **Activa**: archivo de **oficina o gestión**. Consulta constante. Por regla, hasta cinco años tras acabar la tramitación.
+- **Semiactiva**: **central** y después **intermedio**. En el Estado, el **Archivo General de la Administración**, en Alcalá de Henares.
+- **Inactiva**: **histórico**. Conservación permanente. Archivo Histórico Nacional, Simancas, Indias, Corona de Aragón.
+**Archivo electrónico único** (art. 17): documentos de procedimientos **finalizados**, en formato que garantice autenticidad, integridad y conservación, y permita trasladarlos a otros formatos y soportes. La eliminación debe **autorizarse** conforme a la norma.
+# Organizar: principios y sistemas
+- **Procedencia**: no mezclar fondos de distintos productores. **Orden original**: respetar el que tenían.
+- **Clasificación**: agrupar por funciones, órganos o materias. **Ordenación**: secuencia dentro del grupo. Primero se clasifica y después se ordena.
+- **Cuadro de clasificación**: fondo, sección, serie, expediente y documento.
+- **Ordenación**: numérica, cronológica, alfabética (onomástica, toponímica, por materias), alfanumérica, geográfica.
+Reglas alfabéticas: primer apellido, segundo y nombre; las partículas «de», «del» y «la» normalmente se posponen; letra a letra. **García López, Ana** va antes que **García López, Antonio**, y ambos antes que **García Martín**.
+Instrumentos de descripción: **guía** (panorámica), **inventario** (series y unidades de instalación) y **catálogo** (pieza a pieza). Norma **ISAD(G)**.
+**Valoración**: valor **primario** (administrativo, fiscal, legal) y **secundario** (informativo, histórico). El **calendario de conservación** fija plazos. Destruir papel con datos personales exige un procedimiento seguro, según la norma **UNE-EN 15713** y los niveles de destrucción de la DIN 66399.
+# Caso completo
+Una asociación presenta el sábado, en la sede, una solicitud de subvención sin la memoria obligatoria. Asiento del sábado y efectos el lunes. La unidad abre expediente con índice. Requiere **subsanación** en **diez días hábiles**, y advierte de que se tendrá por desistida. La memoria llega: diligencia, informe técnico, propuesta y resolución. Se notifica electrónicamente, porque una asociación es persona **jurídica**. Firme y ejecutada la resolución, el expediente se cierra y pasa al archivo electrónico.
+> Certificado, ante terceros; diligencia, dentro del expediente.
+> La copia auténtica vale como el original.
+> Los originales se devuelven.
+> Presentado en inhábil: primer día hábil siguiente.
+> Clasificar y después ordenar.
+> Oficina, central, intermedio e histórico.
+@@ lcsp
+# Principios, sujetos y umbrales
+**Ley 9/2017**, que transpone las Directivas 2014/23/UE y 2014/24/UE. Principios: libertad de acceso, publicidad y transparencia, no discriminación e igualdad de trato, integridad, estabilidad presupuestaria y **mejor relación calidad-precio**.
+Tres niveles de sujetos: **Administraciones Públicas**, a las que se aplica entera; **poderes adjudicadores** que no son Administración, como muchas fundaciones; y **resto del sector público**. De ello dependen el régimen de preparación, adjudicación y efectos.
+**Contratos administrativos**: obra, concesión de obra, concesión de servicios, suministro y servicios de una Administración. **Privados**: el resto.
+**Excluidos**: convenios entre administraciones, encargos a medios propios, relaciones de empleo público, patrimoniales sobre inmuebles y otros.
+Los **umbrales europeos** cambian cada **dos años**. Compruébalos antes del examen; la estructura no cambia: el más alto es el de **obras**, y la Administración central tiene un umbral más bajo que el resto en suministros y servicios.
+# Clasificar un contrato TI
+- **Suministro**: compra o arrendamiento de equipos, y adquisición de **licencias estándar**.
+- **Servicios**: programas desarrollados **a medida**, mantenimiento, consultoría y soporte. El desarrollo a medida se califica como servicios aunque termine en un producto.
+- **Mixto**: manda la prestación de **mayor valor estimado** entre suministros y servicios.
+Caso: 300 ordenadores por 240.000 € e instalación por 30.000 €. **Suministro**.
+Caso: aplicación de gestión de citas hecha para el organismo por 180.000 € y dos servidores por 20.000 €. **Servicios**.
+# Presupuesto, valor estimado y precio
+- **Presupuesto base de licitación**: límite de gasto, con **IVA incluido**. Desglosa costes.
+- **Valor estimado**: **sin IVA**; incluye **prórrogas**, opciones, primas y **modificaciones previstas**. Decide umbrales y procedimiento.
+- **Precio**: el que resulta de la adjudicación, IVA en partida separada.
+Ejercicio: servicio de dos años por 60.000 € anuales sin IVA, prorrogable dos años, con modificación prevista del 20 % sobre el inicial. Inicial: 120.000. Prórrogas: 120.000. Modificación: 20 % de 120.000 = 24.000. Valor estimado: **264.000 €**. Presupuesto base: 120.000 × 1,21 = **145.200 €**.
+**Fraccionar** para eludir publicidad o procedimiento está prohibido. Dividir en **lotes** es la regla y no reduce el valor estimado conjunto.
+# Expediente
+Memoria justificativa de la **necesidad**, insuficiencia de medios si son servicios, elección del procedimiento, criterios, valor estimado, solvencia, condiciones especiales de ejecución y decisión sobre lotes. Después: certificado de **existencia de crédito**, **pliego de cláusulas administrativas particulares**, **pliego de prescripciones técnicas**, informe jurídico, fiscalización y aprobación.
+Las prescripciones técnicas **no pueden mencionar** marcas, patentes u orígenes salvo que no haya otra descripción posible, y siempre con «**o equivalente**».
+Ejemplo mal: «procesador de la marca X». Ejemplo bien: «procesador con resultado mínimo de N puntos en una prueba pública, u otra equivalente».
+**Tramitación urgente**: plazos a la mitad, con excepciones: no se acortan los del abierto simplificado ni la espera de 15 días hábiles antes de formalizar. **Emergencia**: acontecimientos catastróficos o grave peligro; sin expediente previo ni crédito suficiente al inicio; en el Estado se da cuenta al Consejo de Ministros en **30 días** y la ejecución empieza antes de **un mes**.
+# Adjudicar
+**Criterios**: relación calidad-precio, con **más de un** criterio como regla. Pueden evaluarse por **fórmulas** o por **juicio de valor**. Se da preponderancia a los automáticos; si pesan más los de juicio de valor, valora un **comité de expertos** independiente.
+En servicios de carácter **intelectual**, y en los sociales del anexo IV, los criterios de **calidad** deben pesar al menos el **51 %**.
+**Sobres**: se abren primero los de juicio de valor. Conocer antes el precio contaminaría la valoración.
+**Oferta anormalmente baja**: se pide justificación; no se excluye de forma automática.
+**Mesa de contratación**: presidente, secretario, vocales, entre ellos quien asesora jurídicamente y quien interviene. Los cargos públicos representativos y el personal eventual **no pueden** formar parte de ella ni informar sobre las ofertas; tampoco puede ser miembro quien redactó la documentación técnica del contrato (art. 326).
+**Garantía definitiva**: **5 %** del precio final ofertado, sin IVA. Complementaria de hasta otro 5 % en casos especiales. La provisional es excepcional, hasta el 3 % del presupuesto.
+**Formalización**: si cabe recurso especial, no antes de **15 días hábiles** desde que se remite la notificación. El contrato se **perfecciona** con la formalización, salvo excepciones como los menores.
+Ejercicio de puntuación: precio, 60 puntos, proporcional a la oferta más baja. Ofertas de 90.000 y 100.000. La segunda recibe 60 × 90 / 100 = **54**. Si obtiene 38 de 40 en calidad y la primera 30, totales 92 y 90: gana la **segunda**.
+# Ejecutar
+**Responsable del contrato**: supervisa, da instrucciones y propone penalidades. No puede organizar al personal de la empresa: riesgo de **cesión ilegal de trabajadores**.
+**Prerrogativas**: interpretar, resolver dudas, modificar, declarar responsabilidad, suspender y resolver.
+**Pago** en **30 días** desde la aprobación de la conformidad; la aprobación, en 30 días desde la entrega. Si se retrasa, **intereses de demora** y costes de cobro. Con más de **4 meses** el contratista puede suspender; con más de **6**, resolver.
+**Modificar**: **previstas** en pliego, hasta el **20 %** del precio inicial; **no previstas**, solo por prestaciones adicionales, circunstancias imprevisibles o cambios no sustanciales, con sus límites. Obligatorias para el contratista si no superan el 20 %.
+**Subcontratar**: permitido; pueden reservarse **tareas críticas**. **Cesión** del contrato: con autorización y al menos el **20 %** ejecutado.
+**Resolución**: incumplimiento de la obligación principal, demora, mutuo acuerdo, concurso, imposibilidad.
+**Garantía**: al terminar el plazo se devuelve si no hay responsabilidades.
+**Novedad de 2026**: el **Real Decreto-ley 39/2026**, de 17 de noviembre, convalidado el 26 de noviembre, añade a los artículos 201, 211 y 212 la **igualdad retributiva** entre mujeres y hombres. Los pliegos deben incluirla con penalidades proporcionadas, y su incumplimiento grave es causa de **resolución**. El procedimiento puede iniciarse de oficio o a petición de la representación de la plantilla.
+# Recursos
+**Recurso especial**: **potestativo**, gratuito, previo al contencioso. Órgano estatal: **Tribunal Administrativo Central de Recursos Contractuales**. Cabe en obras y concesiones de más de **3.000.000 €** de valor estimado y en **suministros y servicios** de más de **100.000 €**, y en acuerdos marco y sistemas dinámicos relacionados. Actos: anuncios, pliegos, trámites cualificados, **adjudicación**, modificaciones y encargos. Plazo de **15 días hábiles**. Si se recurre la adjudicación, **suspensión automática**.
+Por debajo de esas cifras, recursos administrativos ordinarios y contencioso.
+# Compra TI en la AGE
+- **Contratación centralizada**: Dirección General de Racionalización y Centralización de la Contratación. Acuerdos marco y sistemas dinámicos para equipos, programas y servicios.
+- **Informe técnico** de la memoria y los pliegos en los contratos TIC, según el RD 1125/2024.
+- **Cláusulas** imprescindibles: ENS y categoría, declaración de conformidad del proveedor, protección de datos y encargo de tratamiento, ubicación de los datos, niveles de servicio y **penalidades**, propiedad del código, **reversibilidad**, transferencia de conocimiento, accesibilidad EN 301 549 e interoperabilidad.
+- **Nube**: pagos por consumo con techo de gasto, salida y borrado certificado.
+- **Compra pública innovadora**: consultas preliminares, **compra precomercial** (investigación, excluida de la ley) y asociación para la innovación.
+> Valor estimado: sin IVA, con prórrogas y modificaciones previstas.
+> A medida, servicios; licencia estándar, suministro.
+> Prescripciones sin marcas, u «o equivalente».
+> Garantía definitiva, 5 %.
+> Recurso especial en 15 días hábiles; servicios y suministros de más de 100.000 €.

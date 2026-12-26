@@ -1,0 +1,349 @@
+# resp
+Una persona se lesiona el 3 de febrero de 2025 y recibe el alta con secuelas el 20 de mayo de 2025. ¿Hasta cuándo puede reclamar responsabilidad patrimonial? || Hasta el 20 de mayo de 2026 || Hasta el 3 de febrero de 2026 || Hasta el 20 de mayo de 2029 || Hasta el 3 de febrero de 2029 || En daños físicos, el año empieza con la curación o la determinación del alcance de las secuelas.
+¿Qué supuesto excluye la responsabilidad patrimonial de la Administración? || La fuerza mayor || El caso fortuito || El funcionamiento normal del servicio || La culpa leve del empleado || El caso fortuito, interno al servicio, sí se indemniza, y también puede haber responsabilidad con funcionamiento normal.
+¿A quién debe reclamar un particular dañado por la actuación de un empleado público en el servicio? || A la Administración correspondiente || Al empleado, de forma directa || Al empleado y a la Administración a la vez || Al superior jerárquico del empleado || La responsabilidad es directa de la Administración, que después puede repetir contra el empleado.
+¿Cuándo exige la Administración responsabilidad a su personal después de indemnizar? || Si hubo dolo, culpa o negligencia graves || Siempre que haya habido un error || Solo si hubo condena penal || Solo si lo pide el perjudicado || Es la acción de regreso del artículo 36 de la Ley 40/2015.
+Un tribunal anula la denegación de una licencia. ¿Tiene derecho el solicitante a ser indemnizado? || No por ese solo hecho: hay que acreditar los requisitos || Sí, de forma automática || No, en ningún caso || Sí, pero solo si la denegación era nula de pleno derecho || La anulación no presupone por sí misma derecho a indemnización.
+Si no se resuelve en plazo una reclamación de responsabilidad patrimonial, se entiende: || Desestimada || Estimada || Caducada || Archivada sin efectos || El plazo es de seis meses y el silencio es desestimatorio.
+¿A partir de qué cuantía reclamada es preceptivo, en el Estado, el dictamen del Consejo de Estado? || 50.000 euros || 6.000 euros || 30.000 euros || 150.000 euros || Es el umbral general; la legislación autonómica puede fijar otro para su órgano consultivo.
+Una obra pública reduce algo las ventas de todos los comercios de una calle durante dos semanas. Lo normal es que el daño: || No se indemnice, por ser una carga general || Se indemnice siempre que se pruebe || Se indemnice por fuerza mayor || Lo pague solo la empresa constructora || Falta la antijuridicidad: es una molestia general que se debe soportar, salvo daño especial.
+¿Cuándo responde la Administración, y no el contratista, de los daños causados a terceros en un contrato? || Si derivan de una orden directa suya o de un vicio de su proyecto || Siempre, por ser titular del servicio || Solo si el contratista es insolvente || Si el daño supera el precio del contrato || En los demás casos responde el contratista.
+# fuentes
+Una ley estatal y otra autonómica regulan de forma distinta la misma cuestión. ¿Qué principio resuelve el conflicto? || El de competencia || El de jerarquía || El de temporalidad || El de equidad || Las dos tienen el mismo rango; hay que ver a quién corresponde la materia.
+¿Quién convalida o deroga un decreto-ley? || El Congreso de los Diputados || El Senado || Las Cortes en sesión conjunta || El Tribunal Constitucional || Debe hacerlo en los treinta días siguientes a su promulgación, según el artículo 86.
+El texto refundido del Estatuto Básico del Empleado Público, RDLeg 5/2015, es: || Un real decreto legislativo || Un real decreto-ley || Una ley orgánica || Un real decreto || Las siglas RDL se usan para las dos primeras figuras: hay que fijarse en el nombre completo.
+Un juez debe aplicar una ley que cree inconstitucional. ¿Qué hace? || Plantea una cuestión de inconstitucionalidad || La inaplica directamente || La declara nula en la sentencia || Pide un dictamen al Consejo de Estado || Un reglamento ilegal sí se inaplica; con una ley debe acudir al Tribunal Constitucional.
+¿Qué puede hacer una ley de bases? || Delegar en el Gobierno la elaboración de un texto articulado || Refundir varios textos legales || Autorizar normas retroactivas || Delegar materias de ley orgánica || Para refundir textos se usa una ley ordinaria, y la delegación nunca alcanza a materias de ley orgánica.
+Un alcalde concede a un vecino algo que prohíbe la ordenanza vigente. ¿Qué principio vulnera? || La inderogabilidad singular de los reglamentos || La reserva de ley || La irretroactividad || La publicidad de las normas || Una resolución particular no puede vulnerar una disposición general, aunque la dicte un órgano superior.
+¿Qué mayoría exige la aprobación de una ley orgánica? || Mayoría absoluta del Congreso en una votación final || Mayoría absoluta de las dos Cámaras || Tres quintos del Congreso || Mayoría simple del Congreso y absoluta del Senado || Es una votación final sobre el conjunto del proyecto, según el artículo 81.
+Si no se dispone otra cosa, las leyes entran en vigor: || A los veinte días de su publicación completa en el BOE || El mismo día de su publicación || A los quince días de su sanción || Al mes de su aprobación || Lo establece el Código Civil.
+Contra un reglamento que se considera ilegal cabe: || Recurso contencioso-administrativo || Recurso de alzada || Recurso potestativo de reposición || Recurso extraordinario de revisión || Contra las disposiciones generales no cabe recurso en vía administrativa.
+¿Cuántas firmas exige la iniciativa legislativa popular? || 500.000 || 50.000 || 100.000 || 1.000.000 || Artículo 87.3 de la Constitución; no cabe en materias propias de ley orgánica, tributarias o internacionales.
+# recursos
+Un acto expreso se notifica el 14 de marzo. ¿Cuál es el último día para el recurso de alzada, si es hábil? || El 14 de abril || El 13 de abril || El 15 de abril || El 28 de marzo || El plazo de un mes vence el mismo ordinal del mes siguiente.
+La Administración descubre que concedió una ayuda aplicando mal un requisito. El acto es favorable y anulable. ¿Qué debe hacer? || Declararlo lesivo e impugnarlo ante los tribunales || Revocarlo directamente || Rectificarlo como error material || Declararlo nulo de oficio sin dictamen || La lesividad debe declararse en cuatro años desde que se dictó el acto.
+Se recurre en alzada una desestimación por silencio y tampoco se responde en plazo. En general, el recurso se entiende: || Estimado || Desestimado || Caducado || Inadmitido || Es el llamado doble silencio, con las excepciones que fija el artículo 24.
+¿Qué recurso procede contra la resolución de un ministro, si se quiere permanecer en la vía administrativa? || Potestativo de reposición || Alzada || Extraordinario de revisión || Ninguno || Los actos de los ministros agotan la vía, así que no cabe alzada.
+Transcurre un mes desde que se pidió suspender el acto recurrido y no hay respuesta. ¿Qué ocurre? || La ejecución se entiende suspendida || La petición se entiende rechazada || El recurso se entiende estimado || El acto queda anulado || Lo prevé el artículo 117 de la Ley 39/2015.
+Un procedimiento sancionador caduca. ¿Puede iniciarse otro por los mismos hechos? || Sí, si la infracción no ha prescrito || No, nunca || Sí, aunque haya prescrito || Solo con autorización judicial || La caducidad no produce por sí sola la prescripción, pero el procedimiento caducado no la interrumpe.
+Un inferior dicta un acto que correspondía a su superior jerárquico en la misma materia. El vicio es: || De anulabilidad, y el superior puede convalidarlo || De nulidad de pleno derecho || Una irregularidad sin efectos en ningún caso || De inexistencia del acto || La incompetencia solo es causa de nulidad si es manifiesta por razón de materia o territorio.
+Las resoluciones de los tribunales de oposición se recurren: || En alzada, ante la autoridad que nombró a su presidente || En reposición, ante el propio tribunal || Directamente ante el Defensor del Pueblo || En revisión, ante el Consejo de Estado || Se consideran dependientes de quien nombró a su presidente.
+¿Qué plazo hay para el recurso extraordinario de revisión por error de hecho que resulte del expediente? || Cuatro años || Un mes || Tres meses || Un año || En las demás causas son tres meses desde el conocimiento o la firmeza de la sentencia.
+Se rectifica una resolución porque al sumar se invirtieron dos cifras. ¿Qué límite temporal tiene? || Ninguno: puede hacerse en cualquier momento || Cuatro años || Seis meses || Un mes || La rectificación de errores materiales, de hecho o aritméticos no tiene plazo.
+# demo
+Una región tiene un saldo vegetativo de −8.000 y un saldo migratorio de +15.000. ¿Cuánto varía su población? || Aumenta en 7.000 || Disminuye en 7.000 || Aumenta en 23.000 || Aumenta en 15.000 || El crecimiento es la suma de los dos saldos.
+Hay 24 millones de activos y 2,4 millones de parados. ¿Cuál es la tasa de paro? || 10 % || 9,1 % || 11,1 % || 24 % || Se dividen los parados entre los activos, no entre los ocupados.
+Una estudiante que no trabaja ni busca empleo es, para la EPA: || Inactiva || Parada || Activa || Ocupada || Para ser parada debería buscar empleo activamente y estar disponible.
+¿Qué mide el paro registrado? || Las personas inscritas como demandantes en los servicios de empleo || Una encuesta trimestral a los hogares || Las bajas en la Seguridad Social || Las personas que cobran prestación || La encuesta trimestral a hogares es la EPA.
+Una norma aparentemente neutra perjudica mucho más a las mujeres sin justificación objetiva. Es una discriminación: || Indirecta || Directa || Positiva || Múltiple || La directa consiste en tratar peor a alguien por razón de su sexo.
+¿A partir de qué grado se reconoce la discapacidad con carácter general? || 33 % || 25 % || 45 % || 65 % || No equivale a la dependencia, que se valora aparte y tiene tres grados.
+¿Cuántos días cotizados exige como mínimo la prestación contributiva por desempleo? || 360 || 180 || 90 || 720 || Deben estar comprendidos en los seis años anteriores.
+Las empresas deben elaborar un plan de igualdad si tienen al menos: || 50 personas || 25 personas || 100 personas || 250 personas || Lo exige la LO 3/2007 tras la reforma de 2019.
+# conv
+Un ministerio paga a una empresa para que desarrolle una aplicación a medida, pero firma un «convenio». Se trata en realidad de: || Un contrato || Una subvención || Un encargo || Una encomienda de gestión || Los convenios no pueden tener por objeto prestaciones propias de los contratos.
+¿Qué porcentaje de su actividad debe realizar un medio propio para la entidad que lo controla? || Más del 80 % || Más del 50 % || Al menos el 60 % || El 100 % || Es uno de los requisitos del artículo 32 de la Ley de Contratos, junto al control análogo.
+Una actividad cuesta 40.000 euros y recibe dos ayudas de 25.000 y 20.000. ¿Qué exceso hay? || 5.000 euros || 20.000 euros || No hay exceso || 45.000 euros || El conjunto de ayudas no puede superar el coste de la actividad.
+¿Qué elemento caracteriza a un contrato de concesión? || La transferencia del riesgo operacional || La duración superior a diez años || El pago íntegro por la Administración || La participación de capital público || Si la Administración garantiza siempre los ingresos, no hay concesión.
+¿Cuál es la duración máxima inicial de un convenio, salvo que la ley prevea otra? || Cuatro años || Dos años || Cinco años || Diez años || Puede prorrogarse por acuerdo unánime hasta cuatro años más.
+Un documento en el que dos organismos declaran su intención de colaborar, sin compromisos exigibles, es: || Un protocolo general de actuación || Un convenio interadministrativo || Un acuerdo marco || Un encargo || La Ley 40/2015 indica expresamente que no tiene la consideración de convenio.
+# lcsp
+Un contrato de servicios se licita por 60.000 euros sin IVA, con posible prórroga por otros 60.000. ¿Cuál es su valor estimado? || 120.000 euros || 60.000 euros || 72.600 euros || 145.200 euros || El valor estimado no lleva IVA e incluye las prórrogas.
+Un suministro con valor estimado de 15.000 euros exactos: || No puede tramitarse como contrato menor || Es un contrato menor || Está sujeto a regulación armonizada || No necesita expediente || El valor debe ser inferior a 15.000 euros en suministros y servicios.
+La experiencia general de la empresa licitadora debe valorarse como: || Solvencia técnica || Criterio de adjudicación || Condición especial de ejecución || Prohibición de contratar || La solvencia mira a la empresa y los criterios, a la oferta.
+Contrato de 200.000 euros con 10 días de retraso. ¿Qué penalidad diaria general corresponde en total? || 1.200 euros || 120 euros || 6.000 euros || 12.000 euros || Son 0,60 euros por cada 1.000 del precio y día: 200 × 0,60 × 10.
+¿Qué ocurre al dividir un contrato en lotes, respecto al procedimiento aplicable? || Se tiene en cuenta el valor total de los lotes || Cada lote se tramita según su propio valor || Siempre se aplica el procedimiento menor || Se aplica solo el valor del lote mayor || Así se evita que la división sirva para eludir los umbrales.
+# pge
+Un organismo tiene crédito para licencias, pero es insuficiente y el gasto no puede aplazarse. Procede: || Un suplemento de crédito || Un crédito extraordinario || Un anticipo de caja fija || Una prórroga presupuestaria || El crédito extraordinario se usa cuando no existe crédito.
+La compra de un servidor se imputa normalmente al capítulo: || 6, inversiones reales || 2, gastos corrientes en bienes y servicios || 4, transferencias corrientes || 7, transferencias de capital || La luz o la limpieza irían al capítulo 2.
+Con un crédito inicial de 100.000 euros, ¿cuánto puede comprometerse como máximo para el primer ejercicio siguiente? || 70.000 euros || 50.000 euros || 60.000 euros || 100.000 euros || Los límites generales son 70, 60, 50 y 50 %.
+# ccaa
+¿Quién elige a los diputados provinciales en régimen común? || Los concejales electos || La ciudadanía, en una votación específica || El Pleno del Ayuntamiento de la capital || La asamblea autonómica || Es una elección indirecta.
+¿Qué servicio es obligatorio solo en municipios de más de 50.000 habitantes? || El transporte colectivo urbano de viajeros || La biblioteca pública || El alumbrado público || La recogida de residuos || La biblioteca se exige con más de 5.000, y los otros dos, en todos.
+¿Qué norma se necesita para alterar los límites de una provincia? || Una ley orgánica || Una ley autonómica || Un real decreto || Una ordenanza provincial || Artículo 141.1 de la Constitución.
+Si el Estado dicta las bases y la comunidad las desarrolla y ejecuta, la competencia es: || Compartida || Exclusiva del Estado || De ejecución || Residual || En las de ejecución, la comunidad solo aplica la legislación estatal.
+# ue
+Votan a favor de una propuesta de la Comisión 16 Estados que suman el 62 % de la población; 11 votan en contra. ¿Se aprueba por mayoría cualificada? || No, falta el 65 % de la población || Sí, hay más del 55 % de los Estados || Sí, basta la mayoría simple || No, hacen falta 20 Estados || Deben cumplirse los dos requisitos: 55 % de los Estados y 65 % de la población.
+¿Cuál de estos no es una institución de la Unión Europea? || El Consejo de Europa || El Consejo Europeo || El Consejo || El Tribunal de Cuentas || El Consejo de Europa es otra organización, con sede en Estrasburgo.
+¿Qué acto de la Unión necesita transposición? || La directiva || El reglamento || La decisión || El dictamen || Obliga al Estado en cuanto al resultado y le deja elegir la forma y los medios.
+¿Quién plantea una cuestión prejudicial ante el Tribunal de Justicia? || Un órgano jurisdiccional nacional || Cualquiera de las partes del pleito || La Comisión Europea || El Defensor del Pueblo Europeo || El juez nacional resuelve después el litigio con la respuesta recibida.
+# age
+¿Hasta qué grado de consanguinidad alcanza el deber de abstención? || Cuarto grado || Segundo grado || Tercer grado || Sexto grado || Por afinidad llega al segundo; los primos hermanos están en el cuarto de consanguinidad.
+Un subsecretario asume un expediente concreto que tenía atribuido un director general dependiente. Es una: || Avocación || Delegación de competencias || Suplencia || Encomienda de gestión || Debe motivarse y notificarse a los interesados.
+¿Cuál de estos es un órgano superior de la AGE? || El secretario de Estado || El subsecretario || El director general || El secretario general técnico || Solo son superiores los ministros y los secretarios de Estado.
+# fp
+Una funcionaria con tres años de servicio quiere la excedencia voluntaria por interés particular. ¿Puede obtenerla? || No, se exigen cinco años de servicios previos || Sí, sin requisitos || Sí, si acredita un contrato privado || No, se exigen diez años de servicios previos || El requisito del Estatuto es de cinco años inmediatamente anteriores.
+¿Qué situación corresponde a una funcionaria nombrada directora general? || Servicios especiales || Excedencia forzosa || Servicio en otras Administraciones || Suspensión de funciones || Se computa el tiempo y se conserva la plaza en los términos legales.
+# fpd
+¿Cuál es la duración máxima ordinaria de la suspensión provisional en un procedimiento disciplinario? || Seis meses || Seis años || Tres meses || Un año || Seis años es el máximo de la suspensión firme.
+Las faltas leves prescriben: || A los seis meses || Al año || A los dos años || A los tres meses || Las sanciones por faltas leves prescriben al año.
+En la excedencia por violencia de género, las retribuciones íntegras se perciben durante: || Los dos primeros meses || Los seis primeros meses || El primer año || Los tres primeros meses || Los seis primeros meses se refieren a la reserva del puesto.
+¿Qué complemento retribuye el rendimiento especial de un funcionario? || Productividad || Destino || Específico || Gratificación || Las gratificaciones pagan servicios extraordinarios fuera de la jornada.
+# infoadm
+Una persona presenta una queja por el trato recibido al denegarle una ayuda. ¿Qué ocurre con el plazo para recurrir la denegación? || Sigue corriendo || Se interrumpe || Se suspende veinte días || Se duplica || La queja no es un recurso ni interrumpe plazos.
+Una persona pregunta por el estado de un expediente ajeno sin acreditar representación. Es información: || Particular, y no se le facilita || General, y se le facilita || Pública, y se le envía por correo || Reservada, y se le cobra una tasa || Solo pueden recibirla los interesados o sus representantes.
+Quien denuncia que un vecino incumple una norma adquiere la condición de interesado: || No, por el solo hecho de denunciar || Sí, siempre || Sí, si se identifica || Sí, si aporta pruebas || Así lo dispone el artículo 62 de la Ley 39/2015.
+# nofun
+Un recurso con tiempo de servicio de 20 ms está ocupado al 90 %. En una cola simple, el tiempo de respuesta medio es: || 200 ms || 22 ms || 100 ms || 38 ms || Se aplica R = S / (1 − U) = 20 / 0,1.
+¿Cuántas características de calidad del producto define ISO/IEC 25010 en su edición de 2023? || Nueve || Ocho || Seis || Siete || La edición de 2011 definía ocho.
+El 90 % de un programa es paralelizable. Según Amdahl, su aceleración máxima teórica es: || 10 || 9 || 90 || 1,9 || Con infinitos procesadores queda 1 / 0,1.
+Dos componentes en serie tienen disponibilidades del 99 % y del 98 %. ¿Cuál es la del conjunto? || 97,02 % || 98,5 % || 99,98 % || 98 % || En serie se multiplican: 0,99 × 0,98.
+# contin
+La última copia válida terminó a las 7:00 y el fallo ocurre a las 10:00. La pérdida real de datos se compara con el: || RPO || RTO || MTPD || WRT || El RTO se compara con el tiempo que se tarda en recuperar el sistema.
+Un activo de 400.000 euros perdería el 60 % en una inundación que se espera cada 20 años. ¿Cuál es la pérdida anual esperada (ALE)? || 12.000 euros || 240.000 euros || 20.000 euros || 4.800 euros || SLE = 240.000; se multiplica por una frecuencia de 0,05 al año.
+¿Protege una réplica síncrona frente a un cifrado malicioso? || No, porque replica también los datos cifrados || Sí, porque su RPO es cero || Sí, si está en otra ciudad || Solo si la red es de fibra || Para ese riesgo hacen falta copias desconectadas o inmutables.
+# acceso
+En GPON, ¿qué longitudes de onda se usan para bajada y subida, respectivamente? || 1.490 y 1.310 nm || 1.310 y 1.490 nm || 1.577 y 1.270 nm || 850 y 1.550 nm || Las de 1.577 y 1.270 corresponden a XGS-PON, y por eso pueden convivir.
+¿Cuál es la pérdida teórica de un divisor óptico 1:32? || 15 dB || 32 dB || 16 dB || 5 dB || Son 3 dB por cada duplicación, y 32 es 2 elevado a 5.
+¿En qué ventana tiene la fibra monomodo estándar menor atenuación? || 1.550 nm || 850 nm || 1.310 nm || 1.270 nm || En 1.310 nm es mínima la dispersión cromática.
+# mail
+Un servidor SMTP responde con un código 451. ¿Qué debe hacer el emisor? || Reintentar más tarde || Devolver el mensaje de inmediato || Dar el mensaje por entregado || Enviar el cuerpo del mensaje || Los códigos 4xx son fallos temporales; los 5xx, permanentes.
+¿Cuánto aumenta aproximadamente el tamaño de un adjunto al codificarlo en Base64? || Un 33 % || Un 10 % || Un 64 % || El doble || Cada 3 bytes pasan a ocupar 4 caracteres.
+¿Cuántos roles FSMO de Active Directory son únicos en todo el bosque? || Dos || Uno || Tres || Cinco || Son el maestro de esquema y el de nombres de dominio; los otros tres existen en cada dominio.
+# appsec
+El usuario puede elegir la columna por la que se ordena un listado. ¿Cómo se evita la inyección SQL? || Comparando el valor con una lista permitida || Con un parámetro de consulta preparada || Eliminando las comillas simples || Cifrando el nombre de la columna || Los identificadores no pueden pasarse como parámetros.
+Una clave de API se subió por error al repositorio. ¿Cuál es la medida imprescindible? || Revocarla y emitir otra || Borrar el archivo en un nuevo cambio || Hacer privado el repositorio || Ofuscarla || La clave permanece en el historial aunque se borre el archivo.
+¿Qué mide la puntuación base de CVSS? || La gravedad técnica de la vulnerabilidad || El riesgo para cada organización || La probabilidad de explotación || El coste de corregirla || Para priorizar hay que añadir la exposición y la explotación conocida.
+# iam
+¿Qué método de autenticación resiste una página de suplantación? || FIDO2 || Código TOTP || Código por SMS || Contraseña más PIN || La firma incluye el dominio, así que no sirve en una web falsa.
+En OpenID Connect, ¿para qué sirve PKCE? || Para que un código interceptado no se pueda canjear || Para cifrar el ID token || Para cerrar todas las sesiones || Para sustituir al consentimiento || El cliente debe presentar el valor original cuyo resumen envió al principio.
+¿Qué modelo protege la integridad con la regla de no escribir hacia arriba? || Biba || Bell-LaPadula || RBAC || Muralla china || Bell-LaPadula protege la confidencialidad.
+# php
+En PHP 8, ¿qué valor tiene la expresión 0 == "a"? || Falso || Verdadero || Null || Lanza un error || En PHP 7 era verdadera porque el texto se convertía en 0.
+Con $a = 0, ¿qué devuelven $a ?? 5 y $a ?: 5, en ese orden? || 0 y 5 || 5 y 0 || 0 y 0 || 5 y 5 || El primero comprueba si es null; el segundo, si es falso.
+Una web rechaza archivos de 12 MB con upload_max_filesize en 20M y post_max_size en 8M. ¿Qué hay que cambiar? || post_max_size || upload_max_filesize || memory_limit || max_execution_time || El límite total de la petición es menor que el del archivo.
+# itil
+¿En cuántas prácticas de gestión general, de servicios y técnicas se reparten las de ITIL 4? || 14, 17 y 3 || 17, 14 y 3 || 10, 20 y 4 || 14, 14 y 6 || Suman las 34 prácticas.
+¿Cuál es el dominio de gobierno en COBIT 2019? || EDM || APO || BAI || DSS || Los otros, junto con MEA, son de gestión.
+Un objetivo del 99,9 % en 30 días deja un presupuesto de error de unos: || 43 minutos || 4 minutos || 7 horas || 86 minutos || Es el 0,1 % de 43.200 minutos.
+# datos
+Los valores 2, 4, 4, 5, 7, 8 y 40 tienen una mediana de: || 5 || 10 || 4 || 7 || La media es 10 por efecto del valor extremo.
+Solo el 1 % de los expedientes es fraudulento. Un modelo que siempre responde «no» tiene una exactitud del: || 99 % || 1 % || 50 % || 0 % || Por eso, con clases desequilibradas, se usan precisión y exhaustividad.
+¿Qué tipo de dimensión que cambia despacio conserva la historia añadiendo filas? || Tipo 2 || Tipo 1 || Tipo 3 || Tipo 0 || El tipo 1 sobrescribe y el 3 guarda solo el valor anterior en otra columna.
+# sig
+En PostGIS, ¿qué función convierte coordenadas de un sistema a otro? || ST_Transform || ST_SetSRID || ST_DWithin || ST_Contains || ST_SetSRID solo cambia la etiqueta del sistema.
+¿En qué orden escribe GeoJSON las coordenadas? || Longitud y latitud || Latitud y longitud || Norte y este || Altura y longitud || Invertirlas es un error muy frecuente.
+Para descargar parcelas como objetos y analizarlas conviene usar: || WFS || WMS || WMTS || CSW || WMS y WMTS devuelven imágenes; CSW, metadatos.
+# img
+Si se duplica la resolución de escaneo, el tamaño sin comprimir: || Se cuadruplica || Se duplica || Se triplica || No cambia || Crece el número de píxeles en las dos dimensiones.
+¿En qué etapa de JPEG se pierde información principalmente? || En la cuantificación || En la codificación Huffman || En el recorrido en zigzag || En la división en bloques || La reducción de color también descarta información.
+Una falsa aceptación del 0,01 % en una identificación contra 50.000 personas produce de media: || 5 coincidencias falsas || 0,5 coincidencias falsas || 50 coincidencias falsas || Ninguna || Se multiplica 50.000 por 0,0001.
+# conserv
+¿Qué nivel de firma añade los datos de validación para comprobarla en el futuro sin conexión? || LT || B || T || LTA || LTA añade además sellos de archivo que se renuevan.
+Un buscador devuelve 25 documentos, 15 de ellos relevantes, de un total de 20 relevantes. La exhaustividad es del: || 75 % || 60 % || 80 % || 100 % || La precisión es 15 / 25, un 60 %.
+¿Qué versión de PDF/A permite adjuntar archivos de cualquier formato? || PDF/A-3 || PDF/A-1 || PDF/A-2 || Ninguna || Se usa, por ejemplo, para incluir el XML de una factura.
+# chain
+¿Cuántos nodos maliciosos tolera PBFT con 7 nodos? || 2 || 3 || 1 || 4 || Se necesitan 3f + 1 nodos.
+¿Cuántos resúmenes bastan para probar que una transacción está en un bloque de 1.024? || 10 || 32 || 512 || 1.023 || Es la altura del árbol de Merkle: 2 elevado a 10 es 1.024.
+Si se agota el gas durante la ejecución de un contrato en Ethereum: || Se revierte la operación y se paga el gas || Se revierte y se devuelve el gas || Se completa y se cobra después || Queda en espera de más gas || Así se compensa a la red por el cálculo realizado.
+# bpmn
+Un proceso se abre con una compuerta paralela y se une con una exclusiva. ¿Qué ocurre después de unir? || Lo que sigue se ejecuta más de una vez || El proceso se bloquea || Se ejecuta una sola rama || Se termina el proceso || La exclusiva deja pasar cada ficha que llega.
+Hay 900 expedientes en curso y se resuelven 30 al día. El tiempo medio es de: || 30 días || 27 días || 90 días || 15 días || Ley de Little: 900 / 30.
+Un evento de borde con línea discontinua: || No interrumpe la actividad || Interrumpe la actividad || Termina todo el proceso || Solo sirve para errores || La línea continua indica que interrumpe.
+# apps
+¿Dónde debe decidirse si un usuario puede ver un dato en una aplicación móvil? || En el servidor || En el dispositivo || En la tienda de aplicaciones || En el sistema biométrico || El código del dispositivo se puede manipular.
+¿Qué recibe la aplicación cuando el usuario se identifica con la huella? || Solo el resultado que comunica el sistema || La imagen de la huella || La plantilla biométrica || El PIN del dispositivo || La plantilla no sale del almacén seguro.
+A 60 imágenes por segundo, el tiempo disponible para cada una es de unos: || 16,7 ms || 60 ms || 8,3 ms || 33,3 ms || A 120 imágenes por segundo quedan 8,3 ms.
+# emerg
+¿Qué algoritmo cuántico amenaza a RSA y a las curvas elípticas? || Shor || Grover || Dijkstra || Lamport || Grover solo obliga a ampliar las claves simétricas.
+¿Desde cuándo se aplican las obligaciones de alto riesgo del anexo III del Reglamento de IA, tras la reforma de 2026? || Desde el 2 de diciembre de 2027 || Desde el 2 de agosto de 2026 || Desde el 2 de agosto de 2028 || Desde el 2 de febrero de 2025 || Lo fijó el Reglamento (UE) 2026/1744; los integrados en productos, el 2 de agosto de 2028.
+¿Qué clase de dispositivo LoRaWAN consume menos? || Clase A || Clase B || Clase C || Todas igual || Solo escucha justo después de enviar.
+# telecom
+¿Quién otorga los derechos de uso de la numeración telefónica, según la Ley 11/2022? || La CNMC || El Ministerio competente || La UIT || Cada operador || Artículo 30.5; con la ley anterior lo hacía el Ministerio.
+¿Qué necesita un operador para empezar a prestar un servicio de comunicaciones electrónicas? || Notificarlo previamente al Registro de Operadores || Una licencia individual || Una concesión administrativa || Una autorización del Consejo de Ministros || El título específico se exige para el uso privativo del espectro.
+Tres operadores tienen cuotas del 40, 35 y 25 %. ¿Cuál es el índice HHI? || 3.450 || 100 || 10.000 || 1.150 || Es la suma de los cuadrados: 1.600 + 1.225 + 625.
+# cibernac
+Un sistema tiene integridad media y el resto de dimensiones en nivel bajo. Su categoría en el ENS es: || Media || Básica || Alta || No tiene categoría || La fija el nivel más alto de sus dimensiones.
+¿Quién acepta el riesgo residual de un sistema? || La dirección o el responsable correspondiente || El técnico que lo instaló || El proveedor || El auditor externo || Aceptar un riesgo es una decisión de gestión, no técnica.
+¿Qué función añadió la versión 2.0 del marco de ciberseguridad del NIST? || Gobernar || Detectar || Recuperar || Identificar || Las otras ya estaban en la versión anterior.
+# intranet
+¿Cuántas direcciones útiles tiene una subred /27? || 30 || 32 || 27 || 62 || Son 2 elevado a 5, menos la de red y la de difusión.
+¿Cuál de estas direcciones es privada? || 172.31.4.10 || 172.32.4.10 || 192.169.1.1 || 11.0.0.5 || El rango 172.16.0.0/12 termina en 172.31.255.255.
+Un equipo accede a un servidor por su IP, pero no por su nombre. Lo primero que se revisa es: || El DNS || La puerta de enlace || El cable || El certificado || Si hay conexión por IP, el camino de red funciona.
+# norma
+¿Quién emite certificados de conformidad con ISO/IEC 27001? || Una entidad de certificación || ISO || ENAC || El Ministerio de Industria || ENAC acredita a las entidades de certificación, e ISO solo publica normas.
+¿Cuántos controles tiene el anexo A de ISO/IEC 27001:2022? || 93 || 114 || 73 || 133 || La edición de 2013 tenía 114.
+Un nivel EAL más alto en Common Criteria indica: || Mayor rigor en la evaluación || Más funciones de seguridad || Mayor velocidad || Menor precio || Las funciones se describen aparte, en los requisitos funcionales.
+# erp
+Con 10 sistemas conectados todos entre sí, ¿cuántas conexiones punto a punto hacen falta? || 45 || 10 || 90 || 100 || n × (n − 1) / 2.
+Pedido de 100 unidades a 80 euros, recepción de 95 y factura de 100. La conciliación a tres bandas detecta una diferencia de: || 400 euros || 80 euros || 500 euros || 95 euros || Son 5 unidades por 80 euros.
+Un organismo quiere que quien da de alta proveedores no pueda autorizar pagos. Aplica: || Segregación de funciones || Conciliación bancaria || Datos maestros || Parametrización || Reduce el riesgo de fraude interno.
+# elearn
+En SCORM, un recurso que se comunica con la plataforma es un: || SCO || Asset || LRS || PIF || El asset se muestra, pero no se comunica.
+¿Qué estándar conecta un laboratorio virtual externo con la plataforma de formación? || LTI || QTI || LOM || SCORM || QTI intercambia preguntas y LOM describe metadatos.
+Los clics en simulaciones de fraude bajan del 24 al 7 % tras un curso. ¿Qué nivel de Kirkpatrick mide? || Comportamiento || Reacción || Aprendizaje || Satisfacción || Mide la conducta en el puesto, no la nota ni la opinión.
+# ecom
+El navegador del cliente vuelve a la tienda diciendo que el pago fue correcto. ¿Qué debe hacer la tienda? || Confirmarlo con la notificación firmada del servidor de pago || Darlo por cobrado || Pedir otra vez la tarjeta || Esperar al extracto mensual || Lo que llega por el navegador se puede manipular.
+Contraseña y PIN juntos, ¿cumplen la autenticación reforzada? || No, son dos elementos de conocimiento || Sí, son dos elementos distintos || Sí, si el PIN tiene seis cifras || Solo en pagos menores de 30 euros || Hacen falta dos categorías entre conocimiento, posesión e inherencia.
+Una factura con base de 1.000 euros, IVA del 21 % y retención del 15 % suma: || 1.060 euros || 1.210 euros || 1.360 euros || 850 euros || 1.000 + 210 − 150.
+# si
+Un suceso con probabilidad 1/8 aporta una información de: || 3 bits || 8 bits || 1 bit || 0,125 bits || Es el logaritmo en base 2 de 8.
+¿Qué tipo de sistema permite simular el coste de ampliar una ayuda? || Un DSS || Un TPS || Un OAS || Un sistema de registro || Los TPS procesan las operaciones diarias.
+Un termostato es un ejemplo de retroalimentación: || Negativa || Positiva || Nula || Abierta || Corrige la desviación y estabiliza el sistema.
+# gobtic
+Según ISO/IEC 38500, las tareas del órgano de gobierno son: || Evaluar, dirigir y supervisar || Planificar, hacer y comprobar || Diseñar, construir y operar || Analizar, desarrollar y probar || Las demás corresponden a la gestión.
+Una aplicación aporta mucho valor y está en mal estado técnico. El modelo TIME aconseja: || Migrarla || Eliminarla || Tolerarla || Dejarla como está e invertir más || Se invierte en las de mucho valor y buen estado.
+¿Qué marco clasifica la arquitectura en una matriz de preguntas y perspectivas? || Zachman || TOGAF || COBIT || ITIL || TOGAF aporta un método, el ADM.
+# calid
+Tras un curso encuentra empleo el 60 %, y en un grupo comparable sin curso, el 52 %. El impacto es de: || 8 puntos || 60 puntos || 52 puntos || 112 puntos || El impacto es la diferencia con lo que habría pasado sin el programa.
+¿Cuál de estas normas no se certifica? || ISO 9004 || ISO 9001 || ISO/IEC 27001 || ISO 22301 || Es una guía para el éxito sostenido.
+# direc
+Según Vroom, si la expectativa vale 0,8, la instrumentalidad 0 y la valencia 0,9, la motivación es: || 0 || 1,7 || 0,57 || 0,72 || Los tres factores se multiplican.
+¿Quién decide el conflicto con efecto vinculante? || El árbitro || El mediador || El conciliador || El facilitador || El mediador ayuda a acordar y el conciliador propone.
+# mercado
+Un ayuntamiento exige tener sede en el municipio para licitar. Según la Ley 20/2013, es un requisito: || Discriminatorio || Válido si está en el pliego || Válido en contratos menores || Válido si lo aprueba el Pleno || La ley prohíbe exigir el establecimiento en el territorio.
+Una sociedad limitada se crea con 100 euros y se liquida sin bienes para pagar. ¿Hasta cuánto responden los socios? || 2.900 euros || 3.000 euros || 100 euros || Nada || Responden de la diferencia entre 3.000 euros y el capital suscrito.
+# eco
+La deuda pasa de 1.050 a 1.080 y el PIB, de 1.060 a 1.120. La ratio de deuda: || Baja || Sube || No cambia || Se duplica || Pasa de 99,1 a 96,4 %, aunque la deuda haya crecido.
+Un turista alemán paga un hotel en Valencia. En la balanza de pagos es: || Una exportación de servicios || Una importación de servicios || Una inversión directa || Una transferencia || Un no residente compra un servicio español.
+# ticsoc
+¿A qué se refiere la segunda brecha digital? || Al uso y las competencias || Al acceso a la red || A los beneficios obtenidos || A la velocidad de conexión || La primera es de acceso y la tercera, de aprovechamiento.
+¿Qué norma europea obliga a los guardianes de acceso a no favorecer sus propios servicios? || El Reglamento de Mercados Digitales || El Reglamento de Servicios Digitales || El Reglamento de Datos || El RGPD || El de Servicios Digitales se ocupa de contenidos y usuarios.
+# pj
+Un trabajador con contrato laboral en un ministerio impugna su despido ante el orden: || Social || Contencioso-administrativo || Civil || Penal || Si fuera funcionario, acudiría al contencioso-administrativo.
+¿Qué derecho puede defenderse en amparo ante el Tribunal Constitucional? || La libertad sindical || El derecho a la vivienda || El derecho de propiedad || El derecho al trabajo || El amparo protege los artículos 14 a 29 y la objeción de conciencia del 30.2.
+# fuentes
+¿Cuántas veces se ha reformado la Constitución de 1978, contando la reforma de 2026? || Cuatro || Dos || Tres || Cinco || Artículos 13.2 (1992), 135 (2011), 49 (2024) y 69.3 (2026).
+¿Qué cambió la reforma constitucional de 2026? || Formentera elige un senador propio || Se suprimió el Senado || Se amplió el Congreso a 400 diputados || Se reguló el derecho a la vivienda || Modificó el artículo 69.3; hasta entonces Ibiza y Formentera compartían senador.
+Para modificar el artículo 57, sobre la sucesión en la Corona, se necesita: || El procedimiento agravado del artículo 168 || El procedimiento ordinario del artículo 167 || Una ley orgánica || Un referéndum consultivo || Afecta al Título II, protegido por el artículo 168.
+En el procedimiento ordinario de reforma, ¿quién puede pedir que se someta a referéndum? || Una décima parte de los miembros de cualquiera de las Cámaras || 500.000 ciudadanos || El Presidente del Gobierno || El Tribunal Constitucional || Debe pedirse en los quince días siguientes a la aprobación.
+# pge
+En el presupuesto del Estado, los gastos corrientes en bienes y servicios se especifican a nivel de: || Artículo || Concepto || Capítulo || Subconcepto || La regla general es el concepto; las inversiones reales van por capítulo.
+¿Quién aprueba la aplicación del Fondo de Contingencia? || El Consejo de Ministros || El Ministro del departamento || El Congreso || La Intervención General || Lo hace a propuesta del Ministro de Hacienda y con informe trimestral a las Cortes.
+# lcsp
+En el abierto simplificado, salvo prestaciones intelectuales, los criterios sujetos a juicio de valor no pueden superar: || El 25 % del total || El 45 % del total || El 50 % del total || El 10 % del total || En prestaciones de carácter intelectual el límite es del 45 %.
+Las penalidades por demora alcanzan el 5 % del precio del contrato. La Administración: || Puede resolverlo o continuar con nuevas penalidades || Debe resolverlo siempre || Debe devolver las penalidades || Pierde la garantía definitiva || La misma opción se repite en cada múltiplo del 5 %.
+# ccaa
+Un ayuntamiento tiene 21 concejales y asisten 15. ¿Cuántos votos exige la mayoría absoluta? || 11 || 8 || 10 || 14 || Se calcula sobre el número legal de miembros.
+¿Qué acuerdo municipal no exige mayoría absoluta? || La aprobación del presupuesto || La aprobación del reglamento orgánico || La alteración del término municipal || El cambio de nombre del municipio || El presupuesto se aprueba por mayoría simple.
+# pj
+¿Cuántos Tribunales de Instancia creó la reforma de la LO 1/2025? || 431, uno por partido judicial || 50, uno por provincia || 17, uno por comunidad || 3.931, uno por juzgado || Sustituyen a unos 3.900 juzgados unipersonales.
+Tras la LO 1/2025, los jueces de paz: || Siguen ejerciendo sus funciones || Han sido suprimidos || Se integran en las Audiencias Provinciales || Dependen del ayuntamiento || Reciben el apoyo de las Oficinas de Justicia en los municipios.
+# lcsp
+Según la redacción vigente del artículo 118, ¿qué se justifica en un contrato menor? || Que no se altera su objeto para evitar los umbrales || Que el contratista no tiene otros contratos menores || Que se han pedido tres ofertas || Que no existe una empresa local || El límite por contratista desapareció con el Real Decreto-ley 3/2020.
+# conv
+Un convenio de cuatro años venció el 28 de febrero. En abril, las partes quieren prorrogarlo. ¿Pueden? || No, la prórroga debe acordarse antes del vencimiento || Sí, si hay unanimidad || Sí, por seis meses || Sí, con informe jurídico || Lo exige el artículo 49.h de la Ley 40/2015.
+# ue
+Con 720 eurodiputados, ¿cuántos votos necesita el candidato a presidir la Comisión? || 361 || 241 || 432 || 480 || Se exige la mayoría de los miembros del Parlamento.
+# age
+¿Antes de qué fecha se eleva el Plan Anual Normativo al Consejo de Ministros para su aprobación? || 30 de abril || 31 de enero || 30 de junio || 31 de diciembre || Artículo 25.4 de la Ley 50/1997: lo eleva el titular del Ministerio de la Presidencia.
+¿Quién preside la Comisión General de Secretarios de Estado y Subsecretarios? || Un Vicepresidente o, en su defecto, el Ministro de la Presidencia || El Presidente del Gobierno || El Ministro de Hacienda || El Subsecretario de más antigüedad || Artículo 8 de la Ley 50/1997.
+# ue
+¿Qué dos formaciones del Consejo menciona expresamente el Tratado de la Unión Europea? || Asuntos Generales y Asuntos Exteriores || Economía y Agricultura || Justicia e Interior || Competitividad y Empleo || Artículo 16.6 del TUE.
+¿Qué Estado presidió el Consejo en el primer semestre de 2026? || Chipre || Polonia || Dinamarca || Grecia || Le precedió Dinamarca y le siguió Irlanda.
+# fp
+Una comisión de servicios voluntaria con cambio de residencia, ¿qué plazo da para cesar y tomar posesión? || 8 días || 3 días || 15 días || 30 días || Sin cambio de residencia son 3 días y en las forzosas, 30.
+¿Cuánto puede durar, como regla, una comisión de servicio con derecho a indemnización en territorio nacional? || Un mes || Quince días || Tres meses || Seis meses || Real Decreto 462/2002. En el extranjero son tres meses.
+# fpd
+¿Cómo califica el EBEP las aportaciones de la Administración a planes de pensiones de su personal? || Retribuciones diferidas || Retribuciones básicas || Retribuciones complementarias || Indemnizaciones || Artículo 29 del EBEP.
+¿Cuál es el intervalo de niveles de complemento de destino del subgrupo C2? || Del 14 al 18 || Del 9 al 14 || Del 11 al 22 || Del 16 al 26 || RDL 6/2023; antes empezaba en el 9. Así lo recogió el examen oficial de 2024.
+# pge
+¿Quién elabora los escenarios presupuestarios plurianuales? || El Ministerio de Hacienda || El Congreso || La Intervención General || El Banco de España || Informa de ellos al Consejo de Ministros.
+¿Cuál de estas NO es una fase del procedimiento de gasto? || Ordenación del gasto || Ordenación del pago || Compromiso de gasto || Reconocimiento de la obligación || Existe la ordenación del pago, no la del gasto.
+# atenc
+¿Qué exige el RD 366/2007 sobre el aparcamiento en las oficinas de atención que disponen de él? || Un número suficiente de plazas reservadas || Dos plazas exactas || El 10 % de las plazas || Nada || Solo obliga si la oficina tiene aparcamiento, y no fija una cifra.
+Desde el 2 de enero de 2027, ¿a qué norma remite el RD 366/2007 para el contenido de los impresos? || Al reglamento de accesibilidad cognitiva || Al Esquema Nacional de Interoperabilidad || A la Ley 11/2023 || Al Código Técnico de la Edificación || Art. 13, en la redacción del RD 707/2026. Antes exigía lenguaje simple, sin siglas ni abreviaturas.
+# infoadm
+¿Cuál es la sede electrónica del Punto de Acceso General? || sede.administracion.gob.es || www.060.gob.es || sede.gob.es || www.boe.es || La regula la Orden HAP/1949/2014.
+¿A quién y cuándo remiten las unidades el informe anual de quejas? || A la inspección general de servicios, en enero || Al Defensor del Pueblo, en junio || Al Congreso, en diciembre || Al Consejo de Transparencia, en abril || Real Decreto 951/2005.
+# docreg
+¿Cuál de estos archivos NO forma parte del ciclo vital de los documentos? || Archivo superior || Archivo central || Archivo intermedio || Archivo histórico || Son de gestión, central, intermedio e histórico.
+¿Cómo se cursan los documentos tras su registro en el Registro Electrónico General de la AGE? || Sin dilación || En 10 días hábiles || En un mes || Cuando lo pida el interesado || Orden PCM/1382/2021.
+¿Qué archivo coordina los archivos de gestión de un ministerio? || El central || El intermedio || El histórico || El de oficina || Real Decreto 1708/2011.
+# infbas
+¿Qué miden los FLOPS? || El rendimiento, en operaciones de coma flotante por segundo || La capacidad de disco || La velocidad de la red || La resolución de pantalla || Se usan sobre todo en supercomputación.
+¿Qué componente reparte el calor del procesador? || El disipador || El chipset || La fuente || El zócalo || Suele llevar un ventilador encima.
+¿Qué es un plóter? || Un dispositivo de salida para gran formato || Un dispositivo de entrada || Un tipo de memoria || Un sistema operativo || Se usa para planos y carteles.
+# win
+¿Qué función de Windows muestra imágenes y sugerencias en la pantalla de bloqueo? || Contenido destacado de Windows || Centro de movilidad || Enlace Móvil || Vista de tareas || Se configura en Personalización, Pantalla de bloqueo.
+¿Dónde se ajustan juntos el brillo, la batería y las pantallas externas de un portátil? || Centro de movilidad || Visor de eventos || Administrador de discos || Monitor de recursos || Solo aparece en equipos portátiles.
+¿Qué herramienta prepara una instalación de Windows para clonarla en otros equipos? || Sysprep || chkdsk || Regedit || msconfig || Elimina los datos propios del equipo.
+¿Qué orden comprueba y corrige errores del sistema de archivos? || chkdsk /f || sfc /scannow || ipconfig /all || gpupdate /force || sfc revisa los archivos de Windows, no el sistema de archivos.
+# explo
+¿Qué necesita hacer el Diagnóstico de memoria de Windows para comprobar la RAM? || Reiniciar el equipo || Formatear el disco || Conectarse a Internet || Desinstalar programas || Conviene guardar antes el trabajo.
+¿Qué consola abre certmgr.msc? || Los certificados del usuario || Los certificados del equipo || Los servicios || Las directivas de grupo || Los del equipo se abren con certlm.msc.
+# word
+¿Cuántos elementos guarda como máximo el Portapapeles de Office? || 24 || 12 || 25 || 50 || Al llegar al 25 se pierde el primero.
+¿Qué ajuste NO se puede aplicar a un modelo 3D en Word? || Saturación y tono || Girar || Inclinar || Ajustar el tamaño || Son ajustes propios de las imágenes.
+¿Qué elemento de Word crea un espacio para agrupar varias formas? || El lienzo de dibujo || El cuadro de texto || SmartArt || La letra capital || Está en Insertar, Formas.
+# excel
+Con 02/02/2024 en A2 y 11/02/2024 en A3, ¿qué devuelve =DIAS(A2;A3)? || -9 || 9 || 10 || -10 || El primer argumento es la fecha final.
+¿Entre qué valores se mueve el R cuadrado de una línea de tendencia? || 0 y 1 || -1 y 0 || 0 y 100 || 1 y 10 || Cerca de 1, el ajuste es mejor.
+¿A qué categoría pertenecen DDB, RENDTO y CUPON.DIAS? || Financieras || Estadísticas || Lógicas || De texto || Tratan de amortizaciones, valores y cupones.
+Si escribes 20-2 en una celda con formato General, ¿qué se muestra? || 20-feb || 18 || 20-2 || #¡VALOR! || Excel lo interpreta como una fecha.
+# access
+¿Qué límite tiene un campo de datos adjuntos en Access? || 2 GB || 64 KB || 255 caracteres || 10 GB || Coincide con el tamaño máximo del archivo.
+¿Qué asistente de consultas NO existe en Access? || Consultas complejas || Referencias cruzadas || Duplicados || No coincidentes || El cuarto es el de consultas sencillas.
+¿Qué herramienta ayuda a escribir el cálculo de un campo calculado? || El Generador de expresiones || El Asistente para etiquetas || El Analizador de tablas || La hoja de datos || También sirve para criterios y controles.
+# outlook
+¿Qué atajo abre los contactos en Outlook clásico? || Ctrl + 3 || Ctrl + 1 || Ctrl + 2 || Ctrl + 6 || Ctrl + 1 es correo y Ctrl + 2, calendario.
+¿Cuál es la longitud teórica máxima de una dirección de correo? || 320 caracteres || 64 caracteres || 255 caracteres || 128 caracteres || 64 + 1 + 255. En la práctica se recomienda no pasar de 254.
+# internet
+¿Para qué sirve el protocolo IRC? || Conversar por escrito en tiempo real || Transferir archivos || Resolver nombres de dominio || Cifrar el correo || Se organiza en canales.
+¿Cuántos octetos forman una dirección IPv4? || 4 || 6 || 8 || 16 || Son 32 bits en total.
+¿Qué caracteriza al alojamiento compartido? || Varios clientes usan el mismo servidor || Un servidor por cliente || Un servidor en casa del cliente || No usa servidor || El dedicado se reserva a un solo cliente.
+# si
+En el estudio de la capacidad de un sistema, ¿qué es la demanda latente? || El trabajo que no se ejecuta por falta de recursos || El pico máximo de uso registrado || La media entre fallos y reparaciones || El consumo previsto para el año siguiente || Aparece cuando se amplía el sistema.
+# nofun
+¿A qué grupo de requisitos no funcionales pertenece el cumplimiento de una ley? || Externos || De producto || Organizativos || De rendimiento || Vienen de fuera de la organización y del producto.
+# telecom
+¿Qué norma europea regula la compatibilidad electromagnética de los equipos? || La Directiva 2014/30/UE || El Reglamento (UE) 2015/2120 || La Directiva 2014/61/UE || El Reglamento (UE) 2022/2065 || Limita las perturbaciones que emiten y las que deben resistir.
+¿Qué programa financia el equipamiento activo de 5G en zonas sin 4G de 50 Mb/s? || UNICO 5G Redes - Activas || UNICO 5G Redes - Pasivas || UNICO Backhaul || UNICO I+D || Las pasivas se refieren a torres, energía y obra civil.
+# cibernac
+En la Estrategia Nacional de Ciberseguridad de 2019, ¿a qué atienden en especial las acciones contra el ciberespionaje? || A proteger el patrimonio tecnológico de España || A cerrar redes sociales || A sustituir proveedores europeos || A cifrar todos los correos || Figura en el objetivo primero.
+# ue
+¿Qué función tiene el BCE sobre las reservas oficiales de divisas? || Las posee y gestiona || Las distribuye el Parlamento || Tiene prohibido operar con divisas || Las gestiona la Comisión || Lo hace con el Sistema Europeo de Bancos Centrales.
+# pge
+En la aplicación presupuestaria 15.01.923M.227.99, ¿qué identifica 923M? || El programa || La sección || El concepto || El servicio || Indica para qué se gasta.
+¿Para qué sirve PGELex? || Para tramitar iniciativas legislativas para el proyecto de Presupuestos || Para pagar nóminas || Para publicar contratos || Para tramitar recursos || La usan los ministerios durante la elaboración.
+# fuentes
+¿Cuándo puede omitirse la audiencia pública de una norma? || Cuando existan graves razones de interés público || Siempre que sea urgente || Cuando informe el Consejo de Estado || Si regula aspectos parciales || Debe justificarse en la memoria. La urgencia solo reduce el plazo.
+# recursos
+Según la Ley 29/1998, ¿qué plazo hay para el recurso contencioso contra un acto presunto? || Seis meses desde el día siguiente a producirse || Dos meses desde el mismo día || Un mes desde la solicitud || Un año desde la notificación || Contra un acto expreso son dos meses.
+# demo
+¿Qué medida incluye el eje de transición digital del Plan de 130 Medidas ante el Reto Demográfico? || Capacitación digital en la Formación Profesional || Infraestructuras de turismo rural || Peajes gratuitos || Reducción de escaños || Es el segundo de sus diez ejes.
+# ticsoc
+¿Cuál es un eje del Plan de Digitalización de Pymes 2021-2025? || Innovación disruptiva y emprendimiento digital || Digitalización de las grandes empresas || Ayudas al alquiler || Exportación agrícola || Son cinco ejes en total.
+# direc
+¿Cómo pueden cubrirse los puestos de personal directivo público profesional de la AGE? || Nunca de manera provisional || Por comisión de servicios indefinida || Por sorteo || Por antigüedad || Los titulares de direcciones generales no entran en esta categoría: son altos cargos.
+# fp
+¿Qué reserva para personas con discapacidad aplica la Administración General del Estado desde la oferta de 2024? || El 10 % de las plazas || El 5 % de las plazas || El 7 % de las plazas || El 2 % de las plazas || El 7 % es el mínimo que fija el Estatuto Básico para todas las Administraciones.
+# infoadm
+¿Durante cuánto tiempo, como mínimo, debe poder comprobarse en la sede un código seguro de verificación? || Cinco años || Un año || Dos años || Diez años || Reglamento del RD 203/2021, salvo que una norma especial fije un plazo mayor.
+¿Qué debe publicar la sede sobre las actuaciones administrativas automatizadas? || Una relación actualizada, con su diseño y funcionamiento || Solo el nombre del proveedor || El código fuente completo || Nada, son internas || Artículo 11 del reglamento del RD 203/2021.
+# gobtic
+¿Quién preside el Comité de Dirección de las TIC de la Administración del Estado? || La dirección de la Agencia Estatal de Administración Digital || El ministro de Hacienda || La Subsecretaría de la Presidencia || El director del Centro Criptológico Nacional || Artículo 6 del RD 1125/2024.
+¿Con qué frecuencia mínima se reúne la CETIC? || Cada tres meses || Cada mes || Cada seis meses || Una vez al año || Artículo 3 del RD 1125/2024. Su informe al Consejo de Ministros es anual.
+¿En qué plazo emite la Agencia Estatal de Administración Digital su informe técnico sobre un contrato TIC? || Cinco días hábiles, ampliables hasta quince || Diez días hábiles, ampliables hasta veinte || Un mes, ampliable hasta tres || Quince días naturales, sin ampliación || Artículo 14 del RD 1125/2024.
+¿Quién aprueba la Estrategia TIC de la Administración del Estado? || El Gobierno || El Consejo Rector de la Agencia || Cada comisión ministerial || Las Cortes Generales || La iniciativa es de la CETIC y la propuesta, del ministro competente.
+# demo
+¿Desde qué diferencia media entre sexos debe justificarla en el registro salarial una empresa de 100 o más personas? || El 5 % || El 10 % || El 25 % || El 50 % || Artículo 28.3 del Estatuto de los Trabajadores, según el RDL 39/2026. Con 50 a 99 personas, el 25 %.
+# demo
+¿Desde cuándo pueden pedirse los beneficios ligados al título de familia monoparental del RDL 35/2026? || Desde el 1 de enero de 2027 || Desde el 1 de enero de 2030 || Desde el 1 de julio de 2028 || Desde el 1 de enero de 2025 || El decreto-ley crea el título y acerca su protección a la de las familias numerosas.
+¿Cuál es el plazo máximo para resolver el reconocimiento de la dependencia tras las reformas de 2026? || Tres meses || Seis meses || Nueve meses || Un mes || Ley 4/2026 y RDL 36/2026; antes eran seis meses.
+# lcsp
+¿Qué añadió el RDL 40/2026 a la Ley de Contratos del Sector Público? || Que los agentes públicos estatales de ciencia puedan ser medios propios si cumplen los requisitos || Que cualquier universidad privada sea medio propio || La supresión del control análogo || Un umbral del 50 % de actividad para los medios propios || Disposición adicional 59.ª. Siguen exigiéndose los requisitos del artículo 32.
+# calid
+Según la Ley 27/2022, ¿qué periodicidad tiene el Plan de Evaluaciones Estratégicas del Gobierno? || Cuatrienal || Anual || Bienal || Quinquenal || Lo aprueba el Consejo de Ministros. El plan de cada departamento es bienal.
+¿Quién aprueba el Plan de Evaluación departamental según la Ley 27/2022? || La Agencia Estatal de Evaluación de Políticas Públicas || El Consejo de Ministros || El Consejo General de Evaluación || La Intervención General de la Administración del Estado || Lo elabora cada departamento y se presenta antes a la Comisión Superior de Evaluación.
+# gobtic
+Tras el RD 466/2026, ¿cuántos órganos directivos dependen de la Dirección de la AEAD? || Cinco || Tres || Cuatro || Siete || Administración Digital; Prestación de Infraestructuras y Operaciones; Ciberseguridad; Tecnologías Disruptivas e Integridad de los Datos; y Secretaría General (art. 15 del Estatuto).
+¿Qué cambio hizo el RD 466/2026 en la estructura de la AEAD? || Separó Ciberseguridad y Tecnologías Disruptivas en dos direcciones || Integró la Agencia en la Secretaría de Estado de Función Pública || Suprimió la Secretaría General y su Consejo Rector || Pasó las competencias de ciberseguridad al CCN || Antes había una sola Dirección de Ciberseguridad, Tecnologías Disruptivas e Integridad de los Datos. Art. 15 del Estatuto.
+¿De qué dirección de la AEAD depende el Departamento de Infraestructuras y Cloud? || Dirección de Prestación de Infraestructuras y Operaciones || Dirección de Administración Digital || Dirección de Ciberseguridad || Dirección de Tecnologías Disruptivas e Integridad de los Datos || Con los departamentos de Puesto de Trabajo y de Comunicaciones (art. 15.3 del Estatuto).
+¿Qué unidad de la AEAD gestiona el Catálogo de Medios y Servicios Comunes? || El Departamento de Calidad y Gestión de la Demanda || El Departamento de Servicios Digitales para la Gestión || El Departamento de Nuevos Servicios Innovadores || El Departamento de Recursos Humanos || Depende directamente de la persona titular de la Dirección de la Agencia (art. 15.7 del Estatuto).
+Los departamentos de Planificación y de Operación de la Ciberseguridad de la AEAD dependen de: || La Dirección de Ciberseguridad || La Dirección de Administración Digital || La Secretaría General de la Agencia || El Centro Criptológico Nacional || Art. 15.4 del Estatuto, en la redacción del RD 466/2026.
+# fp
+¿Cuál es el intervalo de niveles de los puestos del subgrupo A1 en la AGE desde el RDL 6/2023? || Del 24 al 30 || Del 20 al 30 || Del 22 al 30 || Del 26 al 30 || El 20 a 30 es el intervalo antiguo, del RD 364/1995.
+¿Cuál es el intervalo de niveles de los puestos del subgrupo C1 en la AGE desde el RDL 6/2023? || Del 16 al 22 || Del 11 al 22 || Del 14 al 18 || Del 18 al 24 || El 11 a 22 es el intervalo antiguo. Del 18 al 24 es el del grupo B.
+# atenc
+¿Qué norma aprueba el Reglamento de las condiciones básicas de accesibilidad cognitiva? || RD 707/2026 || RD 193/2023 || RD 1112/2018 || RD 366/2007 || En vigor desde el 2 de enero de 2027. Desarrolla la Ley 6/2022.
+Según el RD 707/2026, las Administraciones deben ofrecer sus formularios y las guías para rellenarlos en: || Lectura fácil || Lengua cooficial || Formato XML || Sistema braille || Art. 10.2.a) del Reglamento de accesibilidad cognitiva.
+Si el RD 707/2026 no obliga a usar lectura fácil ni lenguaje claro, la información debe darse al menos en: || Lenguaje sencillo || Formato PDF/A || Lenguaje jurídico || Soporte de papel || Art. 5.2: frases cortas, palabras de uso común y acrónimos sustituidos.
+La norma UNE 153101 recoge pautas de: || Lectura fácil || Contraste de color en la web || Subtitulado para sordos || Audiodescripción de vídeos || Para lenguaje claro, la referencia es la UNE-ISO 24495-1.
+# +iden
+¿Qué validez tienen los certificados electrónicos del DNI según el RD 255/2025? || Dos años || Cinco años || Treinta meses || La misma que la tarjeta || Artículo 11.3 del RD 255/2025. Los cinco años son el máximo de la Ley 6/2020 para certificados cualificados en general.
+¿Qué validez tiene el DNI de una persona que lo renueva con 72 años? || Más de diez años, con fecha indicada || Diez años exactos || Cinco años || Dos años, renovables || Artículo 7 del RD 255/2025: desde los setenta se consigna una fecha a más de diez años.
+# lcsp
+Un organismo contrata el derecho de uso de un programa estándar en la nube. ¿Qué tipo de contrato es? || De suministro || De servicios || De concesión de servicios || De obras || Artículo 16.3 b) de la Ley 9/2017. Solo los programas desarrollados a medida son contrato de servicios.
+¿Cuándo se perfecciona un contrato basado en un acuerdo marco? || Con su adjudicación || Con su formalización || Con su publicación || Al empezar la ejecución || Artículo 36.3 de la Ley 9/2017. La regla general es la formalización.
+# fpd
+¿Cuál de estos colectivos no tiene régimen especial de la Seguridad Social? || Los empleados de hogar || Los autónomos || Los trabajadores del mar || Los estudiantes || Artículo 10.2 de la Ley General de la Seguridad Social. Los empleados de hogar están en un sistema especial del Régimen General.

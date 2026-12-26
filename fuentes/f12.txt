@@ -1,0 +1,160 @@
+@@ pj
+# Cuadro mental de recursos y plazos
+Apelación civil, **20 días** hábiles; apelación penal frente a sentencia, **10**; suplicación social, anuncio en **5**; contencioso, interposición en **2 meses**; amparo constitucional, **30 días** frente a resoluciones judiciales y **3 meses** frente a actos parlamentarios. Agosto es, en general, **inhábil** en los procesos, con excepciones como la instrucción penal o los asuntos urgentes; en la vía administrativa, agosto **sí** cuenta.
+Justicia **gratuita**: para quien acredite insuficiencia de recursos según el IPREM, y sin atender a los recursos para víctimas de violencia de género, de terrorismo o de trata en los procesos relacionados. Incluye asesoramiento, abogado, procurador si hace falta y peritos. La solicita la persona ante el **Colegio de Abogados** y resuelve la comisión de asistencia jurídica gratuita.
+**Publicidad**: las actuaciones judiciales son públicas, con las excepciones de las leyes de procedimiento. El procedimiento será **predominantemente oral**, sobre todo en lo penal. Las sentencias se **motivan** y se pronuncian en audiencia pública: artículo **120** de la Constitución.
+**Deber de colaborar**: artículo 118. Cumplir las sentencias firmes y colaborar con los tribunales es obligatorio también para la Administración que pierde un pleito.
+@@ age
+# Responsabilidad patrimonial paso a paso
+Requisitos: **daño** efectivo, evaluable e individualizado; relación de **causalidad** con el funcionamiento normal o anormal del servicio; que el particular no tenga el deber jurídico de soportarlo; y que no haya **fuerza mayor**. No hace falta demostrar culpa del empleado.
+Plazo: **un año** desde el hecho o su efecto lesivo; en daños físicos o psíquicos, desde la curación o la determinación de las secuelas. Si en **seis meses** no hay respuesta, el silencio es **desestimatorio**.
+Ejemplo: caída en el vestíbulo mojado sin señalizar. Pruebas: parte médico, fotos, testigos y hora. Se reclama a la **Administración**, nunca directamente al empleado; ella puede después exigirle responsabilidad si hubo dolo, culpa o negligencia **graves**.
+**Relaciones entre Administraciones**: lealtad institucional, cooperación, colaboración y coordinación. La **Conferencia de Presidentes** reúne al Presidente y a los autonómicos; las **Conferencias Sectoriales**, a ministros y consejeros de una materia. Adoptan **acuerdos** y recomendaciones. Las **comisiones bilaterales** tratan asuntos con una sola comunidad.
+Para fijar los nombres: **cooperar** es voluntario; **colaborar**, un deber de ayuda; **coordinar** exige que una Administración tenga atribuida esa facultad de garantizar la coherencia.
+@@ ccaa
+# Controlar a comunidades y ayuntamientos
+El artículo **153** reparte el control de las comunidades: **Tribunal Constitucional**, normas con fuerza de ley; **Gobierno**, previo dictamen del Consejo de Estado, funciones delegadas; **jurisdicción contencioso-administrativa**, administración y reglamentos; **Tribunal de Cuentas**, lo económico.
+El **155** permite al Gobierno, tras requerir al presidente autonómico y con mayoría **absoluta del Senado**, adoptar medidas si la comunidad incumple sus obligaciones o atenta gravemente contra el interés general. Se aplicó por primera vez en Cataluña en **2017**.
+El **161.2**: si el Gobierno impugna una disposición autonómica ante el Constitucional, queda **suspendida**; el Tribunal ratifica o levanta esa suspensión en un máximo de **cinco meses**.
+Sobre los **ayuntamientos** no hay control de oportunidad: Estado y comunidades pueden **requerir** la anulación de un acuerdo ilegal o impugnarlo ante los tribunales. No pueden suspenderlo por sí mismos, salvo que atente gravemente contra el interés general de España: entonces, el Delegado del Gobierno, tras requerimiento desatendido. La **disolución** de una corporación por gestión gravemente dañosa la acuerda el Consejo de Ministros con conformidad del **Senado**.
+@@ ue
+# Una frase por tratado
+**París**, 1951: carbón y acero. **Roma**, 1957: mercado común y Euratom. **Acta Única**, 1986: mercado interior. **Maastricht**, 1992: Unión y ciudadanía. **Ámsterdam**, 1997, y **Niza**, 2001: ajustes institucionales. **Lisboa**, 2007: personalidad jurídica única y Carta de Derechos vinculante.
+@@ pge
+# Controlar el gasto: tres miradas
+**Función interventora**: antes de gastar; el interventor comprueba crédito, competencia y procedimiento. Si no está conforme, formula **reparo** por escrito, que suspende el trámite en los casos previstos hasta que se resuelva. **Control financiero permanente**: revisión continua de la gestión. **Auditoría pública**: posterior y sistemática; puede ser de cuentas, de cumplimiento u operativa.
+El **Tribunal de Cuentas** depende de las **Cortes**, tiene doce consejeros elegidos por nueve años y hace dos cosas: **fiscaliza** y **enjuicia** la responsabilidad contable. Fiscalizar no es sancionar: informa de lo que ha encontrado. La **AIReF** vigila la sostenibilidad y valora previsiones, sin aprobar presupuestos.
+@@ atenc
+# Medir y mejorar una oficina
+Una oficina recibe 480 visitas en una semana: 420 atendidas y 60 se marchan. Abandono: 60 / 480 = **12,5 %**. Tiempo medio de atención, 9 minutos: 420 × 9 = 3.780 minutos, **63 horas**. Con 30 horas útiles de ventanilla por persona, hacen falta algo más de dos personas; con dos, la cola crece.
+Pero la media engaña: si la mitad llega entre 9:30 y 11:30, sobra personal a las 13:00 y falta a las 10:00. Soluciones: cita previa en la franja llena, turno rápido para recoger documentos y revisar **por qué** vuelve la gente. Si 100 visitas son para aportar un papel olvidado, una hoja clara evita cien colas.
+La cita previa es una **ayuda**, no una barrera: quien no la tiene debe poder presentar documentos, sobre todo si vence un plazo. No puede ser la única forma de acceder a la oficina.
+**Encuesta** útil: pocas preguntas, justo después de la atención, una abierta. «¿Resolvió lo que necesitaba?» informa más que «¿le gustó la sala?».
+# Comunicación: conceptos con ejemplo
+**Emisor**, quien informa; **receptor**; **mensaje**; **canal**, voz o correo; **código**, el idioma; **contexto**; **retroalimentación**, la pregunta que confirma si se entendió. **Ruido**: cualquier interferencia, también una sigla desconocida.
+**Verbal**: palabras. **Paraverbal**: tono, ritmo y volumen. **No verbal**: gesto, mirada, postura y distancia. Estilos: **pasivo** («bueno, lo que usted diga»), **agresivo** («haber leído el cartel») y **asertivo** («entiendo el problema; hoy puedo registrarlo y mañana lo revisa la unidad»). El asertivo defiende la norma y respeta a la persona.
+**Escucha activa**: atender, preguntar, resumir y comprobar. Barreras habituales: adivinar lo que la persona va a decir, interrumpir, escribir sin mirar o contestar a otra cosa.
+@@ infoadm
+# Simulacro de una mañana en información
+**9:05.** Un hombre pregunta si puede pedir una ayuda. Se comprueba la convocatoria vigente en la fuente oficial, no el folleto del año anterior. Respuesta: requisitos, plazo y enlace impreso en papel.
+**9:20.** Llaman para saber si «Pedro García» ha sido admitido. Si hay lista pública, se indica **dónde** consultarla; no se confirma su situación personal a un tercero.
+**9:40.** Una mujer trae una carta con «recurso potestativo de reposición». Se traduce: puede pedir al mismo órgano que lo revise en **un mes**, o ir directamente al juzgado en **dos**. No puede hacer ambas cosas a la vez. Elegir le corresponde a ella.
+**10:15.** Un señor quiere ver su expediente. Es interesado: tiene derecho a **acceder y obtener copia**. Se comprueba su identidad y se protegen los datos de otras personas que aparezcan.
+**11:00.** Una empresa pide enviar un formulario por correo. Está obligada a la vía electrónica: se le indica la sede y se le explica la consecuencia.
+**12:30.** Alguien asegura que una web cobra 30 € por una cita gratuita. Se aclara que la cita oficial no cuesta, se da la dirección correcta y se comunica el posible **fraude**.
+Al terminar se anota lo repetido: si diez personas preguntan por el mismo dato, falta en la web o está mal escrito.
+# Derechos de las personas: tres listas distintas
+**Artículo 13 de la Ley 39/2015**, cualquier persona: comunicarse por el Punto de Acceso General, ser **asistida** en el uso de medios electrónicos, usar las lenguas oficiales, acceder a información pública, ser tratada con respeto, exigir responsabilidades, obtener medios de identificación y firma, y protección de datos.
+**Artículo 53**, el **interesado** en un procedimiento: conocer el estado y el sentido del silencio, identificar a los responsables, no presentar originales sin motivo, no aportar lo que ya está en poder de la Administración, formular alegaciones, obtener información sobre requisitos, actuar asistido de asesor y cumplir pagos por medios electrónicos. En un procedimiento **sancionador** se añade conocer los hechos, las posibles sanciones y la **presunción de inocencia**.
+**Artículo 105 de la Constitución**: audiencia de los ciudadanos, acceso a archivos y registros y procedimiento. Pregunta típica: atribuir al ciudadano en general un derecho que solo tiene quien es **interesado**.
+@@ docreg
+# Contar plazos sin fallar
+Días: **hábiles** si no se dice otra cosa; se excluyen sábados, domingos y festivos. Empiezan al **día siguiente** de la notificación. Meses: de fecha a fecha, y si el mes no tiene ese día, acaba el **último**.
+- Notificación el viernes 5; diez días hábiles sin festivos: primer día, lunes 8; último, **viernes 19**.
+- Un mes, notificado el 31 de enero: termina el **28 de febrero**, o 29 si es bisiesto.
+- Un mes, notificado el 10 de abril: termina el **10 de mayo**. Si es domingo, pasa al lunes.
+- Último día festivo solo en la localidad del interesado: también es inhábil para el plazo.
+Plazos por **horas**: de hora en hora y minuto en minuto; no pueden superar las 24 horas si se expresan así.
+**Ampliar**: como máximo, la **mitad** del plazo, y antes de que venza. **Urgencia**: reduce a la mitad los plazos, salvo los de presentar solicitudes y recursos.
+@@ infbas
+# Software y licencias con ejemplos
+**Libre**: cuatro libertades, usar, estudiar, distribuir y mejorar. Libre no significa gratuito. **Código abierto**: visible y modificable según su licencia; **propietario**: el titular reserva derechos. **Freeware**: gratis sin código. **Shareware**: prueba limitada. **SaaS**: programa usado por Internet mediante suscripción.
+**Copyleft**, como GPL: quien distribuye versiones modificadas mantiene la misma libertad. **Permisiva**, como MIT: puede incorporarse a un programa cerrado con sus avisos. Instalar un programa «gratis para uso personal» en la oficina puede **incumplir** la licencia.
+**Sistema operativo**: gestiona procesos, memoria, archivos, dispositivos y usuarios. **Aplicación**: resuelve una tarea. **Controlador**: permite usar un dispositivo. **Firmware**: vive en el aparato. **Utilidad**: mantiene, comprime o protege. **Lenguajes**: el **compilador** traduce el programa completo; el **intérprete**, según ejecuta.
+# Sistemas de archivos, redes y tamaños
+**Archivo**: conjunto de datos con nombre; **carpeta**: los agrupa; **partición**: división lógica del disco; **volumen**: zona con formato y letra. Formatear prepara un volumen y elimina la referencia a lo que había; un formateo rápido no borra con seguridad los datos.
+**PAN**, personal, como Bluetooth; **LAN**, edificio; **WLAN**, local sin cable; **MAN**, ciudad; **WAN**, grandes distancias. **Topología en estrella**: todos a un conmutador; si falla un cable, cae un equipo; si falla el centro, todos.
+**Conmutador** une equipos de una red mirando direcciones MAC; **router**, redes distintas mirando IP; **punto de acceso**, da Wi-Fi; **cortafuegos** filtra tráfico; **módem** adapta la señal del operador. El aparato doméstico suele reunir varias de estas funciones.
+Autoexamen: ¿cuántos bits tiene una IPv4? **32**. ¿Y una MAC? **48**. ¿Qué asigna direcciones automáticamente? **DHCP**. ¿Qué traduce nombres? **DNS**.
+@@ win
+# Conocer el equipo y mantenerlo
+**Win + Pausa** abre Información del sistema: nombre del equipo, procesador, memoria instalada, edición y versión. `winver` da versión y compilación; `msinfo32`, el informe completo; `dxdiag`, gráficos y sonido.
+**Administrador de tareas**: Procesos, Rendimiento, Historial de aplicaciones, Aplicaciones de arranque, Usuarios, Detalles y Servicios. En **Rendimiento** se ve CPU, memoria, disco y red en directo. Finalizar un proceso del sistema puede reiniciar el equipo: si no sabes qué es, no lo cierres.
+**Cerrar bien**: guardar, cerrar programas, Inicio, Apagar. Mantener el botón físico pulsado es el último recurso. **Reiniciar** resuelve más fallos que apagar, porque el inicio rápido conserva parte del sistema entre apagados y el reinicio lo carga limpio.
+**Seguridad de Windows**: antivirus, cortafuegos, control de aplicaciones, seguridad del dispositivo y rendimiento. **Control de cuentas** oscurece la pantalla y pide permiso antes de un cambio importante. Si aparece sin haber hecho nada, responde **No** y avisa.
+**BitLocker** cifra la unidad completa. Si pide la clave de recuperación tras un cambio de hardware, la tiene la organización o la cuenta con la que se activó; no hay forma de saltársela.
+**Modo seguro**: arranca con lo mínimo para diagnosticar. Si ahí funciona, el fallo suele estar en un controlador o programa añadido.
+Repaso exprés: papelera vacía, no recuperas con Ctrl + Z; **Mayús + Supr** no pasa por la Papelera; las memorias USB normalmente **tampoco** la usan; y un archivo eliminado de una carpeta de red suele irse directamente.
+@@ explo
+# OneDrive, Galería y carpetas de Office dentro del Explorador
+**Inicio** del Explorador reúne acceso rápido, favoritos y recientes. **Acceso rápido** fija carpetas; quitar una de ahí **no la borra**. **Galería** muestra fotos por fecha.
+Las carpetas de OneDrive y SharePoint aparecen como si fueran locales. El **estado** de cada archivo indica dónde está: una nube necesita Internet. Mover un archivo fuera de OneDrive lo quita de los demás equipos; **copiar** es más prudente.
+**Buscar**: el cuadro de arriba a la derecha busca en la carpeta actual y sus subcarpetas. Filtros: `tipo:pdf`, `fechademodificación:hoy`, `tamaño:grande`. Para encontrar texto dentro de documentos hace falta que la ubicación esté **indizada** o activar la búsqueda de contenido.
+**Win + E** abre el Explorador. **Ctrl + X** no elimina el original hasta que pegas. Si pegas donde ya existe ese nombre, Windows ofrece **reemplazar**, omitir o comparar ambos.
+# Recuperar algo que falta
+Orden recomendado: **Ctrl + Z**, Papelera, buscar por nombre en todo el equipo, **versiones anteriores**, papelera de OneDrive o SharePoint y copia de seguridad del servicio informático. Muchas veces el archivo no se borró: se arrastró sin querer a la carpeta de al lado.
+Pregunta trampa: vaciar la Papelera **no** destruye los datos de forma segura; quedan recuperables hasta que se sobrescriben. Para retirar un equipo se usa el **borrado seguro** que indique la organización.
+Otra: comprimir una carpeta crea un archivo **nuevo** y conserva la original. Y extraer un ZIP no lo elimina. Abrir un documento desde dentro del ZIP y guardarlo puede dejar los cambios en una carpeta temporal: **extrae antes** de editar.
+@@ word
+# Último dato
+Los documentos se guardan en `.docx`; los que contienen macros, en `.docm`. El primero nunca las incluye.
+@@ access
+# Último dato
+Una base se guarda como `.accdb`; una versión con código compilado y sin acceso al diseño de formularios, como `.accde`.
+@@ outlook
+# Contactos, tareas y seguridad
+**Contacto**: persona con sus datos. **Grupo de contactos**: lista personal que creas tú. **Libreta global**: directorio de la organización, que mantiene informática. **Grupo de Microsoft 365**: tiene buzón, calendario y archivos compartidos.
+**Tarea**: algo que hacer, con vencimiento, prioridad y porcentaje; **cita**: tiempo reservado en tu agenda; **reunión**: cita con invitados; **evento**: dura todo el día. Arrastrar un correo sobre Calendario crea una cita con su texto, y sobre Tareas, una tarea.
+Señales de correo falso: urgencia, dominio parecido, archivo inesperado, cambio de cuenta bancaria o petición de contraseña. Usa el botón **Notificar** y no reenvíes el mensaje a tus compañeros. Si ya has pulsado, avisa enseguida: el tiempo importa más que la vergüenza.
+**Firma automática** no es firma electrónica: solo añade texto. **Cifrar** protege el contenido; **firmar digitalmente** demuestra quién envía y que no se ha alterado.
+**Delegar** el calendario permite que otra persona gestione tus citas sin conocer tu contraseña. Compartir la contraseña no es delegar y rompe la trazabilidad. Los permisos van de ver solo disponibilidad a editar todo: concede el **mínimo** necesario y retíralos al terminar la sustitución.
+**Limpiar conversación** elimina mensajes repetidos incluidos en otros posteriores. **Ignorar** manda a Eliminados los futuros de ese hilo. **Bloquear remitente** los lleva a correo no deseado. Son tres acciones distintas y suelen aparecer juntas en un test.
+@@ internet
+# Cierre: buscar como en el examen
+`"plazo de resolución"` busca la frase exacta. `site:boe.es` limita a un sitio. `filetype:pdf` limita el formato. `becas -universidad` excluye. `oposiciones OR empleo` admite cualquiera de las dos. `intitle:convocatoria` busca en el título. Pueden **combinarse**: `site:inap.es filetype:pdf "auxiliar"`.
+Los resultados marcados como **patrocinados** son anuncios. Un resumen generado por IA en el buscador puede mezclar normas de años distintos: abre la fuente.
+**Descargar** trae datos a tu equipo; **subir** los envía. **Streaming** los reproduce mientras llegan. Un **pódcast** suele poder descargarse. La **descarga por torrent** reparte fragmentos entre usuarios y no es ilegal por sí misma: depende del contenido.
+**Navegadores**: Edge, Chrome y otros usan el motor **Chromium/Blink**; Firefox, **Gecko**; Safari, **WebKit**. Buscador y navegador son cosas distintas: Google, Bing o DuckDuckGo buscan; Chrome, Edge o Firefox abren páginas.
+**Huella digital del navegador**: combinación de datos del equipo que puede identificarte aunque borres cookies. **Derecho al olvido**: pedir que un buscador retire enlaces sobre tu nombre en ciertos casos; no borra la noticia original. **Netiqueta**: normas de trato en la red; escribir todo en mayúsculas se interpreta como gritar.
+@@ age
+# Dos dudas finales
+¿Puede un ministro dictar un real decreto? No: dicta **órdenes**; los reales decretos los aprueba el Gobierno o su Presidente. ¿Es el Delegado del Gobierno un órgano de la comunidad? No: representa al **Gobierno de la Nación** en ella y depende orgánicamente de la Presidencia o del ministerio que se determine.
+@@ ccaa
+# Dos dudas finales
+¿Puede federarse una comunidad con otra? **Nunca**: lo prohíbe el artículo 145. Sí caben convenios de gestión, comunicándolos a las Cortes, y acuerdos de cooperación con su autorización. ¿Puede un municipio depender de dos provincias? No: cada uno pertenece a **una sola**. ¿Pueden cambiar los límites municipales? Sí, por la ley autonómica, y sin alterar los provinciales. ¿Y fusionarse dos municipios? También, mediante convenio de fusión aprobado por ambos plenos.
+@@ ue
+# Dos dudas finales
+¿Quién nombra al Alto Representante? El **Consejo Europeo**, por mayoría cualificada y con el acuerdo del presidente de la Comisión.
+@@ pge
+# Dos dudas finales
+¿Puede el Senado devolver los presupuestos? Puede oponer **veto**; el Congreso lo levanta por mayoría absoluta, o simple pasados dos meses. ¿Una prórroga incluye los programas terminados? **No**: excluye los gastos de actuaciones que acaban en el ejercicio anterior.
+@@ atenc
+# Tres comprobaciones al despedirse
+Que la persona sabe **qué** debe hacer, **cuándo** vence y **dónde** acudir. Pídele que lo repita solo si puedes hacerlo con naturalidad: «¿Le apunto la fecha?» funciona mejor que un examen. Y entrega siempre algo que pueda conservar: un papel, un correo o un número de registro.
+@@ infoadm
+# Informar sobre plazos con responsabilidad
+Di siempre tres cosas: cuántos días, **desde cuándo** se cuentan y si son hábiles o naturales. «Tiene un mes» no basta. Mejor: «Tiene un mes desde el día siguiente al que recibió la carta. La recibió el 4 de mayo, así que termina el 4 de junio».
+Si dudas, remite al texto de la notificación, que obliga a la Administración, y consulta a la unidad. No calcules de memoria un vencimiento dudoso: una fecha mal dada puede costar un derecho. Anota en la ficha interna qué informaste, el día y el canal, sin recoger más datos de los necesarios.
+La información que das **no es vinculante** como regla general y no crea derechos ni expectativas, pero un error puede dar lugar a responsabilidad. Existen consultas vinculantes en materias concretas, como la **tributaria**, por escrito y ante el órgano competente.
+Al derivar, no digas «eso aquí no es». Di qué unidad lo lleva, cómo contactar y qué documento preparar.
+@@ docreg
+# Tres errores que cuestan caro
+**Guardar el documento sin su justificante**: después no se puede probar la fecha. **Mezclar dos personas en un expediente**: afecta a la confidencialidad y puede provocar una resolución errónea; se separan y se avisa. **Cambiar el nombre de un archivo ya incorporado al expediente electrónico**: puede romper el índice que garantiza su integridad.
+Una buena costumbre: al terminar cada día, comprobar que no quedan documentos sin registrar, sin asignar o en la bandeja de digitalización. Son tres minutos y evitan la pregunta más temida: «¿dónde está el papel que entregué?».
+@@ infbas
+# Pulsaciones, velocidad y ergonomía
+Pantalla a la altura de los ojos y a unos **50-70 cm**; antebrazos apoyados, muñecas rectas, espalda sostenida y pies en el suelo. Luz lateral, sin reflejos. Regla sencilla para la vista: cada **20 minutos**, mirar lejos **20 segundos**. Alternar postura y tarea ayuda más que una silla cara.
+El **RD 488/1997** regula el trabajo con pantallas: evaluación del puesto, pausas o cambios de actividad y vigilancia de la salud. Un portátil usado a diario necesita soporte, teclado y ratón externos.
+Al desechar: tóner, pilas y equipos van a su **recogida selectiva**, y los discos, antes, a borrado seguro.
+@@ win
+# Tres hábitos que ahorran avisos
+**Guarda pronto y con nombre**: un documento sin guardar vive en la memoria y desaparece con un corte de luz. **Reinicia cada semana**: aplica actualizaciones y libera memoria. **Bloquea siempre al levantarte**: es un segundo.
+Si algo falla, prueba en este orden: repetir la acción, cerrar y abrir el programa, reiniciar y avisar con el mensaje exacto.
+@@ explo
+# Tres preguntas rápidas
+¿Qué hace **Ctrl + arrastrar** a otra unidad? Copia, igual que sin tecla. ¿Dónde se cambia el programa que abre los PDF? Botón derecho, **Abrir con**, Elegir otra aplicación, o en Aplicaciones predeterminadas. ¿Por qué «tamaño en disco» es mayor que «tamaño»? Porque se ocupan **clústeres** completos: un archivo de 1 byte puede reservar 4 KB. Mil archivos diminutos ocupan bastante más de lo que suman.
+@@ outlook
+# Tres preguntas rápidas
+¿Se puede votar en un correo? Sí, con **botones de voto** dentro de la organización. ¿Qué ocurre si alguien en CCO pulsa Responder a todos? Se descubre ante los demás. ¿Imprimir un calendario enseña citas privadas? Puede hacerlo: marca **ocultar los detalles** de las privadas antes de imprimir y retira el papel de la bandeja en cuanto salga.
+@@ internet
+# Dos preguntas rápidas
+¿El modo privado te hace invisible? **No**: tu proveedor, la empresa y la web pueden ver la visita. ¿Una VPN te protege del phishing? Tampoco: cifra el trayecto, pero si entregas la contraseña a una web falsa, la recibe igual.
+@@ ccaa
+# Dato de cierre
+La **capital** del Estado es la villa de **Madrid**, según el artículo 5. Cada estatuto fija la sede de sus instituciones, y no siempre coincide con la mayor ciudad: Mérida, Santiago o Toledo son ejemplos.
+@@ infbas
+# Dato de cierre
+Antes de comprar o avisar, comprueba tres cosas: **qué equipo** es, **qué versión** usa y **qué cambió** justo antes del fallo. Con esos tres datos, quien te atienda acertará casi siempre a la primera.
+@@ win
+# Dato de cierre
+La combinación que más preguntan es también la más útil: **Win + L**.

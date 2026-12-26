@@ -1,0 +1,299 @@
+@@ ccaa
+# Constitución, título VIII: artículo por artículo
+- **137**: el Estado se organiza en municipios, provincias y comunidades autónomas, con autonomía para la gestión de sus intereses.
+- **138**: el Estado garantiza la solidaridad y un equilibrio económico adecuado, atendiendo en particular al **hecho insular**. Las diferencias entre estatutos no pueden implicar **privilegios** económicos o sociales.
+- **139**: mismos derechos y obligaciones en todo el territorio. Ninguna autoridad puede obstaculizar la libre circulación de personas y bienes.
+- **140**: autonomía de los municipios. **141**: la provincia y las islas. **142**: suficiencia de las haciendas locales, que se nutren sobre todo de tributos propios y de participación en los del Estado y las comunidades.
+- **143 a 146**: iniciativa autonómica y elaboración de los estatutos. **144**: por interés nacional, las Cortes pueden autorizar comunidades de ámbito no superior a una provincia, acordar un estatuto para territorios no integrados en la organización provincial o sustituir la iniciativa local.
+- **145**: prohibida la federación. Los estatutos prevén los convenios entre comunidades para servicios propios, con **comunicación** a las Cortes; los demás acuerdos de cooperación necesitan su **autorización**.
+- **147**: contenido y reforma del estatuto. **148** y **149**: competencias. **150**: leyes marco, transferencia y armonización. **151**: vía especial. **152**: organización institucional y Tribunal Superior de Justicia. **153**: control. **154**: Delegado del Gobierno. **155**: coerción estatal. **156 a 158**: financiación.
+# Materias del artículo 148
+Las comunidades **pueden** asumir, entre otras: organización de sus instituciones; alteración de términos municipales; **ordenación del territorio, urbanismo y vivienda**; obras públicas de su interés en su territorio; ferrocarriles y carreteras que discurran íntegramente por él; puertos de refugio y deportivos; agricultura y ganadería; montes; gestión en protección del medio ambiente; aguas de su interés; pesca en **aguas interiores**, marisqueo, acuicultura, caza y pesca fluvial; ferias interiores; fomento del desarrollo económico; artesanía; museos, bibliotecas y conservatorios de su interés; patrimonio monumental; cultura y lengua propia; **turismo**; deporte y ocio; **asistencia social**; **sanidad e higiene**; y vigilancia de sus edificios y coordinación de las **policías locales**.
+La mayoría de los estatutos fue más allá tras los cinco años previstos en el 148.2 y asumió materias que el 149.1 no reserva al Estado.
+# Materias del artículo 149.1
+Competencia exclusiva del Estado. Conviene agruparlas:
+- **Soberanía**: nacionalidad, inmigración, extranjería y asilo; relaciones internacionales; defensa y Fuerzas Armadas; Administración de Justicia; aduanas y comercio exterior; sistema monetario; seguridad pública, sin perjuicio de las policías autonómicas.
+- **Legislación completa**: mercantil, penal, penitenciaria y procesal, salvo especialidades procesales derivadas del derecho propio; laboral, con ejecución autonómica; civil, sin perjuicio de los **derechos forales** allí donde existan; propiedad intelectual e industrial; pesas y medidas y hora oficial.
+- **Bases o legislación básica**: ordenación del crédito, banca y seguros; planificación general de la economía; sanidad; Seguridad Social; régimen jurídico de las Administraciones y estatuto de sus funcionarios; protección del medio ambiente; montes; régimen minero y energético; prensa, radio y televisión.
+- **Infraestructuras**: puertos y aeropuertos de interés general; ferrocarriles y transportes por más de una comunidad; correos y **telecomunicaciones**; aguas que discurran por más de una comunidad; obras públicas de interés general.
+- **Otras**: fomento y coordinación de la investigación; estadística para fines estatales; autorización de **referéndums**; títulos académicos; defensa del patrimonio frente a la exportación.
+Pista: si la pregunta dice «bases», la competencia es **compartida**. Si dice «legislación, sin perjuicio de su ejecución», la comunidad **ejecuta**.
+# Las diecisiete comunidades y sus instituciones
+- Uniprovinciales: **Asturias, Cantabria, La Rioja, Madrid, Murcia, Navarra**. Con las **Illes Balears**, siete de una sola provincia. En las uniprovinciales, la comunidad asume las funciones de la diputación.
+- Más provincias: **Castilla y León**, nueve; Andalucía, ocho; Castilla-La Mancha, cinco; Cataluña y Galicia, cuatro. Con Aragón, Comunitat Valenciana y País Vasco, tres; Extremadura y Canarias, dos. Total: **50**.
+- Parlamentos con nombre propio: **Parlament** de Cataluña, **Les Corts** Valencianes, **Cortes** de Aragón, **Junta General del Principado** de Asturias, **Asamblea** de Madrid, Extremadura y Región de Murcia, **Parlamento** en Andalucía, Canarias, Cantabria, Galicia, Navarra, País Vasco, La Rioja e Illes Balears, y **Cortes** de Castilla-La Mancha y de Castilla y León.
+- Primeros estatutos: **País Vasco y Cataluña**, en diciembre de **1979**. Últimos: Extremadura, Illes Balears, Madrid y Castilla y León, en febrero de **1983**.
+- Estatutos nuevos desde 2006: Comunitat Valenciana y Cataluña (2006), Illes Balears, Andalucía, Aragón y Castilla y León (2007), Extremadura (2011) y Canarias (2018).
+- La **STC 31/2010** revisó el Estatuto de Cataluña: anuló varios preceptos e interpretó otros, y negó eficacia jurídica interpretativa al término nación del preámbulo.
+**Ceuta y Melilla**: leyes orgánicas **1/1995 y 2/1995**. Tienen Asamblea, Presidente y Consejo de Gobierno. Su Asamblea ejerce potestad reglamentaria y **no puede dictar leyes**.
+# Conflictos y recursos
+- **Recurso de inconstitucionalidad**: contra leyes. Pueden interponerlo el Presidente del Gobierno, el Defensor del Pueblo, 50 diputados, 50 senadores y los ejecutivos y asambleas autonómicas en lo que les afecte. Plazo de **3 meses**, ampliable a **9** si hay negociación en comisión bilateral.
+- **Impugnación del 161.2**: el Gobierno puede impugnar disposiciones autonómicas y su recurso **suspende** la norma. El Tribunal debe ratificar o levantar la suspensión en un máximo de **5 meses**.
+- **Conflicto positivo de competencia**: dos administraciones se consideran competentes. **Negativo**: ninguna se considera competente.
+- **Conflicto en defensa de la autonomía local**: lo plantean municipios y provincias frente a leyes que la lesionan.
+Caso: una ley autonómica regula el despido. Es legislación laboral, 149.1.7.ª, exclusiva del Estado. El Presidente del Gobierno puede recurrirla ante el Tribunal Constitucional e invocar el 161.2 para suspenderla.
+# Artículo 155 en su secuencia
+Una comunidad incumple obligaciones constitucionales o legales, o actúa de forma que atenta gravemente contra el interés general. El Gobierno **requiere** a su Presidente. Si no lo atiende, pide autorización al **Senado**, que la concede por **mayoría absoluta**. El Gobierno puede entonces adoptar las medidas necesarias y dar instrucciones a las autoridades autonómicas. Se aplicó por primera vez en Cataluña, en **octubre de 2017**.
+Errores típicos: no interviene el Congreso para aprobar las medidas y no hace falta declarar un estado excepcional.
+# Régimen local: lo que falta para completar el tema
+**Fuentes**: Ley 7/1985; texto refundido de disposiciones de régimen local, Real Decreto Legislativo 781/1986; reglamentos de bienes, servicios, población y organización; Ley de Haciendas Locales, **Real Decreto Legislativo 2/2004**; Ley 27/2013, de racionalización y sostenibilidad; y la legislación autonómica.
+**Término municipal**: puede ser discontinuo, pertenece a **una sola provincia** y su alteración no puede cambiar los límites provinciales. Para crear municipios nuevos se exige un mínimo de **4.000 habitantes** y recursos suficientes. La ley básica subió antes el mínimo a 5.000 y después lo dejó en 4.000.
+**Vecinos**: los inscritos en el **padrón**. Toda persona que viva en España debe inscribirse en el municipio donde resida habitualmente; si vive en varios, en el que habite más tiempo al año. La inscripción de extranjeros no comunitarios sin residencia de larga duración se **renueva cada dos años**. El padrón es prueba de la residencia y del domicilio habitual, y sus datos pueden cederse a otras Administraciones sin consentimiento cuando sean necesarios para sus competencias.
+**Derechos de los vecinos**: ser elector y elegible, participar, usar los servicios, pedir consulta popular y ejercer la **iniciativa popular**.
+**Personal**: funcionarios de administración local con **habilitación de carácter nacional**, divididos en Secretaría, Intervención-Tesorería y Secretaría-Intervención. Son necesarias en todas las corporaciones la fe pública y el asesoramiento legal preceptivo, el control económico, la contabilidad, la tesorería y la recaudación.
+**Ingresos**: tres impuestos **obligatorios**, el de **Bienes Inmuebles**, el de **Actividades Económicas** y el de **Vehículos de Tracción Mecánica**; y dos **potestativos**, el de Construcciones, Instalaciones y Obras y el de Incremento de Valor de los Terrenos (plusvalía). Además, tasas, contribuciones especiales, precios públicos y participación en tributos del Estado.
+**Sesiones**: ordinarias, extraordinarias y extraordinarias urgentes. Convocatoria con al menos **dos días hábiles**. Son públicas las del Pleno; las de la Junta de Gobierno, en general, no. El Pleno se constituye con **un tercio** del número legal de miembros, nunca menos de tres, y requiere al Presidente y al Secretario.
+**Impugnación**: los actos del Pleno, del Alcalde y de la Junta agotan la vía administrativa. El Estado y las comunidades pueden **requerir** la anulación en **15 días hábiles** e impugnar ante los tribunales. El Gobierno, con acuerdo favorable del Senado, puede **disolver** una corporación cuya gestión dañe gravemente intereses generales con incumplimiento de obligaciones constitucionales.
+# Practicar con enunciados
+- «Un convenio entre dos comunidades para gestionar juntas un hospital fronterizo». Prestación de servicios propios: **comunicación** a las Cortes.
+- «El alcalde aprueba el presupuesto». Falso: lo aprueba el **Pleno**.
+- «Un municipio de 4.800 habitantes debe tener biblioteca pública». Falso: la obligación empieza por encima de **5.000**.
+- «Los diputados provinciales los eligen los ciudadanos». Falso: los eligen los **concejales** de los partidos judiciales, salvo los sistemas forales vascos.
+- «La Comunidad de Madrid tiene diputación provincial». Falso: es **uniprovincial**.
+- «La sanidad es competencia exclusiva de las comunidades». Falso: el Estado fija **bases y coordinación general**, además de la sanidad exterior y los productos farmacéuticos.
+> 145: convenio de servicios propios, comunicación; acuerdo de cooperación, autorización.
+> 155: requerimiento, Senado y mayoría absoluta.
+> 161.2: suspensión automática, revisión en 5 meses.
+> Ceuta y Melilla no legislan.
+> IBI, IAE y vehículos son obligatorios; ICIO y plusvalía, potestativos.
+@@ ue
+# De seis a veintisiete
+- **1951**: Tratado de París, CECA. Alemania, Francia, Italia, Bélgica, Países Bajos y Luxemburgo. La CECA expiró en **2002**.
+- **1957**: Tratados de Roma, CEE y Euratom.
+- **1973**: Dinamarca, Irlanda y Reino Unido. **1981**: Grecia. **1986**: **España y Portugal**, con tratado firmado el 12 de junio de 1985.
+- **1995**: Austria, Finlandia y Suecia. **2004**: diez Estados. **2007**: Bulgaria y Rumanía. **2013**: Croacia.
+- **2020**: salida del Reino Unido, el 31 de enero, con periodo transitorio hasta el 31 de diciembre. Se aplicó el **artículo 50 TUE**.
+Reformas: Acta Única Europea (1986), **Maastricht** (1992, crea la Unión Europea y la ciudadanía), Ámsterdam (1997), Niza (2001) y **Lisboa** (firmado en 2007, en vigor el **1 de diciembre de 2009**). La Constitución Europea de 2004 fracasó en los referéndums de Francia y Países Bajos.
+Tratados vigentes: **TUE** y **TFUE**, con el **mismo valor jurídico**, más la **Carta de los Derechos Fundamentales**, con igual valor que los tratados, y Euratom.
+**Adhesión** (art. 49 TUE): pueden pedirla los Estados europeos que respeten los valores del artículo 2. Los **criterios de Copenhague** exigen instituciones democráticas estables, economía de mercado y capacidad para asumir el acervo. El Consejo decide por **unanimidad**, previa consulta a la Comisión y aprobación del Parlamento por mayoría de sus miembros; después ratifican todos los Estados.
+# Valores, objetivos y principios
+**Artículo 2 TUE**: dignidad humana, libertad, democracia, igualdad, Estado de Derecho y derechos humanos. El **artículo 7** permite constatar un riesgo claro de violación grave o su existencia y **suspender derechos**, incluido el voto en el Consejo.
+- **Atribución**: la Unión solo actúa dentro de las competencias que le dan los tratados. Lo no atribuido es de los Estados.
+- **Subsidiariedad**: en ámbitos no exclusivos, actúa si los Estados no pueden alcanzar el objetivo de manera suficiente. Los parlamentos nacionales la vigilan con dictámenes motivados en **ocho semanas**; un tercio de los votos obliga a reexaminar el proyecto, la llamada **tarjeta amarilla**.
+- **Proporcionalidad**: la acción no excede de lo necesario.
+- **Cooperación leal**: Unión y Estados se respetan y asisten.
+- **Primacía**: el derecho de la Unión desplaza al nacional contrario. La formuló el Tribunal en **Costa contra ENEL** (1964).
+- **Efecto directo**: los particulares pueden invocar normas claras, precisas e incondicionales. **Van Gend en Loos** (1963).
+- **Responsabilidad del Estado** por incumplir: **Francovich** (1991).
+Para una **directiva** no transpuesta, el efecto directo es solo **vertical ascendente**: del particular frente al Estado, no entre particulares ni del Estado contra el particular.
+# Competencias con ejemplos
+- **Exclusivas** (art. 3 TFUE): unión aduanera, normas de **competencia** necesarias para el mercado interior, política monetaria de la zona euro, conservación de los recursos biológicos marinos y política comercial común.
+- **Compartidas** (art. 4): mercado interior, política social, cohesión, agricultura y pesca, medio ambiente, consumidores, transporte, energía, espacio de libertad, seguridad y justicia, redes transeuropeas.
+- **De apoyo** (art. 6): salud humana, industria, cultura, turismo, educación, formación, juventud y deporte, protección civil y **cooperación administrativa**.
+Truco: la **aduana** es exclusiva; el **mercado interior**, compartida; el **turismo**, de apoyo.
+# Parlamento Europeo
+Representa a los ciudadanos. Desde 2024 tiene **720** escaños, 61 de España. El máximo del tratado es **750 más el Presidente**; mínimo de seis y máximo de 96 por Estado, con reparto **decreciente proporcional**. Elección directa desde **1979**, cada cinco años.
+Sede en **Estrasburgo**, donde celebra doce sesiones plenarias al año; las adicionales y las comisiones, en Bruselas; la Secretaría General, en Luxemburgo. Funciones: legislativa y presupuestaria con el Consejo, control, elección del Presidente de la Comisión por mayoría de sus miembros, y **moción de censura** a la Comisión, que exige **dos tercios de los votos emitidos** que representen la mayoría de los miembros.
+Un grupo político necesita al menos **23 diputados** de una **cuarta parte** de los Estados. El Defensor del Pueblo Europeo lo elige el Parlamento.
+# Consejo Europeo y Consejo
+**Consejo Europeo**: jefes de Estado o de Gobierno, su Presidente y el de la Comisión; participa el Alto Representante. Da impulso y orientaciones, **no legisla** y decide por consenso salvo previsión distinta. Presidente elegido por mayoría cualificada para **dos años y medio**, renovable una vez. Se reúne dos veces por semestre.
+**Consejo**: un representante de rango **ministerial** por Estado. Legisla con el Parlamento, aprueba el presupuesto y coordina políticas. Diez formaciones. Presidencia rotatoria de **seis meses**, en tríos; Asuntos Exteriores lo preside el **Alto Representante**. Prepara sus trabajos el **COREPER**. Es público cuando delibera y vota sobre actos legislativos.
+Votación por **mayoría cualificada**: **55 %** de los Estados, al menos 15, que representen el **65 %** de la población. Para bloquear hacen falta al menos **cuatro** Estados que sumen más del 35 %. Si la propuesta no viene de la Comisión ni del Alto Representante, se exige el **72 %** de los Estados. **Unanimidad** en fiscalidad, política exterior, adhesiones y otras materias sensibles.
+Ojo: el **Consejo de Europa**, con sede en Estrasburgo y 46 miembros, es otra organización. De él depende el Tribunal Europeo de Derechos Humanos.
+# Comisión, Tribunal, BCE y Tribunal de Cuentas
+**Comisión**: un comisario por Estado, cinco años. Tiene casi el monopolio de la **iniciativa legislativa**, ejecuta el presupuesto, gestiona programas, negocia acuerdos y vigila el cumplimiento como **guardiana de los tratados**. Responde colegiadamente ante el Parlamento.
+**Tribunal de Justicia de la Unión**, en Luxemburgo: Tribunal de Justicia, con **un juez por Estado** y once abogados generales, y Tribunal General, con **dos jueces por Estado**. Mandato de seis años, renovación parcial cada tres.
+**Banco Central Europeo**, en Fráncfort: Comité Ejecutivo de seis miembros con mandato de **ocho años no renovable**. Objetivo principal, la **estabilidad de precios**.
+**Tribunal de Cuentas Europeo**, en Luxemburgo: un miembro por Estado, seis años. Fiscaliza y **no juzga**, pese a su nombre.
+**Órganos consultivos**: Comité Económico y Social y Comité de las Regiones, con un máximo de **350** miembros cada uno y mandato de cinco años. **Banco Europeo de Inversiones**, en Luxemburgo.
+# Actos y procedimientos
+Artículo **288 TFUE**:
+- **Reglamento**: alcance general, obligatorio en todos sus elementos y **directamente aplicable**. Ejemplo: RGPD.
+- **Directiva**: obliga al Estado en el **resultado** y deja la forma y los medios. Necesita **transposición**. Ejemplo: Directiva (UE) 2016/2102, de accesibilidad web.
+- **Decisión**: obligatoria en todos sus elementos; si designa destinatarios, solo para ellos.
+- **Recomendación** y **dictamen**: no vinculantes.
+**Actos delegados** (art. 290): la Comisión completa o modifica elementos **no esenciales** de un acto legislativo. **Actos de ejecución** (art. 291): fijan condiciones uniformes de aplicación.
+**Procedimiento legislativo ordinario** (art. 294): propuesta de la Comisión, primera lectura en Parlamento y Consejo, segunda lectura con plazos de tres meses, y si hay desacuerdo, **Comité de Conciliación** con seis semanas para un texto conjunto. En los procedimientos **especiales**, una de las dos instituciones decide y la otra es consultada o aprueba.
+Los reglamentos entran en vigor en la fecha que fijan o, si no dicen nada, a los **veinte días** de publicarse en el Diario Oficial.
+# Recursos: qué se usa en cada caso
+- Un Estado no transpone una directiva: **recurso por incumplimiento**, normalmente de la Comisión. Si persiste, multa a tanto alzado o coercitiva.
+- Un reglamento vulnera los tratados: **recurso de anulación**, en **dos meses**.
+- Una institución no actúa cuando debe: **recurso por omisión**.
+- Un juez español duda sobre cómo interpretar una norma europea: **cuestión prejudicial**; es obligatoria si su decisión no admite recurso.
+- Una institución causa daños: **recurso de indemnización**, con prescripción de cinco años.
+# Libertades, euro y Schengen
+Cuatro libertades del mercado interior: **mercancías, personas, servicios y capitales**.
+**Ciudadanía de la Unión**: la tiene quien posee la nacionalidad de un Estado miembro; se **añade** a la nacional. Derechos: circular y residir, votar y ser elegido en municipales y europeas donde se resida, protección diplomática y consular de otro Estado, petición, Defensor del Pueblo Europeo y dirigirse a las instituciones en una lengua oficial. **Iniciativa ciudadana**: un millón de firmas de al menos **una cuarta parte** de los Estados.
+**Euro**: circulación de billetes y monedas desde el **1 de enero de 2002**. Croacia lo adoptó en 2023 y **Bulgaria** el 1 de enero de 2026: son **21** Estados. Dinamarca tiene cláusula de exclusión.
+**Schengen**: supresión de controles en fronteras interiores. Participan 29 países; de la Unión no están **Irlanda** ni **Chipre**. La Comisión dio por preparado a Chipre en diciembre de 2026 y falta la decisión unánime del Consejo: compruébalo antes del examen. Forman parte cuatro no miembros: Islandia, Liechtenstein, Noruega y Suiza.
+# España en la Unión
+El **artículo 93 CE** permite ceder competencias por **ley orgánica**. La **Representación Permanente** (REPER) actúa en Bruselas. Las comunidades participan por la Conferencia para Asuntos Relacionados con la Unión Europea y en formaciones del Consejo. La **Comisión Mixta** Congreso-Senado para la Unión Europea controla la subsidiariedad.
+**Presupuesto**: marco financiero plurianual, de al menos cinco años y en la práctica siete (2021-2027), aprobado por el Consejo por unanimidad con aprobación del Parlamento. Recursos: aduanas, IVA, renta nacional bruta y plásticos no reciclados. **NextGenerationEU** añadió financiación extraordinaria tras la pandemia; su mecanismo central, el de Recuperación y Resiliencia, terminó en **2026**.
+> Lisboa está en vigor desde el 1 de diciembre de 2009.
+> Mayoría cualificada: 55 % de Estados y 65 % de población.
+> Reglamento, aplicación directa; directiva, transposición.
+> Consejo Europeo no es Consejo ni Consejo de Europa.
+> Cuestión prejudicial: la plantea el juez nacional.
+> El Tribunal de Cuentas Europeo no juzga.
+@@ pj
+# Título VI de la Constitución, artículo por artículo
+- **117**: la justicia emana del pueblo y se administra en nombre del Rey por jueces y magistrados **independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley**. Exclusividad y **unidad jurisdiccional**. Se prohíben los **tribunales de excepción**. La jurisdicción militar se limita al ámbito castrense y al estado de sitio.
+- **118**: obligación de cumplir las sentencias y de colaborar.
+- **119**: justicia **gratuita** cuando lo disponga la ley y, en todo caso, para quien acredite insuficiencia de recursos.
+- **120**: actuaciones públicas, con excepciones; procedimiento predominantemente **oral**, sobre todo en lo criminal; sentencias **motivadas** y pronunciadas en audiencia pública.
+- **121**: indemnización a cargo del **Estado** por **error judicial** y por funcionamiento anormal de la Administración de Justicia.
+- **122**: ley orgánica del Poder Judicial y Consejo General. **123**: Tribunal Supremo. **124**: Ministerio Fiscal. **125**: acción popular, **Jurado** y tribunales consuetudinarios. **126**: policía judicial. **127**: incompatibilidades y prohibición de pertenecer a partidos y sindicatos.
+# Consejo General del Poder Judicial
+Es el **órgano de gobierno** de los jueces y **no juzga**. Lo forman el Presidente del Tribunal Supremo, que lo preside, y **veinte vocales** nombrados por el Rey por **cinco años**: **doce** entre jueces y magistrados, y **ocho** entre abogados y juristas de reconocida competencia con más de **quince años** de ejercicio. De los ocho, cuatro a propuesta del Congreso y cuatro del Senado, por mayoría de **tres quintos**. La forma de elegir a los doce la fija la ley orgánica: hoy los eligen también las Cámaras, seis cada una, con la misma mayoría.
+Funciones: nombramientos, ascensos, inspección y **régimen disciplinario**; informes sobre anteproyectos; propuesta de **dos** magistrados del Tribunal Constitucional y del Presidente del Tribunal Supremo; ser oído antes del nombramiento del Fiscal General del Estado.
+Órganos: Pleno, Presidencia, Comisión Permanente, Comisión Disciplinaria, Comisión de Igualdad y otras. Sus actos en Pleno se recurren ante la **Sala Tercera** del Tribunal Supremo.
+# Cinco órdenes jurisdiccionales
+- **Civil**: familia, contratos, herencias, consumo y todo lo no atribuido a otro orden. Es el residual.
+- **Penal**: delitos.
+- **Contencioso-administrativo**: actos y reglamentos de la Administración y su responsabilidad patrimonial.
+- **Social**: contratos de trabajo, convenios, conflictos colectivos y Seguridad Social.
+- **Militar**: delitos y disciplina en el ámbito castrense.
+Las **cuestiones prejudiciales** permiten a un orden resolver, solo a esos efectos, un asunto ajeno, con salvedad de la prejudicialidad penal. Los **conflictos de jurisdicción** entre tribunales y Administración los resuelve el Tribunal de Conflictos de Jurisdicción; los de **competencia**, entre órganos de distinto orden, la Sala especial del Supremo.
+# De arriba abajo
+**Tribunal Supremo**: sede en Madrid, jurisdicción en toda España y superior en todos los órdenes, salvo en **garantías constitucionales**. Cinco salas: Primera, Civil; Segunda, Penal; Tercera, Contencioso; Cuarta, Social; Quinta, Militar. Resuelve la **casación**, la revisión y las causas contra aforados.
+**Audiencia Nacional**: sede en Madrid y jurisdicción en toda España. Salas de Apelación, Penal, Contencioso y Social. Terrorismo, narcotráfico organizado, delitos contra la Corona, extradiciones y actos de ministros y secretarios de Estado en los casos que fija la ley.
+**Tribunales Superiores de Justicia**: culminan la organización judicial en cada comunidad. Salas de lo Civil y Penal, Contencioso y Social.
+**Audiencias Provinciales**: civil y penal; enjuician delitos castigados con pena superior a **cinco años** y resuelven apelaciones. En ellas funciona, por regla general, el **Tribunal del Jurado**: nueve jurados y un magistrado que lo preside.
+**Tribunales de Instancia**: la **LO 1/2025** transformó los antiguos juzgados. Hay uno por **partido judicial**, con secciones: Civil, de Instrucción o única de ambas, Familia, Mercantil, **Violencia sobre la Mujer**, Violencia contra la Infancia, Penal, Menores, Vigilancia Penitenciaria, Contencioso y Social. El **Tribunal Central de Instancia**, en Madrid, reúne a los antiguos juzgados centrales. En los municipios, los **jueces de paz** conviven con las nuevas **Oficinas de Justicia**.
+Cambio de vocabulario útil para el examen: donde un test antiguo dice «juzgado de primera instancia», hoy es la **sección civil** de un tribunal de instancia.
+# Quién trabaja en la Justicia
+- **Jueces y magistrados**: carrera única con tres categorías: juez, magistrado y magistrado del Tribunal Supremo. Se ingresa por oposición; hay turnos para juristas.
+- **Letrados de la Administración de Justicia**: fe pública judicial, impulso del proceso y dirección de la oficina. Antes se llamaban secretarios judiciales. Dependen del Ministerio de Justicia.
+- **Cuerpos generales**: Gestión Procesal, Tramitación Procesal y Auxilio Judicial. **Especiales**: médicos forenses, facultativos y técnicos del Instituto Nacional de Toxicología.
+- **Colaboran**: abogados (defensa), procuradores (representación), graduados sociales y **policía judicial**.
+# Ministerio Fiscal
+Promueve la acción de la justicia en defensa de la **legalidad**, de los derechos de los ciudadanos y del **interés público tutelado por la ley**, y vela por la independencia de los tribunales. Actúa con cuatro principios: **unidad de actuación y dependencia jerárquica**, **legalidad e imparcialidad**. No integra el Poder Judicial en sentido estricto.
+El **Fiscal General del Estado** lo nombra el Rey a propuesta del **Gobierno**, oído el Consejo General. Debe ser jurista de reconocido prestigio con más de quince años de ejercicio. Mandato de **cuatro años**; cesa también cuando cesa el Gobierno que lo propuso.
+Pregunta trampa: los jueces no reciben instrucciones de nadie sobre cómo juzgar; los fiscales sí tienen dependencia jerárquica.
+# Garantías del ciudadano
+**Artículo 24 CE**: tutela judicial efectiva sin indefensión; juez ordinario predeterminado por la ley; defensa y asistencia de letrado; ser informado de la acusación; proceso público **sin dilaciones indebidas**; medios de prueba; no declarar contra sí mismo; **presunción de inocencia**.
+**Artículo 17**: detención máxima de **72 horas**. **Habeas corpus**: pide la puesta inmediata a disposición judicial de una persona detenida ilegalmente. **Asistencia jurídica gratuita**: Ley 1/1996.
+**Recurso de amparo**: protege los derechos de los artículos **14 a 29** y la objeción de conciencia del 30.2. Va al Tribunal Constitucional, que **no forma parte del Poder Judicial**.
+# Practicar con enunciados
+- «El Tribunal Constitucional es el órgano superior del Poder Judicial». Falso: lo es el **Supremo**, salvo en garantías constitucionales.
+- «El Consejo General revisa sentencias». Falso: las revisan los tribunales por vía de recurso.
+- «Una persona reclama porque un juez la mantuvo en prisión por error». Indemniza el **Estado**, artículo 121.
+- «Un funcionario discute una sanción». Orden **contencioso-administrativo**. «Un laboral de la Administración discute su despido». Orden **social**.
+- «El Ministerio Fiscal es autónomo y no jerárquico». Falso.
+> Veinte vocales y un presidente, cinco años.
+> El Consejo gobierna; no juzga.
+> Supremo: Civil, Penal, Contencioso, Social y Militar.
+> Desde 2025, tribunales de instancia con secciones.
+> Error judicial: responde el Estado.
+@@ age
+# Estructura en un esquema
+- **Superiores**: ministros y **secretarios de Estado**.
+- **Directivos**: subsecretarios y secretarios generales; secretarios generales técnicos y directores generales; **subdirectores generales**.
+- En la **Administración territorial**: el **Delegado del Gobierno** es órgano directivo con rango de **subsecretario**; el **subdelegado**, con nivel de **subdirector general**.
+- En el **exterior**: embajadores y representantes permanentes.
+**Altos cargos** son todos los superiores y directivos **excepto** los subdirectores generales y asimilados. Es una de las preguntas más repetidas.
+Todos los demás órganos dependen de alguno superior o directivo. Los **estatutos** de los organismos determinan cuáles de sus órganos son directivos.
+# Qué hace cada uno
+- **Ministro**: dirige el departamento, ejerce la potestad reglamentaria, fija objetivos, aprueba propuestas de gasto, celebra contratos y convenios, resuelve recursos y mantiene relación con las comunidades.
+- **Secretario de Estado**: responde de un sector de actividad, representa al ministerio por delegación y dirige las direcciones generales a su cargo.
+- **Subsecretario**: representación ordinaria, **servicios comunes**, asesoramiento, personal, presupuesto y responsabilidad jurídica. Existe en todos los ministerios.
+- **Secretario general**: categoría de subsecretario; se crea para un sector concreto cuando se prevé.
+- **Secretario general técnico**: bajo la dependencia del subsecretario; producción normativa, asistencia jurídica y publicaciones. Categoría de director general.
+- **Director general**: gestiona una o varias áreas homogéneas.
+- **Subdirector general**: ejecuta proyectos y gestiona de forma ordinaria. Lo nombra por **libre designación** el ministro, el secretario de Estado o el subsecretario entre funcionarios de carrera del subgrupo **A1**.
+Nombramientos: ministros, por el Rey a propuesta del Presidente. Secretarios de Estado, subsecretarios, secretarios generales, secretarios generales técnicos, directores generales y delegados, por **real decreto del Consejo de Ministros**.
+Subsecretarios, secretarios generales técnicos y directores generales se eligen, en general, entre funcionarios de carrera del subgrupo A1. En las direcciones generales caben excepciones que fija el real decreto de estructura.
+# Crear y modificar órganos
+- Número, denominación y ámbito de **ministerios y secretarías de Estado**: **real decreto del Presidente** del Gobierno.
+- Subsecretarías, secretarías generales, secretarías generales técnicas, direcciones generales y **subdirecciones generales**: **real decreto del Consejo de Ministros**, a iniciativa del ministro y a propuesta del de la función pública.
+- Órganos inferiores a subdirección general: **orden ministerial**.
+- Unidades que no son órganos: **relación de puestos de trabajo**.
+Crear un órgano exige fijar su forma de integración y dependencia, delimitar funciones y **dotar créditos**. No se pueden crear órganos que dupliquen otros sin suprimir o restringir los anteriores.
+# Delegaciones y subdelegaciones
+Hay un **Delegado del Gobierno en cada comunidad**, con sede donde radique el gobierno autonómico salvo decisión distinta, y uno en Ceuta y otro en Melilla. Según el artículo 72 de la Ley 40/2015, depende orgánicamente del **Presidente del Gobierno** y funcionalmente del **ministerio competente** en cada materia. (El artículo 69 adscribe las delegaciones a un ministerio, y la doctrina señala esa discordancia: en un test, manda el artículo que cite el enunciado). Dirige la Administración estatal en el territorio, la coordina con la autonómica y local, protege derechos y libertades y **dirige a las Fuerzas y Cuerpos de Seguridad del Estado**, por medio de los subdelegados.
+**Subdelegado**: uno en **cada provincia**; en comunidades uniprovinciales, solo si hay circunstancias que lo justifiquen. Lo nombra el **Delegado** por libre designación entre funcionarios A1.
+**Director insular**: en las islas que se determinen; lo nombra el Delegado entre funcionarios del subgrupo **A1** (art. 70).
+**Servicios integrados** en las delegaciones y servicios **no integrados**, que dependen de su ministerio, como los de Defensa, Hacienda o Seguridad Social. La **Comisión Territorial de Asistencia al Delegado** coordina en las comunidades pluriprovinciales.
+# Competencia: seis figuras y sus reglas
+- **Desconcentración**: traslada **titularidad y ejercicio** a un órgano dependiente, por norma.
+- **Delegación**: traslada el **ejercicio**. Se publica, es revocable y los actos se entienden dictados por el **delegante**. No se delegan las relaciones con la Jefatura del Estado o la Presidencia, los reglamentos ni los recursos contra actos del propio órgano que se delegaría para resolverlos. Como regla, no cabe **subdelegar**.
+- **Avocación**: un órgano superior asume un asunto concreto. Acuerdo **motivado** y notificado antes de la resolución. No admite recurso propio, aunque puede impugnarse en el que se interponga contra la resolución.
+- **Encomienda de gestión**: actividades materiales o técnicas; no cambia la titularidad.
+- **Delegación de firma**: solo la firma; no altera la competencia y **no se publica**.
+- **Suplencia**: por vacante, ausencia, enfermedad, abstención o recusación. No altera la competencia ni exige publicación.
+Caso: el director general firma «por delegación del subsecretario». El acto es, a efectos legales, **del subsecretario**. Si el subsecretario agota la vía administrativa, el acto también la agota.
+# Órganos colegiados
+Secretario: miembro del órgano o empleado público. Para constituirse en primera convocatoria hacen falta **presidente y secretario**, o quienes los suplan, y **la mitad** al menos de los miembros. Se admiten sesiones y votos **a distancia**.
+Acuerdos por **mayoría de votos**. No puede tratarse un asunto fuera del orden del día salvo que asistan **todos** los miembros y se declare urgente por mayoría. Quienes votan en contra o se abstienen quedan **exentos de responsabilidad**. Quien discrepe puede formular **voto particular** en **dos días**. El **acta** la redacta el secretario con asistentes, orden del día, lugar, tiempo, puntos de debate y acuerdos.
+Los empleados públicos que son miembros por su cargo **no pueden abstenerse** en las votaciones.
+# Sector público institucional
+- **Organismos públicos**: **autónomos** (derecho administrativo, funciones propias de la Administración: fomento, prestación, producción de bienes de interés público susceptibles de contraprestación) y **entidades públicas empresariales** (derecho privado, financiación mayoritaria con ingresos de mercado). Las **agencias estatales** se recuperaron como categoría en 2020 y trabajan con **contrato plurianual de gestión**.
+- **Autoridades administrativas independientes**: CNMC, AEPD, Consejo de Transparencia, Consejo de Seguridad Nuclear y otras.
+- **Sociedades mercantiles estatales**: capital público directo o indirecto **superior al 50 %**.
+- **Consorcios**: varias administraciones; adscritos a una de ellas.
+- **Fundaciones del sector público estatal**. **Fondos sin personalidad jurídica**. **Universidades públicas no transferidas**.
+Crear un organismo público estatal exige **ley**. Los estatutos se aprueban por real decreto. El **Inventario de Entidades del Sector Público** (INVENTE) los registra: la inscripción debe pedirse en **30 días hábiles** desde el hecho inscribible.
+# Relaciones entre Administraciones
+Principios: lealtad institucional, colaboración, cooperación, coordinación, eficiencia, solidaridad e igualdad de derechos.
+- **Conferencia de Presidentes**: Presidente del Gobierno y presidentes de comunidades y de Ceuta y Melilla.
+- **Conferencia Sectorial**: un ministro y los consejeros del ramo. **Acuerdos**, obligatorios salvo para quien vote en contra (y para todos si el Estado ejerce funciones de coordinación), y **recomendaciones**.
+- **Comisión Bilateral de Cooperación** y **Comisiones Territoriales de Coordinación**.
+El **deber de colaboración** obliga a asistir a otra Administración, salvo falta de facultades, falta de medios o perjuicio grave.
+# Consejo de Estado y otros
+**Consejo de Estado**: supremo órgano **consultivo** del Gobierno (art. 107 CE; LO 3/1980). Dictámenes preceptivos cuando la ley lo dice y, en general, **no vinculantes**. **Consejo Económico y Social**: consultivo en materia socioeconómica y laboral. **Abogacía del Estado**: asesora y defiende. **IGAE**: control interno. **Tribunal de Cuentas**: control externo, dependiente de las Cortes. **Inspecciones de servicios**: vigilan el funcionamiento de cada ministerio.
+> Subdirector general: directivo, pero no alto cargo.
+> Ministerios y secretarías de Estado, por real decreto del Presidente.
+> El acto delegado es del delegante.
+> Delegado del Gobierno, rango de subsecretario; subdelegado, nivel de subdirector general.
+> Voto particular, en dos días.
+> Organismo público estatal: se crea por ley.
+@@ pge
+# Constitución y leyes que hay que situar
+- **Artículo 134 CE**: elabora el **Gobierno**; examinan, enmiendan y aprueban las **Cortes**. Carácter **anual**, incluyen la totalidad de gastos e ingresos del sector público estatal y el importe de los **beneficios fiscales**. El Gobierno los presenta al Congreso al menos **tres meses antes** de que expiren los anteriores. Si no se aprueban antes del primer día del ejercicio, se **prorrogan** automáticamente. La ley de presupuestos **no puede crear tributos**; puede modificarlos si una ley tributaria sustantiva lo prevé. Las enmiendas que aumenten créditos o reduzcan ingresos necesitan la **conformidad del Gobierno**.
+- **Artículo 135 CE**: estabilidad. El pago de la **deuda** goza de **prioridad absoluta**.
+- **Artículo 133**: la potestad originaria para establecer tributos es del Estado, mediante ley. **Artículo 136**: Tribunal de Cuentas.
+- **Ley 47/2003**, General Presupuestaria. **LO 2/2012**, de Estabilidad. **Ley 38/2003**, de Subvenciones.
+# Principios con su excepción
+- **Anualidad**: ejercicio igual a año natural. Excepción: gastos **plurianuales**, hasta cuatro ejercicios como regla, con porcentajes sobre el crédito inicial: **70 %** el primer año siguiente, **60 %** el segundo y **50 %** el tercero y el cuarto.
+- **Especialidad cualitativa**: el crédito se gasta en su finalidad. Excepción: transferencias. **Cuantitativa**: no se compromete más que lo autorizado; lo contrario es **nulo de pleno derecho**. Excepción: créditos ampliables. **Temporal**: gastos del propio año. Excepción: incorporaciones.
+- **Unidad**: un solo presupuesto. **Universalidad**: todo dentro. **Presupuesto bruto**: sin compensar ingresos y gastos. **No afectación**: los ingresos financian el conjunto de gastos, salvo ley.
+- **Equilibrio**: hoy, estabilidad presupuestaria.
+# Clasificaciones
+**Orgánica**: quién gasta (sección, servicio). **Por programas**: para qué. **Económica**: en qué.
+Gastos por capítulos: **1** personal; **2** corrientes en bienes y servicios; **3** financieros; **4** transferencias corrientes; **5** fondo de contingencia; **6** inversiones reales; **7** transferencias de capital; **8** activos financieros; **9** pasivos financieros.
+Corrientes, del 1 al 4; de capital, 6 y 7; financieras, 8 y 9. El 1 a 7 son operaciones **no financieras**.
+Ingresos: **1** impuestos directos y cotizaciones; **2** impuestos indirectos; **3** tasas y otros ingresos; **4** transferencias corrientes; **5** ingresos patrimoniales; **6** enajenación de inversiones reales; **7** transferencias de capital; **8** y **9** activos y pasivos financieros.
+Ejemplo de lectura: `24.05.332B.226.06`. Sección 24, servicio 05, programa 332B, y concepto y subconcepto económico 226.06, reuniones y conferencias, dentro del capítulo 2.
+**Vinculación**: nivel al que obliga el crédito. Según el artículo 43 de la LGP, los créditos del Estado se especifican a nivel de **concepto**, salvo **personal** y **gastos corrientes en bienes y servicios**, a nivel de **artículo**, e **inversiones reales**, a nivel de **capítulo**. Algunos, como las atenciones protocolarias, vinculan con el detalle que figure en el presupuesto. Dentro de la vinculación no hace falta modificación.
+# Modificaciones: quién y cuándo
+- **Transferencias**: entre créditos. No pueden salir de créditos para transferencias nominativas a otros fines libremente, ni de operaciones de capital a corrientes salvo excepciones.
+- **Generaciones**: por ingresos efectivos, como ventas de bienes, aportaciones o reembolsos.
+- **Ampliaciones**: créditos que la ley enumera, por ejemplo obligaciones de deuda.
+- **Créditos extraordinarios y suplementos**: gasto que no puede demorarse. El Consejo de Ministros autoriza algunos con cargo al **Fondo de Contingencia**; si no, hace falta **ley**.
+- **Incorporaciones**: remanentes que permita la ley.
+- **Fondo de Contingencia**: **2 %** del gasto no financiero del Estado, para necesidades **inaplazables, no discrecionales** y no previstas.
+Autorizan, según el caso, el Gobierno, el Ministro de Hacienda, los ministros y los presidentes de organismos.
+# Del gasto al pago
+- **A**, autorización: se decide gastar una cantidad, cierta o aproximada. No afecta a terceros.
+- **D**, compromiso: se acuerda con un tercero. Vincula a la Hacienda.
+- **O**, reconocimiento de la obligación: se acredita la prestación hecha. Es la obligación exigible.
+- **K**, propuesta de pago. **P**, ordenación del pago, que corresponde al Director General del Tesoro. Después, **pago material**.
+Documentos contables: RC (retención de crédito), A, D, O, K y combinados **AD** y **ADO**. Un contrato menor suele usar **ADO**.
+Caso: licitas portátiles por 100.000 €. Al aprobar el expediente, A por 100.000. Se adjudica por 90.000: D por 90.000, y los 10.000 restantes se liberan. Entregan la mitad: O por 45.000. Se paga: K y P por 45.000.
+**Prescripción**: **cuatro años**, tanto para reconocer o pagar obligaciones como para cobrar derechos.
+**Intereses de demora**: si la Administración no paga en tres meses desde la notificación de la resolución judicial o del reconocimiento, el acreedor puede reclamarlos por escrito. En contratos rige la ley de contratos: pago en 30 días.
+# Control en tres capas
+- **Interno**: la **IGAE**, mediante **función interventora** (previa, sobre cada acto), **control financiero permanente** (continuo, sobre la gestión) y **auditoría pública** (posterior).
+- **Externo**: **Tribunal de Cuentas**, supremo órgano fiscalizador. Doce consejeros, nueve años, seis por el Congreso y seis por el Senado con mayoría de tres quintos. Dos funciones: **fiscalización** y **enjuiciamiento contable**.
+- **Parlamentario**: las Cortes aprueban la **Cuenta General del Estado**. La IGAE la forma y la eleva al Gobierno, que la remite al Tribunal antes del **31 de octubre** del año siguiente.
+**Reparo**: disconformidad por escrito. **Suspende** la tramitación en caso de falta de crédito, gastos no fiscalizados u omisión de requisitos esenciales. Si hay discrepancia, resuelven la IGAE o, en último caso, el Consejo de Ministros.
+Están **exentos de fiscalización previa**, entre otros, los contratos menores y los gastos periódicos una vez intervenido el inicial.
+# Pagos especiales
+**Anticipo de caja fija**: provisión permanente, extrapresupuestaria, para gastos periódicos del capítulo 2, con límite del **7 %** de sus créditos y pagos individuales limitados. Se repone al justificar.
+**Pagos a justificar**: excepcionales, cuando los documentos no pueden aportarse antes. Se justifican en **tres meses**; seis si son en el extranjero o de expropiaciones. De forma excepcional se amplían a seis y doce.
+# Ingresos públicos
+**Tributos**: **impuestos** (sin contraprestación), **tasas** (uso del dominio público o servicio que no es voluntario o no presta el sector privado) y **contribuciones especiales** (beneficio por obras o servicios). El **precio público** no es tributo: el servicio es de solicitud voluntaria y también lo presta el sector privado.
+Ejemplo: renovar el DNI, **tasa**. Curso de idiomas municipal voluntario, **precio público**. Nueva acera que revaloriza fincas, **contribución especial**.
+**Derechos económicos**: se extinguen por pago, prescripción, compensación o condonación. El impago lleva a **apremio**, con recargos.
+# Practicar con enunciados
+- «La ley de presupuestos crea un impuesto nuevo». **Inconstitucional**.
+- «Falta crédito y se firma el contrato». **Nulo**, y puede haber responsabilidad.
+- «El presupuesto se presenta al Senado». Falso: al **Congreso**.
+- «Se compra software de uso indefinido». Suele ser capítulo **6**. «Se paga una suscripción anual». Capítulo **2**.
+- «Beca a un estudiante». Capítulo **4**. «Subvención a una empresa para comprar maquinaria». Capítulo **7**.
+> Plurianual: 70, 60, 50 y 50 por ciento.
+> Capítulo 5: Fondo de Contingencia, 2 %.
+> A, D, O, K y P.
+> Prescripción: cuatro años.
+> Interno, IGAE; externo, Tribunal de Cuentas.
+> Gastar sin crédito es nulo de pleno derecho.

@@ -1,0 +1,124 @@
+@@ II y III | Préstamo de equipos informáticos
+Un organismo desarrolla una aplicación web en Java para controlar el préstamo de equipos a su personal. La base de datos es relacional.
+Tablas (PK, clave principal; FK, foránea):
+- UNIDAD (id_unidad PK, nombre)
+- EMPLEADO (id_emp PK, nif único, nombre, id_unidad FK)
+- EQUIPO (id_equipo PK, num_serie único, tipo, precio)
+- PRESTAMO (id_prestamo PK, id_emp FK, id_equipo FK, f_salida, f_devolucion)
+Datos:
+- UNIDAD: 1 Registro, 2 Informática, 3 Archivo
+- EMPLEADO: 1 Ana, unidad 1; 2 Luis, unidad 2; 3 Eva, unidad 2; 4 Juan, unidad 1
+- EQUIPO: 10 portátil, 900; 11 portátil, 1.100; 12 monitor, 200; 13 tableta, 400
+- PRESTAMO: 1 (Ana, equipo 10, devuelto); 2 (Luis, equipo 11, sin devolver); 3 (Eva, equipo 12, sin devolver); 4 (Ana, equipo 13, devuelto); 5 (Luis, equipo 10, sin devolver)
+En los préstamos sin devolver, f_devolucion es NULL.
+? A lo largo del tiempo, ¿qué cardinalidad hay entre EMPLEADO y EQUIPO? || Varios a varios, resuelta con PRESTAMO || Uno a varios || Uno a uno || Varios a uno || Un empleado usa varios equipos y un equipo pasa por varios empleados.
+? ¿Qué atributo de EMPLEADO es clave candidata además de id_emp? || nif || nombre || id_unidad || La pareja nombre e id_unidad || Está declarado único e identifica a cada empleado.
+? ¿Qué condición selecciona los préstamos sin devolver? || f_devolucion IS NULL || f_devolucion = NULL || f_devolucion = '' || NOT f_devolucion || Comparar con = NULL nunca da verdadero.
+? ¿Qué devuelve SELECT COUNT(*) FROM PRESTAMO WHERE f_devolucion = NULL? || 0 || 3 || 5 || Un error de sintaxis || La comparación da un resultado desconocido y no selecciona filas.
+? ¿Qué devuelve SELECT COUNT(f_devolucion) FROM PRESTAMO? || 2 || 5 || 3 || 0 || Solo cuenta los valores no nulos: los préstamos 1 y 4.
+? Con EMPLEADO LEFT JOIN PRESTAMO agrupado por empleado y COUNT(id_prestamo), ¿qué aparece para Juan? || 0 || 1 || No aparece || NULL || Juan se conserva por el LEFT JOIN, y COUNT de una columna nula es 0.
+? ¿Cuántas filas devuelve UNIDAD LEFT JOIN EMPLEADO por id_unidad? || 5 || 4 || 3 || 12 || Dos de Registro, dos de Informática y una de Archivo con valores nulos.
+? ¿Qué devuelve SELECT AVG(precio) FROM EQUIPO WHERE tipo = 'portátil'? || 1.000 || 650 || 2.000 || 900 || Es la media de 900 y 1.100.
+? ¿Cuántos empleados devuelve SELECT id_emp FROM PRESTAMO GROUP BY id_emp HAVING COUNT(*) > 1? || 2 || 1 || 3 || 5 || Ana y Luis tienen dos préstamos cada uno.
+? Si se añade a EMPLEADO la columna nombre_unidad, ¿qué forma normal se incumple? || La tercera || La primera || La segunda || Ninguna || Depende de id_unidad, que no es clave: dependencia transitiva.
+? ¿Cómo se impide en la base de datos prestar un equipo que sigue fuera? || Con un disparador BEFORE INSERT que lo compruebe || Con la clave foránea id_equipo || Con un índice por f_salida || Con una vista de solo lectura || La clave foránea solo garantiza que el equipo existe.
+? La búsqueda por NIF concatena el texto del usuario en la consulta. ¿Cuál es la solución adecuada en Java? || Usar PreparedStatement con parámetros || Limitar el campo a nueve caracteres en el navegador || Cifrar la conexión con TLS || Ocultar los mensajes de error || Los parámetros separan los datos de la instrucción SQL.
+? Registrar la devolución actualiza PRESTAMO e inserta en un histórico. Si falla la segunda operación, se deshace la primera. ¿Qué propiedad lo garantiza? || Atomicidad || Aislamiento || Durabilidad || Consistencia de lectura || La transacción se ejecuta entera o no se ejecuta.
+? En UML, una Unidad agrupa empleados que pueden existir sin ella. ¿Qué relación es? || Agregación || Composición || Herencia || Realización || En la composición, las partes no sobreviven al todo.
+? Se quiere una única instancia que administre la configuración de la aplicación. ¿Qué patrón se aplica? || Singleton || Observer || Adapter || Strategy || Garantiza una sola instancia con un punto de acceso global.
+? En una API REST, ¿qué petición registra la devolución del préstamo 5 cambiando solo ese dato? || PATCH /prestamos/5 || GET /prestamos/5/devolver || POST /prestamos || DELETE /prestamos/5 || PATCH hace modificaciones parciales; GET no debe cambiar datos.
+? Se pide GET /prestamos/99 y ese préstamo no existe. ¿Qué código HTTP corresponde? || 404 || 500 || 401 || 204 || El recurso solicitado no se ha encontrado.
+? El formulario marca los errores solo poniendo el borde en rojo. ¿Qué problema de accesibilidad tiene? || Transmite la información únicamente con color || Le falta un mapa del sitio || Usa demasiadas etiquetas || No tiene versión de alto contraste || Hace falta también texto que identifique el error.
+? Se subió al repositorio compartido un cambio erróneo. ¿Qué orden lo deshace sin reescribir la historia? || git revert || git reset --hard || git commit --amend || git stash || Crea una confirmación nueva que invierte el cambio.
+? Un préstamo dura entre 1 y 30 días. ¿Qué valores prueban los límites? || 0, 1, 30 y 31 || 5, 10, 15 y 20 || 1, 15 y 30 || 30, 60 y 90 || El análisis de valores límite prueba justo dentro y justo fuera.
+@@ II y IV | Red y servidores de una sede
+Un organismo reorganiza la red de una sede. Dispone del rango 10.30.0.0/23 y lo reparte así:
+- VLAN 10, puestos: 10.30.0.0/25
+- VLAN 20, teléfonos IP: 10.30.0.128/26
+- VLAN 30, servidores: 10.30.0.192/27
+- VLAN 40, invitados: 10.30.1.0/25
+Otros datos:
+- Los conmutadores de planta se unen al conmutador central, que es de capa 3.
+- El servidor de ficheros usa Linux y tiene cuatro discos de 4 TB en RAID 5.
+- Copia completa los domingos a las 22:00 e incremental de lunes a sábado a las 22:00.
+- Los puestos usan Windows 11 y pertenecen a un dominio de Active Directory.
+- La web pública y el correo deben ser accesibles desde Internet.
+? ¿Cuántos equipos admite como máximo la VLAN 10? || 126 || 128 || 254 || 62 || Un /25 tiene 128 direcciones, menos la de red y la de difusión.
+? ¿Qué máscara corresponde a la VLAN 20? || 255.255.255.192 || 255.255.255.128 || 255.255.255.224 || 255.255.255.240 || Es un /26.
+? ¿Cuál es la dirección de difusión de la VLAN 30? || 10.30.0.223 || 10.30.0.224 || 10.30.0.255 || 10.30.0.222 || El /27 va de la 192 a la 223.
+? ¿Cuál es la primera dirección utilizable de la VLAN 20? || 10.30.0.129 || 10.30.0.128 || 10.30.0.130 || 10.30.0.127 || La 128 identifica a la propia subred.
+? ¿Cómo debe configurarse el enlace entre un conmutador de planta y el central para llevar varias VLAN? || Como troncal 802.1Q || Como puerto de acceso || Con 802.1X || Con PoE || El troncal etiqueta las tramas con su VLAN.
+? ¿Qué se necesita para que un puesto de la VLAN 10 acceda a un servidor de la VLAN 30? || Encaminamiento entre VLAN || Que ambos tengan la misma máscara || Un cable cruzado || Desactivar el árbol de expansión || Lo puede hacer el conmutador central de capa 3.
+? ¿Qué capacidad útil tiene el RAID 5 del servidor? || 12 TB || 16 TB || 8 TB || 4 TB || Se pierde la capacidad de un disco: (4 − 1) × 4.
+? Fallan dos discos a la vez en ese RAID 5. ¿Qué ocurre? || Se pierden los datos y hay que restaurar la copia || Sigue funcionando en modo degradado || Se reconstruye solo || Pierde rendimiento, pero no datos || RAID 5 solo tolera el fallo de un disco.
+? Si se cambiara a RAID 6 con los mismos discos, la capacidad útil sería: || 8 TB || 12 TB || 4 TB || 16 TB || Usa el equivalente a dos discos para la paridad.
+? El servidor falla un jueves a las 10:00. ¿Qué hay que restaurar? || La completa del domingo y las incrementales de lunes, martes y miércoles || Solo la incremental del miércoles || La completa y la incremental del miércoles || Todas las incrementales sin la completa || Cada incremental solo contiene los cambios desde la copia anterior.
+? ¿Qué permisos asigna chmod 640 a un archivo? || Lectura y escritura al propietario, lectura al grupo y nada al resto || Todo al propietario y lectura al resto || Lectura a todos || Escritura al grupo y lectura al resto || 6 es lectura y escritura, 4 es lectura y 0, ningún permiso.
+? ¿Qué orden muestra el espacio libre de los sistemas de archivos montados en un formato legible? || df -h || du -sh || free -h || ls -lh || du mide carpetas y free, la memoria.
+? ¿Qué línea de cron lanza la copia completa los domingos a las 22:00? || 0 22 * * 0 || 22 0 * * 0 || 0 22 0 * * || 0 22 * 0 * || El orden es minuto, hora, día del mes, mes y día de la semana.
+? Un puesto muestra la dirección 169.254.10.7. ¿Qué indica? || Que no ha recibido respuesta del servidor DHCP || Que está en la VLAN de invitados || Que tiene una IP pública || Que falla el DNS || Es una dirección automática de enlace local, APIPA.
+? Un puesto llega al servidor por su IP, pero no por su nombre. ¿Qué se revisa primero? || La configuración DNS || La puerta de enlace || El cable de red || La licencia de Windows || Si funciona por IP, el camino de red es correcto.
+? ¿Dónde conviene situar el servidor web público? || En una DMZ || En la VLAN de puestos || En la VLAN de teléfonos || Fuera del cortafuegos, sin filtrar || Así, si lo atacan, no queda dentro de la red interna.
+? ¿Qué puerto hay que abrir hacia la web pública para HTTPS sobre TCP? || 443 || 80 || 22 || 8443 || El 80 es el de HTTP sin cifrar.
+? ¿Cuál es la forma recomendable de administrar el servidor Linux a distancia? || SSH con clave pública || Telnet || FTP || Escritorio remoto sin cifrar || Telnet y FTP envían las credenciales sin cifrar.
+? ¿Qué herramienta aplica la misma configuración de seguridad a todos los puestos del dominio? || Directivas de grupo || El Administrador de tareas || El Visor de eventos || Restaurar sistema || Las GPO se vinculan a sitios, dominios y unidades organizativas.
+? ¿Qué estándar exige identificar al equipo o usuario antes de darle acceso por un puerto del conmutador? || 802.1X || 802.1Q || 802.3af || 802.1D || 802.1Q etiqueta VLAN, 802.3af alimenta por cable y 802.1D evita bucles.
+@@ II y III | Reserva de salas por Internet
+Un ministerio ofrece una aplicación web para reservar salas de reuniones. Tiene una parte cliente en JavaScript, un servicio REST y una base de datos relacional.
+Tablas (PK, clave principal; FK, foránea):
+- SALA (cod PK, nombre, aforo, planta)
+- USUARIO (id_usu PK, email único, nombre)
+- RESERVA (id_res PK, cod FK, id_usu FK, inicio, fin, estado)
+Datos:
+- SALA: A, 10 personas, planta 1; B, 20, planta 1; C, 50, planta 2; D, 6, planta 3
+- USUARIO: 1 Nora; 2 Iván; 3 Sara
+- RESERVA: 1 (A, Nora, confirmada); 2 (A, Iván, anulada); 3 (B, Nora, confirmada); 4 (C, Iván, confirmada); 5 (B, Nora, pendiente)
+Reglas: dos reservas confirmadas de una sala no pueden solaparse, y solo puede anular una reserva quien la hizo.
+? ¿Qué devuelve SELECT COUNT(DISTINCT cod) FROM RESERVA? || 3 || 5 || 4 || 2 || Aparecen las salas A, B y C.
+? ¿Qué sala devuelve SELECT cod FROM SALA WHERE cod NOT IN (SELECT cod FROM RESERVA)? || D || A || C || Ninguna || Es la única sin reservas.
+? ¿Cuántas filas devuelve SELECT planta, SUM(aforo) FROM SALA GROUP BY planta? || 3 || 4 || 1 || 2 || Una por cada planta distinta.
+? En esa consulta, ¿qué suma corresponde a la planta 1? || 30 || 20 || 86 || 15 || Son las salas A y B: 10 + 20.
+? ¿Quién tiene más reservas confirmadas? || Nora, con 2 || Iván, con 2 || Nora, con 3 || Sara, con 1 || Las reservas 1 y 3; la 5 está pendiente.
+? ¿Qué condición detecta que una reserva nueva (I, F) se solapa con otra existente? || inicio < F AND fin > I || inicio = I AND fin = F || inicio > F OR fin < I || inicio > I AND fin < F || Dos intervalos se cruzan si cada uno empieza antes de que termine el otro.
+? ¿Qué instrucción crea la columna estado con valores limitados? || CHECK (estado IN ('pendiente','confirmada','anulada')) || DEFAULT ('pendiente','confirmada','anulada') || UNIQUE (estado) || FOREIGN KEY (estado) || CHECK valida la condición en cada inserción o modificación.
+? ¿Qué método y ruta REST crean una reserva? || POST /reservas || GET /reservas/nueva || PUT /reservas || PATCH /reservas/crear || POST crea un recurso dentro de la colección.
+? ¿Qué código HTTP es el más adecuado al crearla con éxito? || 201 || 200 || 204 || 302 || 201 significa creado.
+? Iván, con sesión iniciada, intenta anular una reserva de Nora. ¿Qué código debe recibir? || 403 || 401 || 404 || 500 || Está identificado, pero no tiene permiso.
+? ¿Dónde es imprescindible comprobar que la reserva pertenece a quien la anula? || En el servidor || En el navegador, con JavaScript || En la hoja de estilos || En la URL || Lo que se comprueba solo en el cliente puede saltarse.
+? Un usuario guarda código JavaScript en el nombre de la reserva y se ejecuta al verla otros. ¿Qué ataque es? || XSS almacenado || Inyección SQL || CSRF || Denegación de servicio || Se evita codificando la salida según el contexto.
+? ¿Qué diferencia hay entre let y const en JavaScript? || const no permite reasignar la variable || let tiene ámbito de función || const impide modificar las propiedades de un objeto || let solo admite números || Ambas tienen ámbito de bloque; un objeto const sí puede cambiar por dentro.
+? ¿Qué formato intercambia normalmente este servicio con el cliente? || JSON || CSS || DTD || WSDL || WSDL describe servicios SOAP.
+? ¿Qué etiqueta HTML asocia un texto al campo de fecha? || label, con el atributo for || span, con el atributo name || p, con el atributo id || legend, con el atributo href || Así lo anuncian los lectores de pantalla.
+? En el modelo vista controlador, ¿qué parte contiene la regla de no solapar reservas? || El modelo || La vista || El controlador || La hoja de estilos || El modelo agrupa los datos y las reglas de negocio.
+? El diagrama UML que muestra los mensajes entre cliente, servicio y base de datos en orden temporal es el de: || Secuencia || Clases || Despliegue || Casos de uso || El tiempo avanza de arriba abajo.
+? ¿Qué prueba comprueba que el servicio REST y la base de datos funcionan juntos? || De integración || Unitaria || De regresión visual || De aceptación || Las unitarias prueban cada pieza aislada.
+? En Scrum, ¿quién ordena por valor la lista del producto? || El Product Owner || El Scrum Master || El equipo de desarrollo || El jefe de proyecto || Es responsable de maximizar el valor del producto.
+? ¿Qué práctica compila y prueba el proyecto cada vez que alguien sube cambios? || Integración continua || Control de cambios || Refactorización || Prototipado || Detecta pronto los errores de integración.
+@@ II y IV | Incidencias en el centro de proceso de datos
+Un organismo mantiene un pequeño centro de proceso de datos con esta infraestructura:
+- Tres servidores físicos con hipervisor de tipo 1, en clúster, y 20 máquinas virtuales
+- Cabina de discos en red SAN, con acceso iSCSI, y una unidad NAS para carpetas compartidas
+- Servidores Linux y Windows Server, un gestor de bases de datos PostgreSQL y un servidor de correo
+- Red de servidores 172.16.8.0/22, cortafuegos perimetral y VPN para el teletrabajo
+- SAI, dos equipos de climatización y extinción por gas
+Objetivos de continuidad del gestor de expedientes: RPO de 1 hora y RTO de 4 horas.
+? ¿Cuántas direcciones utilizables tiene la red 172.16.8.0/22? || 1.022 || 1.024 || 510 || 2.046 || Quedan 10 bits de equipo: 1.024 menos 2.
+? ¿Cuál es la dirección de difusión de esa red? || 172.16.11.255 || 172.16.8.255 || 172.16.12.255 || 172.16.15.255 || El bloque /22 abarca del 8 al 11 en el tercer octeto.
+? ¿Qué caracteriza a un hipervisor de tipo 1? || Se ejecuta directamente sobre el hardware || Se instala como programa en Windows 11 || Comparte el núcleo entre las máquinas || Solo admite un sistema invitado || El de tipo 2 funciona sobre un sistema operativo anfitrión.
+? Falla un servidor físico y sus máquinas arrancan solas en los otros dos. ¿Qué función actúa? || Alta disponibilidad del clúster || Instantánea || Migración en caliente || Aprovisionamiento ligero || La migración en caliente mueve máquinas encendidas entre servidores que funcionan.
+? ¿Qué diferencia a la SAN de la NAS? || La SAN ofrece bloques y la NAS, archivos || La SAN ofrece archivos y la NAS, objetos || La NAS exige fibra óptica || La SAN no usa red || Por eso el servidor ve el volumen de la SAN como un disco propio.
+? ¿Qué protocolo usa normalmente la NAS para compartir carpetas con los puestos Windows? || SMB || iSCSI || SNMP || LDAP || Con Linux es habitual NFS.
+? ¿Qué puerto TCP usa iSCSI por defecto? || 3260 || 445 || 5432 || 389 || 445 es SMB, 5432 PostgreSQL y 389 LDAP.
+? Un RPO de 1 hora obliga a: || Copiar o replicar los datos al menos cada hora || Recuperar el servicio en 1 hora || Probar el plan cada hora || Guardar las copias 1 hora || El RPO fija la pérdida máxima de datos admisible.
+? El servicio volvió a las 6 horas del fallo. ¿Qué objetivo se incumplió con seguridad? || El RTO || El RPO || Ninguno || Los dos || El RTO es de 4 horas; no se sabe cuántos datos se perdieron.
+? ¿Por qué una instantánea de una máquina virtual no sustituye a la copia de seguridad? || Suele depender del mismo almacenamiento || No guarda el estado de los discos || Solo funciona con la máquina apagada || Ocupa siempre lo mismo que el disco || Si se pierde la cabina, se pierde también la instantánea.
+? ¿Qué herramienta hace una copia lógica de una base de datos PostgreSQL? || pg_dump || mysqldump || expdp || robocopy || Se restaura con psql o pg_restore, según el formato.
+? Un servicio Linux no arranca. ¿Qué orden muestra su registro con systemd? || journalctl -u servicio || crontab -l || chmod +x servicio || ifconfig servicio || También ayuda systemctl status.
+? ¿Qué orden de PowerShell lista los servicios de un servidor Windows? || Get-Service || Get-Process || Get-Volume || Get-ADUser || Get-Process muestra los procesos en ejecución.
+? ¿Qué registro DNS indica los servidores que reciben el correo del dominio? || MX || A || PTR || CNAME || PTR sirve para la resolución inversa.
+? ¿Qué mecanismo publica en el DNS los servidores autorizados a enviar correo del dominio? || SPF || IMAP || STARTTLS || S/MIME || DKIM firma los mensajes y DMARC define la política.
+? Un teletrabajador debe acceder a aplicaciones internas cifrando todo el tráfico IP. ¿Qué usa? || Una VPN de acceso remoto || Un proxy inverso con HTTP || El puerto 3389 abierto a Internet || Una carpeta compartida pública || Conviene exigir además autenticación multifactor.
+? Se detecta un puesto cifrado por ransomware. ¿Cuál es la primera medida? || Aislarlo de la red || Formatearlo || Pagar el rescate || Restaurar todos los servidores || Se contiene la propagación y se conservan las pruebas.
+? ¿A qué CERT notifica sus incidentes una administración pública española? || CCN-CERT || INCIBE-CERT || ENISA || ESPDEF-CERT || INCIBE-CERT atiende a ciudadanos y empresas.
+? ¿Para qué sirve el SAI ante un corte eléctrico? || Mantener la alimentación hasta que arranque el grupo o se apague con orden || Producir electricidad varios días || Refrigerar la sala || Duplicar los servidores || Sus baterías ofrecen una autonomía limitada.
+? ¿Qué protocolo permite vigilar conmutadores y servidores leyendo variables de su MIB? || SNMP || SMTP || NTP || TFTP || La versión 3 añade autenticación y cifrado.

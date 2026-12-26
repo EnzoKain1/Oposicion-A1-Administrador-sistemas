@@ -1,0 +1,1386 @@
+## fuentes | ¿Qué caracteriza a %s? | ¿Qué norma o figura %s?
+la ley orgánica || exige mayoría absoluta del Congreso en una votación final sobre el conjunto
+la ley de bases || autoriza al Gobierno a elaborar un texto articulado
+el real decreto-ley || se dicta en caso de extraordinaria y urgente necesidad y se convalida en 30 días
+el decreto legislativo || contiene legislación delegada por las Cortes
+el reglamento || lo dicta el Gobierno y está subordinado a la ley
+la orden ministerial || la aprueba el titular de un ministerio
+la ley de armonización || fija principios para armonizar normas autonómicas por interés general
+la ley marco || permite a las comunidades dictar normas dentro de principios fijados por el Estado
+la costumbre || rige en defecto de ley aplicable si no es contraria a la moral o al orden público y está probada
+el principio general del Derecho || se aplica en defecto de ley y costumbre e informa todo el ordenamiento
+el tratado internacional || forma parte del ordenamiento interno tras su publicación oficial en España
+## fuentes | ¿Qué artículo de la Constitución regula %s? | ¿Qué regula el artículo %s de la Constitución?
+las leyes orgánicas || 81
+la delegación legislativa || 82
+los límites de las leyes de bases || 83
+el decreto-ley || 86
+la iniciativa legislativa || 87
+los proyectos de ley || 88
+la potestad reglamentaria del Gobierno || 97
+el control judicial de la potestad reglamentaria || 106
+la autorización de tratados por ley orgánica || 93
+el valor de los tratados publicados || 96
+la sanción y promulgación por el Rey || 91
+el referéndum consultivo || 92
+## recursos | Según la Ley 39/2015, ¿qué regula el artículo %s? | ¿Qué artículo de la Ley 39/2015 regula %s?
+47 || la nulidad de pleno derecho
+48 || la anulabilidad
+51 || la conservación de actos y trámites
+52 || la convalidación
+106 || la revisión de disposiciones y actos nulos
+107 || la declaración de lesividad de actos anulables
+109 || la revocación de actos y la rectificación de errores
+112 || el objeto y las clases de recursos
+117 || la suspensión de la ejecución
+121 || el objeto del recurso de alzada
+123 || el objeto y la naturaleza del recurso potestativo de reposición
+125 || el objeto y los plazos del recurso extraordinario de revisión
+## recursos | ¿Qué efecto o vía corresponde a %s? | ¿Qué supuesto da lugar a %s?
+un acto dictado por órgano manifiestamente incompetente por razón de la materia || la nulidad de pleno derecho
+un acto que infringe el ordenamiento sin causa de nulidad || la anulabilidad
+un error aritmético en una resolución || la rectificación en cualquier momento
+un acto favorable anulable que la Administración quiere eliminar || la declaración de lesividad e impugnación judicial
+un acto de gravamen que ya no conviene mantener || la revocación, dentro de sus límites legales
+un acto que no agota la vía administrativa || el recurso de alzada
+un acto que agota la vía administrativa || la reposición potestativa o el contencioso-administrativo
+un acto firme con un documento esencial aparecido después || el recurso extraordinario de revisión
+## resp | ¿Qué exige o significa %s en la responsabilidad patrimonial? | En la responsabilidad patrimonial, ¿qué concepto %s?
+el daño efectivo || pide una lesión real y no una mera expectativa
+el daño evaluable || pide que la lesión pueda valorarse económicamente
+el daño individualizado || pide que afecte a una persona o grupo concretos
+la antijuridicidad || supone que el particular no tiene el deber jurídico de soportar el daño
+el nexo causal || une el funcionamiento del servicio con la lesión
+la fuerza mayor || excluye la responsabilidad por ser un hecho externo e inevitable
+la acción de regreso || permite exigir al personal lo pagado si hubo dolo, culpa o negligencia graves
+el carácter objetivo || permite indemnizar aunque el servicio funcionara normalmente
+la reparación integral || busca dejar indemne a quien sufrió el daño
+la prescripción || extingue el derecho a reclamar al año
+## conv | ¿Qué rasgo define a %s? | ¿Qué figura %s?
+la encomienda de gestión || encarga tareas materiales o técnicas sin ceder la titularidad de la competencia
+la delegación de competencias || traslada el ejercicio y no la titularidad de la competencia
+el encargo a medio propio || exige control análogo y más del 80 % de actividad para quien lo controla
+el protocolo general de actuación || recoge intenciones sin compromisos jurídicos exigibles
+el convenio || crea compromisos jurídicos para un fin común
+el contrato || intercambia prestaciones a cambio de un precio
+la subvención || entrega dinero sin contraprestación directa y para un fin de interés público
+la concurrencia competitiva || compara las solicitudes y establece una prelación
+la concesión directa || otorga la ayuda sin comparar solicitudes, en casos tasados
+la orden de bases reguladoras || fija las reglas permanentes de la ayuda
+la Base de Datos Nacional de Subvenciones || publica y centraliza la información sobre ayudas públicas
+la sociedad de economía mixta || reúne capital público y privado en una misma empresa
+## lcsp | ¿Qué artículo de la Ley 9/2017 trata de %s? | ¿De qué trata el artículo %s de la Ley 9/2017?
+el contrato de obras || 13
+el contrato de suministro || 16
+el contrato de servicios || 17
+el recurso especial en materia de contratación || 44
+las prohibiciones de contratar || 71
+la revisión de precios || 103
+el expediente de los contratos menores || 118
+la tramitación urgente || 119
+la tramitación de emergencia || 120
+los criterios de adjudicación || 145
+el procedimiento abierto simplificado || 159
+el diálogo competitivo || 172
+## lcsp | ¿Qué caracteriza %s? | ¿Qué procedimiento o técnica %s?
+al procedimiento abierto || permite presentar oferta a cualquier empresa interesada, sin negociación
+al procedimiento restringido || selecciona primero a los candidatos que podrán presentar oferta
+al negociado sin publicidad || se reserva a casos tasados, como la exclusividad técnica
+al diálogo competitivo || desarrolla soluciones con los candidatos antes de pedir la oferta final
+a la asociación para la innovación || investiga y después compra un producto que no existe en el mercado
+al acuerdo marco || fija condiciones para contratos futuros con una o varias empresas
+al sistema dinámico de adquisición || es electrónico y admite nuevas empresas durante toda su vigencia
+al concurso de proyectos || obtiene planos o proyectos elegidos por un jurado
+a la división en lotes || es la regla general y no aplicarla debe justificarse
+a la consulta preliminar del mercado || recoge información de operadores antes de iniciar la licitación
+## pge | ¿Qué hace %s en la gestión presupuestaria? | En la gestión presupuestaria, ¿qué figura %s?
+la transferencia de crédito || traspasa dotaciones de un crédito a otro
+la generación de crédito || aumenta el crédito por ingresos no previstos o superiores
+la ampliación de crédito || eleva un crédito que la ley declara ampliable
+la incorporación de crédito || pasa al ejercicio siguiente ciertos remanentes
+el crédito extraordinario || atiende un gasto inaplazable para el que no hay crédito
+el suplemento de crédito || atiende un gasto inaplazable cuyo crédito existe y es insuficiente
+el anticipo de tesorería || permite pagar gastos inaplazables antes de tramitar la modificación
+la prórroga presupuestaria || extiende el presupuesto anterior si el nuevo no se aprueba antes del 1 de enero
+el anticipo de caja fija || provee fondos para gastos periódicos o repetitivos
+el pago a justificar || libra fondos cuando los documentos no pueden aportarse antes
+la función interventora || controla el acto antes de aprobarlo
+la auditoría pública || verifica la gestión después y de forma sistemática
+## fp | ¿Qué sistema o figura es %s? | ¿Qué figura de provisión o situación %s?
+el concurso || valora méritos y capacidades y es el procedimiento normal
+la libre designación || aprecia discrecionalmente la idoneidad para el puesto
+la comisión de servicios || cubre temporalmente un puesto vacante urgente
+la adscripción provisional || asigna un puesto de forma provisional tras un cese o supresión
+el servicio en otras Administraciones || corresponde a quien obtiene destino en otra Administración por provisión o transferencia
+la situación de servicios especiales || corresponde, por ejemplo, a quien es elegido diputado o miembro del Gobierno
+la excedencia voluntaria por interés particular || exige cinco años de servicios previos
+la excedencia por cuidado de familiares || dura hasta tres años y computa a efectos de trienios y carrera
+la suspensión firme || deriva de una condena penal o de una sanción disciplinaria
+la promoción interna || exige dos años en el subgrupo inferior y superar pruebas
+## fpd | ¿A qué corresponde %s según el TREBEP? | Según el TREBEP, ¿qué derecho, deber o falta %s?
+la inamovilidad || es un derecho exclusivo del funcionario de carrera
+la carrera horizontal || permite progresar de grado sin cambiar de puesto
+la carrera vertical || consiste en ascender en la estructura de puestos
+la evaluación del desempeño || mide la conducta profesional y los resultados
+el abandono del servicio || es una falta disciplinaria muy grave
+la separación del servicio || es la sanción máxima para el funcionario
+el apercibimiento || es la sanción más leve
+la suspensión provisional || es una medida cautelar de hasta seis meses en el procedimiento disciplinario
+la Mesa General de Negociación || trata las materias comunes de funcionarios, estatutarios y laborales
+el Delegado de Personal || representa en unidades de 6 a 49 funcionarios
+la Junta de Personal || representa en unidades con un censo mínimo de 50 funcionarios
+## infoadm | ¿Qué caracteriza a %s? | ¿Qué servicio o vía %s?
+la información general || se facilita sin acreditar interés ni identidad
+la información particular || se refiere al estado de un procedimiento y solo la recibe el interesado
+el teléfono 060 || ofrece información general de la AGE
+la queja || manifiesta insatisfacción con un servicio y no es un recurso
+la sugerencia || propone una mejora del servicio
+el derecho de petición || se ejerce ante los poderes públicos sobre materias de su competencia y tiene rango fundamental
+la solicitud de acceso a información pública || no exige motivación y se resuelve en un mes
+la reclamación ante el Consejo de Transparencia || es potestativa y previa al contencioso
+la reclamación al Defensor del Pueblo || no interrumpe los plazos de los recursos
+la carta de servicios || informa de los compromisos de calidad de un organismo
+el funcionario habilitado || identifica y firma en nombre de quien carece de medios electrónicos
+## atenc | ¿Qué apoyo o criterio es adecuado con %s? | ¿Con qué persona o situación es adecuado %s?
+una persona ciega || presentarse, hablarle directamente y ofrecer el brazo
+una persona sorda que lee los labios || mirarla de frente, con luz y sin taparse la boca
+una persona con discapacidad intelectual || usar frases cortas y lectura fácil sin infantilizar
+una persona en silla de ruedas || situarse a su altura y no tocar la silla sin permiso
+una persona que tartamudea || dejar que termine sin completar sus frases
+una persona muy enfadada || escuchar, mantener el tono y centrarse en la solución
+una persona sordociega || preguntar por su sistema de comunicación y su mediador
+una persona que no habla español || usar frases sencillas y servicios de traducción
+una persona mayor sin medios digitales || ofrecer asistencia por funcionario habilitado
+una llamada equivocada de unidad || transferirla con aviso y explicar el motivo
+## direc | ¿Qué estilo o técnica es %s? | ¿Qué estilo o técnica %s?
+la dirección por objetivos || acuerda metas y revisa resultados con cada responsable
+la delegación || encarga una tarea con autoridad y mantiene la responsabilidad última
+el liderazgo transformador || inspira con una visión y promueve el desarrollo del equipo
+el liderazgo transaccional || intercambia recompensas por cumplimiento
+el liderazgo situacional || adapta el estilo a la madurez del colaborador
+el estilo laissez-faire || deja hacer con mínima intervención
+el feedback 360 grados || recoge opiniones de superiores, iguales y colaboradores
+el mentoring || transmite experiencia de una persona sénior a otra
+el coaching || ayuda a alcanzar metas mediante preguntas
+el MAAN || es la mejor alternativa si la negociación fracasa
+la ZOPA || es el espacio donde el acuerdo resulta posible para ambas partes
+la mediación || usa a un tercero que ayuda sin imponer la solución
+## calid | ¿Qué enfoque representa %s? | ¿Qué enfoque o instrumento %s?
+la burocracia de Weber || se basa en normas, jerarquía, mérito e impersonalidad
+la nueva gestión pública || traslada técnicas de la empresa y mira resultados
+la gobernanza || coordina a gobiernos, sociedad y empresas en red
+el modelo CAF || es un marco de autoevaluación europeo pensado para el sector público
+el modelo EFQM || evalúa la excelencia con dirección, ejecución y resultados
+la norma ISO 9001 || fija requisitos certificables de un sistema de gestión de la calidad
+la norma ISO 9004 || orienta hacia el éxito sostenido y no es certificable
+la norma ISO 10002 || da directrices para tratar quejas
+el ciclo PDCA || planifica, hace, verifica y actúa
+el benchmarking || compara con las mejores prácticas
+la reingeniería || rediseña los procesos de forma radical
+el kaizen || mejora poco a poco y de manera continua
+## demo | ¿Qué se entiende por %s? | ¿Qué concepto demográfico o laboral %s?
+la población activa || reúne a ocupados y parados de 16 o más años
+la población inactiva || no trabaja ni busca empleo, como muchos estudiantes y jubilados
+el parado según la EPA || no tiene trabajo, lo busca activamente y está disponible
+el paro registrado || cuenta demandas inscritas en los servicios públicos de empleo
+la afiliación || cuenta altas en la Seguridad Social
+el desempleo estructural || nace del desajuste entre la oferta y la demanda de cualificaciones
+el desempleo friccional || surge mientras se cambia de trabajo
+el desempleo cíclico || aumenta en las recesiones
+el saldo vegetativo || es la diferencia entre nacimientos y defunciones
+el saldo migratorio || es la diferencia entre entradas y salidas de población
+el índice de fecundidad || estima los hijos por mujer
+la tasa de dependencia || compara la población en edad no laboral con la potencialmente activa
+## eco | ¿Qué es %s? | ¿Qué concepto económico %s?
+el producto interior bruto || suma el valor de los bienes y servicios finales producidos en un territorio
+la renta nacional bruta || mide lo que obtienen los residentes, dentro y fuera del país
+la inflación || es la subida generalizada y sostenida de los precios
+la inflación subyacente || excluye energía y alimentos no elaborados
+el déficit público || aparece cuando los gastos públicos superan a los ingresos de un año
+la deuda pública || acumula lo que deben las Administraciones
+la balanza por cuenta corriente || recoge comercio, rentas y transferencias con el exterior
+la política monetaria || la decide el Banco Central Europeo en la zona del euro
+la política fiscal || actúa mediante ingresos y gastos públicos
+la productividad || relaciona la producción con los recursos utilizados
+la prima de riesgo || compara la rentabilidad del bono español con la del alemán
+el valor añadido bruto || resta los consumos intermedios al valor de la producción
+## ticsoc | ¿Qué significa %s? | ¿Qué concepto %s?
+la brecha de acceso || separa a quienes tienen conexión y equipos de quienes no
+la brecha de uso || separa por habilidades y no por disponer de conexión
+la alfabetización digital || desarrolla capacidades para usar la tecnología con criterio
+la economía de plataforma || conecta oferta y demanda con un intermediario digital
+el efecto de red || hace más valioso un servicio cuantos más usuarios tiene
+el teletrabajo || es trabajo a distancia con uso exclusivo o prevalente de medios telemáticos
+la desconexión digital || protege el descanso fuera del horario de trabajo
+la inclusión digital || busca que nadie quede fuera por edad, renta o discapacidad
+la soberanía digital || reduce la dependencia de proveedores externos
+la huella digital || reúne el rastro de datos que deja una persona en la red
+la economía circular || prolonga la vida de los equipos y reutiliza materiales
+## mercado | ¿Qué es %s? | ¿Qué figura o principio %s?
+la declaración responsable || afirma bajo responsabilidad propia que se cumplen los requisitos
+la comunicación || informa a la Administración del inicio o cambio de una actividad
+la autorización || exige permiso previo para empezar
+el principio de necesidad || pide una razón de interés general para limitar una actividad
+el principio de proporcionalidad || pide el medio menos restrictivo para lograr el fin
+el principio de no discriminación || prohíbe distinguir por lugar de residencia o establecimiento
+la empresa emergente || es innovadora y joven y puede certificarla ENISA
+el capital semilla || financia las primeras fases de un proyecto
+el sandbox regulatorio || permite probar innovaciones bajo supervisión y con reglas controladas
+el Punto de Atención al Emprendedor || asesora y tramita la creación de empresas
+el sistema CIRCE || permite constituir empresas por medios electrónicos
+el DUE || reúne en un solo documento los trámites de constitución
+## si | ¿Qué es %s? | ¿Qué concepto de los sistemas de información %s?
+el dato || es una representación sin contexto
+la información || es dato con contexto y significado
+el conocimiento || combina información, experiencia y criterio para actuar
+la entropía de Shannon || mide la incertidumbre media de una fuente
+la redundancia || repite información y ayuda a detectar errores
+la retroalimentación || devuelve parte de la salida para ajustar el sistema
+la sinergia || hace que el conjunto valga más que la suma de sus partes
+la capacidad pico || es la carga máxima que el sistema debe soportar
+el rendimiento || cuenta el trabajo completado por unidad de tiempo
+la ley de Little || relaciona peticiones en curso, tasa de llegada y tiempo de estancia
+la ley de Amdahl || limita la mejora por la parte que no se puede paralelizar
+el coste total de propiedad || suma compra, uso, soporte y retirada
+## gobtic | ¿Qué es %s en el gobierno de las TIC? | En el gobierno de las TIC, ¿qué elemento %s?
+la cartera de proyectos || reúne las iniciativas y las prioriza según su valor
+la matriz RACI || indica quién ejecuta, responde, es consultado y es informado
+el catálogo de servicios || describe lo que TI ofrece y en qué condiciones
+la arquitectura empresarial || alinea negocio, datos, aplicaciones y tecnología
+el marco TOGAF || ofrece un método cíclico para desarrollar la arquitectura
+el análisis DAFO || cruza debilidades, amenazas, fortalezas y oportunidades
+el cuadro de mando integral || equilibra finanzas, clientes, procesos y aprendizaje
+el indicador adelantado || anticipa resultados futuros
+el indicador de resultado || mide lo ya conseguido
+la deuda técnica || es el coste futuro de soluciones rápidas de hoy
+la norma ISO/IEC 38500 || orienta al órgano de gobierno en el uso de las TI
+el modelo de madurez || sitúa a la organización en niveles de evolución
+## php | ¿Qué hace %s en PHP? | En PHP, ¿qué función, operador o elemento %s?
+password_hash() || genera un resumen seguro de la contraseña
+password_verify() || comprueba una contraseña frente a su resumen guardado
+htmlspecialchars() || convierte caracteres especiales para evitar XSS
+session_start() || inicia o reanuda la sesión
+json_encode() || convierte un valor en texto JSON
+explode() || divide una cadena en un array
+implode() || une los elementos de un array en una cadena
+count() || devuelve el número de elementos de un array
+el operador === || compara valor y tipo
+el operador ?? || devuelve el segundo valor si el primero no existe o es null
+$_POST || contiene los datos enviados en el cuerpo del formulario
+$_GET || contiene los parámetros de la URL
+require_once || incluye un archivo una sola vez y detiene la ejecución si falta
+## datos | ¿Qué es %s? | ¿Qué concepto de gobierno del dato %s?
+el linaje del dato || muestra el origen y las transformaciones de un dato
+el dato maestro || es la referencia única de una entidad compartida
+el metadato || describe a otro dato
+el catálogo de datos || permite encontrar y entender los conjuntos disponibles
+el propietario del dato || decide sobre su uso y responde de él
+el custodio técnico || opera y protege el sistema donde se guarda
+el lago de datos || guarda datos en bruto y aplica el esquema al leer
+el almacén de datos || integra datos depurados con el esquema definido al escribir
+el lakehouse || combina el almacenamiento abierto del lago con transacciones ACID
+la malla de datos || reparte la responsabilidad por dominios y trata el dato como producto
+el espacio de datos || comparte datos entre organizaciones con reglas y soberanía comunes
+la ontología || define conceptos y relaciones de un dominio
+## erp | ¿Qué es %s? | ¿Qué concepto %s?
+la parametrización || adapta el ERP con opciones, sin programar
+el desarrollo a medida || modifica el producto con código propio
+el módulo || cubre un área funcional del ERP
+la implantación big bang || cambia todo el sistema en una fecha
+la implantación por fases || incorpora áreas o sedes de forma escalonada
+el CRM operativo || automatiza ventas, campañas y atención
+el CRM analítico || estudia datos de clientes para segmentar y decidir
+el CRM colaborativo || coordina los canales de contacto
+el EDW || es el almacén corporativo que alimenta los informes
+la migración de datos || limpia y traslada la información al sistema nuevo
+la gestión del cambio || prepara a las personas para trabajar con el sistema nuevo
+## elearn | ¿Qué es %s? | ¿Qué concepto del aprendizaje electrónico %s?
+el LMS || gestiona cursos, alumnos, seguimiento y evaluación
+el LCMS || crea y administra contenidos formativos reutilizables
+el objeto de aprendizaje || es una unidad de contenido reutilizable con objetivo propio
+el aprendizaje combinado || mezcla sesiones presenciales y en línea
+el aula invertida || lleva la teoría a casa y la práctica al encuentro
+el MOOC || es un curso masivo, abierto y en línea
+el microaprendizaje || usa piezas muy breves con un solo objetivo
+la formación síncrona || reúne a docente y alumnos al mismo tiempo
+la formación asíncrona || permite estudiar en momentos distintos
+el almacén LRS || guarda registros de actividad xAPI
+Moodle || es una plataforma de aprendizaje de software libre
+el modelo ADDIE || analiza, diseña, desarrolla, implementa y evalúa
+## sig | ¿Qué es %s? | ¿Qué concepto geográfico %s?
+el modelo vectorial || representa con puntos, líneas y polígonos
+el modelo ráster || representa con una malla de celdas
+la topología || describe relaciones como vecindad y conexión
+la georreferenciación || asigna coordenadas reales a un objeto o imagen
+la geocodificación || convierte una dirección postal en coordenadas
+el buffer || crea una zona a una distancia dada de un objeto
+el ETRS89 || es el sistema de referencia oficial en la península, Ceuta, Melilla y Baleares
+el REGCAN95 || es el sistema de referencia oficial en Canarias
+la proyección UTM || divide la Tierra en 60 husos de 6 grados
+el shapefile || guarda capas vectoriales en varios archivos
+el GeoTIFF || guarda imágenes ráster con coordenadas
+PostGIS || añade tipos y consultas espaciales a PostgreSQL
+## ecom | ¿Qué es %s? | ¿Qué concepto del comercio o la factura electrónica %s?
+la pasarela de pago || conecta la tienda con la red que autoriza el cobro
+el TPV virtual || acepta tarjetas en una tienda en línea
+la tokenización || sustituye el número de tarjeta por un identificador sin valor fuera del sistema
+PCI DSS || fija requisitos de seguridad para tratar datos de tarjetas
+la autenticación reforzada || combina al menos dos factores de categorías distintas
+3-D Secure || autentica al titular ante el emisor en pagos con tarjeta
+Facturae || es el formato XML español de factura electrónica
+FACe || recibe las facturas dirigidas a la AGE y a las Administraciones adheridas
+el contracargo || devuelve el importe al titular tras una reclamación a su banco
+el carrito abandonado || es la compra iniciada que no llega a pagarse
+la tasa de conversión || relaciona compras y visitas
+el derecho de desistimiento || permite devolver una compra a distancia en 14 días naturales
+## img | ¿Qué es %s? | ¿Qué concepto de imagen o biometría %s?
+la profundidad de color || es el número de bits por píxel
+la resolución || son los puntos por pulgada de la digitalización
+la binarización || convierte la imagen a blanco y negro
+la corrección de inclinación || endereza el documento antes del reconocimiento
+TIFF || es un formato frecuente para copias maestras sin pérdida
+JPEG || comprime con pérdida y es adecuado para fotografías
+PNG || comprime sin pérdida y admite transparencia
+PDF/A || es la familia de PDF para conservación a largo plazo
+la tasa de falsa aceptación || mide cuántos impostores deja pasar un sistema biométrico
+la tasa de falso rechazo || mide cuántos usuarios legítimos rechaza un sistema biométrico
+la tasa de error igual || es el punto en que coinciden falsa aceptación y falso rechazo
+la prueba de vida || detecta fotos, máscaras o vídeos presentados al sensor
+## chain | ¿Qué es %s? | ¿Qué elemento de blockchain %s?
+el árbol de Merkle || resume muchas transacciones en una sola raíz de hash
+el nonce de minado || se modifica hasta cumplir la dificultad
+el bloque génesis || es el primero de la cadena
+la bifurcación dura || crea reglas incompatibles con las anteriores
+la bifurcación blanda || endurece las reglas y es compatible hacia atrás
+el oráculo || lleva datos externos a un contrato inteligente
+el ataque del 51 % || controla la mayoría del poder de consenso
+la cartera || guarda las claves que permiten firmar transacciones
+el token no fungible || representa un activo único
+el gas || mide el coste de ejecutar operaciones en Ethereum
+el canal de Hyperledger Fabric || separa los datos entre grupos de participantes
+la credencial verificable || prueba un atributo firmado por su emisor
+## bpmn | ¿Qué es %s en BPMN? | En BPMN, ¿qué elemento %s?
+el pool || representa a un participante
+el carril o lane || reparte actividades por rol dentro de un participante
+la compuerta exclusiva || elige un único camino
+la compuerta paralela || activa todos los caminos a la vez
+la compuerta inclusiva || activa uno o varios caminos según condiciones
+la compuerta basada en eventos || sigue el camino del suceso que ocurra antes
+el flujo de secuencia || ordena actividades dentro de un pool
+el flujo de mensaje || comunica pools distintos
+el evento temporizador || espera una fecha o un plazo
+el subproceso || agrupa actividades en una sola que puede desplegarse
+la tarea de usuario || la hace una persona con ayuda de un sistema
+la tarea de servicio || la ejecuta un sistema sin intervención humana
+## nofun | ¿Qué es %s? | ¿Qué concepto no funcional %s?
+la latencia || es el tiempo que tarda una petición
+el percentil 95 || es el valor que no supera el 95 % de las mediciones
+la prueba de carga || comprueba el comportamiento con el volumen previsto
+la prueba de estrés || busca el punto de rotura por encima de lo previsto
+la prueba de resistencia || mantiene la carga durante horas para detectar fugas
+la escalabilidad vertical || añade recursos a la misma máquina
+la escalabilidad horizontal || añade más máquinas
+la disponibilidad || es la proporción de tiempo en servicio
+el MTBF || es el tiempo medio entre fallos
+el MTTR || es el tiempo medio de reparación
+la seudonimización || separa la identidad de los datos y es reversible con información adicional
+la minimización || recoge solo los datos necesarios
+## conserv | ¿Qué es %s? | ¿Qué concepto de conservación o búsqueda %s?
+la migración || convierte documentos a un formato vigente
+la emulación || reproduce el entorno original para abrir documentos antiguos
+el resellado de tiempo || prolonga la validez probatoria de una firma
+el índice invertido || relaciona cada término con los documentos que lo contienen
+la precisión || es la parte de los resultados que es relevante
+la exhaustividad || es la parte de lo relevante que se ha recuperado
+la lematización || reduce las palabras a su forma de diccionario
+la palabra vacía || se descarta por aportar poco significado
+el tesauro || organiza términos con relaciones de jerarquía y equivalencia
+el calendario de conservación || fija plazos y destino de cada serie documental
+el paquete SIP || es el que entrega el productor en OAIS
+el paquete AIP || es el que se conserva en el archivo OAIS
+## itil | ¿Qué es %s? | ¿Qué práctica o concepto de servicio %s?
+la incidencia || es una interrupción o merma no planificada de un servicio
+el problema || es la causa de una o varias incidencias
+el error conocido || es un problema analizado y todavía sin resolver
+la solución temporal || reduce el impacto sin eliminar la causa
+la petición de servicio || solicita algo previsto y habitual
+el cambio estándar || está preautorizado y tiene bajo riesgo
+el cambio de emergencia || se tramita cuanto antes por su urgencia
+la CMDB || guarda elementos de configuración y sus relaciones
+el SLA || acuerda el nivel de servicio entre proveedor y cliente
+el OLA || acuerda el nivel de servicio entre grupos internos
+el contrato de soporte || compromete a un proveedor externo
+el centro de servicio || es el punto único de contacto con los usuarios
+## emerg | ¿Qué es %s? | ¿Qué tecnología o concepto %s?
+el gemelo digital || replica un objeto o proceso real con datos actualizados
+la computación en el borde || procesa cerca del lugar donde se generan los datos
+la realidad aumentada || superpone información digital al entorno real
+la realidad virtual || sumerge al usuario en un entorno artificial
+la fabricación aditiva || construye objetos capa a capa
+el cúbit || puede estar en superposición de estados
+el entrelazamiento || correlaciona los estados de partículas separadas
+la criptografía poscuántica || resiste ataques de ordenadores cuánticos y funciona en equipos clásicos
+la automatización robótica de procesos || imita acciones humanas sobre aplicaciones
+el ciclo de Gartner || representa expectativas y madurez de una tecnología
+LPWAN || conecta sensores a larga distancia con poco consumo
+la norma UNE 178104 || trata las plataformas de ciudad inteligente
+## acceso | ¿Qué es %s? | ¿Qué técnica o parámetro de acceso %s?
+FTTH || lleva la fibra hasta el hogar
+FTTN || lleva la fibra hasta un nodo y sigue por cobre
+HFC || combina fibra troncal con cable coaxial
+GPON || ofrece 2,5 Gb/s de bajada y 1,25 de subida compartidos
+XGS-PON || ofrece 10 Gb/s simétricos compartidos
+DOCSIS || normaliza los datos sobre redes de cable
+la vectorización || reduce la diafonía en pares de cobre
+el bucle local || une la casa del abonado con la central
+el acceso NEBA || permite a otros operadores usar la red de Telefónica a nivel mayorista
+el satélite de órbita baja || reduce la latencia frente al geoestacionario
+el acceso fijo inalámbrico || usa la red móvil para dar servicio en un lugar fijo
+## intranet | ¿Qué es %s? | ¿Qué elemento %s?
+la intranet || da servicio al personal de la organización
+la extranet || abre parte de los recursos a terceros autorizados
+el portal del empleado || reúne trámites y servicios de personal
+Funciona || es el portal del empleado público de la AGE
+la gestión del conocimiento || captura y comparte lo que sabe la organización
+la red SARA || interconecta las Administraciones públicas españolas
+TESTA || interconecta Administraciones europeas y sus instituciones
+el proxy inverso || recibe peticiones externas y las reenvía a servidores internos
+el gestor de contenidos || publica páginas sin programar
+el buscador corporativo || indexa documentos internos respetando permisos
+la DMZ || separa los servicios expuestos de la red interna
+## apps | ¿Qué es %s? | ¿Qué concepto del desarrollo móvil %s?
+la aplicación nativa || se escribe para un sistema y usa todas sus capacidades
+la aplicación híbrida || ejecuta código web dentro de un contenedor nativo
+la PWA || es una web instalable con service worker y manifiesto
+Kotlin || es el lenguaje preferente para Android
+Swift || es el lenguaje principal para iOS
+Flutter || usa Dart y dibuja su propia interfaz
+React Native || usa JavaScript y componentes nativos
+el formato AAB || se sube a Google Play para generar paquetes adaptados
+el formato IPA || empaqueta aplicaciones de iOS
+la notificación push || llega desde un servidor aunque la aplicación esté cerrada
+la firma de la aplicación || garantiza su origen e integridad
+la gestión MDM || administra dispositivos corporativos a distancia
+## cibernac | ¿Qué es %s? | ¿Qué órgano o concepto %s?
+el CCN || depende del CNI y emite las guías CCN-STIC
+el CCN-CERT || responde a incidentes del sector público
+INCIBE-CERT || atiende a ciudadanos y empresas privadas
+el Mando Conjunto del Ciberespacio || actúa en el ámbito de la defensa
+el Departamento de Seguridad Nacional || asesora a la Presidencia y coordina
+el Consejo Nacional de Ciberseguridad || apoya al Consejo de Seguridad Nacional en esta materia
+ENISA || es la agencia de ciberseguridad de la Unión Europea
+el SOC || vigila y responde a incidentes de forma continua
+el SIEM || centraliza y correlaciona registros
+la inteligencia de amenazas || estudia actores, técnicas e indicadores
+MITRE ATT&CK || cataloga tácticas y técnicas de los atacantes
+el 017 || es el teléfono de ayuda en ciberseguridad
+## contin | ¿Qué es %s? | ¿Qué concepto de continuidad %s?
+el RTO || es el tiempo máximo para recuperar el servicio
+el RPO || es la pérdida máxima de datos admitida en tiempo
+el MTPD || es el tiempo máximo que la organización tolera la interrupción
+el análisis de impacto || identifica procesos críticos y las consecuencias de pararlos
+el centro caliente || está listo para asumir el servicio en minutos
+el centro templado || tiene equipos y necesita restaurar datos
+el centro frío || dispone de espacio y energía, sin equipos preparados
+la copia inmutable || no puede modificarse ni borrarse durante un plazo
+la prueba de mesa || repasa el plan hablando sobre un escenario
+la conmutación por error || traslada el servicio al sistema de respaldo
+la vuelta atrás || devuelve el servicio al sistema principal
+la norma ISO 22301 || certifica sistemas de gestión de continuidad
+## telecom | ¿Qué es %s? | ¿Qué concepto de telecomunicaciones %s?
+el servicio universal || garantiza un conjunto de servicios a precio asequible en todo el territorio
+la portabilidad || permite conservar el número al cambiar de operador
+la neutralidad de la red || obliga a tratar el tráfico sin discriminación
+el operador con peso significativo || puede recibir obligaciones específicas de la CNMC
+el dominio público radioeléctrico || es el conjunto de frecuencias de titularidad estatal
+el operador móvil virtual || presta servicio sin red de radio propia
+la coubicación || comparte espacio e infraestructuras entre operadores
+el Registro de Operadores || recibe la notificación previa a prestar servicios
+el Código Europeo de las Comunicaciones Electrónicas || es la Directiva (UE) 2018/1972
+la Ley 11/2022 || es la Ley General de Telecomunicaciones
+el roaming || permite usar el móvil en otro país con el operador propio
+## +pert | ¿Qué es %s? | ¿Qué concepto de planificación %s?
+el camino crítico || es la secuencia más larga y fija la duración del proyecto
+la holgura total || es lo que puede retrasarse una tarea sin retrasar el proyecto
+la holgura libre || es lo que puede retrasarse sin retrasar a la tarea siguiente
+el diagrama de Gantt || representa tareas como barras sobre el calendario
+el hito || marca un punto importante y no tiene duración
+la dependencia fin-inicio || obliga a terminar una tarea antes de empezar otra
+la dependencia inicio-inicio || permite empezar una tarea cuando empieza la otra
+la EDT || descompone el alcance en paquetes de trabajo
+el crashing || añade recursos para acortar el plazo
+el fast tracking || solapa tareas que iban en serie
+el valor ganado || compara trabajo hecho, previsto y coste real
+la reserva de contingencia || cubre riesgos identificados
+## +viab | ¿Qué es %s? | ¿Qué criterio o concepto económico %s?
+el VAN || actualiza los flujos futuros y resta la inversión
+la TIR || es la tasa que hace cero el valor actual neto
+el plazo de recuperación || es el tiempo en que se recupera la inversión
+el ROI || divide el beneficio neto entre la inversión
+el TCO || incluye todos los costes durante la vida del bien
+el coste de oportunidad || es el valor de la mejor alternativa descartada
+el coste hundido || ya se ha gastado y no debe influir en la decisión
+la tasa de descuento || refleja el valor del dinero en el tiempo
+el análisis multicriterio || pondera factores y puntúa cada alternativa
+el análisis de sensibilidad || cambia supuestos para ver cómo varía el resultado
+la amortización || reparte el coste de un activo entre sus años de uso
+el pago por uso || convierte inversión en gasto corriente
+## +riesgo | ¿Qué es %s en el análisis de riesgos? | En el análisis de riesgos, ¿qué concepto %s?
+el activo || es un recurso con valor para la organización
+la amenaza || es un suceso que puede causar un daño
+la vulnerabilidad || es una debilidad que puede aprovecharse
+el impacto || es la consecuencia de que el daño ocurra
+la probabilidad || estima la frecuencia con que puede ocurrir
+la salvaguarda || reduce la probabilidad o el impacto
+el riesgo potencial || no tiene en cuenta las medidas existentes
+el riesgo residual || permanece tras aplicar las medidas
+la transferencia del riesgo || lo comparte con un tercero, como un seguro
+la aceptación del riesgo || lo asume de forma consciente y documentada
+la evitación del riesgo || elimina la actividad que lo origina
+la herramienta PILAR || aplica la metodología MAGERIT
+## +eni | Según la interoperabilidad administrativa, ¿qué es %s? | En interoperabilidad administrativa, ¿qué elemento %s?
+la dimensión organizativa || alinea procesos y acuerdos entre organismos
+la dimensión semántica || asegura que el dato se interpreta igual
+la dimensión técnica || permite que los sistemas se conecten e intercambien datos
+el índice electrónico || garantiza la integridad del expediente y se firma
+el DIR3 || identifica unidades orgánicas y oficinas
+el SIA || contiene los procedimientos y servicios de la Administración
+la Plataforma de Intermediación || permite consultar datos sin pedir documentos al ciudadano
+el SIR || intercambia asientos registrales entre Administraciones
+la NTI de Documento Electrónico || fija sus componentes, metadatos y formatos
+la NTI de Digitalización || regula el paso de papel a copia electrónica
+la NTI de Catálogo de Estándares || enumera los formatos admitidos
+el cotejo por CSV || comprueba un documento impreso en la sede
+## +hpc | ¿Qué es %s? | ¿Qué concepto de altas prestaciones %s?
+SISD || ejecuta una instrucción sobre un dato
+SIMD || aplica una instrucción a muchos datos
+MIMD || ejecuta varias instrucciones sobre datos distintos
+el sistema UMA || da el mismo tiempo de acceso a toda la memoria
+el sistema NUMA || accede más rápido a la memoria cercana
+MPI || comunica procesos mediante mensajes
+OpenMP || paraleliza con directivas sobre memoria compartida
+CUDA || programa procesadores gráficos de NVIDIA
+el grid || reúne recursos heterogéneos y dispersos
+el clúster || une nodos parecidos con una red rápida
+la prueba LINPACK || ordena la lista TOP500
+el mainframe || destaca en transacciones y disponibilidad
+## +virt | ¿Qué es %s? | ¿Qué concepto de servidores o virtualización %s?
+el hipervisor de tipo 1 || se ejecuta sobre el hardware
+el hipervisor de tipo 2 || se ejecuta sobre un sistema operativo anfitrión
+la migración en caliente || mueve una máquina encendida entre servidores
+la instantánea || guarda el estado de una máquina en un momento
+el aprovisionamiento ligero || asigna espacio de disco según se usa
+la sobreasignación || reparte más recursos virtuales que físicos
+la VDI || ejecuta escritorios en el centro de datos
+el servidor blade || comparte alimentación y red en un chasis
+el PUE || divide la energía total entre la de los equipos informáticos
+el pasillo frío || ordena la entrada de aire a los servidores
+el nivel Tier III || permite mantenimiento sin parar el servicio
+el nivel Tier IV || tolera fallos y tiene doble distribución activa
+## +nube | ¿Qué es %s? | ¿Qué concepto de nube %s?
+IaaS || ofrece máquinas, redes y almacenamiento
+PaaS || ofrece un entorno para desplegar aplicaciones sin administrar servidores
+SaaS || ofrece aplicaciones listas para usar
+FaaS || ejecuta funciones ante sucesos y cobra por ejecución
+la nube privada || se dedica a una sola organización
+la nube comunitaria || la comparten organizaciones con intereses comunes
+la nube híbrida || combina nubes distintas con portabilidad entre ellas
+la elasticidad || ajusta los recursos a la demanda
+la responsabilidad compartida || reparte la seguridad entre proveedor y cliente
+la zona de disponibilidad || agrupa centros aislados dentro de una región
+la infraestructura como código || define recursos en archivos versionados
+la dependencia del proveedor || dificulta cambiar de plataforma
+## +soa | ¿Qué es %s? | ¿Qué elemento de integración %s?
+SOAP || intercambia mensajes XML con sobre, cabecera y cuerpo
+WSDL || describe operaciones y direcciones de un servicio web
+UDDI || publicaba y localizaba servicios
+REST || usa recursos y métodos HTTP sin estado en el servidor
+GraphQL || permite pedir exactamente los campos necesarios
+gRPC || usa HTTP/2 y Protocol Buffers
+el bus ESB || media, transforma y encamina mensajes
+la cola de mensajes || desacopla emisor y receptor en el tiempo
+el patrón publicación-suscripción || entrega cada mensaje a todos los interesados
+la orquestación || dirige el proceso desde un punto central
+la coreografía || reparte la coordinación entre los participantes
+el patrón saga || mantiene coherencia con transacciones compensatorias
+## +winsrv | ¿Para qué sirve %s en Windows? | En Windows, ¿qué herramienta o elemento %s?
+Active Directory || centraliza usuarios, equipos y permisos de un dominio
+la directiva de grupo || aplica configuración a usuarios y equipos
+la unidad organizativa || agrupa objetos para delegar y aplicar directivas
+el catálogo global || guarda un resumen de objetos de todo el bosque
+el Visor de eventos || muestra los registros del sistema
+Hyper-V || ejecuta máquinas virtuales
+BitLocker || cifra unidades completas
+WSUS || distribuye actualizaciones en la red interna
+gpupdate || actualiza las directivas en el equipo
+sfc || comprueba y repara archivos protegidos del sistema
+chkdsk || revisa errores en un volumen
+diskpart || administra discos y particiones desde consola
+## +net | ¿Qué es %s en .NET? | En .NET, ¿qué componente %s?
+el CLR || ejecuta el código y administra la memoria
+el lenguaje CIL || es el código intermedio que se compila al ejecutar
+el ensamblado || es la unidad de despliegue y versión
+LINQ || consulta colecciones y datos con sintaxis integrada
+Entity Framework Core || relaciona objetos con tablas
+ASP.NET Core || crea aplicaciones y servicios web
+Blazor || crea interfaces web con C#
+.NET MAUI || crea aplicaciones para móvil y escritorio
+NuGet || distribuye paquetes
+Kestrel || es el servidor web integrado
+Razor || mezcla HTML y C# en las vistas
+la pareja async y await || permite operaciones sin bloquear el hilo
+## +patr | ¿Qué hace el patrón %s? | ¿Qué patrón de diseño %s?
+Singleton || garantiza una única instancia
+Factory Method || deja a las subclases decidir qué objeto crear
+Abstract Factory || crea familias de objetos relacionados
+Builder || construye paso a paso un objeto complejo
+Prototype || crea objetos clonando otro
+Adapter || convierte una interfaz en otra esperada
+Decorator || añade responsabilidades a un objeto dinámicamente
+Facade || ofrece una entrada sencilla a un subsistema
+Proxy || controla el acceso a otro objeto
+Composite || trata igual a objetos simples y compuestos
+Observer || avisa a los interesados de un cambio de estado
+Strategy || intercambia algoritmos de una misma familia
+Command || encapsula una petición como objeto
+Template Method || fija el esqueleto y deja pasos a las subclases
+State || cambia el comportamiento según el estado interno
+## +arq | ¿Qué es %s? | ¿Qué elemento de arquitectura o UML %s?
+el diagrama de despliegue || muestra nodos físicos y los artefactos que contienen
+el diagrama de componentes || muestra piezas de software y sus interfaces
+el diagrama de paquetes || agrupa elementos y muestra dependencias
+la arquitectura por capas || limita cada nivel a hablar con el inmediato
+la arquitectura hexagonal || aísla el dominio con puertos y adaptadores
+la arquitectura dirigida por eventos || reacciona a sucesos publicados
+el patrón CQRS || separa lecturas y escrituras
+el monolito || despliega toda la aplicación como una unidad
+el balanceador || reparte peticiones entre servidores
+el registro de decisiones ADR || documenta por qué se eligió una opción
+el modelo C4 || describe contexto, contenedores, componentes y código
+## +proto | ¿Qué es %s? | ¿Qué técnica o principio de interfaz %s?
+el wireframe || es un esquema de baja fidelidad
+el prototipo desechable || aclara requisitos y no se reutiliza
+el prototipo evolutivo || crece hasta ser el sistema final
+la prueba con usuarios || observa a personas reales haciendo tareas
+la evaluación heurística || la realizan expertos con principios de usabilidad
+la prueba A/B || compara dos versiones con usuarios reales
+la clasificación de tarjetas || ayuda a organizar los contenidos
+la ley de Fitts || relaciona tiempo, distancia y tamaño del objetivo
+la ley de Hick || relaciona tiempo de decisión y número de opciones
+el diseño adaptable || reorganiza la página según la pantalla
+la affordance || sugiere cómo se usa un elemento
+## +ci | ¿Qué es %s? | ¿Qué herramienta o práctica %s?
+la integración continua || compila y prueba cada cambio en una rama común
+la entrega continua || deja cada versión lista para desplegar con aprobación
+el despliegue continuo || publica en producción sin intervención manual
+el despliegue azul-verde || alterna entre dos entornos idénticos
+el despliegue canario || publica primero para una parte pequeña de usuarios
+Jenkins || automatiza tareas con pipelines y es de código abierto
+SonarQube || analiza la calidad del código
+Maven || gestiona dependencias y ciclo de construcción en Java
+Nexus || almacena artefactos y dependencias
+Ansible || configura servidores sin instalar agentes
+Terraform || crea infraestructura de forma declarativa
+la marca de función || activa o desactiva una característica sin desplegar
+## +metri | ¿Qué es %s? | ¿Qué métrica o modelo de calidad %s?
+la complejidad ciclomática || cuenta caminos linealmente independientes
+la cohesión || mide cuánto se relacionan los elementos de un módulo
+el acoplamiento || mide la dependencia entre módulos
+la cobertura de código || mide qué parte ejecutan las pruebas
+la densidad de defectos || divide defectos entre tamaño
+ISO/IEC 25010 || define características de calidad del producto
+CMMI || clasifica la madurez de los procesos
+el nivel 2 de CMMI || se denomina gestionado
+el nivel 3 de CMMI || se denomina definido
+el nivel 5 de CMMI || se denomina en optimización
+la técnica GQM || parte de objetivos y preguntas para elegir métricas
+la revisión por pares || examina el código antes de integrarlo
+## +estim | ¿Qué es %s? | ¿Qué técnica de estimación %s?
+el método de puntos de función || mide la funcionalidad vista por el usuario
+COCOMO || calcula el esfuerzo a partir del tamaño del código
+la técnica Delphi || reúne opiniones anónimas de expertos en rondas
+el Planning Poker || estima en equipo con cartas y debate
+la estimación por analogía || compara con proyectos parecidos
+la estimación PERT || combina valores optimista, probable y pesimista
+el punto de historia || mide tamaño relativo en equipos ágiles
+la velocidad || es lo completado por un equipo en cada iteración
+la entrada externa || es un tipo de función transaccional
+el fichero lógico interno || es un grupo de datos mantenido por la aplicación
+la persona-mes || expresa esfuerzo y no duración
+la ley de Brooks || advierte de que añadir gente a un proyecto retrasado lo retrasa más
+## +mant | ¿Qué es %s? | ¿Qué concepto de mantenimiento o configuración %s?
+el mantenimiento correctivo || arregla defectos detectados
+el mantenimiento adaptativo || ajusta el sistema a cambios del entorno
+el mantenimiento perfectivo || mejora funciones o rendimiento
+el mantenimiento preventivo || evita fallos futuros
+la refactorización || mejora el código sin cambiar su comportamiento
+la ingeniería inversa || obtiene el diseño a partir del producto
+la reingeniería || reconstruye el sistema con una forma nueva
+la línea base || es una versión aprobada que sirve de referencia
+el elemento de configuración || está sometido a control de cambios
+la implantación en paralelo || mantiene a la vez el sistema viejo y el nuevo
+la implantación piloto || prueba primero en un grupo reducido
+el versionado semántico || usa números mayor, menor y parche
+## +osi | ¿Qué función tiene %s del modelo OSI? | ¿Qué nivel del modelo OSI %s?
+el nivel físico || transmite bits por el medio
+el nivel de enlace || entrega tramas entre nodos vecinos y detecta errores
+el nivel de red || encamina paquetes entre redes
+el nivel de transporte || da comunicación extremo a extremo entre procesos
+el nivel de sesión || establece y sincroniza diálogos
+el nivel de presentación || se ocupa de formato, compresión y cifrado
+el nivel de aplicación || ofrece servicios a los programas del usuario
+## +osi | ¿En qué nivel OSI o capa se sitúa normalmente %s? | -
+un repetidor || Físico, nivel 1
+un conmutador Ethernet clásico || Enlace, nivel 2
+un router || Red, nivel 3
+el protocolo TCP || Transporte, nivel 4
+el formato JPEG || Presentación, nivel 6
+el protocolo SMTP || Aplicación, nivel 7
+## +osi | ¿Cómo se llama la unidad de datos de %s? | -
+la capa física || Bit
+la capa de enlace || Trama
+la capa de red || Paquete
+la capa de transporte con TCP || Segmento
+la capa de transporte con UDP || Datagrama de usuario
+## +transp | ¿Qué es %s? | ¿Qué técnica de transporte %s?
+DWDM || usa muchas longitudes de onda muy próximas en una fibra
+CWDM || usa pocas longitudes de onda con mayor separación
+SDH || es una jerarquía síncrona con trama básica STM-1
+STM-1 || transmite a 155,52 Mb/s
+ATM || conmuta celdas de 53 octetos
+Frame Relay || conmuta tramas de longitud variable con poco control de errores
+MPLS || reenvía según etiquetas
+el router LER || pone y quita etiquetas en el borde
+el router LSR || conmuta etiquetas en el núcleo
+VPLS || extiende una red Ethernet multipunto sobre MPLS
+la OTN || encapsula clientes ópticos según la G.709
+SD-WAN || elige el enlace por aplicación con control centralizado
+## +voip | ¿Qué es %s? | ¿Qué protocolo o elemento de voz %s?
+SIP || inicia, modifica y termina sesiones
+SDP || describe los medios de una sesión
+RTP || transporta audio y vídeo en tiempo real
+RTCP || informa de la calidad de la transmisión
+SRTP || cifra y autentica los medios
+H.323 || es el conjunto de protocolos de la UIT para multimedia en red
+MGCP || controla pasarelas de medios
+G.711 || codifica voz a 64 kb/s
+G.729 || codifica voz a 8 kb/s
+Opus || es un códec abierto de tasa variable
+la escala MOS || puntúa la calidad percibida de 1 a 5
+el búfer de fluctuación || iguala la llegada irregular de paquetes
+STUN || descubre la dirección pública tras un NAT
+TURN || retransmite los medios si no hay camino directo
+## +movil | ¿Qué es %s? | ¿Qué elemento o tecnología móvil %s?
+GSM || es la segunda generación digital y usa TDMA
+GPRS || añadió datos por paquetes a la segunda generación
+UMTS || es la tercera generación y usa WCDMA
+LTE || usa OFDMA en bajada y una red solo de paquetes
+5G NR || es la nueva interfaz de radio de quinta generación
+el eNodeB || es la estación base de LTE
+el gNB || es la estación base de 5G
+el HLR || guarda los datos permanentes del abonado en 2G
+la MME || gestiona la movilidad y la señalización en LTE
+la AMF || gestiona el acceso y la movilidad en 5G
+la UPF || reenvía el tráfico de usuario en 5G
+el network slicing || divide la red en porciones lógicas independientes
+VoLTE || transporta la voz por IP sobre la red 4G
+## +video | ¿Qué es %s? | ¿Qué concepto de vídeo o streaming %s?
+la MCU || mezcla los flujos de los participantes
+la SFU || reenvía flujos sin mezclarlos
+WebRTC || comunica navegadores en tiempo real sin complementos
+HLS || divide el vídeo en segmentos con listas M3U8
+MPEG-DASH || es la norma abierta de transmisión adaptable por HTTP
+RTSP || controla la reproducción como un mando a distancia
+el multicast || envía un solo flujo a un grupo de receptores
+la CDN || acerca copias del contenido a los usuarios
+el simulcast || emite a la vez varias calidades del mismo vídeo
+el sistema H.320 || es videoconferencia sobre RDSI
+la supresión de eco || evita que el altavoz vuelva por el micrófono
+el bitrate adaptable || cambia la calidad según el ancho de banda
+## +marc | ¿Para qué sirve %s? | ¿Qué lenguaje, etiqueta o tecnología web %s?
+XML Schema || valida documentos XML con tipos de datos
+DTD || define la estructura de un documento con sintaxis propia
+XSLT || transforma un documento XML en otro
+XPath || selecciona nodos de un documento XML
+XQuery || consulta colecciones de datos XML
+JSON Schema || valida la estructura de datos JSON
+la etiqueta nav || agrupa enlaces de navegación
+la etiqueta article || contiene una pieza independiente
+la etiqueta aside || contiene información complementaria
+CSS Grid || distribuye en filas y columnas
+Flexbox || distribuye en un solo eje
+SVG || describe gráficos vectoriales
+WAI-ARIA || añade semántica accesible a componentes dinámicos
+## +cab | ¿Qué es %s? | ¿Qué elemento de cableado o interconexión %s?
+la categoría 5e || soporta 100 MHz y Gigabit Ethernet
+la categoría 6 || llega a 250 MHz
+la categoría 6A || llega a 500 MHz y 10 Gigabit a 100 metros
+la categoría 8 || llega a 2.000 MHz en distancias cortas
+la fibra monomodo || transmite un solo modo a larga distancia
+la fibra multimodo || transmite varios modos a corta distancia
+el concentrador || repite la señal por todos los puertos
+el conmutador || envía tramas según la dirección MAC
+el router || une redes y decide la ruta por la IP
+el punto de acceso || une equipos inalámbricos con la red cableada
+PoE || alimenta dispositivos por el cable de red
+el panel de parcheo || ordena las terminaciones del cableado
+## +audi | ¿Qué es %s en una auditoría? | En una auditoría, ¿qué concepto %s?
+la evidencia || es la información que sustenta una conclusión
+el hallazgo || resulta de comparar la evidencia con el criterio
+la no conformidad || es el incumplimiento de un requisito
+el control preventivo || evita que ocurra el fallo
+el control detectivo || descubre el fallo cuando ocurre
+el control correctivo || restablece la situación tras el fallo
+la prueba de cumplimiento || verifica que un control se aplica
+la prueba sustantiva || verifica la exactitud de datos y operaciones
+el muestreo || examina una parte para concluir sobre el conjunto
+la pista de auditoría || permite reconstruir quién hizo qué y cuándo
+el informe de auditoría || comunica alcance, hallazgos y conclusiones
+la técnica CAAT || es una técnica de auditoría asistida por ordenador
+## +colab | ¿Qué es %s? | ¿Qué herramienta o concepto colaborativo %s?
+la wiki || permite editar páginas entre varias personas con historial
+el blog || publica entradas en orden cronológico inverso
+RSS || distribuye novedades en un archivo XML
+la coautoría || permite editar un documento a la vez
+el control de versiones || conserva los cambios y permite volver atrás
+el community manager || gestiona la conversación de la organización en redes
+la guía PRESS || orienta la presencia de la AGE en redes sociales
+la crisis de reputación || exige respuesta rápida, veraz y coordinada
+la mensajería por canales || organiza conversaciones por temas
+la folksonomía || clasifica con etiquetas libres de los usuarios
+la licencia CC BY || permite reutilizar citando la autoría
+## +tbg | Según la Ley 19/2013, ¿qué corresponde a %s? | En la Ley 19/2013, ¿qué concepto o plazo %s?
+la publicidad activa || obliga a publicar información sin que nadie la pida
+el derecho de acceso || corresponde a todas las personas sin motivar la solicitud
+la resolución de acceso || debe dictarse en un mes, ampliable otro
+la falta de respuesta || se entiende desestimatoria según el texto de la ley
+la reclamación ante el Consejo || se presenta en el plazo de un mes
+el buen gobierno || se aplica a miembros del Gobierno y altos cargos
+la causa de inadmisión || incluye peticiones manifiestamente repetitivas o abusivas
+el límite al acceso || protege intereses como la seguridad nacional
+el acceso parcial || entrega lo que no está afectado por un límite
+el tercero afectado || dispone de quince días para alegar
+el Portal de la Transparencia || facilita el acceso a la información de la AGE
+## +gobab | ¿De qué trata el Objetivo de Desarrollo Sostenible número %s? | ¿Qué número tiene el Objetivo de Desarrollo Sostenible sobre %s?
+1 || fin de la pobreza
+2 || hambre cero
+3 || salud y bienestar
+4 || educación de calidad
+5 || igualdad de género
+6 || agua limpia y saneamiento
+7 || energía asequible y no contaminante
+8 || trabajo decente y crecimiento económico
+9 || industria, innovación e infraestructura
+10 || reducción de las desigualdades
+11 || ciudades y comunidades sostenibles
+12 || producción y consumo responsables
+13 || acción por el clima
+14 || vida submarina
+15 || vida de ecosistemas terrestres
+16 || paz, justicia e instituciones sólidas
+17 || alianzas para lograr los objetivos
+## +ce | ¿Qué reconoce o regula el artículo %s de la Constitución? | ¿Qué artículo de la Constitución recoge %s?
+14 || la igualdad ante la ley
+15 || el derecho a la vida y a la integridad
+16 || la libertad ideológica, religiosa y de culto
+17 || la libertad y la seguridad personales
+18 || el honor, la intimidad y el secreto de las comunicaciones
+19 || la libertad de residencia y circulación
+20 || la libertad de expresión e información
+21 || el derecho de reunión
+22 || el derecho de asociación
+23 || la participación en asuntos públicos
+24 || la tutela judicial efectiva
+25 || la legalidad penal y sancionadora
+27 || el derecho a la educación
+28 || la libertad sindical y la huelga
+29 || el derecho de petición
+31 || la contribución a los gastos públicos
+33 || la propiedad privada y la herencia
+35 || el derecho y el deber de trabajar
+38 || la libertad de empresa
+43 || la protección de la salud
+47 || el derecho a una vivienda digna
+53 || las garantías de los derechos
+55 || la suspensión de derechos
+## +tcr | ¿Qué dato o plazo corresponde a %s? | -
+los miembros del Tribunal Constitucional || Doce
+los magistrados propuestos por el Congreso || Cuatro, por mayoría de tres quintos
+los magistrados propuestos por el Gobierno || Dos, sin votación parlamentaria
+la duración del cargo de magistrado constitucional || Nueve años, con renovación por tercios cada tres
+la duración de la presidencia del Tribunal Constitucional || Tres años
+el ejercicio profesional exigido a los magistrados || Más de quince años y reconocida competencia
+## +tcr | ¿Qué regula el artículo %s de la Constitución? | ¿Qué artículo de la Constitución regula %s?
+56 || la figura del Rey como Jefe del Estado
+57 || la sucesión en la Corona
+59 || la Regencia
+60 || la tutela del Rey menor
+61 || el juramento del Rey
+62 || las funciones del Rey
+64 || el refrendo
+65 || el presupuesto de la Casa Real
+159 || la composición del Tribunal Constitucional
+161 || las competencias del Tribunal Constitucional
+162 || la legitimación para los recursos ante el Tribunal Constitucional
+167 || la reforma constitucional ordinaria
+168 || la reforma constitucional agravada
+169 || la prohibición de iniciar la reforma en tiempo de guerra o estados excepcionales
+## +cor | ¿Qué regula el artículo %s de la Constitución? | ¿Qué artículo de la Constitución regula %s?
+66 || la representación y funciones de las Cortes
+67 || la incompatibilidad entre Congreso y Senado y el mandato libre
+68 || la composición del Congreso
+69 || la composición del Senado
+71 || la inviolabilidad e inmunidad parlamentarias
+72 || la autonomía reglamentaria de las Cámaras
+73 || los periodos de sesiones
+74 || las sesiones conjuntas
+76 || las comisiones de investigación
+78 || la Diputación Permanente
+79 || la adopción de acuerdos
+54 || el Defensor del Pueblo
+## +gob | ¿Qué regula el artículo %s de la Constitución? | ¿Qué artículo de la Constitución regula %s?
+98 || la composición del Gobierno
+99 || la investidura del Presidente
+100 || el nombramiento de los ministros
+101 || el cese del Gobierno
+102 || la responsabilidad penal del Gobierno
+103 || los principios de la Administración pública
+104 || las Fuerzas y Cuerpos de Seguridad
+105 || la audiencia y el acceso a archivos
+107 || el Consejo de Estado
+112 || la cuestión de confianza
+113 || la moción de censura
+115 || la disolución de las Cortes
+116 || los estados de alarma, excepción y sitio
+## +igu | ¿Qué es %s? | ¿Qué concepto de igualdad %s?
+la discriminación directa || trata peor a una persona por razón de sexo
+la discriminación indirecta || pone en desventaja mediante un criterio aparentemente neutro
+el acoso sexual || es un comportamiento de naturaleza sexual que atenta contra la dignidad
+el acoso por razón de sexo || se realiza en función del sexo y crea un entorno degradante
+la acción positiva || corrige desigualdades de hecho con medidas específicas y temporales
+la composición equilibrada || pide que ningún sexo supere el 60 % ni baje del 40 %
+la transversalidad || integra la igualdad en todas las políticas
+la Ley Orgánica 3/2007 || regula la igualdad efectiva de mujeres y hombres
+la Ley Orgánica 1/2004 || regula la protección integral contra la violencia de género
+la Ley 15/2022 || regula la igualdad de trato y la no discriminación
+la Ley 4/2023 || regula los derechos de las personas trans y LGTBI
+la Ley 39/2006 || regula la autonomía personal y la dependencia
+el ajuste razonable || adapta el entorno a una persona con discapacidad sin carga desproporcionada
+## +aee | ¿Qué es %s? | ¿Qué servicio o concepto de administración electrónica %s?
+la sede electrónica || es la dirección cuya titularidad corresponde a una Administración que responde de ella
+el punto de acceso general || reúne la entrada a los servicios de la AGE
+la Carpeta Ciudadana || muestra al ciudadano sus expedientes, avisos y datos
+la DEHú || reúne notificaciones de las Administraciones
+Cl@ve || identifica a ciudadanos ante la Administración
+Autofirma || permite firmar documentos en el equipo del usuario
+el Registro Electrónico General || permite presentar escritos dirigidos a la AGE
+Apoder@ || inscribe apoderamientos para actuar ante la AGE
+la actuación administrativa automatizada || se produce sin intervención directa de un empleado
+el sello electrónico || firma en nombre de un órgano en actuaciones automatizadas
+el CSV || permite cotejar una copia impresa en la sede
+Notifica || gestiona el envío de notificaciones para los organismos
+## win | En Windows 11, ¿para qué sirve %s? | En Windows 11, ¿qué orden o función %s?
+winver || muestra la versión del sistema
+el Control de cuentas de usuario || pide confirmación antes de un cambio de administrador
+el modo seguro || arranca solo con lo indispensable
+Restaurar sistema || vuelve a un punto anterior sin tocar los documentos
+Restablecer este PC || reinstala Windows
+la luz nocturna || reduce la luz azul de la pantalla
+la Vista de tareas || muestra ventanas y escritorios virtuales
+Windows Hello || permite entrar con PIN, huella o rostro
+la sesión de concentración || silencia avisos durante un tiempo fijado
+el Narrador || lee en voz alta el contenido de la pantalla
+## win | ¿Qué hace %s en Windows 11? | ¿Con qué combinación de Windows 11 se consigue lo siguiente: %s?
+Windows + Ctrl + D || crea un escritorio virtual
+Windows + Ctrl + F4 || cierra el escritorio virtual actual
+Windows + Mayús + M || restaura las ventanas minimizadas
+Windows + coma || deja ver el escritorio un momento
+Windows + Inicio || minimiza todas las ventanas menos la activa
+Windows + barra espaciadora || cambia el idioma del teclado
+Windows + Z || muestra los diseños de acople
+Windows + punto || abre el panel de emojis
+## explo | ¿Qué herramienta o utilidad de Windows se abre con %s? | ¿Con qué orden se abre %s?
+msinfo32 || la Información del sistema
+mstsc || la Conexión a Escritorio remoto
+services.msc || la consola de Servicios
+msconfig || la Configuración del sistema
+cleanmgr || el Liberador de espacio en disco
+taskmgr || el Administrador de tareas
+devmgmt.msc || el Administrador de dispositivos
+diskmgmt.msc || la Administración de discos
+eventvwr || el Visor de eventos
+regedit || el Editor del Registro
+## outlook | ¿Qué es %s en Outlook, Teams u OneDrive? | En Outlook, Teams u OneDrive, ¿qué elemento %s?
+la carpeta de búsqueda || muestra mensajes que cumplen un criterio sin moverlos
+el paso rápido || aplica varias acciones con un clic
+la confirmación de lectura || avisa de que se abrió el mensaje si el destinatario acepta
+el Asistente para programación || muestra huecos libres de los invitados
+el canal privado || limita el acceso a parte de los miembros del equipo
+el canal compartido || admite personas de otras organizaciones sin cambiar de equipo
+la sala de espera || retiene a los asistentes hasta que se les admite
+la función Liberar espacio || deja el archivo solo en la nube
+el archivo PST || guarda datos de Outlook en el equipo
+el archivo OST || es la copia sin conexión de un buzón
+## internet | ¿Qué es %s? | ¿Qué término de Internet o de IA %s?
+el pharming || manipula el DNS para llevar a un sitio falso
+el smishing || engaña mediante mensajes SMS
+el quishing || engaña mediante códigos QR
+el vishing || engaña mediante llamadas de voz
+la cookie de sesión || desaparece al cerrar el navegador
+la caché || guarda copias de recursos para cargar antes
+la extensión || añade funciones al navegador
+el código 404 || indica que la página no se encuentra
+el código 503 || indica que el servicio no está disponible
+la alucinación || es contenido inventado por la IA con apariencia correcta
+el sesgo || es un resultado injusto debido a los datos o al diseño
+la instrucción o prompt || es la petición que se da al modelo
+## access | En Access, ¿qué hace o qué es %s? | En Access, ¿qué elemento o propiedad %s?
+la clave principal || identifica cada registro sin repetidos ni nulos
+la integridad referencial || impide registros hijos sin su registro padre
+la eliminación en cascada || borra los registros relacionados al borrar el principal
+la máscara de entrada || guía el formato con que se escriben los datos
+la regla de validación || rechaza valores que no cumplen una condición
+el valor predeterminado || rellena el campo al crear un registro
+el campo Autonumeración || genera un número único por registro
+el campo calculado || obtiene su valor de otros campos
+el subformulario || muestra registros relacionados dentro de otro formulario
+la consulta de parámetros || pide un valor cada vez que se ejecuta
+## infbas | ¿Qué es %s? | ¿Qué concepto informático %s?
+el contador de programa || guarda la dirección de la siguiente instrucción
+el bus de direcciones || indica la posición de memoria a la que se accede
+el bus de datos || transporta la información entre componentes
+la copia diferencial || guarda los cambios desde la última completa
+la copia incremental || guarda los cambios desde la última copia de cualquier tipo
+el firmware || es un programa grabado en el propio dispositivo
+el cifrado asimétrico || usa una clave pública y otra privada
+el cifrado simétrico || usa la misma clave para cifrar y descifrar
+la trazabilidad || permite saber quién hizo qué y cuándo
+el RAEE || es un residuo de aparato eléctrico o electrónico
+la NPU || acelera operaciones de inteligencia artificial
+## excel | ¿Qué hace la función %s de Excel? | ¿Qué función de Excel %s?
+CONTAR.BLANCO || cuenta las celdas vacías
+RESIDUO || devuelve el resto de una división
+TRUNCAR || elimina decimales sin redondear
+MEDIANA || devuelve el valor central de un conjunto
+SUSTITUIR || cambia un texto por otro dentro de una cadena
+EXTRAE || obtiene caracteres desde una posición dada
+FIN.MES || devuelve el último día de un mes
+DIAS.LAB || cuenta los días laborables entre dos fechas
+FILTRAR || devuelve las filas que cumplen una condición
+UNICOS || devuelve valores sin repetidos
+PAGO || calcula la cuota de un préstamo
+COINCIDIR || devuelve la posición de un valor en un rango
+## word | En Word, ¿qué es %s? | En Word, ¿qué elemento %s?
+el salto de sección || permite cambiar orientación o márgenes solo en una parte
+la línea viuda || queda sola al principio de una página
+la línea huérfana || queda sola al final de una página
+la sangría francesa || desplaza todas las líneas menos la primera
+la plantilla || sirve de base para documentos nuevos
+el campo || es un código que Word puede actualizar
+el marcador || da nombre a un lugar del documento
+el control de cambios || registra las modificaciones para revisarlas
+el Inspector de documento || busca datos ocultos e información personal
+la referencia cruzada || enlaza con un título, figura o nota
+el documento maestro || agrupa varios subdocumentos
+## access | En Access, ¿qué tipo de consulta o vista es %s? | En Access, ¿qué consulta o vista %s?
+la consulta de datos anexados || añade registros a una tabla existente
+la consulta de creación de tabla || guarda el resultado en una tabla nueva
+la consulta de actualización || cambia valores de registros existentes
+la consulta de eliminación || borra los registros que cumplen un criterio
+la consulta de tabla de referencias cruzadas || resume datos en filas y columnas
+la consulta de unión || combina resultados de varias selecciones con SQL
+la vista Presentación || permite ajustar el diseño viendo los datos
+la vista Diseño || muestra la estructura sin datos
+## outlook | ¿Qué hace esta opción de correo: %s? | ¿Qué opción de correo %s?
+CCO || oculta los destinatarios a los demás
+Responder a todos || contesta al remitente y a las personas en Para y CC
+Reenviar || envía el mensaje a otra persona con sus adjuntos
+Retrasar entrega || guarda el mensaje hasta la hora indicada
+Recuperar mensaje || intenta retirar un correo enviado dentro de la organización
+Ignorar conversación || envía a Eliminados los mensajes siguientes del hilo
+Respuestas automáticas || contesta durante una ausencia
+Archivar || aparta el mensaje sin borrarlo
+## pj | ¿Qué órgano judicial es competente para %s? | ¿De qué se ocupa %s?
+resolver la casación || el Tribunal Supremo
+delitos de terrorismo || la Audiencia Nacional
+culminar la organización judicial en una comunidad || el Tribunal Superior de Justicia
+juzgar con jurado, por regla general || la Audiencia Provincial
+instruir un delito de violencia de género || la Sección de Violencia sobre la Mujer
+el recurso de amparo || el Tribunal Constitucional
+el gobierno de los jueces || el Consejo General del Poder Judicial
+## pj | ¿Qué artículo de la Constitución trata de %s? | ¿De qué trata el artículo %s de la Constitución?
+la independencia judicial y la unidad jurisdiccional || 117
+la obligación de cumplir las sentencias || 118
+la justicia gratuita || 119
+la publicidad y oralidad de las actuaciones || 120
+la indemnización por error judicial || 121
+el Consejo General del Poder Judicial || 122
+el Tribunal Supremo || 123
+el Ministerio Fiscal || 124
+la acción popular y el Jurado || 125
+la policía judicial || 126
+las incompatibilidades de jueces y fiscales || 127
+## ccaa | ¿Qué artículo de la Constitución trata de %s? | ¿De qué trata el artículo %s de la Constitución?
+la autonomía de municipios, provincias y comunidades || 137
+la solidaridad y el hecho insular || 138
+la igualdad de derechos en todo el territorio || 139
+la autonomía municipal || 140
+la provincia || 141
+la prohibición de federación de comunidades || 145
+el contenido de los estatutos || 147
+las leyes marco y de transferencia || 150
+el Delegado del Gobierno || 154
+la coerción estatal sobre una comunidad || 155
+la autonomía financiera || 156
+## ccaa | ¿Qué rasgo tiene %s? | ¿Qué impuesto, órgano o entidad local %s?
+el Impuesto sobre Bienes Inmuebles || es un tributo municipal obligatorio
+el Impuesto sobre Construcciones || es un tributo municipal potestativo
+el padrón municipal || acredita la residencia y el domicilio habitual
+la mancomunidad || asocia voluntariamente municipios para servicios
+el Pleno || aprueba el presupuesto y las ordenanzas
+el bando || es una disposición o aviso que dicta el alcalde
+la diputación provincial || asiste a los municipios de menor capacidad
+el cabildo || gobierna una isla en Canarias
+el consejo insular || gobierna una isla en Baleares
+## ue | ¿Qué recurso o principio corresponde a esta situación: %s? | En la Unión Europea, ¿en qué consiste %s?
+un Estado no transpone una directiva || el recurso por incumplimiento
+una institución no actúa cuando debe || el recurso por omisión
+un acto europeo vulnera los tratados || el recurso de anulación
+un juez nacional duda sobre una norma europea || la cuestión prejudicial
+una institución causa un daño || el recurso de indemnización
+la norma europea desplaza a la nacional contraria || el principio de primacía
+un particular invoca una norma clara e incondicional || el efecto directo
+la Unión actúa solo si los Estados no pueden hacerlo bien || el principio de subsidiariedad
+## ue | ¿Qué dato corresponde a %s? | -
+el número de escaños del Parlamento Europeo desde 2024 || 720
+los escaños de España en el Parlamento Europeo desde 2024 || 61
+el mandato del Presidente del Consejo Europeo || Dos años y medio, renovable una vez
+el mandato del Comité Ejecutivo del BCE || Ocho años, no renovable
+la población exigida en la mayoría cualificada || 65 %
+los Estados exigidos en la mayoría cualificada || 55 %
+las firmas de una iniciativa ciudadana europea || Un millón
+el mandato de los jueces del Tribunal de Justicia || Seis años, renovable
+## age | ¿Quién nombra o crea %s? | -
+a los ministros || El Rey, a propuesta del Presidente
+a los directores generales || El Consejo de Ministros, por real decreto
+a los subdelegados del Gobierno || El Delegado del Gobierno, por libre designación
+los ministerios || El Presidente del Gobierno, por real decreto
+los órganos inferiores a subdirección general || El ministro, por orden
+un organismo público estatal || Las Cortes, por ley
+## pge | ¿Qué plazo, porcentaje o cifra corresponde a %s? | -
+la presentación de los presupuestos al Congreso || Tres meses antes de que expiren los anteriores
+la prescripción de obligaciones de la Hacienda || Cuatro años
+el primer ejercicio siguiente en un gasto plurianual || 70 % del crédito inicial
+el segundo ejercicio siguiente en un gasto plurianual || 60 % del crédito inicial
+el Fondo de Contingencia || 2 % del gasto no financiero
+la justificación ordinaria de un pago a justificar || Tres meses
+## fp | ¿Qué plazo o cifra corresponde a %s? | -
+un interino por vacante || Máximo de tres años
+un interino por acumulación de tareas || Nueve meses en dieciocho
+la edad mínima de acceso al empleo público || 16 años
+los servicios previos para la excedencia por interés particular || Cinco años
+la reserva mínima general para discapacidad en la oferta || 7 % de las vacantes
+los niveles de un puesto del subgrupo C2 || Del 14 al 18
+## fpd | ¿Qué plazo o cifra corresponde a %s? | -
+las vacaciones anuales || 22 días hábiles
+los asuntos particulares || Seis días al año
+la jornada general semanal en la AGE desde abril de 2026 || 35 horas
+la suspensión firme máxima || Seis años
+la suspensión provisional como regla || Seis meses
+el mandato de las juntas de personal || Cuatro años
+el censo mínimo para una junta de personal || 50 funcionarios
+## infoadm | ¿Qué plazo corresponde a %s? | -
+contestar una queja en la AGE || Veinte días hábiles
+resolver una solicitud de acceso a información pública || Un mes, ampliable otro
+el acuse de recibo de una petición || Diez días
+responder una petición || Tres meses
+acudir al Defensor del Pueblo || Un año desde que se conocen los hechos
+## infoadm | ¿Qué artículo de la Ley 39/2015 regula %s? | ¿Qué regula el artículo %s de la Ley 39/2015?
+los derechos de las personas ante la Administración || 13
+el derecho y la obligación de relación electrónica || 14
+los registros || 16
+el archivo de documentos || 17
+la obligación de resolver || 21
+el silencio en procedimientos a solicitud || 24
+las copias auténticas || 27
+el cómputo de plazos || 30
+la notificación || 40
+los derechos del interesado || 53
+la subsanación de la solicitud || 68
+## atenc | ¿Qué estudia o significa %s? | En la comunicación, ¿qué concepto %s?
+la proxémica || estudia el uso del espacio y las distancias
+la kinésica || estudia los gestos y movimientos
+la paralingüística || estudia tono, volumen y ritmo de la voz
+la asertividad || expresa la propia posición con claridad y respeto
+la empatía || comprende la situación y la emoción de la otra persona
+la escucha activa || atiende, lo demuestra y comprueba lo entendido
+la barrera semántica || aparece por palabras que no se comparten
+la pregunta cerrada || se contesta con sí, no o un dato
+la lectura fácil || adapta textos para personas con dificultades de comprensión
+## norma | ¿Qué hace %s? | ¿Qué entidad, documento o acción %s?
+la acreditación || reconoce la competencia de quien evalúa
+la certificación || declara la conformidad por una tercera parte
+la norma armonizada || da presunción de conformidad con la legislación europea
+el perfil de protección || describe necesidades de seguridad de un tipo de producto
+la declaración de aplicabilidad || indica qué controles se aplican y por qué
+el catálogo CPSTIC || lista productos de seguridad cualificados y aprobados
+el marcado CE || declara que un producto cumple la legislación de la Unión
+## php | ¿Qué es %s? | ¿Qué elemento de PHP o su entorno %s?
+PDO || accede a muchos gestores con la misma interfaz
+OPcache || guarda en memoria el código compilado
+PHP-FPM || gestiona procesos que atienden peticiones FastCGI
+composer.lock || fija las versiones exactas de las dependencias
+PSR-4 || define la carga automática de clases
+el trait || reutiliza métodos en varias clases sin herencia
+la expresión match || compara de forma estricta y devuelve un valor
+PHPStan || analiza el código sin ejecutarlo
+Doctrine || relaciona objetos y tablas con el patrón Data Mapper
+## datos | ¿Qué mide o qué es %s? | ¿Qué medida o concepto de ciencia de datos %s?
+la precisión de un clasificador || indica qué parte de lo marcado era correcta
+la exhaustividad de un clasificador || indica qué parte de los casos reales se detectó
+el sobreajuste || funciona bien al entrenar y mal con datos nuevos
+la validación cruzada || reparte los datos en pliegues para evaluar
+la mediana || resiste mejor los valores atípicos que la media
+el error de tipo I || rechaza una hipótesis nula que era cierta
+la deriva del modelo || empeora el resultado porque cambian los datos
+CRISP-DM || organiza un proyecto de minería en seis fases
+SPARQL || consulta datos en RDF
+## ecom | ¿Qué es %s? | ¿Qué norma o elemento %s?
+la Ley 34/2002 || regula los servicios de la sociedad de la información
+PSD2 || abrió las cuentas a terceros y exigió autenticación reforzada
+la Ley 25/2013 || obliga a facturar electrónicamente al sector público
+la norma EN 16931 || define el modelo semántico europeo de factura
+el SII || envía a Hacienda los registros de IVA en pocos días
+el adquirente || es el banco del comercio
+el emisor || es el banco del titular de la tarjeta
+la Ley 11/2023 || transpone la directiva europea de accesibilidad de productos y servicios
+## telecom | ¿De qué se ocupa %s? | En telecomunicaciones, ¿qué norma u órgano %s?
+la CNMC || analiza mercados e impone obligaciones a operadores
+la UIT || coordina el espectro y las normas a escala mundial
+el CNAF || atribuye las bandas de frecuencias en España
+el Reglamento (UE) 2015/2120 || protege la neutralidad de la red
+la Ley 13/2022 || regula la comunicación audiovisual
+el Real Decreto-ley 7/2022 || fija requisitos de seguridad en redes 5G
+el uso común del espectro || no necesita título, como en la banda de 2,4 GHz
+## chain | ¿Qué es %s? | ¿Qué concepto de blockchain %s?
+PBFT || tolera fallos bizantinos con 3f + 1 nodos
+Raft || tolera caídas de nodos con mayoría simple
+el slashing || penaliza a validadores que incumplen
+el rollup || agrupa transacciones fuera de la cadena principal
+el ataque de reentrada || repite una llamada antes de actualizar el estado
+MiCA || regula los mercados de criptoactivos en la Unión
+EBSI || es la infraestructura pública europea de blockchain
+## apps | ¿Qué es %s? | ¿Qué elemento móvil %s?
+la Activity || representa una pantalla en Android
+el Intent || solicita una acción a otro componente en Android
+el ViewModel || conserva el estado al girar la pantalla
+WorkManager || programa tareas diferidas en Android
+Keychain || guarda secretos en iOS
+PKCE || protege OAuth en clientes públicos
+TestFlight || distribuye versiones de prueba en iOS
+MASVS || reúne requisitos de seguridad para aplicaciones móviles
+## conv | ¿Qué plazo o cifra corresponde a %s? | -
+la vigencia inicial máxima de un convenio || Cuatro años
+la actividad mínima del medio propio para quien lo controla || Más del 80 %
+la remisión de convenios al Tribunal de Cuentas || Compromisos superiores a 600.000 euros
+resolver una convocatoria de subvenciones || Seis meses como máximo
+la prescripción del derecho a pedir el reintegro || Cuatro años desde el día que fija la ley
+la subcontratación si las bases no dicen nada || Hasta el 50 % de la actividad
+## si | ¿Qué es %s? | ¿Qué tipo de sistema o principio %s?
+la equifinalidad || llega al mismo fin por caminos distintos
+la homeostasis || mantiene el equilibrio mediante ajustes
+un TPS || registra transacciones diarias
+un MIS || elabora informes periódicos de gestión
+un DSS || ayuda en decisiones semiestructuradas
+un EIS || muestra información resumida a la dirección
+la ley de la variedad requerida || pide al control tanta variedad como lo controlado
+## gobtic | ¿Qué es %s? | ¿Qué órgano, marco o práctica %s?
+la CETIC || es el órgano colegiado superior de estrategia TIC de la AGE
+la AEAD || ejecuta servicios comunes y coordina unidades TIC
+la CMAD || impulsa la administración digital en un ministerio
+COBIT 2019 || distingue objetivos de gobierno y de gestión
+FinOps || controla de forma continua el gasto en nube
+el chargeback || repercute el coste TI a cada unidad
+la matriz de McFarlan || clasifica aplicaciones por su valor estratégico
+ISO/IEC 42001 || certifica sistemas de gestión de inteligencia artificial
+## mercado | ¿Qué cifra o regla corresponde a %s? | -
+el capital mínimo de una sociedad limitada || 1 euro
+el capital mínimo de una sociedad anónima || 60.000 euros
+el tipo reducido de una empresa emergente || 15 % en sus primeros ejercicios con beneficio
+la antigüedad general máxima de una empresa emergente || Cinco años
+el pago entre empresas, con pacto || 60 días como máximo
+## +estim | ¿Cuál es el resultado de esta estimación: %s? | -
+PERT con optimista 4, probable 6 y pesimista 14 || 7
+desviación PERT con optimista 4 y pesimista 16 || 2
+10 personas-mes entre 5 personas, en teoría || 2 meses
+velocidad 20 y 100 puntos pendientes || 5 iteraciones
+300 puntos de función a 10 horas cada uno || 3.000 horas
+## +viab | ¿Qué decisión o resultado corresponde a %s? | -
+un VAN positivo || El proyecto crea valor con esa tasa de descuento
+una TIR inferior al coste de capital || El proyecto no compensa su financiación
+una inversión de 100 que ahorra 25 al año || Se recupera en 4 años
+un beneficio neto de 30 con inversión de 120 || El ROI es del 25 %
+un VAN igual a cero || La rentabilidad coincide con la tasa exigida
+## +osi | ¿Qué protocolo o servicio corresponde a esta función: %s? | ¿Para qué sirve %s?
+traducir nombres en direcciones IP || DNS
+obtener la dirección MAC a partir de la IP || ARP
+informar de errores y probar conectividad || ICMP
+asignar configuración de red automáticamente || DHCP
+sincronizar relojes || NTP
+gestionar equipos de red a distancia leyendo su MIB || SNMP
+abrir una sesión remota cifrada || SSH
+## +patr | ¿A qué principio SOLID corresponde esta idea: %s? | ¿Qué pide el principio de %s?
+una clase tiene un solo motivo para cambiar || responsabilidad única
+se amplía sin modificar lo existente || abierto y cerrado
+una subclase puede ocupar el lugar de su clase base || sustitución de Liskov
+varias interfaces pequeñas mejor que una general || segregación de interfaces
+depender de abstracciones y no de detalles || inversión de dependencias
+## +ci | ¿Qué hace la orden %s? | ¿Qué orden de Git %s?
+git clone || copia un repositorio remoto en el equipo
+git commit || guarda en el historial local los cambios preparados
+git push || envía confirmaciones al repositorio remoto
+git pull || trae cambios del remoto y los integra
+git branch || lista o crea ramas
+git merge || une otra rama en la actual
+git rebase || vuelve a aplicar confirmaciones sobre otra base
+git revert || crea una confirmación que deshace otra
+git stash || aparta cambios sin confirmar
+## +mant | ¿Qué tipo de mantenimiento es este: %s? | -
+corregir un cálculo erróneo de intereses || Correctivo
+adaptar la aplicación a una ley nueva || Adaptativo
+añadir un informe que piden los usuarios || Perfectivo o evolutivo
+reorganizar código para evitar fallos futuros || Preventivo
+## +audi | ¿Qué fase o papel de la auditoría corresponde a %s? | -
+fijar alcance y criterios || Planificación
+recoger evidencias y entrevistar || Trabajo de campo
+comunicar hallazgos por escrito || Informe
+comprobar que se corrigieron los fallos || Seguimiento
+proponer qué se audita y a quién se informa || Encargo o carta de auditoría
+## +riesgo | ¿Qué tratamiento del riesgo es este: %s? | -
+instalar doble factor de autenticación || Mitigar
+contratar un seguro de ciberriesgo || Transferir o compartir
+retirar un servicio inseguro y sin uso || Evitar
+documentar que un riesgo bajo no se tratará || Aceptar
+## +transp | ¿Qué protocolo o elemento de encaminamiento es este: %s? | ¿Qué hace %s?
+calcula rutas por estado de enlace dentro de un sistema autónomo || OSPF
+intercambia rutas entre sistemas autónomos || BGP
+usa saltos con un máximo de 15 || RIP
+distribuye etiquetas MPLS || LDP
+reserva recursos para ingeniería de tráfico || RSVP-TE
+## +voip | ¿Qué valor orientativo o uso corresponde a %s? | -
+la latencia recomendada en una dirección || Menos de 150 ms
+el puerto habitual de SIP sin cifrar || 5060
+el puerto habitual de SIP con TLS || 5061
+el muestreo de voz telefónica clásica || 8.000 muestras por segundo
+la tasa de G.711 sin cabeceras || 64 kb/s
+## +nube | ¿Quién se ocupa normalmente de esto: %s? | -
+los parches del sistema invitado en IaaS || El cliente
+la seguridad física del centro de datos || El proveedor
+el entorno de ejecución en PaaS || El servicio gestionado del proveedor
+los usuarios y permisos en SaaS || La organización que contrata
+## +cab | ¿Qué distancia o valor corresponde a %s? | -
+el canal máximo de par trenzado Ethernet || 100 metros
+el enlace permanente máximo || 90 metros
+la potencia de PoE básico, 802.3af || 15,4 W
+la potencia de PoE+, 802.3at || 30 W
+la longitud de onda habitual de larga distancia en monomodo || 1.550 nm

@@ -1,0 +1,416 @@
+@@ itil
+# ITIL versión 5: qué cambia
+PeopleCert publicó en **2026** la **versión 5** de ITIL. Se presenta como evolución de la 4, no como sustitución: mantiene los siete principios, las cuatro dimensiones y las prácticas.
+- Amplía el foco de la gestión de servicios a la de **productos y servicios digitales**.
+- Introduce un **ciclo de vida de producto y servicio** con ocho actividades iterativas, en lugar de las seis de la cadena de valor de ITIL 4.
+- Da más peso a la **experiencia**, a la transformación y a la **gobernanza de la IA**.
+En el examen, lee **qué versión** cita la pregunta. Si solo dice «ITIL 4», valen las 34 prácticas y las seis actividades explicadas en este tema.
+> ITIL 4: seis actividades en la cadena de valor. Versión 5: ciclo de vida con ocho.
+@@ si
+# Teoría de sistemas en lo esencial
+Un **sistema** es un conjunto de elementos relacionados con un objetivo. Bertalanffy formuló la **teoría general de sistemas**. Elementos: entradas, proceso, salidas, **retroalimentación**, límites y entorno.
+- **Abierto**: intercambia con el entorno, como toda organización. **Cerrado**: no lo hace; es un modelo teórico.
+- **Sinergia**: el todo aporta más que la suma de las partes. **Equifinalidad**: se llega al mismo fin por caminos distintos. **Homeostasis**: tendencia al equilibrio. **Entropía**: tendencia al desorden, que se compensa con información y organización.
+- **Retroalimentación negativa**: corrige y estabiliza, como un termostato. **Positiva**: amplifica, como una cola de reclamaciones que genera más llamadas y más retraso.
+- **Ley de la variedad requerida** (Ashby): un controlador necesita al menos tanta variedad de respuestas como situaciones debe manejar. Un formulario rígido con tres opciones no puede gestionar veinte supuestos.
+**Subsistemas** acoplados con fuerza transmiten los fallos. Un diseño débilmente acoplado resiste mejor.
+# Cuánta información hay en un mensaje
+**Shannon** mide la información en **bits**: un suceso con probabilidad p aporta log₂(1/p). Lo improbable informa más. Lanzar una moneda equilibrada: **1 bit**. Elegir entre 8 opciones iguales: **3 bits**.
+La **entropía** es la media. Con probabilidades 0,5, 0,25 y 0,25: 0,5 × 1 + 0,25 × 2 + 0,25 × 2 = **1,5 bits**. Ningún código sin pérdida puede bajar de ahí de media: es el límite de la compresión. **Redundancia** es lo que sobra; permite corregir errores.
+Atención: esto mide **cantidad**, no significado ni utilidad.
+# Pirámide y tipos de sistema con ejemplos públicos
+- **TPS**, operativo: registro de entrada, nómina. Muchas operaciones, datos exactos y actuales.
+- **MIS**, control: informe mensual de expedientes por unidad. Datos resumidos, estructura fija.
+- **DSS**, apoyo a la decisión: simular cuánto costaría ampliar una ayuda. Modelos, preguntas abiertas, decisiones semiestructuradas.
+- **EIS**, dirección: cuadro de mando con pocos indicadores y posibilidad de detallar.
+- **Sistemas expertos**: base de conocimiento, base de hechos y **motor de inferencia**, con explicación. Encadenan **hacia delante** (de hechos a conclusiones) o **hacia atrás** (de una hipótesis a sus pruebas).
+- **Colaborativos** (OAS, *groupware*) y **de conocimiento** (KWS).
+Cuanto más arriba, menos detalle, más información **externa** y más futuro.
+**Gorry y Scott Morton** cruzan el nivel de Anthony con el tipo de decisión de Simon: estructurada, semiestructurada y no estructurada. Fases de decidir según **Simon**: **inteligencia, diseño, elección** e implantación.
+# Calidad y valor: decidir si merece la pena
+**Valor de la información perfecta** = resultado esperado sabiendo la verdad − resultado esperado sin saberla.
+Ejercicio: lanzar un servicio con 60 % de probabilidad de éxito (ahorro de 100.000) y 40 % de fracaso (pérdida de 50.000). Sin más datos: 0,6 × 100.000 − 0,4 × 50.000 = **40.000**. Con información perfecta solo se lanza si va a funcionar: 0,6 × 100.000 = **60.000**. Valor máximo del estudio: **20.000 euros**. Un piloto de 30.000 no se justifica por este criterio.
+Atributos: exactitud, completitud, oportunidad, pertinencia, comprensión, accesibilidad, coherencia y coste. **Sobrecarga**: más informes no son mejor decisión.
+# Dimensionar: segundo ejercicio completo
+Portal de ayudas, 80.000 solicitudes en 10 días, la mitad en los **dos últimos** y un 20 % de lo diario en la hora punta. Cada solicitud genera 60 peticiones.
+- Día punta: 40.000 / 2 = 20.000 solicitudes. Hora punta: 4.000. Peticiones: 240.000 por hora, **67 por segundo**. Con margen de 3 para picos dentro de la hora: **200**.
+- Concurrencia con 0,3 segundos de respuesta: 200 × 0,3 = **60 peticiones a la vez**.
+- Si un nodo soporta 80 por segundo al 60 % de ocupación: 200 / 80 = 2,5, **3 nodos**, y con reserva, **4**.
+- Adjuntos: 80.000 × 3 × 2 MB = **480 GB**; con réplica, el doble.
+- Red de entrada en la punta: 4.000 × 6 MB por hora = 24 GB: **53 Mb/s** de media.
+Otra vía es **aplanar la demanda**: avisar antes, permitir borradores, sala de espera virtual. Suele costar menos que comprar capacidad para dos días.
+# Economía de los sistemas
+**Coste total de propiedad**: adquisición, implantación, formación, operación, soporte, energía, licencias, actualizaciones y **salida**. El precio inicial puede ser menos de la tercera parte.
+**VAN**: suma de flujos descontados menos la inversión. Ejercicio: inversión de 100.000, ahorro de 40.000 durante 3 años, tasa del 5 %: 38.095 + 36.281 + 34.554 = 108.930. VAN = **8.930**, positivo. **TIR**: tasa que hace el VAN cero; aquí, casi 10 %. **Plazo de recuperación**: 2,5 años, que ignora lo que pasa después.
+En lo público se suman beneficios no monetarios: tiempo ahorrado a la ciudadanía, transparencia, igualdad de acceso. Se explican, no se inventan en euros.
+# Personas y organización
+Estructuras de **Mintzberg**: ápice estratégico, línea media, núcleo de operaciones, tecnoestructura y apoyo. La Administración se aproxima a la **burocracia**, con normas y especialización.
+El enfoque **sociotécnico** pide diseñar a la vez trabajo y tecnología. Causas habituales de fracaso: no participar quien lo usará, requisitos que cambian sin control, datos de mala calidad y formación insuficiente. El **modelo de aceptación de la tecnología** señala dos claves: **utilidad percibida** y **facilidad percibida**.
+> Retroalimentación negativa estabiliza; positiva amplifica.
+> Entropía de Shannon: límite de la compresión sin pérdida.
+> Valor de la información perfecta: lo máximo que conviene pagar por saber.
+> Decisión según Simon: inteligencia, diseño, elección.
+@@ gobtic
+# ISO/IEC 38500 y el papel del órgano de gobierno
+Modelo de tres tareas: **evaluar, dirigir y supervisar**. Seis principios de la edición de **2015**: responsabilidad, estrategia, adquisición, rendimiento, cumplimiento y comportamiento humano. La edición de **2024** se alinea con la **ISO 37000** de gobernanza de organizaciones y reorganiza los principios. Comprueba la edición citada.
+**Weill y Ross** describen quién decide: monarquía de negocio, monarquía de TI, feudal, federal, duopolio y anarquía. Cinco decisiones: principios, arquitectura, infraestructura, necesidades de aplicaciones e inversión.
+Una regla para el examen: **gobernar** fija dirección y límites; **gestionar** planifica, construye, opera y mide dentro de ellos. Quien aprueba la cartera gobierna; quien dirige el proyecto gestiona.
+# Construir un plan de sistemas
+- **Contexto**: misión, normas, planes superiores, demandas ciudadanas.
+- **Situación actual**: inventario de aplicaciones con su **valor** y su **estado técnico**, contratos, equipo, gasto, nivel de cumplimiento del ENS y ENI.
+- **Situación deseada**: servicios, arquitectura objetivo, capacidades.
+- **Diferencias** (*gap*): qué falta.
+- **Iniciativas** con objetivo, coste, dependencias y responsable.
+- **Hoja de ruta** por trimestres, con resultados tempranos visibles.
+- **Seguimiento** con indicadores y revisión anual.
+Herramientas: **DAFO** (debilidades y fortalezas internas; amenazas y oportunidades externas), **PESTEL**, **cinco fuerzas** de Porter, **cadena de valor**, **matriz BCG**, factores críticos de éxito de Rockart. **CAME** convierte el DAFO en acciones: corregir, afrontar, mantener y explotar.
+**Modelo TIME** para la cartera: con mucho valor y buen estado, **invertir**; mucho valor y mal estado, **migrar**; poco valor y buen estado, **tolerar**; poco valor y mal estado, **eliminar**.
+# Priorizar con números
+Puntuación ponderada: impacto ciudadano 40 %, obligación legal 30 %, viabilidad 20 %, ahorro 10 %. Escala de 1 a 5.
+- **Proyecto A** (cita previa): 5, 2, 4, 3. 2 + 0,6 + 0,8 + 0,3 = **3,7**.
+- **Proyecto B** (adecuación al ENS): 3, 5, 3, 1. 1,2 + 1,5 + 0,6 + 0,1 = **3,4**.
+- **Proyecto C** (nuevo portal interno): 2, 1, 5, 2. 0,8 + 0,3 + 1 + 0,2 = **2,3**.
+Por puntos gana A, pero B es **obligatorio**: lo exigido por norma se separa y no compite. Los pesos se aprueban **antes** de puntuar, para que nadie los ajuste al resultado deseado.
+**WSJF** divide el coste del retraso entre la duración: primero lo valioso y corto. **Límite de trabajo en curso**: diez proyectos a la vez con el mismo equipo terminan todos más tarde.
+# Cuadro de mando integral
+**Kaplan y Norton**, cuatro perspectivas: **financiera, cliente, procesos internos, aprendizaje y crecimiento**. En lo público suele encabezar la **ciudadanía** o la misión. El **mapa estratégico** une objetivos por causa y efecto.
+Ejemplo: formar en datos (aprendizaje) → reutilizar información (procesos) → menos documentos exigidos (ciudadanía) → menos coste de tramitación (recursos).
+Indicadores **de resultado** (lo ocurrido) y **de anticipación** (avisan antes). Cada uno necesita definición, fórmula, fuente, frecuencia, responsable y meta. **Ley de Goodhart**: cuando una medida se convierte en objetivo, deja de ser buena medida. Si se premia cerrar expedientes, se cerrarán los fáciles.
+**KPI** mide el rendimiento durante el camino; **KGI**, si se alcanzó la meta; **KRI**, si crece el riesgo. **OKR**: un objetivo inspirador y de 2 a 5 resultados medibles por trimestre.
+# Presupuestar tecnología
+**Funcionar** (mantener), **crecer** (ampliar) y **transformar**. Es habitual que mantener consuma más de dos tercios. **FinOps**: responsabilidad compartida del gasto en la nube, con etiquetas, presupuestos y ajuste de tamaño.
+En contabilidad pública, el **capítulo 6** recoge inversiones reales y el **2**, gastos corrientes en bienes y servicios. El paso de licencias compradas a **suscripciones** traslada gasto del 6 al 2: puede faltar crédito aunque el total baje. Hay que anticiparlo con la oficina presupuestaria, además de los **gastos plurianuales**.
+# Organizar equipos
+**Tipologías de equipos**: alineado con un flujo de valor, de **plataforma**, facilitador y de subsistema complejo. La **ley de Conway** aconseja diseñar equipos según la arquitectura deseada.
+Regla de dependencia sana: externalizar **ejecución**, no **criterio**. La Administración conserva arquitectura, producto, seguridad y control del contrato. Señales de alarma: nadie propio sabe desplegar, el proveedor redacta los requisitos o la documentación solo la tiene él.
+# Arquitectura empresarial
+**TOGAF**, ciclo **ADM**: preliminar; A, visión; B, negocio; C, **sistemas de información** (datos y aplicaciones); D, tecnología; E, oportunidades y soluciones; F, plan de migración; G, gobierno de la implantación; H, gestión del cambio. En el centro, los **requisitos**.
+**Zachman** es una **matriz** de clasificación: qué, cómo, dónde, quién, cuándo y por qué, por perspectivas. No es un método. **ArchiMate** es el lenguaje para dibujarla. La **EIRA** europea ayuda a describir soluciones públicas interoperables con sus cuatro capas: legal, organizativa, semántica y técnica.
+> Evaluar, dirigir y supervisar: ISO/IEC 38500.
+> Lo obligatorio no compite en la puntuación.
+> Zachman clasifica; TOGAF da método.
+> Externaliza ejecución, no criterio.
+> Pasar a suscripción mueve gasto del capítulo 6 al 2.
+@@ norma
+# Distinguir norma, reglamento y especificación
+- **Norma técnica**: documento aprobado por un organismo reconocido, por **consenso**. Voluntaria.
+- **Reglamento técnico**: obligatorio, lo aprueba una autoridad.
+- Una norma pasa a ser exigible si una **ley la cita**, un **contrato** la incluye o un pliego la pide.
+- **Especificación técnica**: menos consenso o madurez. **Norma técnica de interoperabilidad (NTI)**: pese al nombre, es una disposición publicada en el BOE y **obligatoria** para las Administraciones.
+El **Reglamento (UE) 1025/2012** regula la normalización europea: organismos reconocidos, **solicitudes de normalización** de la Comisión y posibilidad de identificar **especificaciones TIC** de foros como W3C o IETF para usarlas en contratación pública.
+# Cómo nace una norma ISO
+Etapas: propuesta (**NP**), borrador de trabajo (**WD**), borrador de comité (**CD**), proyecto en consulta (**DIS**), proyecto final (**FDIS**) y norma (**IS**). El DIS se aprueba con al menos **dos tercios** de los miembros participantes a favor y no más de **un cuarto** del total en contra. Revisión sistemática cada **cinco años**: confirmar, revisar o anular.
+Otros documentos ISO: **TS** (especificación técnica), **TR** (informe técnico, informativo), **PAS** (disponible públicamente). En CEN: **EN**, que los países deben **adoptar** retirando las contradictorias, **CEN/TS** y **CWA**.
+En España, los **comités técnicos de normalización (CTN)** elaboran normas UNE y siguen los comités europeos e internacionales. El **CTN 320** trata ciberseguridad y protección de datos.
+**IETF** funciona de otro modo: acuerdo aproximado y **código que funciona**. No todo **RFC** es un estándar: los hay informativos, experimentales y de buenas prácticas. Un RFC publicado no se modifica: se **sustituye** por otro. En ellos, **MUST** obliga, **SHOULD** recomienda y **MAY** permite.
+**W3C**: borrador, recomendación candidata y **Recomendación**. **IEEE 802**: 802.3 Ethernet, 802.11 Wi-Fi, 802.1Q VLAN, 802.1X control de acceso.
+# Interpretar códigos
+- `UNE-EN ISO/IEC 27001:2023`: norma internacional, adoptada en Europa y en España, edición española de 2023. La internacional es de **2022**. Que los años difieran no significa contenido distinto.
+- `/A1:2024`: modificación. **AC**: corrección de errores.
+- `ISO/IEC 27001:2022` es **certificable**: usa «debe». `27002` es guía: usa «debería».
+Citar en un pliego «ISO 27001 vigente» evita quedar atado a una edición retirada, pero para requisitos técnicos precisos conviene **fecha**, porque el contenido puede cambiar.
+# La familia de gestión y su estructura común
+Las normas de sistemas de gestión comparten diez capítulos: objeto, referencias, términos, **contexto, liderazgo, planificación, apoyo, operación, evaluación y mejora**. Permite un sistema **integrado**: una sola política documental, auditoría y revisión por la dirección para 9001, 20000-1, 22301, 27001 y 42001.
+**ISO/IEC 27001:2022**, anexo A: **93 controles** en cuatro temas: organizativos (**37**), de personas (**8**), físicos (**14**) y tecnológicos (**34**). La **declaración de aplicabilidad** justifica los incluidos y excluidos. Excluir un control **no** es incumplir si se motiva por el riesgo.
+Relación con el **ENS**: hay correspondencias, pero certificar 27001 **no equivale** a cumplir el ENS, que tiene categorías y medidas propias y es obligatorio.
+# Auditoría de certificación, por dentro
+- Contrato y alcance. **Fase 1**: documentación y preparación. **Fase 2**: evidencias en la práctica.
+- Hallazgos: **no conformidad mayor** (fallo sistémico, impide certificar hasta corregir), **menor** (plan de acción) y **observación**.
+- Certificado de **tres años** con **seguimiento anual** y renovación.
+Comprobar un certificado: entidad emisora, **acreditación** (sello ENAC o equivalente), **alcance**, sedes, fechas y estado. Un certificado con alcance «recursos humanos de la oficina central» no dice nada del centro de datos.
+Trampas: una empresa se **certifica**; un laboratorio o una certificadora se **acreditan**. **ISO no certifica** a nadie. La **ISO/IEC 17011** se aplica a los acreditadores; **17020**, inspección; **17021**, certificación de sistemas; **17024**, de personas; **17025**, laboratorios; **17065**, de productos. Los reconocimientos mutuos (EA, IAF, ILAC) hacen válida en otros países una acreditación.
+# Common Criteria y certificación europea
+Vocabulario: **TOE** (lo evaluado), **PP** (perfil de protección, necesidades de un tipo de producto), **ST** (declaración de seguridad de un producto), **SFR** (requisitos funcionales) y **SAR** (de garantía). **EAL1 a EAL7**: más nivel significa más **rigor en la comprobación**, no necesariamente más funciones de seguridad.
+**EUCC** es el primer esquema europeo, basado en Common Criteria, aplicable desde febrero de **2025**, para niveles **sustancial y elevado**. El **Reglamento de Ciberresiliencia** añade marcado **CE** a productos con elementos digitales: notificación de vulnerabilidades explotadas desde el **11 de septiembre de 2026** y régimen completo desde el **11 de diciembre de 2027**.
+En España, **CPSTIC** cataloga productos cualificados (sistemas ENS) y aprobados (información clasificada). **LINCE** es una metodología nacional más ligera, con esfuerzo acotado.
+# Usar normas en contratación
+La LCSP permite prescripciones por **referencia a normas**, siempre con «**o equivalente**». Exigir una marca o un certificado de una sola entidad restringe la competencia.
+- Bien: «sistema de gestión certificado según UNE-EN ISO/IEC 27001 **o equivalente**, cuyo alcance incluya los servicios del contrato».
+- Mal: «certificado emitido por la empresa X».
+- Proporcionalidad: pedir cinco certificaciones para un contrato pequeño expulsa a las pymes sin mejorar el resultado.
+> Una NTI es obligatoria aunque se llame norma técnica.
+> Se certifica la empresa; se acredita a quien certifica.
+> ISO no emite certificados.
+> Más EAL es más garantía en la evaluación, no más funciones.
+> 93 controles: 37, 8, 14 y 34.
+> En pliegos, siempre «o equivalente».
+@@ erp
+# Cómo encajan los módulos
+Finanzas y contabilidad, control de costes, compras, almacén, ventas, producción, recursos humanos, proyectos y mantenimiento. Una **sola operación** actualiza varios: al recibir 100 sillas de 80 euros, aumenta el inventario, se genera una obligación pendiente y el pedido pasa a recibido. En aplicaciones separadas serían tres apuntes con riesgo de discrepancia.
+Datos **maestros** (proveedor, artículo, cuenta, empleado), **transaccionales** (pedido, factura) y **de configuración** (tipos de IVA, calendario). La mayoría de los problemas atribuidos al programa son de **maestros**: el mismo proveedor dado de alta tres veces reparte su gasto y oculta que se superan umbrales de contratación.
+Arquitectura en capas: presentación, aplicación y base de datos. Entornos separados de **desarrollo, pruebas y producción**, con **transportes** controlados. Nadie parametriza directamente en producción.
+# De MRP a ERP con un cálculo
+**MRP** responde qué, cuánto y cuándo pedir, a partir de plan maestro, **lista de materiales** e inventario.
+Ejercicio: hay que entregar 50 mesas en la semana 8. Cada una lleva 4 patas. Hay 60 patas y llegan 40. Necesidad bruta: 200. Neta: 200 − 60 − 40 = **100**. Si el montaje dura 1 semana y el proveedor tarda 3, se necesitan en la 7 y se piden en la **semana 4**.
+**Lote económico** = raíz de (2 × demanda × coste de pedido / coste de almacenar una unidad). Con 1.200 paquetes al año, 30 euros por pedido y 2 euros de almacenamiento: raíz de 36.000 = **190**. **Punto de pedido** = consumo durante el plazo + reserva: 5 diarios, 10 días y 20 de reserva, **70**.
+# Implantar sin hundirse
+- **Preparación**: patrocinio, alcance, equipo mixto. **Modelo de procesos**: talleres y análisis de diferencias. **Construcción**: parametrizar, migrar, integrar. **Preparación final**: formación, prueba de carga, ensayo de corte. **Arranque y soporte intensivo**.
+- **Análisis de diferencias**: para cada una, decidir entre cambiar el proceso, parametrizar, usar extensión o descartar. **Modificar el núcleo** es la última opción: encarece cada actualización.
+- **Migración**: solo lo necesario. Los expedientes cerrados pueden quedar en consulta. Cuadrar **saldos y recuentos** antes y después.
+- **Ensayos de corte**: al menos dos, cronometrados, con criterio de **seguir o volver atrás**.
+Tras el arranque hay una **caída temporal** de productividad: planificarla y reforzar el soporte. Evitar el cierre de ejercicio y la campaña principal.
+Ejercicio de coste a cinco años: licencias 200.000, implantación 600.000, mantenimiento 20 % anual de licencias (200.000), operación 100.000 al año (500.000), formación 80.000. Total: **1,58 millones**. La licencia es el **13 %**: comparar ofertas solo por ese precio engaña.
+# Controles internos
+**Segregación de funciones**: quien da de alta proveedores no autoriza pagos; quien recibe no factura; quien contabiliza no concilia. La **matriz de incompatibilidades** se comprueba al asignar roles.
+**Conciliación a tres bandas**: pedido, recepción y factura. Pedido de 100 a 80 euros, recepción de 95 y factura de 100: se retiene la diferencia de 5 unidades, **400 euros**.
+Registro de cambios en datos sensibles, como la **cuenta bancaria** de un proveedor. Es el objetivo del fraude por correo: se confirma por otro canal con un contacto **ya conocido**.
+# ERP en la Administración
+La gestión pública añade lo que el ERP comercial no trae: **fases del gasto** (autorización, compromiso, reconocimiento de la obligación y propuesta de pago), **fiscalización**, contratación, contabilidad según el plan público y documentos contables.
+Fases **A, D, O y K**; se pueden acumular: **AD** en un contrato ya adjudicado, **ADO** en gastos de cuantía exacta y documento único. Un **RC** retiene crédito.
+Opciones: solución común de la IGAE, producto comercial adaptado o desarrollo propio. Criterio: **reutilizar** antes de comprar, como pide el artículo 157 de la Ley 40/2015, y comprar antes de desarrollar.
+# CRM y atención multicanal
+Una administración no «fideliza clientes», pero necesita **historial único**, seguimiento de solicitudes y coherencia entre teléfono, web y oficina. Funciones: **caso** o *ticket*, base de conocimiento, colas, acuerdos de tiempo, encuestas.
+- **NPS** = % promotores (9 y 10) − % detractores (0 a 6). Con 50 %, 30 % pasivos y 20 %: **30**. En servicios que nadie elige, son más útiles la **satisfacción** (CSAT) y el **esfuerzo** (CES).
+- **Embudo**: 10.000 visitas, 2.000 inician, 1.200 completan. Finalización: **60 %** de los que empiezan. Mirar **en qué paso** abandonan.
+- **RFM**: recencia, frecuencia e importe. **Valor de vida** = margen anual × años: 120 euros durante 4 años, **480**.
+Límites públicos: base jurídica y **finalidad**. Datos obtenidos para tramitar una beca no se usan para campañas. Una segmentación que afecte a derechos exige garantías adicionales.
+# Integrar y explotar datos
+- **Punto a punto**: con n sistemas, hasta n(n − 1)/2 conexiones; con 10, **45**. Con un **intermediario**, 10.
+- **API**: consulta y operación inmediata. **Eventos**: «proveedor modificado» llega a quien le interese. **Lotes**: grandes volúmenes nocturnos.
+- **ETL** transforma antes de cargar; **ELT**, dentro del destino. No lanzar informes pesados contra el sistema operativo: réplica o almacén.
+Un informe a dirección lleva **conclusión, dato, comparación y decisión** que se pide. Ejemplo: «El plazo medio de pago ha subido de 24 a 33 días; el 70 % del aumento viene de dos unidades; se propone reforzarlas un trimestre».
+> Primero cambia el proceso, luego parametriza; modificar el núcleo, al final.
+> La licencia suele ser una parte pequeña del coste total.
+> A, D, O y K: fases del gasto y propuesta de pago.
+> Con n sistemas punto a punto: n(n − 1)/2 conexiones.
+> Cambio de cuenta bancaria: confirmar por otro canal.
+@@ elearn
+# Teorías que justifican el diseño
+- **Conductismo** (Skinner): estímulo, respuesta y refuerzo. Ejercicios con corrección inmediata.
+- **Cognitivismo** (Ausubel, Gagné): organizar la información. **Aprendizaje significativo**: conectar con lo que ya se sabe.
+- **Constructivismo** (Piaget, Vygotsky): construir resolviendo. **Zona de desarrollo próximo**: lo que se logra con ayuda.
+- **Conectivismo** (Siemens): aprender en red. **Andragogía** (Knowles): las personas adultas necesitan saber para qué y aplicarlo pronto.
+**Gagné**, nueve eventos: captar la atención, informar del objetivo, recordar lo previo, presentar, guiar, practicar, dar respuesta, evaluar y favorecer la retención.
+**Mayer**, principios multimedia: palabras con imágenes mejor que solo palabras; **eliminar lo superfluo**; no leer en voz alta el **mismo texto** que aparece en pantalla; dividir en segmentos; señalar lo importante.
+**Bloom** revisado: recordar, comprender, aplicar, analizar, evaluar y **crear**. Objetivo bien escrito: «Al terminar, **clasificará** diez correos en legítimos o fraudulentos con al menos nueve aciertos». «Conocer la seguridad» no se puede evaluar.
+# Modelos de producción
+**ADDIE**: análisis, diseño, desarrollo, implantación y evaluación. **SAM**: ciclos cortos con prototipos. **Diseño inverso**: primero el resultado y su evidencia, después las actividades.
+Estimación orientativa: una hora de curso autoguiado interactivo puede exigir **100 o más horas** de producción; una videoclase simple, muchas menos. Ejercicio: 4 horas de curso a 120 horas de trabajo son 480 horas, unas **13 semanas** de una persona a 37,5.
+Papeles: experto en contenido, diseño instruccional, desarrollo, tutoría, coordinación y administración de la plataforma.
+# SCORM paso a paso
+Un paquete **PIF** es un ZIP con `imsmanifest.xml` en la **raíz**. Define **organizaciones**, **recursos** y metadatos.
+- **SCO**: recurso que se comunica con la plataforma. **Asset**: recurso que no se comunica.
+- En **SCORM 1.2**, el contenido busca el objeto `API` y llama a `LMSInitialize`, `LMSGetValue`, `LMSSetValue`, `LMSCommit` y `LMSFinish`. En **2004**, `API_1484_11` con `Initialize`, `GetValue`, `SetValue`, `Commit` y `Terminate`.
+- Datos: 1.2 usa `cmi.core.lesson_status`; 2004 separa **finalización** (`completion_status`) de **éxito** (`success_status`). Se puede terminar y no aprobar.
+- `suspend_data` guarda el punto de avance: 4.096 caracteres en 1.2 y 64.000 en 2004, tercera edición y posteriores. Superarlo es una causa típica de que un curso «no recuerde».
+Limitaciones: depende del navegador y de la ventana abierta, y solo registra lo que ocurre **dentro** de la plataforma.
+# xAPI, cmi5, LTI y QTI
+Sentencia **xAPI**: «Ana **completó** el simulacro de evacuación», en JSON, con actor, verbo, objeto y, si procede, resultado y contexto. Se guarda en un **LRS**. Registra prácticas, simuladores o lecturas fuera de la plataforma. Su libertad exige acordar **vocabularios**. **cmi5** fija reglas para lanzar cursos con xAPI.
+**LTI 1.3** conecta una herramienta externa con la plataforma mediante **OpenID Connect, OAuth 2.0 y JWT**. Servicios: devolver calificaciones, lista de miembros y enlace profundo. **QTI** intercambia preguntas y exámenes. **Common Cartridge** empaqueta cursos.
+¿Cuál pedir? Curso que debe funcionar en cualquier plataforma: **SCORM**. Aprendizaje en el puesto: **xAPI**. Laboratorio virtual externo: **LTI**. Banco de preguntas trasladable: **QTI**.
+# Metadatos y accesibilidad
+**LOM** (IEEE 1484.12.1), nueve categorías: general, ciclo de vida, metametadatos, técnica, **uso educativo**, derechos, relación, anotación y clasificación. **LOM-ES** es el perfil español. **Licencias Creative Commons**: BY, SA, NC y ND. BY-SA obliga a compartir igual; **ND** impide adaptar, así que no sirve para traducir un curso.
+Accesibilidad: subtítulos y transcripción, descripción de imágenes, teclado, tiempos ampliables en exámenes y documentos bien estructurados. Una actividad de **arrastrar** necesita alternativa.
+# Evaluar de verdad
+**Kirkpatrick**: 1, reacción; 2, aprendizaje; 3, **comportamiento** en el puesto; 4, resultados. **Phillips** añade el retorno.
+Ejemplo, curso contra correos fraudulentos: 1, valoración de 8,5; 2, la nota sube de 5 a 8; 3, los clics en simulaciones bajan del 24 % al 7 %; 4, menos incidentes. Un 9 de satisfacción **no demuestra** aprendizaje.
+Preguntas: **índice de dificultad** = aciertos / respuestas; con 0,95 no distingue. **Discriminación**: diferencia de acierto entre el grupo alto y el bajo; si es negativa, la pregunta está mal hecha o la clave es errónea. **Fiabilidad**, alfa de Cronbach, y **validez**: que mida lo que dice.
+**Retorno**: beneficio neto / coste. Coste de 40.000 y beneficio de 70.000: 30.000 / 40.000 = **75 %**.
+# Dimensionar la plataforma
+5.000 alumnos, 5 % conectados a la vez: 250. Con una petición cada 10 segundos: **25 por segundo**. El vídeo manda: 250 a 2 Mb/s son **500 Mb/s**, que conviene llevar a una **red de distribución**. El peor momento es un **examen a la misma hora**: 5.000 inicios en un minuto son 83 por segundo; mejor abrir por franjas.
+Integraciones: identidad corporativa, recursos humanos (altas y expediente formativo), videoconferencia y firma de certificados. Datos personales: notas y actividad son accesibles solo a quien lo necesita, con plazo de conservación. La analítica para detectar abandono debe ser **informada** y no servir de control laboral encubierto.
+> SCO se comunica con la plataforma; asset, no.
+> SCORM 2004 separa terminar y aprobar.
+> LTI conecta herramientas; QTI intercambia preguntas; xAPI registra experiencias.
+> Satisfacción alta no demuestra aprendizaje.
+> ND impide adaptar.
+@@ ecom
+# La reforma europea de pagos
+El Parlamento Europeo aprobó el **15 de diciembre de 2026** la tercera directiva de servicios de pago, **PSD3**, y el reglamento de servicios de pago, **PSR**. A la fecha de este texto quedaba pendiente su publicación en el Diario Oficial; el reglamento prevé, con carácter general, **21 meses** hasta su aplicación. Hasta entonces rigen la PSD2 y el RDL 19/2018.
+- La **directiva** regula autorización y supervisión de entidades, y hay que transponerla. El **reglamento** fija derechos, obligaciones y responsabilidad, y se aplica directamente.
+- Unifica entidades de pago y de **dinero electrónico**, y refuerza la lucha contra el fraude y la responsabilidad de los proveedores.
+Si la convocatoria se cierra antes de su aplicación, la respuesta segura sigue siendo la **normativa vigente**.
+# Responsabilidad en un pago no autorizado
+Con la normativa vigente, el banco debe **devolver** de inmediato el importe no autorizado, a más tardar al final del **día hábil siguiente**. El cliente soporta como máximo **50 euros** si hubo pérdida o robo del instrumento, y todo si actuó con **fraude o negligencia grave**. La prueba corresponde al proveedor. Plazo para comunicarlo: **13 meses**.
+Caso: Ana recibe un cargo de 600 euros que no reconoce. Avisa el mismo día. El banco devuelve, salvo sospecha fundada de fraude comunicada por escrito. Que se usara el código correcto **no prueba** por sí solo que lo autorizara.
+**Autenticación reforzada**: dos elementos **independientes** de categorías distintas. Contraseña y PIN no valen: son ambos conocimiento. Exenciones: bajo importe remoto (hasta 30 euros, con límite acumulado de 100 o cinco operaciones), sin contacto (hasta 50, con límites acumulados), recurrentes de igual importe, beneficiarios de confianza y análisis de riesgo.
+**Banca abierta**: proveedores de **iniciación** (ordenan el pago) y de **información sobre cuentas** (leen). Acceden por API con consentimiento, nunca con las claves entregadas a un tercero.
+# PCI DSS y cómo reducir alcance
+La versión vigente de la norma es la **4.0.1**, con **12 requisitos**. Reglas de oro: **nunca** guardar el código de verificación tras autorizar, ni la banda o el PIN; mostrar como máximo el prefijo del emisor y los últimos cuatro dígitos; cifrar si se almacena.
+Formas de integrar, de menos a más carga: **redirección** al TPV, marco incrustado, campos alojados por la pasarela y formulario propio. Cuanto menos toque la tienda los datos, menos controles. La 4.0 añadió vigilancia de los **guiones de la página de pago**, por ataques que copian la tarjeta mientras se escribe.
+**Luhn**: comprobación del último dígito. Detecta errores al teclear, no garantiza que la tarjeta exista.
+# Diseñar un pago que no cobra dos veces
+Estados: creado, pendiente, autorizado, capturado, fallido, devuelto. Problemas y soluciones:
+- **Doble clic**: clave de **idempotencia** por intento; el servidor devuelve el mismo resultado.
+- **El navegador no vuelve**: la confirmación válida es la **notificación de servidor a servidor**, firmada y comprobada.
+- **Notificación repetida**: procesarla una sola vez, por su identificador.
+- **Notificación falsa**: comprobar firma, importe y pedido.
+- **Se agota el tiempo**: consultar el estado antes de reintentar.
+- **Conciliación** diaria entre pedidos, pasarela y banco.
+El **importe** se calcula siempre en el servidor. Si llega del navegador, alguien pagará un euro.
+# Consumidores: casos resueltos
+- Compra el 1 de marzo y recibe el **5**: los 14 días naturales cuentan desde la **recepción**; termina el 19. Devolución del dinero, gastos de envío ordinario incluidos, en 14 días.
+- Si la tienda **no informó** del desistimiento: el plazo se amplía 12 meses.
+- Taza con el nombre grabado: **sin** desistimiento. Entradas para fecha concreta: tampoco. Curso en línea ya empezado con consentimiento y renuncia: tampoco.
+- Casilla premarcada de seguro: **no válida**; el consentimiento adicional debe ser expreso.
+- Precio rebajado: debe indicarse el **más bajo de los 30 días anteriores**.
+- Garantía legal: **tres años** en bienes nuevos; se presume que la falta existía si aparece en los **dos primeros**.
+**Cookies**: técnicas, sin consentimiento; analíticas y publicitarias, con él. Rechazar debe ser **tan fácil** como aceptar. Correo comercial: consentimiento previo, salvo clientes con productos similares, y siempre con opción de baja (artículos 21 y 22 de la LSSI).
+**DSA**: mercados en línea deben **identificar** a los comerciantes, ofrecer aviso de contenidos ilícitos y motivar las retiradas. **Accesibilidad**: la **Ley 11/2023** transpuso la directiva europea y alcanza al comercio electrónico desde el **28 de junio de 2025**, con excepción para microempresas de servicios.
+# Medir una tienda
+100.000 visitas, 2.000 pedidos, 120.000 euros de ventas, 24.000 en publicidad y margen del 30 %.
+- Conversión: **2 %**. Pedido medio: **60 euros**. Coste de adquisición: **12**.
+- Margen por pedido: 18; tras publicidad, **6**. ROAS: 120.000 / 24.000 = **5**.
+- Subir la conversión del 2 al 2,2 % añade 200 pedidos y 3.600 euros de margen **sin más publicidad**.
+**Prueba A/B**: una sola diferencia, reparto al azar, tamaño calculado antes y sin parar al primer resultado favorable.
+# Factura electrónica: comparar sistemas
+- **Facturae y FACe**: facturas al sector público. **RD 238/2026**: entre empresas. **VERIFACTU**: cómo deben ser los **programas** de facturación. **SII**: envío de **registros** a la AEAT. Una misma empresa puede estar sujeta a varios.
+- **EN 16931** define el **contenido semántico**; UBL y CII son **formas** de escribirlo. **Peppol** es la **red** para transportarlo.
+Ejercicio de validación: base 1.000, IVA 21 % 210, retención 15 % 150. Total: 1.000 + 210 − 150 = **1.060**. Comprobaciones: suma de líneas, tipos, NIF, códigos DIR3, número de expediente y duplicados.
+Pago público: la Administración debe pagar en **30 días** desde la aprobación de la conformidad, que a su vez tiene un máximo de 30 desde la entrega. Superarlo genera intereses y **40 euros** por costes de cobro.
+> PSR se aplica directamente; PSD3 se transpone.
+> La confirmación del pago es la del servidor, no la del navegador.
+> Contraseña y PIN no son dos factores.
+> Desistimiento: 14 días naturales desde la recepción.
+> EN 16931 es el contenido; UBL, la forma; Peppol, la red.
+@@ intranet
+# Planificar direcciones: ejercicio completo
+Rangos privados: `10.0.0.0/8`, `172.16.0.0/12` (hasta 172.31.255.255) y `192.168.0.0/16`. Sede con 200 puestos, 100 teléfonos, 50 cámaras, 25 impresoras y 20 servidores. Se parte de `10.20.0.0/22`: 1.024 direcciones.
+- Puestos: **/24**, 254 útiles: `10.20.0.0/24`.
+- Teléfonos: **/25**, 126: `10.20.1.0/25`.
+- Cámaras: **/26**, 62: `10.20.1.128/26`.
+- Impresoras: **/27**, 30: `10.20.1.192/27`.
+- Servidores: **/27**, 30: `10.20.1.224/27`.
+- Queda libre `10.20.2.0/23` para crecer. Se asigna **de mayor a menor** para no dejar huecos.
+Útiles = 2^(32 − prefijo) − 2. Resumir en una sola ruta /22 simplifica el encaminamiento.
+**Solape**: si dos organismos usan `192.168.1.0/24`, no pueden conectarse directamente. Se resuelve con traducción o con un plan común. La red SARA reparte direcciones según un **plan de direccionamiento** para evitarlo.
+**IPv6**: cada subred suele ser **/64** y una sede recibe un **/48**, con 65.536 subredes. Direcciones locales únicas: `fc00::/7`. Convivencia: **doble pila**, túneles o traducción NAT64.
+# Diseño jerárquico y alta disponibilidad
+**Acceso** (puestos), **distribución** (políticas) y **núcleo** (velocidad). En centros de datos, **hoja y espina** (*leaf-spine*): cualquier servidor a la misma distancia.
+- **VRRP**: dos routers comparten una dirección; si cae uno, responde el otro. **LACP**: varios cables como uno solo. **RSTP**: evita bucles. **OSPF** dentro; **BGP** entre organizaciones.
+- **QoS**: marcar voz con **DSCP EF** (46). Priorizar no crea ancho de banda: decide quién espera.
+**802.1Q** etiqueta tramas con 12 bits de VLAN: 4.094 útiles. **VXLAN** usa 24 bits: 16 millones, y permite extender redes sobre IP.
+# Cortafuegos y zonas
+Tipos: filtrado de paquetes, **con estado**, proxy de aplicación y de **nueva generación** (aplicación, usuario, intrusiones). Regla final: **denegar todo**. Se evalúan en orden, y gana la primera que coincide.
+Ejemplo para una web pública:
+- Internet → DMZ, proxy inverso, TCP 443: permitir.
+- DMZ, proxy → red de aplicaciones, puerto del servicio: permitir.
+- Aplicaciones → base de datos, solo su puerto: permitir.
+- DMZ → red interna, resto: **denegar**. Base de datos → Internet: denegar.
+Dos cortafuegos de **fabricantes distintos** evitan que un mismo fallo abra ambos. El CCN recoge arquitecturas de protección de perímetro (**CCN-STIC 811** y serie relacionada) para interconexiones en el ENS.
+**IDS** avisa; **IPS** bloquea. **NTA** detecta comportamientos anómalos. Registrar también lo **permitido**: el atacante suele moverse por conexiones válidas.
+# DNS interno y servicios comunes
+**DNS dividido**: `intranet.organismo.es` responde con la dirección privada dentro y no existe fuera. Riesgo: las dos zonas se desincronizan. **DNSSEC** firma respuestas; no cifra. **DoH y DoT** cifran la consulta, y pueden saltarse los filtros internos si el navegador usa otro servidor.
+**DHCP**: descubrir, ofrecer, solicitar y confirmar (**DORA**). Con el servidor en otra subred hace falta un **agente de retransmisión**. **NTP**: hora única; sin ella fallan Kerberos, registros y firmas.
+**Proxy directo**: representa a los **usuarios** al salir. **Proxy inverso**: representa a los **servidores** al entrar.
+# SARA y servicios que viajan por ella
+La **Red SARA** interconecta las Administraciones y enlaza con las instituciones europeas. Su uso y requisitos parten de la Ley 40/2015 y del **ENI**, desarrollados por la **NTI de requisitos de conexión**.
+Servicios que se apoyan en ella: intermediación de datos (**PID**), **SIR** para intercambio registral, **Cl@ve**, **@firma**, **Notific@**, **DIR3**, FACe y **Archive**. Que un servicio esté en SARA **no exime** de autenticar, cifrar y autorizar: es una red de confianza, no una garantía.
+Consulta de un dato: el organismo **requirente** identifica procedimiento, finalidad y funcionario o sello; el **cedente** comprueba la autorización, responde y **ambos registran**. Ley 39/2015, artículo 28: la persona no tiene que aportar lo que ya obra en poder de la Administración, salvo que se **oponga** o una ley exija consentimiento.
+**Sistema técnico de una sola vez** (Reglamento 2018/1724): permite pedir pruebas a autoridades de otro Estado, con **solicitud expresa** y **vista previa** de la persona.
+# Extranet y accesos de terceros
+Acceso por **aplicación publicada**, no por red. Cuenta nominal, doble factor, caducidad ligada al contrato y registro. Mantenimiento remoto de un proveedor: **servidor de salto**, sesión grabada, abierta solo cuando se pide.
+Federación: cada organización identifica a los suyos. Así, quien deja la empresa colaboradora pierde el acceso **sin que tengas que enterarte**.
+# Intranet como producto
+Fracasa por contenido viejo y mal buscador. Funciona con: **propietario** de cada página, fecha de revisión, buscador con sinónimos, tareas frecuentes en portada, versión móvil y accesibilidad, que también es exigible a intranets según el RD 1112/2018 en los términos que fija.
+Indicadores: tareas completadas, búsquedas sin resultado, páginas sin revisar en un año. Las visitas no miden utilidad.
+# Vigilar la red
+**SNMP** versión **3** (cifra y autentica; las anteriores envían la comunidad en claro), **NetFlow e IPFIX** (quién habla con quién y cuánto), **syslog**, telemetría en flujo. **Línea base**: saber qué es normal.
+Orden de diagnóstico: enlace, dirección, puerta de enlace, encaminamiento, DNS, puerto, certificado y aplicación. Ejemplo: responde por IP y no por nombre, **DNS**; responde al *ping* y no abre la web, **puerto o servicio**; abre con aviso, **certificado**; va bien con textos y se corta con archivos grandes, **MTU**, típico en VPN.
+> 172.16.0.0/12 llega hasta 172.31.
+> Asigna subredes de mayor a menor.
+> Proxy directo, por los usuarios; inverso, por los servidores.
+> DNSSEC firma, no cifra.
+> Estar en SARA no sustituye a la autenticación.
+@@ cibernac
+# Situación de NIS2 en España
+El Gobierno aprobó el anteproyecto de **Ley de Coordinación y Gobernanza de la Ciberseguridad** en enero de **2025**. Según análisis jurídicos de octubre de 2026, no llegó a remitirse a las Cortes como proyecto y su tramitación quedó **paralizada** con la convocatoria electoral. Mientras no haya ley, siguen vigentes el **RDL 12/2018** y el **RD 43/2021**.
+El anteproyecto preveía un **Centro Nacional de Ciberseguridad** como autoridad de coordinación. En el examen, responde con lo **vigente** y menciona el resto como proyecto.
+NIS2, lo que más se pregunta:
+- **Esenciales**: en general, grandes entidades de sectores de **alta criticidad** (anexo I) y algunas con independencia de su tamaño. **Importantes**: el resto dentro del ámbito.
+- **Sanciones máximas** mínimas que deben prever los Estados: esenciales, **10 millones o 2 %** del volumen de negocio mundial; importantes, **7 millones o 1,4 %**, la mayor de ambas cifras.
+- **Supervisión**: previa y posterior en esenciales; **posterior** en importantes.
+- Los órganos de dirección **aprueban** las medidas, las supervisan y deben **formarse**.
+- Diez grupos de medidas mínimas: políticas de riesgo, incidentes, continuidad, cadena de suministro, adquisición y desarrollo, evaluación de eficacia, higiene y formación, criptografía, personal y control de acceso, y autenticación multifactor.
+# ENS: roles y documentos
+- **Responsable de la información** y **del servicio**: fijan niveles. **Responsable de la seguridad**: decide medidas y supervisa. **Responsable del sistema**: lo opera. Seguridad y sistema deben estar **diferenciados**: quien opera no se evalúa a sí mismo.
+- Documentos: **política de seguridad**, normativa, procedimientos, valoración, análisis de riesgos, **declaración de aplicabilidad**, plan de mejora e informe de auditoría.
+- **Prestadores** privados del sector público también deben cumplir. En contratos se exige la **certificación** de la categoría correspondiente.
+Familias del anexo II. Marco **organizativo** (org): política, normativa, procedimientos y autorización. **Operacional** (op): planificación, control de acceso, explotación, recursos externos, nube, continuidad y monitorización. **Protección** (mp): instalaciones, personal, equipos, comunicaciones, soportes, aplicaciones, información y servicios.
+Medidas con **refuerzos** (R1, R2…): requisitos adicionales según el nivel. Medidas **compensatorias**: permiten sustituir una por otra equivalente, justificada.
+Ejercicio: disponibilidad **baja**, integridad **media**, confidencialidad **media**, autenticidad **media** y trazabilidad **baja**. Categoría **MEDIA**: auditoría cada dos años y certificación. Una medida ligada solo a disponibilidad se aplica en **su** nivel, bajo, no en el de la categoría.
+# Análisis de riesgos con MAGERIT
+**MAGERIT v3**: método del sector público español, en tres libros (método, catálogo y técnicas). Herramienta: **PILAR**.
+- **Activos** y dependencias: esenciales, información y servicios. **Amenazas**. **Salvaguardas**. **Impacto** y **riesgo**, potencial y residual.
+- **Degradación**: parte del valor que se pierde. **Impacto** = valor × degradación. **Riesgo** = impacto × probabilidad.
+Ejercicio: activo de 100.000 euros, degradación del 40 % y frecuencia de 0,5 al año. Impacto: 40.000. Riesgo: **20.000 al año**. Una salvaguarda que reduce la frecuencia un 80 % deja **4.000**.
+Tratamiento: **mitigar, transferir, evitar o aceptar**. Lo residual lo acepta **la dirección**, no el técnico. Un seguro transfiere el coste, no la responsabilidad legal.
+# Clasificar un incidente
+Clases de la guía nacional: contenido abusivo, **contenido dañino**, obtención de información, **intento de intrusión, intrusión, disponibilidad**, compromiso de la información, fraude, vulnerable y otros.
+La **peligrosidad** depende del tipo de amenaza y se valora al principio; el **impacto**, del daño real, y puede cambiar. Escala: **bajo, medio, alto, muy alto y crítico**. Se notifica atendiendo al **mayor** de los dos.
+Ejemplo: cifrado de tres equipos administrativos sin datos sensibles frente al del sistema de emergencias: misma técnica, impacto muy distinto.
+Con el RGPD, el plazo de **72 horas** cuenta desde que el responsable tiene **constancia** de la brecha. Si no se sabe todo, se notifica **por fases**. Se documenta **siempre**, también cuando no hay que notificar.
+# Evidencias digitales
+Orden de **volatilidad**: registros y caché, memoria, estado de red y procesos, disco, registros remotos y copias. Se recoge primero lo que antes desaparece.
+- **Clonar** bit a bit con bloqueador de escritura y calcular **resumen** del original y de la copia. Se analiza la **copia**.
+- **Cadena de custodia**: quién, cuándo, dónde y para qué. Un hueco puede invalidar la prueba.
+- Normas: **ISO/IEC 27037**, **UNE 71505** y **UNE 71506**.
+Formatear deprisa para volver a funcionar destruye la explicación de lo ocurrido.
+# Defender por capas
+Marco **NIST CSF 2.0** (2024): **gobernar**, identificar, proteger, detectar, responder y recuperar. La función de gobernar se añadió en la versión 2.
+Medidas por eficacia frente a ataques comunes: doble factor resistente a la suplantación, parches rápidos en lo expuesto, administradores separados de cuentas normales, **listas de aplicaciones permitidas**, segmentación, copias inmutables, EDR vigilado y formación con simulacros.
+**ATT&CK**: 14 tácticas en la matriz empresarial clásica, desde reconocimiento hasta impacto; la matriz se actualiza cada año. Uso práctico: tomar las técnicas de los grupos que atacan a tu sector y comprobar **cuáles detectarías**.
+**Ejercicios**: equipo **rojo** ataca, **azul** defiende y **morado** hace que aprendan juntos. **Caza de amenazas**: buscar sin esperar a la alerta.
+Indicadores: tiempo de detección, contención y recuperación; porcentaje de equipos con parches críticos en plazo; cobertura de doble factor; restauraciones probadas.
+# Cadena de suministro y soberanía
+Un proveedor con acceso remoto es parte de tu superficie de ataque. Exigir: medidas ENS, aviso de incidentes en horas, inventario de componentes, subcontratistas, ubicación de datos y **salida**. Revisar a los críticos cada año.
+**Reglamento de Cibersolidaridad** (UE 2025/38): sistema europeo de alerta, mecanismo de emergencia y reserva de ciberseguridad. Junto con la **red EU-CyCLONe** para grandes crisis y la red de **CSIRT** para lo operativo.
+> Sin ley española de NIS2, siguen el RDL 12/2018 y el RD 43/2021.
+> Responsable de seguridad y del sistema: diferenciados.
+> El riesgo residual lo acepta la dirección.
+> Notifica según el mayor entre peligrosidad e impacto.
+> 72 horas desde que se tiene constancia, y se puede completar después.
+> NIST CSF 2.0 añadió «gobernar».
+@@ telecom
+# Mapa de normas y su reforma
+- **Ley 11/2022**: ley general. **Código Europeo** (Directiva 2018/1972): su origen. **Reglamento 2018/1971**: BEREC. **Reglamento 2015/2120**: Internet abierta. **Reglamento 2022/612**: itinerancia hasta **2032**. **Reglamento 2024/1309**: infraestructura de gigabit.
+- **RD 899/2009**: carta de derechos del usuario. **RD 346/2011**: infraestructuras comunes en edificios. **RD 123/2017**: uso del dominio radioeléctrico. **RD 1066/2001**: emisiones.
+- **Ley 13/2022**: comunicación audiovisual.
+La Comisión propuso un **Reglamento de Redes Digitales** (*Digital Networks Act*) que revisaría este marco. En 2026 seguía en tramitación, con consulta pública en España entre mayo y junio. Hasta que se apruebe, rige lo anterior.
+# Conceptos que se confunden
+- **Red pública** y **servicio disponible al público**: se puede explotar una sin ofrecer directamente el otro.
+- **Servicios interpersonales basados en numeración** (llamadas) e **independientes** de ella (mensajería por Internet). Los segundos tienen menos obligaciones: solo **comunican** su actividad a la CNMC, a efectos estadísticos y censales.
+- **Muy alta capacidad**: red de fibra al menos hasta el lugar de distribución o de prestaciones equivalentes.
+- **Interconexión**: unir redes para que los usuarios se comuniquen. **Acceso**: poner recursos a disposición de otro operador. Interconectar es un tipo de acceso.
+- **Operador neutro**: ofrece red a otros sin vender al público.
+- **Autoprestación**: red para uso propio.
+# Notificar y empezar
+Quien quiere explotar una red o prestar un servicio lo **comunica** antes al Registro de Operadores. No se concede permiso: se verifica que la notificación sea completa y se inscribe. Después: derechos de **ocupación**, interconexión, **numeración** y participar en licitaciones; obligaciones de información, calidad, seguridad, colaboración con agentes facultados y **tasas**.
+Tasas de la ley: general de operadores (con límite máximo del 1 por mil de los ingresos), por **numeración**, por **reserva del espectro** y de telecomunicaciones.
+**Interceptación legal**: solo con **autorización judicial** u otra legalmente prevista. Los datos conservados por la **Ley 25/2007** son de tráfico y localización, no el **contenido**. Atención: el TJUE limitó la conservación generalizada, lo que afecta a cómo se interpreta esta ley.
+# Numeración
+El Gobierno aprueba los **planes nacionales de numeración**. La **CNMC** otorga los derechos de uso de los números y lleva su registro, según el artículo **30.5** de la Ley 11/2022. Con la ley anterior lo hacía el Ministerio, así que muchos apuntes antiguos dicen otra cosa.
+Rangos: **6 y 7**, móviles; **8 y 9**, fijos; **900 y 800**, gratuitos para quien llama; **901 y 902**, coste compartido o a cargo de quien llama, **vetado** para atención al cliente; **803, 806 y 807**, tarificación adicional; **112**, emergencias; **016**, violencia de género; **017**, ciberseguridad; **010 y 012**, información local y autonómica; **060**, Administración General del Estado.
+**Portabilidad**: conservar el número al cambiar de operador, en **un día hábil**. La gestiona el operador **receptor**. Hay indemnización por retrasos.
+**Llamadas comerciales**: requieren consentimiento u otra base legítima según el artículo 66 de la ley. Las órdenes contra la **suplantación de identidad** obligan a bloquear llamadas con numeración falsa.
+# Mercados: resolver un caso
+Un municipio tiene tres redes de fibra con cuotas del 40, 35 y 25 %. ¿Hay que regular el acceso mayorista?
+- **Mercado**: acceso local mayorista en ubicación fija, en esa zona. **Estructura**: tres redes propias, competencia efectiva probable.
+- **HHI** = 40² + 35² + 25² = 1.600 + 1.225 + 625 = **3.450**. Concentrado, pero el índice no decide solo: cuentan los cambios de operador, precios y barreras.
+- Conclusión razonable: **no imponer** obligaciones de acceso a la fibra, y mantener el acceso a **conductos**.
+Otro municipio con una única red del operador histórico: no hay presión competitiva; procede identificar **poder significativo** e imponer acceso, no discriminación y, si hace falta, control de precios.
+Una cuota superior al **50 %** es indicio fuerte de poder significativo; por debajo del 25 %, es improbable. No son reglas automáticas.
+**Obligaciones posibles**: transparencia (oferta de referencia), no discriminación, separación contable, acceso a recursos, control de precios y orientación a costes, y, como último recurso, **separación funcional**.
+# Consejo y procedimiento de la CNMC
+El **Pleno** conoce de lo más relevante, incluidas discrepancias entre salas; las salas, del resto. La **Sala de Competencia** la preside el presidente; la de **Supervisión Regulatoria**, el vicepresidente. Cuatro direcciones de **instrucción**: Competencia, **Telecomunicaciones y Sector Audiovisual**, Energía, y Transportes y Sector Postal. La instrucción está **separada** de la resolución.
+En **conflictos** entre operadores, resuelve en un máximo de **cuatro meses** y puede adoptar medidas **provisionales**. Sus actos no se recurren en alzada: ponen fin a la vía administrativa y van a la **Audiencia Nacional**.
+En **competencia** aplica la **Ley 15/2007**: acuerdos prohibidos (art. 1), **abuso de posición dominante** (art. 2) y falseamiento por actos desleales (art. 3), además de concentraciones y ayudas. Multas de hasta el **10 %** del volumen de negocios. **Clemencia**: quien delata primero un cártel puede quedar exento.
+Caso: tres empresas pactan repartirse contratos públicos de telefonía. Es un **cártel**, artículo 1. No es un conflicto entre operadores, y puede ser también delito y causa de **prohibición de contratar**.
+# Espectro: decidir el título
+- Wi-Fi en una oficina: **uso común**, sin título. Emisora de radioaficionado: **uso especial**.
+- Red de radio de una policía local: **uso privativo**, mediante **afectación** si es una Administración.
+- Red 5G de un operador en 3,5 GHz: **concesión**, por licitación si se limita el número.
+- Red privada de una fábrica para sí misma: autoprestación, autorización **individual**.
+Ejercicio: un punto de acceso municipal Wi-Fi en una plaza usa espectro común, así que **no necesita** título de espectro; sí analizar la notificación como operador, el régimen de gratuidad y la potencia máxima.
+# Servicio universal, en la práctica
+Vecina de una aldea sin fibra que pide conexión: la solicitud es **razonable** según ubicación y coste. El operador designado debe ofrecer conexión con la velocidad mínima y precio asequible, con **cualquier tecnología** adecuada. Si no se cumple, reclamación ante la **Oficina de Atención al Usuario**.
+El **coste neto** se reparte mediante un **fondo** entre operadores que superan un umbral de ingresos. El **RD 1026/2026** aprobó el nuevo reglamento, en vigor desde el 1 de enero de 2027: contribuyen los operadores con ingresos brutos anuales superiores a **100 millones de euros**, y el mecanismo solo se activa si hay que designar un operador y existe carga injustificada.
+# Despliegue y ayuntamientos
+La ley establece carácter **básico** y de interés general para las redes. Un plan urbanístico no puede bloquearlas; necesita **informe preceptivo y vinculante** del Ministerio. Para muchas instalaciones, la licencia se sustituye por **declaración responsable**.
+**Reglamento de gigabit**: información sobre infraestructuras físicas y obras en punto único, coordinación de obras con financiación pública y plazo de **cuatro meses** para permisos.
+> La notificación no es una autorización.
+> La CNMC otorga los números; el Gobierno aprueba los planes.
+> La CNMC resuelve; se recurre ante la Audiencia Nacional.
+> Más del 50 % de cuota es indicio, no regla automática.
+> Wi-Fi es uso común del espectro.
+> Regulación ex ante; competencia ex post.

@@ -1,0 +1,682 @@
+@@ a2 | Cita previa y gestión de turnos en oficinas
+La Dirección General de Atención Ciudadana gestiona **120 oficinas** con 900 puestos de atención. Hoy cada provincia usa una aplicación distinta. Se quiere un sistema único para pedir cita por Internet, teléfono y en la propia oficina, con pantallas de turno y estadísticas.
+Datos conocidos:
+- Se conceden 2,4 millones de citas al año. El 60 % se pide por Internet, el 25 % por teléfono y el 15 % en la oficina.
+- El 18 % de quienes piden cita no acude.
+- Una persona puede tener una sola cita activa por trámite y oficina. La anula con un código, sin certificado.
+- Cada oficina abre unos trámites concretos, con duración y horario propios. Un puesto puede atender varios trámites.
+- La cita guarda nombre, documento de identidad, teléfono o correo, trámite, oficina, fecha y hora.
+- Debe funcionar aunque una oficina pierda la conexión con el centro durante la mañana.
+- Plazo: nueve meses. Equipo propio de seis personas y un contrato de desarrollo ya vigente.
+?? Identifique los actores y los principales casos de uso, y enumere los requisitos funcionales y no funcionales más relevantes.
+**Actores.** Ciudadanía, personal de información (telefónica y presencial), personal de puesto, responsable de oficina, administración central, pantalla de sala y sistema de mensajería.
+**Casos de uso principales**
+- Ciudadanía: consultar huecos, pedir cita, consultarla, cambiarla y anularla.
+- Información: pedir o anular en nombre de otra persona, dejando constancia de quién lo hizo.
+- Puesto: llamar al siguiente, registrar llegada, inicio, fin y no presentación, y derivar a otro trámite.
+- Responsable: configurar horarios, trámites, puestos y cierres imprevistos.
+- Administración central: gestionar oficinas, catálogo, permisos y cuadros de mando.
+**Requisitos funcionales.** RF1, no permitir dos citas activas de la misma persona para el mismo trámite y oficina. RF2, reservar el hueco de forma que no pueda asignarse dos veces. RF3, enviar justificante y recordatorio. RF4, anular con código. RF5, ordenar turnos mezclando cita previa, atención sin cita y prioridad. RF6, seguir atendiendo sin conexión. RF7, obtener estadísticas de espera, atención y ausencias.
+**Requisitos no funcionales, medibles.** Respuesta inferior a 2 segundos en el 95 % de las consultas; disponibilidad del 99,8 % en horario de atención; accesibilidad conforme a EN 301 549; categoría **media** del ENS como punto de partida, pendiente de valoración; interfaz en las lenguas cooficiales; y conservación limitada de los datos personales.
+**Regla de negocio que conviene destacar**: la cita ordena la atención, pero no puede impedir que alguien presente un documento el último día de plazo.
+?? Proponga el modelo de datos: entidades, atributos principales, claves, relaciones y restricciones.
+**Entidades** (PK, clave principal; FK, ajena)
+- OFICINA (id_oficina PK, código DIR3, nombre, dirección, zona horaria, activa)
+- TRAMITE (id_tramite PK, nombre, duración por defecto)
+- OFICINA_TRAMITE (id_oficina FK, id_tramite FK, duración, antelación máxima; PK compuesta)
+- PUESTO (id_puesto PK, id_oficina FK, número)
+- PUESTO_TRAMITE (id_puesto FK, id_oficina FK, id_tramite FK; PK compuesta por puesto y trámite)
+- HORARIO (id_horario PK, id_oficina FK, id_tramite FK, día, desde, hasta, vigencia)
+- HUECO (id_hueco PK, id_oficina FK, id_tramite FK, inicio, capacidad, ocupadas)
+- PERSONA (id_persona PK, tipo_doc, num_doc, nombre, teléfono, correo; tipo y número únicos)
+- CITA (id_cita PK, id_hueco FK, id_persona FK, estado, canal, resumen del código de anulación, creada)
+- TURNO (id_turno PK, id_cita FK opcional, id_oficina FK, id_tramite FK, id_puesto FK opcional, letra y número, llegada, llamada, inicio, fin, prioridad)
+**Relaciones.** OFICINA y TRAMITE, varios a varios. OFICINA y PUESTO, uno a varios. HUECO y CITA, uno a varios según la capacidad. CITA y TURNO, uno a cero o uno: quien viene sin cita tiene turno y no cita.
+**Restricciones**
+- `CHECK (ocupadas BETWEEN 0 AND capacidad)`.
+- Una cita activa por persona, trámite y oficina: no basta un `UNIQUE` sobre CITA, porque trámite y oficina están en HUECO. Se copian a CITA como redundancia controlada, con clave ajena compuesta hacia HUECO, y se crea un **índice único parcial** para el estado «activa».
+- Estados de CITA: activa, anulada, atendida y no presentada. Las transiciones se validan en el servicio.
+**Normalización.** El diseño está en 3FN, salvo dos redundancias justificadas: el contador «ocupadas» y los dos identificadores copiados. Ambas se mantienen en la misma transacción que la cita.
+?? Describa la arquitectura de la solución y explique cómo evita la doble reserva y cómo funciona una oficina sin conexión.
+**Arquitectura.** Aplicación web en tres capas sobre plataforma de contenedores en un centro común: portal ciudadano adaptable, aplicación interna, API REST, servicio de reservas, servicio de turnos, base de datos relacional en alta disponibilidad, caché de huecos y cola de mensajes para los avisos. Identidad del personal mediante inicio de sesión único.
+Con seis personas y nueve meses conviene un **monolito modular** con API clara, y no veinte microservicios. Solo se separa el nodo local de oficina, porque su necesidad es distinta.
+**Doble reserva.** La operación decisiva es atómica en la base de datos:
+```
+UPDATE hueco SET ocupadas = ocupadas + 1
+WHERE id_hueco = :h AND ocupadas < capacidad;
+-- 1 fila: se inserta la cita y se confirma
+-- 0 filas: hueco completo, se ofrecen otros
+```
+La caché solo sirve para mostrar; nunca decide. El botón lleva una **clave de idempotencia** para que un doble clic no cree dos citas.
+**Oficina sin conexión.** Un pequeño nodo local descarga cada noche, y después cada pocos minutos, las citas del día y la configuración. Si cae la línea, sigue emitiendo turnos, llamando y registrando atenciones con identificadores **UUID**. Al volver, envía los hechos pendientes en orden y el centro los aplica una sola vez.
+Límite que debe declararse: durante el corte, una cita anulada o creada en el centro puede no verse en la oficina. Por eso se bloquea la reserva para el mismo día en esa oficina hasta sincronizar. El disco del nodo va cifrado y borra los datos personales a las 48 horas.
+**Avisos.** Se guardan en la misma transacción que la cita (patrón de bandeja de salida) y un proceso los envía después. Si falla el correo, la cita sigue siendo válida.
+?? Dimensione el sistema para la hora punta y proponga las pruebas necesarias antes de la puesta en marcha.
+**Hipótesis.** 2,4 millones de citas entre 250 días son 9.600 al día. Por Internet, el 60 %: 5.760. Se supone que el 20 % se concentra en la hora punta: 1.152 citas. Cada una exige unas 12 peticiones, y por cada persona que termina hay otras tres que solo consultan: 1.152 × 4 × 12 = 55.296 peticiones por hora, unas **15 por segundo**.
+Con un factor de pico de 10, por ejemplo al abrir un nuevo periodo de citas, se diseñan **150 por segundo**. Dos nodos podrían bastar; se ponen tres para mantener el servicio si cae uno.
+**Almacenamiento.** 2,4 millones de citas de 1 KB, más turnos e índices: unos 8 GB al año. El volumen no es el problema.
+**Atención.** 9.600 citas menos un 18 % de ausencias son 7.872 atenciones diarias entre 900 puestos: casi nueve por puesto. Si duran 20 minutos, son tres horas de cita. Queda margen para atención sin cita. Conviene comprobarlo oficina por oficina, porque la media oculta saturaciones.
+**Pruebas**
+- Unitarias de cálculo de huecos, festivos y cambio de hora.
+- Integración con mensajería e identidad.
+- **Concurrencia**: 200 usuarios piden a la vez el último hueco. Resultado exigido: una cita y 199 respuestas correctas de «completo».
+- Carga a 150 peticiones por segundo durante una hora, y prueba de resistencia de un día.
+- Corte de red de cuatro horas en una oficina piloto, con comparación de datos al reconectar.
+- Accesibilidad con teclado y lector de pantalla, y con personas usuarias.
+- Seguridad: control de acceso, enumeración de códigos de anulación y límites contra acaparamiento de citas.
+- Aceptación con personal de tres oficinas de distinto tamaño.
+?? Indique las medidas de seguridad y protección de datos, y el plan de implantación.
+**Protección de datos.** Base jurídica: misión de interés público. Minimización: no se pide el motivo detallado. Información clara en el formulario. Conservación: los datos identificativos se suprimen o anonimizan al terminar el plazo definido, por ejemplo tres meses, y quedan las estadísticas. Se inscribe en el registro de actividades y se analiza el riesgo. En la pantalla de sala aparece un **código**, nunca el nombre.
+**Seguridad.** Valoración de las dimensiones con el responsable del servicio y de la información. Medidas: TLS; segundo factor para administración; permisos por oficina; registro de accesos; copias con restauración probada; límite de peticiones por origen; y código de anulación aleatorio, largo y guardado como resumen. Sin certificado, consultar una cita solo muestra lo imprescindible.
+**Implantación**, por fases y no de golpe:
+- Meses 1 y 2: catálogo común, prototipo y contratos de la API.
+- Meses 3 a 5: reservas, puestos y nodo local.
+- Mes 6: piloto en tres oficinas, funcionando en paralelo con el sistema anterior.
+- Meses 7 y 8: oleadas por provincias, con migración de las citas futuras y formación.
+- Mes 9: cierre, ajuste y retirada de las aplicaciones antiguas.
+**Criterios para continuar** cada oleada: ningún fallo grave abierto, menos del 1 % de incidencias por cita y espera media no superior a la anterior. **Marcha atrás**: listado de citas del día exportado y sistema antiguo disponible durante dos semanas.
+**Riesgos**: resistencia por pérdida de particularidades locales, datos de trámites mal definidos y acaparamiento de citas para reventa. Para este último, límites, análisis de patrones y liberación rápida de anulaciones.
+@@ a2 | Red y continuidad de una sede con cuatro edificios
+Un organismo tiene una sede central con **cuatro edificios** a menos de 300 metros entre sí y 22 oficinas provinciales. En la sede trabajan 1.100 personas; en cada oficina, 25. El centro de datos está en el edificio A.
+Situación actual:
+- Una sola red de nivel 2 sin segmentar, con direcciones 192.168.0.0/16.
+- Conmutadores sin soporte y un único enlace entre edificios.
+- Un acceso a Internet de 1 Gb/s, saturado cada mañana.
+- Teléfonos IP que se cortan con frecuencia.
+- El mes pasado, un equipo infectado cifró archivos compartidos por cuatro departamentos.
+- Las copias se guardan en el mismo centro de datos.
+Se dispone de presupuesto para renovar la red en un año. No puede interrumpirse el servicio en horario de oficina.
+?? Proponga la arquitectura de red de la sede y de las oficinas, justificando los medios de transmisión.
+**Sede.** Diseño jerárquico de dos niveles, con **núcleo y distribución unidos** en dos conmutadores redundantes, uno en el edificio A y otro en el B, y conmutadores de acceso en cada planta. Cada acceso se conecta a los dos equipos del núcleo mediante enlaces agregados.
+**Entre edificios.** Fibra **monomodo**: aunque 300 metros permitirían multimodo, el coste adicional es pequeño y admite aumentos futuros de velocidad. Dos recorridos físicos distintos, en anillo, para que una zanja no corte ambos. Enlaces de 25 o 100 Gb/s en el núcleo y 10 Gb/s hacia el acceso.
+**Cableado horizontal.** Categoría **6A**, que permite 10 Gb/s hasta 100 metros y mejor comportamiento con alimentación por Ethernet. Se conserva el cableado certificado que siga siendo válido.
+**Wi-Fi.** Puntos de acceso 802.11ax o posterior, con estudio de cobertura. Autenticación **WPA3-Enterprise** con 802.1X para el personal y red separada para visitas.
+**Oficinas.** Router con **SD-WAN**, fibra como acceso principal y 5G como respaldo. Túneles IPsec hacia el centro principal y el de respaldo.
+**Alimentación.** SAI en núcleo y armarios de planta. La potencia PoE se calcula por conmutador, sumando teléfonos, puntos de acceso y cámaras, con un 25 % de margen.
+**Por qué no una red de nivel 2 extendida**: una tormenta de difusión o un bucle afectaría a toda la sede. Se encamina entre plantas o edificios y se limita cada dominio de difusión.
+?? Diseñe el plan de direccionamiento y segmentación. Incluya la tabla de una oficina.
+**Criterio.** Espacio privado **10.0.0.0/8**, un bloque resumible por ubicación: `10.S.V.0`, donde S identifica la sede y V la función. Así, cada oficina se anuncia con una sola ruta /16 o, si se prefiere ahorrar, /21.
+**Sede central**, 10.1.0.0/16, con redes /23 de usuarios por edificio y planta (510 equipos útiles) y /24 para el resto.
+**Oficina 7**, bloque 10.107.0.0/21:
+- Usuarios, VLAN 10: 10.107.0.0/26, 62 equipos.
+- Voz, VLAN 20: 10.107.0.64/26, 62 equipos.
+- Impresoras, VLAN 30: 10.107.0.128/27, 30 equipos.
+- Wi-Fi corporativo, VLAN 40: 10.107.1.0/25, 126 equipos.
+- Invitados, VLAN 50: 10.107.1.128/25, 126 equipos, solo salida a Internet.
+- Gestión, VLAN 99: 10.107.0.160/28, 14 equipos.
+Con 25 personas sobra espacio, y se reserva para crecer sin volver a numerar.
+**Segmentación.** Usuarios sin comunicación directa entre sí; servidores separados por función y categoría; administración accesible solo desde equipos específicos; copias en una zona aislada; videovigilancia e impresoras con salidas mínimas. El cortafuegos aplica **denegación por defecto** y cada regla tiene propietario, motivo y fecha de revisión.
+**Servicios.** DHCP con reserva y retransmisión, DNS interno redundante, NTP y registro centralizado. Inspección dinámica de ARP y *DHCP snooping* en el acceso.
+**IPv6.** Se planifica desde el principio, con un /48 por organización o sede y un /64 por VLAN, y se activa por fases.
+**Migración de direcciones.** Se evita el solapamiento con 192.168.0.0/16 encaminando ambas redes durante la transición, planta por planta.
+?? Analice los problemas de la telefonía IP y del acceso a Internet, y dimensione los enlaces.
+**Diagnóstico.** Los cortes de voz suelen deberse a pérdida, retardo o variación, y no a falta de caudal medio. Primero se mide: pérdidas, *jitter*, retardo, errores de interfaz y cola de los enlaces.
+**Objetivos de voz.** Retardo en un sentido inferior a 150 ms, variación por debajo de 30 ms y pérdidas inferiores al 1 %.
+**Cálculo de voz en una oficina.** 25 personas, 30 % en llamada simultánea: 8 llamadas. Con G.711 y cabeceras, unos 87 kb/s en Ethernet y alrededor de 110 con IPsec. Total: menos de **1 Mb/s** por sentido. El caudal es mínimo; lo importante es priorizarlo.
+**Calidad de servicio.** Se marca la voz con DSCP **EF** y la señalización con CS3 o AF31, según la política; cola de prioridad estricta limitada, por ejemplo, al 20 %; vídeo en una clase propia; y actualizaciones y copias en la de menor prioridad. La marca se acepta solo de equipos de confianza. En Internet no se garantiza la prioridad de extremo a extremo.
+**Acceso a Internet.** 1.100 personas más 22 × 25 = 550, si las oficinas salen por la sede: 1.650. Con un 60 % activas y 2 Mb/s de media en hora punta: 1.980 Mb/s. El enlace de 1 Gb/s es insuficiente.
+Propuesta: dos accesos de **5 Gb/s** con operadores y recorridos distintos, y **salida local** de las oficinas para los servicios en la nube autorizados, con seguridad homogénea. Las actualizaciones se distribuyen desde una caché interna y en horario nocturno.
+**Verificación.** Tras el cambio se comparan los percentiles 95 de uso, no solo las medias. Si a las 9:00 se alcanza de forma sostenida el 70 %, se revisa la capacidad.
+?? Diseñe la respuesta al ransomware y la estrategia de copias y continuidad.
+**Lecciones del incidente.** La red plana permitió la propagación; los permisos sobre archivos eran demasiado amplios; y las copias en el mismo lugar no habrían sobrevivido a un incidente mayor.
+**Prevención.** Segmentación, segundo factor, cuentas de administración separadas, parches por prioridad de explotación, EDR, bloqueo de macros procedentes de Internet, permisos mínimos y filtrado de correo. Formación con el botón de notificar, no solo con charlas.
+**Respuesta.** Detectar, **contener** (aislar el equipo desde el EDR o el puerto, sin apagarlo si se necesitan evidencias), analizar el alcance, erradicar, recuperar desde una copia limpia y aprender. Se notifica al **CCN-CERT** según la guía 817. Si hay datos personales afectados y existe riesgo, a la **AEPD** en un máximo de 72 horas, y a las personas si el riesgo es alto. No se paga el rescate.
+**Copias.** Regla **3-2-1-1-0**: tres copias, dos soportes, una fuera, una inmutable o desconectada y cero errores en la restauración. Copia completa semanal e incrementales diarias; instantáneas cada hora de los archivos críticos. Las credenciales de copia no pertenecen al dominio general.
+**Capacidad.** 40 TB de datos y un 3 % de cambio diario: completa de 40 e incrementales de 1,2 × 6 = 7,2. Cuatro semanas: 4 × 47,2 = **188,8 TB** antes de compresión y deduplicación.
+**Ventana de copia.** 40 TB en 12 horas exigen 926 MB/s, unos 7,4 Gb/s. Si el enlace con el centro alternativo es de 10 Gb/s, cabe con poco margen; la completa sintética evita transferirlo todo.
+**Continuidad.** Análisis de impacto por servicio. Ejemplo: registro y sede, **RTO 4 h y RPO 15 min**, con réplica en un segundo centro; archivos, 24 h y 4 h; intranet, 72 h y 24 h. Una réplica también copia el cifrado malicioso: no sustituye a la copia de seguridad.
+**Prueba.** Restauración mensual de una muestra y simulacro anual completo, midiendo tiempos.
+?? Planifique la migración sin interrumpir el servicio, con riesgos, responsables y criterios de aceptación.
+**Fases**
+- **0. Preparación** (meses 1 a 3): inventario, medición inicial, contratación, permisos de obra y tendido de los dos recorridos de fibra.
+- **1. Núcleo** (mes 4): instalación en paralelo con la red antigua y pruebas de conmutación en fin de semana.
+- **2. Servicios comunes** (mes 5): cortafuegos, DNS, DHCP, identidad y supervisión.
+- **3. Edificios** (meses 6 a 8): planta por planta, con cambios de 18:00 a 23:00. Primero, una planta de informática como piloto.
+- **4. Oficinas** (meses 8 a 10): dos piloto y después tres por semana.
+- **5. Cierre** (meses 11 y 12): retirada, documentación, simulacro y transferencia.
+**Cada cambio** incluye inventario de puertos, configuración preparada, comprobación previa, persona responsable, lista de pruebas, hora límite de decisión y marcha atrás. Lo aprueba el comité de cambios y se comunica con cinco días.
+**Responsables.** Dirección del proyecto: jefatura de sistemas. Técnica: área de redes. Seguridad: responsable de seguridad, que valida reglas y riesgos. Contrato: persona responsable designada. Atención a usuarios: refuerzo la mañana siguiente a cada cambio.
+**Riesgos**
+- Retraso de la obra: empezar por las plantas que no dependen de ella.
+- Equipos con dirección fija olvidados: escucha pasiva previa y registro de conexiones.
+- Aplicaciones que esperan estar en la misma red: matriz de flujos en modo observación antes de bloquear.
+- Saturación del equipo: máximo dos cambios simultáneos.
+**Aceptación.** Certificación del cableado; caída de un nodo del núcleo con interrupción inferior a **5 segundos**; corte de fibra entre edificios sin pérdida de servicio; voz dentro de los objetivos durante dos semanas; ninguna comunicación no autorizada en las pruebas entre zonas; y documentación actualizada en la CMDB. Sin esta última, el proyecto no está terminado.
+@@ a2 | Tramitación de ayudas a la rehabilitación
+Un ministerio convoca cada año ayudas para rehabilitar viviendas. Recibe unas **90.000 solicitudes** en un mes, y el 40 % entra en los tres últimos días. El sistema actual solo registra documentos; todo lo demás se hace con hojas de cálculo.
+Proceso actual:
+- Solicitud, comprobación de requisitos, subsanación, valoración, propuesta provisional, alegaciones, resolución, pago y justificación.
+- El 45 % de las solicitudes necesita subsanación, casi siempre por falta de documentos que ya posee otra Administración.
+- La valoración aplica cuatro criterios con puntuación fija y uno que exige un informe técnico.
+- El plazo máximo para resolver es de seis meses. El año pasado se superó en el 30 % de los casos.
+Se quiere un sistema de tramitación completo, integrado con los servicios comunes de administración digital.
+?? Modele el proceso futuro e indique qué partes pueden automatizarse y cuáles no.
+**Proceso futuro**, con responsables entre paréntesis:
+- **Iniciación** (persona interesada): identificación, formulario con validaciones, consulta de datos salvo oposición, firma y registro.
+- **Comprobación** (sistema y tramitación): reglas sobre plazo, identidad, residencia, renta y titularidad. Tres salidas: cumple, falta algo o hay duda.
+- **Subsanación** (persona interesada): requerimiento único con lista concreta y plazo de diez días hábiles.
+- **Valoración** (sistema, técnica y comisión): cuatro criterios calculados y un informe técnico.
+- **Propuesta provisional** y **alegaciones** (órgano instructor).
+- **Propuesta definitiva**, **resolución** (órgano concedente) y publicación en la **BDNS**.
+- **Pago**, **justificación** y, si procede, **reintegro**.
+**Automatizable.** Recepción, comprobaciones con reglas objetivas, puntuación de los cuatro criterios reglados, orden de prelación, generación de documentos, avisos y publicación. Es **actuación administrativa automatizada** (art. 41 de la Ley 40/2015): hay que establecer el órgano responsable de la definición, programación, mantenimiento, supervisión, auditoría e impugnación.
+**No automatizable.** El informe técnico, las dudas sobre documentos, las alegaciones que exigen valoración y la decisión de iniciar un reintegro. El sistema prepara información; una persona decide y motiva.
+**Mejora con mayor efecto.** Consultar datos por intermediación. Si evita dos de cada tres subsanaciones, se pasa del 45 al 15 %: **27.000 requerimientos menos** y, para cada expediente afectado, varias semanas ganadas.
+**Excepciones previstas.** Servicio de consulta caído, fallecimiento, representación, desistimiento, duplicados y empate. Un «sin respuesta» del servicio externo nunca equivale a «no cumple»: queda pendiente y se reintenta.
+?? Diseñe la arquitectura e identifique los servicios comunes con los que se integra.
+**Componentes.** Sede con formulario; motor de tramitación (**BPMN**); motor de reglas (**DMN**) versionado por convocatoria; gestor documental; servicio de valoración; integración; base de datos relacional; y cuadro de mando separado para no cargar la operación.
+**Servicios comunes**
+- **Cl@ve** y certificado, para identificar y firmar; **Apodera**, para representación.
+- **Registro electrónico** y **SIR**.
+- **Plataforma de Intermediación**: identidad, residencia, renta con la autorización que proceda, estar al corriente, catastro.
+- **@firma** y sello electrónico; **TS@**, sellado de tiempo; **Port@firmas**, para órganos.
+- **Notific@** y **DEHú**, notificaciones.
+- **Inside** para expediente y documento conforme al ENI; **Archive** para archivo definitivo.
+- **BDNS**, publicidad y comprobación de otras ayudas.
+- **DIR3** y **SIA**, codificación.
+**Patrones.** Las llamadas externas son **asíncronas** por cola, con reintentos espaciados, límite y bandeja de fallidos. Un **disyuntor** deja de insistir a un servicio caído. Cada petición guarda procedimiento, finalidad y resultado.
+**Reglas por convocatoria.** Cada expediente queda ligado a la versión de bases vigente. Cambiar un parámetro para 2027 no puede alterar una resolución de 2026.
+**Decisión principal.** Antes de desarrollar se consulta el **Centro de Transferencia de Tecnología** (arts. 157 y 158 de la Ley 40/2015). Si existe una plataforma de tramitación reutilizable, se configura y solo se desarrolla lo específico. La alternativa elegida se motiva con coste, plazo y riesgo.
+**Infraestructura.** Nube privada o híbrida del sector público, con escalado de los componentes de presentación y cola. Base de datos con réplica y conmutación.
+?? Dimensione el sistema para el último día de plazo y explique cómo actuar si la sede falla.
+**Carga.** El 40 % de 90.000 en tres días: 36.000, 12.000 diarias de media. Se supone que el último día concentra la mitad: **18.000**. Si el 15 % entra en una hora: 2.700 solicitudes, 0,75 por segundo.
+Cada solicitud supone unas 60 peticiones y 8 MB en documentos. Peticiones: 0,75 × 60 = 45 por segundo; con consultas y reintentos, se diseñan **200 por segundo**. Tráfico de subida: 0,75 × 8 MB = 6 MB/s, **48 Mb/s** de media en esa hora; se prevé un pico de 200.
+**Almacenamiento.** 90.000 × 8 MB = 720 GB por convocatoria. Con justificación, versiones y dos copias, en torno a 3 TB.
+**Diseño para el pico.** Guardado automático del borrador; carga de archivos por partes; firma y registro separados de las comprobaciones; y cola visible si se supera la capacidad. Lo imprescindible el último día es **registrar**; las consultas a otros organismos pueden esperar a la noche.
+**Pruebas.** Carga al doble del pico, caída de un nodo durante la carga y servicio externo lento. Un servicio que tarda 30 segundos puede agotar los hilos y tumbar todo si no hay límite de tiempo.
+**Si la sede falla.** Comunicar de inmediato la incidencia y las alternativas, conservar evidencias con hora y aplicar el art. **32.4 de la Ley 39/2015**: mientras no se solucione, puede determinarse una **ampliación** de los plazos no vencidos, publicando en la sede tanto la incidencia como la ampliación concreta. La decide el órgano competente, no el equipo técnico, que aporta un informe con inicio, fin y alcance.
+**Prevención organizativa.** Aviso a quienes tienen un borrador cinco días antes, congelación de cambios técnicos en la última semana y equipo de guardia con decisión delegada.
+?? Proponga el modelo de datos del expediente y la valoración, y escriba dos consultas SQL útiles para la dirección.
+**Tablas**
+- CONVOCATORIA (id_conv PK, ejercicio, crédito, inicio, fin, versión de reglas)
+- EXPEDIENTE (id_exp PK, id_conv FK, num_registro único, estado, fecha_entrada, importe_solicitado, importe_concedido)
+- INTERESADO (id_int PK, tipo y número de documento únicos, nombre) y EXP_INTERESADO (id_exp, id_int, papel)
+- CRITERIO (id_crit PK, id_conv FK, nombre, máximo, automático)
+- VALORACION (id_exp FK, id_crit FK, puntos, origen, valorado_por, fecha; PK compuesta)
+- TRAMITE_EXP (id_tr PK, id_exp FK, tipo, inicio, fin, responsable)
+- DOCUMENTO (id_doc PK, id_exp FK, tipo, CSV, resumen, metadatos), con el archivo en el gestor documental
+- PAGO (id_pago PK, id_exp FK, importe, fecha, estado)
+**Consulta 1.** Expedientes sin resolver cerca del plazo, por estado:
+```
+SELECT e.estado, COUNT(*) AS total
+FROM expediente e
+WHERE e.id_conv = 2026
+  AND e.estado NOT IN ('RESUELTO', 'DESISTIDO')
+  AND e.fecha_entrada <= CURRENT_DATE - INTERVAL '5' MONTH
+GROUP BY e.estado
+ORDER BY total DESC;
+```
+Si las bases fijan que el plazo se cuenta desde la publicación de la convocatoria, y no desde la entrada, se cambia la fecha de referencia. Es un detalle jurídico que altera la consulta.
+**Consulta 2.** Orden de prelación con importe acumulado frente al crédito:
+```
+WITH p AS (
+  SELECT e.id_exp, e.importe_solicitado, e.fecha_entrada,
+         SUM(v.puntos) AS puntos
+  FROM expediente e
+  JOIN valoracion v ON v.id_exp = e.id_exp
+  WHERE e.id_conv = 2026 AND e.estado = 'VALORADO'
+  GROUP BY e.id_exp, e.importe_solicitado, e.fecha_entrada
+)
+SELECT id_exp, puntos,
+       SUM(importe_solicitado) OVER (
+         ORDER BY puntos DESC, fecha_entrada, id_exp
+         ROWS UNBOUNDED PRECEDING) AS acumulado
+FROM p
+ORDER BY puntos DESC, fecha_entrada, id_exp;
+```
+El desempate por fecha es un ejemplo: debe ser el que establezcan las bases.
+**Índices.** EXPEDIENTE (id_conv, estado, fecha_entrada) y VALORACION (id_exp). Los informes pesados se ejecutan en la réplica.
+?? Defina la seguridad, los indicadores de seguimiento y el plan de pruebas de las reglas de valoración.
+**Seguridad.** Valoración ENS por dimensiones: la integridad y la trazabilidad son críticas, porque deciden dinero público. Previsiblemente, categoría **media** o superior. Medidas: segundo factor, permisos por convocatoria y función, separación entre quien configura reglas, quien valora y quien resuelve, sello de tiempo, registro inalterable de cambios, cifrado y copias probadas.
+**Protección de datos.** Datos económicos y, a veces, de discapacidad o violencia de género, que exigen especial protección. Evaluación de impacto. En las listas publicadas, solo lo imprescindible y sin revelar esas circunstancias.
+**Indicadores**
+- Plazo medio y percentil 90 por fase; expedientes con riesgo de superar los seis meses.
+- Porcentaje que necesita subsanación y motivo principal.
+- Porcentaje de datos obtenidos por intermediación.
+- Recursos estimados por criterio: avisan de reglas mal definidas.
+- Abandono del formulario por paso y dispositivo.
+- Crédito comprometido y pagado.
+**Pruebas de las reglas.** Se elabora con el área gestora un **conjunto de casos** con resultado esperado: valores normales, límites y excepciones. Ejemplo: renta máxima de 25.000; se prueban 24.999,99, 25.000,00 y 25.000,01, y renta desconocida. Se añaden una vivienda con dos titulares, empate y criterio sin informe.
+Después se ejecuta la convocatoria anterior completa y se comparan resultados. Cada diferencia se explica: error antiguo, error nuevo o cambio de bases. **Una diferencia sin explicar bloquea la puesta en marcha.**
+Las reglas las aprueba el órgano gestor, con versión y fecha. Tecnología garantiza que el sistema ejecuta lo aprobado, no decide los criterios.
+@@ a2 | Migración de una aplicación heredada a la nube
+Una agencia mantiene desde 2009 una aplicación de inspecciones en cliente pesado con base de datos en un servidor propio. La usan **350 inspectores** y 80 personas en oficinas.
+Situación:
+- El proveedor de la herramienta de desarrollo ya no existe. Solo una persona conoce el código.
+- 1,2 TB de datos, de los que 900 GB son fotografías guardadas en la base de datos.
+- 640 procedimientos almacenados, algunos sin uso.
+- Los inspectores apuntan en papel y copian los datos al volver.
+- Caídas mensuales de unas tres horas. No se ha probado nunca la restauración.
+- La dirección pide «llevarla a la nube en seis meses» y una aplicación móvil.
+?? Valore las alternativas de modernización y recomiende una con criterios objetivos.
+**Alternativas**
+- **A. Trasladar sin cambios** (*rehost*): máquinas virtuales en la nube. Rápida; conserva los problemas y la dependencia de una persona.
+- **B. Cambiar de plataforma** (*replatform*): base de datos gestionada y fotos fuera de ella, con el mismo cliente. Mejora la continuidad, no la movilidad.
+- **C. Rediseñar por partes** (*refactor* progresivo): API nueva alrededor del sistema, web y móvil, y sustitución módulo a módulo.
+- **D. Comprar o reutilizar** una solución existente. Es obligatorio consultarla antes.
+- **E. Reescribir todo de una vez**. Riesgo muy alto con reglas sin documentar.
+**Criterios y pesos**: riesgo, 30; valor para la inspección, 25; plazo, 20; coste a cinco años, 15; mantenibilidad, 10. Puntuación de 0 a 10:
+- A: 6, 2, 9, 5 y 1. Total: 1,8 + 0,5 + 1,8 + 0,75 + 0,1 = **4,95**.
+- B: 7, 3, 8, 6 y 3. Total: 2,1 + 0,75 + 1,6 + 0,9 + 0,3 = **5,65**.
+- C: 6, 9, 5, 6 y 9. Total: 1,8 + 2,25 + 1 + 0,9 + 0,9 = **6,85**.
+- E: 2, 9, 2, 3 y 9. Total: 0,6 + 2,25 + 0,4 + 0,45 + 0,9 = **4,6**.
+D queda pendiente del resultado de la consulta al mercado y al catálogo de reutilización; no se puntúa con datos inventados.
+**Recomendación.** Combinar **B como primer paso y C a continuación**. En seis meses es realista estabilizar, extraer las fotografías y ofrecer la primera versión móvil; no lo es sustituir todo. Conviene decirlo a la dirección al principio, con lo que sí obtendrá en esa fecha.
+**Sensibilidad.** Si el plazo pesara 40 y el valor 5, ganaría B. La recomendación depende de que la prioridad sea mejorar la inspección, y así debe constar.
+?? Describa la arquitectura objetivo y la etapa de transición.
+**Arquitectura objetivo.** Aplicación móvil para inspección, web para oficina, **API REST** documentada con OpenAPI, servicios de dominio (planificación, inspección, actas), base de datos relacional gestionada, **almacenamiento de objetos** para fotos, cola de mensajes, identidad corporativa con OpenID Connect y PKCE en el móvil, y observabilidad común.
+**Transición con el patrón estrangulador.** Una fachada recibe las peticiones. Lo nuevo va a los servicios nuevos; lo que falta, al sistema antiguo. Los módulos se mueven por orden: consulta de inspecciones, registro de visitas, fotos, actas y planificación.
+**Datos durante la transición.** Cada dato tiene **un solo propietario**. Mientras el antiguo sea dueño de los expedientes, lo nuevo los lee y no escribe en sus tablas. Los cambios se transmiten mediante captura de cambios o eventos. Se evita la doble escritura desde la aplicación, porque un fallo entre ambas deja los sistemas distintos.
+**Fotografías.** Se copian al almacenamiento de objetos con resumen criptográfico, y en la base queda la referencia. 900 GB por un enlace efectivo de 200 Mb/s: 900 × 8.000 / 200 = 36.000 segundos, **10 horas**. Se hace en segundo plano y se verifica. La base pasa de 1,2 TB a 300 GB, con copias y restauraciones cuatro veces más cortas.
+**Trabajo sin cobertura.** El móvil guarda en local de forma cifrada, con UUID, y sincroniza al recuperar la red. La inspección asignada solo la edita una persona; si aparece un conflicto en un acta, lo resuelve ella viendo ambas versiones.
+**Nube.** Modalidad y proveedor según la valoración ENS, ubicación de los datos en la Unión y contrato con reversibilidad. Infraestructura descrita como código, tres entornos y etiquetas de coste.
+?? Explique cómo recuperaría el conocimiento del sistema y cómo garantizaría la calidad de la migración de datos.
+**Recuperar conocimiento.** Es la primera tarea y el mayor riesgo: hoy el factor autobús es uno.
+- Copia inmediata del código, compilador, licencias y manual de generación. **Comprobar que se puede compilar** en otro equipo.
+- Sesiones de trabajo en pareja con la persona experta, grabadas y resumidas por quien aprende.
+- Análisis estático: tablas, dependencias y llamadas a procedimientos.
+- **Uso real**: se registran durante dos meses y, si es posible, un cierre de ejercicio, qué pantallas y procedimientos se ejecutan. De los 640, los no usados se estudian antes de descartarlos, porque alguno puede ser anual.
+- **Pruebas de caracterización**: capturan lo que el sistema hace hoy, incluso si parece un error, y permiten comparar.
+- Catálogo de reglas validado por la inspección.
+**Migrar datos.** Perfilado, limpieza en origen, correspondencia de campos, ensayo, carga, conciliación y firma del área propietaria.
+Comprobaciones: número de registros por tabla y año; sumas de importes; claves ajenas sin pareja; fechas imposibles; resumen de cada foto; y muestra de 300 expedientes revisada por personas, con todos los tipos representados.
+**Datos incorrectos.** No se corrigen en silencio: se clasifican en corregibles por regla, por persona o conservables con aviso. La decisión queda registrada.
+**Ensayos.** Al menos dos completos, con tiempos. El corte final solo mueve lo cambiado desde la última copia.
+**Aceptación.** Cero pérdidas en expedientes abiertos, menos de un 0,1 % de avisos no críticos en los históricos y conciliación de importes al céntimo. El sistema antiguo queda en **solo lectura** durante un año y sus datos se archivan según el calendario de conservación.
+?? Calcule disponibilidad, continuidad y coste, y defina el acuerdo de nivel de servicio.
+**Situación actual.** 3 horas de caída al mes sobre 730: disponibilidad del **99,59 %**. Además, tiempo de recuperación desconocido, porque nunca se ha probado.
+**Objetivo.** 99,9 % mensual: máximo de 43,8 minutos. RTO de 2 horas y RPO de 15 minutos para inspecciones; 24 horas para la consulta histórica.
+**Diseño.** Dos zonas de disponibilidad. Si cada nodo de aplicación ofrece un 99,5 %, dos en paralelo dan 1 − 0,005² = 99,9975 %. En serie con una base de datos del 99,95 % y la identidad del 99,95 %: 0,999975 × 0,9995 × 0,9995 = **99,90 %**, justo en el límite. Conclusión: no puede prometerse más sin mejorar esas dependencias. La inspección en campo, al poder trabajar sin conexión, tolera cortes que la oficina no.
+**Coste orientativo a cinco años** (hipótesis que deben contrastarse con el mercado)
+- Actual: 160.000 € al año en mantenimiento, equipos y personal: 800.000.
+- Propuesta: desarrollo, 420.000; nube, 45.000 anuales; mantenimiento, 70.000 anuales a partir del segundo año. Total: 420.000 + 225.000 + 280.000 = **925.000**.
+Cuesta 125.000 más. El beneficio principal está en el tiempo: 350 inspectores × 25 minutos diarios sin transcribir × 200 días = 29.167 horas al año. Aunque solo se aproveche la mitad, son 14.583 horas para inspección. No se presenta como ahorro en efectivo, sino como **capacidad recuperada**.
+**ANS.** Disponibilidad medida desde fuera; tiempo de respuesta del 95 % por debajo de 1,5 segundos; prioridad 1 atendida en 15 minutos y resuelta en 4 horas; restauración trimestral probada; informe mensual; y penalidades proporcionales. Se definen también mantenimiento programado, exclusiones y fuente de los datos.
+?? Organice el proyecto: planificación, equipo, riesgos y gestión del cambio.
+**Enfoque.** Iterativo, con entregas cada tres semanas y tres hitos de decisión. El marco contractual fija capacidad y resultados, no una lista cerrada de pantallas para dos años.
+**Calendario**
+- Mes 1: rescate de conocimiento, copias, primera **restauración probada** y consulta de reutilización.
+- Meses 2 y 3: base gestionada, extracción de fotos y API de consulta.
+- Meses 4 y 5: móvil con cinco inspectores y después treinta.
+- Mes 6: primera versión para una región. Este es el compromiso con la dirección.
+- Meses 7 a 14: actas, planificación, extensión y retirada.
+**Equipo.** Propietaria del producto de la inspección, con tiempo asignado; responsable técnica; dos personas de desarrollo propio para retener conocimiento; empresa contratada; seguridad; datos; y experiencia de usuario. Participan inspectores reales, no solo mandos.
+**Riesgos**
+
+- **Marcha o baja de la persona experta**: probabilidad media, impacto muy alto. Empezar hoy, con sustitución formada.
+- **Alcance creciente**: pila priorizada y decisión visible de qué sale cuando algo entra.
+- **Rechazo de la herramienta**: ensayo en la calle, con guantes, sol y sin cobertura.
+- **Coste de nube descontrolado**: presupuesto, avisos al 70 y 90 % y apagado de entornos.
+- **Datos de mala calidad**: perfilado en el primer mes.
+**Gestión del cambio.** Explicar qué mejora para quien inspecciona; formación en el puesto; una persona de referencia por equipo; canal directo de incidencias; y convivencia breve con el papel. Se mide el uso real, el tiempo por visita y los motivos de volver al papel.
+**Criterio para avanzar.** En el piloto, al menos el 85 % de las visitas se registra en el móvil, no se pierde ningún dato y la duración de la visita no aumenta. Si no se cumple, se corrige antes de extender, aunque la fecha se mueva.
+@@ a2 | Cuadro de mando y análisis de una red de centros
+Una consejería gestiona **310 centros de atención**. Quiere un sistema de análisis para conocer demanda, listas de espera y ocupación, y anticipar las necesidades de personal.
+Fuentes:
+- Aplicación de citas: 6 millones de registros anuales, PostgreSQL.
+- Recursos humanos: extracción semanal en CSV.
+- Catálogo de centros: hoja de cálculo que cada área modifica.
+- Encuestas de satisfacción en una herramienta externa con API.
+- Datos demográficos públicos por sección censal.
+Problemas: cada área calcula la espera de una forma; hay centros con tres códigos distintos; y la dirección ha publicado cifras contradictorias. Se tratan datos de salud.
+?? Defina los objetivos del sistema y los indicadores principales, con su fórmula.
+**Objetivo.** Ofrecer una única versión fiable de la actividad para decidir personal, horarios y apertura de agendas. No es «tener un cuadro de mando»: cada indicador debe sostener una decisión.
+**Indicadores**
+- **Espera hasta la primera cita**: días naturales entre la petición y la primera fecha ofrecida. Se usan **mediana y percentil 90**; la media se distorsiona con casos extremos.
+- **Demora prospectiva**: días hasta el tercer hueco libre a una fecha dada. Anticipa mejor que la espera ya sufrida.
+- **Ocupación** = horas atendidas / horas de agenda abiertas.
+- **Ausencias** = citas no presentadas sin anular / citas programadas ya vencidas.
+- **Demanda por mil habitantes** = peticiones / población asignada × 1.000, ajustada por edad.
+- **Cobertura de plantilla** = horas efectivas / horas teóricas.
+- **Satisfacción**: porcentaje de respuestas altas, con número de respuestas y tasa de participación.
+**Ejemplo de definición completa**, para la espera: nombre, descripción, fórmula, exclusiones (citas de revisión solicitadas para fecha futura), fuente, periodicidad diaria, responsable, unidad y fecha de aprobación.
+**Interpretación.** Un centro con espera baja y ausencias altas puede estar perdiendo pacientes. Otro con ocupación del 98 % no es un modelo de eficiencia: cualquier baja lo desborda. Los indicadores se leen **juntos**.
+**Uso.** Dirección: tendencia y excepciones. Área: comparación entre centros semejantes. Centro: detalle propio. Nunca una clasificación pública de profesionales.
+?? Diseñe el almacén de datos: modelo dimensional, granularidad y tratamiento de los cambios históricos.
+**Enfoque.** Modelo en **estrella** con dimensiones conformadas, compartidas por todas las tablas de hechos.
+**Hechos**
+- H_CITA: una fila por **cita**. Medidas: días de espera, minutos previstos y reales, e indicadores de presentada, anulada y ausencia.
+- H_AGENDA: una fila por **centro, servicio y día**. Medidas: horas abiertas, ocupadas y huecos libres. Los huecos a una fecha son semiaditivos: no se suman entre días.
+- H_PLANTILLA: una fila por centro, categoría y semana.
+- H_ENCUESTA: una fila por respuesta, sin identidad.
+**Dimensiones.** Fecha, centro, servicio, tipo de cita, canal, tramo de edad y sexo, zona y categoría profesional. La fecha aparece con varios papeles: petición, oferta y atención.
+**Claves.** Sustitutas numéricas en cada dimensión, con el código de origen como atributo.
+**Cambios históricos.** Centro con **tipo 2**: si cambia de área, se cierra la versión con fecha de fin y se crea otra. Así, la actividad de 2025 sigue atribuida al área de entonces. Para una errata en el nombre basta el **tipo 1**, que sobrescribe.
+**Tres códigos para un mismo centro.** Tabla de equivalencias mantenida por una persona responsable: sistema, código de origen, código maestro y vigencia. La carga **rechaza y avisa** ante un código desconocido, en lugar de crear un centro nuevo.
+**Volumen.** 6 millones al año × 5 años = 30 millones de filas, a 200 bytes: 6 GB, unos 20 con índices. Cabe en una base relacional con particiones por mes o en formato columnar. No se necesita una plataforma de grandes datos.
+**Por qué no consultar directamente la aplicación.** Cargaría el sistema en producción, no guarda historia de centros y cada informe repetiría reglas distintas.
+?? Describa el proceso de carga, los controles de calidad y el gobierno del dato.
+**Flujo nocturno.** Extracción, zona de preparación, limpieza y conformación, dimensiones, hechos, comprobaciones y publicación. Los usuarios ven los datos nuevos solo si se superan los controles; si no, siguen viendo los del día anterior con un aviso y su **fecha**.
+**Extracción**
+- Citas: incremental por fecha de modificación, con solape de tres días para recoger cambios tardíos, y detección de bajas.
+- Recursos humanos: archivo semanal con esquema acordado, número de filas y resumen de control.
+- Encuestas: API con paginación, límite de peticiones y reintentos.
+- Centros: se sustituye la hoja compartida por un **maestro** con validación.
+**Idempotencia.** Repetir la carga de un día produce el mismo resultado: se reemplaza la partición, no se añade.
+**Controles**
+- **Completitud**: menos del 1 % de citas sin servicio.
+- **Unicidad**: ningún identificador repetido.
+- **Validez**: esperas entre 0 y 730 días; las negativas se apartan.
+- **Consistencia**: total del almacén igual al de origen por día y centro.
+- **Actualidad**: datos con menos de 24 horas.
+- **Anomalías**: aviso si un centro cae más de un 50 % respecto a su mismo día habitual. Puede ser un festivo local, un fallo o una huelga.
+**Gobierno.** Un comité reducido aprueba definiciones. Cada dominio tiene una **propietaria** (decide) y un **custodio** (mantiene la calidad). Glosario publicado, catálogo con linaje y procedimiento de cambio. La cifra oficial lleva fecha, versión de fórmula y responsable. Con ello se resuelve el problema de fondo: la contradicción no era informática, sino de **definiciones**.
+?? Proponga cómo anticipar la demanda y cómo evaluaría el modelo antes de utilizarlo.
+**Pregunta.** ¿Cuántas peticiones tendrá cada centro y servicio en cada una de las próximas ocho semanas?
+**Punto de partida obligatorio.** Un modelo sencillo: la misma semana del año anterior, corregida por la tendencia reciente. Cualquier alternativa debe mejorarlo de forma clara.
+**Variables.** Historial, semana del año, festivos, población por edad, campañas, meteorología si aporta y aperturas o cierres. Se excluyen las que no estarán disponibles al predecir: usar las citas atendidas de esa misma semana sería **fuga de información**.
+**Candidatos.** Suavizado exponencial con estacionalidad, regresión de Poisson y árboles potenciados. Con 310 centros, muchos pequeños, conviene un modelo común con efecto por centro antes que 310 modelos inestables.
+**Validación temporal.** Se entrena hasta una fecha y se prueba con las semanas posteriores, avanzando varias veces. Mezclar al azar daría un resultado engañoso.
+**Métricas.** Error absoluto medio y error ponderado sobre el total; el porcentual falla en centros con muy poca actividad. Y **cobertura de los intervalos**: si se anuncia un 80 %, debe acertar unas ocho de cada diez veces.
+Ejemplo: modelo base, error medio de 14 peticiones por semana; propuesto, 10,5. Mejora del **25 %**. Pero si empeora en los 40 centros rurales, no se despliega allí hasta entenderlo.
+**Uso.** Apoyo a la planificación, con intervalo y no una cifra única. La decisión de personal es humana y queda motivada. No se predice sobre personas concretas ni se evalúa a profesionales.
+**Seguimiento.** Error semanal, cambios en los datos y reentrenamiento trimestral. Si una reorganización modifica la demanda, se vuelve temporalmente al modelo sencillo.
+**Valor.** Se prueba en 20 centros comparables con otros 20: ¿baja la demora sin aumentar las horas extraordinarias? Un modelo preciso que no cambia ninguna decisión no aporta valor.
+?? Indique las medidas de privacidad, seguridad y presentación accesible de los datos.
+**Privacidad.** Los datos de salud son **categoría especial** (art. 9 del RGPD). Se necesita base jurídica, excepción aplicable, evaluación de impacto y participación del delegado de protección de datos.
+- En el almacén no entran nombre, documento ni diagnóstico si no son necesarios. El identificador se **seudonimiza** en la carga, con la clave guardada en otro sistema.
+- Edad por tramos y zona en lugar de domicilio.
+- En los informes se ocultan los grupos de **menos de diez** personas, y también las celdas que permitan deducirlos por resta.
+- La analítica con finalidad de gestión no puede reutilizarse para controlar al personal sin base ni información.
+**Seguridad.** Categoría ENS previsiblemente **alta** en confidencialidad, pendiente de valoración formal. Acceso por función y territorio, con **seguridad a nivel de fila**; segundo factor; cifrado; registro de consultas y exportaciones; entornos de prueba con datos ficticios; y descarga restringida.
+**Presentación.** Cuatro o cinco indicadores por pantalla, con valor, tendencia, objetivo y fecha. Líneas para evolución; barras ordenadas para comparar; nada de velocímetros ni tartas con muchos sectores. El eje de las barras empieza en cero.
+**Accesibilidad.** Contraste suficiente, información no basada solo en el color, navegación con teclado, texto que resuma cada gráfico y **tabla equivalente**. Funciona en móvil.
+**Publicación abierta.** Datos agregados por centro y mes con metadatos DCAT, licencia, diccionario y calendario. Antes de publicar se revisa el riesgo de reidentificación.
+**Error que debe evitarse.** Mostrar decimales que no existen: una satisfacción de 8,37 con 14 respuestas aparenta una precisión falsa. Se muestra «8,4; 14 respuestas; dato orientativo», o se omite.
+@@ a2 | Servicio de atención a usuarios y gestión de cambios
+Un ministerio con **7.500 usuarios** tiene un centro de atención con 14 personas de primer nivel y 22 de segundo. Recibe 9.800 peticiones al mes.
+Datos del último semestre:
+- El 38 % son incidencias, el 52 % peticiones y el 10 % consultas.
+- El 24 % de las peticiones consiste en restablecer contraseñas.
+- Resolución en primer nivel: 41 %. Reapertura: 13 %.
+- De 60 cambios mensuales, 9 provocan una incidencia.
+- El inventario está en tres hojas de cálculo. El 20 % de los equipos no aparece en ninguna.
+- La semana pasada, una actualización del correo dejó sin servicio a todo el ministerio durante cinco horas.
+?? Analice la situación e identifique problemas, causas probables y prioridades.
+**Cálculos**
+- Incidencias: 3.724; peticiones: 5.096; consultas: 980.
+- Contraseñas: 24 % de 5.096 = **1.223 al mes**, un 12,5 % de toda la carga.
+- Primer nivel resuelve 4.018; escalan **5.782** al segundo.
+- Reaperturas: 1.274 casos mal cerrados.
+- Cambios fallidos: 9 / 60 = **15 %**.
+- Carga: 9.800 / 14 = 700 casos por persona y mes en primer nivel, unos 35 diarios.
+**Problemas y causas probables**, que hay que contrastar:
+- Escalado excesivo: falta de conocimiento documentado, permisos insuficientes en primer nivel y mala clasificación.
+- Reaperturas: se cierra para cumplir el plazo sin confirmar con la persona.
+- Cambios que fallan: sin evaluación de riesgo, sin pruebas y sin marcha atrás.
+- Inventario: no se sabe qué hay ni quién depende de qué, de modo que tampoco se puede medir el impacto de un cambio.
+**Prioridades**
+- **Inmediata**: frenar los cambios de riesgo sin autorización, tras la caída del correo.
+- **Primer mes**: restablecimiento de contraseñas en autoservicio. Mucho efecto y poco esfuerzo.
+- **Trimestre**: base de conocimiento, gestión de problemas y CMDB mínima de los servicios críticos.
+- **Semestre**: catálogo, acuerdos de servicio y automatización.
+**Qué no se propone de entrada.** Contratar más personal. Si 1.223 contraseñas y buena parte de las reaperturas desaparecen, la carga baja en torno a un 20 % sin ampliar plantilla. Primero se corrige el sistema; después se mide de nuevo.
+?? Diseñe los procesos de incidencias, peticiones, problemas y conocimiento, con priorización y niveles de servicio.
+**Incidencia**: interrupción o degradación; se restaura cuanto antes. **Petición**: algo previsto en el catálogo. **Problema**: causa de una o varias incidencias. No se mezclan, porque tienen objetivos distintos.
+**Flujo de incidencia.** Registro, clasificación, prioridad, diagnóstico inicial, escalado funcional o jerárquico, resolución, **confirmación** de la persona y cierre. Un único punto de contacto: teléfono, portal y chat.
+**Prioridad** = impacto × urgencia:
+- **P1**: servicio crítico caído para muchas personas. Respuesta en 15 minutos y resolución en 4 horas.
+- **P2**: servicio crítico degradado o un departamento parado. 30 minutos y 8 horas.
+- **P3**: una persona sin poder trabajar. 2 horas y 2 días.
+- **P4**: molestia con alternativa. 8 horas y 5 días.
+Los tiempos se cuentan en horario de servicio, salvo P1, que se atiende de forma continua.
+**Incidencia grave.** Responsable único, sala de coordinación, comunicación cada 30 minutos y revisión posterior sin buscar culpables.
+**Problemas.** Cada semana se agrupan incidencias por síntoma y servicio. Las diez primeras causas se analizan con **cinco porqués** o Ishikawa. Un error conocido se documenta con su **solución provisional** mientras llega la definitiva.
+**Conocimiento.** Quien resuelve algo nuevo escribe un artículo breve; otra persona lo aplica y lo valida. Cada artículo tiene responsable y caducidad. El buscador se ofrece también a los usuarios.
+**Peticiones.** Catálogo con descripción, requisitos, aprobador y plazo. Lo repetitivo y de bajo riesgo se preautoriza y automatiza: altas, permisos estándar o instalación de programas aprobados.
+**Compromisos internos.** Los acuerdos de nivel operativo con sistemas y redes deben ser más exigentes que lo prometido al usuario: si se ofrecen 4 horas, redes no puede tener 6.
+?? Proponga el proceso de gestión de cambios y analice qué debió hacerse en la actualización del correo.
+**Tipos**
+- **Estándar**: conocido, repetido y de bajo riesgo. Preautorizado, con procedimiento.
+- **Normal**: se evalúa. Según su riesgo, lo aprueba la jefatura o el comité.
+- **Urgente**: para restaurar o cerrar una vulnerabilidad explotada. Aprobación rápida y documentación posterior, no ausencia de control.
+**Solicitud de cambio.** Motivo, servicios y elementos afectados según la CMDB, riesgo, plan, pruebas realizadas, ventana, comunicación, **marcha atrás con hora límite** y persona responsable.
+**Comité asesor.** Se reúne cada semana y revisa los de riesgo medio y alto. No aprueba uno a uno los sesenta: eso solo crearía una cola y animaría a saltársela. Calendario visible y periodos de congelación, como el cierre de presupuestos.
+**Revisión posterior.** ¿Funcionó?, ¿se cumplió la ventana?, ¿se usó la marcha atrás? Indicadores: porcentaje de fallidos, urgentes sobre el total y minutos de indisponibilidad por cambio. Objetivo: del 15 al **5 %** en seis meses.
+**La actualización del correo.** Debió:
+- Evaluarse como cambio de **riesgo alto**, por afectar a 7.500 personas.
+- Probarse en preproducción con la misma versión, certificados y conectores.
+- Desplegarse por **anillos**: informática (50), un área voluntaria (400) y el resto en dos fases.
+- Realizarse fuera de horario, con personal del proveedor localizable.
+- Disponer de copia comprobada y criterio objetivo: «si a las 23:00 no pasan las pruebas, se vuelve atrás».
+- Vigilar colas, autenticación y errores durante la mañana siguiente.
+Cinco horas de caída × 7.500 personas no equivalen a 37.500 horas perdidas, porque la gente hace otras tareas. Pero con solo un 20 % de afectación son **7.500 horas**: mucho más que el coste de una prueba.
+**Aprendizaje.** El informe no debe concluir «error humano». Debe explicar qué permitió que una sola acción afectara a todos y qué medida lo impedirá.
+?? Defina el inventario y la CMDB: alcance, modelo de datos, descubrimiento y mantenimiento.
+**Diferencia.** El **inventario** responde a qué tenemos, dónde y a nombre de quién. La **CMDB** añade cómo se relaciona cada elemento con los servicios. Ambos comparten identificador.
+**Alcance por fases.** Empezar por los diez servicios críticos y sus dependencias, y por todos los puestos. Querer registrar hasta el último cable es la causa más frecuente de abandono.
+**Modelo**
+- SERVICIO (id, nombre, criticidad, propietario, ANS)
+- ELEMENTO (id, tipo, nombre, número de serie, estado, versión, ubicación, responsable, fin de soporte)
+- RELACION (origen, destino, tipo: depende de, se ejecuta en, se conecta a; vigencia)
+- LICENCIA, CONTRATO y CAMBIO, enlazados a los elementos
+Estados: pedido, en almacén, en uso, en reparación, retirado y destruido.
+**Descubrimiento.** Combinación de agente en los puestos, consulta de red, hipervisores, nube y directorio. Se cruza con el inventario contable. Reglas de **reconciliación**: el número de serie manda sobre el nombre; la ubicación la fija el inventario físico; el sistema operativo, el agente.
+**El 20 % desconocido.** Son equipos sin responsable, quizá sin parches: un riesgo de seguridad. Se identifican por DHCP, conmutadores y control de acceso. Se avisa, se da un plazo y después pasan a una red de cuarentena, con excepciones justificadas.
+**Mantenimiento.** Los datos se actualizan desde los **procesos**: un alta, una entrega o un cambio no se cierran sin registrar. Auditoría mensual de 100 elementos al azar. Indicador: exactitud superior al **95 %** en críticos.
+**Baja.** Borrado certificado, retirada de licencias, del directorio y de la supervisión, y entrega a un gestor autorizado de residuos.
+**Valor inmediato.** Al planificar un cambio, el sistema muestra los servicios afectados. Al publicarse una vulnerabilidad, se sabe en minutos cuántos equipos la tienen.
+?? Elabore un plan de mejora a doce meses con indicadores, costes, riesgos y forma de comprobar los resultados.
+**Trimestre 1.** Control de cambios, autoservicio de contraseñas con segundo factor, clasificación común y encuesta corta. **Trimestre 2.** Base de conocimiento, gestión de problemas y descubrimiento. **Trimestre 3.** Catálogo, automatización de peticiones y CMDB de servicios críticos. **Trimestre 4.** Acuerdos revisados, ampliación y auditoría.
+**Metas a doce meses**
+- Resolución en primer nivel: del 41 al **65 %**.
+- Reaperturas: del 13 al 5 %.
+- Contraseñas atendidas por personas: de 1.223 a menos de 250.
+- Cambios fallidos: del 15 al 5 %.
+- Equipos sin inventariar: del 20 al 2 %.
+- Satisfacción: de la línea base a +0,5 puntos, con al menos un 20 % de respuestas.
+**Coste orientativo.** Herramienta y configuración, 90.000 €; formación, 15.000; dedicación interna, 1.600 horas. Beneficio medible: 973 contraseñas menos × 8 minutos = 130 horas mensuales, 1.557 al año, más la reducción de escalados y de indisponibilidad.
+**Seguridad del autoservicio.** Restablecer una contraseña es un punto débil clásico. Exige un factor registrado antes, aviso a la persona, límite de intentos y un procedimiento presencial para quien perdió el móvil.
+**Riesgos.** Que el personal viva los indicadores como vigilancia: se mide el servicio, no a cada persona. Que se cierren casos para cumplir: se vigila la reapertura. Que la herramienta sustituya al proceso: primero se acuerda cómo trabajar y después se configura.
+**Comprobar.** Se guarda la línea base antes de empezar. Se comparan los mismos meses, porque septiembre y agosto no son iguales. Cada trimestre, la dirección recibe una página: qué se prometió, qué se consiguió, qué no y qué decisión se necesita.
+**Mejora continua.** Ciclo PDCA. Las tres causas principales de contacto se revisan todos los meses con el objetivo de **eliminar** la necesidad de llamar, no solo de contestar más deprisa.
+@@ a1 | Estrategia digital de un ministerio recién creado
+Se crea un ministerio al unir dos direcciones generales y tres organismos autónomos: 4.200 personas, 74 aplicaciones, cinco centros de datos pequeños y cuatro unidades de informática con contratos distintos. El gasto anual en tecnología es de **38 millones**, el 78 % en mantenimiento.
+Se le nombra responsable de la unidad TIC. La ministra pide un plan a tres años que mejore los servicios, reduzca el riesgo y permita trabajar como un único ministerio en doce meses.
+Condicionantes: 11 aplicaciones sin soporte; ningún sistema tiene certificación ENS vigente; 19 personas de 96 se jubilan en tres años; y uno de los organismos gestiona pagos a 600.000 personas cada mes.
+?? Exponga el diagnóstico y la visión estratégica, con las prioridades que propone.
+**Diagnóstico.** Mantener cuesta 29,6 millones y quedan 8,4 para mejorar. La fragmentación multiplica contratos y riesgos. Las 11 aplicaciones sin soporte son el 15 % de la cartera. En personal se pierde un 20 % en tres años, probablemente con el conocimiento de los sistemas más antiguos. Y existe un servicio, el pago mensual a 600.000 personas, cuyo fallo tendría consecuencias sociales graves.
+**Información que falta.** Dependencias entre aplicaciones, vencimiento de contratos, coste por servicio, resultados de restauración y calidad de datos. El plan empieza por obtenerla en sesenta días, sin paralizar lo urgente.
+**Visión.** «Servicios públicos sencillos, seguros y completos, prestados por un único ministerio». Debe poder comprobarse, no solo recordarse.
+**Prioridades, en este orden**
+- **1. Proteger**: continuidad de los pagos, copias, identidad y sistemas sin soporte.
+- **2. Unir**: correo, directorio, colaboración, red, atención a usuarios y compras.
+- **3. Simplificar**: servicios comunes, cartera más pequeña y dos centros de datos o nube del sector público.
+- **4. Transformar**: tres recorridos ciudadanos de alto volumen, datos y automatización.
+**A qué se renuncia.** No se desarrollarán proyectos de imagen, no se unificarán las 74 aplicaciones en un único sistema y no se cambiará el de pagos durante la unión organizativa. Una estrategia sin renuncias no ayuda a decidir.
+**Alineación.** Planes de digitalización de la Administración, RD 1125/2024 de organización de la Administración digital, uso de medios y servicios comunes, ENS y ENI.
+?? Diseñe el modelo de gobierno, la organización y la política de personal.
+**Órganos.** Comisión ministerial de administración digital, presidida por la subsecretaría: aprueba el plan, prioriza la cartera y decide conflictos. **Comité de arquitectura**, con decisiones publicadas y excepciones con fecha. **Comité de seguridad**. Seguimiento operativo mensual con las áreas.
+**Reparto de decisiones.** Las áreas son propietarias de servicios, datos y beneficios. La unidad TIC lo es de plataformas, estándares y viabilidad. Cada proyecto tiene una persona directiva que responde del **resultado**, no solo un jefe técnico.
+**Organización objetivo.** Una única división con cinco áreas: servicios digitales, plataforma y operación, datos, ciberseguridad, y gobierno con contratación. Equipos estables para los servicios críticos. Personal de los organismos integrado funcionalmente, y no solo dibujado en un organigrama nuevo.
+**Seguridad.** El ENS exige diferenciar responsable de la información, del servicio, del sistema y de la **seguridad**, sin que este último dependa del responsable del sistema. El delegado de protección de datos actúa con independencia.
+**Transición.** Los cuatro responsables actuales participan en el diseño. Comunicación quincenal, incluso cuando la noticia sea que no hay decisión. Se negocian con la representación los efectos sobre las condiciones de trabajo.
+**Relevo.** Mapa de conocimientos críticos; parejas de transferencia para las 19 jubilaciones, empezando por pagos; oferta de empleo, concursos y formación; y puestos técnicos con progresión. Se retiene dentro la arquitectura, la seguridad y la dirección de contratos.
+**Primer aviso a la ministra.** Las provisiones de puestos tardan meses. Si no se inician en el primer trimestre, el plan de segundo año no tendrá quien lo ejecute.
+?? Planifique la racionalización de aplicaciones, infraestructuras y contratos, con estimación económica.
+**Aplicaciones.** Cada una se evalúa por valor, calidad técnica, coste, riesgo y alternativas:
+- **Retirar** 14 sin uso o duplicadas.
+- **Sustituir por servicios comunes** 18: registro, notificaciones, firma, recursos humanos y contabilidad.
+- **Mantener** 24 con buen estado.
+- **Modernizar** 12 y **reemplazar** 6.
+Suman 74. Son hipótesis de trabajo: la clasificación definitiva la valida cada área.
+**Infraestructura.** De cinco centros a una combinación de nube del sector público y un centro compartido con réplica. Orden: servicios comunes, aplicaciones sencillas, medianas y, al final, pagos. Ningún sistema se mueve sin mapa de dependencias y restauración probada.
+**Contratos.** Inventario de vencimientos, unificación mediante acuerdos marco o sistemas dinámicos, lotes por especialidad, propiedad del código y **plan de salida**. No se concentra todo en un proveedor para «simplificar».
+**Economía a tres años**
+- Punto de partida: 29,6 millones de mantenimiento.
+- Ahorro bruto anual objetivo en el tercer año: aplicaciones, 2,4; centros de datos, 1,8; contratos, 1,6. Total: **5,8 millones**, un 19,6 %.
+- Inversión de transición: 9,5 millones, repartidos en 4, 3,5 y 2.
+- Ahorro acumulado, con entrada gradual del 15, 55 y 100 %: 0,9 + 3,2 + 5,8 = **9,9 millones**.
+En tres años apenas se recupera la inversión; el beneficio económico llega a partir del cuarto. La justificación principal es el **riesgo** y la capacidad de mejorar. Presentarlo como un gran ahorro inmediato sería incorrecto y dañaría la credibilidad del plan.
+**Distribución objetivo.** Del 78 % en mantenimiento al 65 %.
+?? Defina la estrategia de seguridad, continuidad y datos, con especial atención al sistema de pagos.
+**Primeros cien días.** Segundo factor en cuentas de administración y acceso remoto; copias inmutables y **restauración real** de pagos; aislamiento de las 11 aplicaciones sin soporte; inventario expuesto a Internet; vigilancia centralizada con apoyo del CCN-CERT; y un ejercicio de crisis con la dirección.
+**ENS.** Política común, valoración de sistemas, análisis de riesgos, declaración de aplicabilidad y plan de adecuación. Certificación por orden de criticidad: pagos y sede el primer año, el resto en el segundo. Mientras tanto, riesgos aceptados **por escrito y con fecha**, por quien tiene competencia.
+**Pagos.** 600.000 personas al mes. Análisis de impacto: el fallo puede tolerarse unas horas durante el mes, pero no el día de envío a los bancos. **RTO de 4 horas y RPO próximo a cero** en la ventana crítica, con réplica síncrona o doble registro según la distancia. Procedimiento de emergencia: repetir el último pago válido solo si la norma lo permite, con conciliación posterior. Congelación de cambios la semana de nómina.
+Controles: separación entre quien prepara, valida y ordena; límites y detección de variaciones; conciliación automática; y doble aprobación. En la práctica, el fraude o un error masivo pueden ser tan probables como un ciberataque.
+**Datos.** Responsable de datos, catálogo, maestros comunes de personas y unidades, calidad medida en origen y consultas por intermediación. Evaluaciones de impacto cuando proceda. Casos de analítica con propietario y decisión asociada.
+**Inteligencia artificial.** Registro de usos, clasificación conforme al Reglamento (UE) 2024/1689, pruebas, supervisión humana y transparencia. Se empieza por la asistencia interna y la clasificación documental, no por decidir prestaciones.
+**Soberanía.** Clasificar los datos, controlar las claves y probar la salida de un proveedor crítico una vez al año.
+?? Presente la hoja de ruta, los indicadores, los riesgos y el mensaje para la ministra.
+**Hoja de ruta**
+- **0 a 3 meses**: medidas urgentes, diagnóstico, gobierno y contratos que vencen.
+- **3 a 12**: identidad, correo, colaboración, red y atención a usuarios comunes; ENS de pagos; primera retirada de aplicaciones. Hito: **un único ministerio digital para sus empleados**.
+- **12 a 24**: servicios comunes, dos recorridos ciudadanos y migración de la infraestructura.
+- **24 a 36**: modernización, tercer recorrido, cierre de centros y evaluación.
+**Indicadores**
+- Servicios críticos con recuperación probada: de 0 al 100 %.
+- Aplicaciones sin soporte: de 11 a 0, con las tres más expuestas el primer año.
+- Trámites terminados en línea sin ayuda: línea base y +20 puntos.
+- Satisfacción de ciudadanía y personal.
+- Gasto en mantenimiento: del 78 al 65 %.
+- Puestos críticos con dos personas capaces: 100 %.
+**Riesgos principales**
+- Falta de respaldo cuando haya que renunciar a algo: comisión presidida al máximo nivel.
+- Contratación más lenta de lo previsto: empezar hoy y usar instrumentos centralizados.
+- Fallo en pagos durante la unión: no se modifica en ese periodo.
+- Cansancio por el cambio: menos iniciativas simultáneas y victorias visibles.
+- Cambio político: que cada fase entregue valor por sí misma.
+**Mensaje para la ministra**, en un minuto: «En doce meses trabajaremos como un único ministerio y los pagos estarán protegidos y probados. En tres años tendremos servicios más sencillos y una tecnología que cueste menos mantener. Necesito tres decisiones este mes: presidir la priorización, autorizar los puestos críticos y aceptar que doce proyectos se paren. El ahorro llegará a partir del cuarto año; lo que compramos antes es seguridad y capacidad».
+**Cierre.** Revisión trimestral pública dentro del ministerio y revisión externa a los dieciocho meses. Si un supuesto deja de cumplirse, se cambia el plan y se explica por qué.
+@@ a1 | Crisis de ciberseguridad en un servicio esencial
+A las 6:40 de un lunes, el centro de operaciones de un organismo estatal detecta cifrado de servidores. El organismo gestiona **citas y prestaciones** de 3 millones de personas. A las 7:30 se confirma que:
+- 180 de 420 servidores están cifrados, incluido un controlador de dominio.
+- La sede electrónica funciona, pero no puede consultar expedientes.
+- Las copias en disco están cifradas. Las de cinta, de hace seis días, se guardan en otro edificio.
+- Hay indicios de extracción de 90 GB en los cuatro días anteriores.
+- El acceso inicial parece una cuenta de un proveedor sin segundo factor.
+- El miércoles vence el envío de pagos a 400.000 personas.
+Usted dirige la respuesta. A las 9:00 le esperan la directora del organismo y el gabinete de prensa.
+?? Organice la respuesta de las primeras 24 horas: mando, contención y decisiones.
+**Mando.** Comité de crisis con la directora al frente y tres células: **técnica** (contención, investigación y recuperación), **negocio** (pagos, oficinas y prioridades) y **comunicación y jurídica**. Una persona lleva el registro cronológico: hechos, decisiones, hora y responsable. Reuniones breves cada tres horas.
+**Primeras dos horas**
+- Aislar segmentos y cortar las salidas a Internet, salvo excepciones controladas. No apagar de forma indiscriminada: se pierden datos en memoria útiles.
+- Deshabilitar la cuenta del proveedor, **todas** las conexiones de terceros y las cuentas privilegiadas sospechosas.
+- Proteger las cintas: retirarlas de cualquier equipo conectado y obtener una segunda copia antes de usarlas.
+- Comunicaciones de crisis por un canal **ajeno** a la red comprometida.
+- Avisar al **CCN-CERT** y pedir apoyo.
+**Antes de las 9:00**, tres certezas y tres dudas para la directora. Certezas: qué está caído, que se ha contenido o se está conteniendo, y que los pagos del miércoles son la prioridad. Dudas: alcance de la extracción, punto exacto de entrada y fecha de recuperación. **No se da una hora de restauración sin base.**
+**Decisiones del primer día**
+- Tratar el dominio completo como comprometido.
+- Mantener la sede solo con lo que pueda aislarse; si no, cerrarla con aviso y alternativa. Una sede que acepta datos y los pierde es peor que una cerrada.
+- Activar el plan de continuidad en las oficinas: impresos, registro manual y atención de urgencias.
+- **No pagar** el rescate: no garantiza la recuperación, financia el delito y no evita la publicación.
+**Turnos.** Desde el principio, relevos de ocho horas y descanso obligatorio. La crisis durará semanas, y el cansancio provoca errores.
+?? Determine las obligaciones de notificación y la estrategia de comunicación.
+**Notificaciones**
+- **CCN-CERT**: incidente de impacto muy alto o crítico, sin demora, mediante el procedimiento de la guía CCN-STIC 817 y con actualizaciones.
+- **AEPD**: brecha de datos personales con riesgo. Máximo de **72 horas** desde que se tiene constancia. Puede ser inicial y completarse. Se incluye naturaleza, categorías y número aproximado de personas, consecuencias y medidas.
+- **Personas afectadas**: si es probable un **alto riesgo**, sin dilación indebida y en lenguaje claro. Con datos de prestaciones o salud, es previsible.
+- **Fuerzas y Cuerpos de Seguridad**: denuncia, con conservación de evidencias.
+- **Otras autoridades**, según el régimen aplicable como entidad esencial. La normativa derivada de NIS2 utiliza una alerta temprana en 24 horas, notificación en 72 e informe final en un mes; se comprueba qué norma nacional está vigente y qué canal corresponde.
+- Organismos conectados e intermediación, para que revisen o corten enlaces.
+- Entidades bancarias, por el calendario de pagos.
+**Comunicación.** Una portavoz, mensajes coherentes y horarios fijos. Estructura: qué ocurre, a quién afecta, qué hacemos, **qué debe hacer la persona** y cuándo habrá nueva información.
+Mensaje inicial de ejemplo: «Hemos detectado un ciberataque que impide consultar expedientes. Los sistemas afectados están aislados. Trabajamos para que los pagos previstos para el miércoles se realicen. No es necesario que acuda a la oficina para conservar su cita. Informaremos a las 14:00. No facilite claves a quien le llame en nuestro nombre».
+**Lo que no se dice.** «No se han visto comprometidos datos», cuando hay indicios de 90 GB extraídos. Basta con: «Investigamos si se ha accedido a datos personales». Rectificar dos días después destruiría la confianza.
+**Interna.** El personal se entera antes que la prensa. Las oficinas reciben preguntas y respuestas. **Fraude posterior**: avisar de llamadas y mensajes falsos, muy habituales tras una brecha.
+?? Planifique la recuperación técnica, con orden de prioridades y criterios de seguridad.
+**Principio.** No restaurar sobre un entorno que el atacante todavía controla. Se construye una **zona limpia**, separada, y los sistemas pasan a ella tras comprobarse.
+**Orden**
+- **1. Cimientos**: red de gestión, identidad nueva o reconstruida, equipos de administración limpios, registro y copias.
+- **2. Pagos.**
+- **3. Consulta de expedientes para oficinas**, primero en solo lectura.
+- **4. Citas y sede.**
+- **5. Resto**, según el análisis de impacto.
+**Identidad.** Reconstruir el directorio desde una copia anterior a la intrusión o crear uno nuevo. Cambiar dos veces la clave de la cuenta **krbtgt**, renovar credenciales de servicio, certificados y claves de API, y activar segundo factor para todas las personas.
+**Copias.** Las de cinta tienen seis días y el atacante llevaba al menos cuatro: parecen anteriores, pero hay que confirmarlo. Se restauran en aislamiento, se analizan y se comprueba su integridad.
+**Huecos de datos.** Se reconstruyen seis días a partir de registros de la base si se salvaron, sede, SIR, bancos, correos y papel. Se conserva una lista de expedientes con posible pérdida y se contacta con quien proceda. Se aplican las reglas de **ampliación de plazos** cuando corresponda.
+**Estimación.** 180 servidores. No se restauran todos: 60 de servicios críticos, 80 se reconstruyen con plantillas y 40 se retiran o esperan. Con seis equipos y cuatro servidores diarios por equipo en régimen estable, los 60 primeros exigen unos tres días **después** de disponer de los cimientos. El plan muestra un intervalo de cinco a ocho días para el núcleo, revisable.
+**Criterio para reconectar.** Sistema actualizado, sin indicadores de compromiso, credenciales renovadas, EDR activo, registros enviados, flujos mínimos y visto bueno de seguridad y del responsable del servicio. La presión por abrir no sustituye a esa lista.
+?? Resuelva el problema de los pagos del miércoles.
+**Objetivo.** Que 400.000 personas cobren, con el menor riesgo de error, fraude o doble pago.
+**Opciones**
+- **A. Recuperar el sistema** antes del miércoles. Deseable e incierto.
+- **B. Repetir el último fichero** de pago conocido, corrigiendo altas, bajas y variaciones disponibles.
+- **C. Pago a cuenta** a los colectivos más vulnerables.
+- **D. Retrasar** con aviso.
+**Trabajo en paralelo.** La célula técnica intenta A en la zona limpia. La de negocio prepara B con los bancos, la intervención y el servicio jurídico. La decisión se fija para el **martes a las 14:00**, para que quepan las comprobaciones y el horario bancario.
+**Requisitos de B**
+- Base jurídica y autorización del órgano competente; informe de la intervención.
+- Fichero obtenido de una fuente **independiente**: entidad bancaria o archivo firmado del mes anterior, nunca de un equipo comprometido.
+- Exclusión de fallecimientos y suspensiones conocidas por otras vías.
+- Bloqueo de los **cambios de cuenta** de las últimas dos semanas, verificados uno a uno: es una vía típica de fraude.
+- Controles de total, número y máximos: 400.000 registros frente a los del mes anterior, con una variación explicable inferior al 2 %.
+- Doble aprobación desde equipos limpios.
+- Marca que permita regularizar y no pagar dos veces al recuperar el sistema.
+**Efecto estimado.** Si el 1,5 % ha cambiado de situación, unas 6.000 personas tendrían una diferencia. Se identifican, se avisa y se regularizan el mes siguiente. Retrasar el pago perjudicaría a 400.000. La comparación apoya B, siempre que exista cobertura jurídica.
+**Casos sin pago.** Teléfono y mesa presencial para urgencias, con ayuda provisional si la normativa la prevé.
+**Comunicación.** «Los pagos se harán el miércoles. En algunos casos el importe puede necesitar un ajuste posterior; lo comunicaremos por los canales oficiales».
+?? Extraiga las lecciones y proponga un plan de resiliencia para los siguientes dieciocho meses.
+**Análisis posterior.** En tres semanas, línea temporal completa, causa inicial, fallos de detección, decisiones acertadas y daños. Con participación externa y sin buscar un culpable individual. Se separa de las posibles responsabilidades disciplinarias o contractuales, que siguen su cauce.
+**Causas que ya se intuyen**
+- Proveedor sin segundo factor y con acceso excesivo.
+- Movimiento lateral posible por falta de segmentación.
+- 90 GB extraídos en cuatro días sin aviso.
+- Copias en disco accesibles con las mismas credenciales.
+- Plan de continuidad que no contemplaba la pérdida del directorio.
+**Plan**
+- **0 a 3 meses**: segundo factor resistente a suplantación, acceso de terceros mediante pasarela con sesión autorizada y grabada, copias inmutables, vigilancia continua y retirada de lo obsoleto.
+- **3 a 9**: administración por niveles, segmentación de servicios críticos, control de tráfico saliente, gestión de secretos y restauración trimestral.
+- **9 a 18**: centro alternativo probado, automatización de la reconstrucción, certificación ENS, revisión de contratos y ejercicio completo con bancos y oficinas.
+**Contratos.** Requisitos ENS proporcionados, notificación inmediata de incidentes, derecho de auditoría, cuentas nominales y penalidades. Exigir responsabilidad al proveedor si procede, sin olvidar que supervisar sus accesos correspondía al organismo.
+**Indicadores**
+- Tiempo medio de detección: de cuatro días a menos de **una hora** en sistemas críticos.
+- Servicios críticos restaurados en prueba dentro de su RTO: 100 %.
+- Cuentas privilegiadas con segundo factor y uso temporal: 100 %.
+- Accesos de terceros revisados cada trimestre: 100 %.
+- Decisiones del comité registradas y simulacros realizados.
+**Presupuesto.** Se presenta por **riesgo reducido**. Si se estima una pérdida de 6 millones por incidente y una probabilidad anual que baja del 15 al 4 %, la pérdida esperada pasa de 900.000 a 240.000 €. Ese cálculo orienta, pero no recoge el daño a personas que dependen del pago, que es el argumento principal.
+**Cultura.** Reconocer a quien avisó. Compartir lo aprendido con otros organismos. Y mantener la inversión cuando la noticia desaparezca de los periódicos: la resiliencia se pierde por abandono, no por falta de planes.
+@@ a1 | Plataforma de gestión de subvenciones de un ministerio
+Un ministerio concede cada año 60 líneas de subvención, con 210.000 solicitudes y 1.900 millones de euros. Hoy usa nueve aplicaciones sin conexión entre ellas, hojas de cálculo y expedientes escaneados. La Intervención ha señalado retrasos en la justificación y dos pagos duplicados.
+Se aprueba un proyecto para crear una plataforma única que cubra todo el ciclo: planificación, bases, convocatoria, solicitud, instrucción, concesión, pago, justificación, control y reintegro. Intervienen las unidades gestoras, la asesoría jurídica, la Intervención, la Tesorería, entidades colaboradoras y la ciudadanía.
+Condicionantes: la primera convocatoria en la nueva plataforma se abre dentro de **14 meses**; el presupuesto es de **6,2 millones** en tres años; hay 12 personas de informática disponibles; y se tratan datos de ingresos y, en cuatro líneas, de salud.
+Este supuesto sigue la estructura del ejercicio real de 2025: cinco apartados y 100 puntos.
+?? Modelo lógico: dominios funcionales, arquitectura de sistemas, arquitectura de las aplicaciones y proceso de concesión. (30 puntos)
+**Dominios.** Ocho, con un responsable cada uno:
+- **Planificación**: plan estratégico, bases y convocatorias.
+- **Relación con la ciudadanía**: solicitud, consulta, subsanación y avisos.
+- **Tramitación**: instrucción, comprobación, baremación y propuesta.
+- **Resolución**: concesión, notificación y recursos.
+- **Gestión económica**: fases del gasto, pagos y garantías.
+- **Justificación**: cuenta justificativa y revisión.
+- **Control y reintegro**: muestreo, irregularidades y cobro.
+- **Información**: indicadores, transparencia y publicación.
+**Diagrama de sistemas.** En el centro, la plataforma, con un módulo por dominio. A la izquierda, los canales: sede, oficina y teléfono. A la derecha, los servicios comunes: Cl@ve, registro, Notifica, Portafirmas, intermediación de datos, archivo, contabilidad del Estado y la **Base de Datos Nacional de Subvenciones**. Cada flecha lleva un nombre, un sentido y un mecanismo: API, evento o fichero firmado.
+**Límites.** La plataforma no paga ni contabiliza: propone y recibe la confirmación. Tampoco guarda documentos que otra administración puede certificar.
+**Arquitectura de las aplicaciones.** Un **monolito modular** con interfaces claras, y tres servicios separados por razones concretas: la recepción de solicitudes, que tiene picos; el motor de reglas, que cambia con cada convocatoria; y la integración con terceros, que falla por causas ajenas. Con 12 personas, veinte microservicios serían una carga. Los avisos entre módulos usan una cola, con identificador único para que un mensaje repetido no provoque otro pago.
+**Proceso de concesión, en BPMN.** Calles para la persona solicitante, la unidad gestora, el órgano colegiado, la Intervención y el órgano concedente. Recibida la solicitud, se consultan los datos. ¿Está completa? Si no, se requiere y se esperan **10 días**. Sigue la evaluación, la propuesta provisional, las alegaciones, la **fiscalización previa**, la resolución y la notificación.
+?? Solución tecnológica: arquitectura física, productos y elección entre infraestructura propia y nube. (20 puntos)
+**Criterios de elección, por peso.** Cumplimiento del ENS, disponibilidad en picos, capacidad del equipo, coste en cinco años y facilidad de salida.
+**Opciones.** Centro propio: control completo, pero exige comprar para el pico y operar todo el año. Nube pública: elasticidad, con más trabajo de cumplimiento. **Nube del sector público con capacidad de ampliación**: la elegida, porque las solicitudes se concentran en pocas semanas y el equipo es pequeño.
+**Cálculo del pico.** Si el 30 % de las 210.000 solicitudes llega en los tres últimos días y cada una genera 40 peticiones, son 2,52 millones de peticiones. Repartidas en 30 horas hábiles, dan unas 23 por segundo; se multiplica por diez para cubrir la última hora: **unas 230 por segundo**. Se prueba con el doble.
+**Componentes.** Contenedores sobre una plataforma gestionada, base de datos relacional con réplica, almacenamiento de objetos para documentos, cola de mensajes, cortafuegos de aplicación, supervisión y copias aisladas. Se prefieren productos con más de un proveedor.
+**Por qué no un producto cerrado.** Acorta el inicio, pero 60 líneas con reglas distintas obligarían a adaptarlo hasta perder el soporte. Se reutiliza, en cambio, lo que ofrezca el **Centro de Transferencia de Tecnología**.
+**Salida.** Datos en formatos abiertos, infraestructura descrita como código y una prueba de restauración en otro entorno antes del segundo año.
+?? Seguridad: normativa aplicable, valoración de impacto y medidas principales. (10 puntos)
+**Normativa.** RGPD, Ley Orgánica 3/2018, **ENS**, Reglamento eIDAS y NIS2 en lo que corresponda. Si se usara IA para puntuar solicitudes, habría que analizar el Reglamento de IA, porque decidir sobre el acceso a ayudas públicas puede ser de **alto riesgo**.
+**Valoración.** Confidencialidad, **alta** en las líneas con datos de salud. Integridad, **alta**: un error cambia quién cobra. Trazabilidad, **alta**, por el control del gasto. Autenticidad, media o alta. Disponibilidad, **media**, y alta los días de cierre. La categoría del sistema es **ALTA**, que obliga a certificar mediante auditoría.
+**Medidas.** Evaluación de impacto en protección de datos; doble factor para todo el personal; **separación de funciones**, de modo que quien propone no aprueba ni paga; cifrado; registro inalterable de cada cambio; copias probadas; y control de pagos duplicados por persona, línea y ejercicio.
+**Los datos de salud** se guardan aparte y con acceso limitado. La persona que tramita ve «cumple el requisito», y no el diagnóstico.
+?? Planificación: cronograma con prioridades, equipos, metodología y recursos. (20 puntos)
+**Lo crítico manda.** La primera convocatoria abre en el mes 14 y no se puede mover. Hasta entonces hace falta publicar, solicitar, subsanar e instruir. La justificación llega meses después y puede construirse más tarde.
+- **Meses 1-3**: proceso común, análisis de tres líneas tipo, contratación y arquitectura.
+- **Meses 4-9**: canal ciudadano, motor de reglas, tramitación e integraciones.
+- **Meses 10-12**: piloto con una línea pequeña, pruebas de carga, seguridad y accesibilidad.
+- **Mes 13**: corrección, formación y decisión de salida.
+- **Mes 14**: primera convocatoria, con refuerzo de la atención.
+- **Meses 15-24**: pagos, justificación, control y otras 25 líneas.
+- **Meses 25-36**: el resto, retirada de las nueve aplicaciones y traspaso.
+**Contratación.** Iniciar un procedimiento abierto en el mes 1 lo dejaría firmado hacia el 6 o el 7. Para no perder el plazo se usa un **acuerdo marco** o sistema dinámico ya vigente para el primer equipo, sin fraccionar el objeto.
+**Equipo.** Responsable del producto de la unidad gestora, dirección técnica interna, tres equipos de siete personas y apoyo de seguridad, accesibilidad y datos. Las 12 personas propias ocupan la arquitectura, el producto, la seguridad y el control de calidad.
+**Metodología.** Entregas cada tres semanas, con hitos fijos de contratación y fiscalización. Integración continua y entornos separados.
+**Presupuesto.** Desarrollo, 3,4 millones; plataforma, 1,1; seguridad y pruebas, 0,5; migración y formación, 0,6; y reserva para riesgos, 0,6. En total, **6,2 millones**.
+**Plan B.** Si en el mes 12 el piloto falla, la primera convocatoria se tramita con solicitud nueva e instrucción en la aplicación actual.
+?? Mejoras e innovación orientadas a la transparencia, la participación y la lucha contra el fraude. (20 puntos)
+**Transparencia.** Buscador público de ayudas por situación («tengo una empresa de menos de diez personas») y datos abiertos por línea, territorio e importe. Se publican agregados cuando identificar a la persona revele una situación vulnerable.
+**Participación.** Consulta previa sobre las bases, con respuesta a lo aportado, y prueba del formulario con personas reales antes de abrirlo. Un indicador muestra en qué paso se abandona.
+**Concesión proactiva.** En las líneas con requisitos comprobables, la Administración ofrece una solicitud ya rellena, y la persona solo confirma.
+**Lucha contra el fraude.** Reglas que señalan cuentas repetidas, empresas recién creadas o facturas usadas dos veces. Una alerta abre una **revisión humana**; no deniega. Se mide cuántas aciertan, para no castigar a quien cumple.
+**IA con límites.** Asistente que responde citando las bases y clasificación de documentos con supervisión. No se automatiza la decisión.
+**Indicadores.** Pasar de 9 a 4 meses de tramitación; bajar del 35 % al 15 % las solicitudes que hay que subsanar; cero pagos duplicados; y un 90 % de solicitudes terminadas sin ayuda. La transparencia no se mide por los datos publicados, sino por los que alguien usa.

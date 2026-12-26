@@ -1,0 +1,39 @@
+@@ pj
+# La nueva planta judicial, con fechas
+La **LO 1/2025** transformó unos 3.900 juzgados unipersonales en **431 Tribunales de Instancia**, uno por **partido judicial**. Tres fases:
+- **1 de julio de 2025**: partidos con juzgados mixtos de primera instancia e instrucción. Empezaron 315 tribunales.
+- **1 de octubre de 2025**: partidos con juzgados de primera instancia y de instrucción separados, sin otros tipos.
+- **31 de diciembre de 2025**: el resto, incluidas las grandes ciudades. En Oviedo, Gijón y Avilés, las oficinas judiciales arrancaron en febrero de 2026.
+Cada tribunal es **un solo órgano** organizado en **secciones**, con una oficina judicial común. Los jueces siguen resolviendo sus asuntos; lo que cambia es la organización.
+**Oficinas de Justicia en los municipios**: permiten hacer trámites judiciales sin desplazarse a la cabeza de partido. El **juez de paz no desaparece**: sigue ejerciendo sus funciones con apoyo de esa oficina. Una pregunta que diga que se han suprimido los jueces de paz es **falsa**.
+Caso: un vecino de un pueblo de 900 habitantes debe recibir una notificación judicial. Puede hacerlo en la Oficina de Justicia de su municipio. Su demanda la resolverá la sección civil del Tribunal de Instancia del partido.
+# El debate sobre los vocales
+La **LO 3/2024** encargó al Consejo un estudio sobre los sistemas europeos de elección de vocales judiciales y una propuesta aprobada por **tres quintos**. También exige tres quintos de los vocales para ciertos nombramientos, como los presidentes de Audiencias Provinciales. A 25 de diciembre de 2026 la ley no ha cambiado en este punto: los 12 vocales judiciales los eligen las **Cámaras**, seis cada una.
+> 431 Tribunales de Instancia, uno por partido judicial.
+> El juez de paz sigue existiendo.
+> Fases: 1 de julio, 1 de octubre y 31 de diciembre de 2025.
+@@ lcsp
+# El contrato menor, según el texto vigente
+El **RDL 3/2020** cambió el artículo 118. Requisitos actuales:
+- Valor estimado **inferior** a 40.000 euros en obras y a 15.000 en suministros y servicios.
+- **Informe** del órgano de contratación que motive la **necesidad** y que **no se altera el objeto** para evitar los umbrales.
+- **Aprobación del gasto** y **factura**. En obras, además, **presupuesto** y proyecto si hace falta.
+- **Publicación** según el artículo 63.4.
+**Trampa**: la redacción de 2017 exigía comprobar que el contratista no hubiera superado la cifra con otros contratos menores. Ese límite **por contratista ya no está** en la ley. Muchos apuntes lo conservan.
+Caso: una unidad encarga a la misma empresa un curso de 9.000 euros y la reparación de una impresora por 8.000. Objetos distintos: no hay fraccionamiento por ser la misma empresa. Dos cursos iguales, previstos desde enero y encargados por separado: hay indicio de **alterar el objeto**.
+> Ya no hay límite de contratos menores por contratista: lo que se prohíbe es alterar el objeto.
+@@ conv
+# Vigencia y control, según la ley
+Artículo **49.h** de la Ley 40/2015: duración determinada de hasta **cuatro años**, salvo que una **norma** prevea más. Antes de que termine, prórroga **unánime** de hasta cuatro años adicionales, o extinción. No hay prórroga **tácita**.
+Si el convenio no regula cómo modificarse, hace falta acuerdo **unánime** de los firmantes.
+Artículo **53**: si los compromisos superan **600.000 euros**, se remite al Tribunal de Cuentas o al órgano autonómico de control en **tres meses** desde la firma. También se comunican modificaciones, prórrogas, cambios de importe y extinción.
+Ejercicio: convenio firmado el 1 de marzo de 2024 por cuatro años. Las partes se reúnen el 10 de abril de 2028 para prorrogarlo. **No pueden**: venció, y la prórroga debía acordarse **antes**. Tendrían que tramitar uno nuevo.
+> La prórroga se acuerda antes de que venza el convenio.
+@@ ue
+# Votaciones especiales y dirigentes
+**Presidente del Consejo Europeo**: lo elige el propio Consejo Europeo por mayoría cualificada **reforzada**: al menos el **72 %** de los Estados, **20** de 27, con el **65 %** de la población. Dos años y medio, renovable una vez. Sus sesiones reúnen a los líderes de los 27, a su Presidente y al de la **Comisión**; el Alto Representante participa en los trabajos.
+**Presidente de la Comisión**: el Parlamento lo aprueba por mayoría **absoluta** de sus miembros: con 720 escaños, **361** votos. Después el Colegio **completo** se somete a votación. La Comisión actual tomó posesión el **1 de diciembre de 2024**.
+Ejercicio: una candidatura obtiene 355 votos a favor y 300 en contra. **No** sale elegida, aunque tenga más votos favorables: faltan 6 para la absoluta.
+**Presidencias del Consejo**: rotan cada **seis meses**, coordinadas en **tríos** de 18. En el primer semestre de 2026 correspondió a **Chipre**. No confundas al país que preside el **Consejo** con el Presidente del **Consejo Europeo**, que es una persona a tiempo completo.
+> Presidente de la Comisión: 361 votos de 720.
+> El 72 % de los Estados son 20 de 27.

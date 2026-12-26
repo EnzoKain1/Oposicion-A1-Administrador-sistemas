@@ -1,0 +1,125 @@
+@@ pj
+# Mapa del título VI y de la LOPJ
+La **Ley Orgánica 6/1985, del Poder Judicial** (LOPJ), desarrolla la Constitución: principios, órganos, Consejo General, jueces, personal y oficina judicial. Se modifica por ley orgánica. La **Ley 38/1988**, de Demarcación y Planta, fija cuántos órganos hay y dónde.
+División territorial: **municipio** (oficina de justicia), **partido judicial** (tribunal de instancia), **provincia** (Audiencia Provincial), **comunidad autónoma** (Tribunal Superior) y **España** (Audiencia Nacional y Tribunal Supremo). El partido judicial es una agrupación de municipios **de la misma provincia**; no coincide por fuerza con una comarca.
+**Extensión de la jurisdicción**: los tribunales españoles conocen de los asuntos en territorio español; en lo penal, también de ciertos delitos cometidos fuera, en los casos que fija el artículo 23.
+# Jueces: ingreso, ascenso y situación
+**Ingreso**: oposición libre entre graduados en Derecho y curso en la **Escuela Judicial**, con sede en Barcelona. La superación da la categoría de **juez**. **Ascenso** a magistrado: por antigüedad, pruebas selectivas o especialización; una de cada cuatro vacantes para juristas con más de **diez años** de ejercicio.
+**Magistrado del Tribunal Supremo**: cuatro de cada cinco entre magistrados con diez años en la categoría y **veinte** en la carrera (eran quince hasta la LO 3/2024); una de cada cinco, entre abogados y juristas con más de quince.
+**Abstención y recusación**: parentesco, amistad íntima, enemistad manifiesta, interés. El juez se **aparta** o la parte lo **recusa**. Es la garantía práctica de la **imparcialidad**; la independencia se refiere a no recibir órdenes.
+**Responsabilidad**: **penal**; **disciplinaria**, faltas leves, graves y muy graves. La responsabilidad **civil** directa desapareció: responde el Estado, que puede repetir contra el juez en caso de dolo o culpa grave.
+# Oficina judicial y tribunal de instancia
+**Oficina judicial**: apoyo a jueces, con **unidades procesales de apoyo directo** y **servicios comunes** (tramitación, ejecución, registro, actos de comunicación). La dirige el letrado de la Administración de Justicia en lo procesal.
+Qué cambió con la LO 1/2025: antes, cada juez era un **órgano unipersonal** con su propia plantilla. Ahora, los jueces de un partido forman **un tribunal** con secciones, **presidencia** y reparto. El caso lo decide normalmente **un solo juez**, igual que antes. Se persigue repartir mejor y unificar criterios.
+Ejemplo: en un partido grande, diez jueces de la sección civil se reparten los asuntos según normas publicadas. La persona no elige juez: se respeta el **juez predeterminado por la ley**.
+# Tribunal Constitucional, para no mezclar
+Título **IX**, no VI. Órgano independiente, sometido a la Constitución y a su ley orgánica (**LO 2/1979**). Doce miembros, nueve años, renovación por **tercios** cada tres. Funciones: inconstitucionalidad, **amparo**, conflictos de competencias, conflictos entre órganos constitucionales, defensa de la autonomía local y control previo de tratados y estatutos.
+**Cuestión de inconstitucionalidad**: la plantea un **juez** cuando de la validez de la ley depende el fallo. **Recurso**: lo interponen órganos políticos legitimados. Un particular **no** puede recurrir una ley directamente.
+Sus sentencias se publican en el BOE, tienen efectos **desde el día siguiente**, y las que declaran inconstitucional una ley tienen **plenos efectos frente a todos**.
+# Datos para el último repaso
+- Vocales: 20 más presidente. De juristas, 8. Mayoría, 3/5. Mandato, 5 años.
+- Salas del Supremo: 5. Constitucional: 12 magistrados. Fiscal General: 4 años.
+- Jurado: 9 más magistrado. Detención: 72 horas. Amparo judicial: 30 días.
+- Error judicial: artículo 121. Tribunales de honor: prohibidos en la Administración civil y organizaciones profesionales, artículo **26**.
+Errores que más se repiten: decir que el Consejo **juzga**; que el Constitucional es Poder Judicial; que los fiscales son inamovibles como los jueces; que la justicia es siempre gratuita; que existe jurisdicción de la comunidad autónoma. El Poder Judicial es **único** en toda España.
+@@ age
+# Ley 40/2015: dónde está cada cosa
+**Título preliminar**: disposiciones generales, órganos, principios sancionadores, responsabilidad patrimonial, funcionamiento electrónico y convenios. **Título I**: Administración General del Estado. **Título II**: sector público **institucional**. **Título III**: relaciones interadministrativas.
+Artículos que conviene fijar: **5**, órganos; **8**, competencia irrenunciable; **9**, delegación; **10**, avocación; **11**, encomienda; **12**, firma; **13**, suplencia; **14**, conflictos de atribuciones; **15 a 22**, colegiados; **23**, abstención; **24**, recusación; **25 a 31**, potestad sancionadora; **32 a 37**, responsabilidad; **38**, sede; **47 a 53**, convenios; **55**, estructura de la AGE; **69 a 79**, órganos territoriales; **84**, sector institucional.
+**Conflictos de atribuciones** (14): solo entre órganos de una misma Administración **no relacionados jerárquicamente** y sobre asuntos cuyo procedimiento no haya terminado.
+# Principios de la potestad sancionadora
+- **Legalidad**: atribuida por norma con rango de ley. **Irretroactividad** de lo desfavorable y retroactividad de lo favorable. **Tipicidad**. **Responsabilidad** a título de dolo o culpa. **Proporcionalidad**. **Prescripción**. **Concurrencia**: no sancionar dos veces por mismo sujeto, hecho y fundamento, *non bis in idem*.
+Prescripción si la ley no dice otra cosa: infracciones muy graves, **3 años**; graves, **2**; leves, **6 meses**. Sanciones: 3 años, 2 años y **1 año**.
+Las sanciones administrativas **nunca** pueden implicar, directa o subsidiariamente, privación de libertad (art. 25.3 CE).
+Ejemplo: una infracción leve cometida el 10 de enero sin iniciar procedimiento: prescribe el **10 de julio**. La interrumpe el inicio del procedimiento **con conocimiento** del interesado.
+# Abstención y recusación con casos
+Motivos del artículo 23: interés personal, matrimonio o situación asimilable, parentesco de consanguinidad hasta **cuarto grado** o afinidad hasta **segundo**, amistad íntima o enemistad manifiesta, haber sido perito o testigo, y relación de servicio con persona interesada en los **dos últimos años**.
+- Primo hermano: **cuarto grado**; hay que abstenerse. Cuñado: afinidad, segundo grado; también. Hijo de un primo: quinto; no por parentesco, aunque puede haber amistad.
+La **abstención** la comunica el propio empleado. La **recusación** la promueve el interesado en cualquier momento, por escrito; el recusado contesta al día siguiente y el superior resuelve en **tres días**. No cabe recurso contra la decisión, sin perjuicio de alegarla después.
+Actuar cuando había causa **no invalida necesariamente** el acto, y sí puede dar responsabilidad.
+Contar grados: se sube hasta el antepasado común y se baja. Tíos y sobrinos, tercero. Hermanos, segundo.
+# Ministerio tipo, dibujado con palabras
+Ministra. De ella, **gabinete** (apoyo) y una **secretaría de Estado** con dos direcciones generales. La **subsecretaría**, con secretaría general técnica, y subdirecciones de personal, administración financiera, **inspección de servicios** y tecnologías. Organismo autónomo adscrito, con director y estatutos propios.
+Recurso contra una resolución de la dirección general: **alzada** ante la secretaría de Estado de la que depende. Contra una de la ministra: **reposición** potestativa o contencioso.
+# En el territorio y fuera
+Una emergencia por nieve en una provincia: la **subdelegada** coordina la actuación estatal con la comunidad y ayuntamientos; la dirección del plan corresponde a la comunidad, salvo interés nacional. Expedir pasaportes o permisos es de unidades especializadas, integradas o no.
+Exterior: **misiones diplomáticas**, **representaciones permanentes** ante organismos, **oficinas consulares**, delegaciones y organismos públicos en el exterior. La **Ley 2/2014** regula la acción exterior. El embajador representa al **conjunto** de la Administración del Estado en el país.
+# Último repaso
+Ministros y secretarios de Estado, **superiores**. Crear ministerios, **Presidente**. Crear direcciones generales, **Consejo de Ministros**. Subdirector, **directivo sin ser alto cargo**. Delegación, se **publica**. Firma, no. Avocación, se **motiva** y notifica. Organismo público, por **ley**. Voto particular, **dos días**. Subsecretario, nombramiento por **real decreto**.
+@@ ccaa
+# Preguntas razonadas
+**Un estatuto asume la política monetaria.** Nulo en ese punto: el sistema monetario es competencia exclusiva del Estado, hoy cedida a la Unión para el euro.
+**Una comunidad no ha asumido una materia del 148.** Corresponde al **Estado** por la cláusula residual, hasta que reforme su estatuto.
+**Una ley estatal y otra autonómica regulan de forma distinta un mercadillo local.** Comercio interior: competencia autonómica. Se aplica la autonómica, dentro de las bases económicas. No porque sea posterior ni superior, sino por **competencia**.
+**El presidente de una comunidad disuelve el parlamento.** Puede si su estatuto o ley lo prevé; muchas comunidades lo permiten, con límites.
+**Un ayuntamiento exige una tasa por escribir quejas.** No procede: no hay servicio que se beneficie de forma particular y lesiona un derecho.
+**Un concejal cambia de grupo.** Conserva el acta: el cargo es **personal**. Pasa a no adscrito, con las consecuencias que fija la ley.
+**Una moción de censura prospera el lunes.** El candidato incluido queda proclamado **alcalde** si vota a favor la mayoría absoluta del número legal.
+# Contar en un Pleno
+Municipio de 6.200 habitantes: tramo de 5.001 a 10.000, **13** concejales. Mayoría absoluta: **7**. Quórum: un tercio, 4,33: **5**. Junta de Gobierno: máximo un tercio, **4**, además del alcalde. Por superar 5.000, es **obligatoria**. Sesión ordinaria: al menos cada **dos meses**.
+Votan 9: 4 a favor, 3 en contra y 2 abstenciones. Un acuerdo de mayoría **simple** se aprueba: 4 frente a 3. Si exigía absoluta, no: hacían falta 7. En empate se repite y decide el **voto de calidad** del presidente.
+**Elección de concejales**: listas cerradas, barrera del **5 %** de los votos válidos y regla **D'Hondt**. Con 13 puestos se dividen los votos de cada lista por 1, 2, 3… y se adjudican los cocientes mayores. En municipios de hasta **250** habitantes, listas abiertas con reglas propias.
+# Cooperación entre municipios: elegir
+- Tres pueblos quieren recoger residuos juntos: **mancomunidad**, voluntaria, con estatutos.
+- Una comunidad crea por ley una entidad para el transporte de una gran ciudad y su entorno: **área metropolitana**.
+- Un ayuntamiento, la comunidad y una universidad gestionan un museo: **consorcio**.
+- La diputación presta asesoría informática a municipios pequeños: **asistencia** (art. 36).
+- Un núcleo separado del municipio quiere gestionar sus fiestas: entidad de ámbito inferior o **desconcentración**, según la ley autonómica.
+# Servicios públicos locales
+**Gestión directa**: la propia entidad, organismo autónomo, entidad pública empresarial o sociedad de capital íntegramente público. Las dos últimas, cuando sean **más sostenibles y eficientes**. **Indirecta**: contratos, sobre todo **concesión de servicios**.
+**Competencias propias** (25): urbanismo, medio ambiente urbano, agua, infraestructura viaria, servicios sociales inmediatos, policía local, tráfico, turismo, ferias, salubridad, cementerios, deporte, cultura, colaboración en educación, promoción de las TIC, igualdad y lucha contra la violencia de género y, desde 2026, comunidades de energía y accesibilidad e igualdad de las personas con discapacidad. **Delegadas** (27): por el Estado o las comunidades, con **financiación** y duración mínima de cinco años.
+**Policía local**: es cuerpo de los municipios; protección de autoridades, tráfico urbano, atestados en casco urbano, policía administrativa.
+# Financiación autonómica
+**Régimen común**: tributos **cedidos** total o parcialmente (IRPF e IVA al 50 %, especiales al 58 % con excepciones, y patrimonio, sucesiones, transmisiones y juego por entero), **Fondo de Garantía** de servicios fundamentales, Fondo de Suficiencia y fondos de convergencia. **Ley 22/2009**. **Foral**: País Vasco, **concierto** y cupo; Navarra, **convenio** y aportación: recaudan casi todo y pagan al Estado por servicios no asumidos.
+**Consejo de Política Fiscal y Financiera**: coordina. Las comunidades no pueden gravar bienes fuera de su territorio ni obstaculizar la circulación.
+# Último repaso
+17 comunidades, 50 provincias, dos ciudades autónomas. Estatuto: ley **orgánica**. 149.3: residual, prevalencia y supletoriedad. 150.3: armonización con mayoría absoluta de cada Cámara. Fondo de Compensación: inversiones. Alcalde: mayoría absoluta o lista más votada. Ordenanza: 30 días de exposición y 15 hábiles para entrar en vigor. Provincia: alterar límites, ley orgánica.
+@@ ue
+# Una votación y un presupuesto, de cerca
+Seis Estados suman el 38 % de la población y votan en contra: hay más de cuatro y superan el 35 %: **minoría de bloqueo**. Si son tres con el 40 %, no basta: falta un cuarto Estado.
+Abstenerse en mayoría cualificada equivale en la práctica a **no sumar** a favor. En unanimidad, la abstención **no impide** adoptar el acto.
+**Presupuesto anual**: la Comisión presenta proyecto antes del **1 de septiembre**; el Consejo fija posición antes del **1 de octubre**; el Parlamento tiene **42 días**; si enmienda, **Comité de Conciliación** de 21 días. Si no hay presupuesto al empezar el año, **doceavas provisionales**. Aprobar la gestión, llamada **descargo**, corresponde al Parlamento por recomendación del Consejo.
+# Tipos de cooperación
+**Cooperación reforzada**: al menos **nueve** Estados avanzan en una materia no exclusiva, abierta a los demás. Ejemplos: divorcio con elemento internacional, patente unitaria, Fiscalía Europea. **Cláusula pasarela**: pasar de unanimidad a mayoría cualificada con acuerdo unánime previo.
+**Opt-out**: exclusiones. Dinamarca, euro; Irlanda, Schengen. **Política exterior y de seguridad común**: intergubernamental, por regla unánime, sin actos legislativos y con control judicial muy limitado.
+**Acuerdos internacionales**: la Comisión o el Alto Representante **negocian** con mandato del Consejo; el Consejo **celebra**, con aprobación del Parlamento en muchos casos.
+# Cómo llega a tu mostrador el derecho europeo
+- Un ciudadano rumano se empadrona: libertad de circulación. Si reside más de tres meses, se inscribe en el **Registro Central de Extranjeros**.
+- Una empresa portuguesa pide un certificado: puede presentar documentos públicos de otro Estado sin **apostilla** en los supuestos del Reglamento (UE) 2016/1191.
+- Una estudiante pide un título emitido en Francia por el sistema de **una sola vez**.
+- Una persona identificada con **eID** de otro Estado notificado accede a una sede española.
+- Una ayuda con fondos europeos exige **publicidad**, conservar documentos y controles de doble financiación.
+- Se tratan datos: **RGPD**, aplicable directamente, con la LO 3/2018 como complemento.
+# Símbolos y vocabulario
+Bandera de doce estrellas, que **no** representan a los Estados; himno, de Beethoven; lema, «Unida en la diversidad»; Día de Europa, **9 de mayo**, por la Declaración **Schuman** de 1950.
+**Acervo comunitario**: derechos y obligaciones comunes. **Trílogo**: negociación informal entre las tres instituciones. **Comitología**: control de los Estados sobre actos de ejecución. **Libro verde**: consulta; **libro blanco**: propuestas. **Derecho primario**: tratados; **derivado**: actos. **Soft law**: sin fuerza obligatoria.
+# Último repaso
+Seis fundadores, 27 miembros. Lisboa, 2009. España, 1986. 720 escaños. 55 y 65. Comisión propone; Parlamento y Consejo aprueban; Consejo Europeo orienta. Reglamento directo; directiva, resultado. Tribunal de Justicia en Luxemburgo; Derechos Humanos en Estrasburgo, que es del Consejo de Europa. Banco Central en Fráncfort. Ciudadanía: millón de firmas, cuarta parte de Estados.
+@@ pge
+# Tramitación en las Cortes con calendario
+- **Mayo-junio**: límite de gasto no financiero y objetivos de estabilidad. **Verano**: órdenes de elaboración y propuestas ministeriales. **Antes del 1 de octubre**: proyecto al Congreso con documentación: memoria, informe económico, estado de ejecución.
+- **Congreso**: comparecencias, debate de **totalidad** (la devolución afecta al conjunto), enmiendas parciales, Comisión de Presupuestos y Pleno. **Senado**: igual, con veto o enmiendas. Tiene **preferencia** en la tramitación.
+- Se vota por **secciones**. Publicación en el BOE y vigencia desde el **1 de enero**.
+En la práctica, España ha funcionado con **presupuestos prorrogados** varios años: los de 2023 se han prorrogado para 2024, 2025, 2026 y, por acuerdo del 21 de diciembre de 2026, también para **2027**. Ese acuerdo solo fija criterios de aplicación: la prórroga la produce la Constitución. En un test, la regla legal no cambia: prórroga automática hasta aprobar los nuevos.
+# Quién es quién en un expediente de gasto
+**Gestor**: propone, justifica la necesidad. **Órgano competente**: autoriza y se compromete. **Interventor**: fiscaliza antes. **Contable**: registra. **Ordenador de pagos**: propone o dispone. **Tesoro**: paga. **Cuentadante**: rinde cuentas.
+Separar funciones evita que una sola persona pida, compruebe y pague. Firmar una recepción que no se ha producido puede generar responsabilidad **contable**, disciplinaria y penal.
+Caso resuelto: reparación de aire acondicionado por 900 €, sin contrato previo.
+- Propuesta motivada, presupuesto y **RC** en capítulo 2.
+- Informe de necesidad del contrato menor y encargo.
+- Factura por **FACe** y conformidad del servicio.
+- Documento **ADO** y pago.
+# Documentos y siglas
+**RC**, retención de crédito. **A**, **D**, **AD**, **O**, **ADO**, **OK**, **K**. Con signo **negativo** (barrados), corrigen o anulan. **MC**, modificación. **CIF** o NIF del tercero. **SIC'3**, sistema de información contable. **CAPA**: anticipos y pagos a justificar.
+Fases de **ingresos**: reconocimiento del derecho (nace la deuda a favor), **liquidación**, **extinción** por cobro, compensación o prescripción. Los ingresos son **previsiones**, no límites: se puede recaudar más.
+# Tasas en la oficina
+**Ley 8/1989**, de Tasas y Precios Públicos. La tasa se **crea por ley**; la cuantía puede concretarse por reglamento dentro de lo que fije. Devengo: al prestar el servicio o iniciar la actuación; suele pagarse **antes** con el modelo **790**. Exenciones y reducciones: desempleo, discapacidad, familia numerosa, según la norma.
+Devolución: por **ingreso indebido** o si el servicio **no se prestó** por causa no imputable al interesado. No presentarse a un examen no da derecho, por regla, a la devolución.
+**Precio público**: puede cubrir como mínimo el coste, salvo razones sociales. Lo fija el ministro o el organismo.
+# Más ejercicios
+- Contrato de limpieza de 24.000 € al año desde el 1 de septiembre: gasto de este año, 4 meses, **8.000 €**; el siguiente, 16.000. Es **plurianual** aunque dure doce meses.
+- Crédito inicial 80.000; transferencia positiva 10.000; generación 5.000; baja 3.000. **Definitivo**: 92.000. Obligaciones: 69.000. Ejecución: **75 %**.
+- Fondo de Contingencia con gasto no financiero de 150.000 millones: 2 %, **3.000 millones**.
+- Deuda de 1.500 con PIB de 1.500: **100 %**. Déficit de 45: **3 %**.
+# Último repaso
+Elabora el Gobierno, aprueban las Cortes. Tres meses antes. Prórroga automática. No crear tributos. Capítulos del 1 al 9, con el 5 como Fondo de Contingencia. A, D, O, K, P. IGAE por dentro, Tribunal de Cuentas por fuera. Prescripción, cuatro años. Crédito extraordinario: no existe crédito; suplemento: existe y no llega.

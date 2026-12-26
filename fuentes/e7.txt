@@ -1,0 +1,56 @@
+@@ fuentes
+# Reformar la Constitución
+Va por **cuatro reformas**: **1992**, artículo 13.2 (sufragio pasivo en elecciones municipales); **2011**, artículo 135 (estabilidad presupuestaria); **2024**, artículo 49 (personas con discapacidad); y **2026**, artículo **69.3**.
+La de 2026 se publicó en el BOE el **20 de mayo** y entró en vigor ese mismo día. **Formentera** elige un senador propio, separado del de Ibiza. Se aplica desde las elecciones del 29 de noviembre de 2026, las primeras posteriores a la reforma. La **LO 2/2026** adaptó la ley electoral. Los test anteriores hablan de «tres reformas» y de «Ibiza-Formentera».
+**Procedimiento ordinario** (art. 167): **tres quintos** de cada Cámara. Si no hay acuerdo, comisión mixta. Si falla, basta mayoría **absoluta del Senado** y **dos tercios del Congreso**. Referéndum solo si lo pide una **décima parte** de los miembros de una Cámara en los **15 días** siguientes. Las cuatro reformas siguieron esta vía.
+**Procedimiento agravado** (art. 168): revisión total o parcial que afecte al **Título preliminar**, a los derechos fundamentales (**Sección 1.ª del Capítulo II del Título I**) o al **Título II**, la Corona. Exige **dos tercios** de cada Cámara, **disolución**, ratificación por las nuevas Cortes, dos tercios otra vez y **referéndum obligatorio**. No se ha usado nunca.
+Casos: cambiar la bandera (art. 4), **agravado**. Cambiar el artículo 47, vivienda, **ordinario**. Suprimir la preferencia del varón en la Corona (art. 57), **agravado**.
+No puede iniciarse la reforma en tiempo de **guerra** ni durante los estados de alarma, excepción o sitio (art. 169). La **iniciativa popular** no sirve para reformar la Constitución (art. 166).
+> Cuatro reformas: 13.2, 135, 49 y 69.3.
+> Agravado: Título preliminar, derechos fundamentales y Corona.
+@@ pge
+# Afinar con la ley delante
+**Especificación de créditos** (arts. 43 y 44 de la Ley General Presupuestaria):
+- **Estado**: por **concepto**. Excepciones: personal y gastos corrientes en bienes y servicios, por **artículo**; inversiones reales, por **capítulo**.
+- **Organismos autónomos y Seguridad Social**: por concepto; personal, corrientes e inversiones, por **capítulo**.
+Consecuencia: si en el Estado sobra dinero en luz y falta en agua, y ambos son del artículo 22, **no** hace falta modificar el presupuesto.
+**Fondo de contingencia** (art. 50): **2 %** del gasto no financiero, sin contar transferencias a comunidades y entidades locales. Para necesidades **inaplazables, no discrecionales** y sin crédito. Lo aplica el **Consejo de Ministros**, con informe **trimestral** a las Cortes.
+**Anulación** (art. 49): los créditos no comprometidos con obligaciones reconocidas el último día del ejercicio quedan **anulados**, salvo incorporaciones del artículo 58.
+**Límites de las transferencias** (art. 52): no entre **secciones** distintas, no minorar créditos **extraordinarios** ni los suplementados o ampliados en el ejercicio, no crear subvenciones **nominativas** salvo lo permitido por la ley.
+**Anticipos de tesorería** (art. 60): excepcionales, del Gobierno, con máximo del **1 %** de los créditos del Estado.
+**Plurianuales** (art. 47): el **Gobierno** puede modificar porcentajes y anualidades en casos especialmente justificados. En obras, retención adicional del **10 %** de la adjudicación. Los arrendamientos de inmuebles no tienen estos límites. Si una ley de presupuestos posterior no da crédito: **reprogramar** y, si no es posible, **resolver** con compensación.
+# Fiscalizar un gasto
+**Intervención formal**: comprobar documentos y requisitos. **Material**: comprobar que el dinero se aplica de verdad, por ejemplo asistiendo a la recepción.
+**No** se someten a fiscalización previa, entre otros: gastos **periódicos** una vez fiscalizado el inicial, los menores de **5.000 euros** pagados con anticipo de caja fija y las subvenciones nominativas.
+**Reparo**: por **escrito**, con los preceptos, y suspende la tramitación. Si el gestor no está de acuerdo, plantea **discrepancia**; puede llegar al **Consejo de Ministros**.
+**Omisión de fiscalización**: si era obligatoria y se saltó, no se puede reconocer ni pagar hasta que se conozca y subsane. La Intervención emite informe y el titular del departamento puede elevarlo al Consejo de Ministros.
+Caso: un servicio encarga un trabajo de 30.000 euros sin expediente y la empresa presenta la factura. No se paga sin más: hay **omisión de fiscalización**, informe y decisión. Quien lo encargó puede incurrir en responsabilidad.
+> Estado: concepto; personal y corrientes, artículo; inversiones, capítulo.
+> Fondo de contingencia: 2 % y Consejo de Ministros.
+> El reparo suspende; la discrepancia la resuelve la Intervención o el Consejo de Ministros.
+@@ lcsp
+# Artículos 159, 193 y 204 en detalle
+**Abierto simplificado**: los criterios de **juicio de valor** no superan el **25 %** del total, o el **45 %** en prestaciones intelectuales. Quien va a ganar tiene **7 días hábiles** para constituir la garantía definitiva. Oferta anormalmente baja: justificar en **5 días hábiles**.
+**Abreviado**: un solo sobre, solo **fórmulas**, sin acreditar solvencia ni constituir garantía definitiva. **Excluye** prestaciones intelectuales.
+**Demora**: no hace falta requerir al contratista para que esté en **mora**. La Administración elige entre **resolver** o imponer penalidades. Cada vez que estas alcanzan un múltiplo del **5 %** del precio, sin IVA, puede resolver o seguir con nuevas penalidades. El pliego puede fijar otras, **motivándolo**.
+Ejercicio: contrato de 200.000 euros. Penalidad diaria: 120. El 5 % son 10.000 euros, que se alcanzan a los 10.000 / 120 = 83,3, es decir, en el **día 84**.
+**Modificación prevista**: debe estar en el pliego de forma **clara, precisa e inequívoca**, con alcance, límites, condiciones **verificables** y procedimiento. Hasta el **20 %** del precio inicial, **sin nuevos precios unitarios** no previstos y sin alterar la **naturaleza global**.
+Cláusula inválida: «el contrato podrá modificarse si las circunstancias lo aconsejan». Válida: «si el número de usuarios supera 5.000, se ampliará el soporte en 100 horas mensuales al precio unitario ofertado, hasta un 15 %».
+**Lotes y recurso**: el valor que decide si cabe recurso especial es el **estimado** del contrato, no el precio al que se adjudica.
+> Simplificado: juicios de valor hasta el 25 %, o 45 % en intelectuales.
+> Múltiplos del 5 %: resolver o seguir.
+> Modificación prevista: 20 % y sin precios unitarios nuevos.
+@@ ccaa
+# Mayoría absoluta en los entes locales
+**Simple** (art. 47.1): más votos **afirmativos** que negativos entre los presentes. **Absoluta**: más de la mitad del **número legal** de miembros, no de los asistentes.
+Ejercicio: corporación de 21 concejales; asisten 15. Votan 9 a favor, 4 en contra y 2 se abstienen. Hay mayoría **simple**. Para la absoluta hacen falta **11**: no se alcanza.
+Materias del artículo 47.2, agrupadas:
+- **Territorio e identidad**: crear o suprimir municipios, delimitar el término, cambiar nombre, capitalidad, bandera o escudo.
+- **Organización**: reglamento **orgánico**; crear o disolver mancomunidades y aprobar sus estatutos; transferir funciones o aceptar delegaciones no obligatorias.
+- **Bienes**: cesión del aprovechamiento de bienes **comunales**, cambiar la calificación de demaniales o comunales, **ceder gratis** a otras Administraciones, y enajenar cuando la cuantía supere el **20 %** de los recursos ordinarios.
+- **Dinero**: concesiones por más de **5 años** y más del 20 % de los recursos ordinarios; operaciones financieras superiores al **10 %**.
+- **Urbanismo**: acuerdos en la tramitación de los instrumentos de planeamiento **general**. **Servicios**: actividades en régimen de monopolio.
+No está en la lista el **presupuesto**: se aprueba por mayoría **simple**. Tampoco una ordenanza ordinaria.
+Parte de lo relativo a contratos de esta lista ha quedado afectado por la legislación de contratos: contrasta la redacción vigente. La Ley 7/1985 se ha modificado varias veces en 2026.
+> Absoluta: sobre el número legal, no sobre los presentes.
+> Reglamento orgánico, absoluta; presupuesto, simple.

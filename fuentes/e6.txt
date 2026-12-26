@@ -1,0 +1,805 @@
+@@ pj
+# Números que se preguntan
+- **Artículos 117 a 127**: Título VI. **LO 6/1985**: desarrollo. **LO 5/1995**: Jurado. **LO 2/1979**: Tribunal Constitucional, que tiene su **propio título**, el IX.
+- **CGPJ**: presidente y **20** vocales, **5** años, mayoría de **3/5**, juristas con **más de 15** años de ejercicio.
+- **Tribunal Constitucional**: **12** miembros, **9** años, renovación por tercios cada **3**. Propuesta: **4** Congreso, **4** Senado (3/5 en ambos), **2** Gobierno y **2** CGPJ. También juristas de más de **15** años de ejercicio.
+- **Salas del Supremo**: **5**. **Jurado**: **9** y un magistrado.
+Diferencia fina: los 20 vocales los **nombra** el Rey; quien los **propone** son las Cámaras. Al Presidente del Supremo lo propone el **CGPJ**; al Fiscal General, el **Gobierno**, oído el CGPJ.
+# Principios, con su trampa
+- **Independencia**: nadie da instrucciones a un juez sobre cómo resolver, ni siquiera el CGPJ o un tribunal superior. Este corrige **por la vía del recurso**, no por órdenes.
+- **Inamovilidad**: no se les separa, suspende, traslada o jubila salvo por **ley**.
+- **Responsabilidad**: penal, civil y disciplinaria. Independiente no significa irresponsable.
+- **Unidad**: no hay jueces autonómicos. Los Tribunales Superiores de Justicia culminan la organización en la comunidad, pero son del **Estado**.
+- **Tribunales de excepción** prohibidos; los **tribunales de honor**, también, en la Administración civil y organizaciones profesionales (art. 26).
+Los fiscales funcionan al contrario que los jueces: **unidad de actuación y dependencia jerárquica**. Un juez no obedece a otro; un fiscal, sí a su superior, dentro de la legalidad.
+# ¿A qué orden va cada caso?
+- Vecinos que discuten por una linde: **civil**. Un robo: **penal**.
+- Despido de una empresa: **social**. Despido de **personal laboral** de un ministerio: también **social**, porque hay contrato de trabajo.
+- Sanción a un **funcionario**: **contencioso-administrativo**. Denegación de una beca: contencioso-administrativo.
+- Pensión de la Seguridad Social: **social**, aunque resuelva un organismo público.
+- Caída en una acera municipal: contencioso-administrativo, por **responsabilidad patrimonial**.
+- Accidente entre dos coches particulares: **civil**, y penal si hay delito.
+# Caminos hasta el final
+Resolución de un ministro que perjudica a una persona. Agota la vía administrativa, así que cabe reposición potestativa o ir al orden contencioso en **dos meses**. Si la sentencia lesiona un derecho fundamental y no quedan recursos, **amparo**. Después, el **Tribunal Europeo de Derechos Humanos**, en Estrasburgo, que es del **Consejo de Europa**. No se confunde con el **Tribunal de Justicia**, en Luxemburgo, que es de la **Unión**.
+El amparo protege los artículos **14 a 29** y la objeción de conciencia del **30.2**. Una vulneración del derecho a la vivienda (art. 47) **no** abre amparo.
+**Cuestión de inconstitucionalidad**: la plantea un **juez** que duda de una ley aplicable al caso. **Recurso de inconstitucionalidad**: Presidente del Gobierno, Defensor del Pueblo, **50 diputados, 50 senadores** y órganos autonómicos, en general en **tres meses**.
+# La reforma de 2025
+La **LO 1/2025** sustituye los juzgados unipersonales por **Tribunales de Instancia** organizados en secciones, con implantación por fases durante 2025. Se crean las **Oficinas de Justicia en los municipios**, que dan apoyo al juez de paz. Muchos test anteriores siguen diciendo «Juzgado de Primera Instancia»: identifica la fecha de la pregunta.
+> Al CGPJ lo eligen las Cámaras; al Fiscal General lo propone el Gobierno.
+> El CGPJ gobierna, no juzga.
+> Personal laboral, orden social; funcionario, contencioso.
+> Estrasburgo es Consejo de Europa; Luxemburgo, Unión Europea.
+> Amparo: artículos 14 a 29 y 30.2.
+@@ ccaa
+# Leer los artículos 148, 149 y 150
+Para saber quién es competente, sigue este orden:
+- ¿Está en la lista del **149.1**? Lo es el **Estado**, en exclusiva o en las **bases**.
+- ¿La ha asumido el **Estatuto**? La comunidad.
+- ¿No la ha asumido? El **Estado**, por la cláusula **residual** del 149.3.
+Tres formas de reparto: **exclusiva** de uno; **compartida**, el Estado dicta bases y la comunidad desarrolla y ejecuta; y de **ejecución**, el Estado legisla y la comunidad aplica.
+Ejemplos: defensa, Estado. Urbanismo, comunidades. Régimen jurídico de las Administraciones, **bases estatales** y desarrollo autonómico. Legislación laboral, Estado, con **ejecución** autonómica.
+Artículo **150**: **ley marco** (150.1), las Cortes permiten dictar normas dentro de principios fijados; **ley orgánica de transferencia o delegación** (150.2), cede facultades de titularidad estatal (caso reciente: la **LO 3/2026** transfiere a Galicia la autopista AP-9); **ley de armonización** (150.3), principios comunes, con **mayoría absoluta de cada Cámara**.
+# El municipio en cifras
+**Servicios obligatorios** (art. 26 de la Ley 7/1985):
+- **Todos**: alumbrado, cementerio, recogida de residuos, limpieza viaria, agua potable, alcantarillado, acceso a núcleos y pavimentación.
+- **Más de 5.000** habitantes: parque público, biblioteca pública y tratamiento de residuos.
+- **Más de 20.000**: protección civil, atención social inmediata, prevención y extinción de incendios e instalaciones deportivas.
+- **Más de 50.000**: transporte colectivo urbano y medio ambiente urbano.
+En municipios de **menos de 20.000**, la **Diputación** coordina la prestación de varios de ellos.
+**Junta de Gobierno Local**: obligatoria en municipios de **más de 5.000** habitantes; no puede tener más de un **tercio** de los concejales. **Comisión Especial de Cuentas**: en todos.
+**Concejales** según población (LOREG): hasta 100 residentes, 3; de 101 a 250, 5; de 251 a 1.000, 7; de 1.001 a 2.000, 9; de 2.001 a 5.000, 11; de 5.001 a 10.000, 13; de 10.001 a 20.000, 17; de 20.001 a 50.000, 21; de 50.001 a 100.000, 25. Desde ahí, uno más por cada 100.000 o fracción, y otro si sale par.
+Ejercicio: municipio de 230.000 habitantes. Exceso sobre 100.000: 130.000, dos tramos o fracción. 25 + 2 = **27**, impar: 27.
+# Alcalde, Pleno y elección
+**Alcalde**: elegido por los **concejales** entre cabezas de lista, por **mayoría absoluta**. Si nadie la logra, el de la lista **más votada**. Moción de censura: mayoría absoluta y **candidato alternativo**.
+**Pleno**: controla, aprueba **ordenanzas, presupuesto y plantilla**. No es delegable la aprobación del presupuesto. **Concejo abierto**: municipios que tradicionalmente lo tengan o lo pidan con los requisitos legales.
+**Mayoría absoluta** del Pleno para, entre otros: crear o suprimir municipios, aprobar el **reglamento orgánico**, transferir funciones, ceder bienes gratuitamente y aprobar mancomunidades. En general, los acuerdos son por **mayoría simple**.
+**Ordenanza** (art. 49): aprobación inicial, exposición pública de al menos **30 días** y aprobación definitiva. Sin reclamaciones, el acuerdo provisional se entiende **definitivo**. Entra en vigor tras publicarse completa y pasar **15 días** hábiles, plazo del art. 65.2.
+**Gran población** (título X): más de **250.000** habitantes; capitales de provincia de más de **175.000**; capitales de provincia, autonómicas o sedes de instituciones, y municipios de más de **75.000** con circunstancias especiales, si lo acuerda la asamblea autonómica.
+# Provincia, isla y control
+**Diputación**: Presidente, Vicepresidentes, Junta de Gobierno y Pleno. Los diputados provinciales los eligen los **concejales** electos, no la ciudadanía: es elección **indirecta**. En las islas, **Cabildos** (Canarias) y **Consejos Insulares** (Baleares). En el País Vasco, **Juntas Generales** y Diputaciones Forales.
+Los actos locales se controlan ante la **jurisdicción contencioso-administrativa**. El Estado y la comunidad pueden **requerir** la anulación o impugnar directamente. La **autonomía local** no admite control de oportunidad.
+Alterar **límites provinciales** exige **ley orgánica** (art. 141.1).
+> Bases del Estado, desarrollo de la comunidad: competencia compartida.
+> Junta de Gobierno Local obligatoria con más de 5.000 habitantes.
+> Más de 50.000: transporte y medio ambiente urbanos.
+> A los diputados provinciales los eligen los concejales.
+> Límites provinciales: ley orgánica.
+@@ age
+# Tabla mental de rangos y nombramientos
+- **Ministro**: propuesto por el Presidente, nombrado por el **Rey**. **Secretario de Estado**, **subsecretario**, **secretario general**, **SGT** y **director general**: real decreto del **Consejo de Ministros**. **Subdirector general**: ministro, secretario de Estado o subsecretario, por **libre designación**.
+- **Delegado del Gobierno**: rango de **subsecretario**. **Subdelegado**: nivel de **subdirector general**. **SGT**: categoría de **director general**.
+- **Superiores**: solo ministros y secretarios de Estado. Un Delegado es **directivo** territorial.
+Altos cargos deben nombrarse, según el puesto, entre funcionarios A1; en **directores generales** caben excepciones motivadas en el real decreto de estructura.
+Pregunta típica: «¿Cuál no es órgano directivo?». Si aparece **secretario de Estado**, es esa: es órgano superior.
+# Alterar el ejercicio de la competencia: casos
+- El director general firma por el ministro una resolución sobre becas en virtud de una orden publicada en el BOE: **delegación**. El acto se considera del **ministro** y se recurre como tal.
+- El subsecretario reclama para sí un expediente concreto que tenía un director: **avocación**. Motivada y notificada.
+- El director está de baja y firma el subdirector: **suplencia**. En la firma se indica por quién.
+- El director decide y el subdirector solo firma: **delegación de firma**.
+- Un ministerio pide a otro que digitalice expedientes: **encomienda de gestión**. Sin efectos sobre la decisión.
+Una delegación **no publicada** no surte efecto. En las resoluciones hay que hacer constar que se dictan por delegación. Delegar **no** impide avocar un caso.
+Aunque un órgano sea incompetente, los interesados no pierden: el escrito se **remite** al competente si es de la misma Administración.
+# Abstención y recusación
+**Abstenerse**: lo hace la propia autoridad. **Recusar**: lo pide el interesado, en cualquier momento.
+Causas (art. 23): interés personal; vínculo matrimonial o parentesco hasta **cuarto grado de consanguinidad o segundo de afinidad**; amistad íntima o enemistad manifiesta; haber sido perito o testigo; relación de servicio con persona interesada en los **dos últimos años**.
+Recusado, responde **al día siguiente**; si lo niega, el superior resuelve en **tres días**. Contra esa resolución **no cabe recurso**, pero se puede alegar al recurrir la decisión final. Que intervenga quien debía abstenerse **no invalida** siempre el acto.
+Contar grados: padres e hijos, primero; hermanos, abuelos y nietos, segundo; tíos y sobrinos, tercero; **primos hermanos, cuarto**.
+# Órganos colegiados: un ejercicio
+Comisión de 11 miembros, con presidente y secretario entre ellos. Mitad al menos: **6** miembros, e incluidos presidente y secretario o suplentes. Asisten 6: tres a favor, dos en contra y una abstención: **aprobado** por mayoría de votos. Si hay empate tres a tres, decide el **voto de calidad** del presidente, si las normas no disponen otra cosa.
+En los órganos colegiados pueden abstenerse los miembros, salvo quienes lo son por su **condición de autoridades o personal** al servicio de las Administraciones: esos no pueden abstenerse en la votación (art. 19).
+Quien vota en contra queda **exento** de la responsabilidad que derive del acuerdo.
+# Sector público institucional: distinguir
+- **Organismo autónomo**: derecho administrativo, personal funcionario o laboral. Ejemplo, el INAP o el INE.
+- **Entidad pública empresarial**: derecho **privado**, salvo potestades. Ejemplo, Red.es o ENAIRE.
+- **Agencia estatal**: contrato plurianual de gestión. Ejemplo, el BOE.
+- **Autoridad independiente**: no recibe instrucciones. CNMC, AEPD.
+- **Sociedad mercantil estatal**: derecho privado, **sin** potestades públicas en general. Ejemplo, Correos o Paradores.
+- **Fundación** pública: no ejerce potestades. **Consorcio**: personalidad propia, varias entidades, adscrito a una Administración.
+Dónde fijarse: si el enunciado dice «ingresos de mercado», entidad empresarial; «contrato de gestión», agencia; «sin instrucciones», autoridad independiente.
+# Funcionamiento electrónico del sector público
+**Sede electrónica** (art. 38): dirección cuya titularidad es de una Administración, con **responsabilidad** sobre integridad y actualización. **Portal de Internet** (art. 39): punto de acceso a información. **Sello** electrónico (art. 40) y **CSV** (art. 42) para la **actuación automatizada** (art. 41), que debe tener identificado el **órgano competente** para programar, supervisar y auditar, y el responsable a efectos de impugnación.
+ENI y ENS: **art. 156**. Reutilización de aplicaciones: **157**. Transferencia de tecnología: **158**, el último de la ley.
+> Secretario de Estado es órgano superior, no directivo.
+> El acto delegado se considera del delegante.
+> Primos hermanos: cuarto grado.
+> Quórum: presidente, secretario y la mitad al menos.
+> El artículo 41 regula la actuación automatizada; el 156, ENI y ENS.
+@@ ue
+# Siete instituciones, sin confundirlas
+Artículo 13 del TUE: **Parlamento Europeo, Consejo Europeo, Consejo, Comisión, Tribunal de Justicia, Banco Central Europeo y Tribunal de Cuentas**.
+- **Consejo Europeo**: jefes de Estado o de Gobierno. Impulso y prioridades; **no legisla**. Decide por **consenso** salvo excepciones. Presidente por **dos años y medio**, renovable una vez.
+- **Consejo** (de la Unión): **ministros**. Legisla con el Parlamento. Presidencia rotatoria de **seis meses**, salvo Asuntos Exteriores, que preside el Alto Representante.
+- **Consejo de Europa**: **no es de la Unión**. 46 Estados, derechos humanos, Estrasburgo.
+- **Comisión**: 27 miembros, uno por Estado. **Iniciativa** legislativa casi en exclusiva, ejecuta y vigila. Mandato de **cinco años**.
+- **Parlamento**: **720** escaños en la legislatura 2024-2029; España, **61**. Elección directa cada cinco años.
+- **Tribunal de Justicia**: un juez por Estado, **11** abogados generales; el **Tribunal General**, dos jueces por Estado. Mandato de **seis** años.
+- **Tribunal de Cuentas**: un miembro por Estado, seis años. **Tribunal** solo de nombre: no juzga, **audita**.
+Sedes: Parlamento, Estrasburgo, con sesiones y comisiones en Bruselas y secretaría en Luxemburgo; BCE, Fráncfort; Tribunal de Justicia y de Cuentas, Luxemburgo.
+**Comités consultivos**: Económico y Social, y de las Regiones. **Defensor del Pueblo Europeo**: lo elige el Parlamento.
+# Mayoría cualificada: calcular
+**55 % de los Estados** (15 de 27) que reúnan **65 % de la población**. Minoría de bloqueo: al menos **cuatro** Estados. Si no se vota a propuesta de la Comisión, el 72 %.
+Ejercicio: votan a favor 16 Estados con el 62 % de la población. Se cumple el primer requisito, **no** el segundo. Se rechaza, si en contra hay al menos cuatro Estados.
+**Unanimidad**: fiscalidad, adhesiones, política exterior en general y financiación.
+# Actos jurídicos y sus efectos
+- **Reglamento**: general, obligatorio en **todos sus elementos** y **directamente aplicable**. No se transpone.
+- **Directiva**: obliga al Estado en el **resultado**; elige forma y medios. Se **transpone** en plazo.
+- **Decisión**: obligatoria; si designa destinatarios, solo para ellos. **Recomendación y dictamen**: no vinculantes.
+- **Delegados** (completan o modifican lo no esencial, art. 290) y **de ejecución** (condiciones uniformes, art. 291).
+**Efecto directo** (*Van Gend en Loos*, 1963) y **primacía** (*Costa contra ENEL*, 1964). Una directiva no transpuesta, si es clara, precisa e incondicional, puede invocarse **frente al Estado**, no frente a otro particular. **Responsabilidad** del Estado por incumplir: *Francovich*, 1991.
+Caso: la NIS2 no está transpuesta en España. No puede imponerse una multa a una empresa **directamente** con base en la directiva; sí puede haber procedimiento contra España.
+# Procedimiento legislativo ordinario
+La **Comisión** propone. El Parlamento fija posición en primera lectura; el Consejo la aprueba o adopta la suya. Segunda lectura: **tres meses**. **Comité de conciliación**: seis semanas. Tercera lectura. La mayoría de los acuerdos se cierran antes, en **diálogos a tres bandas**.
+**Subsidiariedad**: la Unión actúa si el objetivo no puede alcanzarse bien por los Estados. **Proporcionalidad**: no más de lo necesario. **Atribución**: solo las competencias que le dan los Tratados.
+Competencias: **exclusivas** (unión aduanera, competencia, moneda del euro, pesca en conservación, política comercial), **compartidas** (mercado interior, agricultura, medio ambiente, energía) y **de apoyo** (salud humana, cultura, turismo, educación, cooperación administrativa).
+# Recursos ante el Tribunal de Justicia
+- **Cuestión prejudicial**: un juez nacional pregunta por la interpretación o validez. Obligatoria para el que decide en **última instancia**.
+- **Incumplimiento**: contra un Estado. **Anulación**: contra un acto, en **dos meses**. **Omisión**: por no actuar. **Responsabilidad** extracontractual.
+La cuestión prejudicial **no resuelve el pleito**: lo hace el juez nacional con la respuesta.
+Fechas: **CECA** 1951, **Roma** 1957, **Acta Única** 1986, **Maastricht** 1992, **Ámsterdam** 1997, **Niza** 2001, **Lisboa** 2007, en vigor el 1 de diciembre de **2009**. España: **1 de enero de 1986**.
+> Consejo Europeo: líderes. Consejo: ministros. Consejo de Europa: fuera de la Unión.
+> Reglamento no se transpone; directiva, sí.
+> 55 % de Estados y 65 % de población.
+> El Tribunal de Cuentas audita, no juzga.
+> La prejudicial la plantea un juez, no las partes.
+@@ pge
+# Ciclo con fechas
+- **Elaboración**: orden de Hacienda con normas; anteproyecto; Consejo de Ministros.
+- **Presentación** en el **Congreso** al menos **tres meses antes** de que expiren los del año anterior (art. 134.3): antes del **1 de octubre**.
+- **Aprobación** por las Cortes: enmiendas, examen y votación. **Ejecución**: del 1 de enero al 31 de diciembre. **Control**.
+Si no se aprueba antes del 1 de enero, se **prorroga automáticamente** (art. 134.4). Es lo ocurrido con los de **2023**, prorrogados en los años siguientes; en 2026 seguían prorrogados. La prórroga no alcanza a créditos para actuaciones que **terminaban** en el ejercicio anterior.
+Límites: la ley de presupuestos **no puede crear tributos**; puede **modificarlos** si una ley tributaria sustantiva lo prevé (art. 134.7). Toda enmienda que suponga **aumento de créditos o disminución de ingresos** requiere la **conformidad del Gobierno**.
+**Techo de gasto**: límite de gasto no financiero, coherente con los objetivos de estabilidad (LO 2/2012). El artículo **135** da prioridad absoluta al pago de la deuda.
+# Leer una aplicación presupuestaria
+Tres clasificaciones: **orgánica** (quién), **por programas** (para qué) y **económica** (en qué).
+Ejemplo: `23.05.921N.220.02`. Sección **23**, servicio **05**, programa **921N**, y artículo 22, concepto 220, subconcepto 02: material informático no inventariable.
+Capítulos de **gastos**: **1** personal; **2** corrientes en bienes y servicios; **3** financieros; **4** transferencias corrientes; **5** fondo de contingencia; **6** inversiones reales; **7** transferencias de capital; **8** activos financieros; **9** pasivos financieros.
+- 1 a 5, **corrientes** (con el fondo aparte); 6 y 7, **de capital**; 1 a 7, **no financieras**; 8 y 9, **financieras**.
+- Nóminas: 1. Luz y limpieza: 2. Intereses de deuda: 3. Beca: 4. Servidor: **6**. Subvención para construir: **7**. Devolver un préstamo: **9**.
+Capítulos de **ingresos**: 1 impuestos directos y cotizaciones; 2 impuestos indirectos; 3 tasas y otros; 4 transferencias corrientes; 5 patrimoniales; 6 enajenación de inversiones; 7 transferencias de capital; 8 y 9 financieros. IRPF: **1**. IVA: **2**. Emitir deuda: **9**.
+# Principios y excepciones
+- **Especialidad cualitativa**: gastar en lo previsto. **Cuantitativa**: no más de lo aprobado; un gasto por encima es **nulo**. **Temporal**: obligaciones del ejercicio.
+- **Universalidad y unidad**: todo en un presupuesto. **No afectación**: los ingresos financian el conjunto. **Presupuesto bruto**: sin compensar.
+**Vinculación**: nivel al que el crédito obliga. En general, por **concepto**; en el Estado, personal (capítulo 1) y gastos corrientes (2), por **artículo**, e inversiones reales (6), por **capítulo**; con excepciones como atenciones protocolarias. La LGP regula cada caso en sus artículos 43 y 44.
+**Modificaciones**: **transferencia** (de una partida a otra), **generación** (ingresos no previstos), **ampliación** (créditos ampliables), **incorporación** de remanentes, **crédito extraordinario** (no existe crédito) y **suplemento** (existe y es insuficiente).
+Ejercicio: hay 50.000 euros para licencias y hacen falta 70.000 inaplazables: **suplemento**. Si no existiera ninguna partida: **crédito extraordinario**. Si sobran 20.000 en otra partida compatible: **transferencia**, más sencilla.
+**Plurianuales** (art. 47 LGP): hasta **cuatro ejercicios** posteriores, con porcentajes del crédito inicial: **70 %** el primero, **60 %** el segundo y **50 %** el tercero y cuarto.
+Ejercicio: crédito inicial de 100.000. Un contrato puede comprometer, como máximo, 70.000 el año siguiente, 60.000 el segundo y 50.000 cada uno de los dos posteriores.
+# Fases del gasto
+- **A**, autorización: se aprueba el gasto. **D**, compromiso: con un tercero, al adjudicar. **O**, reconocimiento de la obligación: recibido conforme. **K**, propuesta de pago al Tesoro. **P**, ordenación del pago.
+Ejemplo de compra de 20 portátiles: retención de crédito, **A** al aprobar el expediente, **D** al formalizar, **O** al dar conformidad a la factura y pago. Nómina: **ADO** a la vez.
+**Anticipo de caja fija**: gastos periódicos y repetitivos de capítulo 2; límite del **7 %** del total de ese capítulo del organismo. **Pago a justificar**: no se puede aportar la documentación antes; se justifica en **tres meses** (seis en expropiaciones y pagos en el extranjero), ampliables a seis y doce.
+# Control
+**Interno**, IGAE: **función interventora** (previa, sobre actos), **control financiero permanente** y **auditoría pública**. El **reparo** suspende la tramitación, salvo excepciones. **Externo**: **Tribunal de Cuentas**, que fiscaliza y enjuicia la responsabilidad contable; depende de las **Cortes**. **Político**: Cortes.
+La **Cuenta General del Estado** la forma la IGAE, que la eleva al Gobierno para enviarla al Tribunal de Cuentas antes del **31 de octubre** del año siguiente y la examinan las Cortes.
+> Presentación: tres meses antes. Sin aprobación, prórroga automática.
+> No puede crear tributos; puede modificarlos si una ley lo prevé.
+> Falta partida: extraordinario. Es corta: suplemento.
+> Plurianuales: 70, 60, 50 y 50 %.
+> Servidor, capítulo 6; luz, capítulo 2; beca, capítulo 4.
+@@ fp
+# Clases de personal: clasificar casos
+- Programadora con contrato indefinido en un organismo: **laboral**. Asesor de un ministro: **eventual**; cesa con él.
+- Persona que cubre una vacante de auxiliar hasta que salga la plaza: **interina**, máximo **tres años**.
+- Refuerzo de registro por acumulación de tareas: interino, **nueve meses dentro de dieciocho**.
+- Inspección con potestad sancionadora: solo **funcionario**, porque ejerce potestades públicas.
+**Eventual** no es interino: no cubre una plaza de plantilla ni puede hacer funciones ordinarias, y su tiempo **no es mérito** para acceder.
+Interinos: **mismos** principios de igualdad, mérito, capacidad y publicidad. No adquieren la condición de carrera por el paso del tiempo.
+# Requisitos y sistemas
+Cinco requisitos del artículo 56: nacionalidad, capacidad funcional, **16 años** y no superar la jubilación forzosa, habilitación (no separado ni inhabilitado) y **titulación**. Se deben tener el último día del plazo de **solicitudes** y mantenerlos hasta la toma de posesión.
+**C2: Graduado en ESO** o equivalente. **C1**: Bachiller o Técnico. **B**: Técnico Superior. **A**: Grado.
+Órganos de selección: no pueden formar parte **cargos de elección o designación política, interinos ni eventuales**. Pertenencia **individual**, no en representación de un sindicato.
+Caso: convocadas 100 plazas, 130 superan la nota. Aprueban **100**. Si renuncian cinco antes del nombramiento, la convocatoria puede prever una **relación complementaria**.
+**Turno de promoción interna**: dos años en el subgrupo inferior y titulación. Del C2 al C1: la ley permite sustituir el título de Bachiller por **diez años** de antigüedad en C2, o **cinco** y un curso específico (disposición adicional 22 de la Ley 30/1984).
+# Perder y recuperar la condición
+Causas: **renuncia**, pérdida de nacionalidad, **jubilación total**, **separación** disciplinaria firme e **inhabilitación** firme. La **excedencia no** hace perder la condición.
+Renuncia: **por escrito** y aceptada expresamente. No se acepta con expediente disciplinario abierto o auto de procesamiento. Quien renuncia puede volver a **presentarse** a otra oposición.
+**Rehabilitación**: tras recuperar la nacionalidad o la capacidad. Tras inhabilitación, con carácter excepcional; el silencio es **desestimatorio**.
+Jubilación forzosa: **65 años** según el Estatuto, con prolongación hasta **70**. En el Régimen General, la edad ordinaria es la que fija la Seguridad Social: comprueba el régimen de la persona del caso.
+# Provisión: escoger la figura
+- Puesto de jefatura de sección: **concurso**, sistema normal. Subdirección general: **libre designación**, con convocatoria pública.
+- Vacante urgente mientras se convoca: **comisión de servicios**, máximo un año, prorrogable otro.
+- Funcionaria víctima de violencia de género que necesita cambiar de localidad: traslado a puesto **propio de su cuerpo**, sin esperar a vacante de necesaria cobertura.
+- Quien cesa en libre designación: **adscripción provisional** hasta obtener otro puesto.
+En **concurso** se exige permanecer **dos años** en el puesto para participar en otro, con excepciones. El cese en libre designación es **discrecional**, pero la jurisprudencia pide **motivarlo**.
+# Situaciones: cuál corresponde
+- Nombrada directora general: **servicios especiales**. Tiempo computable y reserva.
+- Funcionario del Estado que obtiene plaza por concurso en una comunidad: **servicio en otras Administraciones**.
+- Aprueba otra oposición y elige el nuevo cuerpo: **excedencia por prestación de servicios en el sector público**, en la AGE.
+- Quiere montar un negocio y lleva tres años: **no** puede pedir la de interés particular, que exige **cinco** inmediatamente anteriores.
+- Cuidar de un bebé: excedencia de hasta **tres años**; computa; reserva del **puesto** dos años y después, de uno en la misma localidad y de igual retribución.
+- Cónyuge destinado a otra ciudad con plaza fija: **agrupación familiar**, sin mínimo de servicios. No se cobra ni computa.
+- Violencia de género: sin tiempo mínimo, **seis meses** con reserva y prorrogables; **dos primeros meses** con retribuciones íntegras según el texto básico.
+- Sanción de ocho meses: **suspensión firme**; si supera **seis meses**, pierde el puesto.
+**Oferta de empleo público**: ejecución en **tres años** improrrogables. **RPT**: pública; contiene denominación, grupo, sistema de provisión y complementos.
+> Eventual: confianza, cese libre y sin mérito.
+> Interés particular: cinco años previos.
+> Cuidado de hijo: tres años, computa.
+> La excedencia no hace perder la condición de funcionario.
+> El concurso es el sistema normal de provisión; la oposición, el ordinario de ingreso en la AGE.
+@@ fpd
+# Permisos: resolver casos
+- Fallece el padre: **10 días hábiles**, desde la reforma de 2026. Fallece la abuela, segundo grado: **3** en la misma localidad y **5** en otra.
+- Operan a la hermana, segundo grado: **4 días hábiles**. A la madre: **5**.
+- Mudanza sin cambiar de localidad de residencia: **1 día**. Boda: **15 días**. Examen final: el día de la prueba.
+- Vacaciones: **22 días hábiles**; los sábados no cuentan. Quien ingresó el 1 de julio: la mitad, **11**.
+- Días adicionales de asuntos particulares: **dos** al cumplir el **sexto trienio** y uno más por cada trienio desde el **octavo**, si la Administración los ha establecido.
+- Nacimiento: **20 semanas** por progenitor, **34** en familias monoparentales, con las **seis** primeras obligatorias tras el parto. Muchos test publicados dicen 16 o 19: mira la fecha.
+Diferencia entre **permiso** (ausencia retribuida o no, con causa), **licencia** (por ejemplo, asuntos propios sin sueldo) y **excedencia** (cambio de situación).
+# Nómina: identificar conceptos
+**Básicas**: sueldo, trienios y la parte correspondiente de las extras. **Complementarias**: destino, específico, productividad y gratificaciones.
+- Depende del **nivel del puesto**: complemento de **destino**. De peligrosidad, dedicación o dificultad: **específico**. De cómo se rinde: **productividad**, ni fija ni consolidable. De horas fuera de jornada: **gratificación**.
+- Un C2 que asciende a un puesto de nivel más alto: cambian destino y específico; el **sueldo no**, porque depende del subgrupo.
+Cada trienio se paga según el subgrupo en que se **cumplió**. Nadie puede cobrar por encima de lo fijado ni participar en tributos o multas.
+**Deducción proporcional** por jornada no realizada sin justificar: **no es sanción**. En huelga se descuentan haberes, tampoco como sanción.
+**Intervalos de niveles** en la AGE: A1, 24 a 30; A2, 20 a 26; C1, 16 a 22; **C2, 14 a 18**, desde el RDL 6/2023. Antes, el del C2 empezaba en el 9.
+**Grado personal**: se consolida tras **dos años** seguidos o **tres** con interrupción en un nivel. Protege: aunque se cambie a uno inferior, se cobra el destino del grado consolidado.
+# Conducta: decidir qué hacer
+- Regalan una caja de bombones a la oficina en Navidad: uso social habitual. Un viaje: se **rechaza**.
+- Un superior ordena alterar una fecha de registro: infracción **manifiesta**. No se obedece y se pone en conocimiento de los órganos de inspección.
+- Llega el expediente de una prima: **abstención**.
+- Un periodista pregunta por una sanción a un particular: **secreto**; se remite a comunicación.
+- Un compañero pide consultar los datos de su vecino en la base: **no**. Es acceso indebido, falta disciplinaria y puede ser delito.
+# Incompatibilidades
+Regla de la **Ley 53/1984**: **un solo** puesto público, salvo excepciones como profesor universitario asociado. Actividad **privada**: requiere **reconocimiento previo**, si no afecta a la imparcialidad ni a la jornada, y en general no se concede si el complemento específico supera el **30 %** del básico, trienios aparte.
+Actividades **exceptuadas** de autorización: administrar el patrimonio propio, creación literaria, artística o científica, seminarios no habituales de hasta **75 horas** al año, participación ocasional en medios.
+Caso: una auxiliar quiere vender en línea jabones hechos por ella. Es actividad privada **habitual**: debe solicitar compatibilidad antes.
+# Disciplina: plazos y tipos
+Tabla: faltas **3 años, 2 años y 6 meses**; sanciones **3 años, 2 años y 1 año**. La diferencia está solo en las **leves**.
+- Faltar 12 días sin justificar puede ser **abandono**. Retrasos: según número y regulación. Consultar datos sin motivo: grave o muy grave según el caso.
+- **Suspensión firme** por falta muy grave: hasta **6 años**. Suspensión **provisional**: hasta **6 meses**. No confundir **años y meses**.
+- **Separación**: solo por falta **muy grave**.
+- La persona **instructora no sanciona**. Con indicios de delito, se comunica al Ministerio Fiscal y se espera al hecho probado.
+Extinción: muerte, cumplimiento, prescripción e indulto o amnistía. La jubilación también extingue la responsabilidad disciplinaria, no la civil ni la penal.
+# Negociación y representación
+**Pactos**: órgano competente, aplicación directa. **Acuerdos**: requieren aprobación del órgano de gobierno. Objeto de negociación: retribuciones, criterios de acceso, carrera, jornada, prevención. **Excluidas**: potestad de organización, derechos de los ciudadanos y poder de dirección.
+Delegados: de 6 a 30 funcionarios, **uno**; de 31 a 49, **tres**. Junta de Personal: desde **50**. De 50 a 100: **5** representantes; de 101 a 250, 9; de 251 a 500, 13. Mandato de **cuatro años**.
+**Huelga**: derecho fundamental (art. 28.2 CE), con **servicios esenciales** garantizados. Suspende el vínculo retributivo del tiempo no trabajado, no la condición.
+**MUFACE** cubre asistencia, incapacidad temporal y otras prestaciones; pensiones de quienes ingresaron desde **2011**: **Régimen General**.
+> Destino: nivel. Específico: condiciones. Productividad: rendimiento.
+> Suspensión provisional, seis meses; firme, seis años.
+> Leves: falta seis meses, sanción un año.
+> Orden manifiestamente ilegal: no se obedece y se comunica.
+> C2: niveles 14 a 18.
+@@ fuentes
+# Resolver conflictos entre normas
+- **Jerarquía**: norma superior vence a inferior. **Competencia**: cada ordenamiento en su materia. **Temporal**: la posterior deroga a la anterior del **mismo rango**. **Especialidad**: la especial se aplica antes que la general.
+- Ley estatal contra ley autonómica: **no** hay jerarquía; se mira la **competencia**.
+- Ley orgánica y ordinaria: tampoco jerarquía en sentido estricto; reserva de **materia**.
+- Decreto-ley y decreto legislativo: **rango de ley**. Real decreto: **reglamento**.
+- Orden ministerial contra real decreto: vence el **real decreto**.
+Orden interno de reglamentos (Ley 50/1997, art. 24): reales decretos del Presidente o del Consejo de Ministros y, después, órdenes ministeriales.
+# Decreto-ley y decreto legislativo, cara a cara
+- **Origen**: decreto-ley, iniciativa del Gobierno; decreto legislativo, **delegación previa** de las Cortes.
+- **Motivo**: urgencia extraordinaria, frente a articular o refundir.
+- **Control**: **convalidación** en 30 días por el **Congreso**, no por el Senado; el legislativo no se convalida.
+- **Materias vedadas**: decreto-ley, instituciones básicas, derechos del Título I, régimen autonómico y electoral general. Legislativo, **ley orgánica**.
+- **Vigencia**: el decreto-ley rige desde que se publica y es **provisional** hasta convalidarse.
+Los treinta días para convalidar se cuentan como **hábiles** en la práctica parlamentaria. Una vez convalidado, el decreto-ley **no** se convierte en ley formal, aunque puede tramitarse después como proyecto de ley.
+Ejemplos: el **TREBEP** es un decreto legislativo (RDLeg 5/2015, «Real Decreto **Legislativo**»). El RDL 6/2023 es un «Real Decreto-**ley**». Las siglas coinciden: fíjate en el nombre completo.
+# Mayorías y procedimiento
+- **Ley orgánica**: mayoría **absoluta del Congreso** en votación final. El Senado no necesita absoluta.
+- **Iniciativa popular**: **500.000** firmas; vedada en materia de ley orgánica, tributaria, internacional y prerrogativa de gracia (art. 87.3).
+- **Senado**: **dos meses** para vetar, por mayoría **absoluta**, o enmendar; **20 días naturales** en urgencia. El Congreso levanta el veto por absoluta o, pasados dos meses, por simple.
+- **Sanción** del Rey: **15 días**. **Vacatio**: 20 días naturales desde la publicación, salvo otra previsión.
+# Límites del reglamento: casos
+- Una orden crea una multa de 3.000 euros sin ley que la prevea: **nula**, reserva de ley.
+- Un real decreto precisa cuándo es grave una infracción ya definida por ley: **posible**, como colaboración.
+- Un alcalde concede a un vecino lo que la ordenanza prohíbe: vulnera la **inderogabilidad singular**. Es nulo.
+- Una circular interna exige un documento nuevo a los solicitantes: no obliga a la ciudadanía.
+- Un reglamento ejecutivo sin dictamen del Consejo de Estado cuando es preceptivo: vicio que lleva a la **nulidad**.
+**Recurso indirecto**: se impugna un acto concreto porque el reglamento en que se apoya es ilegal. **Directo**: contra el propio reglamento, en **dos meses**. Los jueces ordinarios **inaplican** un reglamento ilegal (art. 6 LOPJ); una **ley** inconstitucional, no: deben plantear **cuestión** al Tribunal Constitucional.
+# Elaborar un reglamento estatal
+Plan anual normativo; **consulta pública previa** (al menos **15 días naturales**); texto y **memoria** (MAIN), con impacto económico, por razón de **género**, en infancia y familia; audiencia e información pública (al menos **15 días hábiles**, reducibles a 7); informes; aprobación previa de función pública si afecta a organización; dictamen del **Consejo de Estado** si procede; Comisión General; Consejo de Ministros; **BOE**.
+Se puede prescindir de la consulta en normas presupuestarias u organizativas, por razones graves de interés público o sin impacto significativo.
+# Costumbre, principios y jurisprudencia
+La **costumbre** rige en defecto de ley, debe **probarse** y no puede ser contraria a la moral o al orden público. La **jurisprudencia** la crea el **Supremo** de modo **reiterado**. El juez **siempre** debe resolver, aunque la ley calle.
+**Precedente**: la Administración puede cambiar de criterio, **motivando**. **Confianza legítima**: no puede sorprender a quien actuó de acuerdo con su conducta anterior.
+> Estado y comunidades: competencia, no jerarquía.
+> Decreto-ley lo convalida el Congreso en 30 días.
+> Un reglamento ilegal se inaplica; una ley, se cuestiona.
+> Real Decreto-ley no es Real Decreto Legislativo.
+> Veto del Senado: dos meses, mayoría absoluta.
+@@ recursos
+# Decidir el recurso en tres preguntas
+- ¿El acto es **resolución** o trámite cualificado? Si no, no se recurre: se alega.
+- ¿**Agota** la vía administrativa? **No**: alzada. **Sí**: reposición potestativa o directamente contencioso.
+- ¿Es **firme** y aparece un error documental, documento esencial, falsedad o delito? **Extraordinario de revisión**.
+Casos:
+- Resolución de una **subdirectora general** que no agota la vía: **alzada** ante su superior.
+- Resolución de un **ministro**: agota. **Reposición** ante él o contencioso.
+- Resolución de un **director general** en materia de **personal**: agota la vía.
+- Resolución de un **tribunal de oposición**: alzada ante la autoridad que nombró a su presidente.
+- Reglamento: **ningún** recurso administrativo; contencioso.
+- Resolución de una **alzada**: solo revisión o contencioso. No cabe reposición contra ella.
+# Contar plazos sin fallar
+**Días**: hábiles; no cuentan sábados, domingos ni festivos. Notificado un lunes 2 con plazo de diez días y sin festivos: el primero es el martes 3; el décimo, el **lunes 16**.
+**Meses**: del día de notificación al **mismo número** del mes siguiente. Notificado el 14 de marzo: hasta el **14 de abril**. Notificado el 31 de enero: **28 o 29 de febrero**. Si es inhábil, al siguiente hábil.
+Error frecuente: como el cómputo empieza «al día siguiente», pensar que termina el 15. **Termina el 14**.
+**Festivo** en Valencia y no en Madrid: es **inhábil** si lo es en el domicilio del interesado **o** en la sede del órgano.
+Contencioso: dos meses. Notificado el 10 de julio: **agosto** no cuenta para interponerlo, salvo en derechos fundamentales, así que vence el **10 de octubre**.
+Presentar por registro electrónico un **domingo**: se entiende presentado a primera hora del primer día hábil siguiente. Para la Administración, el plazo de resolver cuenta desde la **entrada** en el registro electrónico de la Administración competente.
+# Silencio: tabla de decisiones
+- Solicitud de licencia sin respuesta en plazo: **estimada**, salvo ley o excepciones del art. 24. La Administración solo puede dictar resolución **confirmatoria**.
+- Solicitud de uso privativo del **dominio público**: **desestimada**.
+- **Responsabilidad patrimonial**: desestimada a los seis meses.
+- **Alzada** contra resolución **expresa**: silencio **negativo** a los tres meses.
+- Alzada contra **silencio** negativo: silencio **positivo**, salvo materias excluidas. Es el **doble silencio**.
+- **Reposición**: negativo al mes. **Revisión**: negativo a los tres meses.
+- Procedimiento **sancionador** fuera de plazo: **caducidad**. Puede iniciarse otro si la infracción no ha **prescrito**.
+**Certificado** de silencio: de oficio, en **15 días**.
+# Nulo o anulable: clasificar
+- Multa impuesta sin procedimiento alguno: **nula**. Multa con procedimiento al que faltó la audiencia: **anulable** si causa indefensión; la jurisprudencia considera nulidad en casos graves.
+- Un ayuntamiento concede algo que corresponde al Estado: incompetencia **manifiesta** por materia, **nula**.
+- Un inferior firma lo que tocaba a su superior: incompetencia **jerárquica**, **anulable** y convalidable por este.
+- Título otorgado a quien no cumple un requisito **esencial**: **nulo**. Requisito no esencial: anulable.
+- Subvención concedida para un fin distinto del previsto: **desviación de poder**, anulable.
+- Resolver con retraso: en general, **válido**; irregularidad no invalidante.
+Consecuencias: la nulidad **no prescribe** ni se convalida; lo anulable queda firme si no se recurre y se puede convalidar.
+# Quitar un acto de la vida jurídica
+- Acto **nulo**: revisión de oficio, con dictamen **favorable** del Consejo de Estado.
+- Acto **anulable y favorable**: la Administración no puede anularlo sola. **Lesividad** en cuatro años y contencioso.
+- Acto **desfavorable**: **revocación**.
+- **Error aritmético**: rectificación en cualquier momento. No sirve para cambiar el sentido de la decisión.
+Ejemplo: se concedió por error una ayuda de 1.500 cuando correspondían 1.050, por invertir cifras: **rectificación**. Si se concedió por interpretar mal un requisito: **lesividad**.
+**Límites** (art. 110): equidad, buena fe, tiempo transcurrido.
+# Suspensión y resolución del recurso
+Recurrir **no suspende**. Se pide de forma expresa y motivada; si en **un mes** no hay respuesta, queda suspendida. En sancionadores, la resolución no es ejecutiva mientras quepa recurso **ordinario** en vía administrativa.
+El error al llamar «queja» a un recurso no impide tramitarlo si se deduce su intención. No cabe **empeorar** la situación del recurrente. Si hay vicio de forma, se **retrotrae** al momento en que se cometió.
+Los vicios que hacen **anulable** un acto **no pueden alegarse** por quien los causó.
+> Agota la vía: reposición o contencioso. No agota: alzada.
+> De fecha a fecha: notificado el 14, vence el 14.
+> Alzada contra silencio negativo, sin respuesta: estimada.
+> Favorable y anulable: lesividad.
+> Nada impide iniciar otro sancionador tras caducar, si no ha prescrito.
+@@ resp
+# Método para resolver un supuesto
+- **Daño**: ¿real, evaluable e individualizado? Una **expectativa** no basta. **Antijuridicidad**: ¿debía soportarlo? **Nexo**: ¿lo causó el servicio? **Fuerza mayor**: ¿exterior e inevitable? **Plazo**: ¿un año?
+Casos:
+- Baldosa rota sin señalizar desde hace meses; caída con fractura: **sí**. Se reduce si iba corriendo mirando el móvil: **concurrencia de culpas**.
+- Un rayo daña un coche aparcado en una calle: **fuerza mayor**. Un árbol enfermo cae con viento moderado: **sí**, falta de mantenimiento.
+- Una obra pública reduce las ventas de un bar durante dos semanas: carga **general**, normalmente no. Cierre de ocho meses que impide el acceso: puede haber daño **especial**.
+- Negar una licencia que después anula un tribunal: anular **no** da por sí solo indemnización. Hay que valorar si la decisión estaba dentro de lo **razonable**.
+- Operación correcta con resultado malo: la medicina es obligación de **medios**. Se responde si se infringió la buena práctica o faltó **consentimiento informado**.
+**Caso fortuito**, interno al servicio y evitable o no conocido, **se indemniza**: por ejemplo, el fallo eléctrico de un ascensor municipal.
+# Plazo de un año: cuándo empieza
+- Daño **permanente**, ya determinado: desde que se produjo. **Continuado**: desde que cesa o se conocen sus efectos definitivos.
+- Lesiones: desde la **curación** o la fijación de secuelas, no desde el accidente.
+- Acto o reglamento anulado: desde la **notificación de la sentencia** definitiva. Norma inconstitucional: desde la **publicación** de la sentencia.
+Ejemplo: caída el 3 de febrero de 2025 y alta con secuelas el 20 de mayo. Se puede reclamar hasta el **20 de mayo de 2026**.
+Prescribe, no caduca: una reclamación **interrumpe** el plazo.
+# Procedimiento, con sus tiempos
+- **Solicitud**: lesión, relación con el servicio, evaluación económica si es posible y momento. Prueba.
+- Informe del **servicio causante**: no más de **10 días**. **Audiencia**. Dictamen si se reclaman **50.000 euros** o más, o lo que fije la norma autonómica: dos meses para emitirlo.
+- **Terminación convencional** posible. Resolución: **seis meses**; silencio **desestimatorio**. Agota la vía: reposición o contencioso.
+Simplificado: **30 días**, cuando relación causal, valoración y cuantía son **inequívocas**.
+El orden competente es **siempre** el contencioso-administrativo, aunque también haya causado el daño un particular o exista **seguro**.
+# Calcular la indemnización
+Principio de **indemnidad**: dejar como si no hubiera pasado, sin enriquecer.
+Ejemplo: moto valorada en 2.400 euros, inutilizable; restos por 300; grúa, 120; 10 días sin trabajar con pérdida acreditada de 80 diarios. 2.400 − 300 + 120 + 800 = **3.020**. Si la víctima contribuyó en un 25 %: **2.265**.
+**Daño emergente**, lo perdido; **lucro cesante**, lo dejado de ganar, con prueba rigurosa; **daño moral**, por estimación. Se actualiza hasta el fin del procedimiento.
+# Quién responde
+- Dos Administraciones que gestionan juntas: **solidaria**. Contratista: responde él, salvo **orden** directa o **vicio del proyecto**. El perjudicado puede pedir al órgano de contratación que se pronuncie sobre a quién reclamar.
+- **Autoridades y personal**: el particular reclama a la **Administración**. Esta **repite** contra quien actuó con **dolo, culpa o negligencia graves**. Se valoran daño, grado de culpabilidad y responsabilidad profesional; 15 días para alegaciones, 15 para prueba y **10 de audiencia**.
+- **Administración de Justicia**: error judicial, que exige **declaración previa** del Supremo, y funcionamiento anormal. Se pide al Ministerio de Justicia.
+Caso TI: por un fallo del sistema se publicaron domicilios de víctimas de violencia. Funcionamiento anormal, daño moral acreditable, sin deber de soportarlo. Además: brecha notificada en 72 horas y aviso a las afectadas. Que la causara el proveedor no impide reclamar a la Administración, que luego actuará contra él.
+> Anular un acto no equivale a indemnizar.
+> Fuerza mayor, no; caso fortuito, sí.
+> En lesiones, el año empieza con la curación o las secuelas.
+> Se reclama a la Administración, nunca directamente al funcionario.
+> 50.000 euros: dictamen.
+@@ lcsp
+# Elegir procedimiento con números
+Primero, el **valor estimado**: sin IVA, con prórrogas, opciones y modificaciones previstas.
+Ejercicio 1: mantenimiento de servidores, 35.000 euros al año, dos años y prórroga de dos, con modificación prevista del 20 % del precio inicial. Base: 4 × 35.000 = 140.000. Precio inicial, dos años: 70.000; modificación, 20 % = 14.000. Valor estimado: **154.000**. En la AGE supera **140.000**: es **armonizado**. Presupuesto base de los dos primeros años: 70.000 + 21 % = **84.700**.
+Ejercicio 2: compra de licencias por 14.500 sin IVA: **menor**, menos de 15.000. Por 15.000 exactos: **no**, debe ser **inferior**.
+Ejercicio 3: servicio de limpieza de 58.000: abierto simplificado **abreviado**, menos de 60.000. Diseño de arquitectura por 58.000: prestación **intelectual**, no cabe el abreviado.
+**Umbrales** de regulación armonizada desde el 1 de enero de 2026, según la Orden HAC/1517/2025: obras y concesiones, **5.404.000**; suministros y servicios de la AGE, **140.000**; del resto, **216.000**; servicios sociales y otros especiales, 750.000. El **simplificado** llega a 2.000.000 en obras y a menos de **140.000** en suministros y servicios.
+# Menor, bien y mal usado
+Necesita informe de necesidad, aprobación del gasto y factura; en obras, presupuesto. Se justifica que **no se altera el objeto** para evitar umbrales. No vale para necesidades **periódicas y previsibles**. Se publica trimestralmente.
+Un organismo compra 40 equipos en tres pedidos de 14.000 € repartidos en dos meses. Forman una unidad **funcional** y la necesidad se conocía desde el principio: es un **fraccionamiento** prohibido para eludir el procedimiento.
+**Lotes**: dividir es la **regla**; no hacerlo se motiva. Dividir en lotes no rebaja el procedimiento: se suma el valor de **todos**.
+# Solvencia, criterios y ofertas
+**Solvencia**: ¿puede hacerlo? Mira a la **empresa**. **Criterio de adjudicación**: ¿cuál es mejor? Mira la **oferta**. La experiencia de la empresa **no** es criterio; la del **equipo** adscrito puede serlo si afecta a la calidad.
+Más de un criterio es obligatorio en contratos con mucha innovación, servicios intelectuales y otros. En servicios **intelectuales**, la calidad al menos **51 %**. Si los criterios de **juicio de valor** pesan más que los de fórmula, comité de expertos.
+Ejercicio: precio hasta 60 puntos, fórmula 60 × oferta mínima / oferta. A ofrece 80.000 y 30 puntos técnicos; B, 100.000 y 38. A: 60 + 30 = **90**. B: 48 + 38 = **86**. Gana A.
+**Oferta anormalmente baja**: se pide **justificación**; se rechaza si no convence o incumple normas laborales, sociales o ambientales.
+**Garantía provisional**: excepcional, hasta **3 %**. **Definitiva**: **5 %** del precio final sin IVA; complementaria de otro 5 %. En simplificado no hay provisional y en el abreviado tampoco definitiva.
+# Plazos de presentación
+Abierto armonizado: **35 días** en obras, suministros y servicios (30 si se admite oferta electrónica) y **30** en concesiones; **15** con anuncio previo o urgencia. No armonizado: **15** en general y **26** en obras y concesiones. Simplificado: **15**, 20 en obras. Abreviado: **10 días hábiles**, o 5 para bienes corrientes.
+**Formalización**: si cabe recurso especial, hay que esperar **15 días hábiles**. En menor, no hay formalización.
+**Recurso especial**: obras y concesiones de más de **3.000.000**; suministros y servicios de más de **100.000**. **Potestativo**, sin tasas, en 15 días hábiles. Contra la **adjudicación** suspende automáticamente. Si no procede, recursos ordinarios.
+# Ejecutar, modificar y terminar
+- **Responsable del contrato**: supervisa y da instrucciones. **Condiciones especiales de ejecución**: al menos **una** social, ambiental o de innovación.
+- **Penalidades**: por demora, **0,60 euros por cada 1.000** del precio al día. Contrato de 200.000 con 10 días: 200 × 0,60 × 10 = **1.200**. Límite: 10 % del precio por incumplimiento y 50 % en total.
+- **Modificación prevista** en el pliego: hasta **20 %** del precio inicial. No prevista: solo en supuestos tasados, y es obligatoria para el contratista si no supera el 20 %.
+- **Revisión de precios**: excepcional. **Subcontratación**: posible, con límites justificados. **Cesión**: con autorización y al menos el **20 %** ejecutado.
+- **Garantía**: plazo tras la recepción. **Resolución**: concurso, incumplimiento, impago de salarios, imposibilidad, entre otras.
+**Duración**: suministros y servicios de prestación sucesiva, **cinco años** con prórrogas. La prórroga es **obligatoria** para el empresario con preaviso de **dos meses**; no puede ser tácita.
+# Comprar tecnología: decidir
+- **Suministro**: ordenadores, licencias estándar. **Servicios**: desarrollo a medida, soporte. Mixto: manda la prestación de **mayor valor**; en suministro con servicios, igual.
+- Comprar, arrendar o suscribir: comparar coste total a **cuatro o cinco años**. **Catálogo centralizado** en la AGE: revisar primero si es obligatorio.
+- **Negociado sin publicidad por exclusividad**: hay que **demostrar** que no hay alternativa razonable, y no haberla creado con pliegos anteriores.
+- Cláusulas: propiedad del código, documentación, formatos abiertos, ENS, encargo de tratamiento, **reversión** con traspaso y niveles de servicio con penalidades.
+> Valor estimado: sin IVA y con prórrogas. Presupuesto base: con IVA.
+> Menor: menos de 40.000 en obras y de 15.000 en el resto.
+> Solvencia mira a la empresa; criterios, a la oferta.
+> Recurso especial: 15 días hábiles, potestativo.
+> Los lotes se suman.
+@@ conv
+# Distinguir con seis casos
+- Ministerio y universidad investigan juntos y comparten resultados: **convenio**.
+- Ministerio paga a una empresa por desarrollar una aplicación: **contrato**.
+- Ministerio pide a otro que tramite nóminas: **encomienda de gestión**.
+- Ministerio ordena a Tragsa una actuación: **encargo a medio propio**.
+- Ministerio da 100.000 euros a una ONG para su programa: **subvención**.
+- Dos consejerías firman que «colaborarán en el futuro», sin compromisos: **protocolo general**, que no es convenio.
+El nombre **no decide**: un convenio que encubre una prestación remunerada es un contrato y puede anularse.
+# Convenios: control de validez
+Lista: competencia de cada parte; fin **común**; no es contrato; memoria que justifique necesidad, impacto económico y carácter no contractual; financiación sostenible; vigencia **determinada**; **comisión de seguimiento**.
+**Duración**: hasta **4 años**, y antes de terminar, prórroga **unánime** de hasta **4** más. En total, ocho. Eficacia en la AGE: **inscripción** en el registro estatal; publicación en el BOE en **10 días hábiles** desde la formalización.
+Se remiten al **Tribunal de Cuentas** los que superan **600.000 euros**, en tres meses.
+**Extinción**: cumplimiento o causa de resolución: plazo, acuerdo, incumplimiento, nulidad judicial. Si una parte incumple, **requerimiento** y, si persiste, resolución. Se liquidan compromisos y se puede acordar **terminar** lo que esté en curso.
+# Medio propio: comprobar requisitos
+Tres condiciones: **control análogo** al de los servicios propios; **más del 80 %** de la actividad para quien controla; y, si es de derecho privado, capital **íntegramente público**. Además, reconocido en **estatutos**, con medios suficientes y tarifas aprobadas.
+Puede contratar con terceros hasta el **50 %** del encargo, con excepciones. Ejemplo: factura 10 millones, 8,3 para su matriz: **83 %**, cumple. Con 7,9 no.
+Riesgo: usarlo solo para evitar una licitación. Hay que justificar que es **más eficiente** o necesario.
+# Subvenciones: gestionar una convocatoria
+- **Plan estratégico**, **bases reguladoras** (orden publicada en el BOE), **convocatoria** (a través de la **BDNS**, extracto en el boletín), solicitudes, valoración, propuesta, resolución, ejecución, justificación, comprobación y, si procede, reintegro.
+- **Concurrencia competitiva**: se comparan solicitudes y se ordenan. Reparto o prorrateo solo si las bases lo prevén.
+- Excluidos: condenados, deudores con **Hacienda o la Seguridad Social**, incumplidores de reintegros, entre otros.
+Ejercicio: coste de actividad, 40.000; ayuda A, 25.000; ayuda B, 20.000. Suman 45.000 y superan el coste: hay que reintegrar el exceso, **5.000**, según las bases.
+Ejercicio de justificación: concedidos 30.000 para un proyecto de 50.000 (60 %). Justifica 40.000. Si las bases fijan proporcionalidad: 60 % de 40.000 = **24.000**. Reintegro: **6.000** más intereses de demora.
+**Prescripción** del reintegro: **4 años**. Infracciones y sanciones: también 4 años. **Control financiero**: IGAE.
+# Colaboración público-privada
+Elemento decisivo: **riesgo operacional**. Si el concesionario puede no recuperar la inversión según la demanda o el suministro, hay **concesión**. Si cobra siempre lo mismo de la Administración, es un contrato de **servicios** u obra con pago aplazado y computa como **deuda** según las reglas de contabilidad nacional.
+La colaboración aporta inversión, conocimiento y eficiencia. Sus riesgos son el coste financiero, la rigidez durante décadas, la renegociación y la pérdida de control. Antes de decidir se elabora un **estudio de viabilidad** y se compara con la gestión directa. La **Oficina Nacional de Evaluación** informa ciertos contratos de concesión.
+**Sociedad de economía mixta**: capital público y privado, con socio elegido en licitación. **PERTE**: proyecto estratégico con ayudas europeas; no es un tipo de contrato.
+> El nombre no decide: mira contraprestación y fin.
+> Convenio: cuatro años y cuatro más.
+> Medio propio: control análogo y más del 80 %.
+> Las ayudas sumadas no superan el coste.
+> Concesión es traspasar el riesgo operacional.
+@@ eco
+# Cifras con fecha
+- **Crecimiento**: el Banco de España, en su informe de **18 de diciembre de 2026**, prevé un aumento del PIB del **2,6 %** en 2026 y del **2,2 %** en 2027.
+- **Déficit** público de 2026: previsión del **2,7 %** del PIB. **Deuda**: **98,6 %**, por debajo del 100 %.
+- **Paro**: **10,18 %** en el tercer trimestre de 2026, con **22.852.600** ocupados (EPA).
+- **Población**: **49.935.642** residentes a 1 de octubre de 2026 (INE, provisional).
+Son previsiones o datos provisionales: en el examen cita **fuente y fecha**. Los test suelen preguntar conceptos, no decimales.
+# Calcular magnitudes
+Consumo 600, inversión 220, gasto público 210, exportaciones 390 e importaciones 360. PIB: 600 + 220 + 210 + 390 − 360 = **1.060**.
+- PIB nominal sube de 1.000 a 1.060 y los precios un 3 %: crecimiento real, 1.060 / 1,03 = 1.029: **2,9 %**.
+- Con 49 millones de habitantes y PIB de 1,7 billones: unos **34.700 euros** por persona.
+- Deuda de 1.050 y PIB de 1.060: **99 %**. Si la deuda sube 30 y el PIB 60, la ratio **baja** a 96,4 %: crece la deuda y mejora la proporción.
+- IPC de 110 a 113,3: inflación del **3 %**, no de 3,3 puntos.
+**Valor añadido**: panadería que compra harina por 40 y vende pan por 100 aporta **60**. Sumar ventas contaría dos veces.
+# Ciclo y herramientas
+Expansión, cima, recesión y valle. **Recesión técnica**: dos trimestres seguidos de caída del PIB. **Estabilizadores automáticos**: en crisis suben prestaciones y bajan impuestos sin decisión nueva.
+- Sube la inflación: el BCE **sube tipos**; encarece créditos y frena demanda, con retraso. **Oferta** y **demanda** exigen respuestas distintas: si sube la energía, subir tipos no abarata el gas.
+- **Multiplicador**: un euro de gasto genera más o menos actividad según tipo, momento e importaciones.
+**Externalidad**: efecto sobre terceros sin precio, como la contaminación. **Bien público**: no rival y no excluible, como el alumbrado. **Información asimétrica** y **monopolio natural**. Son los **fallos de mercado** que justifican intervención. También hay **fallos del sector público**: captura, burocracia y falta de información.
+# Sectores y especialización
+- **Primario**: peso reducido en el PIB, muy exportador en frutas, hortalizas, aceite y porcino. Retos: agua, relevo generacional y precios. La **Ley 12/2013**, reformada, prohíbe comprar por debajo del **coste de producción**.
+- **Industria**: automoción, alimentación, química y farmacia. Retos: tamaño, electrificación, energía.
+- **Construcción**: recuperación con escasez de vivienda y de mano de obra.
+- **Servicios**: cerca de tres cuartas partes de la actividad. Crecen los **no turísticos** exportables: consultoría, informática, ingeniería.
+**Productividad**: España parte de empresas pequeñas. Ejemplo: 10 personas producen 500 unidades en 8 horas: 6,25 por hora. Con mejora de proceso, 600: **7,5**, un 20 % más, sin trabajar más horas.
+# Comercio exterior
+**Balanza corriente**: bienes, servicios, rentas. **Capital**: transferencias. **Financiera**: inversión y préstamos. Turista alemán que paga un hotel: **exportación de servicios**. Emigrante que envía dinero: renta secundaria. Comprar una fábrica en otro país: inversión **directa**; acciones sin control, de **cartera**.
+Tasa de cobertura = exportaciones / importaciones: 390 / 360 = **108 %**.
+Arancel, contingente y barreras técnicas. La política comercial es competencia **exclusiva** de la **Unión**. **Incoterms**: reparto de costes y riesgos en la entrega. ICEX promueve; CESCE **asegura**; COFIDES **financia**.
+# Agenda 2030 en la gestión diaria
+17 objetivos y 169 metas, cinco ejes: personas, planeta, prosperidad, paz y alianzas. No es un tratado con sanciones: son **compromisos**. Un ministerio TIC contribuye con el **4** (educación digital), **5** (igualdad), **9** (infraestructura), **10** (desigualdad), **12** (compra y residuos), **13** (clima) y **16** (instituciones eficaces y transparentes).
+Ejemplo medible: alargar la vida de 5.000 equipos de 4 a 6 años evita comprar 1.250 − 833 = **417 al año**.
+> Deflactar: nominal entre precios.
+> Déficit, flujo; deuda, saldo.
+> Turismo recibido: exportación de servicios.
+> La deuda puede crecer y su ratio bajar.
+> Cita siempre fuente y fecha.
+@@ demo
+# Demografía con números
+España tenía **49.935.642** residentes a 1 de octubre de 2026, máximo de la serie, con un aumento anual de **435.551** personas (INE, provisional). El crecimiento viene de la **inmigración**.
+- **Saldo vegetativo** = nacimientos − defunciones. **Migratorio** = llegadas − salidas. Crecimiento = suma de ambos. Con −110.000 y +545.000: **+435.000**.
+- **Tasa bruta de natalidad**: nacidos por cada 1.000 habitantes. 320.000 / 49 millones = **6,5 por mil**.
+- **Índice de envejecimiento**: mayores de 64 entre menores de 16, por 100. **Dependencia**: menores de 16 y mayores de 64 entre población de 16 a 64.
+- **Esperanza de vida**: supuesto de que se mantengan las tasas de mortalidad actuales; no es una predicción individual.
+**Pirámide**: base estrecha y centro ancho indican envejecimiento. **Generación del baby boom** español: nacidos entre finales de los cincuenta y 1977; su jubilación tensiona pensiones y plantillas públicas.
+**Reto demográfico**: muchos municipios pierden población. Efecto en servicios: atención itinerante, conectividad y trámites asistidos.
+# Empleo: EPA y registros
+Tercer trimestre de 2026: **22.852.600** ocupados y paro del **10,18 %**.
+- EPA: **encuesta**; parado es quien no trabaja, **busca** activamente y está **disponible**. Paro registrado: **inscritos** en las oficinas. Afiliación: **cotizantes**.
+- Estudiante que no busca empleo: **inactivo**. Trabajó una hora la semana de referencia: **ocupado**. Fijo discontinuo sin actividad: no figura como parado registrado en las categorías habituales, tema de debate estadístico.
+Ejercicio: 24 millones de activos y 2,4 de parados: 10 %. Si se crean 300.000 empleos y se incorporan 300.000 nuevos activos, los parados siguen en 2,4 y la tasa baja a 2,4 / 24,3 = **9,9 %**: se crea mucho empleo y apenas baja.
+# Contratos y protección
+Tipos tras la reforma de 2021: **indefinido** (también fijo discontinuo), **de duración determinada** por circunstancias de la producción o sustitución, y **formativos** (en alternancia y para la práctica profesional).
+- Duración máxima por circunstancias imprevisibles: **6 meses**, ampliable a un año por convenio. Previsibles: 90 días al año no continuados.
+- Encadenar **18 meses en 24** con contratos por circunstancias de la producción: indefinido.
+**ERTE** y mecanismo **RED** (cíclico y sectorial): ajustar horas antes que despedir.
+**Prestación contributiva**: exige **360 días** cotizados en seis años. Duración: un tercio de lo cotizado, de 120 a **720 días**. Cuantía: 70 % de la base los primeros **180 días** y 60 % después, con topes.
+Ejemplo: 1.080 días cotizados: **360** de prestación.
+# Igualdad: leer brechas
+**Brecha salarial** = (salario medio de hombres − de mujeres) / de hombres. Con 16 y 14,4 euros por hora: **10 %**. Por hora se compara mejor que por año, porque el tiempo parcial es más frecuente en mujeres.
+Causas: segregación **horizontal** (sectores), **vertical** (techo de cristal), cuidados y tiempo parcial. **Discriminación directa**: trato peor por el sexo; el embarazo lo es. **Indirecta**: regla neutra que perjudica más a un sexo sin justificación.
+**Planes de igualdad**: empresas de **50 o más** personas y Administraciones. **Presencia equilibrada**: ni más del 60 % ni menos del 40 %. **Impacto de género**: informe obligatorio en normas.
+**LO 1/2004**: violencia sobre la mujer por quien es o ha sido su pareja. **LO 10/2022**: libertad sexual. Teléfono **016**. Funcionaria víctima: movilidad, reducción de jornada y excedencia.
+# Discapacidad y dependencia
+**Discapacidad**: grado igual o superior al **33 %**, según baremo del RD 888/2022. **Dependencia**: necesitar ayuda para actividades de la vida diaria, **tres grados**: moderada, severa y gran dependencia. Son valoraciones **distintas**: se puede tener una y no la otra.
+Cuota en empresas: **2 %** con 50 o más personas. Empleo público: al menos **7 %**, con 2 % para discapacidad intelectual.
+**Accesibilidad universal**: condición de diseño. **Ajuste razonable**: adaptación concreta sin carga desproporcionada. La reforma de 2024 del artículo **49** de la Constitución sustituyó el término «disminuidos» por **personas con discapacidad**.
+# Diseñar un servicio con estos datos
+Se diseña una ayuda para mayores de 65 años en una zona rural. El 40 % vive a más de 20 km de una oficina y el 35 % no usa Internet. La solución combina la concesión de oficio cuando haya datos, un teléfono para pedir cita, un funcionario habilitado, una oficina itinerante y un formulario breve. El indicador es el porcentaje de personas **con derecho** que la reciben, no el número de solicitudes.
+> Crecimiento = saldo vegetativo + migratorio.
+> EPA es encuesta; paro registrado, inscripción.
+> Prestación: 360 días cotizados y un tercio de duración.
+> Discapacidad y dependencia se valoran aparte.
+> Regla neutra que perjudica más: discriminación indirecta.
+@@ ticsoc
+# Brecha digital: medir y actuar
+- **Acceso**: ¿hay red y equipo? **Uso**: ¿sabe? **Aprovechamiento**: ¿obtiene beneficio? A ellas se suma la **confianza**: quien teme una estafa no hace el trámite.
+Un dato con trampa: 95 % de hogares conectados y 60 % de personas con trámite completado. Falta mirar por **edad, renta y territorio**: la media oculta un 25 % en mayores de 75.
+**DigComp**: cinco áreas: búsqueda y gestión de información; comunicación y colaboración; creación de contenidos; **seguridad**; **resolución de problemas**. Ocho niveles. Para el empleo público hay un marco propio de competencias digitales.
+Respuestas por causa: no hay red, **infraestructura**; no hay equipo, préstamo; no sabe, **formación y acompañamiento**; no puede por discapacidad, **accesibilidad**; no quiere, **canal alternativo**.
+# Década Digital y programas
+Objetivos europeos para **2030**: 80 % de adultos con competencias básicas, **20 millones** de especialistas TIC, red de gigabit y 5G, **75 %** de empresas con nube, IA o datos masivos, más del **90 %** de pymes con intensidad digital básica, **100 %** de servicios públicos clave en línea y de personas con acceso a **identidad electrónica** e historia clínica.
+**Programas**: España Digital, Plan de Digitalización de las Administraciones Públicas, Kit Digital para pymes y Europa Digital. Muchos se financiaron con el Plan de Recuperación, cuyo plazo de hitos terminó en **agosto de 2026**: comprueba qué continúa con otros fondos.
+**Mercado Único Digital**: acceso, redes y servicios, y economía de datos. Resultados: fin de la itinerancia, geobloqueo injustificado prohibido (Reglamento 2018/302), RGPD, DSA, DMA, Reglamento de Datos y de IA.
+# DSA y DMA sin mezclarlos
+**DSA**: qué se hace con **contenidos** y usuarios. **DMA**: cómo compiten los **guardianes de acceso**.
+- Retirar un anuncio ilegal y explicar por qué: **DSA**. Permitir desinstalar aplicaciones: **DMA**. Opción de recomendaciones sin perfilado en grandes plataformas: DSA. No favorecer los servicios propios: DMA.
+Multas: DSA, hasta el **6 %** de la facturación mundial; DMA, hasta el **10 %** y 20 % si reincide.
+El anteproyecto español para adaptar la ley y dar plenas facultades a la **CNMC** como coordinador seguía pendiente en los documentos consultados.
+# Economía digital en conceptos
+- **Metcalfe**: valor de una red proporcional al cuadrado de sus nodos. De 10 a 20 usuarios: conexiones posibles de 45 a **190**.
+- **Efecto de red indirecto**: más compradores atraen vendedores. **Dependencia de la trayectoria**: cuesta cambiar aunque haya algo mejor. **Coste de cambio**: se reduce con portabilidad.
+- **Larga cola**: muchos productos con pocas ventas suman mucho. **Precio cero**: se paga con datos y atención.
+**Impuesto sobre determinados servicios digitales** (Ley 4/2020): 3 %. Es distinto de la tributación mínima global.
+# Trabajo y algoritmos
+Una ocupación es un conjunto de **tareas**. La IA sustituye unas, ayuda en otras y crea nuevas. Ejemplo: 100 horas, 40 de transcripción automatizables al 80 %: ahorra 32, pero revisar cuesta 10. Neto: **22 horas**.
+Riesgos: intensificación, vigilancia, pérdida de aprendizaje de quien empieza y sesgo. Garantías: información a la representación, evaluación previa, supervisión humana, y artículo **22 del RGPD**, que limita decisiones **solo** automatizadas con efectos jurídicos.
+**Teletrabajo** en el sector privado: Ley 10/2021, **30 %** o más de la jornada en tres meses; voluntario, por escrito y con compensación de gastos. En la Administración: artículo **47 bis**.
+# Desinformación y atención
+**Información errónea**: falsa sin intención. **Desinformación**: falsa con intención. **Información maliciosa**: cierta, sacada de contexto para dañar. Verificar: origen, fecha, imagen original y otras fuentes.
+**Sesgo de confirmación**, burbujas de filtro y diseño adictivo. Un organismo responde rápido, con datos y sin repetir el bulo en el titular.
+**Patrones oscuros**: diseños que empujan, como ocultar el botón de rechazar. En una sede pública serían contrarios a la claridad exigida.
+> Primera brecha, acceso; segunda, uso; tercera, beneficio.
+> DSA, contenidos; DMA, competencia.
+> La ley de Metcalfe habla del cuadrado de los nodos.
+> El artículo 22 del RGPD limita decisiones solo automatizadas.
+> La media oculta a los excluidos.
+@@ direc
+# Teorías de organización en una línea
+- **Taylor**: medir tareas y tiempos. **Fayol**: 14 principios, unidad de mando. **Weber**: burocracia, normas, jerarquía y mérito. **Mayo**: relaciones humanas, experimentos de Hawthorne. **Simon**: racionalidad limitada. **Contingencia** (Lawrence y Lorsch): no hay una única mejor manera. **Ouchi**: teoría Z.
+Decidir entre alternativas parecidas: no preguntes «cuál es la moderna», sino qué problema explica cada autor.
+# Fijar objetivos y seguirlos
+Objetivo malo: «Mejorar la atención». Bueno: «Reducir la espera media en oficina de 25 a 15 minutos antes del 30 de junio, sin bajar la satisfacción de 8». Es específico, medible, alcanzable, relevante y con plazo, e incluye un **límite** para evitar efectos no deseados.
+**Matriz de Eisenhower**: urgente e importante, hacer; importante no urgente, **planificar**; urgente no importante, delegar; ni una ni otra, eliminar.
+**Efecto de una decisión**: eficacia (lograr), **eficiencia** (con menos recursos), economía (coste de adquisición) y **efectividad o impacto** (cambio real). Mil cursos impartidos es producto; menos errores en expedientes, impacto.
+# Liderar según la situación
+Hersey y Blanchard cruzan **competencia** y **compromiso**:
+- Persona nueva con ilusión y poca experiencia: **dirigir**, instrucciones claras.
+- Con algo de experiencia y desánimo: **persuadir** o entrenar, explicar y apoyar.
+- Capaz pero insegura: **participar**, escuchar y animar.
+- Experta y motivada: **delegar**.
+Error habitual: tratar igual a todo el equipo. **Delegar** no es desentenderse: se fija resultado, límites, medios y punto de control. La **responsabilidad final** no se delega.
+**French y Raven**, fuentes de poder: legítimo, recompensa, coercitivo, experto y referente. En la Administración, donde premiar es difícil, pesan más los dos últimos.
+# Motivar con pocos incentivos
+**Herzberg**: arreglar una oficina fría quita malestar, no motiva. Motiva el logro, la autonomía y el reconocimiento. **Vroom**: motivación = **expectativa × instrumentalidad × valencia**. Si una es cero, el resultado es cero: 0,8 × 0 × 0,9 = 0. Ejemplo: quien sabe hacerlo pero cree que nadie lo notará.
+**Adams**, equidad: se compara lo que se aporta y recibe con otros. **Deci y Ryan**: autonomía, competencia y vínculo. **Motivación de servicio público** (Perry): el deseo de contribuir.
+Palancas legales: productividad, formación, teletrabajo, asignación de proyectos, evaluación del desempeño y carrera.
+# Conflicto: elegir estilo
+Modelo **Thomas-Kilmann**: **competir** (emergencia o norma), **colaborar** (importan resultado y relación), **transigir** (tiempo limitado), **evitar** (asunto menor o ánimos encendidos) y **acomodarse** (tenías la culpa o te importa poco).
+Caso: dos personas discuten por el turno de agosto. Primero, separar **posición** («quiero la primera quincena») de **interés** («mis hijos no tienen campamento»). Buscar opciones, criterio objetivo (rotación anual) y dejarlo escrito.
+**Método Harvard**: personas separadas del problema, intereses, opciones, criterios objetivos. **MAAN**: mejor alternativa al acuerdo; quien la tiene buena negocia mejor. **Zona de acuerdo**: si el vendedor acepta desde 90 y el comprador llega a 100, entre **90 y 100**.
+**Mediación**: ayuda a acordar. **Conciliación**: propone. **Arbitraje**: **decide**.
+# Equipos y reuniones
+**Tuckman**: formación, conflicto, normas, desempeño y disolución. El conflicto es una fase normal. **Belbin**: nueve roles complementarios. **Pensamiento de grupo** (Janis): todos ceden para no disentir; se combate con alguien que cuestione. **Holgazanería social**: baja el esfuerzo si nadie sabe quién hizo qué.
+Reunión útil: objetivo, personas imprescindibles, documentos antes, tiempo por punto, y acta con **acción, responsable y fecha**. Ocho personas durante una hora y media son **12 horas** de trabajo.
+**Seguridad psicológica** (Edmondson): poder avisar de un error sin miedo. En sistemas informáticos evita incidentes graves.
+# Gestionar el cambio
+**Lewin**: descongelar, cambiar, recongelar. **Kotter**: urgencia, coalición, visión, comunicación, quitar obstáculos, **victorias tempranas**, consolidar y arraigar. **ADKAR**: conciencia, deseo, conocimiento, capacidad y refuerzo.
+Resistencia: miedo a no saber, pérdida de control, experiencias anteriores. Preguntar **qué pierde** cada uno ayuda más que repetir ventajas.
+Caso: un sistema nuevo que nadie usa. Diagnóstico ADKAR: conocen el motivo y saben usarlo, pero siguen con hojas de cálculo porque el antiguo **sigue abierto**. Falta **refuerzo**: fecha de cierre y apoyo en la primera semana.
+**Integridad**: marco ético, canales de información (**Ley 2/2023**, con protección contra represalias) y gestión de conflictos de interés.
+> Delegar tareas no es delegar la responsabilidad final.
+> Higiénicos evitan malestar; motivadores impulsan.
+> Vroom multiplica: con un cero, no hay motivación.
+> El árbitro decide; el mediador facilita.
+> Producto no es impacto.
+@@ calid
+# De la burocracia a la gobernanza
+- **Burocracia** (Weber): legalidad, igualdad, estabilidad. Disfunciones según **Merton**: normas como fin. **Crozier**: círculo vicioso.
+- **Nueva gestión pública** (años ochenta y noventa, Hood; Osborne y Gaebler): resultados, competencia, cliente, agencias. Críticas: fragmenta y olvida la equidad.
+- **Gobernanza** (Rhodes, Kooiman): redes, participación, corresponsabilidad. **Valor público** (Moore). **Estado neoweberiano** (Pollitt y Bouckaert): moderniza sin perder garantías.
+Persona según el modelo: **administrado**, **cliente** o **ciudadano** que coproduce. En un ejercicio, un contrato con indicadores entre ministerio y agencia es nueva gestión; una mesa con asociaciones que diseña un servicio, gobernanza.
+**Gobierno abierto**: transparencia, participación, **colaboración** y rendición de cuentas. España pertenece a la **Alianza para el Gobierno Abierto** desde 2011 y aprueba planes de acción.
+# Marco de calidad en la AGE
+El **RD 951/2005** contiene **seis programas**: análisis de la **demanda y evaluación** de la satisfacción; **cartas de servicios**; **quejas y sugerencias**; **evaluación** de la calidad de las organizaciones; **reconocimiento**; y **observatorio** de la calidad.
+**Carta de servicios**: qué se ofrece, compromisos, indicadores y medidas de **subsanación**. No genera derecho a indemnización patrimonial. Se aprueba por la **Subsecretaría**, se publica en el BOE la resolución y se actualiza al menos cada **tres años**.
+Compromiso malo: «atender con rapidez». Bueno: «contestar el **95 %** de las consultas en **3 días hábiles**». Indicador: porcentaje contestado en plazo, mensual.
+# EFQM, CAF e ISO: elegir
+- **EFQM** 2020 y su revisión posterior: tres bloques: **dirección, ejecución y resultados**; siete criterios; puntuación sobre **1.000** y esquema **RADAR** (resultados, enfoque, despliegue, evaluación y revisión).
+- **CAF** 2020: para el sector público europeo, **autoevaluación**, gratuito, **nueve criterios**: cinco **agentes facilitadores** (liderazgo; estrategia y planificación; personas; alianzas y recursos; procesos) y cuatro de **resultados** (ciudadanía, personas, responsabilidad social y rendimiento clave).
+- **ISO 9001**: requisitos **certificables**. Siete principios: cliente, liderazgo, compromiso, procesos, mejora, evidencia y relaciones. **ISO 9004**: guía para el **éxito sostenido**; **no** se certifica. **ISO 9000**: vocabulario.
+- **EVAM**: modelo español, más sencillo, para empezar.
+¿Qué modelo conviene? Para una unidad pequeña sin experiencia, EVAM o CAF. Para un laboratorio que debe demostrar su conformidad a terceros, la ISO 9001. Para un organismo maduro que busca la excelencia, EFQM.
+# Medir satisfacción
+**SERVQUAL**, cinco dimensiones: elementos tangibles, **fiabilidad**, capacidad de respuesta, seguridad y empatía. Mide **percepción − expectativa**. Expectativa de 6 y percepción de 5,2: **−0,8**, hay que mejorar.
+Sesgos: contesta quien está muy contento o enfadado; se olvida a quien **no logró** entrar. Muestra: con 10.000 usuarios y ±5 puntos al 95 %, unas **370** respuestas al azar bastan; 2.000 voluntarias pueden decir menos.
+**ISO 9001 no garantiza un producto bueno**, sino un sistema que controla y mejora.
+# Herramientas de mejora
+**PDCA** (Deming). Siete herramientas básicas: diagrama **causa-efecto**, hoja de comprobación, **gráfico de control**, histograma, **Pareto**, dispersión y estratificación. **5S**: clasificar, ordenar, limpiar, estandarizar y mantener. **Kaizen**: mejora continua. **Benchmarking**: comparar con los mejores.
+**Costes de calidad**: prevención, evaluación, **fallos internos** y **externos**. Corregir un expediente antes de enviarlo es interno; indemnizar, externo. Invertir en prevención reduce el total.
+Gráfico de control: media de 10 días y desviación de 1,5. Límites a tres desviaciones: **5,5 y 14,5**. Un expediente de 16 señala causa **especial**: investígala. Cambiar el sistema por cada variación normal lo empeora.
+# Evaluar políticas públicas
+**Ex ante** (diseño), **intermedia** y **ex post**. Criterios: pertinencia, coherencia, eficacia, eficiencia, **impacto** y sostenibilidad. **Ley 27/2022**, de institucionalización de la evaluación en la AGE.
+**Planes de evaluación** (Ley 27/2022): el **Plan de Evaluaciones Estratégicas del Gobierno** es **cuatrienal** y lo aprueba el Consejo de Ministros; desde el **RDL 43/2026**, a propuesta del ministerio competente en **economía**. El **Plan de Evaluación departamental** es **bienal**; lo elabora cada ministerio y lo aprueba la Agencia Estatal de Evaluación de Políticas Públicas. Coordinan la **Comisión Superior de Evaluación** y las unidades de coordinación de cada ministerio; el **Consejo General de Evaluación** es consultivo.
+Impacto exige **contrafactual**: ¿qué habría pasado sin la política? Ejemplo: tras un curso encuentra empleo el 60 %; en un grupo comparable sin curso, el 52 %. Impacto: **8 puntos**, no 60.
+Métodos: ensayo aleatorio, **diferencias en diferencias**, regresión discontinua y emparejamiento.
+**Simplificar**: cargas administrativas = coste por trámite × frecuencia × población. Pedir un certificado que cuesta 5 euros y se exige a 200.000 personas una vez al año: **un millón** de euros. Consultarlo de oficio lo elimina.
+> CAF: cinco facilitadores y cuatro de resultados.
+> ISO 9001 se certifica; 9004, no.
+> Percepción menos expectativa: SERVQUAL.
+> Impacto es diferencia con el contrafactual.
+> Carta de servicios: compromisos medibles y subsanación.
+@@ mercado
+# Unidad de mercado: principios con casos
+**Ley 20/2013**, de garantía de la unidad de mercado, reformada por la **Ley 18/2022**. Principios: no discriminación, cooperación, **necesidad y proporcionalidad**, **simplificación**, transparencia.
+- Un ayuntamiento exige **sede local** para licitar: **discriminatorio**. Puntuar por empadronamiento: también.
+- Una comunidad pide otra autorización a quien ya opera legalmente en otra: contrario a la ley en lo que duplique requisitos. El Tribunal Constitucional anuló en **2017** la eficacia nacional **general** de autorizaciones; quedan la necesidad, proporcionalidad y no discriminación.
+- Exigir autorización a una peluquería: hay que justificar una **razón imperiosa de interés general** y que no baste algo menos restrictivo.
+Orden de intervención, de menos a más: libertad, **comunicación**, **declaración responsable** y **autorización**.
+**Vías de reclamación**: artículo **26** (ante la Secretaría para la Unidad de Mercado, en **un mes**), artículo **28** (informar de obstáculos en cualquier momento) y artículo **27**: la **CNMC** puede recurrir ante la Audiencia Nacional.
+# Liberalizar servicios
+**Directiva 2006/123/CE**, transpuesta por la **Ley 17/2009**: libre establecimiento y prestación, ventanilla única, silencio positivo y autorización solo si es no discriminatoria, necesaria y proporcionada. **Excluidos**, entre otros: financieros, transporte, sanidad, juego y comunicaciones electrónicas.
+**Ley 12/2012**: elimina licencias municipales previas en comercios y servicios pequeños; se sustituyen por declaración responsable y **control posterior**.
+Declaración responsable no significa **sin control**: si es falsa en lo esencial, no puede seguir la actividad y hay responsabilidades.
+# Crear una empresa hoy
+**Ley 14/2013**, de emprendedores, y **Ley 18/2022**, de creación y crecimiento. La sociedad limitada puede constituirse con **1 euro**. Mientras el capital no llegue a 3.000: destinar al menos el **20 %** del beneficio a reserva legal y, si se liquida sin patrimonio, los socios responden de la diferencia hasta 3.000.
+**CIRCE** y **PAE** (puntos de atención al emprendedor), con el **DUE** (documento único electrónico): alta en línea en Hacienda, Seguridad Social y Registro Mercantil.
+Formas: **autónomo**, responde con todo su patrimonio; **emprendedor de responsabilidad limitada**, protege la vivienda habitual con límites; **limitada**; **anónima**, mínimo **60.000** euros con 25 % desembolsado; **cooperativa** y **laboral**.
+Ejercicio: limitada con 100 euros de capital y deuda de 5.000 sin bienes. Los socios responden solidariamente hasta 3.000 − 100 = **2.900**.
+# Empresas emergentes
+**Ley 28/2022**: requisitos principales: nueva creación o hasta **5 años** (**7** en biotecnología, energía, industriales y estratégicos), sede en España, **60 %** de plantilla con contrato en España, **innovadora** (certifica **ENISA**), no cotizada y sin reparto de dividendos.
+Ventajas: impuesto de sociedades al **15 %** el primer periodo con base positiva y los tres siguientes, trato favorable de **opciones sobre acciones**, aplazamientos y visado para teletrabajadores internacionales.
+No confundir **ENISA** española (Empresa Nacional de Innovación, préstamos) con la **ENISA** europea de ciberseguridad.
+**Definición europea de pyme**: menos de **250** personas y hasta **50 millones** de volumen de negocio o **43** de balance. **Pequeña**: menos de 50 y 10 millones. **Micro**: menos de 10 y 2 millones.
+# Financiar y pagar a tiempo
+**Rondas**: propia, *ángeles* inversores, capital semilla, serie A y siguientes. **Financiación participativa**: Reglamento (UE) 2020/1503, hasta **5 millones** por proyecto. **ICO**: avales y líneas. **Capital riesgo**, préstamo participativo, *factoring* y *confirming*.
+Morosidad (**Ley 3/2004**): entre empresas, máximo **60 días** naturales; Administración, **30**. Interés de demora: tipo del BCE más **8 puntos**. Compensación mínima de **40 euros**.
+Ejemplo: valoración previa de 800.000 e inversión de 200.000: valor posterior, un millón; quien invierte tiene el **20 %**.
+# Dinamizar desde la Administración
+- **Compra pública**: lotes, solvencia proporcionada, pago puntual y compra de innovación. **Datos abiertos**. **Menos cargas**: suprimir un trámite suele valer más que una subvención pequeña.
+- **Entorno de pruebas** financiero: Ley 7/2020. **Agencia de innovación**: **CDTI**. **Contrataciones** y polígonos: competencia local y autonómica.
+- Riesgo de las ayudas: efecto **peso muerto** (se haría igualmente), sustitución y búsqueda de rentas. Se evalúan con contrafactual.
+**Segunda oportunidad**: exoneración del pasivo insatisfecho para persona física de buena fe, reformada por la **Ley 16/2022**. Las deudas públicas se exoneran solo con límites.
+> Autorización es la última opción, no la primera.
+> Exigir sede local discrimina.
+> Limitada con 1 euro: reserva del 20 % y responsabilidad hasta 3.000.
+> ENISA española financia; la europea es de ciberseguridad.
+> Pyme: menos de 250 personas.
+@@ atenc
+# Diálogos completos
+**Persona enfadada por un retraso**
+- «Llevo tres meses esperando y nadie me dice nada».
+- Mal: «Es que hay mucho trabajo». «Cálmese». «Yo no llevo eso».
+- Bien: «Entiendo que tres meses sin noticias preocupan. Vamos a ver en qué punto está. ¿Me da el número o su DNI?». Después: «Falta un informe que se pidió el día 4. El plazo para resolver termina el 20 de enero. Le anoto el teléfono de la unidad y cómo consultarlo en la sede».
+Técnica: reconocer, **centrar en hechos**, dar información concreta y cerrar con un paso siguiente. No se promete una fecha que no depende de ti.
+**Llamada que pide datos de otra persona**
+- «Soy su marido, dígame si le han concedido la ayuda».
+- «No puedo dar datos por teléfono sin comprobar la representación. Ella puede consultarlo en la sede o autorizarle con un apoderamiento. Le explico cómo».
+Se protege el dato y se ofrece salida.
+# Escuchar bien
+**Escucha activa**: atención, señales, **reformular** («si le he entendido bien…»), preguntar y resumir. Tipos de pregunta: **abierta** («¿qué necesita?»), **cerrada** («¿ha presentado la solicitud?»), **alternativa** y de control. Evitar preguntas **capciosas** o múltiples.
+Barreras: **físicas** (ruido), **semánticas** (jerga), **psicológicas** (prejuicio, estado de ánimo) y **organizativas** (derivar sin fin). **Empatía** no es dar la razón. **Asertividad**: «Entiendo su urgencia y necesito que me deje terminar para poder ayudarle».
+**Disco rayado**: repetir con calma el mensaje. **Banco de niebla**: reconocer la parte cierta. **Aplazamiento asertivo**. En agresión verbal: advertir, interrumpir la atención según protocolo y pedir apoyo. No responder con ironía.
+# Teléfono, correo y chat
+Teléfono: descolgar antes del tercer tono, saludar con organismo y nombre, **sonreír** se nota, avisar antes de la espera y volver cada poco. Transferir explicando a quién y **contando el caso**, para no hacer repetir.
+Escrito: responder a **todas** las preguntas, primero lo que hay que hacer, un tema por párrafo y contacto. Antes de enviar: destinatario, adjuntos y datos ajenos.
+Antes: «En relación con su escrito de referencia, se le comunica que deberá aportar la documentación preceptiva». Después: «Para seguir con su solicitud necesitamos el certificado de empadronamiento. Envíelo antes del 15 de enero por la sede o en cualquier oficina de registro».
+# Discapacidad: decidir en el momento
+- Persona **ciega** que llega sola: presentarte, preguntar si quiere ayuda, ofrecer el **brazo** e ir medio paso por delante. Leer el documento completo si lo pide. Guiar la mano al lugar de la firma.
+- Persona **sorda** con intérprete: mirar y hablar a **ella**. Sin intérprete: frases cortas, escritura, servicio de videointerpretación si existe. No todas las personas sordas leen bien los labios ni usan lengua de signos.
+- **Sordoceguera**: contacto suave en el brazo y comunicación con su mediador.
+- **Silla de ruedas**: espacio, mostrador bajo, sentarse; no empujar sin permiso.
+- Persona que **tartamudea**: esperar, no completar sus frases.
+- **Discapacidad intelectual**: una idea cada vez, comprobar que entiende y dirigirse a ella. Desde la **Ley 8/2021**, no se incapacita: hay **apoyos** para ejercer la capacidad jurídica. No des por hecho que decide el acompañante.
+- **Trastorno mental**: trato normal, sin prisa ni juicio. **Perro de asistencia**: entra **siempre**; no se toca.
+**Accesibilidad cognitiva**: el **RD 707/2026**, de 2 de septiembre, aprobó el reglamento de sus condiciones básicas. En vigor desde el **2 de enero de 2027**. Las Administraciones deben ofrecer **en lectura fácil** los formularios, las solicitudes y las guías para rellenarlos; formar a su personal; y diseñar trámites electrónicos comprensibles. Donde no se exija lectura fácil o lenguaje claro, la información va al menos en **lenguaje sencillo**. Todo ello **sin coste** para la persona.
+- Quien acredite discapacidad intelectual y un grado del **33 %** o más puede pedir **en cualquier momento** que el procedimiento siga con medidas de accesibilidad cognitiva, y acudir **acompañado** por quien elija.
+- **Convocatorias de empleo público**: su información se da también en lectura fácil. Si se pide, las pruebas y los temarios que facilite la Administración tienen versión accesible.
+- **Lectura fácil**: pautas de redacción y diseño, con validación (norma **UNE 153101**). **Lenguaje claro**: que el lector encuentre, entienda y use la información (**UNE-ISO 24495-1**). **Lenguaje sencillo**: frases cortas, palabras comunes y acrónimos sustituidos, oral o escrito.
+Palabras: «persona con discapacidad», «persona usuaria de silla de ruedas», «persona sorda». Evitar «minusválido», «postrado» o «sordomudo».
+# Otras situaciones
+- **Personas mayores**: sin infantilizar ni gritar. Ofrecer el canal presencial.
+- **Extranjeras**: frases sencillas, formularios en otros idiomas, intérprete. No pedir documentación que no hace falta.
+- **Menores**: pueden ejercer algunos derechos sin asistencia. **Víctimas de violencia**: espacio reservado, no hacer repetir el relato, 016 y derivación. No confrontar con el agresor.
+- **Lengua cooficial**: derecho a usarla en su territorio.
+**Sin cita**: un caso urgente o un plazo que vence hoy se atiende o al menos se **registra**. La cita ordena, no excluye.
+# Medir la atención
+Espera de 5, 8, 12, 15 y 60 minutos: media **20**, mediana **12**. Mira ambas y el peor caso. Resolución en primer contacto: 340 de 400, **85 %**. Abandono de llamadas: 60 de 500, **12 %**.
+> Se habla a la persona, no al acompañante.
+> El parentesco no acredita representación.
+> La cita ordena, no excluye.
+> Reformular comprueba que has entendido.
+> Lenguaje claro para todos; lectura fácil, método específico.
+@@ infoadm
+# Elegir la vía: doce casos
+- «¿Qué papeles necesito para la beca?»: información **general**. No hay que identificarse.
+- «¿Cómo va mi beca?»: **particular**. Solo interesado o representante.
+- «¿Cuánto costó la campaña?»: **acceso a información pública**.
+- «La web falla en el móvil»: **sugerencia o queja**.
+- «Me denegaron la beca»: **recurso**. «Me trataron mal al denegarla»: **queja**, aparte.
+- «Nadie contesta a mi recurso»: el silencio ya permite acudir al contencioso; también queja por el retraso y **Defensor del Pueblo**.
+- «Mi vecino vierte residuos»: **denuncia**. No le convierte en interesado.
+- «Borren mis datos»: derecho de **supresión**, un mes.
+- «Pongan mi calle peatonal»: **petición**.
+- «Un funcionario pidió dinero»: canal de la **Ley 2/2023**, Fiscalía o policía.
+- «El hospital me causó una lesión»: responsabilidad patrimonial.
+- «El producto que compré está roto»: **consumo**, no queja administrativa.
+Una sola conversación puede contener varias: explica cada vía y **sus plazos**.
+# Plazos comparados
+- Queja: respuesta en **20 días hábiles**. Petición: acuse en **10 días** y contestación en **tres meses**. Acceso a información: **un mes**, ampliable otro. Reclamación al Consejo de Transparencia: **un mes** para presentarla, **tres** para resolverla.
+- Derechos de protección de datos: **un mes**, ampliable **dos** más. Defensor del Pueblo: un año para acudir.
+- Alzada y reposición: un mes. Responsabilidad patrimonial: un año.
+Ejercicio: queja presentada el lunes 1 de junio sin festivos. Veinte días hábiles: el primero es el 2; vence el **lunes 29 de junio**.
+Presentar una queja **no interrumpe** el plazo de recurso: quien recibió una denegación el 10 de marzo debe recurrir hasta el **10 de abril** aunque su queja siga abierta.
+# Acceso a la información: aplicar límites
+**Quién**: cualquier persona, sin motivar. **Qué**: contenidos o documentos que **obren en poder** del sujeto, elaborados o adquiridos en sus funciones. No obliga a crear un informe nuevo.
+**Inadmisión** (art. 18): en curso de elaboración, **auxiliar**, que exija **reelaboración**, dirigida a órgano que no la tiene y no sabe quién, o manifiestamente repetitiva o abusiva.
+**Límites** (art. 14): seguridad nacional, defensa, relaciones exteriores, seguridad pública, investigación de ilícitos, igualdad en procesos judiciales, funciones de vigilancia, intereses económicos, política económica, secreto profesional, confidencialidad y medio ambiente. Se aplican con **ponderación**: test del daño y del interés público.
+**Datos personales** (art. 15): especialmente protegidos, consentimiento **expreso** (y por escrito si revelan ideología, afiliación, religión o creencias). Meramente identificativos del órgano: se dan en general. Resto: ponderar. **Disociar** resuelve muchos casos.
+Casos: sueldo del director general, **sí**. Bajas médicas con nombre, **no**; cifras agregadas, sí. Borrador interno, no. Informe que sirvió de base a una decisión, **sí**, aunque se llamara «nota».
+**Acceso parcial**: dar lo que se pueda e indicar qué se omite.
+# Publicidad activa
+Se publica sin que nadie lo pida: organización, normativa, **contratos**, convenios, subvenciones, presupuestos, retribuciones de altos cargos, bienes inmuebles y estadísticas de cumplimiento. En **sede o web**, clara, estructurada y en formatos **reutilizables**. Portal de la Transparencia de la AGE.
+Título II de la Ley 19/2013: **buen gobierno**, para miembros del Gobierno y altos cargos.
+# Oficinas y asistencia
+Las **oficinas de asistencia en materia de registros**: registran, digitalizan, expiden **copias auténticas**, ayudan a identificarse y firmar, otorgan **apoderamiento** presencial, practican notificaciones por comparecencia e informan de órganos.
+**Funcionario habilitado**: firma por quien **no está obligado** a lo electrónico y carece de medios, con consentimiento expreso del que queda constancia. A un representante de una empresa se le ayuda, pero **no** se firma por él así.
+**060**, **Punto de Acceso General** y **Mi Carpeta Ciudadana**. La respuesta sobre una norma es **orientativa**: no crea derechos ni vincula, y conviene decirlo.
+> General, sin acreditar nada; particular, solo interesados.
+> Una queja no para el plazo del recurso.
+> Acceso: no hay que motivar; un mes para resolver.
+> Denunciar no convierte en interesado.
+> El funcionario habilitado firma solo por no obligados.
+@@ docreg
+# Presentar un escrito: qué fecha vale
+- Papel en una **oficina de asistencia**: fecha y hora del registro. Correo **certificado** con sello en el escrito: fecha del **sello de Correos**. Dejarlo en un buzón: **no** acredita fecha.
+- Sede electrónica un **sábado** a las 20:00: vale la primera hora del primer día hábil. Un martes a las 23:50: ese martes.
+- Ayuntamiento, para un escrito dirigido a un ministerio: **válido**, si está integrado en el sistema de registros interconectados, como exige la ley.
+- Empresa que presenta en papel: requerimiento para hacerlo electrónicamente; cuenta la fecha de la **subsanación**.
+**Dos fechas distintas**: la de **presentación** sirve al ciudadano para cumplir su plazo; la de **entrada en el órgano competente** inicia el plazo para **resolver**.
+Ejemplo: presentada en Correos el 28, llega al ministerio el 3. El ciudadano cumplió el 28; el plazo de resolver corre desde el **3**.
+# El asiento, campo a campo
+Número, tipo (entrada o salida), fecha y hora, **interesado**, órgano de origen, órgano de **destino**, **asunto**, y si procede, documentos anexos. Los asientos se ordenan **cronológicamente** y no se borran: un error se **corrige con otra anotación**.
+Asunto malo: «Documentación». Bueno: «Subsanación de solicitud de beca, expediente 2026/145».
+No se registran la publicidad, las publicaciones ni los documentos que acompañan a otro. El **recibo** es una copia con la fecha, la hora y el número de registro; en papel, basta el sello sobre la copia.
+# Copias: distinguir
+- **Copia simple**: sin garantía. **Auténtica**: hecha por órgano competente o funcionario habilitado; **misma validez**. **Digitalizada auténtica**: imagen, metadatos y firma o CSV.
+- **Compulsa**: término anterior, comparar copia y original; hoy se expide copia **auténtica**.
+- **Impresión** con CSV: auténtica si el código permite comprobarla en la sede.
+- **Certificación**: declara hechos o contenido. No es copia.
+Cada Administración puede copiar documentos **públicos** o privados presentados; la validez de la copia de un documento **privado** es solo administrativa.
+Derecho a copia: del interesado en un procedimiento **no terminado** antes, y de los finalizados según transparencia y archivos.
+# Clasificar documentos
+- Decide: **resolución**, acuerdo. Transmite: **oficio**, **notificación**, nota interior, carta. Da fe: **acta**, **certificado**, **diligencia**. Opina: **informe**, dictamen.
+- «Se convoca a los miembros…»: **convocatoria**, transmisión. «El secretario certifica que…»: constancia. «Vistos los antecedentes, RESUELVO»: decisión.
+**Informe**: opinión de un servicio. **Dictamen**: de órgano consultivo cualificado. **Acta**: lo sucedido en una reunión; **certificado del acuerdo**: puede emitirse antes de aprobar el acta, haciéndolo constar.
+**Oficio** para otros órganos o entidades; **nota interior**, dentro de la misma organización.
+Expediente: **ordenado, foliado e índice**. Quedan fuera notas y borradores. Si un informe se pidió formalmente antes de resolver, **entra**.
+# Archivar: ordenar y encontrar
+**Clasificar** es agrupar por categorías; **ordenar**, colocar dentro de cada una.
+Reglas alfabéticas: apellidos y nombre; partículas detrás del nombre: «De la Fuente, Ana» se archiva según norma del archivo, habitualmente por **Fuente, Ana de la**. Entre iguales, decide el segundo apellido: García López va antes que García Martín. Lo más corto, primero: «García» antes que «García-Abad».
+Ejercicio, ordena: Pérez Gil, Pérez García, Peres Ruiz, Pérez, Luis. Resultado: **Peres Ruiz; Pérez, Luis; Pérez García; Pérez Gil**.
+Sistemas: **alfabético**, **numérico** (necesita índice), **alfanumérico**, **cronológico**, geográfico y por **materias**. **Directo**: se busca sin índice. **Indirecto**: hace falta índice.
+**Cuadro de clasificación**: fondo, sección, **serie**, expediente y documento. Serie: «Expedientes de becas». **Principio de procedencia** y **orden original**.
+# Ciclo de vida y archivos
+**Tres edades** (Wyffels): activa, semiactiva e inactiva. Oficina, **central**, **intermedio** e **histórico**. **Transferencia**: paso de uno a otro con **relación de entrega**.
+**Préstamo**: se deja **testigo** con fecha, solicitante y signatura. **Expurgo**: seleccionar para conservar o eliminar; solo con **dictamen** y autorización. Romper expedientes «viejos» por falta de sitio puede ser **delito**.
+Destrucción confidencial: niveles **DIN 66399**; para datos personales sensibles, partícula pequeña. Una papelera **no** vale.
+El archivo electrónico exige metadatos, formatos duraderos y un plan de migración. La firma se conserva con un sello de tiempo o un CSV. Las copias de seguridad **no** son un archivo: sirven para recuperar, no para conservar.
+> Presentación, para el plazo del ciudadano; entrada en el órgano, para resolver.
+> Un asiento no se borra: se corrige con otro.
+> Copia auténtica equivale al original; certificado no es copia.
+> Clasificar no es ordenar.
+> Eliminar exige autorización.

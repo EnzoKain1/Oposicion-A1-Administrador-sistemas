@@ -1,0 +1,370 @@
+@@ excel
+# La ventana de Excel, pieza a pieza
+Bajo la cinta está la **barra de fórmulas**. A la izquierda, el **cuadro de nombres** muestra la dirección de la celda activa: si escribes en él `D250` y pulsas Intro, saltas a esa celda; si seleccionas un rango y escribes una palabra sin espacios, le das **nombre**. En el centro, los botones de cancelar, aceptar e **insertar función**. A la derecha, el contenido real de la celda, que puede no coincidir con lo que se ve.
+En la parte inferior están las **etiquetas de hoja** y la **barra de estado**. Esta barra es útil sin escribir ninguna fórmula: al seleccionar varias celdas con números muestra **promedio, recuento y suma**. Con clic derecho se añaden mínimo, máximo y recuento numérico. También indica el modo: **Listo**, **Introducir** (escribiendo contenido nuevo), **Modificar** (editando con F2) y **Señalar** (eligiendo celdas para una fórmula).
+Las fichas de la cinta y lo que se suele preguntar de cada una:
+- **Inicio**: portapapeles, fuente, alineación, número, estilos, formato condicional, insertar y eliminar celdas, Autosuma, ordenar y filtrar, buscar.
+- **Insertar**: tablas dinámicas, tablas, imágenes, gráficos, minigráficos, segmentación, vínculos, encabezado y pie.
+- **Disposición de página**: temas, márgenes, orientación, tamaño, área de impresión, saltos, imprimir títulos, ajuste de escala.
+- **Fórmulas**: biblioteca de funciones, nombres definidos, auditoría de fórmulas, opciones de cálculo.
+- **Datos**: obtener datos externos, ordenar, filtro, texto en columnas, quitar duplicados, validación, consolidar, análisis de hipótesis, esquema y subtotales.
+- **Revisar**: ortografía, comentarios y notas, proteger hoja y libro.
+- **Vista**: vistas del libro, líneas de cuadrícula, zoom, inmovilizar, dividir, macros.
+# Introducir datos sin errores
+Excel decide el tipo de dato por lo que escribes. Los **números**, las **fechas** y las horas se alinean a la **derecha**; el **texto**, a la **izquierda**; los valores lógicos y los errores, al **centro**. Esa alineación automática es la forma más rápida de detectar un número guardado como texto: aparece a la izquierda y, a menudo, con un **triángulo verde** en la esquina.
+- Para que un código conserve los ceros iniciales, da formato **Texto** antes de escribirlo o pon un **apóstrofo** delante: `'00145`. El apóstrofo no se ve en la celda ni se imprime.
+- Un número de más de **15 dígitos** pierde precisión: los siguientes se convierten en ceros. Un IBAN o un número largo de expediente debe guardarse como texto.
+- `1/2` se interpreta como fecha, 1 de febrero. Para la fracción un medio, escribe `0 1/2`.
+- **Intro** baja; **Mayús + Intro** sube; **Tab** va a la derecha; **Mayús + Tab**, a la izquierda.
+- **Ctrl + Intro** rellena con el mismo dato todas las celdas seleccionadas.
+- **Esc** cancela la escritura y recupera lo anterior. **Supr** borra el contenido, pero **no el formato**. Para quitar todo: Inicio, Borrar, **Borrar todo**.
+**Autocompletar** propone entradas que ya existen en la columna. **Alt + flecha abajo** muestra la lista de valores usados.
+## El controlador de relleno
+Es el pequeño cuadrado de la esquina inferior derecha de la selección. Su resultado depende de lo que arrastres:
+- Un número suelto se **copia**. Con **Ctrl** pulsado crea una serie de uno en uno.
+- Dos números seleccionados marcan el **incremento**: 5 y 10 siguen con 15, 20 y 25.
+- Una **fecha** avanza día a día. Arrastrando con el botón derecho puedes elegir días laborables, meses o años.
+- «Lunes», «enero» o «Trimestre 1» continúan la serie. Son **listas personalizadas** o texto con número.
+- Una **fórmula** se copia ajustando las referencias relativas.
+- **Doble clic** en el controlador rellena hacia abajo hasta donde llegan los datos de la columna contigua.
+# Filas, columnas y celdas
+Para insertar una fila, selecciona una y elige Insertar: la nueva aparece **encima**. Una columna nueva aparece **a la izquierda**. Si seleccionas tres filas, se insertan tres. Al insertar celdas sueltas hay que decidir si las demás se desplazan hacia la derecha o hacia abajo.
+- **Ancho de columna**: se mide en caracteres; el predeterminado ronda 8,43. **Alto de fila**: se mide en puntos.
+- **Doble clic** en el borde derecho del encabezado de la columna ajusta el ancho al contenido más largo.
+- **Ocultar** una columna no la borra: las fórmulas que la usan siguen funcionando. Para mostrarla, selecciona las dos contiguas y elige Mostrar.
+- Una **hoja oculta** se recupera con clic derecho en cualquier etiqueta, Mostrar.
+- **Mover o copiar hoja**: clic derecho en la etiqueta, o arrastrarla; con Ctrl se copia. El nombre admite hasta **31 caracteres** y no puede contener `\ / ? * [ ] :`.
+- **Agrupar hojas**: con Ctrl o Mayús se seleccionan varias etiquetas. Lo que escribas en una se escribe **en todas**, algo útil y peligroso a la vez. Un libro debe tener siempre al menos **una hoja visible**.
+# Pegado especial
+Con **Ctrl + Alt + V** se elige qué parte de lo copiado se pega:
+- **Valores**: solo el resultado, sin la fórmula. Se usa para fijar un cálculo antes de borrar los datos de origen.
+- **Fórmulas**, **formatos**, **comentarios**, **validación**, **anchos de columna**.
+- **Operación**: sumar, restar, multiplicar o dividir lo copiado con lo que ya hay. Truco clásico: copia una celda con 1 y pega con **multiplicar** sobre números guardados como texto para convertirlos.
+- **Saltar blancos**: las celdas vacías copiadas no borran las de destino.
+- **Transponer**: cambia filas por columnas.
+- **Pegar vínculo**: crea una referencia al original, que se actualizará con él.
+Ejemplo de examen: una columna con precios debe subir un 4 %. Escribe 1,04 en una celda libre, cópiala, selecciona los precios y usa Pegado especial, **Multiplicar**. Los precios cambian sin crear una columna nueva.
+# Operadores y orden de cálculo, con ejercicios
+El orden es: referencias, signo negativo, porcentaje, **potencia**, multiplicación y división, suma y resta, **unión de texto &**, comparaciones. A igual nivel, de izquierda a derecha.
+- `=10-4/2` da **8**: primero la división.
+- `=(10-4)/2` da **3**.
+- `=2^3*2` da **16**: primero la potencia, 8, y luego por 2.
+- `=100*10%` da **10**.
+- `=-2^2` da **4** en Excel, porque el signo negativo se aplica antes que la potencia. En matemáticas se interpretaría como menos 4. Es una pregunta trampa habitual.
+- `="Total: "&5+3` da **Total: 8**: la suma se hace antes que la unión.
+- `=5>3` devuelve **VERDADERO**. En una suma, VERDADERO operado vale 1: `=(5>3)+1` da **2**.
+Operadores de referencia: los **dos puntos** crean un rango (`A1:B3`, seis celdas); el **punto y coma** une rangos o separa argumentos; el **espacio** da la **intersección**: `=SUMA(A1:C3 B2:D5)` suma solo las celdas comunes, B2:C3.
+¿Cuántas celdas tiene `B2:E6`? Cuatro columnas por cinco filas, **20 celdas**.
+# Funciones de texto resueltas
+Supón que A1 contiene `GARCÍA LÓPEZ, ANA`.
+- `=LARGO(A1)` da **17**: cuentan los espacios y la coma.
+- `=ENCONTRAR(",";A1)` da **13**, la posición de la coma. ENCONTRAR distingue mayúsculas; **HALLAR**, no, y además admite comodines.
+- `=IZQUIERDA(A1;ENCONTRAR(",";A1)-1)` da **GARCÍA LÓPEZ**.
+- `=EXTRAE(A1;ENCONTRAR(",";A1)+2;50)` da **ANA**. Si se piden más caracteres de los que hay, devuelve los que quedan sin dar error.
+- `=NOMPROPIO(A1)` da **García López, Ana**.
+- `=SUSTITUIR(A1;"ANA";"EVA")` cambia el texto indicado. **REEMPLAZAR** cambia por posición: posición inicial y número de caracteres.
+- `=ESPACIOS(A1)` deja un solo espacio entre palabras y quita los del principio y el final.
+- `=TEXTO(B1;"dd/mm/aaaa")` convierte una fecha en texto con formato. Con `"dddd"` devuelve el nombre del día.
+- `=VALOR("125")` convierte texto en número.
+- `=UNIRCADENAS("; ";VERDADERO;A1:A5)` une un rango con separador y omite las celdas vacías.
+- `=REPETIR("0";5-LARGO(A1))&A1` añade ceros a la izquierda hasta cinco caracteres.
+**Texto en columnas**, en la ficha Datos, reparte el contenido de una columna en varias, por **delimitador** (coma, tabulación, espacio) o por **ancho fijo**. Necesita columnas libres a la derecha, porque sobrescribe.
+# Funciones lógicas y de información
+- `=SI(A1>=5;"Apto";"No apto")`. Los textos van **entre comillas**; los números y referencias, sin ellas.
+- Anidada: `=SI(A1>=9;"Sobresaliente";SI(A1>=7;"Notable";SI(A1>=5;"Aprobado";"Suspenso")))`. Se evalúa en orden y se detiene en la primera condición verdadera. Con **8** devuelve Notable.
+- `=SI.CONJUNTO(A1>=9;"Sobresaliente";A1>=7;"Notable";A1>=5;"Aprobado";VERDADERO;"Suspenso")` evita anidar.
+- `=SI(Y(B1="C2";C1>=50);"Pasa";"No pasa")`: con **Y** deben cumplirse todas; con **O**, basta una. `=NO(A1>5)` invierte.
+- `=SI(ESBLANCO(A1);"Falta dato";A1*2)`. Otras: **ESNUMERO, ESTEXTO, ESERROR, ESNOD**.
+- `=SI.ERROR(A1/B1;0)` sustituye cualquier error por 0. **SI.ND** solo actúa ante #N/D, así que no oculta otros fallos.
+Si en SI omites el tercer argumento y la condición es falsa, devuelve **FALSO**.
+# Funciones de búsqueda a fondo
+Tabla en A1:C4: códigos 101, 102, 103 y 104 en la columna A; nombres Ana, Luis, Eva y Juan en la B; grupos C1, C2, A2 y C2 en la C.
+- `=BUSCARV(103;A1:C4;2;FALSO)` da **Eva**.
+- `=BUSCARV(105;A1:C4;2;FALSO)` da **#N/D**: no existe.
+- `=BUSCARV(103;A1:C4;4;FALSO)` da **#¡REF!**: la matriz solo tiene tres columnas.
+- `=BUSCARV("Eva";A1:C4;3;FALSO)` da **#N/D**: busca en la primera columna, que tiene códigos.
+- Si el último argumento es **VERDADERO o se omite**, la coincidencia es **aproximada** y la primera columna debe estar en **orden ascendente**. Devuelve el mayor valor que no supere al buscado. Sirve para tramos: con límites 0, 1.000 y 5.000, el importe 3.200 cae en el tramo de 1.000.
+**INDICE y COINCIDIR** superan la limitación de buscar solo hacia la derecha: `=INDICE(A1:A4;COINCIDIR("Eva";B1:B4;0))` da **103**. El 0 de COINCIDIR pide coincidencia exacta. COINCIDIR devuelve una **posición**, no un valor.
+**BUSCARX**: `=BUSCARX("Eva";B1:B4;A1:A4;"No está")` da 103. Busca exacto de forma predeterminada, en cualquier dirección, y permite indicar qué mostrar si no encuentra nada. En versiones antiguas no existe y aparece #¿NOMBRE?.
+`=ELEGIR(2;"Alta";"Media";"Baja")` devuelve **Media**.
+# Contar y sumar con condiciones
+Los criterios van **entre comillas** si llevan operador o texto:
+- `=CONTAR.SI(A1:A10;">=5")` cuenta los que llegan a 5.
+- `=CONTAR.SI(A1:A10;">="&D1)` compara con el valor de D1: el operador va entre comillas y se une con **&**.
+- `=CONTAR.SI(B1:B10;"Gar*")` cuenta los que empiezan por Gar. **\*** es cualquier texto y **?**, un carácter. Para buscar un asterisco literal se pone delante la virgulilla.
+- `=CONTAR.SI(B1:B10;"<>")` cuenta las no vacías.
+- `=CONTAR.SI.CONJUNTO(B1:B10;"C2";C1:C10;">=50")` exige las dos condiciones en la misma fila.
+- `=PROMEDIO.SI(B1:B10;"C2";C1:C10)` calcula la media de quienes son C2.
+- `=SUMAPRODUCTO(A1:A3;B1:B3)` multiplica pareja a pareja y suma: con 2, 3, 4 y 10, 20, 30 da 20 + 60 + 120 = **200**.
+Diferencia que se pregunta mucho: con 4, 0, vacía, 8 y «no» en cinco celdas, **CONTAR** da 3, **CONTARA** da 4, **CONTAR.BLANCO** da 1 y **PROMEDIO** da 12 / 3 = **4**. El cero cuenta; la celda vacía y el texto, no.
+# Redondear, fechas y dinero
+- `=REDONDEAR(1234,567;2)` da 1234,57; con **0**, 1235; con **-2**, **1200**: los decimales negativos redondean decenas y centenas.
+- **REDONDEAR.MAS** aleja de cero y **REDONDEAR.MENOS** acerca. `=ENTERO(-2,5)` da **-3**; `=TRUNCAR(-2,5)` da **-2**. Es la diferencia clásica entre las dos.
+- `=HOY()-A1` da los días transcurridos si la celda tiene formato número. `=SIFECHA(A1;HOY();"Y")` da los **años cumplidos**; esta función no aparece en el asistente.
+- `=DIASEM(A1;2)` devuelve de 1, lunes, a 7, domingo. Con tipo 1, el 1 es domingo.
+- `=DIA.LAB(A1;10;Festivos)` da la fecha que resulta de sumar diez días laborables. Es útil para plazos en días hábiles si se añade la lista de **festivos**.
+- `=PAGO(3%/12;48;-10000)` da la cuota mensual de un préstamo de 10.000 euros al 3 % anual en 48 meses. El **tipo** y el **número de periodos** deben ir en la misma unidad: si los pagos son mensuales, se divide el interés entre 12. El signo negativo hace que la cuota salga positiva.
+# Formato condicional y validación
+**Formato condicional**: reglas para resaltar celdas (mayor que, duplicados, fecha), valores superiores e inferiores, **barras de datos, escalas de color y conjuntos de iconos**. Con **fórmula** se puede colorear toda una fila: selecciona A2:E100 y usa `=$D2="Pendiente"`. El dólar fija la columna y deja libre la fila. Si varias reglas se cumplen, manda el **orden** del Administrador de reglas; «Detener si es verdad» impide aplicar las siguientes.
+**Validación de datos**: número entero, decimal, **lista**, fecha, hora, longitud de texto o personalizada. Tiene tres fichas: Configuración, **Mensaje de entrada** (ayuda al seleccionar la celda) y **Mensaje de error**, con tres estilos: **Detener** impide el dato, **Advertencia** permite decidir e **Información** solo avisa. Una lista se escribe separada por punto y coma o se toma de un rango. La validación **no comprueba** los datos que ya estaban ni los que se **pegan**: para localizarlos existe «Rodear con un círculo datos no válidos».
+# Ordenar, filtrar, subtotales y esquema
+Para ordenar por una columna basta con situarse en **una** de sus celdas: Excel amplía la selección a toda la lista. Si seleccionas solo la columna y rechazas ampliar, se **descolocan** los datos respecto a los demás campos. Puede ordenarse por valor, color de celda, color de fuente o icono, y con listas personalizadas para que enero vaya antes que abril.
+El **Autofiltro** oculta filas; no borra nada. Los números de las filas filtradas se ven en **azul**. Los filtros de varias columnas se combinan con **Y**. En el **filtro avanzado**, los criterios en la misma fila se combinan con Y; en filas distintas, con O.
+**Subtotales** (Datos): exige **ordenar antes** por el campo de agrupación y no funciona dentro de una tabla de Excel. Crea un **esquema** con niveles 1, 2 y 3 para plegar y desplegar. **Consolidar** reúne datos de varias hojas por posición o por rótulos.
+**Quitar duplicados** elimina de verdad las filas repetidas según las columnas marcadas y conserva la primera. Conviene copiar antes la hoja.
+# Tablas de Excel y tablas dinámicas
+Al convertir un rango en **tabla** (Ctrl + T): el encabezado se mantiene visible al desplazarte, las fórmulas se **extienden** a toda la columna, la fila de totales usa SUBTOTALES y se pueden escribir **referencias estructuradas**: `=SUMA(Gastos[Importe])` o `=[@Importe]*0,21`, donde la arroba significa «esta fila». Al añadir datos debajo, la tabla crece y con ella los gráficos y las tablas dinámicas que la usan.
+**Tabla dinámica**: los datos de origen deben tener **encabezado en cada columna**, sin filas vacías ni celdas combinadas.
+- Un campo de texto en Valores se resume con **Cuenta**; uno numérico, con **Suma**. Si un campo de importes aparece como Cuenta, suele haber una celda vacía o un texto entre los datos.
+- **Agrupar fechas** por meses, trimestres y años. **Campo calculado**: por ejemplo, IVA = Importe * 0,21.
+- **Doble clic en un valor** crea una hoja nueva con el **detalle** de los registros que lo forman. Cuidado al compartir: una tabla dinámica puede llevar dentro todos los datos personales.
+- **Diseño del informe**: compacto, esquema o tabular. **Gráfico dinámico**: vinculado a la tabla; al filtrar uno cambia el otro.
+- La **escala de tiempo** filtra por fechas y la **segmentación**, por cualquier campo; una misma puede controlar varias tablas.
+# Gráficos: elegir y retocar
+- **Columnas o barras**: comparar categorías. Barras si los nombres son largos. **Apiladas**: composición; **100 % apiladas**: proporciones.
+- **Líneas**: evolución en el tiempo. **Áreas**: evolución de un total. **Circular**: una sola serie, pocas categorías. **Anillos**: varias series.
+- **Dispersión**: dos variables numéricas; admite **línea de tendencia**. **Histograma**: distribución. **Cascada**: cómo se llega de un valor a otro. **Embudo, mapa, rectángulos y radial** completan la lista.
+- **Combinado con eje secundario**: dos magnitudes distintas, como importe y porcentaje.
+Partes: **área del gráfico** (todo), **área de trazado** (donde se dibuja), **series**, **categorías**, ejes, **leyenda**, títulos, etiquetas de datos y líneas de división. **Cambiar entre filas y columnas** intercambia series y categorías. Un gráfico puede estar **incrustado** en la hoja o en una **hoja de gráfico** propia. Si cambian los datos, el gráfico se actualiza solo.
+# Auditar una hoja que falla
+- **Rastrear precedentes**: flechas desde las celdas que alimentan la fórmula. **Rastrear dependientes**: hacia las que dependen de ella.
+- **Mostrar fórmulas**: ve todas a la vez en lugar de resultados. **Evaluar fórmula**: calcula paso a paso.
+- **Ventana Inspección**: vigila celdas de otras hojas.
+- **Referencia circular**: una fórmula que depende de sí misma, como `=SUMA(A1:A5)` escrita en A5. Excel avisa y devuelve 0, salvo que se active el cálculo iterativo.
+- **Cálculo manual**: si los resultados no cambian, comprueba Fórmulas, Opciones para el cálculo. Con manual hay que pulsar F9.
+Lista de comprobación: ¿número guardado como texto? ¿rango que no incluye las últimas filas? ¿falta un dólar al copiar? ¿filas ocultas que se están sumando?
+# Proteger, compartir e imprimir
+Para que solo se puedan rellenar ciertas celdas: selecciónalas, Formato de celdas, ficha **Proteger**, desmarca **Bloqueada**, y después Revisar, **Proteger hoja**. La opción **Oculta** esconde la fórmula en la barra una vez protegida. La protección de hoja evita cambios accidentales, pero **no es cifrado**. Para impedir abrir el archivo se usa Archivo, Información, Proteger libro, **Cifrar con contraseña**: si la olvidas, no hay recuperación.
+Los **comentarios** actuales permiten conversación en hilo; las **notas** son las anotaciones simples de siempre. La coautoría exige guardar en OneDrive o SharePoint.
+En la impresión, el **encabezado y pie** se dividen en tres secciones y usan códigos: página, total de páginas, fecha, nombre de archivo. **Ajustar a 1 página de ancho** y alto en blanco evita que una columna suelta salga en otra hoja. Los saltos **manuales** se ven como línea continua y los automáticos, como discontinua, en la vista previa de salto de página.
+# Importar y exportar
+Un archivo **CSV** solo guarda **valores de una hoja**, sin fórmulas ni formatos. En España el separador suele ser el **punto y coma**, porque la coma es decimal. Si al abrirlo todo aparece en una columna, usa Datos, **De texto o CSV**, elige el delimitador y la codificación **UTF-8** para que se vean bien las tildes. **Power Query** guarda los pasos de limpieza y los repite al pulsar Actualizar.
+Las **macros** automatizan tareas en VBA. Se graban en Vista, Macros. Solo se conservan en **.xlsm** o .xlsb. Los archivos recibidos de Internet con macros llegan **bloqueados**: no las habilites si no conoces el origen.
+> Texto a la izquierda, números a la derecha: así se detecta un número guardado como texto.
+> ENTERO(-2,5) es -3; TRUNCAR(-2,5) es -2.
+> =-2^2 da 4 en Excel.
+> BUSCARV sin cuarto argumento busca de forma aproximada y exige orden ascendente.
+> Subtotales exige ordenar antes y no funciona en una tabla.
+> Proteger hoja no cifra; cifrar con contraseña, sí.
+> La validación no revisa lo que se pega.
+@@ word
+# La cinta, ficha por ficha
+- **Archivo**: vista Backstage. Información (proteger, inspeccionar, versiones), Nuevo, Abrir, Guardar, Imprimir, Compartir, Exportar, Cerrar, Cuenta y Opciones.
+- **Inicio**: portapapeles, fuente, párrafo, estilos y edición.
+- **Insertar**: portada, página en blanco, salto de página, tabla, imágenes, formas, SmartArt, gráfico, vínculo, marcador, referencia cruzada, comentario, encabezado, pie, número de página, cuadro de texto, elementos rápidos, WordArt, letra capital, ecuación y símbolo.
+- **Diseño**: temas, conjuntos de estilos, colores, fuentes, marca de agua, color de página y bordes de página.
+- **Disposición**: márgenes, orientación, tamaño, columnas, saltos, números de línea, guiones, sangría, espaciado y organización de objetos.
+- **Referencias**: tabla de contenido, notas, citas y bibliografía, títulos, índice y tabla de autoridades.
+- **Correspondencia**: sobres, etiquetas, combinar, reglas y vista previa de resultados.
+- **Revisar**: ortografía, sinónimos, recuento de palabras, leer en voz alta, accesibilidad, traducir, idioma, comentarios, seguimiento, cambios, comparar y proteger.
+- **Vista**: vistas, inmersión, regla, cuadrícula, panel de navegación, zoom, ventana y macros.
+Hay fichas **contextuales** que solo aparecen al seleccionar un objeto: Formato de imagen, Diseño de tabla y Disposición de tabla, Encabezado y pie. La flecha de la esquina de un grupo es el **iniciador de cuadro de diálogo**: abre las opciones completas. **Alt** muestra las letras para usar la cinta con el teclado.
+Dudas frecuentes de examen: la **marca de agua** está en Diseño, no en Insertar; los **saltos** de sección, en Disposición; el **salto de página**, tanto en Insertar como en Disposición; el **número de página**, en Insertar; **Buscar y Reemplazar**, en Inicio.
+# Moverse y seleccionar con el teclado
+- **Ctrl + flecha derecha o izquierda**: palabra a palabra. **Ctrl + flecha arriba o abajo**: párrafo a párrafo.
+- **Inicio y Fin**: principio y final de la **línea**. **Ctrl + Inicio y Ctrl + Fin**: del **documento**.
+- Añadiendo **Mayús** a cualquiera de las anteriores se **selecciona** lo recorrido. Ctrl + Mayús + Fin selecciona desde el cursor hasta el final.
+- **AvPág y RePág**: una pantalla. **Mayús + F5**: vuelve al último punto editado, también al reabrir el documento.
+- **Alt + arrastrar**: selecciona un **bloque rectangular** de texto, útil para quitar una columna de caracteres.
+- **Ctrl + arrastrar** con texto seleccionado lo **copia**; sin Ctrl, lo mueve.
+Con el ratón, en el **margen izquierdo**: un clic selecciona la **línea**; dos, el **párrafo**; tres, **todo el documento**. Dentro del texto: dos clics, la **palabra**; tres, el **párrafo**; Ctrl + clic, la **frase**.
+**Retroceso** borra a la izquierda y **Supr**, a la derecha. Con Ctrl borran la palabra entera.
+# Guardar, recuperar y formatos de archivo
+La primera vez que guardas, Word pide nombre y ubicación. Después, **Guardar** sobrescribe y **Guardar como** crea otro archivo con nombre, lugar o formato distintos. **Autoguardado** guarda de forma continua si el documento está en OneDrive o SharePoint. **Autorrecuperación** es otra cosa: guarda copias cada **10 minutos** de forma predeterminada para recuperar tras un cierre inesperado y no sustituye a guardar.
+Formatos: **.docx** (basado en XML y comprimido), **.doc** (Word 97-2003), **.dotx** y **.dotm** (plantillas), **.docm**, **.pdf**, **.rtf** (texto con formato compatible), **.txt** (sin formato), **.odt** (OpenDocument, estándar abierto que usa LibreOffice) y .html. Al abrir un .doc antiguo, la barra de título indica **Modo de compatibilidad** y algunas funciones no están disponibles; **Convertir** lo actualiza.
+Un PDF puede abrirse en Word, que lo **convierte en editable**, con posibles cambios de maquetación.
+# Formato de fuente con precisión
+**Tipo** (serif, como Times New Roman; sin serifa, como Arial o Aptos), **estilo**, **tamaño** en puntos, donde 72 puntos son una pulgada, color, subrayado con distintos estilos y efectos: tachado, superíndice, subíndice, **versalitas**, mayúsculas y **oculto**. El texto oculto no se imprime salvo que se indique.
+En la ficha **Avanzado** del cuadro Fuente: **escala** (estira horizontalmente), **espaciado** entre caracteres (expandido o comprimido), **posición** (elevado o disminuido) e **interletraje**. Espaciado de carácter y espaciado de párrafo son cosas distintas.
+Atajos: **Ctrl + Mayús + W** subraya solo palabras en muchas versiones; **Ctrl + =** subíndice y **Ctrl + signo más**, superíndice; **Ctrl + Mayús + >** aumenta el tamaño y **Ctrl + <** o Ctrl + Mayús + <, según la versión, lo reduce. Los atajos menos comunes cambian entre versiones: comprueba el tuyo en la ayuda emergente.
+**Cambiar mayúsculas y minúsculas** ofrece: Tipo oración, minúsculas, MAYÚSCULAS, Poner En Mayúsculas Cada Palabra y alternar.
+La **letra capital** agranda la primera letra del párrafo: en texto, que ocupa tres líneas de forma predeterminada, o en margen.
+# Formato de párrafo: lo que más se confunde
+Para Word, un **párrafo** es todo lo que hay entre dos pulsaciones de Intro, aunque sea una línea o esté vacío. El formato se guarda en la **marca de párrafo**: si la borras, el párrafo se une al siguiente y toma su formato.
+- **Sangría izquierda y derecha**: desplaza todo el párrafo respecto al margen. **Primera línea**: solo la primera. **Francesa**: todas menos la primera.
+- **Margen y sangría** no son lo mismo: el margen pertenece a la **página o sección**; la sangría, al **párrafo**.
+- **Espaciado anterior y posterior**: distancia entre párrafos, en puntos. **Interlineado**: entre las líneas del mismo párrafo. «Exacto» puede cortar letras grandes o imágenes; «Mínimo» se adapta.
+- **No agregar espacio entre párrafos del mismo estilo**: útil en listas.
+Ficha **Líneas y saltos de página**: control de viudas y huérfanas; **conservar con el siguiente**; **conservar líneas juntas** (no partir el párrafo); **salto de página anterior** (el párrafo siempre empieza página). Una línea **huérfana** es la primera de un párrafo que queda sola al final de una página; una **viuda**, la última que queda sola al principio de la siguiente.
+**Bordes y sombreado** pueden aplicarse a texto, párrafo o página. Escribir tres guiones y pulsar Intro dibuja una línea: es un **borde inferior** del párrafo, por eso se quita desde Bordes.
+# Tabuladores, columnas y listas
+Tipos de tabulación: **izquierda** (el texto empieza en ella), **centrada**, **derecha** (termina en ella), **decimal** (alinea la coma) y **barra** (dibuja una línea vertical, sin mover texto). El cuadro Tabulaciones se abre con doble clic en una de ellas en la regla y permite el **relleno** de puntos.
+Ejercicio: una lista de precios con el concepto a la izquierda y el importe alineado por la coma a 14 cm, unidos por puntos. Solución: tabulación **decimal** a 14 cm con relleno 2.
+**Columnas**: hasta las que permita el ancho, iguales o no, con línea entre ellas. El texto fluye de una a otra. **Salto de columna**: Ctrl + Mayús + Intro. Para poner solo una parte en dos columnas, selecciónala: Word inserta **saltos de sección continuos** antes y después.
+**Listas**: viñetas, numeración y multinivel. **Reiniciar en 1** y **Continuar numeración** aparecen con clic derecho. **Mayús + Intro** dentro de un elemento crea una línea sin viñeta. Escribir `1.` y un espacio crea numeración automática por **Autoformato**; se deshace con Ctrl + Z sin perder el texto.
+# Saltos y secciones con un ejemplo
+Un informe tiene portada sin número, cuerpo vertical con número y un anexo con una tabla ancha en horizontal.
+- Tras la portada, **salto de sección de página siguiente**.
+- En el pie del cuerpo, desactiva **Vincular al anterior**: si no, el cambio afectaría a la portada. Inserta el número y elige **Iniciar en 1**.
+- Antes de la tabla, otro salto de sección de página siguiente. En la nueva sección, orientación **horizontal**.
+- Si después vuelve el texto vertical, un tercer salto.
+Tipos de salto de sección: **página siguiente**, **continua** (misma página), **página par** y **página impar**. Al borrar un salto de sección, el texto anterior adopta el formato de la sección **siguiente**, porque el formato se guarda en el salto. Los saltos se ven con el botón de marcas o en vista **Borrador**.
+Cada sección controla: márgenes, tamaño, orientación, bordes de página, alineación vertical, encabezados y pies, columnas, numeración de páginas, de líneas y de notas.
+**Márgenes simétricos** y **margen de encuadernación** sirven para documentos impresos a doble cara y encuadernados.
+# Estilos, temas y plantillas
+Clases de estilo: de **párrafo**, de **carácter**, **vinculado** (sirve para ambos), de **tabla** y de **lista**. Cada estilo puede **basarse en** otro: si cambias la fuente de Normal, cambian los que se basan en él. **Estilo del párrafo siguiente**: tras un Título 1, al pulsar Intro, pasa a Normal.
+Formas de cambiar un estilo: clic derecho, **Modificar**; o dar formato a un párrafo y elegir **Actualizar para que coincida con la selección**. El **formato directo** se superpone al estilo y dificulta el mantenimiento. El **Inspector de estilo** muestra ambos.
+Ventajas de usar estilos: uniformidad, cambios en un solo lugar, **panel de navegación**, tabla de contenido automática y **accesibilidad**, ya que un lector de pantalla salta por los títulos.
+Un **tema** define colores, fuentes y efectos de todo el documento. Una **plantilla** contiene texto fijo, estilos, márgenes y macros; al abrirla con doble clic se crea un **documento nuevo** sin alterarla. La plantilla general es **Normal.dotm**.
+# Tabla de contenido, notas y referencias
+La **tabla de contenido** se inserta desde Referencias y recoge los títulos 1 a 3 de forma predeterminada. Si cambias el documento, no se actualiza sola al instante: **Actualizar tabla**, con dos opciones, **solo los números de página** o **toda la tabla**. Si se edita a mano, el cambio se pierde al actualizar. **Ctrl + clic** en una entrada lleva a su página.
+- **Nota al pie**: al final de la página. **Nota al final**: al final del documento o de la sección. Se convierten unas en otras. Si borras la **llamada** en el texto, desaparece la nota y se renumeran las demás. Borrar solo el texto de la nota no elimina la llamada.
+- **Título** (Insertar título): numera ilustraciones, tablas y ecuaciones. Permite crear la **tabla de ilustraciones**.
+- **Referencia cruzada**: «véase la tabla 3», que cambia si la tabla pasa a ser la 4. Se actualiza con **F9**.
+- **Marcador**: nombre dado a un punto o fragmento; no admite espacios.
+- **Índice alfabético**: se marcan las entradas y Word genera la lista con páginas. No es la tabla de contenido.
+- **Citas y bibliografía**: estilos APA, ISO 690, etc. **Tabla de autoridades**: jurisprudencia y leyes citadas.
+# Tablas: operaciones y ejercicios
+Crear: cuadrícula, Insertar tabla, **Dibujar tabla**, convertir texto, hoja de cálculo de Excel o tablas rápidas. Moverse: **Tab** a la celda siguiente, **Mayús + Tab** a la anterior; Ctrl + Tab inserta tabulación.
+- **Combinar celdas** une varias y conserva su contenido, cada uno en un párrafo. **Dividir celdas** pregunta filas y columnas. **Dividir tabla** la separa en dos.
+- **Convertir texto en tabla** necesita un separador: párrafo, tabulación, punto y coma u otro. La operación inversa es **Convertir en texto**.
+- **Ordenar** hasta por **tres criterios**, con fila de encabezado.
+- **Alineación** en nueve posiciones; **dirección del texto**; márgenes de celda; **distribuir** filas o columnas para igualarlas.
+- **Fórmula**: referencias como en Excel. `=SUM(B2:B5)`, `=B2*C2`, `=AVERAGE(LEFT)`. Los resultados son **campos** y no se recalculan solos: F9.
+Si la tabla ocupa varias páginas y no se repite el encabezado, revisa que las filas marcadas empiecen en la **primera** y que el ajuste de texto de la tabla sea **Ninguno**.
+# Combinar correspondencia, de principio a fin
+Caso: 300 cartas a solicitantes con datos en Excel.
+- **Iniciar combinación**: Cartas. El documento con el texto común es el **documento principal**.
+- **Seleccionar destinatarios**: usar lista existente y elegir la hoja. Cada **fila** es un registro y cada **columna**, un campo.
+- **Editar lista**: ordenar, filtrar, buscar duplicados o desmarcar destinatarios.
+- **Insertar campos**: aparecen entre comillas angulares, como «Nombre». **Bloque de direcciones** y **Línea de saludo** agrupan varios.
+- **Reglas**: Si, Entonces, Sino; saltar registro; siguiente registro.
+- **Vista previa de resultados** y **Finalizar y combinar**: editar documentos individuales, imprimir o enviar por correo.
+El envío por correo exige un campo con la dirección y usa Outlook. En **etiquetas** hay que pulsar **Actualizar etiquetas** para copiar los campos de la primera a las demás. En «Directorio» los registros van seguidos en la misma página, adecuado para un listado.
+Si se cierra y se reabre el documento principal, Word pregunta si debe ejecutar la consulta a los datos: el **vínculo** se conserva, así que si el Excel cambia de carpeta habrá que volver a buscarlo.
+# Revisar y trabajar en equipo
+Con **Control de cambios** activado, lo insertado aparece en color y subrayado, y lo eliminado, tachado o en globos. Formas de ver: **Revisiones simples**, **Todas las revisiones**, **Ninguna revisión** (cómo quedaría) y **Original**. Desactivar el seguimiento **no elimina** las marcas existentes: solo desaparecen al **aceptar o rechazar**. Entregar un documento con cambios ocultos es un error clásico: antes de enviarlo, acepta y usa **Inspeccionar documento**.
+**Comparar** genera un tercer documento con las diferencias entre dos versiones. **Combinar** reúne las revisiones de varias personas. **Restringir edición** permite solo comentarios, solo rellenar formularios o solo lectura. **Marcar como final** desaconseja editar, pero cualquiera puede quitarlo: no es seguridad. La **firma digital** garantiza que no ha cambiado, y si se edita, se invalida.
+**Ortografía**: subrayado **rojo**, error ortográfico; **azul doble**, gramatical; las sugerencias de estilo aparecen con otra marca. **Omitir una vez, Omitir todo, Agregar al diccionario, Cambiar todo**. Un «haber» por «a ver» no se detecta siempre como error ortográfico, porque existe. **Autocorrección** sustituye al escribir y permite crear abreviaturas propias.
+# Formularios, macros y elementos rápidos
+En la ficha **Programador** (hay que activarla) están los **controles de contenido**: texto, casilla, lista desplegable, selector de fecha e imagen. Con Restringir edición, Rellenar formularios, solo se puede escribir en ellos. **Elementos rápidos**: bloques reutilizables, propiedades del documento y campos. **Autotexto**: Alt + F3 guarda la selección. Un **campo** calcula o muestra datos variables: página, fecha, autor. **Alt + F9** alterna entre códigos y resultados; **Ctrl + Mayús + F9** convierte el campo en texto fijo.
+# Imprimir sin sorpresas
+Intervalos: `1-3;5;8-10` imprime esas páginas en España con punto y coma o coma según la configuración. En documentos con secciones, `p1s2` es la página 1 de la sección 2. Opciones: a una o dos caras, **intercaladas** (juegos completos: 1, 2, 3; 1, 2, 3) o sin intercalar (1, 1; 2, 2; 3, 3), varias páginas por hoja, escala y solo páginas pares o impares.
+Ejercicio: un documento de 6 páginas, 3 copias, a doble cara e intercaladas usa 3 hojas por copia: **9 hojas**.
+> El margen es de la sección; la sangría, del párrafo.
+> Huérfana: primera línea sola al final. Viuda: última línea sola al principio.
+> El formato de sección se guarda en el salto que la cierra.
+> Desactivar el control de cambios no borra las marcas.
+> Autorrecuperación no sustituye a guardar.
+> Marca de agua: ficha Diseño. Saltos de sección: Disposición.
+> Las fórmulas y referencias se actualizan con F9.
+@@ access
+# Qué es una base de datos relacional y qué no
+Una hoja de cálculo guarda datos en celdas libres; una base de datos obliga a definir **estructura, tipos y reglas**. Ventajas: menos **redundancia**, menos incoherencias, relaciones entre datos, consultas potentes, varios usuarios y seguridad. Si la dirección de un proveedor aparece en 40 facturas y cambia, en una hoja hay que corregir 40 filas; en una base bien diseñada, **una**.
+Terminología equivalente: **tabla o relación**, **registro, fila o tupla**, **campo, columna o atributo**. El **dominio** es el conjunto de valores posibles de un campo.
+- **Clave candidata**: cualquier campo o conjunto que identifica el registro sin repetirse, como el NIF o el número de expediente.
+- **Clave principal**: la candidata elegida. **Clave alternativa**: las demás.
+- **Clave externa o foránea**: campo que contiene la clave principal de otra tabla. Sí puede repetirse y, si se permite, quedar vacía.
+Access es de Microsoft y su motor se llama **ACE** (antes Jet). Todo va en **un solo archivo**: tablas, consultas, formularios, informes, macros y módulos. Eso lo distingue de servidores como SQL Server, donde la base está en el servidor y la aplicación aparte. Se recomienda **dividir la base de datos** cuando la usan varias personas: un archivo con las tablas en la red y otro con la interfaz en cada equipo.
+# La pantalla de Access
+Al iniciar se elige **Base de datos en blanco** o una **plantilla**. A diferencia de Word o Excel, hay que dar **nombre y ubicación antes de empezar**. Al abrir una base puede aparecer la barra amarilla de advertencia: el contenido activo, como macros y código, está deshabilitado hasta que se confía en el archivo.
+- **Panel de navegación**: lista de objetos a la izquierda; **F11** lo muestra u oculta. Puede agruparse por tipo de objeto, por tabla o por fecha.
+- **Fichas**: Archivo, Inicio (vistas, portapapeles, ordenar y filtrar, registros, buscar), **Crear** (todos los objetos), **Datos externos** (importar, vincular, exportar) y **Herramientas de base de datos** (relaciones, macros, analizar, compactar).
+- **Ficha contextual** según el objeto: Diseño de tabla, Diseño de consulta, etc.
+Los objetos se abren con doble clic en su vista predeterminada. Con clic derecho, **Vista Diseño**. No puede haber una tabla y una consulta con el **mismo nombre**.
+# Crear tablas y elegir bien los tipos
+En **Vista Diseño** hay tres columnas: nombre del campo, tipo de datos y descripción, que es opcional y aparece en la barra de estado. Los nombres admiten hasta **64 caracteres** y no pueden contener punto, signo de admiración, acento grave ni corchetes. Una tabla puede tener hasta **255 campos**.
+- **Texto corto**: hasta 255 caracteres. Todo código con el que **no se vaya a calcular**: NIF, teléfono, código postal, matrícula.
+- **Texto largo**: observaciones extensas, con opción de texto enriquecido.
+- **Número**, según el tamaño del campo: **Byte** (0 a 255), **Entero** (de -32.768 a 32.767), **Entero largo** (unos 2.100 millones, positivo o negativo), **Simple** y **Doble** (con decimales) y **Decimal**. Con Entero largo, al escribir 3,7 se guarda **4**: pierde los decimales.
+- **Moneda**: cuatro decimales exactos, evita errores de redondeo.
+- **Autonumeración**: entero largo que Access asigna. Si se borra un registro, su número **no se reutiliza**; los huecos son normales. No sirve como numeración oficial correlativa.
+- **Sí/No**: ocupa un bit; internamente, Sí es **-1** y No es **0**.
+- **Fecha/Hora**; **Hipervínculo**; **Datos adjuntos** (varios archivos en un campo); **Calculado** (resultado de una expresión con campos de la misma tabla).
+- **Asistente para búsquedas**: no es un tipo, sino una ayuda que crea una **lista desplegable** con valores de otra tabla o escritos a mano.
+Cambiar el tipo o reducir el tamaño de un campo con datos puede **eliminar información**: Access avisa.
+# Propiedades de campo con ejemplos
+- **Formato** de una fecha: general, larga, mediana, corta o personalizado como `dd/mm/aaaa`. De un texto: `>` muestra en mayúsculas y `<`, en minúsculas, sin cambiar lo guardado.
+- **Lugares decimales**: cuántos se muestran.
+- **Máscara de entrada** para un NIF: `00000000>L`. Ocho dígitos obligatorios y una letra obligatoria en mayúscula. Para teléfono: `000\ 000\ 000`. Para ocultar lo escrito: `Contraseña`. Carácter **A**, letra o dígito obligatorio; **a**, opcional; **&**, cualquier carácter obligatorio; **#**, dígito, espacio o signo.
+- **Título**: nombre que se muestra en formularios y encabezados. El campo puede llamarse `FecNac` y su título, «Fecha de nacimiento».
+- **Valor predeterminado**: `Fecha()` pone la de hoy en cada registro **nuevo**; no cambia los existentes.
+- **Regla de validación**: `>0`; `"M" O "F" O "X"`; `>=Fecha()`; `Como "46*"`; `Entre #01/01/2026# Y #31/12/2026#`. Si el campo está vacío, la regla no actúa: para obligar a rellenarlo está **Requerido**.
+- **Indexado**: No; Sí **con duplicados**; Sí **sin duplicados**. Un índice acelera búsquedas y ordenaciones, pero ralentiza las altas y modificaciones. La clave principal se indexa siempre **sin duplicados**.
+Diferencia clave: **nulo** significa «no se sabe o no existe»; la **cadena vacía** `""` significa «se sabe que no hay». Un cero es un valor.
+# Trabajar con registros
+En **Vista Hoja de datos**, la última fila, con asterisco, es la del registro **nuevo**. El lápiz indica que se está editando y aún no se ha guardado. **Esc** una vez deshace el campo y dos veces, todo el registro. Los datos se guardan al **cambiar de registro** o cerrar.
+Un registro eliminado **no se recupera** con Deshacer. Si tiene registros relacionados con integridad referencial y sin eliminación en cascada, Access **impide** borrarlo.
+**Ordenar** por varias columnas: deben estar contiguas y manda la de la izquierda. **Filtrar**: por selección, por formulario o con filtro avanzado. El filtro no elimina datos, y puede guardarse como consulta. **Fila de totales** (Inicio, Totales): suma, promedio, cuenta y otras al pie de la hoja. **Inmovilizar y ocultar campos** cambia solo la vista. **Hoja secundaria de datos**: el signo más despliega los registros relacionados.
+# Relaciones e integridad, a fondo
+Para crear una relación, en la ventana Relaciones se **arrastra** la clave principal sobre la clave externa. El extremo del uno se marca con **1** y el de varios, con el símbolo de **infinito**, si se exige integridad referencial.
+Condiciones para exigirla: el campo de la tabla principal es clave o tiene **índice único**; los campos son del **mismo tipo y tamaño**; las tablas están en la misma base; y los datos existentes ya cumplen la regla.
+Tabla Departamentos (1 Personal, 2 Compras) y tabla Empleados con su IdDepto. Con integridad referencial:
+- Añadir un empleado con IdDepto 5: **rechazado**, no existe.
+- Borrar Compras si tiene empleados: **rechazado**, salvo que esté activado **eliminar en cascada**, que borraría también a los empleados.
+- Cambiar el código 2 por 20: **rechazado**, salvo **actualizar en cascada**, que cambia también los empleados.
+- Dejar vacío el IdDepto de un empleado: **permitido**, si el campo no es requerido.
+Eliminar en cascada es potente y peligroso: conviene usarlo solo cuando los registros dependientes no tienen sentido sin el principal, como las líneas de una factura.
+**Uno a uno**: poco frecuente; separa datos opcionales o confidenciales en otra tabla. Access la crea si ambos campos son únicos. **Varios a varios**: alumnos y cursos necesitan la tabla Matrículas, cuya clave puede ser la unión de IdAlumno e IdCurso.
+## Normalizar en tres pasos
+Tabla inicial: Factura 25, cliente Ana, teléfono de Ana, artículos «papel, tóner».
+- **Primera forma normal**: valores **atómicos**. «papel, tóner» se separa en dos filas de detalle.
+- **Segunda**: cada campo depende de **toda** la clave. Si la clave es factura y artículo, el nombre del artículo depende solo del artículo: va a la tabla Artículos.
+- **Tercera**: ningún campo depende de otro que no sea clave. El teléfono depende del cliente, no de la factura: va a Clientes.
+Resultado: Clientes, Facturas, Artículos y Líneas de factura.
+# La cuadrícula de consultas
+En **Vista Diseño**, arriba están las tablas y abajo la cuadrícula con las filas **Campo, Tabla, Orden, Mostrar, Criterios** y **O**. Un campo puede usarse para filtrar sin mostrarse: se desmarca Mostrar. El **asterisco** de la lista añade todos los campos. Si se ponen dos tablas sin relacionarlas, sale el **producto cartesiano**: 50 clientes por 200 facturas dan 10.000 filas sin sentido.
+Una consulta de selección **no guarda datos**: guarda la instrucción, y al ejecutarla muestra la información actual. Si se modifica un dato en su resultado, en general se cambia en la **tabla**.
+## Criterios resueltos
+Tabla Empleados con Nombre, Grupo, Localidad, Sueldo y Alta.
+- De Valencia y grupo C2: `"Valencia"` y `"C2"` en la **misma fila**.
+- De Valencia **o** Alicante: `"Valencia" O "Alicante"`, o `En ("Valencia";"Alicante")`.
+- Que **no** sean de Valencia: `<>"Valencia"` o `Negado "Valencia"`, según la versión. Los que tienen la localidad **vacía no aparecen**, porque nulo no es distinto ni igual: hay que añadir `O Es Nulo`.
+- Nombre que contiene «mar»: `Como "*mar*"`. Segunda letra a: `Como "?a*"`. Empieza por A, B o C: `Como "[A-C]*"`.
+- Sueldo entre 1.500 y 2.000, ambos incluidos: `Entre 1500 Y 2000`. **Entre** incluye los extremos.
+- Alta este año: `Año([Alta])=Año(Fecha())`.
+- Más de cinco años de antigüedad: `<AgregFecha("aaaa";-5;Fecha())`.
+- Que pida la localidad: `[Escriba la localidad:]`. Para que admita parte del texto: `Como "*" & [Texto:] & "*"`.
+## Campos calculados
+`Anual: [Sueldo]*14`. `Completo: [Apellidos] & ", " & [Nombre]`. `Tramo: SiInm([Sueldo]>2000;"Alto";"Normal")`. **SiInm** equivale al SI de Excel. Si un campo es nulo, la suma completa da nulo: `Nz([Extra];0)` lo sustituye por cero. El signo **&** une textos aunque uno sea nulo; el signo más, no.
+# Agrupar y resumir
+Con **Totales** aparece la fila Total. Opciones: **Agrupar por, Suma, Promedio, Mín, Máx, Cuenta, DesvEst, Primero, Último, Expresión** y **Dónde**.
+Sueldo medio por grupo, solo de Valencia, mostrando los que superan 1.800: Grupo, **Agrupar por**; Sueldo, **Promedio**, con criterio `>1800`; Localidad, **Dónde**, con criterio `"Valencia"`. «Dónde» filtra **antes** de agrupar, como WHERE; el criterio del promedio filtra **después**, como HAVING.
+**Referencias cruzadas**: encabezado de fila, Localidad; encabezado de columna, Grupo; valor, Cuenta de empleados. Puede haber **varios encabezados de fila** y solo **uno de columna y uno de valor**.
+**Valores superiores**: propiedad que devuelve los 5, 25 o el 5 % primeros según el orden. **Valores únicos** (DISTINCT) quita repetidos.
+# Consultas de acción paso a paso
+- **Actualizar**: subir un 2 % el sueldo del C2. Campo Sueldo, **Actualizar a** `[Sueldo]*1,02`; Grupo, criterio `"C2"`. Sin criterio, cambiaría **todos**.
+- **Eliminar**: Desde y Dónde. Borra **registros completos**, no campos.
+- **Anexar**: añade a otra tabla; los campos se emparejan por nombre. Se rechazan los que repitan clave.
+- **Crear tabla**: guarda el resultado como tabla nueva, útil para una copia histórica. No hereda clave principal ni la mayoría de propiedades.
+En el panel tienen un icono con signo de admiración. Access avisa del número de registros afectados. Ejecutar dos veces la subida del 2 % la aplica **dos veces**.
+Mal uso frecuente: el botón **Vista** muestra qué registros se verían afectados; **Ejecutar** los cambia. En las de selección, ambos hacen lo mismo.
+# SQL imprescindible
+- `SELECT Nombre, Sueldo FROM Empleados WHERE Grupo="C2" ORDER BY Sueldo DESC;`
+- `SELECT Grupo, Avg(Sueldo) AS Media FROM Empleados GROUP BY Grupo HAVING Avg(Sueldo)>1800;`
+- `UPDATE Empleados SET Sueldo=Sueldo*1.02 WHERE Grupo="C2";` En SQL el decimal es el **punto**.
+- `DELETE FROM Empleados WHERE Baja=True;`
+- `INSERT INTO Historico SELECT * FROM Empleados WHERE Baja=True;`
+- **Unión**: `SELECT Nombre FROM Clientes UNION SELECT Nombre FROM Proveedores;` Une filas, con el mismo número de campos, y quita repetidos; con **UNION ALL**, no los quita. Solo puede escribirse en vista SQL.
+En SQL las fechas entre almohadillas se interpretan en orden **mes, día, año**, aunque la cuadrícula use el formato español.
+# Formularios: piezas y usos
+Secciones: **encabezado del formulario, encabezado de página, detalle, pie de página y pie del formulario**. Vistas: **Formulario** (usar), **Presentación** (ajustar viendo datos) y **Diseño** (control completo).
+Controles: etiqueta, **cuadro de texto**, casilla, grupo de opciones, **cuadro combinado** (lista más escritura), cuadro de lista, botón, ficha, imagen, subformulario. Las propiedades **Bloqueado** y **Activado** impiden cambiar el dato; «Activado: No» impide además entrar en él. **Entrada de datos: Sí** abre el formulario vacío, solo para añadir. **Permitir eliminación: No** evita borrados.
+**Orden de tabulación**: recorrido con la tecla Tab. Un cuadro calculado lleva `=[Precio]*[Cantidad]` como origen del control y no se puede editar. El subformulario se enlaza por **Vincular campos principales y secundarios**.
+# Informes: diseñar uno completo
+Listado de facturas por cliente, con total de cada uno y total general.
+- Origen: consulta con cliente, número, fecha e importe.
+- **Agrupar y ordenar**: agrupar por Cliente, ordenar por Fecha.
+- **Encabezado de grupo**: nombre del cliente. **Detalle**: número, fecha, importe.
+- **Pie de grupo**: `=Suma([Importe])`. **Pie del informe**: la misma expresión, que ahora suma todo. En **pie de página** esa suma **da error**: es la trampa típica.
+- **Suma continua**: acumula por grupo o en todo el informe. Sirve también para numerar filas, con origen `=1`.
+- **Mantener junto** evita que un grupo se parta; **Forzar nueva página** pone cada cliente en la suya.
+Se exporta a PDF, Excel o Word. El **asistente para etiquetas** crea etiquetas postales. En un informe no se modifican los datos.
+# Datos externos, macros y mantenimiento
+**Importar** crea una **copia** en Access; **vincular** deja los datos en su origen y muestra los cambios. Una tabla vinculada a Excel es de **solo lectura**. Se puede exportar a Excel, texto, PDF, XML u otra base. En la convocatoria de 2026, la importación, vinculación y exportación han salido del programa del C2: ten la idea, sin profundizar.
+Una **macro** encadena acciones: abrir formulario, ejecutar consulta, mostrar mensaje. La macro llamada **AutoExec** se ejecuta al abrir la base; mantener pulsada **Mayús** al abrirla lo evita. Los **módulos** contienen VBA.
+Mantenimiento: **Compactar y reparar**; copia de seguridad con Guardar como; **Documentador**, que imprime la estructura; **Analizar tabla**, que propone normalizar. Un archivo cerca de **2 GB** debe dividirse o pasar a un servidor. **Cifrar con contraseña** exige abrir en modo **exclusivo**, desde la flecha del botón Abrir.
+# Ejercicio final con solución
+Un centro presta portátiles. ¿Qué tablas hacen falta? **Portátiles** (IdPortátil, Modelo, NumSerie único), **Personas** (IdPersona, NIF único, Nombre, Unidad) y **Préstamos** (IdPréstamo, IdPortátil, IdPersona, Salida, Devolución).
+- ¿Qué portátiles están fuera? Préstamos con Devolución `Es Nulo`.
+- ¿Quién ha tenido más de tres? Totales: agrupar por persona, Cuenta de IdPréstamo, criterio `>3`.
+- ¿Cómo impedir una devolución anterior a la salida? Regla de validación **de tabla**, porque compara dos campos.
+- ¿Y prestar uno que ya está fuera? No basta una regla de campo: se resuelve mostrando en el cuadro combinado solo los **disponibles**, mediante una consulta.
+- ¿Por qué no guardar «días de préstamo»? Porque se **calcula** a partir de las fechas; guardarlo crearía datos que pueden contradecirse.
+> Entre incluye los dos extremos.
+> Distinto de «Valencia» no devuelve los registros con el campo vacío.
+> Dónde filtra antes de agrupar; el criterio de un total, después.
+> Una suma en el pie de página de un informe da error: va en el pie de grupo o de informe.
+> Autonumeración no reutiliza números borrados.
+> Sí vale -1 y No vale 0.
+> Importar copia; vincular, no.

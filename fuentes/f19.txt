@@ -1,0 +1,171 @@
+@@ lcsp
+# Última comprobación
+Antes de enviar un pliego, lee en voz alta el objeto, los criterios y las penalidades. Si dos personas los entienden de forma distinta, los licitadores también lo harán.
+@@ conv
+# Errores que anulan o debilitan un convenio
+**Falta de competencia**: firma quien no puede. **Objeto contractual** encubierto. **Ausencia de crédito** para las aportaciones. **Duración** excesiva. **Prórroga** acordada cuando ya había vencido. **Inscripción** olvidada en un convenio estatal. **Titularidad** de la competencia cedida como si fuera propia.
+Un control sencillo antes de la firma evita casi todos: una lista de siete preguntas, contestada por el área promotora y revisada por el servicio jurídico. Y un segundo control, seis meses antes del vencimiento, avisa a tiempo de decidir si se prorroga, se sustituye o se liquida. Un registro informático de convenios que solo guarde el PDF firmado no ayuda; debe conservar **fechas, aportaciones, responsables y avisos**.
+Por último, distingue publicidad de eficacia: la inscripción en el registro estatal determina la segunda y la publicación en el BOE cumple la primera.
+@@ eco
+# Tres comparaciones que ordenan el tema
+**Crecimiento y desarrollo.** Crecer es producir más; desarrollarse implica mejorar salud, educación, instituciones, igualdad y sostenibilidad. Puede haber lo primero sin lo segundo.
+**Competitividad y salarios bajos.** Se puede competir por precio, reduciendo costes, o por valor, ofreciendo calidad, diseño, tecnología o servicio. La primera vía tiene un límite, porque siempre habrá alguien más barato. La segunda exige formación, inversión y confianza institucional.
+**Coyuntura y estructura.** Un trimestre malo es coyuntura; una baja productividad mantenida durante décadas es estructura. Las medidas también son distintas: una ayuda temporal frente a una caída del consumo, o reformas educativas, energéticas y administrativas frente a un problema de fondo.
+Si en el desarrollo escrito colocas cada dato en su comparación, el tribunal entenderá el razonamiento aunque alguna cifra haya cambiado desde que estudiaste.
+@@ demo
+# Tres comparaciones que ordenan el tema
+**Igualdad formal y material.** La primera prohíbe discriminar; la segunda obliga a remover obstáculos para que la igualdad sea real, según el artículo 9.2 de la Constitución.
+**Activo e inactivo.** Quien estudia a tiempo completo y no busca empleo no está en paro: es población inactiva.
+**Flujo y saldo.** Puede haber un millón de contratos firmados en un mes y solo treinta mil personas más trabajando. El primero es un flujo; el segundo, una variación del saldo. Confundirlos lleva a titulares llamativos y conclusiones falsas. Lo mismo ocurre con las altas y las bajas en la Seguridad Social.
+@@ direc
+# Tres comparaciones que ordenan el tema
+**Gestionar y liderar.** Gestionar es ordenar recursos para cumplir lo previsto; liderar es lograr que las personas quieran avanzar hacia un cambio. Un servicio necesita ambas capacidades, aunque no siempre en la misma persona.
+**Urgente e importante.** Lo urgente exige actuar pronto; lo importante contribuye a la finalidad. La matriz de **Eisenhower** propone hacer lo urgente e importante, planificar lo importante no urgente, delegar lo urgente poco importante y eliminar el resto. Los equipos que solo atienden incidencias nunca encuentran tiempo para reducirlas.
+**Transacción y transformación.** El liderazgo transaccional intercambia esfuerzo por recompensa; el transformacional aporta visión, inspira, estimula ideas y atiende a cada persona. Las investigaciones muestran que se complementan: nadie se entusiasma con una visión si la nómina falla o las reglas cambian cada semana.
+**Mediación, conciliación y arbitraje.** En la mediación, una tercera persona facilita el diálogo; en la conciliación puede proponer; en el arbitraje, decide.
+@@ calid
+# Ejercicio de indicadores
+Una unidad recibe 1.200 solicitudes al mes. Resuelve 1.080. Tiene 40 recursos, de los que se estiman 12. Dispone de 9 personas.
+**Tasa de resolución**: 1.080 / 1.200 = **90 %**. La cartera pendiente crece en 120 expedientes cada mes; en un año serán 1.440 más. **Productividad aparente**: 120 resoluciones por persona. **Litigiosidad**: 40 / 1.080 = 3,7 %. **Recursos estimados**: 12 / 40 = 30 %, señal de que conviene revisar criterios o motivación.
+Para no acumular, hacen falta 10 personas con el mismo método, o elevar la productividad de 120 a 134 resoluciones: un **11 %** más. Si se logra que una de cada cinco solicitudes se resuelva de forma automatizada por ser reglada, desaparecen 240 casos de la carga manual y el equipo actual puede empezar a reducir el atraso.
+La interpretación importa más que la división. Un aumento de productividad acompañado de un 45 % de recursos estimados no sería una mejora, sino un traslado del trabajo a otra unidad y del perjuicio a la ciudadanía.
+Qué mostrarías a la dirección: evolución de doce meses, antigüedad de lo pendiente, motivos de estimación de los recursos y propuesta con coste. Qué evitarías: un semáforo sin explicación o una clasificación de personas por número de expedientes.
+@@ mercado
+# Contratos entre innovación y ayuda pública
+Una empresa emergente ofrece a un hospital público un sistema para reducir citas perdidas. El hospital puede actuar de varias formas, y cada una tiene un régimen propio.
+Si **compra** una licencia ya disponible, aplica la legislación de contratos. Si quiere que se **desarrolle** algo que no existe, puede estudiar la compra precomercial o la asociación para la innovación. Si solo desea **probar** durante tres meses sin coste, debe evitar que la prueba dé ventaja a esa empresa en una licitación posterior: conviene convocar públicamente el ensayo, abrirlo a más participantes y publicar los resultados. Si la Administración pretende **ayudar** a la empresa a crecer, corresponde una subvención con concurrencia, no un contrato artificial.
+Cuatro caminos, una misma idea de fondo: la figura depende de la finalidad, y la **igualdad de acceso** se protege en todas.
+**Espacio controlado de pruebas**: la empresa prueba una innovación bajo supervisión y con reglas adaptadas durante un tiempo limitado. Existe en el ámbito financiero desde la Ley 7/2020, y la normativa europea de inteligencia artificial obliga a los Estados a contar con espacios de este tipo. No es una zona sin ley: hay límites, seguimiento, protección de participantes y un final previsto.
+# Propiedad intelectual e industrial para emprender
+**Patente**: protege una invención nueva, con actividad inventiva y aplicación industrial, durante veinte años desde la solicitud. **Modelo de utilidad**: invención de menor alcance, diez años. **Diseño industrial**: apariencia del producto, en periodos de cinco años hasta un máximo de veinticinco. **Marca**: signo distintivo, diez años renovables de forma indefinida. Se tramitan ante la **Oficina Española de Patentes y Marcas** o por vías europeas e internacionales.
+Los **programas de ordenador** se protegen principalmente mediante **derechos de autor**, sin necesidad de registro. El programa «como tal» no es patentable, aunque sí puede serlo una invención que utiliza software para resolver un problema técnico. La base de datos cuenta, además, con un derecho específico sobre la inversión sustancial realizada.
+**Secreto empresarial**: información valiosa que se mantiene protegida con medidas razonables. No caduca mientras siga siendo secreta, y se pierde si se divulga. Publicar en una feria antes de solicitar una patente puede destruir la novedad.
+Si quien programa es una persona **asalariada**, los derechos de explotación del programa creado en el ejercicio de sus funciones corresponden, salvo pacto, a la empresa. Si es una persona colaboradora externa, conviene firmar la cesión por escrito. Muchos proyectos descubren este detalle cuando aparece una inversora y pide la documentación.
+@@ norma
+# La evaluación de productos y servicios de ciberseguridad
+Los **Criterios Comunes**, ISO/IEC 15408, permiten evaluar la seguridad de un producto. Conceptos: el **objeto de evaluación** es el producto o parte que se examina; el **perfil de protección** describe requisitos para un tipo de producto, con independencia del fabricante; la **declaración de seguridad** concreta los del producto evaluado; los **niveles de garantía**, de EAL1 a EAL7, indican la profundidad del examen.
+Un nivel EAL4 no significa «más seguro» que un EAL2 sin más: significa que se ha comprobado con más rigor **lo que declara** cada uno. Si la declaración omite la función que te preocupa, el certificado no dice nada sobre ella. Por eso hay que leerla.
+En España, el **Organismo de Certificación** del Centro Criptológico Nacional emite certificados y mantiene el catálogo **CPSTIC** de productos y servicios de seguridad de las tecnologías de la información. La metodología **LINCE** ofrece una evaluación más breve, pensada para productos de criticidad media o baja.
+A escala europea, el **Reglamento de Ciberseguridad**, (UE) 2019/881, creó un marco de esquemas de certificación con tres niveles: básico, sustancial y elevado. El primero en aprobarse fue **EUCC**, basado en los Criterios Comunes. Los servicios en la nube y otros ámbitos cuentan con trabajos propios, por lo que conviene comprobar su estado antes de citarlos.
+# Un caso de compra: cuatro ofertas, cuatro sellos
+Una entidad necesita un cortafuegos para un sistema de categoría alta. La oferta A presenta un certificado ISO 27001 de la empresa. La B, un producto incluido en el catálogo CPSTIC. La C, un informe de laboratorio sin acreditar. La D, una declaración propia de cumplimiento.
+La A demuestra que la empresa gestiona su seguridad, no que el producto sirva. La B responde directamente a la necesidad si la versión y la configuración coinciden con las evaluadas. La C puede contener información útil, pero carece del respaldo exigido. La D es una afirmación de parte.
+La conclusión no es que la A deba quedar excluida automáticamente, sino que cada documento acredita algo distinto. El pliego debe pedir lo que necesita: solvencia para la empresa, certificación para el producto y configuración segura para la implantación. Mezclar los tres planos es la causa de muchos recursos.
+Queda una cuestión: la certificación pertenece a una **versión**. Cuando el fabricante publica una actualización de seguridad, puede aparecer una tensión entre mantener la versión evaluada y corregir un fallo. Lo razonable es aplicar el parche, documentarlo y seguir el procedimiento de mantenimiento del certificado. Dejar abierta una vulnerabilidad conocida para conservar un sello sería una mala lectura de la norma.
+# Coste y beneficio de certificar
+Certificar un sistema de gestión para 60 personas puede exigir 400 horas internas, 9.000 € de asesoramiento y 6.000 de auditoría inicial, además de seguimiento anual. Se justifica si lo pide el mercado, si reduce incidentes o si ordena una actividad crítica. No se justifica para decorar la entrada.
+Alternativa: adoptar la norma como guía y no certificarse. Se obtiene buena parte del valor organizativo, aunque sin la confianza de un tercero. En la Administración, la certificación del ENS no es opcional para las categorías media y alta: en esos casos, el análisis de coste sirve para planificar, no para decidir si se cumple.
+@@ elearn
+# Accesibilidad y diseño universal para el aprendizaje
+El **diseño universal para el aprendizaje** propone tres principios: ofrecer varias formas de **representar** la información, varias formas de **acción y expresión**, y varias formas de **implicación**. En la práctica, una persona puede leer, escuchar o ver un ejemplo; puede responder por escrito, de palabra o resolviendo un caso; y puede elegir un supuesto relacionado con su puesto.
+No se trata de preparar un curso distinto para cada cual. Se trata de prever la diversidad desde el principio, porque adaptar después cuesta más. Un vídeo con subtítulos beneficia a personas sordas, y también a quien estudia en un tren o no domina el idioma.
+Lista mínima antes de publicar: navegación completa con teclado; contraste suficiente; textos alternativos; subtítulos corregidos, no solo automáticos; documentos etiquetados; tiempos ampliables; instrucciones claras; y un canal para pedir ayuda que responda antes de que termine el plazo.
+# Caso práctico: el curso que nadie termina
+Un organismo ofrece un curso obligatorio de protección de datos de seis horas. A los dos meses lo ha terminado el 31 %. La dirección propone enviar recordatorios diarios.
+**Datos.** El 72 % empieza. El abandono se concentra en el segundo módulo, un vídeo de 55 minutos sobre historia normativa. Quienes lo superan casi siempre acaban. En la encuesta, la frase más repetida es «no tiene que ver con mi trabajo».
+**Rediseño.** Se reduce a 90 minutos con un núcleo común de 30 y tres itinerarios: atención al público, gestión de expedientes y tecnología. La historia normativa pasa a una lectura voluntaria. Cada módulo empieza con una decisión real: una llamada en la que alguien pide datos de su hermano, un correo enviado a la persona equivocada o una copia de seguridad con información de salud.
+**Organización.** Cada jefatura reserva dos horas en la agenda del equipo. Se permite acreditar conocimientos previos mediante una prueba, y así una experta no pierde el tiempo.
+**Resultado.** A las seis semanas termina el 86 %. Las consultas al delegado de protección de datos aumentan un 40 %, lo que al principio parece malo y es una buena señal: la gente detecta dudas que antes no veía. Los envíos erróneos bajan de once a cuatro por trimestre.
+Lo que enseña este caso: el recordatorio diario habría perseguido a las personas por un defecto del curso. Antes de insistir, conviene mirar en qué punto se marchan y por qué.
+# Derechos de autor en los materiales
+Crear un curso no autoriza a copiar cualquier imagen de Internet. Se puede utilizar material propio, contratado, de dominio público o con una licencia que lo permita. **Creative Commons** ofrece combinaciones: reconocimiento, compartir igual, sin uso comercial y sin obra derivada. Una fotografía «sin obra derivada» no puede recortarse y modificarse para componer otra.
+El límite legal de **ilustración para la enseñanza** permite ciertos usos de fragmentos en centros educativos reconocidos, con condiciones; no cubre automáticamente la formación interna de cualquier organización. Citar exige fragmento, finalidad de análisis o comentario, y mención de la autoría. En caso de duda, enlazar a la fuente suele ser mejor que copiar.
+@@ sig
+# Posicionamiento por satélite, de la señal al mapa
+Un receptor mide cuánto tarda en llegar la señal de varios satélites. Cada distancia define una esfera; la intersección de varias da la posición. Hacen falta al menos **cuatro** satélites, porque hay cuatro incógnitas: tres coordenadas y el error del reloj del receptor. Un microsegundo de error equivale a unos **300 metros**, de ahí que el tiempo sea el corazón del sistema.
+Fuentes de error: atmósfera, rebotes en edificios, geometría de los satélites y calidad del receptor. La **dilución de la precisión** (DOP) indica cómo influye la geometría: un valor de 1 o 2 es bueno, y uno superior a 6, deficiente.
+Correcciones: **EGNOS**, sistema europeo de aumentación, mejora la exactitud y la integridad; el posicionamiento **RTK** utiliza una estación de referencia y alcanza centímetros; las redes de estaciones permanentes del IGN y de las comunidades ofrecen correcciones en tiempo real. **Galileo**, el sistema europeo, es de control civil y ofrece un servicio de alta precisión.
+Aplicación: el inventario de farolas admite un error de uno o dos metros; la canalización de gas, no. Elegir un receptor de 8.000 € para lo primero es un gasto innecesario, y usar un móvil para lo segundo, una imprudencia.
+# Análisis multicriterio con pesos justificados
+Se comparan tres emplazamientos para un punto limpio. Criterios y pesos: accesibilidad, 40 %; distancia a viviendas, 30 %; coste, 20 %; impacto visual, 10 %. Puntuaciones de 0 a 10. A: 8, 5, 6 y 7. B: 6, 9, 7 y 5. C: 9, 3, 8 y 6.
+A = 3,2 + 1,5 + 1,2 + 0,7 = **6,6**. B = 2,4 + 2,7 + 1,4 + 0,5 = **7,0**. C = 3,6 + 0,9 + 1,6 + 0,6 = **6,7**. Gana B. Si la accesibilidad pesara el 50 % y la distancia a viviendas el 20, se obtendría A, 6,9; B, 6,7; y C, 7,3. **Cambia el orden** y gana C.
+Este resultado no invalida el método: muestra que la decisión depende de prioridades sociales. Lo correcto es publicar los pesos, explicar quién los fijó, mostrar la sensibilidad y descartar antes las opciones que incumplen una condición obligatoria. Una puntuación alta no compensa una ilegalidad.
+# Datos geográficos y emergencias
+Durante una inundación, el mapa cambia cada hora. Se combinan previsiones meteorológicas, caudales, cartografía de zonas inundables, carreteras cortadas, centros sensibles y avisos ciudadanos. Cada capa muestra su **hora de actualización**; una carretera marcada como abierta hace nueve horas puede ser peligrosa.
+El **Sistema Nacional de Cartografía de Zonas Inundables** ofrece mapas de peligrosidad y de riesgo para distintos periodos de retorno. Un **periodo de retorno** de 100 años no significa que ocurra una vez por siglo, sino que cada año existe una probabilidad del 1 %. En treinta años, la probabilidad de que suceda al menos una vez es 1 − 0,99³⁰ = **26 %**. Explicarlo bien evita que alguien se sienta a salvo «porque ya pasó hace poco».
+**Copernicus** dispone de un servicio de gestión de emergencias que elabora mapas rápidos a petición de las autoridades. El radar permite ver agua bajo las nubes, aunque en zonas urbanas densas los rebotes complican la interpretación.
+Diseño del visor: funcionar con mala conexión, letra grande, pocas capas, impresión en papel y datos descargados de antemano. En una emergencia, un mapa sencillo y fiable vale más que veinte capas espectaculares.
+# Sensores, dimensión temporal y tres dimensiones
+Un objeto geográfico cambia: una parcela se divide, una calle cambia de nombre, un autobús se mueve. Guardar solo el estado actual impide responder «¿cómo era en 2019?». Se añaden fechas de validez y se conserva el historial. Para trayectorias, cada posición lleva hora, y se simplifica sin perder paradas relevantes.
+**SensorThings API**, del OGC, organiza sensores, observaciones y ubicaciones. **CityGML** describe ciudades en tres dimensiones con niveles de detalle, desde un volumen sencillo hasta interiores; **3D Tiles** facilita visualizarlas en la web. Un modelo tridimensional es útil para sombras, ruido o visibilidad; para saber cuántas farolas hay, una tabla basta.
+La **integración con BIM** une el detalle constructivo del edificio con su contexto territorial. Exige convertir coordenadas, escalas y significados: una pared para una arquitecta y un edificio para una urbanista no son la misma entidad.
+@@ ecom
+# Posicionamiento y publicidad digital
+**SEO**: mejorar la presencia en resultados no pagados mediante contenido útil, estructura, velocidad, enlaces y datos estructurados. **SEM**: anuncios en buscadores, habitualmente con pago por clic y subasta. **CPM**: coste por mil impresiones. **CPC**: coste por clic. **CPA**: coste por acción. **ROAS**: ingresos atribuidos entre gasto publicitario.
+Campaña de 1.200 €, 1.500 clics, 45 ventas y 3.150 € de ingresos: CPC, 0,80 €; conversión, 3 %; CPA, 26,67 €; ROAS, 2,63. Con un margen bruto del 35 %, la venta deja 1.102 € y la campaña pierde 98. El ROAS parecía bueno porque no descuenta el coste del producto.
+**Atribución**: si una persona ve un anuncio, vuelve desde un correo y compra tras una búsqueda, ¿a quién se le asigna la venta? El modelo de último clic premia a la búsqueda; otros reparten. Ninguno demuestra **causalidad**. Para eso se compara un grupo que ve el anuncio con otro equivalente que no lo ve.
+# Accesibilidad y protección de quien compra
+La **Ley 11/2023** transpone la Directiva europea de accesibilidad y alcanza a los servicios de comercio electrónico destinados a consumidores desde el **28 de junio de 2025**, con excepciones para microempresas que prestan servicios. Obliga a que información, identificación, pago y contratación puedan utilizarse con productos de apoyo.
+Un proceso de compra con teclado revela defectos en minutos: menús que solo se abren con el ratón, errores señalados únicamente en rojo, ventanas que atrapan el foco o un temporizador que borra el carrito. Corregirlos beneficia a toda la clientela.
+**Reclamar**: servicio de atención de la tienda, hoja de reclamaciones, arbitraje de consumo si la empresa está adherida, organismos de consumo y vía judicial. En compras transfronterizas, el **Centro Europeo del Consumidor** orienta. La antigua plataforma europea de resolución de litigios en línea dejó de funcionar en **julio de 2025**, por lo que ya no debe mantenerse su enlace en los avisos legales.
+# Repaso con un pedido real
+Una persona compra dos libros por 38 €. Recibe confirmación y factura. Un ejemplar llega dañado. No está desistiendo: reclama por **falta de conformidad**, y tiene derecho a la reparación o sustitución sin coste. Si hubiera cambiado de opinión sobre un libro en buen estado, ejercería el **desistimiento** y podría tener que pagar el envío de vuelta, si se le informó.
+Distinguir esas dos situaciones en el sistema evita cobrar portes a quien recibió un producto defectuoso. Es una regla jurídica convertida en una simple bifurcación del formulario.
+@@ img
+# Gestión de un servicio de digitalización
+**Digitalización de sustitución**: el documento electrónico reemplaza al papel en la tramitación. **De conservación**: protege un original frágil al evitar su manejo. **De difusión**: acerca el contenido al público. Cada una tiene parámetros distintos, y un error frecuente consiste en aplicar los de difusión a un fondo histórico y tener que repetir el trabajo.
+La **Norma Técnica de Interoperabilidad de Digitalización** exige, entre otras condiciones, una resolución mínima de **200 píxeles por pulgada**, fidelidad al original, metadatos y formatos admitidos. Una copia auténtica necesita, además, una actuación competente y firma o sello.
+Equipos: escáner de alimentación automática para hojas en buen estado; **cenital** para libros y documentos delicados, sin forzar la encuadernación; de gran formato para planos; y de microfilm. La iluminación debe evitar calor y radiación ultravioleta en fondos antiguos.
+**Metadatos**: descriptivos (qué es), administrativos (derechos y procedencia), técnicos (cómo se capturó) y estructurales (orden de páginas). Un fondo de 80.000 imágenes sin metadatos estructurales es un montón de fotografías, no una colección de expedientes.
+# Reconocimiento facial y normativa europea
+El Reglamento de IA prohíbe, entre otras prácticas, crear bases de reconocimiento facial mediante extracción **no selectiva** de imágenes de Internet o de cámaras. Prohíbe también, con excepciones tasadas y garantías, la identificación biométrica remota **en tiempo real** en espacios públicos con fines policiales. La **verificación** de que una persona es quien dice ser, como al desbloquear un teléfono, queda fuera del concepto de identificación remota.
+Hay diferencias que el tribunal espera ver: **verificar** compara con una única plantilla; **identificar** busca entre muchas; **categorizar** asigna a un grupo; **reconocer emociones** pretende inferir estados. El riesgo y la regulación cambian en cada caso.
+Para un control de acceso en un edificio público, la secuencia de análisis es: finalidad, necesidad, alternativas menos intrusivas, base jurídica, excepción para datos especiales, evaluación de impacto, seguridad y opción equivalente. Si una tarjeta con código cumple el objetivo, la biometría difícilmente superará el juicio de **necesidad**.
+Los errores pueden ser mayores en ciertos grupos si los datos de entrenamiento no los representan. Una tasa media de error del 1 % puede esconder un 0,3 % en un grupo y un 4 % en otro. Siempre debe pedirse el resultado **desglosado**.
+# Repaso con un expediente real
+Entra un contrato en papel de 14 páginas con sello en seco. Se digitaliza a 300 ppp en color, porque el sello apenas se distingue en blanco y negro. El OCR lee el texto, extrae fechas e importes y propone una clasificación. Una persona revisa el importe, porque la confianza es baja. Se añaden metadatos, se firma la copia y se devuelve el original. En cada paso, la tecnología **propone** y el procedimiento **garantiza**.
+@@ chain
+# Seguridad y custodia de claves
+En una red de este tipo, quien controla la clave controla el activo o la identidad. Perderla equivale a perder el acceso. Opciones: **custodia propia**, con cartera física y copia de la frase de recuperación; **custodia por terceros**, más cómoda y con riesgo de quiebra o robo; **firma múltiple**, que exige, por ejemplo, dos de tres claves; y **computación multiparte**, que reparte la capacidad de firmar sin reunir nunca la clave completa.
+Para una Administración, la clave no puede depender de una persona. Se utilizan módulos criptográficos, dos responsables, un procedimiento de sustitución, copias protegidas y un ensayo de recuperación. La jubilación de quien guardaba una contraseña no puede detener la verificación de títulos.
+**Frase de recuperación**: normalmente 12 o 24 palabras que permiten regenerar las claves. Quien la conoce tiene acceso total. Pedirla por correo o teléfono es siempre una estafa.
+# Interoperar entre redes y con el mundo real
+Dos redes no se entienden por naturaleza. Un **puente** bloquea un activo en una y emite su representación en otra. Si la custodia falla, la representación pierde respaldo. Los **oráculos** introducen datos externos: cotizaciones, resultados o temperaturas. Pueden combinar varias fuentes y penalizar a quien miente, pero siempre añaden un supuesto de confianza.
+Es útil dibujar dos líneas en cualquier proyecto: qué garantiza la red y qué garantiza alguien fuera de ella. En una cadena alimentaria, la red garantiza que nadie cambió la anotación «temperatura, 4 grados»; que el termómetro estuviera calibrado y dentro del camión lo garantiza otra persona.
+# Repaso con un caso resuelto
+Un consorcio de ocho ayuntamientos quiere compartir el padrón mediante una cadena de bloques. **Análisis**: hay datos personales de toda la población; existe una autoridad que coordina los padrones, el INE; cada ayuntamiento es responsable de su registro; los datos se corrigen a diario; y ya existe un servicio de intercambio.
+**Conclusión**: no procede. La inmutabilidad choca con la rectificación, la replicación contradice la minimización y no falta un intermediario de confianza. Mejor mejorar la calidad del dato y usar los servicios de verificación existentes, con registro de accesos firmado.
+Si el mismo consorcio quisiera demostrar a terceros que las actas de sus plenos no se han modificado, podría sellar cada mes la raíz de Merkle de todas ellas. Sería una aplicación proporcionada y sin datos personales, aunque un sello de tiempo cualificado también la resolvería. Presentar **ambas opciones** y explicar cuándo se elegiría cada una es la mejor manera de terminar este tema.
+@@ telecom
+# Cierre con un cuadro de decisiones
+Ante cualquier supuesto, clasifica primero el asunto. Si trata de **precio o acceso mayorista entre operadores**, piensa en la CNMC. Si trata de una **antena o una frecuencia**, en el ministerio y, para la obra, en el ayuntamiento. Si trata de una **factura o una baja**, en el operador y después en la Oficina de Atención al Usuario. Si trata de **datos personales**, en la AEPD. Si trata de un **acuerdo entre competidores**, otra vez en la CNMC, ahora como autoridad de competencia.
+Después, identifica el título jurídico: notificación al Registro para prestar servicios, título habilitante para el espectro, derecho de ocupación para desplegar y contrato con el usuario final. Una misma empresa puede necesitar los cuatro. Por último, pregunta qué interés se protege: competencia, cobertura, seguridad, consumo o privacidad. Con esas tres decisiones, el artículo concreto se encuentra con facilidad y la respuesta queda ordenada.
+Ejemplo: una operadora comunica una subida de tres euros. El usuario recibe el aviso con un mes de antelación y no la acepta. Puede marcharse sin penalización, aunque tenga permanencia, si se trata de una modificación contractual de las que dan ese derecho; la situación cambia cuando el contrato ya preveía de forma clara esa actualización. La respuesta depende, por tanto, de leer la cláusula y no de una regla memorizada a medias.
+@@ conv
+Un último consejo para el examen: si dudas entre dos figuras, explica por qué descartas la otra. Ese razonamiento puntúa.
+@@ eco
+Un último consejo: relaciona siempre la política con quién tiene la **competencia** para aplicarla. La monetaria es europea; la fiscal, compartida entre niveles; la industrial, repartida entre Estado y comunidades.
+@@ demo
+La serie temporal, no el dato aislado, muestra la tendencia.
+@@ direc
+La autoridad se ejerce; la confianza se construye con hechos repetidos.
+@@ calid
+# Consejo de examen
+Cuando el enunciado describa una queja, no propongas solo contestarla. Pregunta cuántas hay iguales, qué las provoca y quién puede cambiarlo. Pasar del **caso** a la **causa** es lo que diferencia la atención al público de la gestión de la calidad, y es lo que el tribunal busca en un supuesto práctico de esta materia.
+@@ mercado
+# Consejo de examen
+Ante una restricción a una actividad económica, sigue siempre el mismo orden. Primero, identifica **quién** la impone y con qué norma. Segundo, qué **razón de interés general** invoca. Tercero, si la medida es adecuada para protegerla. Cuarto, si existe otra **menos restrictiva** con el mismo efecto. Quinto, qué vía tiene la empresa: recurso, Secretaría para la Unidad de Mercado o CNMC.
+Si el supuesto trata de una ayuda, cambia las preguntas: qué fallo de mercado corrige, si selecciona beneficiarios de forma objetiva, si respeta los límites europeos, si se acumula con otras y cómo se medirá el resultado. Con esas dos listas se contesta la mayoría de los enunciados de este tema sin necesidad de memorizar la ley completa.
+@@ norma
+# Consejo de examen
+Si el enunciado cita una norma, comprueba cuatro cosas antes de contestar: si es **obligatoria** o voluntaria, qué **objeto** cubre (producto, persona, sistema o servicio), qué **edición** y quién ha **evaluado** el cumplimiento. Con frecuencia, la pregunta trampa ofrece un certificado auténtico que demuestra algo distinto de lo que se pide. Señalar esa diferencia con educación y precisión vale más que recitar códigos, porque refleja lo que de verdad hace una persona responsable de un contrato público.
+Y no olvides la fórmula «o equivalente» cuando un pliego menciona una norma o una marca: sin ella, se cierra la puerta a soluciones igual de válidas.
+@@ elearn
+# Consejo de examen
+Si el supuesto pide «implantar una plataforma», reserva la mitad de la respuesta para lo que no es tecnología: diagnóstico, diseño de contenidos, tutoría, tiempo de trabajo, accesibilidad y evaluación. La otra mitad puede tratar arquitectura, integración, seguridad y capacidad. Las respuestas que solo dibujan servidores suelen olvidar para qué existe el sistema: que alguien haga **mejor** su trabajo al día siguiente.
+@@ sig
+# Consejo de examen
+En un supuesto con mapas, escribe al principio cinco datos: **sistema de referencia**, escala o precisión, fuente, fecha y licencia. Después, el modelo de datos, las operaciones y la forma de publicación. Cierra con dos avisos: qué **no** puede concluirse del mapa y qué información personal podría revelar.
+Si se pide una arquitectura, bastan cuatro piezas bien explicadas: base de datos espacial, servidor de servicios OGC, caché de teselas y visor accesible. Añade el catálogo de metadatos y el procedimiento de actualización, porque son los dos elementos que más se olvidan. Por último, indica cómo se integrará con el expediente: muchas decisiones administrativas necesitan guardar el mapa **tal como era** el día en que se resolvió, y no como se vea hoy.
+@@ ecom
+Un último consejo: distingue siempre el momento de **contratar**, el de **pagar** y el de **entregar**. Cada uno tiene normas, riesgos y pruebas propias.
+@@ chain
+Un último consejo: define la tecnología en tres líneas, dedica el grueso a **cuándo conviene** y termina con las alternativas. Es la estructura que mejor demuestra criterio.
+@@ norma
+Regla final: lee el **alcance** antes que el logotipo.
+@@ elearn
+Regla final: si no puedes describir qué hará distinto la persona después del curso, todavía no tienes un objetivo de aprendizaje.
+@@ sig
+Regla final: un mapa bonito con datos antiguos resulta más peligroso que una tabla fea, reciente y bien explicada.
+@@ chain
+Regla final: primero la necesidad, después la tecnología.

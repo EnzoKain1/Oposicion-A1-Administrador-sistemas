@@ -1,0 +1,256 @@
+@@ pj
+# Seguir un asunto de principio a fin
+**Civil.** Una vecina reclama 9.000 € a una empresa de reformas. Antes de demandar debe intentar un **medio adecuado de solución de controversias**, como la mediación o una oferta vinculante, porque la LO 1/2025 lo exige en general en lo civil. Si no hay acuerdo, demanda ante el tribunal de instancia, sección civil. Por la cuantía, no superior a 15.000 €, sigue el juicio **verbal**. La sentencia se recurre en **apelación** ante la Audiencia Provincial; la **casación** llega al Supremo solo si hay interés casacional.
+**Penal.** Un robo con fuerza. La sección de **instrucción** investiga; otra sección o la Audiencia Provincial **juzga**, según la pena. Quien investiga no juzga: es una garantía de imparcialidad. El límite clásico está en los **cinco años** de prisión: hasta ahí juzga la sección penal; por encima, la Audiencia.
+**Contencioso.** Una persona impugna la denegación de una ayuda ministerial. Agota la vía administrativa y recurre en **dos meses**. Según el órgano que dictó el acto, conoce la sección central de lo contencioso, la Audiencia Nacional o el Supremo.
+**Social.** Un despido se impugna en **veinte días hábiles**, tras la conciliación previa. Contra la sentencia cabe **suplicación** ante el Tribunal Superior de Justicia.
+# Quién es quién en una sala
+- **Juez o magistrado**: dirige la vista y decide.
+- **Letrado de la Administración de Justicia**: da fe, dicta **decretos** y diligencias, impulsa el proceso.
+- **Fiscal**: defiende la legalidad y el interés público; en lo penal suele acusar.
+- **Abogado**: defiende. **Procurador**: representa a la parte ante el tribunal y recibe notificaciones.
+- **Gestión, tramitación y auxilio**: cuerpos de la oficina judicial. **Médico forense**: informes periciales.
+**Resoluciones**: del juez, **providencias** (ordenan el proceso), **autos** (deciden cuestiones, motivados) y **sentencias** (ponen fin al pleito). Del letrado: **diligencias** y **decretos**.
+# Justicia digital, útil para informática
+**LexNET** envía escritos y notificaciones entre profesionales y órganos. El **expediente judicial electrónico** sustituye al papel. El **RDL 6/2023** impulsó la tramitación orientada al dato, las actuaciones telemáticas, la **Carpeta Justicia** para la ciudadanía y el punto de acceso general. El juicio telemático se admite, con excepciones cuando hace falta la presencia, como ciertas declaraciones.
+La competencia sobre los medios materiales está repartida: en unas comunidades la tiene la propia comunidad y en otras el **Ministerio**. Por eso conviven varios sistemas de gestión procesal, que deben ser **interoperables**.
+@@ age
+# Casos resueltos de la Ley 40/2015
+**1.** Un director general delega en una subdirectora la firma de certificados y no lo publica. Si lo que delega es la **firma**, no hace falta publicarlo; en cada documento constará la autoridad de procedencia. Si delega la **competencia**, debe publicarse y el acto se considera dictado por el delegante.
+**2.** La subdirectora delega a su vez esa competencia recibida. No puede, salvo autorización expresa de una ley.
+**3.** La ministra quiere resolver un expediente que toca a una dirección general. Puede **avocarlo** por circunstancias técnicas, económicas, sociales, jurídicas o territoriales, con acuerdo motivado y notificado a los interesados antes de la resolución final. Contra la avocación no cabe recurso separado.
+**4.** Un ministerio pide a un organismo que realice análisis de laboratorio. **Encomienda de gestión**: actividad material o técnica, sin ceder la competencia. No puede ocultar un contrato.
+**5.** Un colegiado de nueve miembros se reúne con cinco, incluidos presidente y secretario. Hay quórum: hace falta al menos la mitad de los miembros, además de quienes presiden y ejercen la secretaría.
+**6.** Alguien quiere votar un asunto que no estaba en el orden del día. Solo si están **todos** los miembros y la urgencia se aprueba por mayoría.
+# Sector público institucional con ejemplos
+- **Organismo autónomo**: actividades de fomento, prestación o gestión; Derecho administrativo; personal funcionario o laboral. Ejemplos: el **INAP** y la Biblioteca Nacional.
+- **Entidad pública empresarial**: se financia sobre todo con ingresos de mercado; Derecho privado, salvo potestades administrativas. Ejemplos: **ADIF** y RENFE-Operadora.
+- **Agencia estatal**: actúa por objetivos con un contrato plurianual de gestión. Ejemplos: **AEMET**, **BOE**, CSIC y la **Agencia Estatal de Administración Digital**.
+- **Autoridad independiente**: supervisa sectores con autonomía. Ejemplos: **AEPD**, CNMC y el Consejo de Transparencia.
+- **Sociedad mercantil estatal**, **fundación** del sector público y **consorcio** completan la lista.
+Creación de organismos: por **ley**, con plan de actuación. Los estatutos, por real decreto. Todo queda en el **Inventario** de entidades del sector público, que gestiona la IGAE; sin inscripción no se obtiene NIF definitivo.
+# Convenio, contrato o subvención
+**Convenio**: las partes comparten un fin y ninguna vende un servicio. Duración máxima de **cuatro años**, prorrogable hasta otros cuatro; los estatales se inscriben en el registro y se publican en el BOE. **Contrato**: una parte presta algo a cambio de precio. **Subvención**: se entrega dinero sin contraprestación directa para un fin.
+Ejemplo: ministerio y universidad comparten investigación y resultados, **convenio**. El ministerio encarga una aplicación a esa universidad y la paga: es un **contrato** aunque lo llamen convenio.
+@@ ccaa
+# Cómo nace una ordenanza municipal
+Un ayuntamiento quiere regular los patinetes en aceras. Pasos: **consulta pública previa** en el portal; elaboración con informes; **aprobación inicial** por el Pleno; **información pública** de al menos 30 días; resolución de alegaciones y **aprobación definitiva**. Si nadie alega, el acuerdo inicial se convierte en definitivo sin nueva votación. Se publica el texto **íntegro** en el boletín de la provincia y entra en vigor pasados quince días hábiles desde su comunicación al Estado y la comunidad.
+Las **ordenanzas fiscales** siguen su propio procedimiento en la Ley de Haciendas Locales. Los **bandos** del alcalde recuerdan obligaciones o atienden situaciones extraordinarias; no sustituyen a una ordenanza.
+Límite de sanciones cuando la ley sectorial no fija otras: hasta **3.000 €** las muy graves, 1.500 las graves y 750 las leves.
+# Municipios de gran población
+Régimen del título X de la Ley de Bases: más de **250.000** habitantes; capitales de provincia de más de **175.000**; y, si lo decide el parlamento autonómico a petición del ayuntamiento, capitales de provincia o autonómicas y sedes de instituciones, y municipios de más de **75.000** con circunstancias especiales.
+Diferencias: la **Junta de Gobierno Local** gana competencias; hay **distritos**, asesoría jurídica, órgano de gestión tributaria, **Consejo Social de la Ciudad**, comisión de sugerencias y reclamaciones, y un tribunal para reclamaciones económico-administrativas. Parte de la Junta puede no ser concejal en los términos que admite la jurisprudencia: el Tribunal Constitucional anuló en 2013 el nombramiento de miembros no electos en la Junta de Gobierno.
+# Padrón y vecinos
+El **padrón** es el registro administrativo donde constan los vecinos. Prueba la **residencia** en el municipio y el domicilio habitual. Quien vive en varios sitios se inscribe donde pasa más tiempo al año. No depende de tener contrato de alquiler: se puede acreditar por otros medios, y el ayuntamiento debe inscribir también a personas sin techo.
+Derechos de los vecinos: votar, participar, usar los servicios, ser informados, pedir una **consulta popular** y exigir los servicios obligatorios. La consulta popular necesita acuerdo del Pleno por **mayoría absoluta** y autorización del Gobierno; no puede tratar de la Hacienda local.
+**Diputación**: diputados elegidos de forma **indirecta** por los concejales de cada partido judicial. En las islas gobiernan **cabildos** (Canarias) y **consejos insulares** (Baleares). En el País Vasco, las **Juntas Generales** se eligen directamente.
+@@ ue
+# Casos con directivas y reglamentos
+**1.** Una directiva fija plazo hasta el 1 de junio y España no la transpone. Si contiene derechos claros, precisos e incondicionales, el ciudadano puede invocarla frente a la **Administración**: es el efecto directo **vertical**. No puede usarla contra otro particular.
+**2.** Ese retraso causa un daño. Cabe reclamar **responsabilidad** al Estado, doctrina que arranca de la sentencia **Francovich** de 1991.
+**3.** Una ley española contradice un reglamento. El juez **inaplica** la ley por primacía; no la anula. Las autoridades administrativas también deben respetar esa primacía.
+**4.** Un juez duda sobre cómo interpretar el Derecho europeo. Plantea una **cuestión prejudicial**; si contra su decisión no cabe recurso, en principio está obligado.
+**5.** La Comisión cree que un Estado incumple. Carta de emplazamiento, **dictamen motivado** y recurso por incumplimiento. Si tras la sentencia sigue igual, multa a tanto alzado o multa coercitiva.
+# Dinero europeo, en corto
+**Marco financiero plurianual** 2021-2027: fija techos de gasto por siete años; se aprueba por **unanimidad** en el Consejo con aprobación del Parlamento. El presupuesto anual debe estar **equilibrado**: la Unión no puede gastar más de lo que ingresa. Recursos propios: derechos de aduana, parte del IVA, aportación según la **renta nacional bruta** (la mayor) y contribución por envases de plástico no reciclados.
+Fondos: **FEDER** (desarrollo regional), **FSE+** (empleo e inclusión), **Cohesión** (países con renta inferior al 90 % de la media), Transición Justa, **FEADER** y **FEAGA** (agricultura). **Next Generation EU** fue extraordinario y se financió con deuda común; su instrumento principal, el Mecanismo de Recuperación, tuvo como fecha límite de cumplimiento de hitos el **31 de agosto de 2026**.
+# Instituciones que no son instituciones
+Los tratados reconocen **siete instituciones**: Parlamento, Consejo Europeo, Consejo, Comisión, Tribunal de Justicia, Banco Central y Tribunal de Cuentas. No lo son el Comité Económico y Social, el Comité de las Regiones (ambos **consultivos**), el Banco Europeo de Inversiones, el Defensor del Pueblo ni las **agencias**, como ENISA en Atenas, EUIPO en Alicante o Frontex en Varsovia. España acoge también agencias en Bilbao (seguridad en el trabajo) y Vigo (pesca).
+@@ pge
+# Un presupuesto pequeño para entender el grande
+Un organismo ficticio tiene: capítulo 1, 500.000; capítulo 2, 200.000; capítulo 4, 100.000; capítulo 6, 150.000. Total: **950.000**. Operaciones corrientes, 1 a 4: **800.000**. De capital, 6 y 7: **150.000**. No financieras, 1 a 7: 950.000. Los capítulos 8 y 9 son financieros.
+Ahora clasifica: nómina, capítulo **1**; luz, limpieza y material, **2**; intereses de un préstamo, **3**; beca a un estudiante, **4**; ordenadores, **6**; subvención para que un ayuntamiento construya un centro, **7**; compra de acciones, **8**; devolver el principal de un préstamo, **9**.
+La pareja que más falla: **intereses (3)** y **devolución del préstamo (9)**. La segunda: transferencia **corriente (4)** y de **capital (7)**: depende de para qué se usa el dinero, no de quién lo recibe.
+# Leer una partida
+`26.03.312A.226.06`: sección 26, servicio 03, programa 312A, concepto 226 y subconcepto 06. **Quién** gasta (orgánica: sección y servicio), **para qué** (programas) y **en qué** (económica: capítulo 2, artículo 22, concepto 226).
+Vinculación: el nivel al que el crédito obliga. Si vincula por artículo, se puede gastar más en el 226 y menos en el 221 sin modificación mientras el artículo **22** no se supere. Por eso falta de crédito en un concepto no siempre significa que haya que tramitar un expediente.
+# Principios con su ejemplo
+- **Anualidad**: del 1 de enero al 31 de diciembre.
+- **Unidad**: un solo presupuesto.
+- **Universalidad**: todos los ingresos y gastos.
+- **Presupuesto bruto**: se anota lo cobrado y lo gastado sin restar. Si se vende un coche por 3.000 y cuesta 200 tramitarlo, constan los dos importes.
+- **No afectación**: los ingresos financian el conjunto de gastos, salvo ley.
+- **Especialidad** cualitativa (en lo previsto), cuantitativa (hasta el límite) y temporal (en el año).
+- **Estabilidad**, **sostenibilidad**, plurianualidad, **transparencia**, eficiencia, responsabilidad y lealtad institucional, de la Ley Orgánica 2/2012.
+Gastar por encima del crédito disponible hace **nulo** el compromiso y puede generar responsabilidad de quien lo aprobó.
+@@ atenc
+# Diez casos de mostrador con respuesta
+**1. «Llevo una hora y solo quiero una firma».** Reconoce la espera, comprueba si es un trámite rápido y di qué va a pasar: «Tiene razón, hoy hay retraso. Le quedan dos personas. Mientras tanto reviso si trae todo». No sirve decir «yo no tengo la culpa».
+**2. Una persona quiere grabarte con el móvil.** Mantén la calma y el trato normal. Protege a otras personas de la sala y sus datos. Sigue el protocolo del centro; no intentes quitarle el teléfono.
+**3. Dos personas discuten por el turno.** Aplica la regla visible del sistema de turnos, sin buscar culpables. Si hay prioridad por necesidad, explícalo en una frase.
+**4. No sabes la respuesta.** «No quiero darle un dato equivocado. Lo consulto ahora». Improvisar es peor que tardar dos minutos.
+**5. Diste mal un plazo ayer.** Localiza a la persona, corrige, pide disculpas y explica cómo arreglarlo. Deja nota.
+**6. Una persona llora.** Ofrece un momento, agua o un lugar tranquilo. No digas «no es para tanto». Continúa cuando pueda.
+**7. Traen un regalo.** Agradécelo y recházalo si supera los usos habituales de cortesía: lo exige el código de conducta.
+**8. Un conocido te pide que cueles su expediente.** No: el orden de despacho y la imparcialidad obligan. Puedes explicarle cómo consultar el estado.
+**9. Alguien no habla español.** Frases cortas, material traducido, intérprete o traducción telefónica si existe. Evita usar a un menor de intérprete en asuntos delicados.
+**10. Es la hora de cerrar y queda una persona con el plazo a punto de vencer.** Atiéndela o asegúrate de que presenta hoy, también por vía electrónica. El derecho pesa más que cinco minutos.
+# Lenguaje claro: antes y después
+Antes: «Se le requiere para que en el plazo conferido proceda a la subsanación de las deficiencias advertidas». Después: «Le falta la copia del título. Tiene diez días hábiles para enviarla. Si no lo hace, cerraremos su solicitud».
+Cinco reglas: lo importante **primero**; una idea por frase; verbo en vez de sustantivo («revisar» y no «proceder a la revisión»); decir **quién** hace qué; explicar la sigla la primera vez. La claridad no quita rigor: el fundamento legal puede ir detrás del mensaje.
+**Lectura fácil** es otra cosa: sigue pautas propias y se **valida** con personas con dificultades de comprensión. Se usa en textos concretos, con pictogramas si ayudan.
+# Marco legal que se pregunta
+**Real Decreto Legislativo 1/2013**, ley general de derechos de las personas con discapacidad: se considera persona con discapacidad a quien tiene reconocido un grado igual o superior al **33 %**. Principios: vida independiente, normalización, accesibilidad universal, diseño para todas las personas, diálogo civil y transversalidad.
+**Accesibilidad universal**: que entornos, productos y servicios puedan ser usados por todas las personas. **Diseño universal**: se piensa así desde el origen. **Ajuste razonable**: adaptación para un caso concreto que no suponga una carga desproporcionada. Se confunden a menudo: una rampa prevista en el proyecto es diseño; una mesa elevada para una persona es ajuste.
+**Convención de la ONU** de 2006, en vigor para España desde 2008. **Ley 27/2007**: reconoce las lenguas de signos. **Ley 8/2021**: sustituye la incapacitación por medidas de **apoyo** a la capacidad jurídica. En el mostrador, eso significa hablar con la persona y respetar su decisión aunque vaya acompañada. El artículo **49** de la Constitución se reformó en **2024** para hablar de personas con discapacidad. **RD 193/2023**: condiciones básicas de accesibilidad de bienes y servicios a disposición del público. Los **perros de asistencia** entran en las oficinas públicas.
+@@ infoadm
+# Casos para decidir qué trámite es
+**1.** «El funcionario me gritó». **Queja** por el trato. No abre un recurso ni paraliza plazos.
+**2.** «Pongan más sillas en la sala». **Sugerencia**.
+**3.** «Me han denegado la beca y no estoy de acuerdo». **Recurso** con el plazo que indique la notificación. Presentarlo como queja puede hacer perder el plazo, así que hay que explicar la diferencia.
+**4.** «Me caí por una baldosa rota del edificio». **Reclamación de responsabilidad patrimonial**, en un año desde el daño o la curación.
+**5.** «Quiero saber cuánto gastaron en publicidad en 2025». **Solicitud de acceso** a información pública, sin motivar y sin necesidad de ser interesado.
+**6.** «¿Qué papeles pide el carné de familia numerosa?». Información **general**; si es competencia autonómica, se da el dato básico y se indica el lugar exacto.
+**7.** «¿Cómo va mi expediente?». Información **particular**: hay que comprobar que es interesado o representante.
+**8.** «Soy periodista y quiero el expediente de mi vecino». El oficio no da acceso a datos de otra persona; se le explica la vía de transparencia y sus límites.
+**9.** «Mi jefe manipula contratos públicos». **Canal interno de información** o la Autoridad Independiente de Protección del Informante, con garantía de confidencialidad.
+**10.** «Propongo que cambien la ley». Derecho de **petición**, de la Ley Orgánica 4/2001: por escrito, con respuesta en **tres meses**, o participación en la consulta pública si está abierta.
+# La queja por dentro
+Se presenta en formulario, por correo, en la sede o de palabra con ayuda del personal. La unidad la registra, informa al interesado y contesta en **veinte días hábiles** en la Administración del Estado. Si no contesta, la persona puede dirigirse a la **Inspección General de Servicios** del ministerio.
+Buena respuesta: agradece, resume lo ocurrido, explica qué se ha comprobado, reconoce el fallo si lo hubo y dice **qué cambiará**. Mala respuesta: una plantilla que habla de «incidencias ajenas a este servicio».
+Las quejas sirven además como datos. Si en marzo hay 40 quejas y 28 son por cita previa, el **70 %** señala un único problema. Reparar esa causa vale más que contestar bien 28 cartas.
+# Marco general de calidad de la AGE
+El **Real Decreto 951/2005** reúne seis programas: análisis de la **demanda** y encuestas de satisfacción; **cartas de servicios**; **quejas y sugerencias**; **evaluación** de la calidad; **reconocimiento**, con certificaciones y premios; y **Observatorio** de la Calidad.
+**Carta de servicios**: informa de lo que se presta y de los compromisos. Ejemplo de compromiso bien hecho: «Contestaremos el 95 % de los correos en dos días hábiles». Mal hecho: «Atenderemos con la mayor rapidez posible», porque no se puede medir. Contiene también derechos, medidas de **compensación** o subsanación, canales y dirección. Se revisa de forma periódica y se publica.
+Modelos: **EFQM**, **CAF** (hecho para el sector público) y **EVAM**, que es el más sencillo para empezar.
+# El Defensor del Pueblo, en ocho datos
+Alto comisionado de las **Cortes Generales** para defender los derechos del título I. Lo eligen las Cámaras por **tres quintos** cada una. Mandato de **cinco años**. Puede supervisar a la Administración, no a los tribunales. Las quejas son **gratuitas**, sin abogado, firmadas y dentro del **año** siguiente a los hechos. Puede interponer recurso de **inconstitucionalidad** y de **amparo**. No anula actos: recomienda y advierte. Presenta un informe **anual**. Obstaculizar su trabajo puede ser delito.
+Muchas comunidades tienen un cargo parecido con nombre propio, como el **Síndic de Greuges** valenciano, el **Ararteko** vasco o el **Justicia de Aragón**.
+@@ docreg
+# Doce casos de registro y archivo
+**1.** Llega a las 23:58 del último día un escrito por la sede: está **en plazo**. **2.** Llega un domingo: se entiende presentado a primera hora del **siguiente día hábil**. **3.** Se presenta en Correos el último día, en sobre abierto y sellado: vale esa **fecha**. **4.** Se envía por mensajería privada: cuenta el día en que **entra** en el registro.
+**5.** Una empresa trae papel: está obligada a relacionarse por medios electrónicos; se la **requiere** para que lo haga así y cuenta la fecha de la subsanación. **6.** Una persona física trae papel: se digitaliza y se le **devuelven** los originales, salvo que la norma obligue a custodiarlos. **7.** Quiere una copia auténtica de su título para usarla fuera de esa oficina: las oficinas de asistencia hacen copias para presentar documentos en un procedimiento; para otros usos depende del órgano.
+**8.** Un jefe pide borrar un asiento equivocado: no se borra; se **anula** dejando rastro y motivo. **9.** Un expediente cerrado hace seis años se consulta una vez al año: pasa del archivo de oficina al **central** o al **intermedio** según el calendario. **10.** Queréis destruir cajas llenas: antes hace falta **valoración** y autorización del órgano calificador, con acta. **11.** Aparece un documento de 1890: pertenece al patrimonio documental; no se elimina ni se restaura por cuenta propia. **12.** Un investigador pide un expediente con datos de salud: se aplican plazos de protección, **25 años** desde la muerte si se conoce o **50** desde la fecha del documento.
+# Notificar bien
+Contenido: texto **íntegro**, si pone fin o no a la vía administrativa, **recursos**, órgano y plazo. Se cursa en **diez días** desde que se dicta el acto. Si omite algo y contiene al menos el texto íntegro, surte efecto cuando la persona actúa mostrando que lo conoce o recurre.
+**En papel**: si nadie recoge, segundo intento dentro de los tres días siguientes y en otra franja: si el primero fue antes de las 15:00, el segundo después, o al revés, con al menos **tres horas** de diferencia. Puede recogerla cualquier persona **mayor de 14 años** que esté en el domicilio y se identifique.
+**Electrónica**: se entiende practicada al **acceder** al contenido y rechazada a los **diez días naturales** desde que está disponible. El aviso al correo o al móvil es una cortesía: si falla, la notificación sigue siendo válida.
+**Anuncio en el BOE**: interesados desconocidos, lugar ignorado o intento sin éxito.
+# Documento administrativo: partes y tipos
+Encabezamiento, cuerpo y pie. **De decisión**: resolución y acuerdo. **De transmisión**: notificación, publicación, **oficio** (entre órganos o hacia fuera) y nota interior. **De constancia**: **acta**, certificado y diligencia. **De juicio**: **informe**. Del ciudadano: solicitud, denuncia, alegaciones y recurso.
+Requisitos de los documentos electrónicos administrativos: información en soporte electrónico, datos de identificación, **referencia temporal**, **metadatos** mínimos y **firma** electrónica cuando corresponda. Los que solo informan no necesitan firma, pero sí se debe conocer su origen.
+Ejemplo de certificado: «Ana Ruiz, secretaria de la comisión, CERTIFICO: que en la sesión del 4 de mayo se acordó…». Declara hechos que constan; no opina. Un **informe** sí valora.
+# Memorizar las edades del archivo
+**Activa**, archivo de oficina: uso diario; suele fijarse un máximo de **cinco años** desde el fin de la tramitación. **Semiactiva**, archivo central, hasta unos **quince**, e intermedio, hasta **treinta**. **Inactiva** o histórica: conservación **permanente**. En el Estado, el archivo intermedio es el **AGA**, de Alcalá de Henares; entre los históricos, el Histórico Nacional, Simancas, Indias y la Corona de Aragón. Cada traspaso va con su **relación de entrega**.
+Instrumentos de descripción: **guía** (panorámica), **inventario** (series) y **catálogo** (unidad por unidad). Del más general al más detallado.
+@@ infbas
+# Averías típicas: qué mirar antes de llamar
+- **No enciende**: cable, regleta, botón trasero de la fuente, batería. Si hay luz y ventilador, pero no imagen: cable y entrada de vídeo del monitor.
+- **Va muy lento**: Administrador de tareas. Si la **memoria** está al 95 %, cierra pestañas; si el **disco** está al 100 %, puede ser un disco mecánico o una actualización; si es la CPU, busca el proceso.
+- **Se calienta y se apaga**: rejillas tapadas, polvo, ventilador.
+- **Pitidos al arrancar**: el autotest inicial (POST) avisa de un fallo, a menudo de memoria.
+- **Pierde la hora**: pila de la placa agotada.
+- **No reconoce el USB**: otro puerto, otro equipo, administración de discos.
+- **Impresión con rayas**: tóner o cabezal; **papel atascado**: apagar y tirar en el sentido del recorrido.
+- **Internet falla solo en tu equipo**: tu configuración; en todos: router u operador. `ping` a una dirección y luego a un nombre separa conexión y **DNS**.
+Al abrir un aviso: equipo, qué hacías, mensaje exacto, desde cuándo, a cuántas personas afecta y captura. «No va» obliga a empezar de cero.
+# Conversiones que caen en el examen
+**Decimal a binario**: divide entre 2 y lee los restos de abajo arriba. 45: restos 1, 0, 1, 1, 0, 1; resultado, **101101**. Comprobación: 32 + 8 + 4 + 1 = 45.
+**Binario a hexadecimal**: grupos de cuatro desde la derecha. 1011 0110: B y 6; **B6**. En decimal, 11 × 16 + 6 = **182**.
+**Con n bits** se representan 2ⁿ valores: con 8, 256, del 0 al 255; con 10, 1.024.
+**Transferencia**: 100 **Mb/s** son 12,5 **MB/s**. Un archivo de 500 MB tarda unos **40 segundos**. La confusión entre bit (b) y byte (B) cambia el resultado por ocho.
+**Imagen sin comprimir**: 1.000 × 800 píxeles a 24 bits: 800.000 × 3 = 2.400.000 bytes, unos **2,4 MB**.
+**Audio de CD**: 44.100 muestras × 16 bits × 2 canales = 1.411.200 bits por segundo; un minuto, unos **10,6 MB**.
+**Texto**: en ASCII extendido, un byte por carácter. En **UTF-8**, la «a» ocupa 1 byte, la «ñ» 2, el «€» 3 y un emoji normalmente 4.
+# Componentes: quién hace qué
+**CPU**: ejecuta instrucciones; dentro, **unidad de control**, **ALU** y registros. **Caché** L1, L2 y L3: memoria rápida que guarda lo más usado; la L1 es la más pequeña y veloz. **RAM**: volátil, programas abiertos. **ROM/UEFI**: arranque. **Bus**: comunica. **Chipset**: coordina la placa. **GPU**: gráficos y cálculo en paralelo.
+Orden de más rápida a más lenta: registros, caché, RAM, SSD, disco mecánico y cinta. Es también el orden de **menor a mayor capacidad** habitual y de mayor a menor precio por gigabyte.
+Ciclo de instrucción: **buscar**, **decodificar**, **ejecutar** y guardar. Frecuencia: 4 GHz son cuatro mil millones de ciclos por segundo, no de instrucciones.
+**Entrada**: teclado, ratón, escáner, micrófono, cámara. **Salida**: monitor, impresora, altavoz. **Entrada y salida**: pantalla táctil, multifunción, módem, memoria USB. **Conectores**: HDMI y DisplayPort llevan vídeo y sonido; VGA, solo vídeo analógico; USB-C es la **forma** del conector, y lo que transporta depende del equipo; RJ-45, red.
+# Tres dimensiones y el ENS en el puesto
+**Confidencialidad**: solo quien debe. **Integridad**: no se altera sin permiso. **Disponibilidad**: funciona cuando hace falta. El Esquema Nacional de Seguridad (**RD 311/2022**) añade **autenticidad** y **trazabilidad**, y clasifica los sistemas en categoría básica, media o alta.
+¿Qué falla? Un correo con datos enviado a otra persona: confidencialidad. Una nómina modificada: integridad. Un servidor caído: disponibilidad. Un documento firmado por un impostor: autenticidad. Un registro de accesos borrado: trazabilidad.
+**Regla 3-2-1** de copias: tres copias, dos soportes distintos y una fuera. Una copia que nunca se ha **restaurado** no está comprobada. **Completa**, todo; **diferencial**, lo cambiado desde la última completa; **incremental**, lo cambiado desde la última copia de cualquier tipo.
+@@ win
+# Doce situaciones de Windows resueltas
+**1.** Una aplicación no responde: **Ctrl + Mayús + Esc**, Finalizar tarea. Se pierde lo no guardado. **2.** Necesitas dos documentos a la vista: **Win + flecha izquierda** y elige el otro para la derecha. **3.** Vas a presentar: **Win + P**, Extender o Duplicar. **4.** Quieres mostrar solo una parte de la pantalla: **Win + Mayús + S**. **5.** Has borrado una carpeta hace un minuto: **Ctrl + Z** o Papelera. **6.** Copiaste tres textos y necesitas el primero: **Win + V**, si el historial está activado.
+**7.** La pantalla se ve enorme: Configuración, Sistema, Pantalla, **Escala** y resolución. **8.** Un programa antiguo falla: Propiedades, **Compatibilidad**. **9.** Quieres que algo no arranque solo: Administrador de tareas, **Aplicaciones de arranque**. **10.** El equipo va mal desde ayer: **Restaurar sistema**, si hay punto. **11.** Vas a dejar la mesa: **Win + L**. **12.** Se ha ido la barra de tareas: suele ser **ocultar automáticamente** o el Explorador bloqueado; reinícialo desde el Administrador de tareas.
+# Configuración y Panel de control
+Conviven dos lugares. **Configuración** (Win + I) es el actual y se divide en Sistema, Bluetooth y dispositivos, Red e Internet, Personalización, Aplicaciones, Cuentas, Hora e idioma, Juegos, **Accesibilidad**, Privacidad y seguridad y **Windows Update**. **Panel de control** conserva herramientas clásicas, como Programas y características u Opciones de energía.
+Dónde está cada cosa: fondo y temas, **Personalización**; quitar un programa, **Aplicaciones**; impresora, **Bluetooth y dispositivos**; almacenamiento y batería, **Sistema**; formato de fecha, **Hora e idioma**; permisos de cámara, **Privacidad y seguridad**; versión instalada, Sistema, **Información**.
+# Ventanas, menús y cuadros de diálogo
+**Barra de título**: nombre y botones; doble clic en ella maximiza o restaura. **Bordes**: cambian el tamaño, salvo si está maximizada. **Barra de desplazamiento**: aparece si no cabe todo.
+**Cuadro de diálogo**: pide datos y a menudo bloquea el resto (es **modal**). Controles: botón, **casilla** (varias opciones a la vez), **botón de opción** (solo una), lista desplegable, cuadro de texto, control deslizante y pestañas. **Aplicar** guarda sin cerrar; **Aceptar** guarda y cierra; **Cancelar** descarta lo no aplicado.
+En los menús, los **puntos suspensivos** anuncian un cuadro de diálogo; la **flecha**, un submenú; el **gris**, que ahora no está disponible; la marca, que está activo. **Menú contextual**: botón derecho; en Windows 11, «Mostrar más opciones» o **Mayús + F10** enseña el clásico.
+**Selección con teclado**: Tab avanza entre controles, Mayús + Tab retrocede, barra espaciadora marca, Intro acepta y Esc cancela.
+# Menú Inicio, búsqueda y escritorios
+Inicio muestra elementos **anclados**, la lista de todas las aplicaciones, recomendados, el usuario y el botón de energía. Escribir con el menú abierto busca directamente. Desde el resultado se puede **anclar**, ejecutar como administrador o abrir la ubicación.
+**Barra de tareas**: abre programas y enseña vistas previas; Win + número abre el que ocupa esa posición. A la derecha, bandeja del sistema, reloj y **centro de notificaciones**; **No molestar** las silencia.
+**Escritorios virtuales**: Win + Tab los muestra, **Win + Ctrl + D** crea uno, Win + Ctrl + flecha cambia y Win + Ctrl + F4 lo cierra; sus ventanas pasan a otro. Separan tareas; no son usuarios distintos ni protegen datos.
+**Widgets**: Win + W. **Copilot** es una aplicación independiente que puede no estar disponible en el equipo de una Administración.
+# Accesibilidad de Windows
+**Lupa**: Win + signo más; **Narrador**: Win + Ctrl + Intro; **Contraste**: Alt izquierdo + Mayús izquierdo + Impr Pant; **teclado en pantalla**: Win + Ctrl + O; **teclas especiales**: cinco veces Mayús, para pulsar combinaciones de una en una; **subtítulos en directo**: Win + Ctrl + L; **dictado**: Win + H. El acceso a todas: **Win + U**.
+@@ explo
+# Diez ejercicios de archivos con solución
+**1.** Buscar todos los PDF que empiezan por «acta»: `acta*.pdf`. **2.** Buscar `acta1` a `acta9`, pero no `acta10`: `acta?.pdf`. **3.** Seleccionar del tercero al octavo: clic en el tercero, **Mayús** + clic en el octavo; son seis. **4.** Quitar uno de esa selección: **Ctrl** + clic. **5.** Seleccionar todos menos dos: seleccionar los dos e **Invertir selección**.
+**6.** Arrastrar un archivo de `C:\Datos` a `C:\Copia`: se **mueve**. **7.** De `C:` a una memoria `E:`: se **copia**. **8.** Forzar una copia en la misma unidad: arrastrar con **Ctrl**; para mover entre unidades, con **Mayús**; para crear acceso directo, con **Alt**. **9.** Eliminar un acceso directo: el programa u original **permanece**. **10.** Renombrar veinte fotos a la vez: seleccionar, F2, escribir «viaje» e Intro; quedan «viaje (1)», «viaje (2)»…
+# Nombres y organización que duran
+No se admiten `\ / : * ? " < > |`. No distingue mayúsculas de minúsculas: `Acta.docx` y `acta.docx` no caben en la misma carpeta. Tampoco valen nombres reservados como CON o PRN. La ruta tradicional admite hasta **260** caracteres.
+Una convención útil: `2026-03-14_acta_comision_v02.docx`. La fecha al principio, de **año a día**, ordena bien; el cero en `v02` evita que la 10 vaya antes que la 2. «Definitivo_bueno_final2» no dice nada.
+Estructura: por **función y año**, tres o cuatro niveles como máximo, y una carpeta para lo cerrado. Si dudas entre dos carpetas, guarda en una y pon un **acceso directo** en la otra: dos copias acabarán siendo distintas.
+# Vistas y columnas
+**Iconos** grandes para fotos; **Lista** para muchos nombres; **Detalles** para ordenar por fecha, tipo o tamaño; **Mosaicos**; **Contenido**. En Detalles, clic en la cabecera ordena y otro clic invierte; el botón derecho en ella añade columnas. **Agrupar por** separa en bloques; **filtrar** muestra solo una parte.
+**Panel de navegación** a la izquierda: Inicio, Galería, OneDrive, Este equipo y Red. **Panel de vista previa**: Alt + P. **Pestañas**: Ctrl + T abre otra y Ctrl + W la cierra. **F5** actualiza, **Alt + Intro** abre propiedades, **Alt + flecha arriba** sube un nivel, **Retroceso** vuelve atrás y **F4** o Alt + D llevan a la barra de direcciones.
+Activa «**Extensiones de nombre de archivo**»: evita abrir `factura.pdf.exe` creyendo que es un PDF.
+# Herramientas del sistema, elegir la correcta
+- Falta espacio: **Sensor de almacenamiento** o Liberador de espacio
+- Disco mecánico lento: **Desfragmentar y optimizar**; en un SSD se ejecuta la orden **TRIM**
+- Errores en el disco: comprobación de errores o `chkdsk`
+- Archivos de Windows dañados: `sfc /scannow`
+- Letra o partición: **Administración de discos**
+- Controlador con aviso amarillo: **Administrador de dispositivos**
+- Ver fallos con fecha y código: **Visor de eventos**
+- Repetir una tarea cada lunes: **Programador de tareas**
+- Datos del equipo: **Información del sistema**, `msinfo32`
+- Iniciar o detener procesos de fondo: **Servicios**, `services.msc`.
+**Historial de archivos** guarda versiones de tus documentos en otra unidad. **Restaurar sistema** devuelve configuración y programas, no documentos. Confundirlos es una pregunta habitual.
+# Permisos y uso compartido
+En una carpeta de red actúan dos capas: permisos de **recurso compartido** y permisos **NTFS**. Se aplica el resultado **más restrictivo**. Ejemplo: compartida con Control total y NTFS de Lectura; por red, solo **lectura**.
+NTFS: control total, modificar, lectura y ejecución, mostrar contenido, lectura y escritura. Se **heredan** de la carpeta superior y una **denegación** explícita suele prevalecer. Al copiar dentro de la misma unidad, el archivo toma los permisos del **destino**; al moverlo dentro de la misma unidad, conserva los suyos explícitos.
+**FAT32** no admite archivos de más de **4 GB** ni permisos; **exFAT** admite archivos grandes y es compatible con otros sistemas; **NTFS** añade permisos, cifrado, compresión y registro de cambios. Una memoria «llena» con un vídeo de 5 GB y mucho espacio libre está probablemente en FAT32.
+@@ word
+# Repaso de lo que parece igual
+**Salto de página** no cambia orientación; **salto de sección**, sí permite hacerlo. **Nota al pie**: abajo de la página; **nota al final**: al terminar el documento o la sección. **Encabezado**: arriba; **pie**: abajo. **Sangría**: desplaza el párrafo; **margen**: afecta a la página. **Interlineado**: entre líneas; **espaciado**: entre párrafos. **Combinar celdas** une varias en una; **dividir** hace lo contrario. **Comentario** no altera el texto; **control de cambios** registra lo modificado. **Plantilla** `.dotx` crea documentos nuevos; `.dotm` admite macros. **Buscar** es Ctrl + B; **reemplazar**, Ctrl + L; **Ir a**, Ctrl + I o F5.
+@@ excel
+# Cierre
+Si una fórmula aparece escrita y no calcula, la celda tiene formato **Texto** o está activado Mostrar fórmulas. Cambia a General y vuelve a confirmar con Intro.
+@@ access
+# Tipos de consulta en una línea
+**Selección**: muestra. **Parámetros**: pregunta un valor al abrirse; el texto va entre corchetes: `[Escribe el año]`. **Totales**: agrupa. **Referencias cruzadas**: filas, columnas y un cálculo en el cruce. **Actualización**: cambia valores. **Datos anexados**: añade filas a otra tabla. **Eliminación**: borra registros enteros. **Creación de tabla**: guarda el resultado. **Unión**: junta dos resultados con las mismas columnas y se escribe en SQL. Las cuatro de acción muestran un signo de exclamación en su icono y conviene verlas antes en **Hoja de datos**.
+Combinación interna: solo registros con pareja en ambas tablas. Izquierda: todos los de la primera, aunque no tengan pareja. Para encontrar personas **sin** solicitudes: combinación izquierda y criterio **Es Nulo** en la clave de SOLICITUDES.
+Criterios frecuentes: `Como "Mar*"` empieza por Mar; `Entre 10 Y 20` incluye ambos extremos; `<>"Cerrada"` distinto de; `Negado Es Nulo` tiene dato; `En ("Valencia";"Alicante")`. En la rejilla, los criterios de la **misma fila** se cumplen a la vez y los de filas **distintas** son alternativas. **No** olvides que un campo vacío no es igual a cero ni a una cadena de longitud cero.
+@@ outlook
+# Doce situaciones de correo y agenda
+**1.** Mandaste un correo por error a un compañero: **Recuperar este mensaje**, solo dentro de la misma organización y sin garantía de éxito. **2.** Quieres que salga mañana a las 8:00: **Retrasar entrega** o Programar envío. **3.** Te vas de vacaciones: **Respuestas automáticas**, con fechas, persona de contacto y texto distinto para fuera. **4.** Siempre archivas los mismos avisos: crea una **regla**. **5.** Repites tres acciones: **paso rápido**. **6.** Necesitas recordar contestar: **marca de seguimiento** con aviso.
+**7.** Buscas un correo de Ana con adjunto: `de:ana tieneadjuntos:sí`. **8.** Hay que reunir a seis personas: nueva reunión y **Asistente para programación**. **9.** La sala cambia: modifica **tu** convocatoria y envía actualización; no crees otra. **10.** No puedes ir: responde **Rechazar** con mensaje o propone otra hora. **11.** Una cita es privada: márcala como **privada**; otros ven ocupado. **12.** Cada lunes: **periodicidad**; al cambiar una, elige solo esa o toda la serie.
+# Campos y señales que se preguntan
+**Para**: destinatarios principales. **CC**: informados, visibles. **CCO**: ocultos para los demás. **Responder**: solo al remitente. **Responder a todos**: remitente, Para y CC. **Reenviar**: a otros, con adjuntos; responder **no** los incluye.
+**Prioridad alta**: signo de exclamación rojo; no acelera el envío. **Confirmación de lectura**: el destinatario puede negarse. **Confirmación de entrega**: llegó al servidor, no que se haya leído. **Clip**: tiene adjunto. **Campana**: recordatorio.
+Carpetas: **Borradores**, sin enviar; **Bandeja de salida**, pendiente de salir; **Enviados**; **Eliminados**; **Correo no deseado**; **Archivo**. Si un correo sigue en la bandeja de salida, no ha salido: revisa conexión y tamaño del adjunto.
+Archivos: **.pst**, datos exportados o locales; **.ost**, copia sincronizada de una cuenta de Exchange o Microsoft 365; **.msg**, un mensaje; **.ics**, un evento; **.vcf**, un contacto.
+# Outlook clásico y nuevo
+El **clásico** es el programa de escritorio de Microsoft 365, con archivos .pst y complementos COM. El **nuevo Outlook** se parece a la versión web, integra cuentas y calendario y ha ido incorporando funciones. El usuario puede alternar mientras la organización lo permita. En un examen, si el enunciado no lo aclara, las rutas de menú suelen referirse al clásico de escritorio.
+Vistas: **Correo** Ctrl + 1, **Calendario** Ctrl + 2, **Personas** Ctrl + 3, **Tareas** Ctrl + 4. Dentro de Correo, **Ctrl + U** crea un mensaje, **Ctrl + R** responde y F9 envía y recibe. Los atajos con letra cambian según el idioma y la versión.
+# Teams y OneDrive en una oficina real
+**Equipo**: grupo de personas con canales. **Canal estándar**: lo ven todos sus miembros. **Privado**: solo los elegidos. **Compartido**: puede incluir personas de fuera del equipo. **Chat**: conversación individual o de grupo, sin canales. Roles: **propietario**, **miembro** e **invitado**.
+¿Dónde queda cada archivo? Si lo envías en un **chat**, en tu **OneDrive**, compartido con esas personas. Si lo subes a un **canal estándar**, en el **SharePoint** del equipo. Si te marchas de la organización, los de tu OneDrive corren riesgo; los del equipo permanecen. Por eso el trabajo común va al canal.
+En una reunión: silenciar el micrófono si no hablas, **levantar la mano**, compartir **ventana** y no toda la pantalla, **sala de espera** para externos, avisar si se graba y revisar quién podrá ver la grabación.
+**Permisos al compartir**: Ver o Editar; con fecha de caducidad, contraseña o sin descarga si la configuración lo permite. Opciones: cualquier persona con el vínculo, personas de la organización, personas con acceso y personas **específicas**. Para datos personales, la última. Revisa cada cierto tiempo «**Administrar acceso**» y quita lo que ya no haga falta.
+**Archivos a petición**: nube, solo en línea; marca verde con fondo blanco, disponible en el equipo; círculo verde relleno, conservar **siempre**. Sin conexión solo se abren los dos últimos. Dos personas que editan sin conexión el mismo archivo pueden generar una **copia en conflicto**: compara y une a mano.
+**Papelera** de OneDrive en cuentas de trabajo: normalmente **93 días** entre primera y segunda papelera. Borrar en el equipo una carpeta sincronizada la borra también en la nube.
+@@ internet
+# Diez casos de navegación
+**1.** «Su conexión no es privada»: certificado caducado, hora del equipo incorrecta o suplantación. No escribas datos. **2.** Una web se ve antigua: **Ctrl + F5** o vaciar caché. **3.** Has cerrado una pestaña: **Ctrl + Mayús + T**. **4.** Buscas una palabra en la página: **Ctrl + F**. **5.** Error **404**: la página no existe; **403**, sin permiso; **500**, fallo del servidor; **503**, no disponible.
+**6.** El enlace dice `agencia-tributaria.gob.es.pagos-web.com`: el dominio real es **pagos-web.com**. Se lee de derecha a izquierda antes de la primera barra. **7.** El candado aparece en una web falsa: es posible; solo indica conexión cifrada. **8.** Una web pide permiso para notificaciones: recházalo si no lo necesitas. **9.** La sede no abre la firma: comprueba **AutoFirma** y el navegador. **10.** Un SMS de paquetería pide 1,50 €: es *smishing* típico; entra en la web oficial por tu cuenta.
+# Partes de una dirección
+`https://sede.ejemplo.gob.es:443/tramites/lista?id=25#requisitos`
+**Protocolo** `https`; **subdominio** `sede`; **dominio** `ejemplo.gob.es`; **puerto** 443, que se suele omitir; **ruta** `/tramites/lista`; **parámetros** `id=25`; **ancla** `requisitos`.
+Dominios: de país, `.es`, `.fr`, `.eu`; genéricos, `.com`, `.org`, `.info`; restringido, **`.gob.es`** para Administraciones. `.org` no garantiza que haya una entidad sin ánimo de lucro.
+# Cookies, historial y contraseñas
+Por duración: de **sesión** o persistentes. Por quien las pone: **propias** o de **terceros**. Por finalidad: técnicas, preferencias, análisis y publicidad. Las técnicas no necesitan consentimiento; para el resto, **rechazar** debe ser tan fácil como aceptar.
+**Caché**: copias para cargar antes. **Historial**: páginas visitadas. **Favoritos**: las que guardas. **Autocompletar**: datos de formularios. Borrar caché no elimina favoritos. En un equipo compartido: ventana privada, no guardar contraseñas y **cerrar sesión**.
+**Gestor de contraseñas**: una clave larga distinta para cada sitio. **Segundo factor**: aplicación o llave mejor que SMS. **Clave de acceso** o *passkey*: se inicia sesión con el móvil o la huella; resiste el phishing porque está ligada al sitio auténtico.
+# Pedir bien a un asistente de IA
+**Contexto, tarea, formato y límites**: «Trabajo en una oficina de becas. Resume este texto público en cinco puntos para solicitantes. No añadas requisitos que no aparezcan. Señala lo dudoso». Después se compara con el original.
+Usos razonables: borrador, resumen, tabla, ideas y corrección. No: decidir sobre una persona, subir datos personales a una herramienta no autorizada o citar una norma sin comprobarla. La responsabilidad del texto sigue siendo **tuya**.
+El Reglamento europeo **2024/1689** exige informar cuando se interactúa con un sistema de IA y no resulta evidente. **Alucinación**: respuesta falsa con apariencia segura. **Sesgo**: reproduce desigualdades de los datos. **Prompt**: instrucción. **Token**: fragmento de texto con el que trabaja el modelo.

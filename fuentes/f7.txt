@@ -1,0 +1,242 @@
+@@ sig
+# Coordenadas sin perderse
+La Tierra se aproxima con un **elipsoide**; el **geoide** es la superficie de nivel del mar prolongada. **Datum**: elipsoide más su posición. **Coordenadas geográficas**: latitud y longitud, en grados. **Proyectadas**: X e Y, en metros.
+**Real Decreto 1071/2007**: sistema oficial **ETRS89** en la península, Ceuta, Melilla y Baleares, y **REGCAN95** en Canarias. Altitudes referidas al nivel medio del mar en **Alicante** para la península. El antiguo **ED50** difiere en torno a **200 metros**: superponer capas sin transformar desplaza todo.
+**UTM**: 60 husos de 6°. España peninsular ocupa los **29, 30 y 31**; Canarias, el **28**. El factor de escala en el meridiano central es 0,9996. **EPSG**: códigos: **4326** (WGS84 geográficas), **25830** (ETRS89, huso 30), **3857** (web Mercator), 4258 (ETRS89 geográficas).
+Error clásico: medir áreas en 3857. A 40° de latitud, las longitudes se agrandan alrededor de un **31 %** (1 / cos 40°) y las áreas, un 70 %.
+Ejercicio de **escala**: en un mapa 1:25.000, 4 cm son 100.000 cm, **1 km**.
+# Vectorial y ráster: elegir
+**Vectorial**: punto (farola), línea (carretera), polígono (municipio). Preciso y con atributos. **Ráster**: celdas con valor: altitud, temperatura, imagen. Adecuado para fenómenos continuos.
+Ejercicio: una imagen de 10 × 10 km con celda de 0,5 m tiene 20.000 × 20.000 = 400 millones de celdas. Con tres bandas de 1 byte: **1,2 GB** sin comprimir. Bajar la celda a la mitad **cuadruplica** el tamaño.
+**Modelo digital del terreno** (suelo) y **de superficies** (con edificios y vegetación). **LiDAR**: nube de puntos por láser. **TIN**: triángulos irregulares.
+**Formatos**: Shapefile (.shp, .shx, **.dbf**, .prj; nombres de campo de 10 caracteres), **GeoPackage** (SQLite, un solo archivo), **GeoJSON** (texto, WGS84), KML, GML, GeoTIFF y **COG**, optimizado para la nube.
+# Consultas espaciales
+En PostGIS:
+- `SELECT nombre FROM oficinas WHERE ST_DWithin(geom, punto, 2000);` oficinas a menos de 2 km, con coordenadas en metros.
+- `SELECT m.nombre, COUNT(*) FROM municipios m JOIN incendios i ON ST_Contains(m.geom, i.geom) GROUP BY m.nombre;` incendios por municipio.
+- `ST_Intersects`, `ST_Buffer`, `ST_Area`, `ST_Transform`. Índice **GiST**: filtra por rectángulos envolventes y después comprueba la geometría exacta.
+**Topología**: polígonos sin huecos ni solapes, líneas conectadas. **Modelo de nueve intersecciones** (DE-9IM) define relaciones como toca, cruza o contiene.
+**Análisis**: superposición, área de influencia, **interpolación** (IDW, kriging), densidad, visibilidad, rutas (Dijkstra sobre red), **álgebra de mapas**.
+Caso: ubicar una oficina nueva. Población por sección censal, tiempos de viaje por red viaria, áreas de 30 minutos, zonas sin cubrir y coste. La distancia **en línea recta** engaña si hay un río sin puente.
+# Infraestructuras de datos espaciales
+**Directiva 2007/2/CE, INSPIRE**; **Ley 14/2010**, LISIGE. 34 temas en tres anexos; metadatos, interoperabilidad, servicios de red y acceso compartido. **IDEE** es la infraestructura española; la coordina el **Consejo Superior Geográfico** con apoyo del **Instituto Geográfico Nacional**.
+Servicios OGC: **WMS** da imagen; **WMTS**, teselas; **WFS**, objetos vectoriales; **WCS**, coberturas; **CSW**, catálogo. La generación nueva, **OGC API** (Features, Maps, Tiles), usa REST y JSON.
+Metadatos **ISO 19115** y codificación 19139. Calidad ISO 19157: exactitud posicional, temática, temporal, compleción y consistencia lógica.
+Fuentes: **CNIG** (descargas, PNOA, LiDAR), **Catastro** (parcelas, INSPIRE), INE (secciones), **Copernicus** (Sentinel), OpenStreetMap con licencia **ODbL**.
+# Aplicaciones y precauciones
+Emergencias, urbanismo, agricultura, transporte, sanidad, inspección. Herramientas: **QGIS**, ArcGIS, GeoServer, MapServer, GRASS; visores con **Leaflet**, OpenLayers, MapLibre.
+**Posicionamiento**: **GNSS**: GPS, **Galileo** (europeo, civil), GLONASS y BeiDou. Precisión de metros; con correcciones **RTK**, centímetros. Hacen falta cuatro satélites: tres coordenadas y el **reloj**.
+**Privacidad**: una ubicación repetida identifica una casa. Publicar por zonas, reducir precisión y evitar grupos muy pequeños.
+> ETRS89 en la península; REGCAN95 en Canarias.
+> WMS devuelve imagen; WFS, datos.
+> No midas áreas en EPSG:3857.
+> Celda a la mitad, tamaño por cuatro.
+> Cuatro satélites: tres coordenadas y la hora.
+@@ elearn
+# Teorías y diseño
+- **Conductismo**: estímulo y refuerzo; ejercicios con corrección inmediata. **Cognitivismo**: organizar la información. **Constructivismo**: aprender haciendo y con otros. **Conectivismo**, de Siemens: redes.
+- **Taxonomía de Bloom revisada**: recordar, comprender, aplicar, analizar, evaluar y crear. Un objetivo «conocer el ENS» no se puede medir; «clasificar un sistema según sus dimensiones» sí.
+- **Carga cognitiva**, de Sweller: intrínseca, extrínseca y pertinente. Texto en pantalla idéntico a la locución sobrecarga.
+- **Práctica espaciada** y **recuperación**: hacer preguntas a los días rinde más que releer.
+**ADDIE**: análisis, diseño, desarrollo, implementación y evaluación. **SAM**: ciclos cortos con prototipos. **Diseño universal para el aprendizaje**: varias formas de representar, de expresarse y de implicarse.
+# Modalidades
+**Presencial, en línea y mixta**. **Síncrona**: aula virtual; **asíncrona**: foro, vídeo, tarea. **Aula invertida**, **gamificación** (puntos, retos), **aprendizaje basado en problemas**, **microaprendizaje**, **social**, **adaptativo** (ruta según respuestas) y **MOOC**, con finalización a menudo inferior al 10-15 %.
+Para elegir la modalidad se parte del objetivo. Una norma nueva para 5.000 empleados encaja en un curso autoformativo con prueba final. Atender conflictos en una ventanilla pide sesiones en vivo con simulaciones. Una aplicación compleja necesita un entorno de prácticas y tutoría.
+# Plataformas
+**LMS**: usuarios, matrículas, cursos, calificaciones, informes. **Moodle**: PHP, licencia **GPL**, papeles, cohortes, finalización de actividad, insignias, extensiones. Otros: Canvas, Sakai, Open edX, Chamilo.
+**LCMS** administra contenidos. **LXP** recomienda recursos. **Herramientas de autor**: exeLearning (española, libre), Articulate, H5P.
+**INAP**: oferta formativa para empleados públicos. **Repositorios**: Procomún, para objetos educativos abiertos.
+Dimensionar: 5.000 personas, 8 % conectadas en la punta, 400 usuarios; examen con entrega en el mismo minuto es el peor caso: escalonar horarios y aumentar conexiones a la base de datos.
+# Normas de contenidos
+- **SCORM 1.2**: paquete ZIP con `imsmanifest.xml` y comunicación por JavaScript. Datos: estado, nota y tiempo. **SCORM 2004**: añade **secuenciación**.
+- **xAPI** (Tin Can): declaraciones «actor, verbo, objeto» en un **LRS**, también fuera del LMS. **cmi5**: perfil que une xAPI con lanzamiento desde LMS.
+- **IMS Common Cartridge**: mover cursos. **LTI 1.3**: conectar herramientas externas, con OAuth 2.0 y OpenID Connect. **QTI**: preguntas. **LOM** (IEEE 1484.12.1): metadatos; perfil español **LOM-ES**. **Caliper**: analítica.
+Ejemplo xAPI: `{"actor":"ana","verb":"completed","object":"curso-ens","result":{"score":{"scaled":0.85}}}`.
+Caso: un curso SCORM no guarda la nota al cerrar la ventana. Falta llamar a `LMSCommit` y `LMSFinish`, o el navegador bloquea la ventana emergente.
+# Implantar en un organismo
+Pasos: diagnóstico de necesidades, plan, piloto, catálogo, tutores, soporte, comunicación y evaluación. Agentes: responsable de formación, experto en contenido, **diseñador instruccional**, técnico, **tutor** y promotor en cada unidad.
+El coste incluye los contenidos, la plataforma, la tutoría y el tiempo del alumnado. Un curso de 5 horas, a 60 horas de producción por hora y 45 € cada una, cuesta **13.500 €**. Con 1.000 alumnos son 13,5 € por persona, frente a los 90 € del presencial. Con 100 alumnos son 135 €, y sale peor.
+**Abandono**: falta de tiempo reservado, contenidos largos, sin seguimiento. Remedios: jornada protegida, recordatorios y tutoría temprana.
+# Evaluar
+**Kirkpatrick**: **reacción**, **aprendizaje**, **comportamiento** y **resultados**; Phillips añade **ROI**. Una encuesta de satisfacción alta no prueba que se aprendiera.
+Preguntas: **índice de dificultad** = aciertos / respuestas; **discriminación** = proporción de aciertos del grupo alto menos la del bajo. Si acierta el 90 % del alto y el 40 % del bajo: **0,5**, buena. Negativa: pregunta defectuosa.
+**Analítica del aprendizaje**: detectar riesgo de abandono con datos mínimos, informando y sin decisiones automáticas perjudiciales. El Reglamento de IA considera de **alto riesgo** ciertos sistemas que evalúan el aprendizaje o controlan exámenes.
+**Accesibilidad**: subtítulos, transcripción, teclado, contraste, tiempo ampliable. **Identidad** en exámenes: preguntas aleatorias, tareas personalizadas o presencialidad; la vigilancia biométrica exige una justificación muy sólida.
+> SCORM habla con el LMS; xAPI, con un LRS.
+> LTI conecta herramientas; QTI, preguntas.
+> Kirkpatrick: reacción, aprendizaje, comportamiento y resultados.
+> El coste por alumno depende del volumen.
+> Un objetivo se escribe con un verbo observable.
+@@ ticsoc
+# De la sociedad industrial a la de la información
+Rasgos: la información como factor productivo, digitalización, red, globalización e inmediatez. **Sociedad del conocimiento**: además, capacidad de usarla para crear valor. Autores: **Bell** (sociedad postindustrial), **Castells** (sociedad red), **Toffler** (tercera ola), McLuhan (aldea global).
+**Ley de Metcalfe**: el valor de una red crece aproximadamente con el **cuadrado** de sus usuarios: con 10, 45 conexiones posibles; con 20, **190**. **Moore**, **Gilder** (ancho de banda) y **efecto de red** explican concentraciones en pocas plataformas.
+# Brecha digital en tres niveles
+- **Acceso**: conexión y equipo. **Uso**: competencias. **Aprovechamiento**: qué beneficio se obtiene.
+Factores: edad, renta, estudios, territorio, discapacidad y sexo. Una zona con fibra puede tener brecha de uso; una persona con móvil puede no poder hacer un trámite largo.
+Medir: **encuesta del INE** sobre equipamiento y uso de TIC en hogares; índices de la **Década Digital**. Ojo: «ha usado Internet en los últimos tres meses» no mide competencia.
+**DigComp**: cinco áreas: información, comunicación, creación de contenidos, **seguridad** y resolución de problemas. En la Administración, marco de competencias digitales del INAP.
+Actuaciones públicas: **UNICO** (banda ancha), bono social digital, puntos de inclusión digital, formación, lenguaje claro, **asistencia presencial** y canales alternativos. **La Ley 11/2007 y después la 39/2015** reconocen elección de canal a las personas físicas: quitar la ventanilla traslada la brecha al ejercicio de derechos.
+Se quiere obligar a pedir una ayuda social solo por Internet. Se dirige a una población con menos medios, así que hay riesgo de discriminación indirecta. Como alternativa se ofrecen la presentación asistida, el teléfono, la colaboración con los servicios sociales y un formulario adaptado.
+# Derechos digitales
+**LO 3/2018**, título X: neutralidad, acceso universal, seguridad, educación digital, protección de **menores**, rectificación, **olvido** en buscadores y redes, portabilidad, **testamento digital**, desconexión, intimidad en el trabajo frente a videovigilancia y geolocalización.
+**Carta de Derechos Digitales** (2021): orientadora, no es una norma con rango de ley. **Declaración Europea** sobre Derechos y Principios Digitales (2022).
+**Reglamento de Servicios Digitales**: transparencia, notificación de contenidos ilícitos, prohibición de publicidad basada en perfiles de menores, y obligaciones reforzadas para plataformas con más de **45 millones** de usuarios en la Unión. **Desinformación**: verificar, alfabetización y transparencia, con respeto a la libertad de expresión.
+# Economía digital y empleo
+Efectos: productividad, automatización de **tareas** más que de profesiones completas, nuevos perfiles, plataformas, polarización. Un puesto puede cambiar sin desaparecer: el auxiliar que dejaba de teclear datos pasa a resolver excepciones.
+**Paradoja de Solow**: ordenadores visibles en todas partes menos en las estadísticas de productividad; hace falta **reorganizar** procesos y formar.
+**Trabajo en plataformas**: **Ley 12/2021**, conocida como ley *rider*: presunción de laboralidad en reparto e información a la representación sobre **algoritmos**. **Directiva (UE) 2024/2831**: el plazo de transposición venció el **2 de diciembre de 2026**. España sacó a consulta un anteproyecto en julio; comprueba si ya hay norma.
+**Trabajo a distancia**: **Ley 10/2021** en el sector privado; acuerdo escrito, voluntario, reversible, gastos a cargo de la empresa; se aplica si alcanza el **30 %** de la jornada en tres meses. En la Administración, artículo 47 bis del TREBEP.
+**Déficit de especialistas**: la meta europea es de **20 millones** en 2030 y mayor presencia de mujeres.
+# Política digital
+**Década Digital 2030**, Decisión (UE) 2022/2481: cuatro ejes: **capacidades** (80 % con competencias básicas), **infraestructuras** (gigabit y 5G), **empresas** (75 % con nube, datos o IA) y **servicios públicos** (100 % de los esenciales en línea). Cada Estado presenta su hoja de ruta.
+**España Digital 2026** y Plan de Recuperación, con ejecución hasta **2026**. **Mercado Único Digital**: itinerancia, portabilidad de contenidos, datos, ciberseguridad, identidad, servicios y mercados digitales, IA.
+# Impacto ambiental
+**Huella**: fabricación, uso y residuos. En un portátil suele pesar más la **fabricación** que la electricidad de su vida útil: alargar de 4 a 6 años reduce la huella anual en torno a un tercio. **Efecto rebote**: más eficiencia puede traer más consumo.
+**PUE** = energía total / energía de TI. Con 1.500 y 1.000 MWh: **1,5**. Un PUE bajo no dice si la energía es renovable ni si los servidores hacen trabajo útil.
+Decisiones: retirar servicios sin uso, reparar, comprar reacondicionado, apagar entornos de prueba, páginas ligeras y RAEE.
+> Brecha: acceso, uso y aprovechamiento.
+> Metcalfe: n(n − 1) / 2 conexiones.
+> La Carta de Derechos Digitales no es ley.
+> Se automatizan tareas; los puestos se transforman.
+> PUE 1 sería el ideal teórico.
+@@ img
+# De la señal a los bits
+Digitalizar es **muestrear** (resolución) y **cuantificar** (profundidad). **Nyquist**: muestrear al menos al doble de la frecuencia más alta para no producir **solapamiento**.
+**Tamaño** = ancho × alto en píxeles × bits. A4 a 300 ppp: 2.480 × 3.508. En blanco y negro, 1 bit: **1,09 MB**; en grises, 8 bits: **8,7 MB**; en color, 24 bits: **26,1 MB**. A 600 ppp, cuatro veces más.
+**Color**: **RGB** aditivo (pantallas), **CMYK** sustractivo (impresión), HSV, **YCbCr** (separa brillo). **Submuestreo 4:2:0** reduce color porque el ojo lo percibe peor. **Perfil ICC** mantiene coherencia entre dispositivos. **ΔE** mide diferencia de color.
+# Compresión
+- **Sin pérdida**: RLE, **LZW**, Huffman, Deflate (PNG), **CCITT Grupo 4** (texto en blanco y negro), JBIG2 sin pérdida.
+- **Con pérdida**: **JPEG**: bloques de 8 × 8, transformada **DCT**, cuantificación y Huffman. Guardar una y otra vez en JPEG **acumula** daño. JPEG 2000 usa **wavelets**. WebP y **AVIF**, modernos.
+Texto escaneado en JPEG muestra manchas alrededor de las letras: mejor TIFF G4 o PNG. **JBIG2 con pérdida** puede sustituir caracteres parecidos: hubo fotocopiadoras que cambiaban un 6 por un 8. En documentos oficiales, evitarlo.
+Ejercicio: 26,1 MB comprimidos 20:1 quedan en **1,3 MB**. Un archivo de 100.000 páginas: 130 GB.
+# Tratamiento
+**Espacial**: suavizado (media, gaussiano), **mediana** (ruido sal y pimienta), realce, **bordes** (Sobel, Canny). **Histograma**: ecualizar mejora contraste. **Binarizar**: umbral global de **Otsu** o **adaptativo** si la luz es irregular. **Morfología**: erosión, dilatación, apertura y cierre. **Geometría**: enderezar, recortar, corregir perspectiva. **Frecuencia**: Fourier.
+**Convolución**: un núcleo recorre la imagen; las redes **convolucionales** aprenden esos núcleos.
+# Digitalización certificada y proyecto
+**Norma técnica de Digitalización**: resolución mínima **200 ppp**, imagen fiel e íntegra, **metadatos**, formato admitido y firma si procede. Control de calidad por muestreo. La **copia auténtica** requiere órgano competente y sello o firma.
+Proyecto: inventario, preparación (grapas, dobleces), escaneo, mejora, control, indexado, firma, custodia y destino del papel.
+Ejercicio: 2 millones de páginas; escáner de 60 ppm a doble cara, 120 imágenes/min; rendimiento real del 40 %: 48/min, 2.880/h, 20.160 en 7 h: **99 días** con un equipo. Con cuatro, **25**. La preparación manual suele mandar más que la velocidad.
+# Impresión en una organización
+**Láser**, **tinta**, térmica, sublimación, matricial y **3D**. Lenguajes **PCL**, **PostScript**, PDF. **Servicio gestionado**: coste por página, **impresión retenida** con tarjeta, reglas de doble cara, informes. **Disco** de la multifunción: cifrar y borrar. Equipo de red: contraseña de administración, SNMPv3, firmware.
+Coste por página: 80 € de tóner para 4.000 páginas, 2 céntimos; papel, 0,8; mantenimiento, 0,7: **3,5 céntimos**.
+# OCR, ICR, OMR y documentos inteligentes
+- **OCR**: texto impreso. **ICR**: manuscrito separado. **IWR**: palabras. **OMR**: marcas. **MICR**: tinta magnética en cheques. **Códigos**: barras (EAN, Code 128), **QR** (corrección de errores de hasta el 30 %), PDF417, Data Matrix.
+Fases: preparar, segmentar, reconocer, posprocesar con diccionario y validar. Motores: Tesseract, ABBYY, nubes y modelos multimodales.
+**CER** = errores de carácter / caracteres. 2.000 caracteres y 30 errores: **1,5 %**; precisión 98,5 %. En un NIF de 9 caracteres con 98,5 % por carácter: 0,985⁹ = **87 %** de NIF enteros correctos. Por eso se valida con la **letra de control**.
+Letra del NIF: resto de dividir entre 23 en `TRWAGMYFPDXBNJZSQVHLCKE`. 12345678: resto 14, **Z**.
+**Extracción**: clasificar documento, localizar campos, contrastar con datos y enviar dudas a una persona según **umbral de confianza**.
+# Biometría
+**Fisiológicas**: huella (minucias), rostro, **iris**, venas, mano. **De comportamiento**: voz, firma, forma de teclear, andar. Cualidades: universal, distintiva, permanente, medible, aceptable y difícil de falsificar.
+**Verificación** (1:1): ¿eres quien dices? **Identificación** (1:N): ¿quién eres? Con **FAR** 0,1 % y 10.000 plantillas, identificar da unas **10** coincidencias falsas esperadas por búsqueda.
+**FAR** (acepta a un impostor) y **FRR** (rechaza al legítimo): subir el umbral baja FAR y sube FRR. **EER**: punto de igualdad. **Prueba de vida**, ISO/IEC 30107. Sesgo por piel, edad o sexo: medir por grupos.
+**Legal**: artículo **9 RGPD**, categoría especial si se usa para identificar de manera unívoca; la **AEPD** es muy restrictiva con el **control horario**. El Reglamento de IA **prohíbe**, salvo excepciones tasadas, la identificación remota en tiempo real en espacios públicos con fines policiales, y el raspado masivo de caras. No se puede **cambiar** una huella filtrada: guardar plantillas protegidas, en el dispositivo o tarjeta de la persona.
+> Duplicar la resolución cuadruplica el tamaño.
+> Texto escaneado: compresión sin pérdida.
+> 200 ppp es el mínimo de la norma técnica.
+> Verificar es 1:1; identificar, 1:N.
+> FAR y FRR se mueven en sentido contrario.
+@@ intranet
+# Tres ámbitos, tres públicos
+**Intranet**: personal. **Extranet**: terceros identificados: proveedores, otros organismos. **Internet**: público. Comparten tecnología web y se diferencian en **quién entra y a qué**.
+Contenidos de una intranet: noticias, directorio, trámites de personal, normativa, aplicaciones, incidencias, formación, comunidades y buscador. Servicio horizontal de la AGE: **Funciona**, portal del empleado, con autenticación **AutentícA**.
+Señales de fracaso: buscador inútil, contenidos sin dueño, documentos duplicados, menús según organigrama en vez de **tareas**.
+# Arquitectura por capas
+- **Presentación**: portal, móvil, accesible. **Servicios**: identidad, buscador, gestor de contenidos y documental, colaboración, flujos, notificaciones. **Integración**: API, bus, eventos. **Datos**. **Infraestructura**: balanceo, caché, copia, observabilidad.
+**Portal**: **portlets** (JSR 286), **WSRP** histórico; hoy, componentes web y **micro frontends**.
+**Extranet segura**: usuarios en una **DMZ** o identidad federada; **proxy inverso** y WAF; nunca conexión directa a la base de datos interna; permisos mínimos y caducidad de cuentas externas.
+**Inicio único**: el portal confía en un proveedor de identidad mediante **SAML 2.0** u **OpenID Connect**. Kerberos dentro del dominio.
+# Dimensionar y medir
+8.000 personas; entre las 8:00 y las 8:30 entra el 60 %: 4.800 inicios en 1.800 s, **2,7 por segundo** de media; con pico de 4, **11**. Cada portada, 40 peticiones con caché vacía: 440/s. Con caché de navegador, quedan 6 por visita: 66/s. La **caché** cambia el tamaño del sistema.
+Indicadores: personas activas, búsquedas **sin resultado**, tareas completadas, tiempo hasta encontrar, contenidos caducados.
+Gobierno de contenidos: propietario, revisión anual, plantilla, archivo automático.
+# Buscador que funciona
+Un buscador corporativo necesita conectores, extracción de texto, un índice y **seguridad a nivel de documento**: no debe mostrar ni el título ni un fragmento de lo que la persona no puede abrir. Mejoran los resultados la relevancia, los sinónimos («vacaciones» y «permisos»), las sugerencias y los destacados. La búsqueda **semántica** usa vectores, y la respuesta generada solo debe apoyarse en fuentes visibles para esa persona.
+# Red SARA
+**Sistema de Aplicaciones y Redes para las Administraciones**: une ministerios, comunidades, entidades locales a través de estas y otros órganos, y conecta con Europa. La **Ley 40/2015** y el **ENI** (art. 13) establecen su uso como red de comunicaciones; norma técnica de **requisitos de conexión**.
+Elementos: red troncal con operador, **Área de Conexión** en cada organismo (cortafuegos, proxy, DNS, correo, monitorización), centros de datos redundantes. Direccionamiento según el **Plan** común. **Responsable de enlace** en cada organismo.
+Servicios que viajan por ella: **Plataforma de Intermediación**, SIR, `@firma`, Notifica, Cl@ve, INSIDE, videoconferencia, correo e intercambio con Europa. **Reglas**: solo tráfico administrativo, notificar incidentes y cumplir ENS.
+Caso: un ayuntamiento quiere consultar deudas tributarias. No abre conexión con la Agencia Tributaria: llega a SARA por su comunidad o diputación, usa la Plataforma de Intermediación con finalidad, base legal y registro de cada consulta.
+# De TESTA a los servicios europeos
+**TESTA-ng**: red privada europea, separada de Internet, que une instituciones y Administraciones. La conexión española es **por SARA**. Se usa en sistemas como intercambio policial, aduanas o asilo.
+**eDelivery**, basado en **AS4**, intercambia mensajes; **eIDAS** enlaza identidades; **OOTS**, sistema de **una sola vez**, Reglamento (UE) 2018/1724, permite pedir pruebas a otro Estado con **vista previa** de la persona. **Reglamento (UE) 2024/903**, Europa Interoperable: evaluaciones de interoperabilidad y soluciones compartidas.
+# Trabajo remoto y nuevas fronteras
+**VPN** frente a **acceso a la red de confianza cero** (ZTNA): el segundo da acceso a **una aplicación** según identidad, dispositivo y contexto, no a toda la red. **SASE** reúne red y seguridad en la nube. **SD-WAN** elige camino por aplicación.
+Transición: inventario de aplicaciones, publicar primero las web, doble factor, segmentar y retirar permisos antiguos.
+> Intranet, personal; extranet, terceros autorizados.
+> El buscador debe respetar permisos.
+> SARA une Administraciones españolas; TESTA, europeas.
+> Ayuntamiento y SARA: a través de su comunidad o diputación.
+> ZTNA da acceso a una aplicación, no a la red.
+@@ emerg
+# Cómo juzgar una tecnología nueva
+**TRL**, madurez de 1 a 9: 1, principio observado; 4, validada en laboratorio; 7, prototipo en entorno operativo; **9**, sistema probado. **Curva en S**, adopción de **Rogers**: innovadores (2,5 %), primeros adoptantes (13,5), mayoría temprana (34), tardía (34) y rezagados (16). **Abismo** de Moore entre adoptantes y mayoría. **Ciclo de Gartner**: lanzamiento, **pico** de expectativas, valle, pendiente y meseta.
+Preguntas para un directivo: ¿qué problema resuelve?, ¿con qué se compara?, ¿madurez?, ¿datos?, ¿personas?, ¿coste de salida?, ¿riesgo legal? Prueba acotada con **criterio de éxito y de abandono** fijados antes.
+Clases: de **propósito general** (electricidad, IA), **facilitadoras**, **disruptivas** (cambian el mercado) o **incrementales**.
+# Internet de las cosas
+Capas: percepción, red, procesamiento y aplicación. Dispositivo limitado: memoria en kB, batería de años.
+- **Corto alcance**: Bluetooth LE, **Zigbee**, Thread, Z-Wave, NFC. **Matter**: interoperabilidad doméstica. **Largo alcance**: **LoRaWAN**, Sigfox, **NB-IoT**, LTE-M.
+- **MQTT**: publicación y suscripción sobre TCP; intermediario, temas, **QoS 0** (como máximo una), **1** (al menos una), **2** (exactamente una). **CoAP**: parecido a HTTP sobre **UDP**.
+Ejercicio: 20.000 sensores envían 200 bytes cada 10 minutos: 144 mensajes × 20.000 = 2,88 millones al día, **576 MB** útiles y **33 mensajes por segundo** de media.
+Seguridad: sin contraseñas por defecto, identidad única, **arranque seguro**, actualización **firmada**, segmentación. Red de equipos infectados: **Mirai**, 2016. **ETSI EN 303 645**: requisitos para consumo.
+# Industria 4.0
+Términos: **sistemas ciberfísicos**, robots colaborativos, **fabricación aditiva**, gemelo digital, realidad aumentada, mantenimiento **predictivo**, integración horizontal y vertical. **Pirámide ISA-95**: campo, control (**PLC**), supervisión (**SCADA**), ejecución (**MES**) y empresa (**ERP**).
+**OPC UA**: intercambio industrial seguro. **IT frente a OT**: en planta priman **disponibilidad y seguridad física**; no se reinicia un control para parchear. **IEC 62443**: zonas y conductos.
+**Gemelo digital**: modelo con **flujo de datos en ambos sentidos**. Si solo copia el estado, es una **sombra** digital; si no se conecta, un modelo.
+**OEE** = disponibilidad × rendimiento × calidad: 0,9 × 0,95 × 0,98 = **83,8 %**.
+# Ciudades y territorios inteligentes
+Normas **UNE 178** (CTN 178): 178104, plataforma; 178201, definición y requisitos. **FIWARE**: intermediario de contexto con **NGSI-LD**. Ámbitos: alumbrado, residuos, agua, tráfico, turismo, aparcamiento.
+Caso: 5.000 farolas que ahorran 60 € al año cada una y cuestan 180 en total por punto: retorno en **3 años**. Añadir contadores de personas exige pensar en privacidad y seguridad, no solo en ahorro.
+Riesgos: dependencia del proveedor, plataformas aisladas, vigilancia, mantenimiento. Pedir datos con **propiedad municipal** y API documentada.
+# Computación cuántica y poscuántica
+**Cúbit**: superposición y entrelazamiento; **medir** da 0 o 1 con probabilidades. n cúbits describen 2ⁿ amplitudes, aunque una medida solo devuelve n bits. Hoy: ruido y corrección de errores.
+**Shor**: factoriza y rompe RSA y curvas elípticas. **Grover**: búsqueda en √N; reduce la seguridad efectiva de una clave simétrica a la mitad de bits: **AES-256** conserva 128.
+**Poscuántica**, clásica y resistente: NIST en 2024: **ML-KEM** (FIPS 203), **ML-DSA** (204) y **SLH-DSA** (205). «**Capturar hoy, descifrar mañana**»: priorizar secretos de larga vida. Estrategia: **inventario criptográfico**, agilidad y esquemas **híbridos**. **QKD**: distribuye claves con física cuántica; necesita canal específico.
+# Realidad extendida, robots y automatización
+**Virtual** (sustituye), **aumentada** (superpone), **mixta** (interactúa). Latencia menor de unos 20 ms para evitar mareo. **RPA**: robots de software sobre pantallas: rápido de implantar y **frágil** si cambia la interfaz; mejor una **API** si existe. **Drones**: AESA, categorías abierta, específica y certificada. **Vehículo autónomo**: niveles SAE de 0 a 5.
+# IA generativa
+**Modelos de lenguaje**: predicen fragmentos (*tokens*) con arquitectura **transformer** y atención. **Ajuste fino**, **recuperación aumentada** (RAG), **agentes** con herramientas. Límites: invenciones, sesgos, coste, datos y **inyección de instrucciones** en documentos leídos.
+En una Administración: borradores, resúmenes, clasificación con revisión, búsqueda en normativa con citas. No decidir derechos sin norma, garantías y persona responsable.
+# Marco jurídico transversal
+Reglamento de **IA** (2024/1689), **Datos** (2023/2854), **ciberresiliencia** (2024/2847), RGPD, responsabilidad por **productos defectuosos**, Directiva (UE) 2024/2853, que incluye el **software**, propiedad intelectual y contratación. **Espacios controlados de pruebas**: el RD 817/2023 creó el primero español de IA, con una vigencia máxima de 36 meses que terminó el 10 de noviembre de 2026.
+> TRL 9: probado en operación.
+> MQTT usa TCP; CoAP, UDP.
+> Shor rompe RSA; Grover debilita a la mitad las claves simétricas.
+> Gemelo: datos en los dos sentidos; sombra, en uno.
+> RPA es frágil: si hay API, úsala.
+@@ acceso
+# Dónde empieza y acaba el acceso
+La **red de acceso** une al abonado con el primer nodo del operador; después, **agregación** y **núcleo**. Es la parte más cara: obra civil y muchos puntos. **CPE**: equipo del cliente. **PTRO**: punto de terminación de red, frontera de responsabilidad.
+# Cobre: por qué se acaba
+**ADSL2+**: hasta 24 Mb/s cerca de la central. **VDSL2**: 100 o más con pocos cientos de metros. **G.fast**: cerca de 1 Gb/s a menos de 100 m. Límites: **atenuación**, **diafonía** y ruido. **DMT** divide la banda en tonos; **DSLAM** agrupa abonados; *splitter* separa voz y datos.
+En España, Telefónica apagó sus últimas **661 centrales de cobre el 27 de mayo de 2025**, y con ellas el ADSL. La voz fija viaja hoy por fibra o por red móvil: hay que revisar ascensores, alarmas y teleasistencia que dependían del par de cobre.
+# Fibra: contar decibelios
+**PON**: sin elementos activos entre central y casa. **OLT** en central, **ODN** con divisores y **ONT** en casa. Bajada por **difusión** (cada ONT filtra lo suyo, cifrado AES); subida por **TDMA** con turnos que asigna la OLT.
+- **GPON** G.984: 2,488 / 1,244 Gb/s, 1490 / 1310 nm. **XGS-PON** G.9807.1: 10 / 10, 1577 / 1270 nm. **50G-PON** G.9804. **EPON**: IEEE 802.3ah. Conviven en la misma fibra por usar distinta **longitud de onda**.
+**Presupuesto óptico**, clase B+: 28 dB. Ejercicio: divisor 1:64, 20 dB; 8 km a 0,35 dB/km, 2,8; cuatro empalmes de 0,1, 0,4; cuatro conectores de 0,3, 1,2. Total **24,4 dB**; margen de 3,6: válido. Con 25 km: 30,35 dB, **no cabe**.
+**Reparto**: 2.488 / 64 = 39 Mb/s garantizados en teoría si todos descargan a la vez; se venden 600 porque no coinciden: **sobresuscripción**.
+**AON**: Ethernet activo punto a punto; caudal dedicado y más equipos.
+**Mayorista**: **MARCo**, acceso a conductos; **NEBA** local (entrega en central) y **NEBA fibra**; coinversión.
+# Cable
+**HFC**: fibra hasta un nodo óptico y coaxial en árbol, con amplificadores. **CMTS** en cabecera y **cable módem**. **DOCSIS 3.0**: agrupa canales. **3.1**: **OFDM**, hasta 10 / 1-2 Gb/s. **4.0**: hasta 10 / 6, con espectro ampliado o dúplex completo.
+El coaxial del nodo es **medio compartido**: a las 22:00 baja la velocidad si hay muchos vecinos. Solución: **dividir el nodo**. Subida: banda baja y sensible a ruido de las casas, llamado **ingreso**.
+Servicios: televisión, Internet y voz (**PacketCable**). Los operadores pasan a **FTTH** con RFoG o PON.
+Ley y despliegue: la televisión por cable nació con demarcaciones; hoy se opera con la notificación general de la Ley 11/2022.
+# Radio como acceso
+- **LTE**: OFDMA abajo y SC-FDMA arriba; canales de 1,4 a 20 MHz; **agregación de portadoras** y MIMO. **5G NR**: canales de hasta 100 MHz en banda media y 400 en milimétricas; subportadoras de 15 a 120 kHz; **haces**.
+- **FWA**: 4G o 5G en ubicación fija. **WiMAX**, 802.16: histórico. **LMDS**: banda alta con visión directa. **Wi-Fi**: acceso local y zonas públicas.
+- **Satélite**: **GEO** a 35.786 km, ida y vuelta de unos **480-600 ms**; **LEO**, a unos 550 km, 25-50 ms, con constelación y cambio continuo de satélite. **MEO**: intermedio.
+Cálculo GEO: subida y bajada, 71.572 km; petición y respuesta, el doble, 143.144 km / 300.000 = **477 ms**.
+**PLC**: por la red eléctrica; hoy, dentro de casa y contadores.
+# Elegir con un caso
+Tres núcleos rurales:
+- A, 400 viviendas, a 6 km de un nodo de fibra: **FTTH** con ayuda pública.
+- B, 60 viviendas dispersas con cobertura 5G media: **FWA**, con antena exterior.
+- C, refugio de montaña sin nada: **LEO**.
+Criterios: viviendas por kilómetro, obra civil aprovechable, caudal, latencia, coste a diez años y resiliencia. El centro de salud de A pide **dos caminos distintos**: fibra y 5G; dos fibras por el mismo conducto fallan juntas.
+Indicadores de calidad: caudal en hora punta, latencia, **fluctuación**, pérdida y disponibilidad. Con 99,9 % al año: **8,76 h** de corte.
+> PON: divisores pasivos y turnos en subida.
+> 1:64 consume unos 20 dB.
+> El coaxial se comparte; dividir el nodo lo alivia.
+> GEO: medio segundo; LEO: decenas de milisegundos.
+> Dos enlaces por la misma zanja no son redundancia.

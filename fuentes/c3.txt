@@ -1,0 +1,1368 @@
+@@ si | Los sistemas de información y la información en las organizaciones
+# Concepto
+Un **sistema de información** es el conjunto de **personas, procesos, datos y tecnología** que recoge, procesa, almacena y distribuye información para apoyar la operación, el control y la decisión. No equivale a sistema informático: este es solo su parte automatizada.
+- **Dato**: hecho sin interpretar. **Información**: dato con contexto y significado. **Conocimiento**: información asimilada que permite actuar.
+- Teoría general de sistemas (Bertalanffy): entrada, proceso, salida, retroalimentación, entorno, frontera y **entropía**.
+# Clasificación por niveles
+- **Operacional**: **TPS**, procesamiento de transacciones.
+- **Táctico**: **MIS**, informes periódicos; **DSS**, apoyo a decisiones semiestructuradas.
+- **Estratégico**: **EIS o ESS**, indicadores para la alta dirección.
+- Transversales: ERP, CRM, gestión documental, gestión del conocimiento.
+La pirámide de **Anthony** distingue planificación estratégica, control de gestión y control operacional.
+# Calidad y valor de la información
+Atributos: exactitud, completitud, oportunidad, relevancia, consistencia, accesibilidad, seguridad. Su valor depende de la decisión que mejora. **COBIT** añade eficacia, eficiencia, confidencialidad, integridad, disponibilidad, cumplimiento y fiabilidad.
+# Dimensionamiento eficiente
+- **Requisitos**: usuarios concurrentes, transacciones por segundo, volumen y crecimiento de datos, tiempos de respuesta, picos.
+- **Ley de Little**: *L = λ · W*. Si llegan 50 peticiones por segundo y cada una tarda 0,4 segundos, hay **20 peticiones simultáneas** de media.
+- **Escalado vertical** (más potencia por nodo) frente a **horizontal** (más nodos). La **ley de Amdahl** limita la mejora por paralelización: con fracción paralelizable *p* y *n* procesadores, aceleración = 1 / ((1 − p) + p / n).
+- **Pruebas de carga**, margen de crecimiento y elasticidad en la nube. Dimensionar para el pico con recursos propios encarece; quedarse corto degrada el servicio.
+- Métodos: comparativas (TPC, SPEC), extrapolación, simulación y teoría de colas.
+# La Administración como caso de organización basada en información
+La Administración toma decisiones sobre expedientes, registros y censos: la información es su materia prima. Rasgos propios: legalidad del dato, conservación a largo plazo, interoperabilidad, transparencia y reutilización. Las **estructuras** condicionan los sistemas: funcional, divisional, matricial o en red (Mintzberg: ápice estratégico, línea media, núcleo de operaciones, tecnoestructura y personal de apoyo). La **ley de Conway** observa que el diseño de un sistema acaba reproduciendo la estructura de comunicación de quien lo construye.
+> Sistema de información incluye personas y procesos; sistema informático, no.
+> TPS operacional, MIS y DSS tácticos, EIS estratégico.
+> Little: concurrencia = tasa de llegada por tiempo de respuesta.
+> Amdahl: la parte secuencial limita la aceleración.
+? Si un sistema recibe 80 peticiones por segundo y cada una tarda 250 ms, ¿cuántas hay de media en curso?
++ 20
+~ 32
+~ 200
+~ 320
+= Ley de Little: 80 × 0,25 = 20.
+? ¿Qué sistema se asocia al nivel estratégico de la organización?
++ EIS
+~ TPS
+~ MIS
+~ ERP
+= Los sistemas de información ejecutiva ofrecen indicadores agregados a la alta dirección.
+? Con un 90 % de código paralelizable, la aceleración máxima teórica según Amdahl es:
++ 10
+~ 9
+~ 90
+~ Ilimitada
+= Con infinitos procesadores queda 1 / (1 − 0,9) = 10.
+? La ley de Conway afirma que:
++ El diseño de un sistema refleja la estructura de comunicación de la organización que lo crea
+~ Añadir personal a un proyecto retrasado lo retrasa más
+~ El trabajo se expande hasta ocupar el tiempo disponible
+~ El valor de una red crece con el cuadrado de sus nodos
+= Lo del personal añadido es la ley de Brooks; lo del tiempo disponible, la de Parkinson; lo del valor de la red, la de Metcalfe.
+
+@@ gobtic | Gobernanza TIC, dirección de sistemas y planificación estratégica
+# Gobernanza y gestión
+**Gobernar** es evaluar, orientar y supervisar; **gestionar** es planificar, construir, ejecutar y controlar. La norma **ISO/IEC 38500** fija principios de gobierno de las TI: en su edición clásica, responsabilidad, estrategia, adquisición, rendimiento, cumplimiento y comportamiento humano.
+# Modelo de la AGE
+El **RD 1125/2024** regula la organización y los instrumentos operativos para la Administración digital de la AGE. Sustituyó al RD 806/2014, que aún aparece en exámenes anteriores:
+- **CETIC**: órgano colegiado superior. La preside el ministro de Transformación Digital y de la Función Pública, se reúne al menos **cada tres meses** e informa **cada año** al Consejo de Ministros. Propone la estrategia, que aprueba el **Gobierno**.
+- **Comité de Dirección de las TIC (CDTIC)**: coordina a la Agencia con los responsables TIC de los ministerios. Lo preside la dirección de la **Agencia Estatal de Administración Digital**.
+- **Comisiones Ministeriales de Administración Digital (CMAD)**: una por ministerio, presidida por la Subsecretaría o por el órgano superior competente en TIC. La Agencia asiste con voz y sin voto.
+- **Unidades TIC** de los departamentos.
+- **Medios y servicios transversales**, de uso obligatorio. El RD 806/2014 los llamaba «compartidos». Los declara la CETIC a propuesta del Consejo Rector de la Agencia.
+- **Informe técnico de la Agencia**: obligatorio antes de licitar bienes y servicios informáticos. Plazo de **cinco días hábiles**, ampliable hasta **quince**.
+La antigua Secretaría General de Administración Digital se transformó en la **Agencia Estatal de Administración Digital (AEAD)**, cuyo estatuto aprobó el RD 1118/2024. Desde junio de 2026 (RD 466/2026) tiene **cinco órganos directivos**: Administración Digital, Prestación de Infraestructuras y Operaciones, Ciberseguridad, Tecnologías Disruptivas e Integridad de los Datos, y Secretaría General. La estructura ministerial cambia a menudo: comprueba la norma vigente antes del examen.
+Hitos de planificación: Informe **CORA** (2013), Estrategia TIC 2015-2020, Plan de Digitalización de las Administraciones Públicas 2021-2025.
+# El directivo TI (CIO)
+Alinea la tecnología con los objetivos de la organización. Funciones: estrategia, arquitectura, cartera de proyectos, presupuesto, proveedores, seguridad, personas y rendición de cuentas. Conviene separar el papel del **responsable de seguridad**: el ENS exige diferenciar **responsable de la información, del servicio, de la seguridad y del sistema**.
+**Modelo de alineamiento estratégico** de Henderson y Venkatraman: estrategia de negocio, estrategia TI, infraestructura organizativa e infraestructura TI.
+# Planificación estratégica de sistemas
+- **Fases**: análisis de la situación, diagnóstico (DAFO), visión y objetivos, arquitectura objetivo, cartera y priorización, hoja de ruta, seguimiento.
+- **Métrica v3** dedica a ello el proceso **PSI** (Planificación de Sistemas de Información).
+- Técnicas: factores críticos de éxito (Rockart), cadena de valor y cinco fuerzas (Porter), matriz BCG, *Business Systems Planning*.
+- **Arquitectura empresarial**: **TOGAF** y su método **ADM** (negocio, datos, aplicaciones y tecnología); marco de **Zachman**.
+# Control de gestión
+Indicadores: **KPI** (rendimiento) y **KGI** (resultado). **Cuadro de mando** con perspectiva financiera, usuarios, procesos y aprendizaje. **OKR**: objetivo cualitativo y resultados clave medibles.
+# Organización de un centro de sistemas
+Áreas habituales: desarrollo, sistemas y explotación, comunicaciones, seguridad, atención a usuarios, oficina de proyectos (**PMO**), calidad y arquitectura. Modelos **centralizado, descentralizado y federado**. Tendencias: equipos de producto, DevOps, ingeniería de fiabilidad (**SRE**) y contratación externa parcial, con retención interna del conocimiento crítico.
+> Gobernar: evaluar, orientar y supervisar. Gestionar: planificar, construir, ejecutar y controlar.
+> RD 1125/2024: CETIC, CMAD y Agencia Estatal de Administración Digital.
+> PSI es el proceso de planificación de Métrica v3.
+> TOGAF: ADM y cuatro dominios.
+? ¿Qué norma internacional trata del gobierno corporativo de las TI?
++ ISO/IEC 38500
+~ ISO/IEC 20000
+~ ISO/IEC 27001
+~ ISO 22301
+= La 20000 es de gestión de servicios, la 27001 de seguridad y la 22301 de continuidad.
+? ¿Qué órgano ministerial coordina la administración digital en cada departamento según el RD 1125/2024?
++ La Comisión Ministerial de Administración Digital
+~ La Comisión de Estrategia TIC
+~ El Comité Sectorial de Administración Electrónica
+~ El Consejo Superior de Informática
+= La Comisión de Estrategia TIC actúa para toda la AGE y el Comité Sectorial coordina con las comunidades.
+? El método de desarrollo de arquitecturas de TOGAF se denomina:
++ ADM
+~ PSI
+~ SIPOC
+~ BSP
+= Architecture Development Method. BSP es una metodología de planificación de IBM.
+? ¿Quién propuso los factores críticos de éxito como técnica de planificación?
++ Rockart
+~ Porter
+~ Zachman
+~ Deming
+= Porter es autor de la cadena de valor y las cinco fuerzas; Zachman, del marco de arquitectura.
+
+@@ norma | Normalización, conformidad y certificación
+# Conceptos
+**Normalización**: establecer soluciones comunes para problemas repetitivos. Una **norma** es un documento de aplicación **voluntaria** aprobado por un organismo reconocido, salvo que una ley la haga exigible. Un **estándar de facto** se impone por su uso; uno **de iure**, por un organismo formal.
+# Organismos
+- **Internacionales**: **ISO** (general), **IEC** (electrotecnia), **UIT** (telecomunicaciones; sector **UIT-T**, normalización, y **UIT-R**, radio). ISO e IEC comparten el comité **JTC 1** para tecnologías de la información.
+- **Europeos**: **CEN** (general), **CENELEC** (electrotecnia) y **ETSI** (telecomunicaciones).
+- **Nacionales**: **UNE** es el organismo español de normalización; **ANSI** el de Estados Unidos, **DIN** el alemán, **BSI** el británico.
+- **Sectoriales**: **IEEE** (802.x), **IETF** (documentos **RFC**), **W3C** (web), **OASIS**, **OMG** (UML, BPMN), **ECMA**, **NIST**.
+Hasta 2017 AENOR normalizaba y certificaba. Hoy **UNE** normaliza y **AENOR** es una entidad comercial de certificación.
+# Tipos de documento
+- ISO: norma internacional (IS), especificación técnica (TS), informe técnico (TR). Las normas se revisan al menos cada **cinco años**.
+- **Norma armonizada europea**: elaborada a petición de la Comisión y citada en el Diario Oficial; da **presunción de conformidad** con la legislación. Marco: Reglamento (UE) 1025/2012.
+- Prefijos: **UNE-EN ISO** indica norma internacional adoptada en Europa y España.
+# Evaluación de la conformidad
+- **Primera parte**: el fabricante declara. **Segunda parte**: el cliente evalúa. **Tercera parte**: un organismo independiente **certifica**.
+- **Certificación**: acredita que un producto, sistema o persona cumple una norma.
+- **Acreditación**: reconoce la **competencia técnica** del organismo que certifica o ensaya. En España la única entidad nacional es **ENAC** (Reglamento (CE) 765/2008).
+- **Homologación**: aprobación por una autoridad pública conforme a un reglamento técnico.
+- **Marcado CE**: declara el cumplimiento de los requisitos legales de la Unión. No es una marca de calidad.
+- Pruebas: de **conformidad** (cumple la especificación) y de **interoperabilidad** (funciona con otros).
+# Certificación de seguridad
+- **Common Criteria (ISO/IEC 15408)**: niveles de garantía **EAL1 a EAL7**. En España el **Organismo de Certificación** pertenece al **CCN**.
+- El **Reglamento (UE) 2019/881** creó el marco europeo de certificación, con niveles **básico, sustancial y elevado**; el primer esquema es **EUCC**.
+- El catálogo **CPSTIC** (guía CCN-STIC 105) reúne productos cualificados y aprobados.
+- **Certificación de conformidad con el ENS**: obligatoria para sistemas de categoría media y alta; la básica admite autoevaluación con declaración.
+> UNE normaliza, AENOR certifica, ENAC acredita.
+> CEN, CENELEC y ETSI son los tres organismos europeos.
+> Common Criteria: EAL1 a EAL7. En España certifica el CCN.
+> CE no es calidad: es cumplimiento legal.
+? ¿Qué entidad acredita en España a los organismos de certificación?
++ ENAC
+~ AENOR
+~ UNE
+~ CCN
+= Es la única entidad nacional de acreditación conforme al Reglamento 765/2008.
+? ¿Qué organismo europeo normaliza en telecomunicaciones?
++ ETSI
+~ CEN
+~ CENELEC
+~ UIT
+= La UIT es internacional y pertenece al sistema de Naciones Unidas.
+? ¿Cuál es el nivel más alto de garantía de evaluación en Common Criteria?
++ EAL7
+~ EAL4
+~ EAL5
+~ EAL10
+= EAL4 es el más habitual en productos comerciales.
+? Los documentos RFC los publica la comunidad de:
++ IETF
+~ W3C
+~ IEEE
+~ OMG
+= W3C publica recomendaciones, IEEE normas como 802.3, y OMG especificaciones como UML.
+
+@@ php | El entorno de desarrollo PHP
+# Características
+**PHP** (*PHP: Hypertext Preprocessor*) es un lenguaje **interpretado, de servidor, de tipado dinámico** y multiparadigma, creado por Rasmus Lerdorf en 1994. Su motor es **Zend Engine**, que compila a *opcodes*; **OPcache** los guarda en memoria y PHP 8 añadió compilación **JIT**. Es software libre.
+- Arquitectura clásica **LAMP**: Linux, Apache, MySQL o MariaDB y PHP. Con Nginx se usa **PHP-FPM** (FastCGI).
+- Cada petición empieza de cero: **no comparte estado** salvo sesión, caché o base de datos.
+# Sintaxis esencial
+- Código entre `<?php` y `?>`. Las variables empiezan por `$`. Sentencias terminadas en punto y coma.
+- Tipos: bool, int, float, string, array, object, callable, iterable, null, resource.
+- El **punto** concatena. **==** compara con conversión; **===** compara valor y tipo. `??` es fusión de null; `?->`, acceso seguro.
+- Comillas **dobles** interpretan variables; las **simples**, no.
+- **Superglobales**: `$_GET`, `$_POST`, `$_COOKIE`, `$_SESSION`, `$_SERVER`, `$_FILES`, `$_REQUEST`, `$_ENV`, `$GLOBALS`.
+- `include` avisa si falta el archivo y sigue; `require` detiene la ejecución. Con `_once` se cargan una sola vez.
+# Orientación a objetos
+Clases, **interfaces**, clases abstractas, herencia **simple**, **traits** (reutilización horizontal), espacios de nombres, excepciones y métodos mágicos (`__construct`, `__get`, `__toString`). PHP 8 incorporó **argumentos con nombre, tipos unión, atributos, `match` y promoción de propiedades en el constructor**; 8.1, **enumeraciones** y propiedades de solo lectura; 8.2, clases de solo lectura.
+# Acceso a datos
+- **PDO**: interfaz común para distintos gestores. **MySQLi**: solo MySQL y MariaDB.
+- Las **consultas preparadas** separan código y datos y **evitan la inyección SQL**.
+- ORM: **Doctrine** (patrón *Data Mapper*) y **Eloquent** (*Active Record*).
+# Ecosistema
+- **Composer**: gestor de dependencias. Archivos `composer.json` y `composer.lock`. Repositorio **Packagist**.
+- Marcos: **Laravel, Symfony, CodeIgniter**. Plantillas: **Blade, Twig**.
+- CMS: **WordPress, Drupal, Joomla, Moodle** (aprendizaje).
+- Pruebas: **PHPUnit**. Análisis: PHPStan. Recomendaciones de estilo e interoperabilidad: **PSR** del grupo PHP-FIG (PSR-4, autocarga; PSR-12, estilo; PSR-7, mensajes HTTP).
+# Seguridad
+- **Validar la entrada** y **escapar la salida** con `htmlspecialchars` contra XSS.
+- Contraseñas con `password_hash` y `password_verify` (bcrypt o Argon2). Nunca MD5 ni SHA-1.
+- Testigos **CSRF**; regenerar el identificador de sesión tras el inicio; cookies `HttpOnly`, `Secure` y `SameSite`.
+- En producción, `display_errors` desactivado y versión con soporte.
+> Triple igual compara también el tipo.
+> require detiene; include solo avisa.
+> PDO con consultas preparadas evita inyección SQL.
+> Composer instala; Packagist publica; PSR-4 autocarga.
+? ¿Qué mecanismo de PHP permite reutilizar métodos en clases sin relación de herencia?
++ Los traits
+~ Las interfaces
+~ Los espacios de nombres
+~ Las superglobales
+= PHP solo admite herencia simple; los traits aportan reutilización horizontal.
+? ¿Qué función debe usarse para almacenar contraseñas en PHP?
++ password_hash
+~ md5
+~ sha1
+~ base64_encode
+= Usa algoritmos lentos con sal. Base64 ni siquiera es cifrado.
+? ¿Qué devuelve la comparación `"5" === 5` en PHP?
++ false
+~ true
+~ null
+~ Un error de sintaxis
+= Los tipos son distintos. Con == el resultado sería true.
+? ¿Cuál es el gestor de dependencias habitual en PHP?
++ Composer
+~ Packagist
+~ Maven
+~ PEAR-FIG
+= Packagist es el repositorio principal del que Composer descarga paquetes.
+
+@@ datos | Ciencia de datos y gobierno del dato
+# Ciclo de vida de un proyecto de datos
+**CRISP-DM**: comprensión del negocio, comprensión de los datos, preparación, modelado, evaluación y despliegue. Es iterativo, y la preparación suele llevarse la mayor parte del esfuerzo. **MLOps** añade control de versiones de datos y modelos, despliegue automatizado y vigilancia de la **deriva**.
+# Estadística básica
+- **Centralización**: media (sensible a atípicos), **mediana**, moda. **Dispersión**: varianza, desviación típica, rango intercuartílico.
+- **Correlación** de Pearson: entre −1 y 1, mide relación lineal. **No implica causalidad**.
+- **Inferencia**: hipótesis nula, **error tipo I** (rechazarla siendo cierta) y **tipo II** (no rechazarla siendo falsa); el **valor p** no es la probabilidad de que la hipótesis sea cierta.
+- **Clasificación**: precisión = VP / (VP + FP); exhaustividad = VP / (VP + FN); F1 es su media armónica. En clases desequilibradas la exactitud engaña.
+- **Sobreajuste**: buen resultado en entrenamiento y malo en datos nuevos. Se controla con validación cruzada y regularización.
+# Herramientas y visualización
+Python (pandas, NumPy, scikit-learn), R, SQL, cuadernos Jupyter, Spark; visualización con Power BI, Tableau o Matplotlib. Elegir el gráfico según la pregunta: comparación, barras; evolución, líneas; relación, dispersión; distribución, histograma o caja.
+# Arquitecturas
+- **Data warehouse**: datos estructurados, esquema al escribir. **Data lake**: datos en bruto, esquema al leer. **Lakehouse**: une ambos con transacciones sobre formatos abiertos (Delta Lake, Iceberg).
+- **Data mesh**: propiedad por dominio, dato como producto, plataforma de autoservicio y gobierno federado. **Data fabric**: integración apoyada en metadatos.
+- **Espacios de datos**: ecosistemas de intercambio soberano con reglas comunes (Gaia-X, IDSA). En España, la **Oficina del Dato** los impulsa.
+# Gobierno del dato
+Asigna decisiones y responsabilidades sobre los datos. Roles: **propietario** (*data owner*), **custodio** (*data steward*), responsable del dato (**CDO**). Marco de referencia: **DAMA-DMBOK**. En España, las normas **UNE 0077** (gobierno), **UNE 0078** (gestión), **UNE 0079** (calidad), UNE 0080 (evaluación de madurez) y UNE 0081 (evaluación de calidad).
+## Calidad
+Exactitud, completitud, consistencia, credibilidad y actualidad son las cinco características inherentes de **ISO/IEC 25012**. **Datos maestros** (MDM) y datos de referencia evitan versiones contradictorias.
+## Catálogos y semántica
+- **DCAT** y **DCAT-AP**: vocabulario para catálogos; DCAT-AP-ES es el perfil español. **datos.gob.es** es el catálogo nacional.
+- **Taxonomía**: jerarquía. **Tesauro**: añade relaciones asociativas. **Ontología**: modelo formal con clases, propiedades y reglas.
+- Web semántica: **RDF** (tripletas sujeto, predicado y objeto), **RDFS**, **OWL**, **SPARQL**, **SKOS**.
+# Marco legal
+**Ley 37/2007** de reutilización, **Directiva (UE) 2019/1024** de datos abiertos, Reglamento (UE) 2023/138 de **conjuntos de datos de alto valor**, **Reglamento de Gobernanza de Datos** (2022/868) y **Reglamento de Datos** (2023/2854), aplicable desde el 12 de septiembre de 2025.
+> CRISP-DM: seis fases, empieza por el negocio.
+> Precisión penaliza falsos positivos; exhaustividad, falsos negativos.
+> Lago: esquema al leer. Almacén: esquema al escribir.
+> UNE 0077 gobierno, 0078 gestión, 0079 calidad.
+? Un modelo acierta 80 de los 100 casos que marca como fraude, y se le escapan 120 fraudes. ¿Cuál es su exhaustividad?
++ 40 %
+~ 80 %
+~ 60 %
+~ 67 %
+= VP / (VP + FN) = 80 / (80 + 120) = 40 %. El 80 % es la precisión.
+? ¿Qué especificación española trata del gobierno del dato?
++ UNE 0077
+~ UNE 0079
+~ UNE 139803
+~ UNE 66178
+= La 0079 es de gestión de la calidad del dato y la 139803, de accesibilidad web.
+? ¿Qué lenguaje se utiliza para consultar datos en RDF?
++ SPARQL
+~ XQuery
+~ OWL
+~ SKOS
+= OWL describe ontologías y SKOS, vocabularios controlados.
+? Rechazar la hipótesis nula cuando es verdadera constituye:
++ Un error de tipo I
+~ Un error de tipo II
+~ Un sobreajuste
+~ La potencia del contraste
+= Su probabilidad es el nivel de significación.
+? ¿Qué medida central resulta menos afectada por valores atípicos?
++ La mediana
+~ La media aritmética
+~ La media ponderada
+~ La varianza
+= La varianza, además, es una medida de dispersión.
+
+@@ erp | Sistemas ERP y CRM
+# ERP
+Un **sistema de planificación de recursos empresariales** integra los procesos de la organización en una **base de datos única**: finanzas, compras, inventario, producción, recursos humanos, ventas. Procede de **MRP** (materiales) y **MRP II** (recursos de fabricación).
+- **Características**: modular, integrado, parametrizable, con procesos estándar incorporados.
+- **Ventajas**: dato único, trazabilidad, eliminación de duplicidades. **Inconvenientes**: coste, rigidez, dependencia del proveedor, cambio organizativo.
+- **Productos**: SAP S/4HANA, Oracle, Microsoft Dynamics 365, Odoo (libre en su edición comunitaria).
+- **Parametrizar** es configurar con opciones previstas; **personalizar** es cambiar el código, lo que encarece las actualizaciones.
+## Implantación
+Análisis de procesos y de desajustes (*fit-gap*), parametrización, migración, pruebas, formación, arranque y soporte. Estrategias: **big bang**, por **fases** o en **paralelo**. Factores de éxito: apoyo de la dirección, gestión del cambio y limitar los desarrollos a medida.
+## En la Administración
+SIC'3 (contabilidad del Estado), SOROLLA2 (gestión económica), **NEDAES** (nóminas), **SIGP** (personal), **FACe** (facturas) y **GEISER** (registro) cubren funciones equivalentes mediante sistemas comunes.
+# CRM
+La **gestión de la relación con el cliente** es una estrategia, no solo un programa. Ámbitos: marketing, ventas y servicio.
+- **Operacional**: automatiza la atención y los procesos. **Analítico**: explota los datos (segmentación, abandono, valor de vida). **Colaborativo**: integra canales.
+- En lo público se habla de **CiRM**: visión única de la ciudadanía, cita previa, historial de contactos, proactividad. Límites: finalidad y minimización de datos.
+- Productos: Salesforce, Dynamics 365, SugarCRM, HubSpot.
+# Informes a la dirección
+El **reporting** resume datos con periodicidad y formato definidos. Un buen informe directivo empieza por la conclusión, compara con el objetivo, explica desviaciones y propone decisiones. Tipos: periódico, por excepción y *ad hoc*. Herramientas: Power BI, Tableau, MicroStrategy, Pentaho, JasperReports.
+# Integración
+**EAI**, buses de servicio, API y colas de mensajes conectan ERP y CRM con otros sistemas. Se extraen datos a un almacén con **ETL** o **ELT** para no cargar el sistema transaccional.
+> ERP: base de datos única. Origen, MRP y MRP II.
+> Parametrizar no toca el código; personalizar, sí.
+> CRM operacional, analítico y colaborativo.
+> Fit-gap: qué cubre el producto y qué no.
+? ¿Qué tipo de CRM explota los datos para segmentar y predecir comportamientos?
++ Analítico
+~ Operacional
+~ Colaborativo
+~ Transaccional
+= El operacional automatiza procesos y el colaborativo integra canales.
+? ¿Qué ventaja define a un ERP frente a aplicaciones departamentales aisladas?
++ La integración sobre una base de datos común
+~ El menor coste inicial
+~ La ausencia de parametrización
+~ La independencia del proveedor
+= El dato se introduce una vez y lo comparten todos los módulos.
+? El análisis que compara los procesos de la organización con los que ofrece el producto se llama:
++ Fit-gap
+~ Big bang
+~ Benchmarking
+~ Roll-back
+= Identifica qué se cubre de serie y qué exige adaptación.
+? Un ERP evolucionó históricamente a partir de los sistemas:
++ MRP y MRP II
+~ CRM y SCM
+~ OLAP
+~ CAD y CAM
+= Los MRP planificaban necesidades de materiales y luego recursos de fabricación.
+
+@@ elearn | Aprendizaje electrónico
+# Conceptos
+**E-learning**: formación con apoyo digital. Modalidades: **síncrona** (aula virtual), **asíncrona** (a su ritmo), **semipresencial** (*blended*), **m-learning** (móvil), **microaprendizaje**, **MOOC** (cursos masivos y abiertos) y **gamificación**.
+- **Clase invertida**: la teoría se estudia antes y el aula se dedica a practicar.
+- Ventajas: flexibilidad, escala, trazabilidad. Riesgos: abandono, brecha digital, aislamiento.
+# Herramientas
+- **LMS**: gestiona usuarios, cursos, seguimiento y evaluación. **Moodle**, Canvas, Blackboard, Sakai.
+- **LCMS**: además crea y gestiona contenidos reutilizables.
+- **Herramientas de autor**: eXeLearning, Articulate, H5P.
+- **LXP**: plataforma centrada en la experiencia y recomendación.
+En la Administración, el **INAP** ofrece formación en línea y un banco de contenidos; el SEPE y el Ministerio de Educación tienen plataformas propias.
+# Diseño instruccional
+Modelo **ADDIE**: análisis, diseño, desarrollo, implantación y evaluación. Taxonomía de **Bloom** revisada: recordar, comprender, aplicar, analizar, evaluar y crear. Evaluación de **Kirkpatrick**: reacción, aprendizaje, comportamiento y resultados.
+# Normalización
+- **SCORM** (iniciativa ADL): empaqueta contenidos y define su comunicación con el LMS. Partes: **modelo de agregación de contenidos (CAM)**, **entorno de ejecución (RTE)** y **secuenciación y navegación (SN)**, esta última de SCORM 2004. El paquete es un ZIP con el manifiesto **imsmanifest.xml**.
+- **xAPI** (Tin Can): registra experiencias como enunciados **actor, verbo y objeto** en un **LRS**, también fuera del LMS.
+- **cmi5**: perfil de xAPI para cursos lanzados desde un LMS.
+- **IMS Global (1EdTech)**: **LTI** conecta herramientas externas, **QTI** describe exámenes, *Common Cartridge* empaqueta cursos.
+- **LOM** (IEEE 1484.12.1): metadatos de objetos de aprendizaje; perfil español **LOM-ES**.
+- **AICC**: especificación previa, procedente de la aviación.
+Un **objeto de aprendizaje** es una unidad digital reutilizable con objetivo, contenido, actividad y evaluación.
+# Implantación
+Análisis de necesidades, elección de plataforma, accesibilidad (RD 1112/2018), identidad federada, contenidos, tutorización, soporte, protección de datos de alumnado y medición del impacto. La figura del **tutor** es la que más reduce el abandono.
+> LMS gestiona cursos; LCMS además crea contenidos.
+> SCORM: CAM, RTE y SN; manifiesto imsmanifest.xml.
+> xAPI: actor, verbo y objeto, en un LRS.
+> LTI conecta herramientas; QTI, exámenes; LOM, metadatos.
+? ¿Cómo se estructura un enunciado de xAPI?
++ Actor, verbo y objeto
+~ Clave y valor
+~ Sujeto y calificación
+~ Curso, módulo y lección
+= Por ejemplo: Ana completó el módulo 3. Se guarda en un LRS.
+? ¿Qué especificación permite integrar una herramienta externa en un LMS?
++ LTI
+~ QTI
+~ LOM
+~ AICC
+= QTI describe preguntas y pruebas; LOM, metadatos.
+? ¿Qué archivo describe el contenido de un paquete SCORM?
++ imsmanifest.xml
+~ index.json
+~ scorm.ini
+~ manifest.mf
+= Está en la raíz del paquete ZIP.
+? ¿Cuál es el primer nivel de evaluación del modelo de Kirkpatrick?
++ Reacción
+~ Aprendizaje
+~ Comportamiento
+~ Resultados
+= Mide la satisfacción de los participantes.
+
+@@ sig | Sistemas de información geográfica
+# Concepto
+Un **SIG** captura, almacena, analiza y representa información **georreferenciada**. Combina geometría, atributos y relaciones espaciales. Usos públicos: catastro, urbanismo, emergencias, medio ambiente, transporte, agricultura.
+# Modelos de datos
+- **Vectorial**: **puntos, líneas y polígonos** con atributos. Preciso para límites y redes; permite **topología** (adyacencia, conectividad, contención).
+- **Ráster**: malla de celdas con un valor. Adecuado para variables continuas: altitud, temperatura, imágenes de satélite. La **resolución** es el tamaño de la celda.
+- **Modelos digitales**: **MDT** (terreno), **MDS** (superficie, con edificios y vegetación). Se obtienen con **LiDAR**.
+# Referencia espacial
+- **Elipsoide** (forma matemática), **geoide** (superficie equipotencial) y **datum** (posición del elipsoide).
+- Sistema oficial en España: **ETRS89** en la Península, Baleares, Ceuta y Melilla; **REGCAN95** en Canarias (RD 1071/2007). Altitudes: nivel medio del mar en **Alicante** para la Península y referencias mareográficas locales en cada isla.
+- Proyección **UTM**: husos de 6 grados; España usa **29, 30 y 31**, y **28** en Canarias. Para escalas menores, Lambert cónica conforme.
+- Códigos **EPSG**: 4326 (WGS84), 25830 (ETRS89 UTM 30N), 3857 (web).
+# Formatos y software
+- Vectorial: **Shapefile** (.shp, .shx, .dbf), **GeoPackage**, **GeoJSON**, **GML**, **KML**. Ráster: **GeoTIFF**, ECW.
+- Escritorio: **QGIS**, **gvSIG** (origen valenciano), ArcGIS. Base de datos: **PostGIS**, Oracle Spatial. Servidor: **GeoServer**, MapServer. Web: **Leaflet**, OpenLayers.
+# Análisis espacial
+Superposición de capas, **área de influencia** (*buffer*), intersección, unión, consulta espacial, interpolación, análisis de redes (ruta óptima), visibilidad, **geocodificación** (dirección a coordenadas).
+# Servicios estándar del OGC
+- **WMS**: devuelve **imágenes** de mapa. **WMTS**: teselas pregeneradas.
+- **WFS**: devuelve **objetos vectoriales** y puede permitir edición. **WCS**: coberturas ráster con valores.
+- **CSW**: catálogo de **metadatos**. **WPS**: procesos. Los sustituye gradualmente la familia **OGC API**.
+# Infraestructuras de datos espaciales
+La **Directiva 2007/2/CE, INSPIRE**, crea la infraestructura europea, transpuesta por la **Ley 14/2010 (LISIGE)**. La **IDEE** es la española. El **Instituto Geográfico Nacional** y su Centro Nacional de Información Geográfica ofrecen cartografía y el Plan Nacional de Ortofotografía Aérea (PNOA). Los servicios INSPIRE son localización, visualización, descarga, transformación y acceso a servicios.
+> Vectorial: límites y redes. Ráster: variables continuas.
+> WMS da imágenes; WFS, objetos; CSW, metadatos.
+> ETRS89 y REGCAN95 son los sistemas oficiales.
+> INSPIRE: Directiva 2007/2/CE; Ley 14/2010.
+? ¿Qué servicio del OGC devuelve objetos geográficos vectoriales?
++ WFS
+~ WMS
+~ WMTS
+~ CSW
+= WMS y WMTS devuelven imágenes, y CSW, metadatos.
+? ¿Cuál es el sistema geodésico de referencia oficial en la Península?
++ ETRS89
+~ ED50
+~ WGS84
+~ REGCAN95
+= Lo fija el RD 1071/2007. ED50 es el anterior y REGCAN95 se usa en Canarias.
+? Para representar la altitud continua de un territorio se utiliza normalmente un modelo:
++ Ráster
+~ Vectorial de puntos
+~ Topológico
+~ Relacional
+= Un modelo digital del terreno asigna un valor de altitud a cada celda.
+? ¿Qué extensión añade capacidades espaciales a PostgreSQL?
++ PostGIS
+~ GeoServer
+~ Leaflet
+~ GDAL
+= GeoServer publica servicios, Leaflet es una biblioteca web y GDAL convierte formatos.
+
+@@ ecom | Comercio electrónico, medios de pago y factura electrónica
+# Modelos
+**B2C** (empresa a consumidor), **B2B** (entre empresas), **C2C**, **B2G** o **B2A** (con la Administración), **C2B**. Formatos: tienda propia, mercado (*marketplace*), suscripción, *dropshipping*. La **omnicanalidad** integra tienda física y digital.
+# Marco legal
+- **Ley 34/2002 (LSSI)**: información obligatoria del prestador, contratación electrónica, comunicaciones comerciales con consentimiento previo, cookies. Los intermediarios se rigen hoy además por el **DSA**.
+- **RDLeg 1/2007**, de consumidores: **desistimiento de 14 días naturales** en ventas a distancia; doce meses más si no se informó.
+- **RDL 19/2018**, de servicios de pago, que transpone la **PSD2**: **autenticación reforzada** con dos factores de categorías distintas (**conocimiento, posesión, inherencia**), servicios de iniciación de pagos y de información sobre cuentas.
+# Medios de pago
+- **Tarjeta** con **3-D Secure 2**. **TPV virtual**: el comercio no trata los datos de tarjeta. Norma del sector: **PCI DSS**.
+- **Transferencia SEPA** e **inmediata**: el Reglamento (UE) 2024/886 obliga a ofrecerla y a verificar al beneficiario. **Bizum**, monederos digitales, contra reembolso, domiciliación.
+- **Tokenización**: sustituye el número de tarjeta por un valor sin significado.
+- Tributos y tasas: pasarela de la **AEAT** y **modelo 790**.
+# Gestión del negocio
+Catálogo, carrito, pasarela, logística, devoluciones, atención. Indicadores: **tasa de conversión**, coste de adquisición, valor medio del pedido, abandono de carrito, **ROAS**. Plataformas: PrestaShop, Magento, WooCommerce, Shopify.
+**EDI** es el intercambio estructurado entre aplicaciones, con el estándar **EDIFACT** de Naciones Unidas.
+# Factura electrónica
+Es la expedida y recibida en formato electrónico, con **autenticidad de origen, integridad y legibilidad**. No basta un PDF escaneado cuando se exige formato estructurado.
+- **Sector público**: **Ley 25/2013**. Obligatoria para sociedades y otras entidades; puede excluirse por debajo de **5.000 euros**. Formato **Facturae 3.2.x** con firma **XAdES**. Punto general de entrada: **FACe**. Códigos **DIR3**: oficina contable, órgano gestor y unidad tramitadora.
+- **Entre empresas**: la **Ley 18/2022** la extiende a empresarios y profesionales y el **RD 238/2026** la desarrolla. Será obligatoria a los 12 meses de la orden de la solución pública para quienes superan 8 millones de euros de volumen de operaciones (octubre de 2027) y a los 24 para el resto (octubre de 2028).
+- Estándar europeo: **EN 16931** (Directiva 2014/55/UE), sintaxis **UBL** y **CII**; red **Peppol**.
+- **VERIFACTU** (RD 1007/2023): requisitos de los programas de facturación: integridad, encadenamiento de registros y código QR. Es distinto de la obligación de factura electrónica. El RDL 43/2026 aplazó la adaptación de los programas a octubre de 2028.
+- El **SII** de la AEAT exige remitir los registros de facturación en cuatro días a grandes contribuyentes y otros obligados.
+> Desistimiento: 14 días naturales.
+> PSD2: dos factores de categorías distintas.
+> Facturae con XAdES, a través de FACe, con códigos DIR3.
+> EN 16931 es la norma semántica europea.
+? ¿Cuál de estas combinaciones cumple la autenticación reforzada de PSD2?
++ PIN y huella dactilar
+~ Contraseña y PIN
+~ Huella y reconocimiento facial
+~ Contraseña y pregunta secreta
+= Se necesitan dos categorías distintas. Contraseña, PIN y pregunta son conocimiento; huella y cara, inherencia.
+? ¿Qué formato de factura se usa en FACe?
++ Facturae
+~ PDF/A
+~ EDIFACT
+~ XBRL
+= Es un XML firmado con XAdES.
+? ¿Cuál es el plazo general de desistimiento en una compra a distancia?
++ 14 días naturales
+~ 7 días hábiles
+~ 15 días hábiles
+~ 30 días naturales
+= Art. 104 del RDLeg 1/2007.
+? ¿Qué códigos identifican los órganos destinatarios de una factura a la Administración?
++ DIR3
+~ CSV
+~ CPV
+~ NIF-IVA
+= CPV clasifica objetos de contratos y CSV es el código seguro de verificación.
+
+@@ img | Digitalización, impresión, OCR y reconocimiento biométrico
+# Imagen digital
+- **Mapa de bits**: malla de píxeles; pierde calidad al ampliar. **Vectorial**: fórmulas; escala sin pérdida (**SVG**, EPS).
+- **Resolución**: puntos por pulgada (ppp). **Profundidad de color**: bits por píxel; 24 bits dan 16,7 millones de colores.
+- **Tamaño sin comprimir** = ancho × alto × profundidad / 8. Una imagen de 1.920 × 1.080 a 24 bits ocupa unos **6,2 MB**.
+- **RGB** (aditivo, pantallas) y **CMYK** (sustractivo, impresión).
+## Formatos
+- **JPEG**: con pérdida, fotografías. **PNG**: sin pérdida, transparencia. **GIF**: 256 colores, animación. **TIFF**: archivo profesional. **WebP y AVIF**: web moderna. **JPEG 2000**: con o sin pérdida.
+- **PDF/A (ISO 19005)**: conservación a largo plazo: fuentes incrustadas, sin cifrado ni contenido ejecutable.
+# Digitalización
+Fases: preparación, captura, tratamiento (enderezado, limpieza, umbral), indexación con metadatos, control de calidad y almacenamiento. La **NTI de Digitalización de Documentos** exige una resolución mínima de **200 píxeles por pulgada**, imagen fiel e íntegra y metadatos mínimos. La **digitalización certificada** de facturas se rige por la Orden EHA/962/2007.
+# Impresión
+Láser (tóner y tambor), inyección de tinta, térmica, sublimación, matricial. Lenguajes **PostScript** y **PCL**. Costes por copia, impresión centralizada, retención segura con tarjeta y servicios gestionados.
+**Impresión 3D** o fabricación aditiva: **FDM** (filamento fundido), **SLA** (resina con láser), **SLS** (polvo sinterizado). Archivos **STL** y **3MF**; el laminador genera **G-code**.
+# OCR
+Convierte imágenes de texto en texto editable. Etapas: preproceso, segmentación, reconocimiento, posproceso con diccionario.
+- **OCR**: caracteres impresos. **ICR**: manuscritos. **OMR**: marcas (hojas de examen). **MICR**: tinta magnética.
+- Métrica: **tasa de error por carácter (CER)** y por palabra. Tesseract es un motor libre. Las redes neuronales profundas han sustituido a la comparación de patrones.
+# Biometría
+Reconoce personas por rasgos **fisiológicos** (huella, iris, rostro, venas, geometría de la mano) o **de comportamiento** (firma, voz, forma de teclear).
+- **Verificación** (1:1): ¿es quien dice ser? **Identificación** (1:N): ¿quién es?
+- **FAR**: falsa aceptación. **FRR**: falso rechazo. El punto donde coinciden es la **tasa de error igual (EER)**: cuanto menor, mejor.
+- **Prueba de vida** contra suplantaciones. Se guarda una **plantilla**, no la imagen.
+Son datos de **categoría especial** cuando identifican de manera unívoca (art. 9 RGPD): exigen excepción legal y, normalmente, **evaluación de impacto**. El Reglamento de IA restringe la identificación biométrica remota en tiempo real en espacios públicos con fines policiales.
+> OCR impreso, ICR manuscrito, OMR marcas.
+> Verificación 1:1; identificación 1:N.
+> FAR acepta impostores; FRR rechaza a legítimos; EER, donde se cruzan.
+> NTI de digitalización: 200 ppp como mínimo.
+? ¿Qué tecnología corrige automáticamente las marcas de una hoja de respuestas tipo test?
++ OMR
+~ OCR
+~ ICR
+~ MICR
+= OMR detecta la presencia de marcas en posiciones conocidas.
+? La tasa de falsa aceptación de un sistema biométrico mide:
++ La proporción de impostores aceptados
+~ La proporción de usuarios legítimos rechazados
+~ El punto de igual error
+~ El número de plantillas duplicadas
+= El rechazo de legítimos es la FRR.
+? ¿Cuánto ocupa sin comprimir una imagen de 1.000 × 1.000 píxeles a 24 bits?
++ 3 MB
+~ 24 MB
+~ 1 MB
+~ 8 MB
+= 1.000.000 × 24 / 8 = 3.000.000 bytes.
+? ¿Qué formato está normalizado para conservar documentos a largo plazo?
++ PDF/A
+~ PDF/X
+~ PostScript
+~ DOCX
+= Es la norma ISO 19005. PDF/X se orienta a artes gráficas.
+
+@@ chain | Blockchain
+# Fundamentos
+Una **cadena de bloques** es un registro **distribuido, replicado y resistente a la manipulación**, en el que los participantes acuerdan el estado sin una autoridad central. Es un tipo de **tecnología de registro distribuido (DLT)**.
+- Cada **bloque** contiene transacciones, marca de tiempo y el **hash del bloque anterior**. Cambiar uno invalida los siguientes.
+- Las transacciones se resumen en un **árbol de Merkle**, que permite comprobar una sin descargar todas.
+- La autoría se garantiza con **criptografía asimétrica**: Bitcoin y Ethereum usan ECDSA sobre la curva **secp256k1**.
+- Bitcoin (Satoshi Nakamoto, 2008) usa **SHA-256**; Ethereum, **Keccak-256**.
+# Tipos de red
+- **Públicas sin permiso**: Bitcoin, Ethereum. **Privadas o con permiso**: Hyperledger Fabric, Corda. **Consorcio o híbridas**: gobierno compartido.
+- El **trilema** señala la dificultad de lograr a la vez **descentralización, seguridad y escalabilidad**.
+# Consenso
+- **Prueba de trabajo (PoW)**: resolver un problema de cómputo; gran consumo energético. Riesgo del **ataque del 51 %**.
+- **Prueba de participación (PoS)**: validadores que depositan fondos. Ethereum la usa desde **septiembre de 2022** (*The Merge*).
+- **Prueba de autoridad (PoA)**: validadores conocidos. **PBFT, Raft**: redes con permiso. PBFT tolera *f* nodos maliciosos con **3f + 1** nodos.
+Una **bifurcación blanda** es compatible con versiones anteriores; una **dura**, no.
+# Contratos inteligentes
+Programas que se ejecutan en la red cuando se cumplen condiciones. En Ethereum se escriben en **Solidity** y corren en la **EVM**; su ejecución se paga en **gas**. Los **oráculos** aportan datos externos. Riesgos: errores irreversibles y reentrada. Estándares de token: **ERC-20** (fungible) y **ERC-721** (no fungible).
+# Aplicaciones públicas
+- **EBSI**: infraestructura europea de servicios blockchain, para verificar títulos, trazabilidad e identidad. La gestiona hoy el consorcio **EUROPEUM-EDIC**.
+- **Alastria**: consorcio español multisectorial.
+- **Identidad autosoberana**: identificadores descentralizados (**DID**) y credenciales verificables (W3C), base conceptual cercana a la **cartera europea de identidad digital** de eIDAS2.
+# Marco legal
+- **eIDAS2** regula los **libros mayores electrónicos cualificados**, con presunción de **integridad** de los registros y de que su **orden cronológico** secuencial es único y exacto. No presume que lo registrado sea verdad.
+- **MiCA** (Reglamento (UE) 2023/1114): mercados de criptoactivos.
+- En la contratación pública y la identificación, la **disposición adicional sexta de la Ley 39/2015** limitó el uso de registros distribuidos en sistemas de identificación y firma mientras no exista regulación estatal en el marco de la Unión.
+- **Protección de datos**: la inmutabilidad choca con el derecho de supresión. Solución habitual: datos personales **fuera de la cadena** y solo compromisos criptográficos dentro. Un hash puede seguir siendo dato personal.
+# ¿Cuándo usarla?
+Si existe una autoridad de confianza y una sola entidad escribe, una base de datos con firma y sellado de tiempo suele ser mejor. Tiene sentido con **varios escritores que no confían entre sí**.
+> Cada bloque enlaza con el anterior por su hash.
+> PoW gasta energía; PoS deposita fondos; Ethereum cambió en 2022.
+> PBFT: 3f + 1 nodos.
+> Datos personales, fuera de la cadena.
+? ¿Qué estructura permite verificar que una transacción está en un bloque sin descargarlo entero?
++ El árbol de Merkle
+~ El árbol B+
+~ La tabla hash distribuida
+~ El filtro de Bloom
+= Basta con los hashes del camino hasta la raíz.
+? ¿Cuántos nodos necesita PBFT para tolerar 2 nodos maliciosos?
++ 7
+~ 5
+~ 3
+~ 9
+= 3f + 1 = 3 × 2 + 1 = 7.
+? ¿Qué mecanismo de consenso usa Ethereum desde 2022?
++ Prueba de participación
+~ Prueba de trabajo
+~ Prueba de autoridad
+~ Raft
+= El cambio, llamado The Merge, redujo drásticamente su consumo energético.
+? ¿Qué iniciativa es la infraestructura europea de servicios blockchain?
++ EBSI
+~ Alastria
+~ Gaia-X
+~ Peppol
+= Alastria es un consorcio español; Gaia-X trata de espacios de datos y Peppol de documentos comerciales.
+
+@@ bpmn | Modelado de procesos con BPMN
+# Análisis dinámico
+Describe el comportamiento del sistema en el tiempo: qué ocurre, en qué orden y quién lo hace. Técnicas: **BPMN**, diagramas de flujo de datos, y los diagramas UML de **actividad, secuencia, estados y comunicación**. **Métrica v3** usa el modelado de procesos en el análisis estructurado.
+# Gestión por procesos
+**BPM** es la disciplina que identifica, modela, ejecuta, mide y mejora procesos. Un proceso transforma entradas en salidas con valor. Se clasifican en **estratégicos, operativos o clave y de apoyo**, y se representan en un **mapa de procesos**. La **reingeniería** (Hammer y Champy) busca un rediseño radical; la mejora continua, cambios graduales.
+# BPMN 2.0
+Norma del **OMG**, también **ISO/IEC 19510**. Comprensible para negocio y ejecutable por un motor.
+## Objetos de flujo
+- **Eventos** (círculos): **inicio** (borde fino), **intermedio** (doble) y **fin** (grueso). Pueden ser de mensaje, temporizador, error, señal, condición, compensación o terminación. **Capturan** (icono vacío) o **lanzan** (icono relleno).
+- **Actividades** (rectángulos redondeados): **tareas** (de usuario, de servicio, manual, script, regla de negocio, envío, recepción) y **subprocesos**.
+- **Compuertas** (rombos): **exclusiva** (X, un camino), **paralela** (+, todos), **inclusiva** (O, uno o varios), **basada en eventos** y compleja.
+## Conectores
+- **Flujo de secuencia** (línea continua): orden dentro de una piscina. **No cruza piscinas**.
+- **Flujo de mensaje** (línea discontinua): entre **participantes distintos**.
+- **Asociación**: une datos y anotaciones.
+## Contenedores y artefactos
+**Piscina** (*pool*): participante. **Calle** (*lane*): rol dentro de él. Artefactos: objetos de datos, grupos y anotaciones.
+## Tipos de diagrama
+Proceso (orquestación), **colaboración**, **coreografía** y conversación.
+# Ejemplo: solicitud de ayuda
+Piscina Ciudadanía envía un mensaje a la piscina Administración. Evento de inicio de mensaje; tarea de servicio «Registrar»; tarea de usuario «Revisar documentación»; compuerta exclusiva «¿Completa?». Si no lo está, se envía requerimiento y se espera en una **compuerta basada en eventos**: o llega la subsanación o vence el temporizador de **10 días** (art. 68 Ley 39/2015). Después, resolución y notificación.
+# Normas relacionadas
+**DMN** modela decisiones con tablas; **CMMN**, casos poco estructurados. **BPEL** orquesta servicios web. Motores: Camunda, Bonita, jBPM, Activiti. La **minería de procesos** descubre el flujo real a partir de registros de eventos.
+> Secuencia dentro de la piscina; mensaje entre piscinas.
+> Exclusiva X, paralela +, inclusiva O.
+> Borde fino, inicio; doble, intermedio; grueso, fin.
+> DMN decisiones, CMMN casos, BPEL orquestación.
+? En BPMN, ¿qué conector une actividades de dos piscinas distintas?
++ Flujo de mensaje
+~ Flujo de secuencia
+~ Asociación
+~ Flujo de datos
+= El flujo de secuencia no puede cruzar los límites de una piscina.
+? ¿Qué compuerta activa todos los caminos de salida a la vez?
++ Paralela
+~ Exclusiva
+~ Inclusiva
+~ Basada en eventos
+= Se dibuja con un signo más.
+? ¿Qué notación del OMG describe reglas de decisión mediante tablas?
++ DMN
+~ CMMN
+~ BPEL
+~ SysML
+= Complementa a BPMN: una tarea de regla de negocio puede invocar una decisión DMN.
+? Un evento BPMN dibujado con un círculo de borde grueso es:
++ De fin
+~ De inicio
+~ Intermedio
+~ De compensación siempre
+= Inicio, borde fino; intermedio, doble línea.
+
+@@ nofun | Requisitos no funcionales: rendimiento, seguridad y privacidad
+# Qué son
+Los requisitos **funcionales** dicen qué hace el sistema; los **no funcionales**, con qué calidad y bajo qué restricciones. Condicionan la **arquitectura** y son caros de añadir tarde. **ISO/IEC 25010:2023** ofrece nueve características: adecuación funcional, eficiencia de desempeño, compatibilidad, capacidad de interacción, fiabilidad, seguridad, mantenibilidad, flexibilidad y protección (*safety*).
+Deben ser **verificables**. Mal: «rápido». Bien: «el 95 % de las búsquedas responde en menos de 800 ms con 500 usuarios concurrentes».
+Un **escenario de calidad** indica fuente, estímulo, entorno, artefacto, respuesta y medida.
+# Rendimiento
+- Métricas: **latencia**, **rendimiento** (peticiones por segundo), **concurrencia**, utilización, **percentiles** (p95, p99). La media oculta los peores casos.
+- Pruebas: **carga** (volumen esperado), **estrés** (hasta romper), **picos**, **resistencia** (larga duración, detecta fugas de memoria) y escalabilidad. Herramientas: JMeter, Gatling, k6.
+- Técnicas: caché, índices, asincronía, balanceo, CDN, paginación, agrupación de conexiones.
+# Disponibilidad y fiabilidad
+- **Disponibilidad = MTBF / (MTBF + MTTR)**. El **99,9 %** anual permite unas **8,8 horas** de caída; el 99,99 %, unos 53 minutos.
+- Componentes en **serie**: se multiplican (0,99 × 0,99 = 0,9801). En **paralelo**: 1 − (1 − d)². Con dos nodos al 99 % resulta el **99,99 %**.
+- **RTO**: tiempo máximo para recuperar. **RPO**: pérdida máxima de datos admisible.
+# Seguridad desde el diseño
+Mínimo privilegio, defensa en profundidad, fallo seguro, separación de funciones, valores seguros por defecto, mínima superficie. **Modelado de amenazas STRIDE**: suplantación, manipulación, repudio, revelación de información, denegación de servicio y elevación de privilegios. En el sector público las medidas se derivan de la categoría **ENS**.
+**DevSecOps** integra **SAST** (código), **DAST** (aplicación en marcha), **SCA** (dependencias) e inventario **SBOM**.
+# Privacidad desde el diseño y por defecto
+**Art. 25 RGPD**. Siete principios de Cavoukian. Estrategias: minimizar, ocultar, separar, agregar, informar, controlar, cumplir y demostrar.
+- **Seudonimizar**: sigue siendo dato personal. **Anonimizar**: deja de serlo si es irreversible.
+- **Evaluación de impacto (EIPD)** cuando sea probable un **alto riesgo** (art. 35). Consulta previa a la autoridad si persiste.
+- Registro de actividades, plazos de conservación, atención de derechos y notificación de brechas en **72 horas**.
+> No funcional sí, pero medible.
+> Serie multiplica disponibilidades; paralelo multiplica indisponibilidades.
+> RTO tiempo; RPO datos.
+> Seudónimo es dato personal; anónimo, no.
+? Dos servidores redundantes en paralelo, cada uno con disponibilidad del 99 %, ofrecen en conjunto:
++ 99,99 %
+~ 98,01 %
+~ 99,9 %
+~ 99,5 %
+= 1 − (0,01 × 0,01) = 0,9999. El 98,01 % sería en serie.
+? ¿Qué parámetro expresa la pérdida máxima de datos admisible, medida en tiempo?
++ RPO
+~ RTO
+~ MTTR
+~ MTBF
+= El RTO es el tiempo máximo para restablecer el servicio.
+? Los datos seudonimizados, según el RGPD:
++ Siguen siendo datos personales
+~ Quedan fuera del RGPD
+~ Son datos anónimos
+~ Son datos de categoría especial
+= Pueden atribuirse a una persona usando información adicional.
+? ¿Qué prueba mantiene la carga durante muchas horas para detectar fugas de memoria?
++ De resistencia
+~ De estrés
+~ De picos
+~ De humo
+= También se llama soak test.
+? En STRIDE, la letra R corresponde a:
++ Repudio
+~ Riesgo
+~ Recuperación
+~ Robo
+= Se contrarresta con trazabilidad y firma.
+
+@@ conserv | Recuperación y conservación de la información
+# Recuperación de información
+Localizar documentos relevantes para una necesidad. A diferencia de una base de datos, el resultado es **aproximado** y se ordena por relevancia.
+- **Índice invertido**: de cada término a los documentos que lo contienen.
+- Proceso: separación en términos, eliminación de palabras vacías, **lematización** o *stemming*, normalización.
+- Modelos: **booleano**; **vectorial** (similitud del coseno); **probabilístico (BM25)**; **semántico**, con representaciones vectoriales (*embeddings*).
+- **TF-IDF**: pesa más un término frecuente en el documento y raro en la colección.
+- Métricas: **precisión** (recuperados que son relevantes) y **exhaustividad** (relevantes recuperados).
+- Productos: Apache **Lucene**, **Solr**, **Elasticsearch**, OpenSearch. La **generación aumentada por recuperación (RAG)** combina búsqueda y modelos de lenguaje.
+# Conservación a largo plazo
+Amenazas: degradación del soporte, **obsolescencia** de formatos y equipos, pérdida de contexto, fallo de la firma.
+- **Estrategias**: renovación del soporte, **migración** de formato, **emulación**, encapsulado, museo tecnológico (poco sostenible).
+- **OAIS (ISO 14721)**: entidades de **ingesta, almacenamiento, gestión de datos, administración, planificación de la conservación y acceso**. Paquetes **SIP** (entrega), **AIP** (archivo) y **DIP** (difusión).
+- Metadatos: **PREMIS** (conservación), **METS** (empaquetado), **Dublin Core** (descripción), **ISO 23081** y el esquema español **e-EMGDE**.
+- Comprobación de integridad periódica con funciones hash. Productos: Archivematica.
+# Marco en la Administración
+- **Art. 17 de la Ley 39/2015**: **archivo electrónico único** de documentos de procedimientos finalizados.
+- **NTI de Política de gestión de documentos electrónicos** y NTI de Expediente Electrónico.
+- **InSide** gestiona expedientes y documentos; **Archive**, el archivo definitivo.
+- La **Comisión Superior Calificadora de Documentos Administrativos** dictamina sobre eliminación. No se destruye mientras el documento conserve valor probatorio.
+- Gestión documental: **ISO 15489** e **ISO 30301** (certificable).
+# Firma longeva
+Los certificados caducan y los algoritmos envejecen. Los niveles **AdES** añaden pruebas: **B** (básica), **T** (sello de tiempo), **LT** (datos de validación) y **LTA** (sellos de archivo periódicos). Otra opción es un **CSV** o el sellado por el propio archivo.
+# Copia de seguridad no es archivo
+La copia permite **recuperar** tras un incidente y se sobrescribe; el archivo **conserva** documentos con valor, contexto y acceso.
+> OAIS: SIP entra, AIP se guarda, DIP se entrega.
+> Precisión y exhaustividad suelen moverse en sentido contrario.
+> LTA es el nivel de firma para conservación prolongada.
+> Copia de seguridad y archivo tienen fines distintos.
+? En OAIS, ¿qué paquete recibe el usuario que consulta un documento?
++ DIP
+~ SIP
+~ AIP
+~ PDI
+= Dissemination Information Package. El AIP es el que se conserva.
+? ¿Qué estrategia de conservación reproduce el entorno tecnológico original?
++ Emulación
+~ Migración
+~ Renovación del soporte
+~ Encapsulado
+= La migración cambia el formato del documento.
+? Una búsqueda devuelve 50 documentos, 30 relevantes, y en la colección hay 60 relevantes. La precisión es:
++ 60 %
+~ 50 %
+~ 30 %
+~ 83 %
+= 30 / 50. La exhaustividad sería 30 / 60 = 50 %.
+? ¿Qué estructura asocia cada término con los documentos en que aparece?
++ El índice invertido
+~ El índice agrupado
+~ El árbol de Merkle
+~ El tesauro
+= Es la base de motores como Lucene.
+
+@@ itil | ITIL, COBIT y acuerdos de nivel de servicio
+# ITIL
+Conjunto de buenas prácticas para la **gestión de servicios de TI**. Un **servicio** permite crear valor junto al cliente facilitando los resultados que desea, sin que gestione costes y riesgos específicos.
+## De la versión 3 a la 4
+- **ITIL v3 (2007, edición 2011)**: ciclo de vida con **estrategia, diseño, transición, operación y mejora continua**; 26 procesos y 4 funciones.
+- **ITIL 4 (2019)**: **sistema de valor del servicio (SVS)**: principios guía, gobierno, **cadena de valor**, prácticas y mejora continua.
+- **Cuatro dimensiones**: organizaciones y personas; información y tecnología; socios y proveedores; flujos de valor y procesos.
+- **Cadena de valor**: planificar, mejorar, involucrar, diseñar y transicionar, obtener o construir, entregar y dar soporte.
+- **34 prácticas**: 14 generales, 17 de servicio y 3 técnicas.
+- **Siete principios**: centrarse en el valor, empezar donde se está, avanzar iterativamente con retroalimentación, colaborar y dar visibilidad, pensar de forma holística, mantener lo simple y práctico, y optimizar y automatizar.
+## Prácticas que conviene dominar
+- **Incidente**: interrupción no planificada o degradación. Objetivo: **restaurar** cuanto antes.
+- **Problema**: **causa** de uno o más incidentes. Un **error conocido** está analizado pero sin resolver; puede tener **solución temporal**.
+- **Petición de servicio**: solicitud normal, como un alta.
+- **Cambio**: **estándar** (preautorizado), **normal** y de **emergencia**.
+- **Evento**, **nivel de servicio**, **configuración** (CMDB), activos, disponibilidad, capacidad, continuidad.
+- **Prioridad = impacto y urgencia**.
+# Acuerdos
+- **SLA**: con el cliente. **OLA**: con unidades internas. **UC**: contrato de soporte con un proveedor externo.
+- Contenido: alcance, horario, métricas, método de medición, exclusiones, informes, penalizaciones, revisión. Los OLA y UC deben sostener el SLA.
+- En ingeniería de fiabilidad: **SLI** (indicador), **SLO** (objetivo) y **presupuesto de error**.
+- **XLA** mide la experiencia, para evitar el efecto sandía: indicadores en verde y usuarios descontentos.
+# COBIT
+Marco de **gobierno y gestión** de la información y la tecnología, de **ISACA**. **COBIT 2019** tiene **40 objetivos** en cinco dominios:
+- Gobierno: **EDM** (evaluar, orientar y supervisar).
+- Gestión: **APO** (alinear, planificar, organizar), **BAI** (construir, adquirir, implementar), **DSS** (entregar, dar servicio, soporte) y **MEA** (supervisar, evaluar, valorar).
+Seis principios del sistema de gobierno, siete componentes y **factores de diseño** para adaptarlo. Niveles de capacidad de **0 a 5**.
+# ISO/IEC 20000
+**ISO/IEC 20000-1** recoge los requisitos **certificables** de un sistema de gestión de servicios. ITIL certifica **personas**; la norma ISO, **organizaciones**.
+> Incidente se restaura; problema se investiga.
+> SLA cliente, OLA interno, UC proveedor.
+> ITIL 4: 34 prácticas, 4 dimensiones, 7 principios.
+> COBIT 2019: 40 objetivos; EDM es gobierno.
+? La causa desconocida de uno o varios incidentes se denomina en ITIL:
++ Problema
+~ Evento
+~ Error conocido
+~ Cambio
+= Cuando se identifica la causa y sigue sin resolverse pasa a ser error conocido.
+? El acuerdo entre un proveedor de servicios y otra unidad de su misma organización es un:
++ OLA
+~ SLA
+~ UC
+~ XLA
+= Operational Level Agreement.
+? ¿Cuál es el dominio de gobierno de COBIT 2019?
++ EDM
+~ APO
+~ BAI
+~ MEA
+= Los otros, junto con DSS, son dominios de gestión.
+? ¿Cuántas prácticas de gestión define ITIL 4?
++ 34
+~ 26
+~ 40
+~ 7
+= 26 eran los procesos de v3 y 40, los objetivos de COBIT 2019.
+? ¿De qué depende la prioridad de un incidente?
++ Del impacto y la urgencia
+~ Del orden de llegada
+~ Del cargo del usuario
+~ Del coste de la solución
+= Se suele representar en una matriz.
+
+@@ emerg | Tecnologías emergentes, industria 4.0 y ciudades inteligentes
+# Concepto
+Una tecnología **emergente** muestra gran potencial, evoluciona rápido y aún no tiene uso generalizado. El **ciclo de sobreexpectación de Gartner** describe cinco fases: lanzamiento, pico de expectativas, abismo de desilusión, rampa de consolidación y meseta de productividad. Los **niveles de madurez (TRL)** van del **1** (principios básicos) al **9** (probado en entorno real).
+**Adopción** (Rogers): innovadores, primeros adoptantes, mayoría temprana, mayoría tardía y rezagados.
+# Panorama
+- **IA generativa y agentes**, **gemelos digitales**, **computación perimetral**, **realidad extendida** (virtual, aumentada, mixta), **robótica y automatización RPA**, drones, 5G avanzado y 6G, blockchain.
+- **Computación cuántica**: **cúbits**, superposición y entrelazamiento. El algoritmo de **Shor** amenaza RSA y curvas elípticas; **Grover** reduce a la mitad la seguridad efectiva de las claves simétricas.
+- **Criptografía poscuántica**: el NIST publicó en agosto de 2024 **FIPS 203 (ML-KEM)**, **204 (ML-DSA)** y **205 (SLH-DSA)**. La amenaza «capturar ahora, descifrar después» obliga a inventariar la criptografía ya.
+# Industria 4.0
+Término alemán de 2011: la **cuarta revolución industrial** une mundo físico y digital mediante **sistemas ciberfísicos**. Antes: vapor, electricidad y producción en serie, electrónica. Pilares: IoT industrial, datos, nube, simulación, robótica, impresión 3D, integración horizontal y vertical, ciberseguridad y realidad aumentada. En España, la estrategia **Industria Conectada 4.0**. **OPC UA** y **MQTT** son protocolos habituales. La Comisión habla de **industria 5.0**, centrada en personas, sostenibilidad y resiliencia.
+# Transformación digital
+No es comprar tecnología, sino **cambiar procesos, cultura y modelo de servicio**. Tres pasos: digitización (de papel a digital), digitalización (procesos) y transformación (modelo).
+# Ciudades y territorios inteligentes
+Usan datos y tecnología para mejorar servicios, sostenibilidad y participación: movilidad, alumbrado, residuos, agua, turismo.
+- Capas de una plataforma: adquisición, conocimiento, interoperabilidad y servicios inteligentes. Normas **UNE 178104** (plataformas) y **UNE 178201**, del comité **CTN 178**.
+- **FIWARE**: componentes abiertos; interfaz **NGSI**. **LoRaWAN** y **NB-IoT** conectan sensores de bajo consumo.
+- Riesgos: dependencia de proveedor, privacidad, mantenimiento.
+# Aspectos jurídicos
+**Reglamento de IA** (2024/1689), **Reglamento de Ciberresiliencia** (2024/2847) para productos con elementos digitales, **NIS2**, RGPD, Reglamento de Datos, responsabilidad por productos defectuosos (Directiva 2024/2853). Los **espacios controlados de pruebas** (*sandboxes*) permiten experimentar con supervisión; España ensayó el de IA con el **RD 817/2023**, cuya vigencia terminó el 10 de noviembre de 2026.
+> TRL: de 1 a 9.
+> Shor rompe la clave pública; Grover debilita la simétrica.
+> ML-KEM encapsula claves; ML-DSA firma.
+> UNE 178104: plataformas de ciudad inteligente.
+? ¿Qué algoritmo cuántico amenaza la seguridad de RSA?
++ Shor
+~ Grover
+~ Deutsch
+~ Lattice
+= Factoriza enteros en tiempo polinómico. Grover acelera búsquedas y afecta a claves simétricas.
+? ¿Qué estándar del NIST define un mecanismo poscuántico de encapsulado de claves?
++ FIPS 203, ML-KEM
+~ FIPS 204, ML-DSA
+~ FIPS 197, AES
+~ FIPS 180-4, SHA-2
+= ML-DSA es de firma digital.
+? El nivel de madurez tecnológica más alto es:
++ TRL 9
+~ TRL 5
+~ TRL 7
+~ TRL 10
+= Corresponde al sistema real probado con éxito en su entorno operativo.
+? ¿Qué norma española trata de las plataformas integrales de ciudad inteligente?
++ UNE 178104
+~ UNE 71505
+~ UNE 139803
+~ UNE 0077
+= La elaboró el comité CTN 178, de ciudades inteligentes.
+
+@@ acceso | Redes de acceso: cobre, fibra, cable y radio
+# La red de acceso
+Une el domicilio con la red del operador (la **última milla**). Las otras partes son **agregación o transporte** y **núcleo**.
+# Par de cobre: xDSL
+- **ADSL2+**: hasta 24 Mb/s de bajada; asimétrico. Modulación **DMT**. Un **divisor** separa voz y datos.
+- **VDSL2**: hasta 100 Mb/s o más a corta distancia; el *vectoring* reduce la diafonía. **G.fast**: cerca de 1 Gb/s en pocos metros.
+- La velocidad cae con la distancia. **Telefónica cerró las últimas centrales de cobre en 2025**.
+# Fibra óptica
+Topologías **FTTH** (hogar), **FTTB** (edificio), **FTTC** (armario), genéricamente **FTTx**.
+## Redes ópticas pasivas (PON)
+Sin elementos activos entre la central y el cliente. Componentes: **OLT** (central), **divisor óptico** y **ONT u ONU** (usuario). Bajada en **difusión** (con cifrado AES en GPON), subida por **TDMA**.
+- **GPON (UIT-T G.984)**: **2,488 Gb/s** de bajada y **1,244 Gb/s** de subida; 1.490 nm y 1.310 nm. Reparto hasta 1:64 o 1:128 y alcance de 20 km.
+- **XGS-PON (G.9807.1)**: **10 Gb/s simétricos**. **NG-PON2 (G.989)**: 40 Gb/s con varias longitudes de onda.
+- **EPON (IEEE 802.3ah)** y 10G-EPON.
+España tiene una de las mayores coberturas de fibra de Europa.
+# Cable: redes HFC y CATV
+Las redes de **televisión por cable** evolucionaron a **híbridas de fibra y coaxial**. La fibra llega a un **nodo óptico** y el coaxial a los hogares.
+- Elementos: **cabecera**, red troncal, nodo óptico, distribución, acometida. El **CMTS** gestiona los cablemódems.
+- Medio **compartido** entre los usuarios del nodo.
+- **DOCSIS 3.0**: agrupa canales. **DOCSIS 3.1**: **OFDM**, hasta 10 Gb/s de bajada y 1-2 de subida. **DOCSIS 4.0**: hasta 6 Gb/s de subida.
+- Banda descendente alta y ascendente baja, donde se acumula el **ruido** de retorno.
+Los operadores están sustituyendo HFC por FTTH.
+# Acceso por radio
+- **LTE (4G)**: **OFDMA** en bajada y **SC-FDMA** en subida; todo IP. **5G** fijo inalámbrico (**FWA**) como alternativa a la fibra.
+- **WiMAX (802.16)**: en desuso. **LMDS**: microondas punto a multipunto.
+- **Satélite**: geoestacionario (36.000 km, latencia en torno a 600 ms) u **órbita baja** (Starlink, decenas de milisegundos). En España, el programa **ÚNICO** financia cobertura rural.
+- **PLC**: por la red eléctrica; hoy, sobre todo, telegestión de contadores.
+# Infraestructura en edificios
+El reglamento de **infraestructuras comunes de telecomunicaciones (ICT)**, **RD 346/2011**, regula las instalaciones interiores y su punto de acceso al usuario.
+> GPON: 2,5 de bajada y 1,25 de subida. XGS-PON: 10 simétricos.
+> OLT en la central, ONT en casa, divisor pasivo en medio.
+> HFC: nodo óptico y coaxial compartido; DOCSIS.
+> LTE: OFDMA baja, SC-FDMA sube.
+? ¿Qué velocidad nominal ofrece GPON en sentido descendente?
++ 2,5 Gb/s
+~ 1,25 Gb/s
+~ 10 Gb/s
+~ 1 Gb/s
+= Exactamente 2,488 Gb/s; la subida es de 1,244.
+? ¿Qué elemento de una red PON está en las dependencias del operador?
++ OLT
+~ ONT
+~ Divisor óptico
+~ CMTS
+= El CMTS pertenece a las redes de cable HFC.
+? ¿Qué familia de especificaciones regula los datos sobre redes de cable?
++ DOCSIS
+~ GPON
+~ DMT
+~ DVB-T
+= La versión 3.1 introdujo OFDM.
+? ¿Qué técnica de acceso utiliza LTE en el enlace ascendente?
++ SC-FDMA
+~ OFDMA
+~ WCDMA
+~ TDMA
+= Tiene menor relación entre potencia de pico y media, lo que ahorra batería.
+
+@@ intranet | Intranet, extranet y redes de la Administración
+# Conceptos
+- **Intranet**: red privada con tecnología de Internet para uso interno. **Extranet**: da acceso controlado a colaboradores, proveedores u otras Administraciones.
+- Servicios: portal del empleado, directorio, gestión documental, correo, aplicaciones, buscador, noticias.
+# Arquitectura
+- **Direccionamiento privado (RFC 1918)**: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16. Salida por **NAT** y proxy.
+- **Segmentación**: VLAN, zonas y **DMZ** para los servicios publicados. En la DMZ no debe haber datos sensibles.
+- **DNS dividido**, servidor de aplicaciones, **proxy inverso**, balanceador y **WAF**.
+- Acceso de terceros: VPN **entre sedes** (IPsec) y de **acceso remoto** (TLS), federación de identidades y API.
+- **Confianza cero** (NIST SP 800-207): no se confía por estar dentro; se verifica identidad, dispositivo y contexto en cada acceso.
+La gestión exige gobierno de contenidos, búsqueda eficaz, accesibilidad (el RD 1112/2018 también alcanza a intranets en los términos que fija) y métricas de uso.
+# La red SARA
+**SARA** (Sistema de Aplicaciones y Redes para las Administraciones) interconecta las redes de las Administraciones españolas y las instituciones europeas. Su base legal es el **art. 155 y siguientes de la Ley 40/2015** y el **ENI** (NTI de **requisitos de conexión a la red de comunicaciones de las Administraciones públicas**).
+- **Área de conexión (AC)**: punto de acceso de cada organismo, con cortafuegos externo e interno, DMZ y servicios básicos (DNS, NTP, proxy, correo).
+- **Proveedor de Acceso a la Red SARA (PAS)**: organismo que da conexión a otros; por ejemplo, una comunidad autónoma a sus entes locales.
+- **Centro de soporte** permanente. Red troncal privada virtual con alta disponibilidad.
+- Servicios que circulan: **Plataforma de Intermediación de Datos**, SIR, @firma, Notific@, correo entre organismos, videoconferencia.
+# La red transeuropea
+**sTESTA** (*secured Trans European Services for Telematics between Administrations*), hoy **TESTA-ng**, conecta las instituciones y agencias de la Unión con las Administraciones nacionales, separada de Internet. España se conecta a través de **SARA**. La usan sistemas policiales, aduaneros, sanitarios y judiciales.
+# Otras redes públicas
+**RedIRIS**: red académica y de investigación, conectada a **GÉANT**. **Nedaes** no es una red, sino una aplicación de nóminas. **SIRDEE**: radiocomunicación de emergencia del Estado.
+> Intranet, dentro; extranet, terceros autorizados.
+> SARA enlaza Administraciones; TESTA, con la Unión Europea.
+> PAS: da acceso a SARA a otros organismos.
+> Confianza cero: verificar siempre.
+? ¿Qué red comunica las Administraciones de los Estados con las instituciones de la UE?
++ TESTA
+~ GÉANT
+~ RedIRIS
+~ SIRDEE
+= España se conecta a ella a través de la red SARA. GÉANT es académica.
+? El organismo que facilita a otros la conexión a la red SARA se denomina:
++ Proveedor de Acceso a la Red SARA
+~ Autoridad de certificación
+~ Punto neutro
+~ Nodo de interoperabilidad semántica
+= Lo recoge la NTI de requisitos de conexión.
+? ¿Cuál de estos rangos es de direccionamiento privado?
++ 172.16.0.0/12
+~ 172.32.0.0/12
+~ 192.0.2.0/24
+~ 11.0.0.0/8
+= RFC 1918. 192.0.2.0/24 se reserva para documentación.
+? ¿Qué modelo elimina la confianza implícita por ubicación en la red?
++ Confianza cero
+~ Defensa perimetral
+~ Red plana
+~ NAT
+= Lo describe la publicación NIST SP 800-207.
+
+@@ mail | Correo electrónico, mensajería y directorio
+# Correo
+Componentes: **MUA** (cliente), **MSA** (envío), **MTA** (transferencia) y **MDA** (entrega).
+- **SMTP (RFC 5321)**: puerto **25** entre servidores, **587** para envío autenticado con STARTTLS y **465** con TLS implícito.
+- **POP3**: 110, y **995** con TLS. **IMAP**: 143, y **993** con TLS.
+- El encaminamiento usa registros **MX** del DNS: **menor número, mayor preferencia**.
+- Formato: RFC 5322 (cabeceras y cuerpo). **MIME** permite adjuntos y otros juegos de caracteres; los binarios van en **Base64**, que aumenta el tamaño en torno a un 33 %.
+- Órdenes SMTP: EHLO, MAIL FROM, RCPT TO, DATA, QUIT. Respuestas: 2xx correcto, 4xx fallo temporal, 5xx permanente.
+# Seguridad del correo
+- **SPF**: qué servidores pueden enviar por un dominio. **DKIM**: firma criptográfica de la cabecera y el cuerpo. **DMARC**: política (none, quarantine, reject) e informes; exige **alineación** con el remitente visible.
+- **S/MIME** (certificados X.509) y **OpenPGP** (red de confianza) cifran y firman de extremo a extremo. **MTA-STS** y **DANE** refuerzan el TLS entre servidores.
+- Filtros: listas negras, listas grises, análisis bayesiano, entornos aislados para adjuntos.
+# Mensajería y colaboración
+**XMPP**, **Matrix**, sistemas empresariales como Teams. Las **colas de mensajes** entre aplicaciones usan **AMQP** (RabbitMQ), **MQTT** (IoT), JMS o Kafka.
+# Servicios de directorio
+Base de datos **jerárquica optimizada para lectura** con usuarios, equipos y recursos.
+- **X.500**: modelo original de la UIT, con protocolo **DAP**. **LDAP** es su versión ligera sobre TCP/IP: puerto **389**, y **636** con TLS (LDAPS).
+- **DIT**: árbol de información. Cada entrada tiene un **DN** único, como `uid=ana,ou=personas,dc=ejemplo,dc=es`; el **RDN** es su primera parte. Las **clases de objeto** del esquema definen los atributos.
+- Operaciones: **bind**, search, compare, add, delete, modify, modify DN, unbind.
+- Alcance de búsqueda: **base, un nivel, subárbol**. Filtros en notación prefija: `(&(objectClass=person)(sn=Gil))`.
+- Formato de intercambio: **LDIF**.
+- Productos: **OpenLDAP**, 389 Directory Server, **Active Directory** (dominios, árboles, bosques, unidades organizativas, controladores; autenticación **Kerberos**), Microsoft Entra ID en la nube.
+Uso típico: autenticación centralizada, libreta de direcciones y autorización por grupos.
+> SPF servidores, DKIM firma, DMARC política.
+> MX: gana el número más bajo.
+> LDAP 389; LDAPS 636. IMAPS 993; POP3S 995.
+> DN identifica de forma única; RDN es su parte más específica.
+? ¿Qué mecanismo indica al receptor qué hacer con un mensaje que no supera SPF ni DKIM?
++ DMARC
+~ MX
+~ STARTTLS
+~ MIME
+= Publica una política en DNS: none, quarantine o reject.
+? ¿Qué puerto usa LDAP sobre TLS por defecto?
++ 636
+~ 389
+~ 443
+~ 993
+= El 389 es LDAP sin cifrar o con StartTLS; el 993, IMAP sobre TLS.
+? Un dominio tiene los registros MX 10 mail1 y MX 20 mail2. ¿A cuál se envía primero?
++ A mail1
+~ A mail2
+~ A los dos a la vez
+~ Al azar
+= Menor valor significa mayor preferencia. mail2 queda como respaldo.
+? ¿Qué formato de texto se usa para importar y exportar entradas LDAP?
++ LDIF
+~ XML
+~ CSV
+~ ASN.1
+= LDAP Data Interchange Format.
+
+@@ apps | Aplicaciones móviles
+# Tipos
+- **Nativas**: Kotlin o Java en Android; Swift u Objective-C en iOS. Máximo rendimiento y acceso al dispositivo; dos bases de código.
+- **Web adaptables** y **PWA**: con **manifiesto** y **service worker**; instalables, funcionan sin conexión, sin pasar por tienda.
+- **Híbridas**: tecnología web dentro de un **WebView** (Ionic, Cordova, Capacitor).
+- **Multiplataforma**: **React Native** (JavaScript, componentes nativos), **Flutter** (Dart, motor gráfico propio), **.NET MAUI** (C#), **Kotlin Multiplatform**.
+Criterios: rendimiento, presupuesto, funciones del dispositivo, mantenimiento, perfil del equipo.
+# Android
+- Núcleo **Linux**, entorno de ejecución **ART**. Componentes: **actividades, servicios, receptores de difusión y proveedores de contenido**. Los **intents** los comunican. El archivo **AndroidManifest.xml** declara componentes y permisos.
+- Interfaz: XML o **Jetpack Compose**. Herramienta: Android Studio con **Gradle**.
+- Paquetes: **APK** (instalable) y **AAB** (publicación en Google Play).
+# iOS
+Desarrollo con **Xcode**, interfaz **SwiftUI** o **UIKit**, paquete **IPA**, firma con certificado y perfil de aprovisionamiento. Distribución beta con TestFlight.
+# Distribución
+- **Google Play** y **App Store**, con revisión y comisión. El **DMA** obligó a Apple a admitir tiendas alternativas en la Unión.
+- Corporativa: **MDM** y catálogos internos.
+- Actualización: versiones por fases, compatibilidad de la API con versiones antiguas.
+# Arquitectura
+Patrones **MVVM**, **MVI** y arquitectura limpia. Consumo de **API REST** o GraphQL, almacenamiento local (**SQLite**, Room), modo sin conexión con sincronización y resolución de conflictos, **notificaciones push** mediante **FCM** (Android) y **APNs** (Apple).
+# Seguridad
+Guía de referencia: **OWASP MASVS** y su lista de riesgos móviles. Medidas: guardar secretos en **Keystore** o **Keychain**, TLS con validación correcta, OAuth 2.0 con **PKCE**, permisos mínimos, ofuscación, biometría del sistema. **Nunca** incluir claves en el código: el paquete puede descompilarse.
+# En la Administración
+El **RD 1112/2018** incluye las **aplicaciones móviles** entre los productos que deben ser accesibles, con declaración de accesibilidad. Referencia técnica: **EN 301 549**. Ejemplos: Mi Carpeta Ciudadana, Cl@ve, miDGT, **MiDNI**. Antes de crear una app conviene comprobar si una web adaptable cubre la necesidad.
+# Tendencias
+Inteligencia artificial **en el dispositivo**, superaplicaciones, dispositivos plegables y vestibles, cartera de identidad europea, código compartido entre plataformas.
+> PWA: manifiesto y service worker.
+> AAB para publicar, APK para instalar.
+> FCM en Android, APNs en Apple.
+> PKCE protege el flujo OAuth en apps.
+? ¿Qué elemento permite que una PWA funcione sin conexión?
++ El service worker
+~ El WebView
+~ El intent
+~ El certificado de firma
+= Intercepta peticiones de red y sirve recursos desde la caché.
+? ¿Qué lenguaje utiliza Flutter?
++ Dart
+~ Kotlin
+~ JavaScript
+~ Swift
+= Dibuja su interfaz con un motor gráfico propio.
+? ¿Dónde se declaran los permisos de una aplicación Android?
++ En AndroidManifest.xml
+~ En build.gradle
+~ En Info.plist
+~ En strings.xml
+= Info.plist es el equivalente en iOS.
+? ¿Qué extensión de OAuth 2.0 protege a las aplicaciones móviles frente al robo del código de autorización?
++ PKCE
+~ CSRF
+~ JWT
+~ SAML
+= Vincula la petición inicial con el canje del código mediante un verificador.
+
+@@ appsec | Seguridad de aplicaciones y servicios web
+# Riesgos principales
+**OWASP** publica una lista de los diez riesgos más importantes. En la edición de **2021** encabezaban: control de acceso defectuoso, fallos criptográficos, inyección, diseño inseguro y configuración incorrecta. La edición de **2025** mantiene en primer lugar el **control de acceso defectuoso** y da más peso a la **cadena de suministro** de software.
+## Ataques y defensas
+- **Inyección SQL**: la entrada altera la consulta. Defensa: **consultas parametrizadas** y mínimo privilegio.
+- **XSS**: código que se ejecuta en el navegador de otra persona. **Reflejado, almacenado y basado en DOM**. Defensa: escapar según el contexto, **CSP**, cookies HttpOnly.
+- **CSRF**: el navegador envía una petición no deseada con la sesión de la víctima. Defensa: **testigo** anti-CSRF y cookies **SameSite**.
+- **SSRF**: se hace que el servidor llame a recursos internos. Defensa: lista de destinos permitidos.
+- **XXE**: entidades externas en XML. Defensa: desactivar su resolución.
+- **IDOR**: acceso a objetos ajenos cambiando un identificador. Defensa: **autorizar en el servidor cada petición**.
+- **Recorrido de directorios**, **deserialización insegura**, **secuestro de sesión**, **clickjacking** (cabecera `frame-ancestors`).
+# Cabeceras y transporte
+**HSTS** fuerza HTTPS; **CSP** limita orígenes de contenido; `X-Content-Type-Options: nosniff`; `Referrer-Policy`. **CORS relaja** la política del mismo origen: no es una protección del servidor. Usar **TLS 1.2 o 1.3**.
+# Servicios web y API
+- **SOAP**: **WS-Security** firma y cifra partes del mensaje (XML Signature, XML Encryption), **WS-Trust**, **SAML**. Protege **de extremo a extremo**, no solo el canal.
+- **REST**: **OAuth 2.0** (autorización), **OpenID Connect** (autenticación), **JWT** firmado. Un JWT firmado **no está cifrado**: cualquiera puede leerlo. Hay que validar firma, emisor, audiencia y caducidad.
+- **API Gateway**: autenticación, límites de uso, cuotas, registro. **mTLS** entre servicios.
+- Las API tienen lista propia en OWASP; encabeza la **autorización defectuosa a nivel de objeto**.
+# Ciclo de desarrollo seguro
+- Requisitos y **modelado de amenazas** (STRIDE).
+- **SAST**: analiza el código. **DAST**: prueba la aplicación en marcha. **IAST**: instrumenta. **SCA**: dependencias vulnerables. **SBOM**: inventario (CycloneDX, SPDX).
+- Marcos: **OWASP SAMM** (madurez), **ASVS** (verificación), **SSDF** del NIST.
+- **WAF**: filtra tráfico de aplicación. Es una capa adicional, no sustituye a corregir el código.
+- Vulnerabilidades: identificador **CVE**, tipo de debilidad **CWE**, gravedad **CVSS** de 0 a 10. **EPSS** estima la probabilidad de explotación.
+- **Prueba de intrusión**: caja negra, gris o blanca, siempre con **autorización escrita**.
+En la AGE, el ENS exige desarrollo seguro y pruebas antes del paso a producción (medidas **mp.sw.1 y mp.sw.2**).
+> SQL: parametrizar. XSS: escapar y CSP. CSRF: testigo y SameSite.
+> OAuth autoriza; OpenID Connect autentica.
+> JWT firmado se puede leer.
+> CVE vulnerabilidad concreta; CWE tipo; CVSS gravedad.
+? ¿Cuál es la defensa principal contra la inyección SQL?
++ Consultas parametrizadas
+~ Cifrar la base de datos
+~ Usar HTTPS
+~ Cookies HttpOnly
+= Separan el código SQL de los datos introducidos.
+? Un usuario cambia `?id=1001` por `?id=1002` y ve el expediente de otra persona. Se trata de:
++ Un control de acceso defectuoso (IDOR)
+~ Un ataque XSS
+~ Un ataque CSRF
+~ Una denegación de servicio
+= Falta comprobar en el servidor si el usuario puede acceder a ese objeto.
+? ¿Qué herramienta analiza la aplicación en ejecución, sin ver el código fuente?
++ DAST
+~ SAST
+~ SCA
+~ SBOM
+= SAST examina el código estático y SCA, las dependencias.
+? ¿Qué añade OpenID Connect a OAuth 2.0?
++ Una capa de autenticación con un token de identidad
+~ El cifrado de los mensajes SOAP
+~ La gestión de claves simétricas
+~ Un cortafuegos de aplicación
+= OAuth por sí solo es un marco de autorización.
+? ¿Qué indica CVSS?
++ La gravedad de una vulnerabilidad
+~ El tipo de debilidad del código
+~ El inventario de componentes
+~ El fabricante afectado
+= Se puntúa de 0 a 10. El tipo de debilidad es CWE.
+
+@@ cibernac | Ciberseguridad y estrategia nacional
+# Marco estratégico
+La **Estrategia de Seguridad Nacional 2021** encuadra la **Estrategia Nacional de Ciberseguridad 2019**, cuyo objetivo general es garantizar el uso seguro y fiable del ciberespacio. En 2025 se inició la elaboración de una nueva; a 25 de diciembre de 2026 no consta publicada, así que la vigente sigue siendo la de 2019. La **Ley 36/2015, de Seguridad Nacional**, define el sistema: el **Consejo de Seguridad Nacional** es la Comisión Delegada del Gobierno en la materia, y el **Consejo Nacional de Ciberseguridad** le da apoyo. El **Foro Nacional de Ciberseguridad** articula la colaboración público-privada.
+# Organismos
+- **CCN**, adscrito al **CNI**: seguridad TIC del sector público e información clasificada. Su equipo de respuesta es **CCN-CERT**. Publica las guías **CCN-STIC**.
+- **INCIBE** (León): ciudadanía, empresas y operadores privados; **INCIBE-CERT** y la línea **017**.
+- **Mando Conjunto del Ciberespacio (MCCE)**: ámbito militar; **ESPDEF-CERT**.
+- **CNPIC**: protección de infraestructuras críticas. **Oficina de Coordinación de Ciberseguridad**: Ministerio del Interior.
+- Policía Nacional y Guardia Civil: investigación. **AEPD**: brechas de datos personales.
+- **COCS**: Centro de Operaciones de Ciberseguridad de la AGE; **Red Nacional de SOC**.
+- En Europa: **ENISA**, agencia de ciberseguridad de la Unión, y la red de **CSIRT**.
+# Marco legal
+- **ENS**: **RD 311/2022**. Principios básicos, requisitos mínimos, medidas organizativas, operacionales y de protección; categorías básica, media y alta.
+- **NIS**: Directiva 2016/1148, transpuesta por el **RDL 12/2018** y el **RD 43/2021**.
+- **NIS2: Directiva (UE) 2022/2555**. Distingue entidades **esenciales e importantes**, responsabiliza a la **dirección**, exige gestión de la cadena de suministro y fija notificación: **alerta temprana en 24 horas**, **notificación en 72 horas** e **informe final en un mes**. El plazo de transposición venció el 17 de octubre de 2024. En diciembre de 2026 España seguía sin publicar su ley, y la Comisión había llevado el caso al Tribunal de Justicia.
+- **CER**: Directiva 2022/2557, de resiliencia de entidades críticas. **DORA**: Reglamento 2022/2554, sector financiero. **Ley 8/2011**, de infraestructuras críticas.
+- **Reglamento 2019/881** de Ciberseguridad y **Reglamento 2024/2847** de Ciberresiliencia.
+- **Convenio de Budapest** (2001) sobre ciberdelincuencia. En el Código Penal, arts. **197 bis** (acceso ilícito) y **264** (daños informáticos).
+# Gestión de ciberincidentes
+La **Guía Nacional de Notificación y Gestión de Ciberincidentes** clasifica por **peligrosidad** e **impacto** en niveles crítico, muy alto, alto, medio y bajo. Fases (NIST): **preparación; detección y análisis; contención, erradicación y recuperación; actividad posterior**.
+# Herramientas del CCN
+**LUCIA** (gestión de incidentes), **INES** (estado de seguridad), **PILAR** (riesgos), **CLARA** (cumplimiento técnico en Windows y Linux), **ELENA** (simulación), **AMPARO** (adecuación al ENS), **GLORIA** (eventos), **microCLAUDIA** (vacunas contra *ransomware*).
+# Actores y amenazas
+Estados, delincuencia organizada, hacktivistas, personal interno. Las **APT** son ataques persistentes y dirigidos. Marcos de análisis: **MITRE ATT&CK** (tácticas y técnicas) y **cadena de ataque** de Lockheed Martin: reconocimiento, armamento, entrega, explotación, instalación, mando y control, y acciones sobre objetivos.
+> CCN-CERT sector público; INCIBE-CERT ciudadanía y empresa; ESPDEF-CERT defensa.
+> NIS2: 24 horas, 72 horas y un mes.
+> ENS vigente: RD 311/2022.
+> LUCIA incidentes, PILAR riesgos, INES estado, CLARA cumplimiento.
+? ¿Qué CERT atiende los incidentes de las Administraciones públicas españolas?
++ CCN-CERT
+~ INCIBE-CERT
+~ ESPDEF-CERT
+~ CERT-EU
+= INCIBE-CERT se ocupa de ciudadanía y entidades privadas; CERT-EU, de las instituciones europeas.
+? Según NIS2, la alerta temprana de un incidente significativo se envía en un máximo de:
++ 24 horas
+~ 72 horas
+~ 12 horas
+~ Un mes
+= A las 72 horas se notifica el incidente y al mes se remite el informe final.
+? ¿Qué herramienta del CCN se utiliza para el análisis de riesgos?
++ PILAR
+~ LUCIA
+~ CLARA
+~ INES
+= Implementa la metodología MAGERIT.
+? ¿Qué órgano ejerce como Comisión Delegada del Gobierno para la Seguridad Nacional?
++ El Consejo de Seguridad Nacional
+~ El Consejo Nacional de Ciberseguridad
+~ El Centro Criptológico Nacional
+~ El Foro Nacional de Ciberseguridad
+= Lo dispone la Ley 36/2015.
+? ¿Cuál es el teléfono de ayuda en ciberseguridad de INCIBE?
++ 017
+~ 016
+~ 060
+~ 062
+= El 016 es violencia de género; 060, información administrativa; 062, Guardia Civil.
+
+@@ contin | Continuidad del negocio y planes de contingencia
+# Conceptos
+La **continuidad** es la capacidad de seguir prestando servicios a un nivel aceptable tras una interrupción. La norma de referencia es **ISO 22301** (certificable), con la guía **ISO 22313**.
+- **BCP**: plan de continuidad de negocio, abarca toda la organización. **DRP**: plan de recuperación ante desastres, centrado en la tecnología. **Plan de contingencia**: respuesta ante un escenario concreto.
+# Análisis de impacto (BIA)
+Identifica procesos críticos, dependencias y efectos en el tiempo.
+- **MTPD**: periodo máximo tolerable de interrupción. **RTO**: tiempo objetivo de recuperación, **menor que el MTPD**.
+- **RPO**: punto objetivo de recuperación: pérdida de datos asumible. **MBCO**: nivel mínimo de servicio.
+- **WRT**: tiempo para verificar y poner al día. **RTO + WRT ≤ MTPD**.
+Ejemplo: si la copia es diaria a las 00:00 y el fallo ocurre a las 18:00, se pierden 18 horas. Con un RPO de 1 hora hacen falta copias o réplicas mucho más frecuentes.
+# Estrategias
+- **Sede fría**: espacio y suministros; días. **Templada**: equipos sin datos al día; horas o días. **Caliente**: réplica lista; minutos u horas. **Espejo o activo-activo**: casi inmediata.
+- **Replicación síncrona**: RPO cero, limitada por la distancia (en torno a 100 km). **Asíncrona**: mayor distancia, con pequeña pérdida.
+- Copias **3-2-1-1-0**: tres copias, dos soportes, una fuera, una **inmutable o desconectada** y cero errores comprobados.
+- Nube como recurso de recuperación: luz piloto, espera templada, multisitio.
+Coste y rapidez van de la mano: a menor RTO y RPO, mayor inversión.
+# El plan
+Contenido: alcance, roles, **comité de crisis**, criterios de activación, árbol de llamadas, procedimientos de recuperación por orden de prioridad, proveedores, comunicación y **vuelta a la normalidad**. Debe estar disponible aunque caigan los sistemas.
+Fases: **alerta, transición, recuperación y retorno**.
+# Pruebas
+De menor a mayor exigencia: revisión documental, **simulación en mesa**, prueba funcional, prueba en **paralelo** e **interrupción completa**. Un plan no probado no es fiable. Se actualiza al menos cada año y tras cada cambio relevante.
+# Marco en la Administración
+El **ENS** incluye en el marco operacional la **continuidad del servicio (op.cont)**: análisis de impacto (**op.cont.1**, desde categoría o nivel medio), plan de continuidad (**op.cont.2**, nivel alto), pruebas periódicas (**op.cont.3**, alto) y medios alternativos (**op.cont.4**, alto). La medida **mp.info.6** regula las copias de seguridad. Con procedimiento electrónico, una caída de la sede puede llevar a la Administración a **ampliar los plazos no vencidos** (art. 32.4 Ley 39/2015).
+> BCP organización; DRP tecnología.
+> RTO tiempo; RPO datos; siempre por debajo del MTPD.
+> Síncrona: RPO cero y distancia corta.
+> Un plan sin pruebas no es un plan.
+? ¿Qué relación debe cumplirse siempre?
++ RTO menor que MTPD
+~ RPO mayor que MTPD
+~ RTO igual a RPO
+~ MTPD menor que RTO
+= Hay que recuperar antes de que el daño sea intolerable.
+? ¿Qué tipo de replicación permite un RPO de cero?
++ Síncrona
+~ Asíncrona
+~ Por instantáneas diarias
+~ Por copia incremental
+= La escritura se confirma solo cuando está en ambos sitios, por lo que la latencia limita la distancia.
+? Un centro alternativo con espacio, energía y clima, pero sin equipos instalados, es una sede:
++ Fría
+~ Templada
+~ Caliente
+~ Espejo
+= Es la opción más barata y la más lenta.
+? ¿Qué norma certificable regula los sistemas de gestión de la continuidad?
++ ISO 22301
+~ ISO 22313
+~ ISO 27005
+~ ISO 31000
+= La 22313 es su guía; las otras dos tratan de riesgos y no se certifican.
+? ¿Cuál es la prueba más exigente de un plan de continuidad?
++ Interrupción completa
+~ Simulación en mesa
+~ Revisión documental
+~ Prueba en paralelo
+= Se detiene el entorno principal y se trabaja solo con el alternativo.
+
+@@ telecom | Regulación de las telecomunicaciones y la CNMC
+# Marco legal
+La **Ley 11/2022, General de Telecomunicaciones (LGTel)** transpone el **Código Europeo de las Comunicaciones Electrónicas** (Directiva (UE) 2018/1972). El **art. 149.1.21 CE** atribuye al Estado la competencia exclusiva sobre el régimen general de comunicaciones. Las telecomunicaciones son **servicios de interés general** que se prestan en **libre competencia**.
+# Principios y objetivos
+Competencia, inversión en redes de muy alta capacidad, despliegue, defensa de los usuarios, **neutralidad tecnológica**, uso eficaz del espectro y numeración, y cohesión territorial.
+La **neutralidad de red** se rige por el **Reglamento (UE) 2015/2120**: trato equitativo del tráfico, sin bloqueo ni discriminación, salvo medidas razonables de gestión.
+# Régimen de los operadores
+- Basta una **notificación previa** al **Registro de Operadores**, que lleva la CNMC. No hace falta licencia.
+- El uso del **espectro** sí necesita título habilitante: **uso común** (libre, como Wi-Fi), **uso especial** (radioaficionados) y **uso privativo** (autorización, afectación o concesión). El **Cuadro Nacional de Atribución de Frecuencias (CNAF)** reparte bandas.
+- Los operadores con **poder significativo de mercado** pueden recibir obligaciones de acceso, transparencia, no discriminación, separación contable y control de precios.
+- Derecho a **ocupar dominio público** y propiedad privada, y a compartir infraestructuras (RD 330/2016).
+# Servicio universal
+Conjunto de prestaciones garantizadas a todos con independencia de su localización, con calidad y **precio asequible**: acceso adecuado a **banda ancha** en ubicación fija, comunicaciones de voz y medidas para personas con discapacidad. Hasta el 31 de diciembre de 2026, la velocidad mínima es de **10 Mb/s** de bajada. El **RD 1026/2026**, de 18 de noviembre, la eleva a **100 Mb/s** de bajada y 5 de subida desde el **1 de enero de 2027**.
+**Obligaciones de servicio público** adicionales pueden imponerse por defensa, seguridad o cohesión. El **112** es gratuito.
+# Derechos de los usuarios
+Información contractual, contratos con una vigencia máxima de **24 meses**, **portabilidad** en un día hábil, facturación desglosada, desconexión de tarificación adicional y reclamación ante la **Oficina de Atención al Usuario de Telecomunicaciones**. Conservación de datos: **Ley 25/2007**, doce meses.
+# Reparto de funciones
+- **Ministerio competente en telecomunicaciones**: política, espectro, inspección, servicio universal.
+- **CNMC**: regulador de mercados; lleva el Registro de Operadores y otorga los derechos de uso de la numeración.
+- En la Unión: **BEREC (ORECE)**, que reúne a los reguladores nacionales. Internacional: **UIT**.
+# La CNMC
+Creada por la **Ley 3/2013**, integró la Comisión Nacional de la Competencia y los reguladores sectoriales, entre ellos la **CMT** y la CNE. Es una **autoridad administrativa independiente**, con personalidad jurídica propia.
+- **Consejo**: **diez miembros**, entre ellos presidente y vicepresidente, nombrados por el Gobierno previa comparecencia ante el Congreso, que puede vetar. Mandato de **seis años sin renovación**. Dos salas: **Competencia** y **Supervisión Regulatoria**.
+- **Funciones en telecomunicaciones**: **definir y analizar mercados**, identificar operadores con poder significativo, imponer obligaciones, **resolver conflictos** entre operadores.
+- Sus resoluciones ponen fin a la vía administrativa y se recurren ante la **Audiencia Nacional**.
+> LGTel vigente: Ley 11/2022.
+> Para operar: notificación. Para el espectro privativo: título.
+> CNMC: Ley 3/2013, diez miembros, seis años, dos salas.
+> Portabilidad: un día hábil. Permanencia: 24 meses como máximo.
+? ¿Qué se exige con carácter general para explotar redes de comunicaciones electrónicas en España?
++ Una notificación previa al Registro de Operadores
+~ Una concesión administrativa
+~ Una licencia individual
+~ Una autorización del Consejo de Ministros
+= El espectro de uso privativo sí necesita título habilitante.
+? ¿Quién define y analiza los mercados de comunicaciones electrónicas en España?
++ La CNMC
+~ La AEPD
+~ Red.es
+~ El INCIBE
+= También impone obligaciones a los operadores con poder significativo.
+? ¿Cuánto dura el mandato de los miembros del Consejo de la CNMC?
++ Seis años, sin renovación
+~ Cuatro años, renovable
+~ Cinco años, sin renovación
+~ Nueve años
+= Art. 15 de la Ley 3/2013.
+? El Reglamento (UE) 2015/2120 regula:
++ El acceso a una Internet abierta
+~ La protección de datos personales
+~ Los servicios de confianza
+~ Los mercados digitales
+= Es la norma de la neutralidad de red.
+
+@@ iam | Gestión de identidades, inicio único y teletrabajo
+# Identidad y acceso
+**Identificar** (quién dices ser), **autenticar** (probarlo), **autorizar** (qué puedes hacer) y **auditar** (qué hiciste). Es el esquema **AAA** más trazabilidad.
+- **Factores**: algo que se **sabe**, se **tiene** o se **es**. Autenticación multifactor: al menos dos categorías distintas.
+- Resistentes al *phishing*: **FIDO2 / WebAuthn** y **claves de acceso** (*passkeys*). El SMS es el segundo factor más débil.
+- **TOTP (RFC 6238)**: código temporal. **HOTP (RFC 4226)**: por contador.
+# Ciclo de vida
+Alta, modificación, revisión y **baja**. Automatización con **SCIM**. Las cuentas huérfanas son una puerta abierta. **IGA** gobierna, **PAM** custodia cuentas privilegiadas con acceso temporal y sesiones grabadas.
+## Modelos de control de acceso
+- **DAC** (decide el propietario), **MAC** (etiquetas de seguridad), **RBAC** (por **roles**), **ABAC** (por **atributos** y contexto).
+- Principios: mínimo privilegio, necesidad de conocer, segregación de funciones.
+# Inicio de sesión único (SSO)
+Una sola autenticación para varias aplicaciones. Ventajas: comodidad y control central. Riesgo: punto único de fallo y de compromiso; exige multifactor.
+- **Kerberos**: **centro de distribución de claves (KDC)** con **AS** y **TGS**; **TGT** y tiques de servicio; clave simétrica; exige relojes sincronizados (5 minutos por defecto).
+- **SAML 2.0**: XML; **proveedor de identidad (IdP)** y **proveedor de servicio (SP)**; aserciones firmadas.
+- **OAuth 2.0**: **autorización** delegada. **OpenID Connect**: **autenticación** sobre OAuth con *ID token* en JWT.
+- **Federación**: confianza entre organizaciones. En España, **Cl@ve** hace de intermediario, y el nodo **eIDAS** reconoce identidades de otros Estados. **SIR** de RedIRIS cumple esa función en la universidad.
+- Productos: Keycloak, Microsoft Entra ID, Okta.
+# Acceso remoto
+- **VPN IPsec** o **TLS**, túnel completo o dividido. **SSH** para administrar. **RDP** nunca expuesto a Internet.
+- **VDI**: el escritorio se ejecuta en el centro de datos y el dato no sale. **ZTNA**: acceso por aplicación, según identidad y estado del equipo, en lugar de abrir la red.
+- **Servidor de salto** para administradores. **NAC (802.1X)** en la red interna.
+- Equipos: cifrado de disco, EDR, gestión MDM, parches, bloqueo.
+# Teletrabajo en la Administración
+**Art. 47 bis TREBEP** (introducido por el RDL 29/2020): modalidad en que el contenido competencial del puesto puede desarrollarse fuera de las dependencias mediante TIC. Debe ser **expresamente autorizada**, compatible con la presencial, **voluntaria y reversible** salvo supuestos excepcionales, con objetivos y evaluación. La Administración **facilita y mantiene los medios tecnológicos**. Mismos derechos y deberes, incluida la **desconexión digital** (art. 88 LO 3/2018) y la prevención de riesgos. El CCN publica recomendaciones para el acceso remoto seguro.
+> OAuth autoriza, OpenID Connect autentica, SAML usa XML.
+> RBAC roles; ABAC atributos; MAC etiquetas; DAC propietario.
+> Kerberos: TGT, claves simétricas y relojes en hora.
+> Teletrabajo: voluntario, reversible y autorizado.
+? ¿Qué protocolo de inicio único intercambia aserciones XML entre un proveedor de identidad y uno de servicio?
++ SAML 2.0
+~ OpenID Connect
+~ Kerberos
+~ RADIUS
+= OpenID Connect usa tokens JWT en JSON.
+? ¿Qué modelo de control de acceso asigna permisos según la función desempeñada?
++ RBAC
+~ DAC
+~ MAC
+~ ABAC
+= Role-Based Access Control.
+? ¿Qué entrega el servicio de autenticación de Kerberos tras validar al usuario?
++ Un TGT
+~ Un certificado X.509
+~ Una aserción SAML
+~ Un código TOTP
+= Con el Ticket Granting Ticket se piden después los tiques de cada servicio.
+? El teletrabajo del art. 47 bis TREBEP es, con carácter general:
++ Voluntario y reversible
+~ Obligatorio
+~ Un derecho absoluto del empleado
+~ Incompatible con la modalidad presencial
+= Salvo supuestos excepcionales debidamente justificados.
+? ¿Cuál de estos segundos factores resiste mejor el phishing?
++ Una clave FIDO2
+~ Un código por SMS
+~ Un código TOTP
+~ Una pregunta de seguridad
+= La credencial está ligada al dominio legítimo y no funciona en una página falsa.

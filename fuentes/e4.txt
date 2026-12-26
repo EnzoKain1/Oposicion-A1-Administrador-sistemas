@@ -1,0 +1,381 @@
+@@ datos
+# Tipos de análisis y de aprendizaje
+Según la pregunta: **descriptivo** (qué pasó), **diagnóstico** (por qué), **predictivo** (qué pasará) y **prescriptivo** (qué conviene hacer).
+- **Supervisado**: hay ejemplos con respuesta. **Clasificación** si se predice una categoría; **regresión** si se predice un número.
+- **No supervisado**: no hay respuesta. **Agrupamiento** (k-medias, DBSCAN, jerárquico), **reducción de dimensiones** (componentes principales) y **reglas de asociación** (Apriori).
+- **Semisupervisado**, **autosupervisado** y **por refuerzo** (aprende por recompensas).
+Algoritmos: regresión lineal y **logística** (esta clasifica, pese al nombre), árboles, **bosques aleatorios** (muchos árboles en paralelo, *bagging*), **potenciación de gradiente** (árboles en secuencia que corrigen errores, *boosting*), máquinas de vectores soporte, k vecinos, bayesiano ingenuo y redes neuronales.
+**k-medias** exige fijar k y es sensible a valores extremos y a la escala; **DBSCAN** no pide el número de grupos y detecta ruido.
+# Estadística con números
+Datos: 2, 4, 4, 5, 7, 8, 40. **Media**: 70 / 7 = **10**. **Mediana**: **5**. **Moda**: **4**. Un solo valor extremo arrastra la media: para tiempos de tramitación, la mediana describe mejor el caso típico.
+- **Varianza**: media de los cuadrados de las diferencias. **Desviación típica**: su raíz. En una muestra se divide entre **n − 1**.
+- **Rango intercuartílico**: Q3 − Q1. Se marca como atípico lo que supera Q3 + 1,5 × RIC. En la distribución normal, el **68 %** está a una desviación, el **95 %** a dos y el **99,7 %** a tres.
+- **Correlación de Pearson**: de −1 a 1, relación **lineal**. Puede ser 0 con una relación curva muy fuerte.
+- **Teorema central del límite**: la media de muestras grandes se distribuye aproximadamente como una normal.
+**Tamaño de muestra** para una proporción, con 95 % de confianza y margen de ±3 puntos: 1,96² × 0,25 / 0,03² = **1.067 personas**. Para reducir el margen a la mitad se necesita **cuatro veces** más.
+**Paradoja de Simpson**: una tendencia presente en cada grupo se invierte al juntarlos. Antes de comparar provincias, hay que mirar la composición de cada una.
+**Bayes en la práctica**: un modelo de fraude detecta el 95 % de los casos y da 5 % de falsos avisos. El fraude real es del 1 %. En 10.000 expedientes: 95 aciertos y 495 falsos. Solo el **16 %** de los avisos es fraude. Por eso un aviso es motivo para **revisar**, nunca para sancionar.
+# Entrenar sin engañarse
+Se separa en **entrenamiento**, **validación** (ajustar) y **prueba** (medir una sola vez al final). **Validación cruzada** con k particiones: se entrena k veces y se promedia. Con datos en el tiempo, se entrena con el pasado y se prueba con el futuro.
+- **Sesgo alto**: modelo demasiado simple, falla en todo. **Varianza alta**: sobreajuste, bien en entrenamiento y mal en prueba.
+- Remedios al sobreajuste: más datos, **regularización** (L1 anula coeficientes; L2 los reduce), parada temprana, *dropout*, modelo más simple.
+- **Clases desequilibradas**: con 1 % de fraude, decir siempre «no» acierta el **99 %** y no sirve. Usar precisión, exhaustividad y F1.
+Métricas de regresión: **MAE** (error absoluto medio), **RMSE** (castiga los errores grandes) y **R²**.
+**Equidad**: comparar errores entre grupos. Quitar la variable sexo no basta si otras la revelan. **Explicabilidad**: SHAP y LIME ayudan a explicar una predicción; para decidir sobre personas, un modelo sencillo y comprensible puede ser preferible.
+# Procesar grandes volúmenes
+Las «V» de los macrodatos: **volumen, velocidad, variedad**, a las que se añaden veracidad y valor.
+- **Hadoop**: **HDFS** (bloques de 128 MB, tres copias), **YARN** (recursos) y **MapReduce** (map, mezcla y reduce, con disco entre fases). **Spark** trabaja en memoria y encadena operaciones: transformaciones **perezosas** y acciones que las ejecutan.
+- **Flujos**: Kafka (registro distribuido con particiones y grupos de consumidores), Flink, Spark Structured Streaming. Ventanas fijas, deslizantes y de sesión; **marcas de agua** para datos que llegan tarde.
+- **Lambda**: una capa por lotes y otra rápida. **Kappa**: solo flujo.
+- **Formatos**: **Parquet** y ORC, **por columnas**, para análisis; **Avro**, por filas, para intercambio. Delta Lake e **Iceberg** añaden transacciones y versiones.
+# Modelo dimensional
+**Hechos** (medidas: importe, días) y **dimensiones** (quién, qué, dónde, cuándo). **Estrella**: dimensiones sin normalizar, consultas simples. **Copo de nieve**: normalizadas. **Constelación**: varios hechos comparten dimensiones.
+El **grano** es lo que representa una fila y se decide **primero**. Dimensiones que cambian: **tipo 1**, sobrescribir; **tipo 2**, fila nueva con fechas de vigencia, conserva la historia; **tipo 3**, columna con el valor anterior.
+**OLAP**: detallar, agregar, cortar (*slice*), acotar (*dice*) y pivotar. ROLAP usa tablas; MOLAP, cubos; HOLAP combina. **Inmon** propone un almacén corporativo normalizado; **Kimball**, mercados dimensionales con dimensiones compartidas.
+# Calidad del dato medible
+- **Completitud**: 9.400 de 10.000 registros con teléfono, **94 %**. **Unicidad**: sin duplicados. **Validez**: cumple formato. **Consistencia**: no se contradice. **Exactitud**: coincide con la realidad. **Actualidad**.
+- Un NIF puede ser **válido** (la letra cuadra) y no ser **exacto** (es de otra persona).
+Se definen reglas, umbrales, responsable y qué ocurre si falla: bloquear, avisar o apartar. Corregir en el **origen**, no en el informe.
+> La regresión logística clasifica.
+> El grano se decide antes que nada.
+> Tipo 2 conserva la historia; tipo 1 la pisa.
+> Con clases desequilibradas, la exactitud engaña.
+> Para reducir el margen a la mitad, cuatro veces más muestra.
+@@ sig
+# De la Tierra al plano
+La posición exige tres decisiones: **elipsoide** (forma matemática), **datum** (cómo se ancla a la Tierra) y **proyección** (cómo se pasa a plano). Ninguna proyección conserva todo:
+- **Conforme**: conserva ángulos (Mercator, UTM). **Equivalente**: superficies (Albers, Lambert azimutal). **Equidistante**: algunas distancias.
+- Para calcular **superficies** en Europa se usa EPSG:**3035**, equivalente. Para navegar, una conforme.
+**UTM**: 60 husos de 6 grados, factor de escala 0,9996 en el meridiano central y falso este de **500.000 metros** para evitar valores negativos.
+Códigos: **4326** (WGS84 geográficas), **3857** (Web Mercator, mapas en línea), **4258** (ETRS89 geográficas), **25828 a 25831** (ETRS89 UTM, husos 28 a 31), **4083** (REGCAN95, huso 28).
+**Trampa**: medir en 3857. A la latitud de Madrid, unos 40 grados, las distancias se exageran 1 / cos(40°) = **1,31** veces, y las superficies, **1,7**. También es habitual invertir **latitud y longitud**: la norma EPSG 4326 define primero latitud, mientras que GeoJSON escribe primero **longitud**.
+# Altura y posición
+El GPS da altura **elipsoidal**; los mapas, altura **ortométrica**, sobre el geoide. Diferencia en la península: unos **50 metros**. Fórmula: H = h − N, con N la ondulación.
+**Precisión** típica: teléfono, de 3 a 10 metros; con corrección diferencial, menos de 1; **RTK**, centímetros. Fuentes de error: ionosfera, rebotes en edificios, geometría de satélites (**DOP**, mejor cuanto menor). Constelaciones: GPS, GLONASS, **Galileo**, BeiDou. **EGNOS** mejora la señal en Europa.
+# Operaciones espaciales con SQL
+Con PostGIS:
+- Centros a menos de 2 km de un punto: `SELECT nombre FROM centros WHERE ST_DWithin(geom, punto, 2000);`. Usa el índice. Con `ST_Distance(geom, punto) < 2000` **no** lo aprovecha.
+- Población por distrito: `SELECT d.nombre, sum(p.hab) FROM distritos d JOIN portales p ON ST_Contains(d.geom, p.geom) GROUP BY d.nombre;`
+- **ST_Transform** cambia de sistema de verdad; **ST_SetSRID** solo **etiqueta**. Confundirlos desplaza los datos.
+- Tipo **geometry**: cálculo en plano, rápido. **geography**: sobre el elipsoide, en metros, más lento.
+Relaciones: intersecta, contiene, dentro de, toca, cruza, solapa, igual y disjunto. **Contiene** y **cubre** se diferencian en los puntos del borde.
+Superposiciones: **intersección** (lo común), **unión**, **diferencia**, **recorte** (*clip*) y **disolución** (fundir polígonos con el mismo atributo).
+# Ráster y teledetección
+**Resolución espacial** (tamaño de píxel), **espectral** (número de bandas), **temporal** (cada cuánto pasa) y **radiométrica** (bits). Sentinel-2: 10 metros en las bandas principales, 13 bandas y unos **5 días**. Landsat: 30 metros, 16 días.
+**NDVI** = (infrarrojo cercano − rojo) / (infrarrojo cercano + rojo), de −1 a 1. Con 0,5 y 0,1: 0,4 / 0,6 = **0,67**, vegetación vigorosa.
+**Álgebra de mapas**: local, focal, zonal y global. **Interpolación**: IDW (peso según distancia), **kriging** (estima también el error), splines. Remuestreo: **vecino más próximo** para categorías, porque no inventa valores; bilineal o cúbico para valores continuos.
+Ejercicio: un término de 100 km² con píxel de 25 cm tiene 100.000.000 / 0,0625 = **1.600 millones de píxeles**; a 3 bytes, **4,8 GB** sin comprimir.
+# Servicios OGC: peticiones
+- **WMS**: `GetCapabilities`, `GetMap`, `GetFeatureInfo`. Devuelve **imagen**.
+- **WMTS**: `GetTile`. Teselas ya preparadas, rápidas y fáciles de almacenar en caché.
+- **WFS**: `GetFeature`, `DescribeFeatureType`; con **WFS-T**, `Transaction`. Devuelve **objetos**.
+- **WCS**: `GetCoverage`. Devuelve los **valores** del ráster.
+- **CSW**: `GetRecords`. Catálogo. **SLD y SE**: estilos. **SOS y SensorThings**: sensores.
+¿Cuál pedir? Fondo de mapa: WMTS. Consultar una parcela: WMS con GetFeatureInfo. Descargar parcelas para analizar: **WFS**. Altitudes para calcular pendientes: **WCS**. Servidor nuevo: **OGC API**, con REST y JSON.
+Teselas: en el nivel z hay **4 elevado a z**. En el nivel 10, 1.048.576 en todo el mundo.
+# INSPIRE y calidad
+La directiva organiza los datos en **tres anexos y 34 temas**. Anexo I: sistemas de referencia, cuadrículas, nombres geográficos, unidades administrativas, direcciones, **parcelas catastrales**, transporte, hidrografía y lugares protegidos. Servicios de red: **localización, visualización, descarga, transformación** y acceso a servicios.
+Metadatos: **ISO 19115** y 19139. Calidad según **ISO 19157**: compleción, consistencia lógica, exactitud posicional, temporal y temática, y usabilidad.
+Un domicilio georreferenciado es un **dato personal** si permite identificar a quien vive allí. Al publicar mapas de ayudas, usar secciones o cuadrículas con un mínimo de casos.
+> ST_SetSRID etiqueta; ST_Transform transforma.
+> No midas en Web Mercator.
+> WMS da imágenes; WFS, objetos; WCS, valores.
+> GeoJSON: longitud primero.
+> Categorías: remuestreo por vecino más próximo.
+@@ img
+# Muestrear y cuantificar
+Digitalizar tiene dos pasos: **muestreo**, que fija la resolución, y **cuantificación**, que fija los niveles. El criterio de **Nyquist** pide muestrear al menos al **doble** de la frecuencia del detalle más fino. Si no, aparece **solapamiento** (*aliasing*), como el dibujo de aguas al escanear una foto impresa; se corrige con **destramado**.
+- 1 bit: blanco y negro. 8 bits: 256 grises. **24 bits**: 16,7 millones de colores. 30 bits: más de mil millones. 32 bits: 24 más **transparencia**.
+- **Umbralización**: decidir qué es negro. Global (método de **Otsu**) o **adaptativa**, mejor con sombras.
+Ejercicios: un A4 mide 8,27 por 11,69 pulgadas. A 300 ppp: 2.480 por 3.508 = 8,7 millones de píxeles. En color, **26 MB**; en grises, 8,7; en blanco y negro, **1,1**. Duplicar la resolución **cuadruplica** el tamaño.
+**Interpolada**: el escáner inventa puntos. La que importa es la **óptica**.
+# Modelos de color
+**RGB**: aditivo, luz. **CMYK**: sustractivo, tinta. **HSV**: tono, saturación y valor, cómodo para elegir. **YCbCr**: luminancia y color separados, base de JPEG y vídeo. **CIELAB**: independiente del dispositivo, para medir diferencias (**Delta E**).
+Un **perfil ICC** describe cómo reproduce el color cada equipo. **sRGB** es el habitual en la web; Adobe RGB cubre más. Calibrar es ajustar el equipo; **caracterizar**, crear su perfil.
+# JPEG por dentro
+- Se pasa de RGB a **YCbCr** y se reduce el color (**4:2:0** guarda una muestra de color por cada cuatro píxeles), porque el ojo distingue peor el color que la luz.
+- Se divide en bloques de **8 por 8** y se aplica la **DCT**.
+- **Cuantificación**: aquí se **pierde** información, sobre todo de detalle fino.
+- Recorrido en zigzag, codificación de repeticiones y **Huffman**.
+Cada vez que se abre, modifica y guarda, se vuelve a perder. Para un texto escaneado, JPEG deja sombras alrededor de las letras: mejor **CCITT Grupo 4** o **JBIG2** para blanco y negro. Atención: JBIG2 **con pérdida** puede sustituir un carácter por otro parecido, inadmisible en un expediente.
+**PNG**: sin pérdida, con transparencia, para capturas y gráficos. **GIF**: 256 colores y animación. **WebP y AVIF**: menor tamaño en la web. **HEIC**: fotos de móvil. **DICOM**: imagen médica. **RAW**: datos del sensor.
+# Flujo de digitalización
+- **Preparar**: quitar grapas, ordenar, separar con hojas de código de barras.
+- **Escanear** con alimentador; el **detector de doble alimentación** por ultrasonidos avisa si pasan dos hojas.
+- **Mejorar**: enderezar, eliminar bordes negros, quitar motas, descartar páginas en blanco. Sin alterar el contenido.
+- **Reconocer e indexar**: OCR, metadatos y validación.
+- **Controlar la calidad**: muestreo según norma. Ejemplo: de un lote de 10.000 se revisan 200; si hay más de 3 defectuosas, se repite el lote.
+- **Firmar y archivar** en PDF/A con capa de texto.
+La **NTI de Digitalización** exige imagen electrónica fiel, metadatos mínimos y, si procede, firma. Resolución mínima **200 ppp**. El original en papel no se destruye por estar escaneado: hace falta **autorización de eliminación** según el procedimiento aplicable.
+# OCR: medir el resultado
+**CER** = (sustituciones + inserciones + omisiones) / caracteres del original. En «CONTRATO», leído «C0NTRAT», hay una sustitución y una omisión: 2 / 8 = **25 %**. **WER** hace lo mismo con palabras, y casi siempre resulta mayor.
+Con 98 % de acierto por carácter y palabras de 6 letras, la probabilidad de una palabra perfecta es 0,98⁶ = **88,6 %**. Un NIF de 9 caracteres: 0,98⁹ = **83,4 %**. Por eso los campos se validan: letra del NIF, dígito de control del IBAN o cruce con otro registro.
+**ICR**: letra manuscrita separada. **HTR**: manuscrita seguida, con redes neuronales. **OMR**: marcas. **MICR**: tinta magnética de cheques. Formatos de salida con posiciones: **hOCR** y **ALTO XML**.
+# Imprimir
+- **Láser**: tóner fijado con calor; rápida y barata por página. **Tinta**: buena para fotografía. **Matricial**: por impacto, permite **copias con papel autocopiativo**. **Térmica**: tiques; la directa se borra con los años, así que no sirve para conservar. **Sublimación**: fotos y tarjetas.
+- **Lenguajes**: PostScript y PDF, independientes del dispositivo; PCL. **RIP**: convierte la página en puntos.
+- **Red**: puerto 9100, LPD (515) e **IPP** (631). **Impresión retenida**: el trabajo sale al acercar la tarjeta. Evita papeles olvidados con datos personales y ahorra.
+- Al retirar una multifunción, **borrar el disco**: puede contener copias de lo impreso.
+**Coste por página** = tóner / rendimiento + mantenimiento. Un cartucho de 90 euros para 6.000 páginas al 5 % de cobertura: **1,5 céntimos**. Con cobertura del 10 %, el doble.
+# Impresión 3D
+Fabricación **aditiva**: se añade material por capas. **FDM** (filamento fundido: PLA, PETG, ABS), **SLA y DLP** (resina con luz), **SLS** (polvo con láser, sin soportes), **SLM y EBM** (metal). Flujo: diseño CAD, malla STL o **3MF**, **laminado**, G-code e impresión. Parámetros: altura de capa, relleno, temperatura y soportes. Usos públicos: maquetas, prótesis, piezas de repuesto y material accesible táctil.
+# Biometría: cálculos
+Con una tasa de falsa aceptación de 0,01 % y una base de 50.000 personas, una **identificación 1:N** produce unas **5 coincidencias falsas** por búsqueda. La misma tasa en verificación **1:1** es un error de cada 10.000. Identificar exige mucha más precisión que verificar.
+Bajar el umbral reduce rechazos y aumenta intrusos; subirlo, lo contrario. En una puerta de sala técnica se prioriza una FAR baja; en desbloquear una pantalla, comodidad.
+Los datos biométricos para identificar son **categoría especial** (artículo 9 del RGPD). La AEPD publicó en noviembre de 2023 un criterio muy restrictivo para el **control de presencia**. Si se usan, mejor guardar la plantilla **en una tarjeta de la persona** que en una base central: si se filtra una huella, no se puede cambiar.
+> Duplicar la resolución cuadruplica el tamaño.
+> En JPEG se pierde al cuantificar.
+> JBIG2 con pérdida puede cambiar caracteres.
+> La térmica directa no sirve para conservar.
+> 1:N acumula falsas coincidencias; 1:1, no.
+@@ chain
+# Las piezas criptográficas
+**Función resumen**: entrada de cualquier tamaño y salida fija. Propiedades: resistencia a **preimagen** (no se recupera la entrada), a **segunda preimagen** y a **colisiones**. SHA-256 da 256 bits, 64 caracteres hexadecimales. Un cambio mínimo altera cerca de la mitad de los bits.
+**Árbol de Merkle**: se resumen las transacciones de dos en dos hasta una **raíz**. Para probar que una está en un bloque de **1.024** bastan **10** resúmenes, porque 2¹⁰ = 1.024. Es lo que permite clientes ligeros. En Bitcoin, si hay número impar, se duplica el último.
+**Firma**: se firma con la clave privada y cualquiera comprueba con la pública. La **dirección** se deriva de la pública. La cadena no cifra: en una red pública, todo es **visible**. Las direcciones son **seudónimas**, no anónimas.
+# Minería, con números
+El minero busca un **nonce** que haga que el resumen sea menor que un **objetivo**. Si debe empezar por 4 ceros hexadecimales, hacen falta de media 16⁴ = **65.536** intentos; con 5, 1.048.576. Encontrarlo cuesta; comprobarlo es **inmediato**.
+En Bitcoin, la dificultad se ajusta cada **2.016 bloques**, unas dos semanas, para mantener 10 minutos de media. La recompensa se reduce a la mitad cada **210.000** bloques; desde abril de 2024 es de **3,125** bitcoins. Máximo de unidades: 21 millones. Capacidad: unas **7** transacciones por segundo.
+**Modelos de cuenta**: Bitcoin usa **UTXO** (salidas no gastadas, como billetes que se entregan enteros y devuelven cambio); Ethereum, **cuentas** con saldo.
+# Consenso: comparar
+- **PoW**: seguridad por coste energético. Finalidad **probabilística**: se esperan varios bloques, seis por costumbre.
+- **PoS**: los validadores depositan fondos y pierden parte si hacen trampa (*slashing*). Ethereum usa 32 ether por validador como mínimo, huecos de **12 segundos** y épocas de 32 huecos; finalidad en unas dos épocas, casi **13 minutos**.
+- **PoA**: validadores identificados y autorizados. Adecuada para consorcios.
+- **Raft**: tolera **caídas**, no mentiras. Con 2f + 1 nodos soporta f. Cinco nodos, dos caídas.
+- **PBFT**: tolera nodos **maliciosos**. Con 3f + 1 soporta f. Siete nodos, dos traidores. Muchos mensajes: del orden de n².
+Problema de los **generales bizantinos**: llegar a un acuerdo aunque algunos participantes mientan. El **teorema CAP** recuerda que, con la red partida, hay que elegir entre coherencia y disponibilidad.
+# Contratos inteligentes: riesgos
+Son programas en la cadena; ni son necesariamente contratos jurídicos ni «inteligentes». Una vez desplegados, **no se modifican**, salvo que se diseñe un intermediario actualizable, que devuelve poder a quien lo controla.
+- **Reentrada**: el contrato externo vuelve a llamar antes de actualizar el saldo. Fue la causa del caso **The DAO**, en 2016. Se evita con el orden **comprobar, actualizar, interactuar**.
+- **Desbordamiento** de enteros: Solidity lo comprueba desde la versión 0.8.
+- **Control de acceso** ausente en funciones de administración.
+- **Oráculo manipulado**: si el dato de entrada es falso, el resultado también. La cadena garantiza que nadie cambió el dato, **no que fuera cierto**.
+- **Adelantamiento** (*front-running*): otro ve la operación pendiente y se anticipa.
+El **gas** limita la ejecución e impide bucles infinitos. Si se agota, la operación se revierte y el gas **se paga igual**. Guardar datos en la cadena es muy caro: se guarda el **resumen** y el documento, fuera.
+Antes de desplegar: pruebas, auditoría externa, red de ensayo y mecanismo de pausa.
+# Privacidad y derecho de supresión
+Una cadena no borra. El RGPD reconoce la supresión y la rectificación, e identifica responsables. Soluciones:
+- No escribir **datos personales**, ni siquiera cifrados: el cifrado puede romperse en el futuro.
+- Un **resumen** de un dato personal puede seguir siendo personal. El resumen de un NIF se averigua probando: hay unos **100 millones** de números, cuestión de segundos. Hace falta añadir un valor aleatorio secreto, y **destruirlo** equivale a desvincular.
+- Red **con permiso** y reparto claro de responsabilidades.
+- Canales o colecciones **privadas** para que solo lo vean las partes.
+# Credenciales verificables
+Tres papeles: **emisor** (universidad), **titular** (persona) y **verificador** (empleador). La credencial va firmada por el emisor y la guarda la persona. El verificador comprueba la firma y si está **revocada**, sin llamar al emisor. **Divulgación selectiva**: enseñar solo «mayor de edad», no la fecha.
+Un **DID** es un identificador que controla su titular y lleva a un documento con claves públicas. La **cartera europea** de eIDAS2 usa credenciales verificables, pero **no exige** cadena de bloques. Confundirlas es un error frecuente.
+# Decidir si hace falta
+- ¿Varias organizaciones **escriben**? Si no, base de datos.
+- ¿Falta una parte de **confianza** común? Si existe, por ejemplo un ministerio, que la gestione.
+- ¿Se necesita historial **inalterable**? Un registro firmado con sellado de tiempo puede bastar.
+- ¿Volumen moderado y datos no sensibles?
+Con cuatro respuestas afirmativas, tiene sentido estudiarla. Alternativa habitual: base de datos, **registro de solo adición** y firma electrónica con sello de tiempo cualificado.
+Para un caso práctico, justificar también el **no**: demuestra criterio.
+> La cadena garantiza que el dato no cambió, no que fuera verdad.
+> Raft tolera caídas (2f + 1); PBFT, traidores (3f + 1).
+> Si se agota el gas, la operación se revierte y se paga.
+> El resumen de un NIF puede seguir siendo un dato personal.
+> La cartera europea no exige cadena de bloques.
+@@ bpmn
+# Leer un diagrama sin dudar
+**Eventos** según el borde: **fino**, inicio; **doble**, intermedio; **grueso**, fin. Según el relleno del símbolo: vacío, **captura** (espera); relleno, **lanza**. Tipos: mensaje, temporizador, condicional, señal, error, escalado, compensación, enlace, terminación y múltiple.
+- **Mensaje**: a un destinatario concreto. **Señal**: a todos los que escuchen.
+- **Error**: siempre interrumpe y se captura en el borde de una actividad. **Escalado**: puede no interrumpir.
+- **Terminación**: acaba **todo** el proceso, con las ramas que queden abiertas. Un fin normal solo acaba su rama.
+- Evento de borde con línea **continua**: interrumpe la actividad. **Discontinua**: no la interrumpe.
+**Tareas** por tipo: usuario (persona con ayuda del sistema), manual (sin sistema), servicio (automática), envío, recepción, **regla de negocio** (llama a DMN) y script. **Actividad de llamada**: borde grueso, reutiliza un proceso global.
+**Datos**: objeto de datos, almacén, entrada y salida. No controlan el flujo. **Artefactos**: grupo y anotación.
+# Compuertas con fichas
+Un truco es imaginar una **ficha** que recorre el diagrama.
+- **Exclusiva** (X): sale **una** ficha. Al unir, deja pasar cada una que llega.
+- **Paralela** (+): sale una por **todas** las ramas. Al unir, espera a **todas**.
+- **Inclusiva** (O): sale por las que **cumplan**, una o varias. Al unir, espera a las que se activaron.
+- **Basada en eventos**: sale por el **primer evento** que ocurra. Las demás se descartan.
+- **Compleja** (*): reglas especiales; mejor evitarla.
+Errores: abrir con paralela y cerrar con exclusiva **duplica** lo que sigue: la notificación se envía dos veces. Abrir con exclusiva y cerrar con paralela **bloquea**: espera una ficha que nunca llegará. Una exclusiva sin **flujo predeterminado** falla si ninguna condición se cumple.
+# Modelar la subsanación
+Requerir subsanación y esperar 10 días hábiles:
+- Tarea de envío «Notificar requerimiento».
+- Compuerta **basada en eventos** con dos salidas: evento de **mensaje** «Documentación recibida» y evento **temporizador** «10 días hábiles».
+- Si llega el mensaje: «Comprobar documentación». Si vence: «Dictar resolución de desistimiento».
+Error habitual: usar una compuerta exclusiva con la pregunta «¿ha subsanado?» sin nada que represente la **espera**. Otro: no contar desde la **notificación efectiva**. La puesta a disposición y el rechazo a los 10 días naturales son también eventos.
+Piscinas: ciudadanía (cerrada, sin detalle) y organismo, con calles Registro, Instrucción y Órgano competente. Entre ambas, solo **flujos de mensaje**.
+# DMN: decisiones en tablas
+Una tabla tiene entradas, salidas, reglas y **política de coincidencia**:
+- **U** (única): solo una regla puede cumplirse. **F** (primera): la primera. **P** (prioridad). **A** (cualquiera): varias, con igual salida. **C** (recopilar): todas, con opción de sumar.
+Ejemplo de ayuda, política U: renta hasta 12.000, 300 euros; de 12.001 a 20.000, 150; más de 20.000, 0. Hay que comprobar que no queden **huecos** (¿y 12.000,50?) ni **solapes**. Correcto: `<= 12000`, `(12000..20000]`, `> 20000`.
+Separar decisión y proceso permite cambiar los importes cada año sin tocar el flujo, y explicar qué regla se aplicó. Lenguaje de expresiones: **FEEL**.
+**CMMN** sirve para casos sin orden fijo, como una intervención social: tareas opcionales, hitos y criterios. En 2.0, BPMN se ejecuta directamente en motores; **BPEL** fue anterior y se centraba en orquestar servicios.
+# Medir procesos
+- **Tiempo de ciclo**: de inicio a fin. **Tiempo de proceso**: trabajo real. **Eficiencia** = trabajo / ciclo.
+- Ejemplo: 3 horas de trabajo y 45 días de espera: con jornadas de 7,5 horas, 3 / 337,5 = **0,9 %**. Reducir el trabajo a la mitad apenas se nota; eliminar esperas, sí.
+- **Little** en procesos: 900 expedientes en curso y 30 resueltos al día son **30 días** de media. Para bajar a 20 hay que resolver 45 al día o admitir menos en curso.
+- **Tiempo de ritmo** (*takt*) = tiempo disponible / demanda. 450 minutos y 30 solicitudes: **15 minutos** por solicitud. Si la tarea dura 25, hacen falta 25 / 15 = 1,67, es decir, **dos** personas.
+- **Retrabajo**: con 20 % de devoluciones, el esfuerzo se multiplica por 1 / 0,8 = **1,25**.
+**Simulación**: probar con llegadas variables antes de cambiar. **Minería de procesos**: parte de registros con **caso, actividad y fecha**. Tres usos: **descubrir** el proceso real, **comprobar conformidad** y **mejorar**. Suele mostrar muchas más variantes de las que describe el manual.
+# Mejorar: caminos
+**PDCA**: planificar, hacer, verificar, actuar. **Lean**: quitar desperdicio (esperas, traslados, retrabajo, exceso de firmas). **Seis Sigma**: reducir variación, con **DMAIC** (definir, medir, analizar, mejorar, controlar) y objetivo de 3,4 defectos por millón. **Reingeniería**: rediseño radical.
+Preguntas que ahorran más que automatizar: ¿hace falta este documento?, ¿ya lo tiene la Administración?, ¿por qué firman tres personas?, ¿pueden ir en paralelo? Digitalizar un mal proceso produce un mal proceso **más rápido**.
+**RPA** imita a una persona sobre pantallas existentes: útil como puente, frágil si cambia la interfaz. Mejor una API si existe. La automatización de **resoluciones** exige lo previsto para la **actuación administrativa automatizada** (artículo 41 de la Ley 40/2015): órgano responsable y supervisión.
+# UML para lo que no cubre BPMN
+- **Secuencia**: mensajes en el tiempo; línea de vida, activación, síncrono con punta **rellena**, asíncrono con punta **abierta**, respuesta discontinua.
+- **Estados**: ciclo de vida de un expediente. Transición: `evento [condición] / acción`. Estados compuestos, historia y regiones paralelas.
+- **Actividad**: parecido a BPMN, con particiones y nodos de bifurcación.
+- **Comunicación**: los mismos mensajes que secuencia, con énfasis en enlaces y numeración. **Tiempo**: cambios con escala temporal.
+¿Cuál usar? Proceso entre unidades: **BPMN**. Vida de un expediente: **estados**. Interacción entre sistemas al firmar: **secuencia**.
+> Terminación acaba todo; fin normal, solo su rama.
+> Paralela que se une con exclusiva duplica; al revés, bloquea.
+> Borde discontinuo: el evento no interrumpe.
+> Ciclo = en curso / resueltos por día.
+> Entre piscinas solo hay flujos de mensaje.
+@@ conserv
+# Construir un índice, paso a paso
+Documentos: D1 «el plazo de la ayuda», D2 «ayudas al alquiler», D3 «plazo de alquiler».
+- **Separar** en palabras y pasar a minúsculas.
+- Quitar **palabras vacías**: el, de, la, al.
+- **Reducir**: «ayudas» y «ayuda» a la misma forma. **Truncar** (*stemming*) corta el final con reglas; **lematizar** busca la forma del diccionario, más preciso y costoso.
+- Resultado: ayuda → D1, D2; plazo → D1, D3; alquiler → D2, D3.
+Consulta «plazo Y ayuda»: intersección, **D1**. «Plazo O ayuda»: los tres. Para buscar la **frase** exacta hacen falta también las **posiciones**.
+El mismo tratamiento se aplica a la consulta; si no, «ayudas» no encontraría «ayuda». Los sinónimos (vivienda, piso) se añaden con un **tesauro**, que relaciona términos preferentes, más amplios, más específicos y relacionados.
+# Medir un buscador
+De 1.000 documentos, 20 son relevantes. El buscador devuelve 25, de los que 15 lo son.
+- **Precisión**: 15 / 25 = **60 %**. **Exhaustividad**: 15 / 20 = **75 %**. **F1**: 2 × 0,6 × 0,75 / 1,35 = **66,7 %**.
+- Devolver todo da exhaustividad del 100 % y precisión del 2 %.
+- **P@10**: precisión en los diez primeros. **MRR**: media del inverso de la posición del primer acierto. **nDCG**: valora el orden y grados de relevancia.
+En transparencia o en un procedimiento judicial importa la **exhaustividad**: no dejar nada. En la web de una sede, la **precisión** de los primeros resultados.
+Consultas frecuentes sin resultado son una lista gratuita de mejoras: suelen mostrar que la ciudadanía busca «paro» y la web dice «prestación contributiva por desempleo».
+# Búsqueda por significado
+Un modelo convierte cada fragmento en un **vector**; los de sentido parecido quedan cerca. La cercanía se mide con el **coseno**. Para millones de vectores se usa búsqueda **aproximada** (HNSW), que cambia algo de exactitud por velocidad.
+**RAG**: buscar fragmentos, pasarlos al modelo y responder citando. Decisiones que determinan la calidad:
+- **Tamaño de fragmento**: por artículo o apartado, no cada 500 caracteres. Partir un artículo separa la regla de su excepción.
+- **Híbrida**: palabras y vectores. «Artículo 21.3» o un número de expediente se encuentran mejor por palabras.
+- **Reordenar** los candidatos con un modelo más preciso.
+- **Permisos** aplicados **antes** de buscar. Si se filtran después, el modelo ya ha visto el contenido.
+- **Vigencia**: excluir o marcar normas derogadas.
+- **Decir que no se sabe** si ningún fragmento responde.
+Evaluar por separado la **búsqueda** (¿estaba el fragmento correcto?) y la **respuesta** (¿se apoya en él?).
+# OAIS con más detalle
+Roles: **productor**, **gestión** y **consumidor**; este forma parte de la **comunidad designada**, que debe poder entender la información.
+Seis entidades funcionales: **ingesta, almacenamiento, gestión de datos, administración, planificación de la conservación y acceso**. Paquetes: **SIP** (entrega), **AIP** (archivo), **DIP** (consulta).
+Un paquete de archivo incluye el **contenido** (datos e **información de representación**, que explica cómo leerlos) y la **información de conservación**: **referencia, contexto, procedencia, fijeza** y derechos de acceso. La **fijeza** se comprueba con resúmenes: se calculan al ingresar y se repasan de forma periódica.
+**ISO 16363** permite auditar repositorios fiables. **PREMIS** describe objetos, eventos, agentes y derechos; **METS** estructura el paquete; **Dublin Core** tiene 15 elementos básicos.
+# Estrategias de conservación
+- **Refrescar**: copiar a un soporte nuevo, sin cambiar los bits. **Replicar**: varias copias.
+- **Migrar**: cambiar de formato. Puede perder características: hay que definir las **propiedades significativas** y comprobarlas.
+- **Emular**: recrear el entorno original. Conserva el aspecto; exige mantener el emulador.
+- **Normalizar** al ingreso: pocos formatos admitidos. **Encapsular**: todo lo necesario junto.
+**PDF/A**: **1** (basado en PDF 1.4), **2** (JPEG 2000, capas, adjuntos PDF/A), **3** (cualquier adjunto, por ejemplo el XML de una factura), **4** (PDF 2.0). Niveles: **b**, aspecto visual; **u**, texto extraíble; **a**, estructura accesible. Prohíbe cifrado, JavaScript y fuentes no incrustadas.
+Vida de los soportes: discos, de 3 a 5 años; cinta LTO, hasta 30 en buenas condiciones, aunque el **lector** quede obsoleto antes: LTO-8 y 9 leen solo **una generación** anterior. LTO-9 guarda 18 TB sin comprimir.
+# Firma a lo largo del tiempo
+Problema: el certificado caduca, la autoridad puede desaparecer y los algoritmos se debilitan.
+- **B**: firma básica. **T**: añade **sello de tiempo**, prueba de que existía en esa fecha. **LT**: incorpora certificados y datos de **revocación**, para validar sin conexión. **LTA**: añade sellos de archivo que se **renuevan** antes de que caduque el anterior.
+Ejemplo: firma de 2026 con certificado que caduca en 2028. En 2035, una firma B no puede validarse con garantías; una T prueba la fecha, pero faltaría la revocación; **LT** la incluye; con **LTA** resellada en 2033, se valida.
+Formatos: **XAdES** (XML), **PAdES** (PDF), **CAdES** (binario), JAdES (JSON) y ASiC (contenedor). **No firmar de nuevo** el documento por caducidad: se **extiende** la firma original.
+Alternativa: el **CSV** traslada la garantía al organismo que custodia el documento. Si la sede desaparece, la comprobación también, así que hay que prever su traspaso.
+# Valorar y eliminar
+Valores **primarios** (administrativo, jurídico, fiscal, contable) y **secundarios** (informativo e histórico). Con ellos se fija el **calendario de conservación** por **serie**.
+Eliminar exige dictamen, acuerdo, plazo y **acta**, y borrar también copias y réplicas. **Conservarlo todo no es prudente**: cuesta, dificulta encontrar y choca con la limitación del plazo de los datos personales. El RGPD admite conservar más tiempo para **archivo en interés público**, con garantías.
+Estructura del **expediente electrónico** según el ENI: documentos, **índice firmado** que garantiza integridad, firma del índice y metadatos. No forma parte la información auxiliar o de apoyo: notas, borradores, opiniones, resúmenes, informes internos y juicios de valor. **Sí** forman parte los informes, **preceptivos y facultativos**, solicitados antes de la resolución (art. 70.4 de la Ley 39/2015).
+> Los permisos se aplican antes de buscar.
+> Exhaustividad para no dejar nada; precisión para no molestar.
+> T prueba la fecha; LT añade la revocación; LTA se renueva.
+> PDF/A-3 admite cualquier adjunto.
+> Refrescar cambia el soporte; migrar, el formato.
+@@ apps
+# Componentes de Android
+- **Activity**: una pantalla. Ciclo: `onCreate`, `onStart`, `onResume`, en uso, `onPause`, `onStop`, `onDestroy`. Al **girar** se destruye y se vuelve a crear. Se guarda poco estado en `onSaveInstanceState` y el resto en un **ViewModel**.
+- **Service**: trabajo sin interfaz. **En primer plano**, con notificación obligatoria y tipo declarado. **BroadcastReceiver**: reacciona a avisos. **ContentProvider**: comparte datos entre aplicaciones.
+- **Intent explícito**: a un componente concreto. **Implícito**: «quién puede abrir esta dirección». No enviar datos sensibles en uno implícito.
+- **ANR**: si el hilo principal se bloquea unos **5 segundos**, el sistema avisa de que la aplicación no responde. La red y la base de datos van fuera de él, con **corrutinas**.
+`minSdk`: versión mínima en la que se instala. `targetSdk`: versión para la que está probada; Google Play exige una reciente. `compileSdk`: con la que se compila.
+Arquitectura del sistema: núcleo Linux, capa de abstracción de hardware, bibliotecas y **ART**, marco de Java y aplicaciones. ART combina compilación **anticipada** y **durante la ejecución**. Cada aplicación tiene su **usuario Linux** y su espacio aislado.
+# iOS por comparación
+Estados: no iniciada, inactiva, activa, **segundo plano** y **suspendida**. El segundo plano está muy limitado: tareas breves, actualización que decide el sistema, audio, ubicación o descargas.
+Capas: Cocoa Touch, Media, Core Services y Core OS. **Swift** gestiona memoria con **ARC**, conteo automático de referencias: dos objetos que se apuntan mutuamente **no se liberan** nunca, y se evita con `weak`. Datos con Core Data o SwiftData. Distribución: TestFlight, App Store, distribución empresarial y, en la Unión, otras tiendas según el DMA.
+**Permisos**: en ambos se piden en el momento de uso y se pueden retirar. Pedirlos todos al abrir provoca rechazos. En iOS, además, texto que explique el **motivo**.
+# Diseñar para sin conexión
+La fuente de lectura es la **base de datos local**; la red la actualiza. Escrituras en una **cola** con identificador propio, para que un reintento **no duplique**.
+Conflictos: **gana la última escritura** (simple, pierde datos), por **versión** (el servidor rechaza si cambió), combinar por campos o preguntar. En un trámite, versión y pregunta.
+Reintentos con **espera exponencial y variación aleatoria**: 1, 2, 4, 8 segundos. Sin variación, mil teléfonos que recuperan cobertura a la vez saturan el servidor.
+**Sincronización incremental**: «dame lo cambiado desde X» en lugar de todo, con marcas para lo borrado. Descargar 5.000 registros de 2 KB son **10 MB**; los 40 cambiados, **80 KB**.
+# Seguridad: MASVS
+Grupos de control de la versión 2: **almacenamiento, criptografía, autenticación, red, plataforma, código, resistencia y privacidad**. La guía de pruebas es la **MASTG**.
+- **Almacenamiento**: testigos en Keystore o Keychain, nunca en preferencias, registros o capturas. Excluir datos de la copia de seguridad en la nube. Ocultar la pantalla en la lista de aplicaciones recientes.
+- **Secretos en el código**: todo lo que se distribuye puede extraerse. Una clave de API dentro de la aplicación es **pública**. Ofuscar retrasa, no protege.
+- **Red**: solo TLS. **Fijar certificado** protege frente a autoridades fraudulentas; si se renueva sin prever una **clave de reserva**, deja fuera a todos los usuarios.
+- **WebView**: desactivar JavaScript si no hace falta, limitar dominios y no exponer funciones nativas a páginas ajenas.
+- **Integridad**: Play Integrity y App Attest ayudan a detectar equipos manipulados. Son **indicios**; la autorización se decide **siempre en el servidor**.
+- **Identificarse**: navegador del sistema con PKCE, no un WebView, que podría leer la contraseña.
+**Biometría**: el sistema solo comunica éxito o fallo; la aplicación **no recibe la huella**. Debe desbloquear una clave del almacén seguro; si solo cambia una variable a verdadero, se puede saltar.
+# Rendimiento y batería
+- Pantallas a **60 imágenes por segundo**: **16,7 milisegundos** por imagen; a 120, **8,3**.
+- Listas largas: crear solo lo visible (`LazyColumn`, `List`). Imágenes al tamaño en que se muestran: una de 12 megapíxeles sin reducir ocupa 12 × 4 = **48 MB** en memoria.
+- Agrupar peticiones: encender la radio cuesta batería. Ubicación con la precisión y frecuencia mínimas.
+- **Arranque**: en frío, templado y en caliente. **Tamaño**: AAB genera un paquete por dispositivo.
+- Vigilar **fallos** y bloqueos. Meta habitual: más del 99,5 % de sesiones sin fallos.
+# Accesibilidad móvil
+Obligatoria para el sector público según el **RD 1112/2018**, con **declaración de accesibilidad** y canal de quejas. Comprobar:
+- **TalkBack** y **VoiceOver** leen todos los controles, con nombre, tipo y estado.
+- Zonas táctiles de **48 dp** en Android y **44 pt** en iOS. Texto que crece hasta el **200 %** sin cortarse.
+- Contraste 4,5:1; información no transmitida solo por color. Alternativa a gestos complejos.
+- Orientación vertical y horizontal, salvo que una sea esencial.
+# Publicar y mantener
+Todas las aplicaciones van **firmadas**. Si se pierde la clave de Android sin la firma gestionada por Google Play, no se puede actualizar: habría que publicar otra. En iOS, certificado y perfil de aprovisionamiento que **caducan**.
+- **Despliegue gradual**: 1, 10, 50 y 100 %. Si suben los fallos, se detiene. Los que ya actualizaron **no vuelven atrás**: hay que publicar otra versión. Por eso conviene llevar **interruptores remotos**.
+- **Revisión** de la tienda: horas o días. Un cambio legal con fecha fija necesita margen.
+- **Compatibilidad**: la API mantiene versiones antiguas, porque muchos usuarios no actualizan. Prever un **aviso de actualización obligatoria** desde la primera versión.
+- **Versión semántica** visible y **número de compilación** siempre creciente.
+Notificaciones: el servidor envía a **FCM** o **APNs**, y estos al dispositivo. El identificador del dispositivo cambia y debe renovarse. No incluir datos personales en el texto: se ve en la pantalla bloqueada. Un aviso **no es** una notificación administrativa.
+# Decidir en un caso práctico
+- Consultas ocasionales y cualquier dispositivo: **web adaptable**.
+- Uso frecuente, avisos y algo sin conexión: **PWA** o multiplataforma. En iOS, los avisos web exigen **añadirla a la pantalla de inicio**.
+- NFC para leer el DNI, segundo plano exigente o mucho rendimiento: **nativa** o multiplataforma con módulos nativos.
+- Dos equipos nativos duplican parte del coste. Una base compartida reduce trabajo, pero hay que probar igual en ambas plataformas.
+Nunca ofrecer un trámite **solo** en aplicación móvil: debe existir una alternativa accesible.
+> Una clave dentro de la aplicación es pública.
+> La autorización se decide en el servidor.
+> La aplicación no recibe la huella.
+> A 60 imágenes por segundo hay 16,7 ms por imagen.
+> No se puede retirar una versión ya instalada: interruptores remotos.
+@@ emerg
+# Inteligencia artificial generativa y agentes
+Un **modelo de lenguaje** predice el siguiente **token**, fragmento de palabra. Arquitectura **Transformer** (2017), basada en **atención**. Etapas: preentrenamiento, ajuste con instrucciones y alineación con preferencias humanas.
+- **Ventana de contexto**: cuánto texto considera a la vez. **Temperatura**: baja, respuestas más previsibles; alta, más variadas. Bajarla a cero **no elimina** los errores.
+- **RAG**: aporta documentos en la consulta. **Ajuste fino**: cambia el comportamiento con ejemplos; no es la vía adecuada para mantener datos al día. **Destilación** y **cuantización** reducen tamaño.
+- **Agente**: modelo que usa herramientas y actúa en varios pasos. Riesgos: **inyección de instrucciones** escondidas en un documento, exceso de permisos y errores encadenados. Medidas: permisos mínimos, confirmación humana en lo irreversible y registro de acciones.
+**Computación acelerada**: GPU y aceleradores. **Computación confidencial**: datos cifrados también mientras se usan, en entornos de ejecución protegidos.
+# Reglamento europeo de IA: esquema
+**Reglamento (UE) 2024/1689**, en vigor desde el **1 de agosto de 2024**, por niveles de riesgo:
+- **Inaceptable**: prohibido. **Alto**: requisitos y evaluación. **Transparencia**: informar. **Mínimo**: libre.
+- **Modelos de uso general**: obligaciones propias, mayores si presentan riesgo **sistémico** (se presume por encima de 10²⁵ operaciones de entrenamiento).
+Calendario: prohibiciones y alfabetización, **2 de febrero de 2025**; modelos de uso general y gobernanza, **2 de agosto de 2025**; régimen general, **2 de agosto de 2026**. El **Reglamento (UE) 2026/1744**, publicado el 24 de julio de 2026, **aplazó el alto riesgo**: **2 de diciembre de 2027** para los sistemas independientes del anexo III y **2 de agosto de 2028** para los integrados en productos. Las webs y apuntes anteriores a julio de 2026 dan otras fechas.
+Papeles: **proveedor** (desarrolla) y **responsable del despliegue** (usa). Un organismo que compra un sistema suele ser lo segundo, con obligaciones propias: supervisión humana, registros, informar y, en los casos previstos, **evaluación de impacto en derechos fundamentales**. En España supervisa la **AESIA**, con sede en A Coruña, junto con otras autoridades.
+# Computación cuántica sin mitos
+Un **cúbit** puede estar en **superposición**; varios pueden estar **entrelazados**; al medir se obtiene un valor clásico. No «prueba todas las respuestas a la vez» de forma útil: los algoritmos usan **interferencia** para reforzar la correcta.
+- **Shor** factoriza y calcula logaritmos discretos: rompería **RSA, Diffie-Hellman y curvas elípticas**.
+- **Grover** acelera la búsqueda de forma **cuadrática**: AES-128 quedaría con una seguridad equivalente a 64 bits en el modelo ideal; con **AES-256**, 128. Basta ampliar claves.
+- Los equipos actuales tienen ruido. La **corrección de errores** necesita muchos cúbits físicos por cada uno lógico.
+**Criptografía poscuántica** y **criptografía cuántica** no son lo mismo. La primera son algoritmos matemáticos en ordenadores normales; la segunda, **QKD**, distribuye claves con fotones y necesita equipos y enlaces especiales.
+Amenaza presente: **capturar ahora, descifrar después**. Regla de **Mosca**: si el tiempo que deben protegerse los datos más el de migrar supera el que falta para un ordenador cuántico capaz, ya vas tarde. Datos de salud protegidos 25 años y migración de 7: 32 años. La Unión recomienda empezar cuanto antes y priorizar los casos de alto riesgo hacia **2030**.
+# Internet de las cosas: comparar redes
+- **Bluetooth LE**: decenas de metros, bajo consumo. **Zigbee y Thread**: malla en el hogar o edificio. **Matter**: capa común de aplicación.
+- **LoRaWAN**: kilómetros, pocos bytes, banda libre de 868 MHz, red propia posible. **NB-IoT**: operador, buena penetración en sótanos. **LTE-M**: más caudal, movilidad y voz. **5G**: densidad o latencia muy baja.
+Topología de LoRaWAN: dispositivos, pasarelas, servidor de red y de aplicación. Clases **A** (escucha solo tras enviar, la que menos gasta), **B** (ventanas programadas) y **C** (siempre escucha). En 868 MHz hay límite de **ocupación**, a menudo del **1 %**: 36 segundos por hora.
+**MQTT**: publicación y suscripción con intermediario. Calidad **0** (como mucho una vez), **1** (al menos una) y **2** (exactamente una). Mensajes **retenidos** y **última voluntad**, que avisa si el dispositivo se desconecta. Puertos 1883 y **8883** con TLS. **CoAP**: sobre UDP, parecido a REST.
+Ejercicio de batería: 2.400 mAh; en reposo, 10 microamperios; envía 24 veces al día, 2 segundos a 40 mA. Envío: 24 × 2 × 40 / 3.600 = **0,53 mAh al día**. Reposo: **0,24**. Total 0,77: unos 3.100 días, **8,5 años** en teoría; con pérdidas y frío, bastante menos.
+Ejercicio de datos: 11.000 contadores, 24 lecturas al día de 50 bytes: **13,2 MB** diarios. El problema de una ciudad no suele ser el volumen, sino la **calidad** y el mantenimiento de los sensores.
+# Industria 4.0: pirámide y convergencia
+Pirámide de automatización: campo (sensores), control (**PLC**), supervisión (**SCADA**), ejecución de fabricación (**MES**) y gestión (**ERP**). La norma **ISA-95** define niveles; el modelo **Purdue** los usa para segmentar redes.
+En tecnología de **operación** (OT) la prioridad es **disponibilidad y seguridad de las personas**; en la de **información** (IT), suele ser confidencialidad. No se puede parchear una planta de agua como un portátil. Norma: **IEC 62443**, con zonas y conductos.
+**Gemelo digital**: modelo conectado con el objeto real, que recibe datos y permite simular. Si los datos van solo del objeto al modelo es una **sombra digital**; si no hay conexión, un **modelo**. Predecir mantenimiento es su uso más rentable.
+**RAMI 4.0** es la arquitectura de referencia alemana; **OPC UA** da intercambio con semántica.
+# Realidad extendida, robots y drones
+**Virtual**: entorno artificial completo. **Aumentada**: añade información a lo real. **Mixta**: los objetos virtuales interactúan con el espacio. Usos: formación de emergencias, visitas a patrimonio, asistencia técnica. Riesgo: las gafas captan **datos biométricos** y a terceros.
+**Drones**: reglas europeas 2019/947 y 2019/945; categorías **abierta, específica y certificada**; AESA como autoridad. En zonas urbanas o con personas se añaden requisitos. Grabar implica protección de datos.
+# Ciudad inteligente: diseñar bien
+Capas según la **UNE 178104**: adquisición, conocimiento, interoperabilidad, servicios inteligentes y soporte. Evitar la dependencia: **datos propiedad del ayuntamiento**, API abiertas, formatos estándar y plan de salida.
+Orden sensato: problema, indicador, piloto con fecha de fin, evaluación y decisión. Ejemplos con retorno claro: fugas de agua, alumbrado, rutas de recogida. Ejemplo dudoso: sensores de aparcamiento sin nadie que los mantenga.
+**TRL**: 1 a 3, investigación; 4 a 6, validación y demostración; 7 a 9, prototipo en entorno real hasta sistema probado. La **compra pública de innovación** cubre lo que aún no existe en el mercado: **precomercial** (investigación y desarrollo) y de **tecnología innovadora** (prototipo hasta producto).
+> Temperatura cero no elimina los errores.
+> Poscuántica son algoritmos; cuántica (QKD), fotones.
+> Shor rompe la clave pública; Grover solo obliga a ampliar claves simétricas.
+> LoRaWAN clase A gasta menos; clase C escucha siempre.
+> En OT manda la disponibilidad y la seguridad de las personas.

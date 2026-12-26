@@ -1,0 +1,660 @@
+## +gobab | ¿Qué es %s? | ¿Qué concepto de gobierno abierto o Agenda 2030 %s?
+la transparencia || da a conocer qué se decide, cómo y por qué
+la participación || incorpora a la ciudadanía a las decisiones públicas
+la colaboración || trabaja con ciudadanía, empresas y otras Administraciones para crear soluciones
+la rendición de cuentas || obliga a explicar resultados y asumir consecuencias
+la Alianza para el Gobierno Abierto || reúne a países que aprueban planes de acción con compromisos
+el Foro de Gobierno Abierto || reúne a Administraciones y sociedad civil en España
+la meta de un objetivo de desarrollo || concreta un resultado que se quiere alcanzar
+el indicador de desarrollo sostenible || mide el avance hacia una meta
+el examen nacional voluntario || presenta ante la ONU los avances de un país
+la consulta pública previa || pide opinión antes de redactar una norma
+la localización de la Agenda 2030 || adapta los objetivos a regiones y municipios
+los datos abiertos || se ofrecen para reutilizar con licencia y formato adecuados
+## +gobab | ¿Con qué objetivo de desarrollo sostenible se relaciona más esta actuación: %s? | -
+formar a mayores en competencias digitales || Educación de calidad
+exigir igualdad salarial en los contratos || Igualdad de género
+instalar placas solares en un ministerio || Energía asequible y no contaminante
+alargar la vida de los ordenadores || Producción y consumo responsables
+publicar los contratos y sus modificaciones || Paz, justicia e instituciones sólidas
+mejorar el transporte público urbano || Ciudades y comunidades sostenibles
+reducir emisiones de gases de efecto invernadero || Acción por el clima
+vacunar a la población || Salud y bienestar
+firmar alianzas con otros países || Alianzas para lograr los objetivos
+eliminar barreras para personas con discapacidad || Reducción de las desigualdades
+## +tbg | ¿Cómo actuar ante esta solicitud de información pública: %s? | -
+no explica para qué quiere los datos || Tramitarla, porque no hace falta motivarla
+no permite saber qué información pide || Pedir que la concrete en diez días
+afecta a derechos de un tercero identificado || Dar audiencia a esa persona durante quince días
+la información está solo en parte limitada || Conceder acceso parcial
+el órgano no la tiene y sabe quién la tiene || Remitirla al competente e informar
+la información ya está publicada || Indicar cómo acceder a ella
+pide datos que exigen una elaboración compleja y nueva || Valorar la inadmisión de forma motivada
+## +tbg | ¿A qué bloque de publicidad activa pertenece %s? | -
+el organigrama de un ministerio || Información institucional y organizativa
+un anteproyecto de ley sometido a consulta || Información de relevancia jurídica
+el importe de un contrato || Información económica y presupuestaria
+las retribuciones de un alto cargo || Información económica y presupuestaria sobre personas responsables
+el plan anual de un organismo || Información de planificación
+## +tcr | ¿Quién puede o debe hacer esto: %s? | -
+interponer recurso de inconstitucionalidad con 50 firmas || Los diputados o los senadores
+plantear una cuestión de inconstitucionalidad || Un juez o tribunal
+interponer recurso de amparo por interés legítimo || Cualquier persona natural o jurídica afectada
+refrendar la disolución de las Cortes del artículo 99 || El Presidente del Congreso
+refrendar, como regla general, los actos del Rey || El Presidente del Gobierno y, en su caso, los ministros
+proponer la reforma constitucional || El Gobierno, el Congreso, el Senado y las asambleas autonómicas
+nombrar a los miembros civiles de su Casa || El Rey, libremente
+## +tcr | ¿Qué mayoría o requisito exige %s? | -
+la reforma ordinaria de la Constitución || Tres quintos de cada Cámara
+la reforma ordinaria si no hay acuerdo y el Senado dio mayoría absoluta || Dos tercios del Congreso
+la aprobación del principio en la reforma agravada || Dos tercios de cada Cámara y disolución de las Cortes
+el referéndum en la reforma ordinaria || Petición de una décima parte de los miembros de una Cámara
+la reforma del título preliminar || El procedimiento agravado del artículo 168
+## +cor | ¿Qué dato o regla corresponde a %s? | -
+el número actual de diputados || 350
+el mínimo y máximo constitucional de diputados || 300 y 400
+la duración del mandato de las Cámaras || Cuatro años
+el mandato del Defensor del Pueblo || Cinco años
+la inviolabilidad parlamentaria || Protege las opiniones manifestadas en el ejercicio de funciones
+el primer periodo ordinario de sesiones || De septiembre a diciembre
+## +igu | ¿Qué dato, plazo o norma corresponde a %s? | -
+la proporción máxima de un sexo en la composición equilibrada || 60 %
+el tamaño de empresa que obliga a tener plan de igualdad || 50 o más personas
+el teléfono de atención a víctimas de violencia de género || 016
+el grado que reconoce la discapacidad || 33 % o más
+el grado III de dependencia || Gran dependencia
+el grado I de dependencia || Dependencia moderada
+la Ley Orgánica 10/2022 || Garantía integral de la libertad sexual
+## +aee | ¿Qué servicio o instrumento conviene en este caso: %s? | -
+saber qué notificaciones pendientes tengo de varias Administraciones || DEHú
+firmar un PDF en mi ordenador con certificado || Autofirma
+autorizar a mi hija para que actúe por mí ante la AGE || Registro Electrónico de Apoderamientos
+comprobar que un certificado impreso es auténtico || Cotejo con el CSV en la sede
+presentar un escrito cuando no hay formulario específico || Registro Electrónico General
+ver en un solo lugar mis datos y expedientes || Carpeta Ciudadana
+identificarme sin certificado digital || Cl@ve
+## +aee | ¿Qué norma regula principalmente %s? | -
+el procedimiento administrativo común || Ley 39/2015
+la sede electrónica y las relaciones entre Administraciones || Ley 40/2015
+la actuación del sector público por medios electrónicos || Real Decreto 203/2021
+el Esquema Nacional de Interoperabilidad || Real Decreto 4/2010
+el Esquema Nacional de Seguridad || Real Decreto 311/2022
+los servicios electrónicos de confianza en España || Ley 6/2020
+## pj | ¿Qué resolución o figura judicial es esta: %s? | En la Administración de Justicia, ¿qué hace %s?
+resuelve el fondo del asunto || la sentencia
+decide cuestiones e incidentes de forma motivada || el auto
+ordena la marcha del proceso sin necesidad de motivar || la providencia
+da fe pública y dirige la oficina judicial || el letrado de la Administración de Justicia
+defiende la legalidad y el interés público ante los tribunales || el Ministerio Fiscal
+representa a la parte en el proceso || el procurador
+## age | ¿Es superior, directivo o de otro tipo %s? | -
+un ministro || Órgano superior
+un subsecretario || Órgano directivo con rango de alto cargo
+un subdirector general || Órgano directivo que no es alto cargo
+un gabinete || Órgano de apoyo político y técnico
+el Consejo de Estado || Órgano consultivo supremo del Gobierno
+la Intervención General || Órgano de control interno
+## age | ¿Qué figura jurídica es esta: %s? | -
+traspasar una función a otra persona jurídica || Descentralización
+traspasar titularidad a un órgano inferior del mismo ente || Desconcentración
+asumir un superior un asunto concreto de un inferior || Avocación
+sustituir al titular ausente || Suplencia
+firmar por otro sin alterar la competencia || Delegación de firma
+pedir tareas técnicas a otro organismo sin ceder competencia || Encomienda de gestión
+ejercer la competencia de otro órgano que la conserva || Delegación de competencia
+## ue | ¿Qué hace %s? | ¿Qué institución u órgano europeo %s?
+el COREPER || prepara las reuniones del Consejo
+el Alto Representante || dirige la política exterior y de seguridad común
+Frontex || apoya el control de las fronteras exteriores
+Eurojust || facilita la cooperación entre autoridades judiciales
+la Fiscalía Europea || persigue delitos contra el presupuesto de la Unión
+el Comité de las Regiones || representa a entes regionales y locales
+el Comité Económico y Social Europeo || representa a empresarios, trabajadores y sociedad civil
+el Defensor del Pueblo Europeo || investiga la mala administración de las instituciones
+la OLAF || investiga administrativamente el fraude
+el Banco Europeo de Inversiones || financia proyectos de interés europeo
+la EUIPO || registra marcas de la Unión y tiene sede en Alicante
+## ue | ¿Qué año corresponde a %s? | -
+la adhesión de España a las Comunidades || 1986
+los Tratados de Roma || 1957
+la entrada en vigor del Tratado de Lisboa || 2009
+la firma del Tratado de Maastricht || 1992
+la salida del Reino Unido || 2020
+la circulación del euro en billetes y monedas || 2002
+la adhesión de Croacia || 2013
+## pge | ¿En qué capítulo se imputa normalmente %s? | -
+la nómina del personal || Capítulo 1
+el recibo de la luz || Capítulo 2
+los intereses de la deuda || Capítulo 3
+una beca de estudios || Capítulo 4
+la compra de servidores || Capítulo 6
+una ayuda para que una empresa compre maquinaria || Capítulo 7
+la devolución del principal de un préstamo recibido || Capítulo 9
+## pge | ¿Qué principio presupuestario se aplica: %s? | -
+el crédito se gasta solo en la finalidad prevista || Especialidad cualitativa
+no se compromete más de lo autorizado || Especialidad cuantitativa
+el presupuesto coincide con el año natural || Anualidad
+todos los ingresos y gastos aparecen en el presupuesto || Universalidad
+los ingresos financian el conjunto de gastos || No afectación
+no se compensan ingresos con gastos || Presupuesto bruto
+## fp | ¿Qué clase de empleado público es %s? | -
+quien asesora a un ministro y cesa con él || Personal eventual
+quien cubre una vacante hasta la oposición || Funcionario interino
+quien tiene contrato y convenio con la Administración || Personal laboral
+quien aprobó una oposición y tomó posesión de un cuerpo || Funcionario de carrera
+## fp | ¿Qué situación administrativa corresponde a %s? | -
+una funcionaria nombrada ministra || Servicios especiales
+quien pide un año sin cobrar para asuntos propios, con siete de servicio || Excedencia por interés particular
+quien cuida a un hijo de un año y deja temporalmente el puesto || Excedencia por cuidado de familiares
+quien gana una plaza por concurso en una comunidad autónoma || Servicio en otras Administraciones
+quien cumple una sanción firme de tres meses || Suspensión de funciones
+quien trabaja con normalidad en su puesto || Servicio activo
+## fp | ¿Qué titulación o requisito corresponde a %s? | -
+el subgrupo C1 || Bachiller o Técnico
+el subgrupo C2 || Graduado en ESO
+el grupo B || Técnico Superior
+la promoción interna, además de la titulación || Dos años de servicio en el subgrupo inferior
+las agrupaciones profesionales || Ninguna titulación del sistema educativo
+## fpd | ¿Qué concepto retributivo corresponde a %s? | -
+cumplir tres años de servicio || Trienio
+el nivel del puesto || Complemento de destino
+la especial dificultad o dedicación del puesto || Complemento específico
+el especial rendimiento || Productividad
+los servicios extraordinarios fuera de jornada || Gratificaciones
+un viaje oficial con pernocta || Indemnización por razón del servicio
+## fpd | ¿Qué organismo se ocupa de %s? | -
+la asistencia sanitaria mutualista de funcionarios civiles del Estado || MUFACE
+la afiliación, cotización y recaudación || Tesorería General de la Seguridad Social
+las pensiones de jubilación del Régimen General || INSS
+las pensiones de quienes ingresaron antes de 2011 como funcionarios del Estado || Clases Pasivas
+la protección mutualista del personal militar || ISFAS
+la protección mutualista del personal de Justicia || MUGEJU
+## fpd | ¿Cómo se califica o trata esta conducta: %s? | -
+abandonar el servicio || Falta muy grave
+negarse a cumplir una orden claramente delictiva || Conducta correcta, que debe comunicarse
+tramitar el expediente de un hermano || Incumplimiento del deber de abstención
+aceptar un viaje pagado por un contratista || Contraria al código ético, por exceder los usos sociales
+escribir un artículo en una revista fuera de jornada || Actividad exceptuada de incompatibilidad, si no nace de relación de servicios
+## atenc | ¿Qué fase de la atención es esta: %s? | -
+saludar y mostrar disponibilidad || Acogida
+preguntar y reformular la necesidad || Escucha
+informar de pasos o tramitar || Gestión
+resumir y comprobar que no queda nada || Despedida
+## atenc | ¿Qué barrera de comunicación es esta: %s? | -
+usar siglas que la persona desconoce || Semántica
+una mampara que impide oír || Física
+juzgar a alguien por su aspecto || Psicológica
+una pérdida de audición || Fisiológica
+un formulario con pasos contradictorios || Administrativa
+## atenc | ¿Qué norma corresponde a %s? | -
+la ley general de derechos de las personas con discapacidad || Real Decreto Legislativo 1/2013
+las medidas de apoyo a la capacidad jurídica || Ley 8/2021
+las lenguas de signos española y catalana || Ley 27/2007
+la accesibilidad de sitios web y aplicaciones públicas || Real Decreto 1112/2018
+la autonomía personal y la dependencia || Ley 39/2006
+las cartas de servicios y las quejas en la AGE || Real Decreto 951/2005
+## infoadm | ¿Qué canal o respuesta corresponde a %s? | -
+una persona que quiere saber los requisitos de una beca || Información general
+una persona que pregunta si admitieron su solicitud || Información particular, previa identificación
+quien protesta por el trato recibido || Queja
+quien propone ampliar el horario || Sugerencia
+quien discute la denegación de su ayuda || Recurso administrativo
+quien pide los contratos de un organismo || Solicitud de acceso a información pública
+## infoadm | ¿Quién está obligado a relacionarse electrónicamente en este caso: %s? | -
+una sociedad limitada pide una ayuda || Está obligada, por ser persona jurídica
+un jubilado presenta una reclamación propia || Puede elegir el canal
+una abogada actúa en su ejercicio profesional || Está obligada, por su profesión colegiada
+una comunidad de propietarios solicita una licencia || Está obligada, por ser entidad sin personalidad jurídica
+## infbas | ¿Qué componente o medida conviene revisar si ocurre esto: %s? | -
+el equipo pierde la hora al apagarse || La pila de la placa base
+va lento con muchos programas abiertos || La memoria RAM
+funciona la red por IP y no por nombre || La configuración DNS
+la dirección empieza por 169.254 || El servidor DHCP
+se va la luz y se pierde trabajo || El SAI
+falla un dispositivo recién conectado || El controlador o driver
+## infbas | ¿Cuál es el resultado de %s? | -
+convertir 1101 binario a decimal || 13
+convertir 200 decimal a hexadecimal || C8
+convertir FF hexadecimal a decimal || 255
+pasar 100 Mb/s a megabytes por segundo || 12,5
+aplicar AND a 1010 y 1100 || 1000
+aplicar XOR a 1010 y 1100 || 0110
+sumar 1011 y 0110 en binario || 10001
+## explo | ¿Qué ocurre si %s? | -
+arrastro un archivo a otra carpeta de la misma unidad || Se mueve
+arrastro un archivo a otra unidad || Se copia
+arrastro con la tecla Alt pulsada || Se crea un acceso directo
+borro con Mayús + Supr || Se elimina sin pasar por la Papelera
+cambio la extensión de un archivo || No se convierte el contenido
+borro un acceso directo || El archivo original permanece
+formateo una unidad || Se pierde su estructura de archivos
+## explo | ¿Qué característica tiene el sistema de archivos %s? | ¿Qué sistema de archivos %s?
+NTFS || admite permisos, cifrado y cuotas en Windows
+FAT32 || no admite archivos de 4 GB o más
+exFAT || se usa en memorias externas con archivos grandes
+ext4 || es habitual en distribuciones Linux
+APFS || es el de los equipos actuales de Apple
+## internet | ¿Qué significa el operador o filtro %s en un buscador? | ¿Qué operador de búsqueda %s?
+las comillas || busca una frase exacta
+el signo menos || excluye una palabra
+site: || limita los resultados a un sitio
+filetype: || limita los resultados a un formato
+OR || acepta una palabra u otra
+## internet | ¿Qué hacer en esta situación: %s? | -
+el navegador avisa de que el certificado no es válido || No introducir datos y comprobar la dirección
+recibo un SMS que pide pagar un paquete || No pulsar el enlace y verificar por el canal oficial
+una web oficial se ve sin los últimos cambios || Recargar sin caché con Ctrl + F5
+la sede no encuentra mi certificado || Comprobar que está instalado, vigente y es accesible
+un asistente cita un artículo legal || Comprobarlo en la fuente oficial
+un servicio que uso sufre una filtración || Cambiar esa contraseña y las repetidas
+## outlook | ¿Qué aplicación de Microsoft 365 conviene para %s? | -
+una reunión con vídeo || Teams
+una encuesta con respuestas tabuladas || Forms
+un documento personal en la nube || OneDrive
+el sitio documental de un departamento || SharePoint
+repartir tareas de un equipo en un tablero || Planner
+automatizar un aviso al aprobar un formulario || Power Automate
+## word | ¿Qué función de Word resuelve esto: %s? | -
+poner una tabla apaisada en medio de un informe vertical || Salto de sección con otra orientación
+enviar 200 cartas personalizadas || Combinar correspondencia
+cambiar el aspecto de todos los títulos a la vez || Modificar el estilo
+evitar que un título quede solo al final de página || Conservar con el siguiente
+ver diferencias entre dos versiones || Comparar documentos
+## access | ¿Qué objeto o herramienta de Access conviene para %s? | -
+introducir datos cómodamente || Formulario
+imprimir un listado con subtotales || Informe
+obtener solo los registros pendientes || Consulta de selección
+guardar los datos || Tabla
+ejecutar una secuencia de acciones al abrir || Macro AutoExec
+reducir el tamaño del archivo || Compactar y reparar
+## win | ¿Qué opción conviene en Windows 11 para %s? | -
+ampliar texto y elementos sin perder nitidez || Cambiar la escala
+usar un proyector como segunda pantalla distinta || Extender
+ausentarse un momento sin cerrar programas || Bloquear el equipo
+cerrar un programa que no responde || Finalizar tarea en el Administrador de tareas
+separar proyectos en espacios distintos || Escritorios virtuales
+## ccaa | ¿Verdadera o falsa y por qué: %s? | -
+Ceuta y Melilla pueden dictar leyes || Falsa: sus asambleas no tienen potestad legislativa
+las comunidades pueden federarse || Falsa: la Constitución lo prohíbe
+los estatutos se aprueban por ley orgánica || Verdadera, y su reforma también
+los diputados provinciales se eligen por sufragio directo || Falsa: es una elección indirecta entre concejales
+## demo | ¿Qué cálculo o dato corresponde a %s? | -
+una tasa de paro con 2 parados y 20 activos || 10 %
+una tasa de actividad con 24 activos y 40 personas de 16 o más || 60 %
+el nivel de reemplazo generacional || 2,1 hijos por mujer
+la periodicidad de la EPA || Trimestral
+una igualdad perfecta en el índice de Gini || 0
+la cuota de empleo para personas con discapacidad en empresas de 50 o más || 2 %
+## demo | ¿Qué contrato o medida corresponde a %s? | ¿Para qué sirve %s?
+cubrir una baja || el contrato por sustitución
+atender un aumento imprevisible de trabajo || el contrato por circunstancias de la producción
+trabajar cada temporada en la misma actividad || el contrato fijo-discontinuo
+combinar estudio y empleo || el contrato de formación en alternancia
+suspender o reducir jornada sin extinguir contratos || el ERTE
+buscar trabajo en otro país europeo || la red EURES
+ayudar a jóvenes sin empleo ni estudios || la Garantía Juvenil
+## demo | ¿Qué organismo o norma corresponde a %s? | -
+la elaboración de la EPA || INE
+el pago de la prestación por desempleo || SEPE
+la gestión del ingreso mínimo vital || INSS
+la reforma laboral de 2021 || Real Decreto-ley 32/2021
+la Ley de Empleo vigente || Ley 3/2023
+la promoción de la autonomía personal || Ley 39/2006
+## eco | ¿Qué sector o rama es %s? | -
+la pesca || Sector primario
+la fabricación de automóviles || Sector secundario o industrial
+el turismo || Sector terciario
+la construcción de viviendas || Construcción
+la silvicultura || Actividad forestal, dentro del primario
+## eco | ¿Qué organismo se ocupa de %s? | ¿De qué se ocupa %s?
+fijar los tipos de interés del euro || el Banco Central Europeo
+promover la exportación española || ICEX
+asegurar el crédito a la exportación || CESCE
+operar el sistema eléctrico || Red Eléctrica
+casar la oferta y la demanda del mercado eléctrico diario || OMIE
+evaluar la sostenibilidad de las finanzas públicas || la AIReF
+supervisar la competencia en los mercados || la CNMC
+elaborar la contabilidad nacional || el INE
+## eco | ¿Cuál es el resultado de %s? | -
+un PIB con C 60, I 20, G 20, X 30 y M 25 || 105
+la cobertura con exportaciones 90 e importaciones 100 || 90 %
+el crecimiento real aproximado con nominal 5 % y precios 3 % || Cerca del 2 %
+un PIB per cápita con PIB 1.500 y 50 habitantes || 30
+## ticsoc | ¿Qué norma o iniciativa corresponde a %s? | ¿De qué trata %s?
+la presunción de laboralidad en el reparto || la Ley 12/2021
+el trabajo a distancia en el sector privado || la Ley 10/2021
+los derechos digitales y la protección de datos en España || la Ley Orgánica 3/2018
+las metas digitales de la Unión para 2030 || la Década Digital
+las grandes plataformas y los contenidos ilícitos || el Reglamento de Servicios Digitales
+las obligaciones de los guardianes de acceso || el Reglamento de Mercados Digitales
+una orientación de derechos sin rango de ley || la Carta de Derechos Digitales
+## ticsoc | ¿Qué autor o ley se asocia con %s? | -
+el valor de una red crece con el cuadrado de sus usuarios || Ley de Metcalfe
+la sociedad red || Manuel Castells
+la aldea global || Marshall McLuhan
+la sociedad postindustrial || Daniel Bell
+la tercera ola || Alvin Toffler
+la duplicación periódica de transistores || Ley de Moore
+## direc | ¿Qué autor o modelo corresponde a %s? | ¿Qué aportó %s?
+la jerarquía de necesidades || Maslow
+los factores higiénicos y motivadores || Herzberg
+las teorías X e Y || McGregor
+la racionalidad limitada || Herbert Simon
+los diez papeles del directivo || Mintzberg
+las fases de formación, tormenta, normas y desempeño || Tuckman
+los ocho pasos del cambio || Kotter
+descongelar, cambiar y recongelar || Kurt Lewin
+los nueve roles de equipo || Belbin
+la administración científica del trabajo || Taylor
+## direc | ¿Qué estilo conviene en esta situación: %s? | -
+persona nueva, motivada y sin experiencia || Dirigir
+persona con algo de experiencia y desanimada || Persuadir o guiar
+persona competente e insegura || Participar o apoyar
+persona experta y comprometida || Delegar
+## calid | ¿Qué herramienta de mejora conviene para %s? | ¿Para qué sirve %s?
+identificar las pocas causas de la mayoría de problemas || el diagrama de Pareto
+ordenar causas posibles por familias || el diagrama de Ishikawa
+vigilar si un proceso es estable || el gráfico de control
+ver la relación entre dos variables || el diagrama de dispersión
+ver la distribución de unos datos || el histograma
+priorizar fallos por gravedad, ocurrencia y detección || el AMFE
+llegar a la causa raíz preguntando || la técnica de los cinco porqués
+## calid | ¿Qué norma o modelo corresponde a %s? | -
+un certificado de gestión de la calidad || ISO 9001
+directrices para auditar sistemas de gestión || ISO 19011
+la gestión certificable de servicios de TI || ISO/IEC 20000-1
+la autoevaluación pública con nueve criterios || CAF
+la lógica REDER || EFQM
+las cinco dimensiones de la calidad de servicio || SERVQUAL
+los programas de calidad de la AGE || Real Decreto 951/2005
+## mercado | ¿Qué norma corresponde a %s? | ¿De qué trata %s?
+la garantía de la unidad de mercado || la Ley 20/2013
+la creación y crecimiento de empresas || la Ley 18/2022
+las empresas emergentes || la Ley 28/2022
+el libre acceso a las actividades de servicios || la Ley 17/2009
+la liberalización del pequeño comercio || la Ley 12/2012
+los emprendedores y su internacionalización || la Ley 14/2013
+la lucha contra la morosidad comercial || la Ley 3/2004
+## elearn | ¿Qué norma o herramienta conviene para %s? | -
+empaquetar un curso que informe de la nota al LMS || SCORM
+registrar aprendizaje fuera de la plataforma || xAPI
+conectar una herramienta externa al LMS || LTI
+intercambiar preguntas de examen || QTI
+crear contenidos con una herramienta libre española || eXeLearning
+describir objetos educativos con metadatos || LOM
+## elearn | ¿Qué nivel de Kirkpatrick mide %s? | -
+la satisfacción al terminar || Reacción
+la nota de un examen || Aprendizaje
+si se aplica en el puesto meses después || Comportamiento
+si bajan los errores del servicio || Resultados
+## sig | ¿Qué servicio, formato o fuente conviene para %s? | -
+mostrar una imagen de mapa en un visor || WMS
+descargar geometrías con atributos || WFS
+buscar conjuntos de datos geográficos por metadatos || CSW
+entregar varias capas en un solo archivo SQLite || GeoPackage
+intercambiar entidades geográficas en una API web || GeoJSON
+consultar parcelas en España || Catastro
+obtener imágenes europeas de observación de la Tierra || Copernicus
+## sig | ¿Qué código EPSG corresponde a %s? | -
+WGS84 en coordenadas geográficas || 4326
+ETRS89 en UTM huso 30 || 25830
+la proyección web Mercator || 3857
+ETRS89 en coordenadas geográficas || 4258
+## emerg | ¿Qué protocolo, algoritmo o norma corresponde a %s? | ¿Qué hace o regula %s?
+publicación y suscripción ligera sobre TCP || MQTT
+un estilo parecido a HTTP sobre UDP para dispositivos limitados || CoAP
+factorizar enteros con un ordenador cuántico || el algoritmo de Shor
+acelerar búsquedas cuánticas de forma cuadrática || el algoritmo de Grover
+el establecimiento de claves poscuántico normalizado por NIST || ML-KEM
+la firma poscuántica normalizada basada en retículos || ML-DSA
+el intercambio de información industrial || OPC UA
+la ciberseguridad de productos con elementos digitales || el Reglamento de Ciberresiliencia
+## intranet | ¿Qué solución conviene para %s? | -
+que un proveedor consulte solo sus pedidos || Extranet con acceso autenticado
+publicar noticias para el personal || Intranet
+conectar un ayuntamiento con servicios estatales || Red SARA mediante su comunidad o diputación
+dar acceso remoto a una sola aplicación || ZTNA
+conectar con sistemas de instituciones europeas || TESTA
+evitar que se vean documentos sin permiso en búsquedas || Seguridad a nivel de documento
+entrar una vez y usar varias aplicaciones || Inicio de sesión único
+## img | ¿Qué técnica o formato conviene para %s? | ¿Para qué sirve %s?
+quitar ruido sal y pimienta || el filtro de mediana
+detectar bordes || el operador de Canny
+elegir un umbral global automático || el método de Otsu
+comprimir texto escaneado en blanco y negro sin pérdida || CCITT Grupo 4
+reconocer marcas en una hoja de examen || OMR
+leer texto manuscrito || ICR
+leer la banda inferior de un cheque || MICR
+comprobar que la persona ante la cámara está presente || la prueba de vida
+## img | ¿Cuál es el resultado o dato de %s? | -
+la resolución mínima de la norma técnica de digitalización || 200 ppp
+aumentar de 300 a 600 ppp || El tamaño sin comprimir se multiplica por cuatro
+30 errores en 2.000 caracteres || Un CER del 1,5 %
+los bits por píxel de una imagen en color real || 24
+el modo de color de una pantalla || RGB
+el modo de color de una imprenta || CMYK
+## +eni | ¿Qué instrumento de interoperabilidad resuelve esto: %s? | -
+evitar pedir al ciudadano un certificado de residencia || Plataforma de Intermediación
+enviar un asiento de registro a otra Administración || SIR
+identificar el órgano destinatario con un código común || DIR3
+consultar el inventario de procedimientos || SIA
+gestionar expedientes conforme al ENI || INSIDE
+validar firmas y certificados || @firma
+reutilizar una aplicación de otra Administración || Centro de Transferencia de Tecnología
+## +eni | ¿Qué contiene o regula la norma técnica de %s? | -
+Expediente Electrónico || Índice, documentos, firma y metadatos del expediente
+Digitalización de Documentos || Requisitos de imagen, resolución y metadatos
+Protocolos de intermediación de datos || Agentes y condiciones para el intercambio de datos
+Modelo de datos para el intercambio de asientos || Estructura SICRES entre registros
+Requisitos de conexión a la red de comunicaciones || Condiciones para conectarse a la Red SARA
+## resp | ¿Hay responsabilidad patrimonial en este caso y por qué: %s? | -
+un rayo imprevisible daña a un visitante en un parque || No, por fuerza mayor
+una baldosa rota sin señalizar causa una caída || Sí, si se prueban el daño y el nexo causal
+se pierde una expectativa remota de negocio || No, porque el daño no es efectivo
+la víctima causó el accidente por su propia conducta || No, porque se rompe el nexo causal
+se reclama tres años después de curarse || No, porque el derecho prescribió
+una sede da un dato erróneo que causa un gasto probado || Puede haberla, con daño, nexo y antijuridicidad
+## resp | ¿Qué plazo, cuantía u órgano corresponde a %s? | -
+reclamar desde el hecho o la curación || Un año
+resolver el procedimiento general || Seis meses
+resolver el procedimiento simplificado || Treinta días
+el silencio en estas reclamaciones || Desestimatorio
+el dictamen preceptivo en la AGE, a partir de 50.000 euros || Consejo de Estado
+el orden judicial competente || Contencioso-administrativo
+## +pert | ¿Cuál es el resultado de %s? | -
+un camino crítico entre rutas de 12, 15 y 9 días || 15 días
+la holgura con inicio más temprano 4 y más tardío 7 || 3 días
+el CPI con valor ganado 80 y coste real 100 || 0,8
+el SPI con valor ganado 90 y valor planificado 100 || 0,9
+la duración PERT con 2, 5 y 8 || 5
+## +pert | ¿Qué indica %s? | -
+un CPI menor que 1 || El proyecto cuesta más de lo previsto para lo hecho
+un SPI mayor que 1 || El proyecto va adelantado
+una holgura total de cero || La tarea es crítica
+una holgura negativa || El plan no llega a la fecha impuesta
+un hito en un diagrama de Gantt || Un momento sin duración
+## +hpc | ¿Qué dato o ley corresponde a %s? | -
+la aceleración máxima con 90 % paralelizable || 10
+la aceleración con 50 % paralelizable y muchos procesadores || 2
+la ley que limita la mejora por la parte secuencial || Amdahl
+la ley que supone problemas crecientes || Gustafson
+la clasificación por flujos de instrucciones y datos || Flynn
+la red habitual de baja latencia en superordenadores || InfiniBand
+el superordenador de Barcelona || MareNostrum
+## +proto | ¿Qué técnica o heurística conviene para %s? | -
+comparar dos versiones en producción || Prueba A/B
+decidir cómo agrupar un menú || Clasificación de tarjetas
+obtener problemas con pocos expertos || Evaluación heurística
+validar un flujo antes de programar || Prototipo de baja fidelidad
+conocer el contexto real de trabajo || Observación contextual
+permitir deshacer una acción || Control y libertad del usuario
+## +colab | ¿Qué uso o riesgo corresponde a %s? | -
+un perfil oficial en una red social || Informar, escuchar y responder con criterio público
+una wiki sin responsables || Contenido obsoleto o contradictorio
+editar un documento a la vez || Coautoría en tiempo real
+compartir un enlace sin restricciones || Acceso de personas no autorizadas
+una política de moderación || Reglas para ocultar o responder comentarios
+## +colab | ¿Qué licencia Creative Commons permite esto: %s? | -
+usar y modificar citando, incluso con fines comerciales || CC BY
+modificar si se comparte con la misma licencia || CC BY-SA
+usar sin modificar y citando || CC BY-ND
+usar solo sin fines comerciales y citando || CC BY-NC
+renunciar a derechos en la medida posible || CC0
+## +colab | ¿Qué herramienta conviene para %s? | -
+elaborar conocimiento común con historial || Wiki
+publicar novedades cronológicas || Blog
+debatir por temas de forma asíncrona || Foro
+hablar en vivo a distancia || Videoconferencia
+avisar de novedades a lectores de noticias || Canal RSS
+## +movil | ¿Qué valor o tecnología corresponde a %s? | -
+la banda 5G de mayor cobertura en España || 700 MHz
+la banda 5G de mayor capacidad || 26 GHz
+el alcance típico de NFC || Unos centímetros
+la frecuencia de Bluetooth || 2,4 GHz
+la gestión centralizada de móviles corporativos || MDM
+## +movil | ¿Qué técnica usa %s? | -
+GSM || TDMA y FDMA
+UMTS || WCDMA
+LTE en bajada || OFDMA
+LTE en subida || SC-FDMA
+5G NR || OFDM con separación de subportadoras variable
+## +nube | ¿Qué modelo de servicio es este: %s? | -
+alquilar máquinas virtuales || IaaS
+subir código a un entorno gestionado || PaaS
+usar correo web por suscripción || SaaS
+ejecutar una función al llegar un archivo || FaaS
+usar escritorios remotos gestionados || DaaS
+## +virt | ¿Cuál es la capacidad o dato de %s? | -
+RAID 5 con cuatro discos de 2 TB || 6 TB
+RAID 6 con seis discos de 4 TB || 16 TB
+RAID 10 con cuatro discos de 4 TB || 8 TB
+un PUE con 1.800 kW totales y 1.200 de TI || 1,5
+el nivel Tier con mantenimiento concurrente || Tier III
+## +video | ¿Qué dato o protocolo corresponde a %s? | -
+el transporte de medios en tiempo real || RTP
+el control de calidad del flujo || RTCP
+la base habitual de WebRTC para cifrar medios || DTLS-SRTP
+la entrega de vídeo por HTTP de Apple || HLS
+la suscripción a grupos multicast en IPv4 || IGMP
+el códec de vídeo libre de la Alliance for Open Media || AV1
+## +video | ¿Qué problema produce este síntoma: %s? | -
+la persona se oye a sí misma || Eco por falta de auriculares o cancelación
+la voz llega a trozos || Fluctuación o pérdida de paquetes
+se pisan al hablar || Latencia alta
+la imagen se pixela a ratos || Falta de ancho de banda
+nadie oye a una participante || Micrófono silenciado o sin permiso
+## +tcr | ¿Qué función constitucional corresponde a %s? | -
+el Rey ante las leyes aprobadas || Sancionarlas y promulgarlas
+el Rey ante la guerra || Declararla, previa autorización de las Cortes
+la Regencia || Ejercer la función del Rey menor o inhabilitado
+el Tribunal Constitucional ante un tratado dudoso || Declarar antes si contradice la Constitución
+## +gobab | ¿A qué esfera de la Agenda 2030 pertenece %s? | -
+acabar con la pobreza y el hambre || Personas
+proteger los recursos naturales || Planeta
+lograr vidas prósperas con progreso económico || Prosperidad
+construir sociedades sin miedo ni violencia || Paz
+movilizar medios mediante cooperación || Alianzas
+## +gobab | ¿Qué dato corresponde a %s? | -
+el número de Objetivos de Desarrollo Sostenible || 17
+el número de metas de la Agenda 2030 || 169
+el año de aprobación de la Agenda 2030 || 2015
+los pilares clásicos del gobierno abierto || Transparencia, participación y colaboración
+el año de ingreso de España en la Alianza para el Gobierno Abierto || 2011
+## +tbg | ¿Quién o qué corresponde a %s en la Ley 19/2013? | -
+resolver la reclamación previa al contencioso || Consejo de Transparencia y Buen Gobierno
+pedir información sin ser español || También puede hacerlo cualquier persona
+el sujeto privado que recibe muchas ayudas públicas || Debe cumplir publicidad activa en los casos legales
+el formato preferente de la publicidad activa || Claro, estructurado, comprensible y reutilizable
+el coste de acceder a la información || Gratuito, salvo copias o cambio de formato
+la unidad que recibe y tramita solicitudes en un ministerio || Unidad de información
+## age | ¿Qué rango o nivel corresponde a %s? | -
+el Delegado del Gobierno || Subsecretario
+el Subdelegado del Gobierno || Subdirector general
+el Secretario General Técnico || Director general
+un Secretario de Estado || Órgano superior, por encima de los directivos
+## pge | ¿Qué órgano se ocupa de %s? | -
+aprobar los presupuestos || Las Cortes Generales
+fiscalizar externamente las cuentas || El Tribunal de Cuentas
+ordenar los pagos del Estado || La Dirección General del Tesoro
+formar la Cuenta General del Estado || La IGAE
+## fp | ¿Es correcto o no, y por qué, que %s? | -
+un interino forme parte de un tribunal de selección || No, porque la ley lo excluye
+un extranjero con residencia legal sea contratado como laboral || Sí, el acceso como laboral es posible
+quien renuncia vuelva a ingresar mediante un nuevo proceso || Sí, la renuncia no inhabilita
+el tribunal apruebe a más personas que plazas || No, salvo que la convocatoria lo prevea
+una vacante se cubra por libre designación sin convocatoria || No, exige convocatoria pública
+el eventual use su tiempo de servicio como mérito de acceso || No, la ley lo impide
+el cese en libre designación sea discrecional || Sí, aunque debe respetar las garantías legales
+## fp | ¿Qué instrumento de ordenación es %s? | -
+la lista de puestos con sus características y complementos || Relación de puestos de trabajo
+la previsión anual de plazas de nuevo ingreso || Oferta de empleo público
+la relación de plazas dotadas en el presupuesto || Plantilla presupuestaria
+el inventario con los datos de los empleados || Registro de personal
+el conjunto de funcionarios con funciones y titulación comunes || Cuerpo o escala
+## fpd | ¿Qué permiso o plazo corresponde a %s? | -
+el matrimonio || Quince días
+un examen final || Los días de su celebración
+un deber público inexcusable || El tiempo indispensable
+un traslado de domicilio sin cambio de residencia || Un día
+## fpd | ¿Qué principio disciplinario es este: %s? | -
+la norma nueva más favorable se aplica hacia atrás || Retroactividad favorable
+la falta debe estar descrita en la norma || Tipicidad
+la sanción se ajusta a la gravedad || Proporcionalidad
+nadie es culpable sin prueba || Presunción de inocencia
+sin dolo ni negligencia no hay sanción || Culpabilidad
+## +igu | ¿Qué medida o figura es esta: %s? | -
+reservar plazas para corregir una desigualdad real || Acción positiva
+adaptar el puesto de una persona con discapacidad || Ajuste razonable
+exigir estatura mínima sin justificación, que excluye más a mujeres || Discriminación indirecta
+despedir a una trabajadora por su embarazo || Discriminación directa
+## atenc | ¿Qué recurso de accesibilidad conviene a %s? | -
+una persona con audífono || Bucle magnético
+una persona sorda signante || Intérprete de lengua de signos
+una persona ciega que recibe documentos || Formato electrónico accesible, audio o braille
+una persona con dificultades de comprensión || Lectura fácil
+una persona en silla de ruedas ante el mostrador || Zona de mostrador rebajada
+## atenc | ¿Qué indicador se calcula así: %s? | -
+llamadas no atendidas entre llamadas recibidas || Tasa de abandono
+casos resueltos a la primera entre casos atendidos || Resolución en el primer contacto
+minutos desde la llegada hasta la atención || Tiempo de espera
+personas satisfechas entre personas encuestadas || Índice de satisfacción
+citas no presentadas entre citas concedidas || Tasa de ausencias a cita
+## infoadm | ¿Es correcto, y por qué, que %s? | -
+una queja paralice el plazo de un recurso || No, son vías independientes
+la oficina informe a un vecino sobre el expediente de otro || No, es información particular ajena
+el Defensor del Pueblo anule una multa || No, solo supervisa y recomienda
+una persona física cambie de canal durante el procedimiento || Sí, puede hacerlo en cualquier momento
+se pida DNI para dar información general || No, esa información no exige identificarse
+un funcionario habilitado firme por quien no tiene medios || Sí, con identificación y consentimiento expreso
+la carta de servicios fije compromisos medibles || Sí, es parte de su contenido
+## infbas | ¿Qué tipo de software o licencia es %s? | -
+Windows 11 || Sistema operativo propietario
+LibreOffice || Suite ofimática de software libre
+el controlador de una impresora || Software de sistema
+un programa gratuito cuyo código no se ofrece || Freeware
+## win | ¿Verdadero o falso, y por qué: %s? | -
+minimizar cierra el programa || Falso: sigue en ejecución
+bloquear mantiene abiertos los programas || Verdadero: solo protege la sesión
+hibernar guarda la sesión en disco || Verdadero: permite apagar sin perderla
+restaurar sistema borra los documentos || Falso: afecta al sistema y a los programas
+## +tbg | ¿Qué límite o causa de la Ley 19/2013 se aplica a %s? | -
+una petición de notas y borradores internos || Inadmisión por información auxiliar o de apoyo
+una petición que obliga a rehacer la información || Inadmisión por reelaboración
+una petición idéntica enviada muchas veces sin fin legítimo || Inadmisión por repetitiva o abusiva
+una petición de un informe aún sin terminar || Inadmisión por información en curso de elaboración
+una petición que revelaría secretos comerciales || Límite por intereses económicos y comerciales
+## fp | ¿Qué clase de empleado público es %s? | -
+quien aprobó una oposición y tiene nombramiento permanente || Funcionario de carrera
+quien cubre una plaza vacante por necesidad y urgencia || Funcionario interino
+quien trabaja con contrato sujeto a la legislación laboral || Personal laboral
+quien realiza asesoramiento especial y cesa con su autoridad || Personal eventual
+## atenc | ¿Qué conviene hacer ante %s? | -
+una persona que grita por la espera || Bajar el tono, reconocer la espera y dar una salida concreta
+una persona que divaga durante minutos || Reconducir con preguntas cerradas
+una persona que calla y duda || Dar tiempo y preguntar de forma abierta
+una amenaza física || Protegerse y avisar a seguridad
+## infoadm | ¿Qué plazo corresponde a %s? | -
+acreditar la representación que falta || Diez días
+contestar una queja en la Administración del Estado || Veinte días hábiles
+resolver una solicitud de acceso a información pública || Un mes, ampliable por otro
+la validez máxima de un apoderamiento inscrito || Cinco años

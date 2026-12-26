@@ -1,0 +1,455 @@
+@@ php
+# Tipos y comparaciones que se preguntan
+PHP tiene tipos escalares (**bool, int, float, string**), compuestos (**array, object, callable, iterable**) y especiales (**null, resource**). Una variable no declara tipo, pero los parámetros, los valores devueltos y las propiedades sí pueden hacerlo.
+- Con `declare(strict_types=1);` al principio del archivo, pasar un texto a un parámetro `int` lanza **TypeError**. Sin esa línea, PHP intenta convertirlo.
+- `==` compara tras convertir; `===` exige el mismo tipo. `0 == "a"` es **falso desde PHP 8**; en PHP 7 era verdadero.
+- `"10" == "1e1"` es verdadero, porque ambos textos son numéricos y valen 10. Es la razón para comparar siempre resúmenes y testigos con `hash_equals`.
+- Se consideran **falsos**: `false`, `0`, `0.0`, `""`, `"0"`, `[]` y `null`. El texto `"0.0"` y el texto `"false"` son verdaderos.
+- `isset($a)` es falso si la variable no existe **o vale null**. `empty($a)` es verdadero si no existe o es falsa.
+- `$a ?? 'x'` devuelve `$a` si existe y no es null. `$a ?: 'x'` lo devuelve si es verdadero. Con `$a = 0`, el primero da **0** y el segundo, **x**.
+- `<=>` devuelve -1, 0 o 1 y se usa para ordenar.
+- `$o?->m()` no falla si el objeto es null: devuelve null.
+# Arrays: la estructura central
+Un array de PHP es en realidad un **mapa ordenado**: relaciona claves, enteras o de texto, con valores, y conserva el orden de inserción.
+- `$a = ['x' => 1, 'y' => 2];` crea uno asociativo. `$a[] = 3;` añade con la siguiente clave entera, aquí **0**.
+- La clave `"5"` se convierte en el entero 5; la clave `true`, en 1.
+- `foreach ($a as $k => $v)` recorre una copia de los valores. Para modificar hay que usar `&$v` y después `unset($v)`, porque la referencia sigue viva y puede estropear el último elemento.
+- `array_map` transforma, `array_filter` selecciona y **conserva las claves**, `array_reduce` acumula. `sort` pierde las claves; **asort** ordena por valor y las conserva; **ksort** ordena por clave.
+- La suma `$a + $b` mantiene los valores de la izquierda si la clave se repite; `array_merge` se queda con los de la derecha en claves de texto y renumera las enteras.
+Los arrays se asignan **por valor**, con copia diferida: solo se duplican si se modifican. Los objetos se pasan por **identificador**: cambiar una propiedad dentro de una función se nota fuera. Para duplicarlos está `clone`, que hace copia superficial.
+# Funciones, ámbito y cierres
+Dentro de una función no se ven las variables globales, salvo con `global` o `$GLOBALS`. Una variable `static` conserva su valor entre llamadas de la **misma petición**, no entre peticiones.
+Una función anónima captura variables con `use`: `function ($x) use ($iva) { return $x * $iva; }`. La captura es por valor. La **función flecha** `fn($x) => $x * $iva` las toma automáticamente.
+Los **generadores**, con `yield`, producen valores de uno en uno. Leer un CSV de 2 GB con un generador ocupa la memoria de una línea; con `file()`, la del archivo entero.
+# Objetos con más detalle
+- **Visibilidad**: `public`, `protected` (clase y herederas) y `private` (solo la clase).
+- **Promoción en el constructor**: `public function __construct(private string $nombre) {}` declara y asigna.
+- **readonly** (8.1): la propiedad se escribe una vez. Desde 8.2 puede aplicarse a toda la clase.
+- **self** se refiere a la clase donde está escrito el código; **static**, a la que hizo la llamada: es el **enlace estático en tiempo de ejecución**.
+- **Métodos mágicos**: `__construct`, `__destruct`, `__get`, `__set`, `__call`, `__callStatic`, `__toString`, `__invoke`, `__clone`, `__serialize`.
+- **abstract** no se puede instanciar; **final** no se puede heredar o redefinir.
+- Si dos *traits* aportan un método con el mismo nombre, hay que resolver con `insteadof`. Precedencia: método de la clase, después el del *trait* y por último el heredado.
+- **match** compara con `===`, devuelve un valor y lanza **UnhandledMatchError** si ningún caso coincide. `switch` compara con `==` y necesita `break`.
+- **Espacios de nombres** y **PSR-4**: la clase `App\Modelo\Expediente` se busca en `src/Modelo/Expediente.php`.
+# Errores y excepciones
+En PHP 7 y posteriores, `Error` y `Exception` implementan **Throwable**. `finally` se ejecuta siempre. En producción, `display_errors` debe estar **desactivado** y `log_errors`, activado: un aviso en pantalla puede mostrar rutas y consultas.
+Configuración que aparece en exámenes: `memory_limit` (memoria por petición), `max_execution_time` (segundos), `upload_max_filesize` y `post_max_size` (el segundo debe ser **mayor o igual** que el primero), `session.cookie_httponly`, `session.cookie_secure` y `session.cookie_samesite`.
+Ejercicio: una sede admite adjuntos de 15 MB y falla con 12. `upload_max_filesize` está en 20M y `post_max_size` en 8M. El límite que actúa es **post_max_size**. Además puede haber otro en el servidor web, como `client_max_body_size` en Nginx.
+# Sesiones y archivos subidos
+`session_start()` crea o recupera la sesión; el identificador viaja en la cookie **PHPSESSID** y los datos quedan en el servidor. De forma predeterminada se guardan en archivos locales: con **varios nodos** hay que llevarlos a Redis o a la base de datos, o el usuario perderá la sesión al cambiar de servidor.
+Tras identificar al usuario se llama a `session_regenerate_id(true)` para evitar la **fijación de sesión**. Las sesiones en archivo se **bloquean** mientras dura la petición: dos llamadas simultáneas del mismo usuario se hacen en serie. `session_write_close()` libera antes.
+Al recibir un archivo: comprobar `$_FILES['f']['error']`, el tamaño y el tipo real con **finfo**, no el que declara el navegador; generar un nombre nuevo; moverlo con `move_uploaded_file` a una carpeta **fuera de la raíz pública**; y pasar antivirus.
+Contraseñas: `password_hash($c, PASSWORD_DEFAULT)` genera la sal y `password_verify` comprueba. MD5 y SHA-1 no sirven para esto.
+# Dimensionar PHP-FPM
+Con `pm = static` el número de procesos es fijo; con **dynamic** varía entre un mínimo y un máximo; con **ondemand** se crean al llegar peticiones. El límite es `pm.max_children`.
+Ejercicio: el servidor tiene 16 GB, se reservan 4 para el sistema y otros servicios, y cada proceso ocupa 80 MB de media. Caben 12.288 / 80 = **153 procesos**. Si cada petición dura 200 ms, el máximo teórico es 153 / 0,2 = **765 peticiones por segundo**, siempre que el procesador y la base de datos lo soporten. Si la base de datos admite 100 conexiones, ese es el límite real: habrá que usar menos procesos o un gestor de conexiones.
+> Desde PHP 8, 0 == "a" es falso.
+> ?? mira si es null; ?: mira si es falso.
+> post_max_size debe ser mayor o igual que upload_max_filesize.
+> match compara con === y falla si no hay caso; switch usa ==.
+> Sesiones en archivo y varios nodos no se llevan bien.
+@@ nofun
+# El modelo de calidad ISO/IEC 25010
+La edición de 2023 define **nueve características** de calidad del producto:
+- **Adecuación funcional**: completa, correcta y apropiada.
+- **Eficiencia de desempeño**: tiempo, recursos y capacidad.
+- **Compatibilidad**: coexistencia e interoperabilidad.
+- **Capacidad de interacción**, antes usabilidad: reconocerse, aprenderse, operarse, proteger frente a errores, ser inclusiva.
+- **Fiabilidad**: ausencia de fallos, disponibilidad, tolerancia a fallos y recuperación.
+- **Seguridad**: confidencialidad, integridad, no repudio, responsabilidad, autenticidad y resistencia.
+- **Mantenibilidad**: modularidad, reutilización, analizabilidad, modificabilidad y capacidad de prueba.
+- **Flexibilidad**, antes portabilidad: adaptable, escalable, instalable y reemplazable.
+- **Protección** (*safety*), nueva: evitar daños a personas, bienes o entorno.
+La versión de **2011** tenía **ocho**. Si la pregunta no indica el año, lee bien las opciones. La **calidad en uso** pasó en la revisión a una norma propia, la 25019. La medición se apoya en la 25023 y la evaluación en la 25040.
+# Teoría de colas para no expertos
+La **ley de Little** dice que el número medio de peticiones dentro del sistema es la tasa de llegada por el tiempo medio de permanencia: **L = λ × W**. Vale para cualquier sistema estable.
+La **ley de utilización**: ocupación = tasa × tiempo de servicio. Con 40 peticiones por segundo y 20 ms de procesador cada una, la ocupación es 40 × 0,02 = **80 %**.
+En una cola simple (M/M/1), el tiempo de respuesta es **R = S / (1 − U)**, con S el tiempo de servicio y U la ocupación:
+- S = 20 ms y U = 50 %: **40 ms**.
+- U = 80 %: **100 ms**.
+- U = 90 %: **200 ms**.
+- U = 95 %: **400 ms**.
+Pasar de 90 a 95 % duplica la espera. Por eso no se planifica para funcionar al límite y suele fijarse un objetivo en torno al **60-70 %**.
+El **cuello de botella** es el recurso con mayor demanda. Si una petición usa 5 ms de procesador, 12 ms de disco y 3 ms de red, el máximo del sistema es 1 / 0,012 = **83 peticiones por segundo**. Duplicar el procesador no lo mejora; cambiar el disco, sí.
+# Leyes de Amdahl y Gustafson
+**Amdahl**: aceleración = 1 / ((1 − P) + P / N), con P la parte paralelizable y N los procesadores. Con P = 90 % y N = 10: 1 / (0,1 + 0,09) = **5,26**. Con infinitos procesadores, el máximo es 1 / 0,1 = **10**.
+**Gustafson** plantea lo contrario: con más recursos se abordan problemas mayores, y la parte serie pesa menos. La **ley universal de escalabilidad** añade el coste de coordinarse: a partir de cierto punto, más nodos **empeoran** el resultado.
+# Plan de pruebas de rendimiento
+- **Objetivo**: 300 envíos por minuto con percentil 95 inferior a 2 segundos y errores por debajo del 0,5 %.
+- **Modelo de carga**: mezcla realista, por ejemplo 60 % consulta, 30 % borrador, 10 % firma y envío. Con **tiempo para pensar** entre pasos: sin él, 100 usuarios virtuales equivalen a muchos más reales.
+- **Entorno** igual o proporcional al real, con volumen de datos parecido. Una consulta sin índice va bien con mil filas y muy mal con diez millones.
+- **Servicios externos** simulados, con latencias verosímiles, y una prueba aparte coordinada con sus responsables.
+- **Tipos**: humo (mínima, para comprobar el guion), **carga** (la esperada), **estrés** (hasta que falle), **pico** (subida brusca), **resistencia** (muchas horas, descubre fugas de memoria), **volumen** (muchos datos).
+- **Herramientas**: JMeter, Gatling, k6, Locust.
+- **Informe**: percentiles, caudal, errores y consumo de cada componente, con el punto de saturación.
+**Omisión coordinada**: si el generador espera a que termine una petición lenta para enviar la siguiente, deja de medir justo cuando el sistema va mal y el resultado parece mejor de lo que es. Se evita con una tasa de llegada constante.
+# Disponibilidad: más ejercicios
+Tiempo máximo de caída al año: 99 %, **87,6 horas**; 99,9 %, **8,76 horas**; 99,95 %, **4,38 horas**; 99,99 %, **52,6 minutos**; 99,999 %, **5,26 minutos**.
+- **Ejercicio 1**. MTBF de 1.000 horas y MTTR de 2: 1.000 / 1.002 = **99,8 %**. Reducir la reparación a 1 hora da 99,9 %: mejorar la recuperación suele ser más barato que evitar todo fallo.
+- **Ejercicio 2**. Balanceador 99,99 %, dos servidores de 99 % en paralelo y base de datos de 99,9 %. Servidores: 1 − 0,01² = 99,99 %. Total: 0,9999 × 0,9999 × 0,999 = **99,88 %**. La base de datos es el punto débil.
+- **Ejercicio 3**. Tres nodos de 99 % de los que hacen falta **dos**: 0,99³ + 3 × 0,99² × 0,01 = 0,970299 + 0,029403 = **99,97 %**.
+El cálculo en paralelo supone fallos **independientes**. Dos servidores en el mismo armario, con el mismo corte eléctrico o el mismo error de configuración, no lo son.
+# Usabilidad y accesibilidad como requisitos
+También se escriben de forma medible: «el 90 % de las personas que lo usan por primera vez completa la solicitud sin ayuda en menos de 10 minutos». El cuestionario **SUS** da una puntuación de 0 a 100, con media en torno a **68**.
+En el sector público, la accesibilidad no es opcional: el **RD 1112/2018** exige conformidad con la EN 301 549, que en su versión legalmente citada (V3.2.1) incorpora WCAG 2.1 nivel AA; la V4.1.1, de septiembre de 2026, pasa a WCAG 2.2. Los límites de tiempo, los errores comprensibles y el uso con teclado son requisitos de diseño, no retoques finales.
+# Seguridad: de la categoría a la medida
+El ENS convierte la valoración en medidas concretas. La **categoría** es la del nivel más alto de sus dimensiones: si la confidencialidad es media y el resto bajo, el sistema es de categoría **MEDIA**. Con alguna dimensión en alto, **ALTA**.
+**STRIDE** relaciona amenaza y propiedad: suplantación y **autenticidad**; manipulación e **integridad**; repudio y **no repudio**; divulgación y **confidencialidad**; denegación de servicio y **disponibilidad**; elevación de privilegios y **autorización**.
+Principios de Saltzer y Schroeder: economía del mecanismo, denegar por defecto, comprobar siempre, diseño abierto, separación de privilegios, mínimo privilegio, mínimo mecanismo común y facilidad de uso.
+# Privacidad: técnicas comparadas
+- **Seudonimizar**: sustituir identificadores guardando aparte la correspondencia. Sigue siendo dato personal.
+- **Agregar**: dar totales. Un grupo de una sola persona la identifica: se fija un mínimo.
+- **k-anonimato**: cada combinación de datos indirectos aparece al menos k veces. Falla si todos los del grupo comparten el dato sensible; **l-diversidad** exige variedad y **t-proximidad**, que la distribución se parezca a la general.
+- **Privacidad diferencial**: añade ruido calculado; el parámetro **épsilon** menor da más privacidad y menos exactitud.
+- **Cifrado homomórfico** y **computación multiparte**: calcular sin ver los datos, con mayor coste.
+Ejercicio: una tabla con código postal, fecha de nacimiento y sexo, sin nombres. ¿Es anónima? **No**: esa combinación identifica a gran parte de la población. Habría que generalizar a provincia y década, y comprobar los grupos pequeños.
+> La 25010 de 2023 tiene nueve características; la de 2011, ocho.
+> R = S / (1 − U): al 90 % de ocupación la respuesta es diez veces el servicio.
+> El cuello de botella fija el caudal máximo.
+> Amdahl: con un 90 % paralelo, nunca más de 10 veces.
+> En serie se multiplican disponibilidades; en paralelo, indisponibilidades.
+@@ acceso
+# La fibra por dentro
+Un cable de fibra tiene **núcleo**, **revestimiento** con menor índice de refracción y protección. La luz queda atrapada por **reflexión total interna**.
+- **Monomodo**: núcleo de unas **9 micras**, un solo camino, láser, largas distancias. Categorías OS1 y OS2; en acceso, UIT-T **G.652** y **G.657**, esta última resistente a curvas para el interior de edificios.
+- **Multimodo**: núcleo de **50 o 62,5 micras**, varios caminos, distancias de cientos de metros en centros de datos. OM1 a OM5.
+Ventanas de trabajo: **850 nm** (multimodo), **1.310 nm** (dispersión cromática casi nula en la fibra estándar) y **1.550 nm** (mínima atenuación, unos 0,2 dB por kilómetro). A 1.310 nm se pierden unos 0,35.
+Limitaciones: **atenuación**, **dispersión modal** (solo multimodo), **dispersión cromática** (cada longitud de onda viaja a distinta velocidad) y dispersión por polarización.
+**Conectores**: SC, LC, FC y ST. El pulido **APC**, verde, reduce la luz reflejada; el **UPC** es azul. No se mezclan. **Empalme por fusión**: unos 0,05 a 0,1 dB; conector, hasta 0,5. El **OTDR** mide la fibra desde un extremo y localiza cortes y empalmes.
+**WDM**: varias longitudes de onda por una fibra. **CWDM**, separadas 20 nm, hasta 18 canales; **DWDM**, muy juntas, decenas de canales, para red troncal.
+# PON: cifras y funcionamiento
+En **GPON**, el sentido descendente usa **1.490 nm** y el ascendente, **1.310 nm**; el vídeo superpuesto, 1.550. En **XGS-PON**, **1.577** y **1.270**. Al no coincidir, ambas pueden convivir en la misma fibra con un elemento de coexistencia.
+Pérdidas del divisor, teóricas: 1:2, 3 dB; 1:4, 6; 1:8, 9; 1:16, 12; 1:32, 15; **1:64, 18 dB**. En la práctica se suman entre 1 y 3 más.
+Ejercicio: OLT con +3 dBm, ONT con sensibilidad de −28 dBm, 12 km a 0,35 dB/km, divisor 1:64 con 20,5 dB reales, 4 conectores a 0,3 y 6 empalmes a 0,1. Pérdida: 4,2 + 20,5 + 1,2 + 0,6 = **26,5 dB**. Potencia recibida: 3 − 26,5 = **−23,5 dBm**. Margen: **4,5 dB**, suficiente si se piden 3.
+**Medición de distancia** (*ranging*): la OLT calcula el retardo de cada ONT y le asigna una espera para que sus ráfagas no choquen. En sentido descendente todos reciben todo, así que el tráfico va **cifrado con AES** para cada ONT.
+Velocidad garantizada: 2,488 Gb/s entre 64 clientes son **39 Mb/s**. Se venden 600 porque no todos descargan a la vez: es la **sobresuscripción**. En XGS-PON serían unos 155.
+**Punto a punto**: una fibra por cliente. Más capacidad y seguridad, más coste. Adecuado para una sede importante.
+# El cobre, en perspectiva
+Capacidad máxima de un canal según **Shannon**: C = B × log₂(1 + S/N). Con 1 MHz y relación señal a ruido de 30 dB (1.000 veces): 1 × log₂(1.001) = **unos 10 Mb/s**. Con el doble de ancho, el doble; con el doble de señal, solo un poco más.
+- **ADSL**: 1,1 MHz, 8 Mb/s de bajada. **ADSL2+**: 2,2 MHz, 24. **VDSL2**: hasta 30 MHz, 100 o más a poca distancia. **G.fast**: 106 o 212 MHz, hasta 1 Gb/s en menos de 100 metros.
+- **Diafonía**: interferencia entre pares. **NEXT**, en el extremo cercano; **FEXT**, en el lejano. La **vectorización** (G.993.5) la cancela, pero exige controlar todos los pares del cable.
+El cierre de la red de cobre exige un proceso regulado, con aviso previo y alternativa para quienes la usaban, por ejemplo ascensores, alarmas o datáfonos.
+# Redes móviles: arquitectura
+- **2G (GSM)**: BTS y BSC. Voz por circuitos. **3G (UMTS)**: NodoB y RNC, WCDMA.
+- **4G (LTE)**: **eNodoB** sin controlador intermedio y núcleo **EPC**, todo IP: **MME** (señalización y movilidad), **SGW**, **PGW** (salida a Internet) y **HSS** (abonados). La voz va por **VoLTE** sobre IMS.
+- **5G**: **gNodoB** y núcleo **5GC** basado en servicios: **AMF** (acceso y movilidad), **SMF** (sesiones), **UPF** (tráfico), **AUSF** y **UDM** (identidad). La **NSA** usa el núcleo 4G; la **SA**, el propio, necesaria para segmentar la red.
+Usos de 5G: **eMBB** (banda ancha), **URLLC** (fiable y de muy baja latencia) y **mMTC** (muchos dispositivos).
+Bandas en España: **700 MHz** (cobertura e interiores), **3,5 GHz** (equilibrio) y **26 GHz** (gran capacidad y poco alcance). A mayor frecuencia, más ancho disponible y peor propagación.
+Pérdida en espacio libre: **32,4 + 20 log(f en MHz) + 20 log(d en km)**. Para 3.500 MHz y 1 km: 32,4 + 70,9 + 0 = **103,3 dB**. Duplicar la distancia o la frecuencia suma **6 dB**.
+**Segmentación de red** (*slicing*): varias redes lógicas sobre la misma infraestructura. Puede interesar a servicios de emergencia, con respeto a las reglas de Internet abierta.
+# Wi-Fi como último tramo
+- **802.11n** (Wi-Fi 4), 2,4 y 5 GHz, MIMO. **802.11ac** (Wi-Fi 5), 5 GHz. **802.11ax** (Wi-Fi 6 y 6E), OFDMA y 6 GHz en 6E. **802.11be** (Wi-Fi 7), canales de 320 MHz y **varios enlaces a la vez**.
+- Acceso al medio **CSMA/CA**: escucha, espera y confirma. Todos los de un canal comparten el tiempo.
+- En 2,4 GHz solo hay tres canales sin solape con 20 MHz: **1, 6 y 11**, o 1, 5, 9 y 13 en Europa con OFDM.
+- **WPA3**: SAE sustituye al intercambio de WPA2 personal y evita ataques de diccionario sin conexión.
+Una queja habitual: «tengo 600 Mb/s y me llegan 80». Medir por **cable** primero. Si por cable llegan 600, el problema es el Wi-Fi, no el acceso.
+# Calidad y medida
+**Ancho de banda**, **latencia** (ida y vuelta), **fluctuación** (*jitter*) y **pérdida**. Para voz: latencia de un sentido inferior a **150 ms**, según la recomendación UIT-T G.114, fluctuación menor de 30 y pérdida inferior al 1 %.
+**Producto ancho de banda por retardo**: 1 Gb/s con 40 ms de ida y vuelta son 40 Mb, **5 MB** en tránsito. Si la ventana TCP es de 64 KB, el máximo será 64 KB / 0,04 s = **unos 13 Mb/s**, por mucha línea que haya. Lo resuelve el escalado de ventana.
+# Elegir acceso para una sede
+- Sede principal: dos fibras de **operadores distintos** y **recorridos físicos distintos**. Dos operadores por la misma canalización caen con la misma obra.
+- Oficina media: fibra más 5G de respaldo, con conmutación automática.
+- Centro rural sin fibra: 5G fijo o satélite de órbita baja, con VPN.
+- En el contrato: caudal **garantizado**, simetría, tiempo de reparación, IP fijas, IPv6 y penalizaciones.
+> 1.310 nm: menos dispersión. 1.550 nm: menos atenuación.
+> GPON baja a 1.490 y sube a 1.310; XGS-PON, 1.577 y 1.270.
+> Cada duplicación del divisor cuesta 3 dB.
+> Shannon: el doble de ancho dobla la capacidad; el doble de señal, no.
+> Conector verde APC y azul UPC no se mezclan.
+@@ mail
+# Una sesión SMTP, orden a orden
+- `EHLO correo.organismo.es`: saludo; el servidor responde con sus extensiones.
+- `STARTTLS`: pasa a cifrado sobre la misma conexión.
+- `AUTH`: identificación, en el envío del cliente.
+- `MAIL FROM:<ana@organismo.es>`: remitente del **sobre**.
+- `RCPT TO:<luis@otro.es>`: destinatario; se repite para cada uno.
+- `DATA`: cabeceras y cuerpo, que termina con una línea que contiene solo un **punto**.
+- `QUIT`: cierre.
+Respuestas: **2xx**, correcto (250 aceptado); **3xx**, continúa (354 tras DATA); **4xx**, fallo **temporal**, se reintenta; **5xx**, fallo **permanente**, se devuelve. El 550 suele indicar buzón inexistente o rechazo por política; el 451, un problema transitorio.
+El **sobre** y la cabecera **From** son independientes, como el sobre y el membrete de una carta. De ahí viene la suplantación. SPF comprueba el **sobre**; el usuario ve la **cabecera**. DMARC exige que alguno de los mecanismos coincida con la cabecera.
+Las copias ocultas funcionan porque el destinatario va en `RCPT TO`, pero no aparece en las cabeceras.
+**Listas grises**: rechazar con 4xx al remitente desconocido; un servidor legítimo reintenta y muchos emisores de correo basura, no. Retrasa el primer mensaje.
+# SPF, DKIM y DMARC con registros reales
+- **SPF**: `v=spf1 ip4:203.0.113.10 include:_spf.proveedor.es -all`. Solo esa dirección y las del proveedor pueden enviar; el resto falla. Es un registro **TXT**. Debe haber **uno solo** por dominio: dos dan error permanente.
+- **DKIM**: la clave pública está en `selector._domainkey.organismo.es`. La cabecera `DKIM-Signature` indica dominio (d), selector (s), cabeceras firmadas (h) y resumen del cuerpo (bh). El **selector** permite cambiar de clave sin cortes.
+- **DMARC**: `v=DMARC1; p=quarantine; rua=mailto:dmarc@organismo.es; adkim=s; aspf=r`, publicado en `_dmarc.organismo.es`. **p** es la política (none, quarantine, reject); **rua**, la dirección de los informes agregados; **s**, alineación estricta, y **r**, relajada, que admite subdominios. La norma vigente, **RFC 9989** (mayo de 2026), suprime **pct** (porcentaje de mensajes), **rf** y **ri**, y añade **t** (`t=y`, modo de prueba: pide aplicar la política un grado más suave), **np** (subdominios que no existen) y **psd**. En test o registros antiguos aún verás `pct=50`.
+Ejercicio: un boletín lo envía un proveedor con sobre `rebotes@proveedor.com` y cabecera `noticias@organismo.es`. SPF pasa para proveedor.com, pero **no está alineado**. Si DKIM firma con d=organismo.es, está alineado y **DMARC pasa**. Si firma con d=proveedor.com, **falla**.
+Implantar por etapas: inventariar quién envía, publicar `p=none`, leer informes durante semanas, corregir, pasar a cuarentena y después a rechazo. Los dominios que **no envían correo** también se protegen: `v=spf1 -all` y `p=reject`.
+**ARC** conserva los resultados originales cuando un intermediario reenvía. **BIMI** muestra el logotipo si DMARC está en cuarentena o rechazo.
+# Formato del mensaje y MIME
+Cabeceras: From, To, Cc, Subject, Date, **Message-ID** (identificador único), **In-Reply-To** y **References** (hilos), **Reply-To**, Received y Return-Path.
+Tipos **MIME**: `text/plain`, `text/html`, `multipart/mixed` (con adjuntos), `multipart/alternative` (el mismo contenido en varios formatos), `multipart/related` (HTML con imágenes incrustadas) y `multipart/signed`.
+**Base64** convierte cada **3 bytes en 4 caracteres**: aumenta un **33 %**. Un adjunto de 18 MB ocupa unos 24; con límite de 20, se rechaza. **Quoted-printable** es mejor para texto con pocos acentos.
+# Leer el buzón: IMAP y POP3
+IMAP tiene **estados**: no autenticado, autenticado, seleccionado y cierre. Órdenes etiquetadas: LOGIN, SELECT, FETCH, SEARCH, STORE (marcas), **IDLE** (recibir avisos sin preguntar). Marcas: Seen, Answered, Flagged, Deleted, Draft. **Deleted** solo marca; **EXPUNGE** borra de verdad.
+POP3: USER, PASS, STAT, LIST, RETR, DELE y QUIT. Los borrados se aplican al **cerrar** la sesión.
+Protocolos propietarios: MAPI sobre HTTP y ActiveSync. **JMAP** es una alternativa abierta y moderna basada en JSON.
+# Filtrar correo no deseado
+Orden habitual: reputación de la IP y listas negras (**DNSBL**), comprobaciones de SPF, DKIM y DMARC, antivirus, análisis de contenido con filtros **bayesianos** y aprendizaje automático, apertura de adjuntos en **entorno aislado** y reescritura de enlaces para comprobarlos al pulsar.
+Un **falso positivo** en la Administración puede significar perder una comunicación importante: hay que ofrecer cuarentena consultable. Un filtro con sensibilidad del 99 % y 0,1 % de falsos positivos, sobre 100.000 mensajes con 60 % de basura: detecta 59.400, deja pasar **600** y retiene por error 0,1 % de 40.000, **40 legítimos**.
+# LDAP: escribir filtros
+La notación es **prefija**: el operador va delante.
+- `(&(objectClass=person)(l=Valencia))`: personas **y** en Valencia.
+- `(|(uid=ana)(mail=ana@*))`: una u otra. `(!(departamento=TIC))`: negación.
+- `(&(objectClass=user)(!(userAccountControl:1.2.840.113556.1.4.803:=2)))`: usuarios de Active Directory **no deshabilitados**.
+Un nombre: `uid=ana,ou=personas,dc=organismo,dc=es`. El **RDN** es `uid=ana`; el resto, su posición. Se lee de lo concreto a lo general, igual que un dominio.
+Operaciones: bind, search, compare, add, delete, modify, **modify DN**, abandon, extended y unbind. **Unbind** cierra la conexión, no es lo contrario exacto de bind. Un bind con nombre y contraseña **vacía** puede considerarse anónimo y aceptarse: la aplicación debe rechazar contraseñas vacías.
+**Esquema**: clases **estructurales** (una entrada tiene una cadena de ellas), **auxiliares** y **abstractas**. Atributos **MUST** (obligatorios) y **MAY** (opcionales). `inetOrgPerson` exige `cn` y `sn`.
+# Active Directory con detalle
+**Bosque** (límite de seguridad), **árbol** (espacio de nombres contiguo), **dominio** y **unidad organizativa** (delegar y aplicar directivas). El **catálogo global** contiene una copia parcial de todo el bosque.
+Cinco roles **FSMO**: maestro de **esquema** y de **nombres de dominio**, únicos por **bosque**; emulador de **PDC**, maestro **RID** y de **infraestructura**, uno por **dominio**. El emulador de PDC es la referencia de hora, esencial para Kerberos.
+Orden de aplicación de directivas: **local, sitio, dominio y unidad organizativa**. Gana la última, salvo que se **exija** una superior.
+Grupos: **global** (miembros del propio dominio), **universal** (de todo el bosque) y **de dominio local** (para dar permisos). Regla **AGDLP**: cuentas en globales, globales en locales, permisos a los locales.
+# Mensajería y colaboración propias
+**XMPP**: XML, federado, extensible. **Matrix**: replicación de la conversación entre servidores y cifrado de extremo a extremo; varios gobiernos europeos lo usan como base. **SIP** señaliza llamadas y **RTP** transporta el audio; **WebRTC** lo lleva al navegador, con **STUN** para averiguar la dirección pública y **TURN** para retransmitir si no hay conexión directa.
+Criterios públicos: dónde están los datos, si se conserva lo necesario para transparencia y archivo, control de invitados, y **no tramitar** por mensajería lo que debe constar en el expediente.
+> 4xx se reintenta; 5xx se devuelve.
+> SPF mira el sobre; DMARC exige alineación con la cabecera visible.
+> Un solo registro SPF por dominio.
+> Base64 aumenta un 33 %.
+> Dos roles FSMO son del bosque y tres, de cada dominio.
+> Bind con contraseña vacía puede ser anónimo.
+@@ appsec
+# OWASP Top 10: la lista completa de 2021
+- **A01** Pérdida de control de acceso. **A02** Fallos criptográficos. **A03** Inyección, que incluye XSS.
+- **A04** Diseño inseguro. **A05** Configuración de seguridad incorrecta, que incluye XXE.
+- **A06** Componentes vulnerables y desactualizados. **A07** Fallos de identificación y autenticación.
+- **A08** Fallos de integridad del software y los datos, que incluye deserialización insegura.
+- **A09** Fallos de registro y monitorización. **A10** Falsificación de peticiones del lado del servidor (**SSRF**).
+# OWASP Top 10: la lista de 2025, la vigente
+- **A01** Control de acceso roto, que ahora incluye SSRF. **A02** Configuración de seguridad incorrecta.
+- **A03** Fallos de la **cadena de suministro** del software. **A04** Fallos criptográficos.
+- **A05** Inyección. **A06** Diseño inseguro. **A07** Fallos de autenticación.
+- **A08** Fallos de integridad del software o de los datos. **A09** Fallos de registro y **alerta**.
+- **A10** Tratamiento incorrecto de **condiciones excepcionales**.
+Respecto a 2021, mantiene en primer lugar el control de acceso, sube la configuración incorrecta, amplía los componentes vulnerables a **fallos de la cadena de suministro**, integra SSRF en control de acceso y añade el **tratamiento incorrecto de condiciones excepcionales**. Fíjate en la edición que cita la pregunta.
+Hay listas propias para **API** (2023, encabezada por la autorización defectuosa a nivel de objeto) y para aplicaciones con **modelos de lenguaje**, donde el primer riesgo es la **inyección de instrucciones**.
+# Inyección, más allá del SQL
+La causa es siempre la misma: **mezclar datos con instrucciones**. La defensa principal es separarlos.
+- **SQL**: tipos en banda (el resultado se ve), **ciega booleana** (la página cambia según verdadero o falso), **ciega temporal** (se deduce por la demora) y fuera de banda. Los procedimientos almacenados **no protegen** si concatenan texto dentro.
+- **Órdenes del sistema**: no llamar al intérprete; usar funciones de biblioteca con lista de argumentos.
+- **NoSQL**: enviar un objeto donde se esperaba un texto. Validar el tipo.
+- **LDAP, XPath, plantillas del servidor y cabeceras**: cada una con su escape.
+No se pueden parametrizar **nombres de tabla o columna**: si el usuario elige el orden, se compara con una **lista permitida**.
+La validación de entrada ayuda, pero no sustituye a la parametrización. Validar es comprobar el **formato esperado** con lista permitida; eliminar «palabras peligrosas» se elude con facilidad y rompe datos legítimos, como el apellido O'Donnell.
+# XSS: el contexto manda
+El escape depende de **dónde** se inserta el dato:
+- En texto HTML: convertir `<`, `>`, `&` y comillas.
+- En un atributo: además, siempre entre comillas.
+- En JavaScript: serializar como JSON seguro; mejor, leerlo de un atributo `data-`.
+- En una dirección: codificar y comprobar el **esquema**, porque `javascript:` es peligroso.
+Para HTML con formato escrito por usuarios se usa un **saneador** probado, no expresiones regulares. En el navegador, `textContent` en lugar de `innerHTML`.
+**CSP** eficaz: `default-src 'self'; script-src 'nonce-aleatorio' 'strict-dynamic'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'`. El **nonce** cambia en cada respuesta. `'unsafe-inline'` en los guiones anula gran parte de la protección. Se prueba antes en modo **solo informe**.
+# CSRF, CORS y la política del mismo origen
+Un **origen** es **esquema, host y puerto**. `https://sede.es` y `https://sede.es:8443` son distintos; la ruta no cuenta. La política impide **leer** respuestas de otro origen, pero no impide **enviar** peticiones: por eso existe CSRF.
+**CSRF** funciona porque el navegador añade las cookies. Defensas: testigo **sincronizado** con la sesión, cookie **SameSite** (Strict, Lax o None con Secure) y comprobar Origin. Una API que recibe el testigo en la cabecera **Authorization** no es vulnerable de esa forma.
+**CORS** permite a un servidor autorizar la lectura desde otros orígenes. Las peticiones no simples llevan una **comprobación previa** con OPTIONS. `Access-Control-Allow-Origin: *` **no se puede** combinar con credenciales. Devolver el origen recibido sin comprobarlo equivale a abrirlo a todos. CORS **no es un control de acceso**: no afecta a quien llama sin navegador.
+# Autenticación y sesiones
+- Contraseñas con **Argon2id**, scrypt o bcrypt, y **sal** distinta para cada una. La **pimienta** es un secreto común guardado fuera de la base de datos. Un resumen rápido como SHA-256 permite probar miles de millones por segundo.
+- Mensaje único: «usuario o contraseña incorrectos». También el **tiempo de respuesta** puede revelar si la cuenta existe.
+- **Relleno de credenciales**: probar claves filtradas de otros sitios. Se frena con segundo factor, límites por cuenta y por IP, y comprobación frente a listas de filtradas.
+- Cookie de sesión: identificador aleatorio de al menos **128 bits**, `HttpOnly`, `Secure`, `SameSite` y prefijo `__Host-`. Caducidad por inactividad y **absoluta**.
+- Recuperación: enlace de un solo uso, breve, que no confirma si la dirección está registrada.
+# Criptografía en la aplicación
+Datos en tránsito: **TLS 1.3** o 1.2 con cifrados autenticados y secreto perfecto hacia adelante. En reposo: **AES-256-GCM**, con **vector de inicialización que nunca se repite** para la misma clave: repetirlo en GCM rompe la seguridad. ECB deja ver patrones.
+Las claves no van en el código ni en el repositorio: se guardan en un **gestor de secretos** o **HSM**, se rotan y se registran sus usos. Si una clave se subió al repositorio, borrar el archivo **no basta**, porque queda en el historial: hay que **revocarla**.
+No diseñar algoritmos propios. Para aleatorios de seguridad, el generador criptográfico del sistema.
+# SSRF, XXE y carga de archivos
+**SSRF**: la aplicación pide una dirección que elige el usuario y llega a la red interna o al servicio de **metadatos** de la nube, que puede entregar credenciales. Defensa: lista permitida de destinos, resolver y comprobar la IP, no seguir redirecciones, red de salida restringida.
+**XXE**: el analizador XML resuelve entidades externas. Defensa: desactivar **DTD** y entidades. Relacionado: la «bomba» de expansión de entidades, que agota memoria.
+**Archivos**: tipo real, tamaño, nombre generado, almacenamiento separado, dominio distinto para descargarlos, `Content-Disposition: attachment` y `X-Content-Type-Options: nosniff`. Un **ZIP** pequeño puede expandirse a muchos gigabytes, y sus rutas pueden contener `../`.
+# Puntuar con CVSS
+**CVSS 3.1**, de 0 a 10: **baja** 0,1-3,9; **media** 4,0-6,9; **alta** 7,0-8,9; **crítica** 9,0-10. Métricas base: vector de ataque, complejidad, privilegios, interacción del usuario, **alcance** e impacto en confidencialidad, integridad y disponibilidad. **CVSS 4.0** sustituye el alcance por impactos en el sistema vulnerable y en los posteriores, y añade requisitos del ataque.
+La puntuación base mide **gravedad, no riesgo**. Ejercicio de prioridad:
+- Vulnerabilidad A: 9,8, en un servidor aislado, sin explotación conocida.
+- Vulnerabilidad B: 7,5, en la sede pública, incluida en el catálogo de **explotadas (KEV)**.
+Primero, **B**.
+# Pruebas y puertas de calidad
+En la cadena de integración: secretos y SAST en cada cambio; **SCA** en cada compilación; análisis de imágenes y de infraestructura como código; DAST en preproducción; **prueba de intrusión** antes de publicar y tras cambios importantes. Las de caja **negra** no parten de información; las de caja **blanca**, de todo; las **grises**, de parte.
+Una puerta razonable: no se despliega con vulnerabilidades críticas o altas **nuevas**. Las aceptadas tienen responsable, motivo y **fecha de caducidad**. Bloquear por todo lo antiguo desde el primer día lleva a desactivar la herramienta.
+**Divulgación coordinada**: archivo `security.txt` en `/.well-known/` con un contacto, plazo acordado y agradecimiento a quien avisa.
+> Inyección: datos mezclados con instrucciones. Solución: parametrizar.
+> Los nombres de columna no se parametrizan: lista permitida.
+> CORS relaja la política del mismo origen; no protege la API.
+> Repetir el vector en AES-GCM rompe el cifrado.
+> CVSS mide gravedad, no riesgo.
+> Una clave subida al repositorio se revoca.
+@@ iam
+# Autenticar: factores y niveles
+Dos elementos del **mismo tipo** no son doble factor: contraseña y PIN son ambos «algo que sabes».
+- **SMS**: mejor que nada, pero vulnerable al **duplicado de SIM** y a la redirección. **TOTP**: código que cambia cada 30 segundos, calculado con un secreto compartido y la hora. **HOTP** usa un contador.
+- **Aviso en el móvil**: cómodo; expuesto a la **fatiga**, enviar avisos hasta que alguien acepta. Se mitiga pidiendo introducir un número que aparece en la pantalla.
+- **FIDO2**: par de claves **por sitio**. La clave privada no sale del dispositivo. El navegador incluye el **dominio** en la firma, así que en una web falsa no sirve: es **resistente a la suplantación**. TOTP y SMS no lo son, porque el usuario puede teclear el código en la página falsa.
+- **Claves de acceso** (*passkeys*): credenciales FIDO, sincronizadas entre dispositivos o ligadas a uno. Las segundas dan más garantía.
+**eIDAS** define niveles **bajo, sustancial y alto**. **NIST SP 800-63** separa garantía de identidad (IAL), de autenticación (AAL) y de federación (FAL). La biometría es un factor, pero no un secreto: no se puede cambiar si se filtra.
+# Kerberos con todos los mensajes
+Participan cliente, **KDC** (con el AS y el TGS) y servicio.
+- **AS-REQ y AS-REP**: el cliente demuestra que conoce su clave y recibe el **TGT**, cifrado con la clave del KDC, y una clave de sesión.
+- **TGS-REQ y TGS-REP**: presenta el TGT y pide un ticket para un servicio, identificado por su **SPN**.
+- **AP-REQ y AP-REP**: entrega el ticket al servicio, que lo descifra con su propia clave. El servicio puede autenticarse a su vez: **autenticación mutua**.
+La contraseña **no viaja** por la red. El reloj debe coincidir, con tolerancia habitual de **5 minutos**. Ticket predeterminado en Active Directory: **10 horas**, renovable 7 días.
+Ataques: **Kerberoasting** (pedir tickets de servicio y romper su clave sin conexión: se evita con claves largas y cuentas de servicio administradas), **pase del ticket**, **ticket dorado** (con la clave de la cuenta krbtgt; obliga a cambiarla **dos veces**) y **ticket plateado** (con la de un servicio).
+# SAML, con los mensajes delante
+Flujo iniciado por el **SP**: la aplicación redirige al IdP con una **AuthnRequest**; la persona se identifica; el IdP devuelve por el navegador una **Response** con una **aserción firmada**; el SP la valida en su **ACS** y abre sesión.
+Tres tipos de declaración: **autenticación**, **atributos** y **decisión de autorización**. Comprobaciones obligatorias: firma, emisor, **audiencia**, vigencia, destinatario, **InResponseTo** e identificador no repetido.
+Enlaces: **HTTP Redirect** (petición), **HTTP POST** (respuesta), **Artifact** (se pasa una referencia y se recoge por canal directo). El **envoltorio de firma XML** es un ataque clásico: se añade una aserción falsa junto a la auténtica firmada; se evita procesando **solo el elemento firmado**.
+# OAuth 2.0 y OpenID Connect, paso a paso
+Roles: **propietario del recurso**, **cliente**, **servidor de autorización** y **servidor de recursos**.
+- El cliente genera `code_verifier` aleatorio y envía su resumen, `code_challenge`, junto con `state`, `nonce`, `scope` y `redirect_uri`.
+- La persona se identifica y consiente. El servidor devuelve un **código** de un solo uso.
+- El cliente lo canjea presentando el `code_verifier`. Recibe token de acceso, de refresco e **ID token**.
+Para qué sirve cada parámetro: **state** evita CSRF en la vuelta; **nonce** liga el ID token a la petición; **PKCE** impide usar un código robado; **scope** limita permisos; **aud** indica para quién es el token.
+**OAuth 2.1**, todavía un **borrador** del IETF a finales de 2026, consolida las buenas prácticas: PKCE siempre, sin flujo implícito ni contraseña directa, y coincidencia exacta de la dirección de retorno.
+Concesiones: código de autorización, credenciales de cliente (máquina a máquina), **dispositivo** (televisores) y refresco. **Intercambio de tokens**: un servicio obtiene otro para llamar en nombre del usuario.
+Token **opaco**: hay que preguntar al servidor (introspección), se revoca al instante. **JWT**: se valida localmente, difícil de revocar antes de caducar. Solución habitual: acceso de **5 a 15 minutos** y refresco rotatorio.
+# Autorizar: de RBAC a políticas
+**RBAC** según NIST: básico, **jerárquico**, con **restricciones** (separación estática: no se pueden tener dos roles; dinámica: no a la vez) y simétrico.
+**ABAC** decide con atributos de sujeto, recurso, acción y entorno. Componentes de **XACML**: **PEP** (aplica), **PDP** (decide), **PAP** (administra), **PIP** (aporta información). **ReBAC** se basa en relaciones: «puede ver el expediente quien pertenece a la unidad que lo tramita».
+Ejercicio: 40 unidades con 5 funciones y tres niveles de confidencialidad. Con RBAC puro, hasta **600 roles**. Con 5 roles y dos atributos, unidad y nivel, bastan **5 roles y una regla**.
+**Bell-LaPadula** protege la confidencialidad: no leer hacia arriba, no escribir hacia abajo. **Biba** protege la integridad: al revés. **Muralla china**: evita conflictos de interés según lo ya consultado.
+# Gobierno de identidades
+Fuente autorizada: recursos humanos. **Alta**: cuenta y permisos básicos automáticos según el puesto. **Movimiento**: se añaden los nuevos y se **retiran los anteriores**; si no, se acumulan. **Baja**: desactivación inmediata, revocar sesiones y tokens, y conservar lo exigido.
+- **Recertificación**: cada responsable confirma los permisos de su equipo; más a menudo para los críticos.
+- **Cuentas huérfanas**: sin titular. **Cuentas de servicio**: con responsable, sin uso interactivo y con rotación automática.
+- **PAM**: bóveda, elevación **temporal**, sesión grabada, aprobación por otra persona.
+- **Cuentas de emergencia**: dos como mínimo, fuera de la federación, con claves custodiadas y alarma al usarse. Sin ellas, un fallo del proveedor de identidad deja fuera a los propios administradores.
+En el ENS: **op.acc** agrupa identificación, requisitos de acceso, segregación, gestión de derechos y mecanismos de autenticación para usuarios externos y de la organización.
+# VPN y acceso remoto con detalle
+**IPsec**: **AH** (protocolo 51) da integridad y autenticación, sin cifrar, e incompatible con NAT; **ESP** (protocolo 50) añade confidencialidad. Modo **transporte**: protege el contenido, entre equipos. Modo **túnel**: encapsula el paquete entero, entre sedes. **IKEv2**, por UDP **500** y **4500** con NAT, negocia las asociaciones de seguridad.
+**TLS**: funciona por 443 y atraviesa casi cualquier red. **WireGuard**: pocas líneas de código, UDP, claves fijas y cifrados modernos.
+**Túnel dividido**: solo lo corporativo va por la VPN. Ahorra ancho de banda; a cambio, el equipo está a la vez en dos redes. Ejercicio: 800 personas con 1,5 Mb/s de media y túnel completo son **1,2 Gb/s**. Sacando las videollamadas del túnel puede bajar a la mitad.
+**ZTNA** da acceso a **aplicaciones** concretas, no a la red, y evalúa identidad, estado del equipo y contexto **en cada petición**.
+# Teletrabajo: del derecho a la técnica
+- **Equipo** corporativo cifrado, gestionado y con **EDR**. Si es personal, escritorio virtual sin copia de archivos.
+- **Conexión** con doble factor resistente a la suplantación.
+- **Impresión y papel**: norma clara sobre expedientes en casa.
+- **Soporte**: verificar la identidad de quien llama antes de restablecer una clave; es una vía de ataque frecuente.
+- **Control**: la supervisión debe ser proporcionada e informada (artículos 87 a 91 de la **LO 3/2018**), con derecho a la **desconexión digital**.
+> FIDO2 resiste la suplantación; SMS y TOTP, no.
+> state evita CSRF; nonce liga el ID token; PKCE protege el código.
+> AH no cifra y no convive con NAT; ESP, sí cifra.
+> Bell-LaPadula: confidencialidad. Biba: integridad.
+> Ticket dorado: cambiar krbtgt dos veces.
+> En un cambio de puesto también se retiran permisos.
+@@ itil
+# ITIL 4: las 34 prácticas, por grupos
+- **14 de gestión general**: estrategia, cartera, arquitectura, financiera de servicios, personas y talento, mejora continua, medición e informes, riesgos, seguridad de la información, conocimiento, cambio organizativo, proyectos, relaciones y proveedores.
+- **17 de gestión de servicios**: análisis de negocio, catálogo, diseño, nivel de servicio, disponibilidad, capacidad y rendimiento, continuidad, monitorización y eventos, centro de servicios, incidentes, peticiones, problemas, versiones, **habilitación de cambios**, validación y pruebas, configuración y activos de TI.
+- **3 de gestión técnica**: despliegue, infraestructura y plataformas, y desarrollo y gestión de software.
+Suma: 14 + 17 + 3 = **34**. En la versión 3 se hablaba de **procesos y funciones**; en la 4, de **prácticas**, que incluyen personas, información y proveedores además de procesos. Las funciones de la 3 eran cuatro: centro de servicios, gestión técnica, de operaciones y de aplicaciones.
+Los **siete principios guía**: enfocarse en el valor; empezar donde se está; progresar iterativamente con retroalimentación; colaborar y promover la visibilidad; pensar y trabajar de forma holística; mantenerlo sencillo y práctico; optimizar y automatizar.
+Las seis actividades de la **cadena de valor**: planificar, mejorar, involucrar, diseño y transición, obtener o construir, y entregar y dar soporte. No es una secuencia fija: cada **flujo de valor** las combina a su manera.
+Las **cuatro dimensiones**: organizaciones y personas; información y tecnología; socios y proveedores; flujos de valor y procesos.
+**Utilidad y garantía**: utilidad es que sirva para el propósito, «lo que hace»; garantía, que funcione cuando se necesita, «cómo lo hace». Un servicio crea valor solo si tiene **ambas**.
+# Incidente, problema, cambio: distinguir en la práctica
+- «No puedo entrar en la sede»: **incidente**.
+- «Quiero acceso a la carpeta de contratación»: **petición**.
+- «Todos los lunes a las 9 se cae la firma»: varios incidentes y un **problema**.
+- «Sabemos que falla por el certificado intermedio; mientras, usar otro navegador»: **error conocido** con **solución temporal**.
+- «Renovar el certificado»: **cambio estándar**, si está preautorizado.
+- «El disco supera el 85 %»: **evento** de aviso, que puede originar un incidente o no.
+- «Migrar la base de datos»: **cambio normal**, con evaluación y autorización.
+- «Parar el servidor ahora por un ataque»: **cambio de emergencia**, documentado después.
+La gestión de problemas tiene tres fases: **identificación, control y control de errores**. **Reactiva**, tras incidentes; **proactiva**, analizando tendencias. Un problema puede seguir **abierto** aunque el incidente esté cerrado.
+Técnicas de análisis: **cinco porqués**, diagrama de **Ishikawa**, **Pareto**, línea temporal, análisis de árbol de fallos y Kepner-Tregoe.
+Ejemplo de Pareto: 400 incidentes; 180 por contraseñas, 120 por impresión, 40 por VPN y 60 repartidos en otras doce causas. Las dos primeras suman 300, el **75 %**. Un autoservicio de contraseñas elimina casi la mitad del trabajo.
+# Gestión de la configuración
+La **CMDB** guarda elementos de configuración y sus **relaciones**. No es un inventario: el inventario dice qué hay; la CMDB, **qué depende de qué**. Sirve para estimar el impacto de un cambio y acelerar el diagnóstico.
+- **Alcance**: empezar por los servicios críticos. Registrar cada ratón la hace inmantenible.
+- **Descubrimiento automático** y conciliación periódica. Una **línea base** es la foto aprobada contra la que comparar.
+- Indicador: porcentaje de elementos comprobados que coinciden con la realidad.
+**Gestión de activos** mira el ciclo económico y de licencias. Se solapa, pero su fin es otro.
+# Habilitar cambios sin frenarlos
+Cada cambio lleva: motivo, riesgo, plan, **vuelta atrás**, pruebas, ventana y responsable. La **autoridad de cambio** depende del riesgo: automática para los estándar, el equipo para los menores, un comité para los de gran impacto.
+Un comité semanal que revisa todo suele retrasar sin reducir fallos. El programa de investigación **DORA** mide: **frecuencia de despliegue, tiempo de entrega de un cambio, tasa de cambios fallidos y tiempo de recuperación**. Sus informes indican que cambios pequeños y frecuentes, con pruebas automáticas, mejoran velocidad y estabilidad **a la vez**.
+No confundir ese DORA con el **Reglamento DORA** europeo de resiliencia financiera.
+**Versión** (*release*) y **despliegue** son distintos: se puede desplegar código desactivado y publicarlo después con un **interruptor de función**.
+# Calcular niveles de servicio
+- **SLI**: medida real. **SLO**: objetivo. **SLA**: compromiso con consecuencias. El SLO interno debe ser **más exigente** que el SLA.
+Ejercicio 1. SLA del 99,5 % mensual en horario de 8 a 20 h, 22 días: 264 horas. Caída máxima: 0,5 % de 264 = **1,32 horas**. Un corte de noche no computa.
+Ejercicio 2. SLO de 99,9 % en 30 días: presupuesto de **43,2 minutos**. Un incidente de 30 minutos consume el **69 %**. Si la **tasa de consumo** es 10, se agotará en 3 días: aviso urgente.
+Ejercicio 3. De 1.200 incidentes, 1.080 se resuelven en plazo: **90 %**. Con objetivo del 92 %, incumplido por 24.
+**Efecto sandía**: verde por fuera y rojo por dentro. Todos los indicadores se cumplen y los usuarios están descontentos, porque se mide el servidor y no el trámite completo.
+# Dimensionar el centro de servicios
+Carga en **Erlang** = llamadas por hora × duración en horas. Con 60 llamadas por hora de 6 minutos: 60 × 0,1 = **6 Erlang**. Hacen falta **más de 6** personas; con 8, la espera es razonable; con 6, la cola crece sin límite.
+Indicadores: resolución en primer contacto, tiempo de espera, abandono, reaperturas, satisfacción y **coste por contacto**. Premiar solo la rapidez hace que se cierren casos sin resolver.
+Niveles de soporte: **0**, autoservicio; **1**, primera atención; **2**, técnicos; **3**, especialistas o desarrollo; proveedor. En el modelo **colaborativo** (*swarming*), los expertos se incorporan al caso en lugar de pasarlo de cola en cola.
+# COBIT 2019 a fondo
+Seis principios del **sistema de gobierno**: aportar valor, enfoque holístico, dinámico, gobierno distinto de gestión, adaptado a la empresa y de extremo a extremo. Tres del **marco**: basado en modelo conceptual, abierto y flexible, y alineado con normas.
+**40 objetivos**: **EDM** 5, **APO** 14, **BAI** 11, **DSS** 6 y **MEA** 4. Solo EDM es de **gobierno**; los otros cuatro dominios, de **gestión**.
+**Siete componentes**: procesos; estructuras organizativas; principios, políticas y marcos; información; cultura, ética y comportamiento; personas, habilidades y competencias; servicios, infraestructura y aplicaciones.
+**Cascada de metas**: necesidades de las partes interesadas, metas empresariales, metas de alineamiento, objetivos de gobierno y gestión. **Once factores de diseño** ajustan el sistema: estrategia, metas, perfil de riesgo, problemas de TI, amenazas, cumplimiento, papel de TI, modelo de suministro, métodos, adopción de tecnología y tamaño.
+La capacidad de los procesos se mide de **0 a 5**, según CMMI, y la madurez, por áreas de enfoque.
+# ISO/IEC 20000-1:2018 en breve
+Sigue la **estructura armonizada** de las normas de gestión: contexto, liderazgo, planificación, apoyo, operación, evaluación y mejora. La operación cubre cartera, relaciones, oferta y demanda, diseño y transición, resolución y aseguramiento. La **parte 2** es guía, no certificable. Se certifica el **sistema de gestión** de un alcance concreto, no un producto ni a una persona.
+Combinar: **COBIT** dice qué gobernar; **ITIL**, cómo gestionar servicios; **ISO 20000**, requisitos certificables; **ISO 27001**, seguridad; **SRE y DevOps**, ingeniería y cultura para lograrlo.
+> 34 prácticas: 14 generales, 17 de servicio y 3 técnicas.
+> Utilidad es lo que hace; garantía, cómo lo hace.
+> El problema puede seguir abierto con el incidente cerrado.
+> COBIT: EDM gobierna; APO, BAI, DSS y MEA gestionan.
+> El SLO interno es más exigente que el SLA.
+@@ contin
+# Los tiempos sobre una línea
+Imagina la caída a las 10:00. Última copia válida, 07:00. Sistemas restaurados, 14:00. Datos verificados y servicio en marcha, 16:00.
+- Pérdida real de datos: **3 horas**, que se comparan con el **RPO**.
+- Recuperación técnica: **4 horas**, que se comparan con el **RTO**.
+- Trabajo de comprobación: **2 horas**, el **WRT**.
+- Interrupción total: **6 horas**, que deben ser menores que el **MTPD**.
+Con RPO de 4 horas, RTO de 4 y MTPD de 8, el incidente está dentro de los objetivos. Con RPO de 1 hora, la copia cada 4 horas **no podía** cumplirlo: en el peor caso se pierde lo hecho desde la última copia **terminada**, no desde que empezó.
+Si una copia empieza cada 4 horas y tarda 1 en completarse, la pérdida máxima es de **5 horas**.
+# Hacer un análisis de impacto
+Para cada proceso se valora el daño a distintas duraciones: 1 hora, 4, 24, 3 días y una semana. Dimensiones: ciudadanía, legal, económica, reputación y seguridad de las personas. El **MTPD** es el momento en que el daño pasa a ser inaceptable.
+Ejemplo de un organismo:
+- Registro electrónico: MTPD **8 horas**; si vence un plazo, se amplía.
+- Nómina: MTPD **5 días**, salvo la semana de pago, en que es de **1**. La criticidad cambia con el **calendario**.
+- Web informativa: MTPD 3 días, pero en una emergencia pasa a ser crítica.
+- Correo: MTPD 1 día.
+**Dependencias**: el registro necesita identidad, firma, sellado de tiempo, base de datos, red y DNS. El orden de recuperación empieza por lo **común**: red, DNS, directorio, base de datos y después aplicaciones. Un servicio no puede tener un RTO **menor** que el de aquello de lo que depende.
+Preguntas para la entrevista: ¿qué harías sin el sistema el primer día?, ¿hay procedimiento en papel?, ¿quién más lo sabe hacer?, ¿en qué fechas sería peor?
+# Riesgos y continuidad
+El análisis de riesgos pregunta **qué puede pasar y con qué probabilidad**; el de impacto, **cuánto duele que falte**, sea cual sea la causa. Se necesitan los dos.
+Cálculo cuantitativo: **SLE** = valor del activo × factor de exposición. **ALE** = SLE × **ARO**, ocurrencias al año.
+Ejercicio: sala valorada en 400.000 euros, una inundación dañaría el 60 % y se espera una cada 20 años. SLE = 240.000. ALE = 240.000 × 0,05 = **12.000 euros al año**. Una medida de 5.000 anuales que reduce el riesgo a la cuarta parte deja un ALE de 3.000: ahorra 9.000 y cuesta 5.000. **Compensa**, con 4.000 de beneficio.
+El cálculo no refleja daños a personas ni pérdida de confianza: es una ayuda, no una sentencia.
+# Elegir replicación
+- **Síncrona**: se confirma cuando está en ambos sitios. RPO **cero**. La latencia limita la distancia: la luz en fibra recorre unos 200 km por milisegundo, así que a 100 km se añade **1 ms** de ida y vuelta por escritura, más los equipos.
+- **Asíncrona**: se confirma en local. RPO de segundos o minutos, sin límite de distancia.
+- **Semisíncrona**: confirma cuando la réplica ha recibido el registro, sin esperar a que lo aplique.
+Ancho de banda para replicar: 300 GB de cambios al día, en 10 horas de actividad: 300 × 8.000 / 36.000 = **unos 67 Mb/s** de media. Con picos del triple, hacen falta **200**.
+Modelos en la nube, de menor a mayor coste: **copia y restauración**, **luz piloto** (solo los datos replicados y lo mínimo encendido), **espera activa reducida** y **varios sitios activos**.
+# Centros de datos: niveles
+**Uptime Institute**: **Tier I**, capacidad básica, 99,671 %; **Tier II**, componentes redundantes, 99,741 %; **Tier III**, mantenible **sin parar**, 99,982 %, 1,6 horas al año; **Tier IV**, tolerante a fallos, 99,995 %, 26 minutos. Los porcentajes se citan mucho, aunque la clasificación se basa en la **topología**. La **EN 50600** es la norma europea y la **TIA-942**, la estadounidense.
+**N+1**: un equipo de reserva. **2N**: todo duplicado. **2N+1**: duplicado y uno más. El **SAI** cubre los minutos hasta que arranca el **grupo electrógeno**. Un grupo que nunca se prueba **con carga** no es una garantía.
+Extinción con gas, detección precoz, pasillos frío y caliente, y **PUE** = energía total / energía de los equipos. Con 500 kW y 350 de equipos: **1,43**.
+# Copias con números
+Datos: 10 TB, cambio diario del 3 %, copia completa semanal e incremental diaria, retención de 4 semanas. Por semana: 10 + 6 × 0,3 = **11,8 TB**. Cuatro semanas: **47,2 TB**. Con reducción de 3 a 1: unos **16**.
+Tiempo de restauración: 10 TB a 500 MB/s son 20.000 segundos, **5,6 horas**, sin contar las incrementales. Si el RTO es de 4, hace falta otra técnica, como réplica o instantáneas.
+- **Instantánea**: inmediata, pero en el **mismo sistema** de almacenamiento. No es copia por sí sola.
+- **Sintética completa**: se construye a partir de la anterior y las incrementales, sin leer el origen.
+- **Abuelo, padre, hijo**: rotación diaria, semanal y mensual.
+- **Consistencia**: ante fallo (como si se fuera la luz) o **de aplicación** (la base de datos vacía sus cambios antes). Con base de datos, además, **registros de transacciones** para volver a un minuto exacto.
+**3-2-1-1-0**: tres copias, dos soportes, una fuera, una desconectada o inmutable y **cero errores** en la verificación.
+# Recuperarse de un ransomware
+Es distinto de un incendio: el atacante puede llevar **semanas** dentro y las copias recientes pueden contenerlo.
+- **Aislar** sin apagar, para conservar la memoria como prueba. Avisar al CCN-CERT y, si hay datos personales, a la AEPD en 72 horas.
+- **Averiguar la entrada** antes de restaurar: si no, volverán.
+- **Reconstruir la identidad** en primer lugar, con cuentas y claves nuevas.
+- **Restaurar en una red limpia**, analizar y pasar a producción por orden de criticidad.
+- **Comunicar** con hechos: qué funciona, qué no y cuándo habrá noticias.
+Trampa: conmutar al centro de respaldo **no sirve** si la réplica ha copiado también los archivos cifrados. Por eso réplica e inmutabilidad cubren riesgos distintos.
+# Escribir el plan para que se use
+Un plan útil cabe en pocas páginas por escenario y responde: ¿quién lo activa?, ¿con qué criterio?, ¿a quién se llama?, ¿qué se hace primero?, ¿cómo se comprueba?, ¿cómo se vuelve? Debe estar **disponible sin los sistemas que protege**: copia fuera de línea y en papel, con teléfonos actualizados.
+Matriz **RACI**: quien **hace**, quien **responde** (uno solo), a quien se **consulta** y a quien se **informa**.
+Se revisa cada año y tras cada cambio importante, incidente o prueba. Suplentes para todos los papeles: la persona clave puede ser la que no está.
+# Calendario de pruebas
+- Trimestral: restaurar una muestra al azar y medir el tiempo.
+- Semestral: ejercicio en mesa con un escenario distinto e incorporando a dirección y comunicación.
+- Anual: conmutación real de un servicio crítico, con vuelta.
+- Tras cada prueba: acta con desviaciones, responsables y fechas. Una prueba en la que todo sale bien y nadie aprende suele estar mal planteada.
+Relación con normas: **ISO 22301** (requisitos, certificable), **22313** (guía), **22317** (análisis de impacto), **ISO/IEC 27031** (preparación de las TIC). En el ENS, el plan de continuidad se exige según el nivel de **disponibilidad**; las copias, desde niveles inferiores.
+> La pérdida máxima incluye lo que tarda la copia en completarse.
+> Ningún servicio se recupera antes que aquello de lo que depende.
+> ALE = SLE × ARO.
+> Una instantánea en el mismo almacenamiento no es una copia.
+> La réplica también replica el cifrado del ransomware.
+> Tier III: se mantiene sin parar. Tier IV: tolera fallos.

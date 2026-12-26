@@ -1,0 +1,350 @@
+@@ atenc
+# Guion para casos habituales
+## Falta un documento
+«Para completar su solicitud falta el certificado de empadronamiento. Si nos autoriza, podemos consultarlo nosotros y no tendrá que traerlo». Fíjate en tres cosas: se dice **qué falta**, se ofrece una **solución** y se aplica el derecho a no aportar documentos que ya tiene la Administración.
+## La persona se ha equivocado de oficina
+No basta con decir «aquí no es». Se indica el **órgano competente, su dirección, horario y forma de pedir cita**, por escrito si es posible. Además, puede presentar su escrito allí mismo si es una oficina de asistencia en materia de registros.
+## Alguien pide datos de un familiar
+Solo se facilitan a la persona interesada o a quien acredite su **representación**. La representación puede acreditarse mediante **apoderamiento *apud acta***, presencial o electrónico, o por cualquier medio válido en derecho. El parentesco por sí solo no basta.
+# Derechos que se invocan en el mostrador
+El **art. 13 de la Ley 39/2015** reconoce a todas las personas: comunicarse a través del **Punto de Acceso General**, ser asistidas en el uso de medios electrónicos, utilizar las **lenguas oficiales** en el territorio de su comunidad, acceder a la información pública, ser tratadas con respeto y deferencia, exigir responsabilidades, obtener y utilizar medios de identificación y firma, y la **protección de sus datos**.
+El **art. 53** añade derechos del **interesado en un procedimiento**: conocer el estado de la tramitación y el sentido del silencio, identificar a las autoridades y al personal responsable, no presentar originales salvo excepción, no presentar datos y documentos no exigidos, formular alegaciones, obtener información y orientación, y actuar asistido de asesor.
+# Lenguaje claro
+- Frases cortas, una idea en cada una. Verbos en activa: «Le enviaremos la resolución», no «será remitida la misma».
+- Evitar siglas sin explicar y expresiones como «a los efectos oportunos».
+- Empezar por lo que la persona tiene que hacer y el plazo.
+- Usar títulos y listas en los escritos. Comprobar que se ha entendido.
+**Lenguaje claro** no es lo mismo que **lectura fácil**: esta es un método para personas con dificultades de comprensión, con pautas de redacción, diseño y **validación por usuarios**.
+# Canales y calidad
+La **cita previa** ordena la demanda, pero no debe impedir la atención a quien la necesita. Indicadores habituales: tiempo de espera, tiempo de atención, resolución en el primer contacto y satisfacción. Las **cartas de servicios** publican los compromisos, y su incumplimiento da lugar a las medidas de subsanación previstas, sin generar por sí mismo responsabilidad patrimonial.
+# Tipos de discapacidad y apoyo útil
+- **Física**: rampas, mostrador a dos alturas, espacio de giro.
+- **Visual**: contraste, letra grande, braille, audio, lectores de pantalla.
+- **Auditiva**: lengua de signos, subtitulado, bucle de inducción, avisos visuales.
+- **Intelectual o del desarrollo**: lectura fácil, pictogramas, apoyo de una persona de confianza si lo desea.
+- **Psicosocial**: trato sereno, sin presuponer incapacidad.
+Tras la **Ley 8/2021**, las personas con discapacidad ejercen su **capacidad jurídica** en igualdad, con los apoyos que necesiten. No se les niega un trámite por ir solas. El grado del 33 % da acceso a la condición legal; la **tarjeta de estacionamiento** exige movilidad reducida o discapacidad visual en los términos previstos.
+> El parentesco no basta para dar datos: hace falta representación.
+> Art. 13: derechos de las personas. Art. 53: derechos del interesado.
+> Lectura fácil se valida con usuarios; lenguaje claro sirve para todos.
+> Desde la Ley 8/2021 se habla de apoyos, no de incapacitación.
+@@ infoadm
+# Qué vía corresponde a cada caso
+- «El funcionario me ha atendido mal». **Queja** del RD 951/2005.
+- «Podrían abrir una tarde a la semana». **Sugerencia**.
+- «Me han denegado una ayuda y no estoy de acuerdo». **Recurso** administrativo en plazo.
+- «Una rama de un jardín público dañó mi coche». **Reclamación de responsabilidad patrimonial**, en un año.
+- «Quiero copia de los contratos firmados en 2025». **Solicitud de acceso a la información pública**, Ley 19/2013.
+- «Pido que se dedique una calle a una persona». **Petición** del art. 29 CE.
+- «Quiero saber qué datos míos tienen». **Derecho de acceso** del RGPD.
+Identificar bien la vía evita que la persona pierda un plazo: si alguien presenta una queja creyendo que recurre, hay que **advertirle** de que el plazo del recurso sigue corriendo.
+# Solicitud de acceso a la información pública
+Puede presentarla cualquier persona **sin motivarla**. El plazo para resolver es de **un mes**, ampliable otro mes por volumen o complejidad. El silencio es **desestimatorio**. Se inadmite, entre otros casos, la información en elaboración, de carácter auxiliar, que requiera reelaboración, o las solicitudes manifiestamente repetitivas o abusivas. **Límites**: seguridad nacional, defensa, investigación de ilícitos, intereses económicos y protección de datos, siempre ponderados.
+Contra la denegación cabe **reclamación potestativa** ante el Consejo de Transparencia, que resuelve en **tres meses**, o acudir directamente a la vía contenciosa.
+# Tramitar una queja
+- **Presentación**: con el formulario o en escrito libre. Por medios electrónicos se exige identificación.
+- **Registro y clasificación** por la unidad receptora, que la remite a la responsable.
+- **Investigación**: puede pedirse aclaración al ciudadano en **10 días hábiles**.
+- **Respuesta** motivada, en lenguaje claro, dentro de **20 días hábiles**, con las medidas adoptadas.
+- **Seguimiento**: las quejas agregadas sirven para mejorar. Las inspecciones de servicios elaboran informes.
+Quien asiste a la persona no puede disuadirla ni valorar si tiene razón. Si no puede escribir, se recoge por escrito y se le da a firmar.
+# El derecho de petición en detalle
+Si el escrito no reúne los requisitos, se requiere subsanación en **15 días**. La **inadmisión** se declara en **45 días hábiles** desde la presentación, de forma motivada: por ejemplo, si el asunto excede las competencias del destinatario o existe un procedimiento parlamentario, administrativo o judicial específico. La falta de respuesta permite acudir al procedimiento contencioso de **protección de derechos fundamentales**. No resultan perjuicios para el peticionario, salvo que incurra en delito o falta.
+# Servicios que conviene conocer
+- **administracion.gob.es**: Punto de Acceso General, empleo público, trámites, buscador de oficinas.
+- **060**: información general de la AGE. **012**: información autonómica en muchas comunidades. **010**: municipal en grandes ciudades.
+- **Mi Carpeta Ciudadana**: expedientes, notificaciones, registros y datos personales, en web y en aplicación móvil.
+- **DEHú**: dirección electrónica habilitada única, para recibir notificaciones.
+- **Red de oficinas 060** y ventanillas integradas.
+> Una queja no detiene el plazo del recurso: hay que advertirlo.
+> Acceso a información: sin motivar, un mes, silencio negativo.
+> Petición: subsanar en 15 días; inadmitir en 45 días hábiles.
+> 060 estatal, 012 autonómico, 010 municipal.
+@@ docreg
+# Cómo se redacta un documento administrativo
+- **Instancia o solicitud**: encabezamiento con los datos, **expone**, **solicita**, lugar, fecha, firma y órgano destinatario. Requisitos en el art. 66 de la Ley 39/2015.
+- **Resolución**: encabezamiento, **antecedentes de hecho**, **fundamentos de derecho**, parte dispositiva o fallo, recursos, fecha, lugar y firma.
+- **Informe**: antecedentes, análisis y **conclusiones o propuesta**. Salvo disposición expresa, son **facultativos y no vinculantes**, y se emiten en **diez días**.
+- **Certificado**: identifica al titular del órgano, fórmula **CERTIFICA**, hechos y expedición. El **acta**, en cambio, recoge lo ocurrido en una sesión.
+- **Oficio**: comunicación externa entre órganos. **Nota interior**: comunicación dentro de la misma unidad.
+- **Diligencia**: hace constar un hecho en el expediente, como la recepción de un documento.
+# La solicitud incompleta
+Si faltan requisitos, se requiere al interesado para que **subsane en diez días hábiles**, con advertencia de que, si no lo hace, **se le tendrá por desistido** mediante resolución (art. 68). Nunca se rechaza en el mostrador un escrito por estar incompleto: se registra y después se requiere.
+**Obligados a relacionarse electrónicamente** (art. 14): personas jurídicas, entidades sin personalidad, profesionales de colegiación obligatoria en su actividad, representantes de obligados y empleados públicos en trámites por razón de su condición. Las **personas físicas eligen**, salvo que un reglamento las obligue. Si un obligado presenta en papel, se le requiere para que lo haga electrónicamente, y la fecha válida es la de la **subsanación**.
+# Un asiento de registro
+Ejemplo: número 202600012345; entrada; 4 de noviembre de 2026, 10:32; interesada, Ana Gil; órgano de destino con su código **DIR3**; extracto, «Solicitud de ayuda al transporte»; dos anexos. El **justificante** acredita fecha, hora y contenido. Las anotaciones siguen el **orden temporal de recepción o salida** y no pueden alterarse.
+**Las oficinas** digitalizan, comprueban la imagen, firman la copia, remiten por SIR y devuelven el original. Se archivan en papel solo los documentos que deban conservarse así, como objetos o soportes no digitalizables.
+# Reglas de ordenación alfabética
+- Se alfabetiza por **apellidos y nombre**: «Gil Ruiz, Ana». «Gil» va antes que «Gilabert»: lo breve precede a lo largo.
+- La **ñ** es letra propia y va tras la n. **Ch** y **ll** se ordenan dentro de c y l desde 1994.
+- Las partículas (**de, del, de la**) suelen posponerse: «Fuente, Luis de la». Los artículos iniciales de entidades se ignoran según el criterio fijado.
+- Las tildes no alteran el orden. Conviene usar **fichas de remisión** o referencias cruzadas en nombres dudosos.
+# Transferir, valorar y eliminar
+- **Transferencia**: paso de documentos de un archivo al siguiente, con **relación de entrega**.
+- **Valoración**: decide plazos de conservación y acceso; se plasma en **calendarios de conservación**.
+- **Expurgo**: eliminación reglada tras el dictamen de la comisión calificadora. Un empleado no puede destruir documentos por su cuenta.
+- **Préstamo**: salida temporal con **testigo** en el lugar del expediente.
+- Instrumentos de descripción: **guía, inventario, catálogo e índice**, de lo general a lo particular.
+- **Cuadro de clasificación**: estructura de fondos, secciones y series.
+> Solicitud: expone y solicita. Resolución: hechos, fundamentos y decisión.
+> Subsanación: diez días hábiles; si no, desistimiento.
+> Informes: facultativos y no vinculantes, salvo que se diga otra cosa.
+> Guía, inventario, catálogo e índice, de lo general a lo particular.
+@@ infbas
+# Dentro del ordenador: qué pasa al abrir un documento
+Haces doble clic en un archivo. El **sistema operativo** localiza sus bloques en el SSD y los copia a la **RAM**, junto con el programa. La **CPU** lee instrucciones de la RAM, con ayuda de la **caché**, y la **tarjeta gráfica** dibuja la ventana. Al guardar, los datos vuelven al SSD. Si se corta la luz antes, se pierde lo que solo estaba en la RAM.
+El **ciclo de instrucción** tiene dos grandes fases: **búsqueda** y **ejecución**. Los procesadores actuales tienen varios **núcleos** y pueden ejecutar varios **hilos** a la vez.
+Si falta RAM, el sistema usa parte del disco como **memoria virtual** y todo se vuelve más lento. Por eso ampliar la RAM mejora más un equipo que tiene muchos programas abiertos que cambiar de procesador.
+# Representar información
+- **Binario**: base 2. El número 13 es **1101**: 8 + 4 + 0 + 1. **Hexadecimal**: base 16, cifras 0 a 9 y A a F; 1111 en binario es **F**. **Octal**: base 8.
+- Con *n* bits se representan **2 elevado a n** valores: con 8 bits, 256.
+- **ASCII**: 7 bits, 128 caracteres. **Unicode** abarca todos los alfabetos; **UTF-8** es su codificación más usada y emplea de 1 a 4 bytes.
+## Convertir unidades
+- 2 GiB en MiB: 2 × 1.024 = **2.048 MiB**. 4.096 KiB: 4.096 / 1.024 = **4 MiB**.
+- 1 TB decimal son 1.000 GB, que Windows muestra como unos **931 GB**, porque divide entre 1.024.
+- Descargar 500 MB a 100 Mb/s: 500 × 8 / 100 = **40 segundos** en condiciones ideales.
+# Impresoras, pantallas y conexiones
+- **Láser**: tóner en polvo, rápida, buena para texto. **Inyección**: tinta líquida, buena para color. **Térmica**: tiques. **Matricial**: de impacto, admite papel autocopiativo.
+- Resolución de impresión en **ppp**; velocidad en **ppm**. En pantalla, **Full HD** son 1.920 × 1.080 píxeles y **4K**, 3.840 × 2.160.
+- **USB 3** alcanza 5 Gb/s o más. **Bluetooth**: corto alcance entre dispositivos. **Wi-Fi**: red local inalámbrica. **NFC**: contacto a pocos centímetros, como el pago con móvil o la lectura del DNI.
+# Tipos de software según su licencia
+**Propietario**: uso limitado por licencia. **Libre**: libertad de usar, estudiar, modificar y distribuir. **Freeware**: gratuito, no necesariamente libre. **Shareware**: de prueba. **Como servicio (SaaS)**: se usa en línea por suscripción, como Microsoft 365. Gratuito y libre **no son sinónimos**.
+# Reconocer un correo fraudulento
+Revisa: remitente con dominio parecido pero distinto, urgencia o amenaza, saludo genérico, enlace cuyo destino real no coincide al pasar el puntero, adjunto inesperado y petición de contraseñas. Ante la duda, **no respondas ni pulses**: comprueba por otro canal y avisa al servicio de seguridad con la opción de notificar.
+**Ingeniería social** es manipular a las personas para obtener datos o accesos. La **suplantación del directivo**, que pide una transferencia urgente, es un ejemplo típico. Dejar el puesto desbloqueado, anotar la contraseña en un papel o conectar una memoria USB encontrada son fallos frecuentes.
+# Normas de uso en el puesto
+La política de seguridad del organismo rige el uso de equipos, correo y navegación. Los medios son para el trabajo; el **control** por la Administración es posible con información previa y respeto a la intimidad (art. 87 LO 3/2018). Los documentos con datos personales se retiran de la impresora y se destruyen en **destructora**, no en la papelera. Es la política de **mesas limpias**.
+> 13 en decimal es 1101 en binario.
+> Con n bits hay 2 elevado a n combinaciones.
+> Gratuito no es lo mismo que libre.
+> Comprueba siempre el dominio del remitente y el destino real del enlace.
+@@ win
+# Iniciar, bloquear, suspender y apagar
+- **Bloquear**: la sesión sigue abierta y protegida. **Cerrar sesión**: cierra tus programas y permite entrar a otra persona.
+- **Suspender**: mantiene el trabajo en RAM con consumo mínimo. **Hibernar**: lo guarda en disco y apaga por completo. **Reiniciar**: necesario tras muchas actualizaciones.
+- **Cambiar de usuario**: conserva abierta la sesión anterior.
+En Windows 11, el **inicio rápido** combina apagado e hibernación parcial. Por eso, para resolver problemas, **reiniciar** es más eficaz que apagar y encender.
+# Personalizar el entorno
+- **Personalización**: fondo, colores, **modo claro u oscuro**, temas, pantalla de bloqueo.
+- **Pantalla**: resolución, **escala** (agranda texto y elementos), orientación, varios monitores: **duplicar, extender o solo una** (**Win + P**), luz nocturna.
+- **Barra de tareas**: anclar y desanclar con clic derecho; ocultarla automáticamente; iconos de la bandeja.
+- **Widgets**: **Win + W**. **Centro de notificaciones** y **No molestar**; **Concentración** silencia avisos durante un tiempo.
+- **Sonido, idioma y teclado**: **Win + barra espaciadora** cambia la distribución del teclado.
+# Elementos de una ventana
+**Barra de título**, botones de control, **barra o cinta de comandos**, área de trabajo, **barras de desplazamiento**, **barra de estado** y bordes para cambiar el tamaño. Una ventana **maximizada** no puede moverse ni redimensionarse por los bordes sin restaurarla antes, aunque al arrastrarla se restaura. Solo hay **una ventana activa** en cada momento.
+Con el ratón: **clic** selecciona, **doble clic** abre, **clic derecho** muestra el **menú contextual**, **arrastrar** mueve. La rueda desplaza y, con **Ctrl**, cambia el zoom en muchas aplicaciones.
+# Accesibilidad
+- **Lupa**: amplía. **Narrador**: lee la pantalla. **Subtítulos en directo**: **Win + Ctrl + L**. **Acceso por voz**.
+- **Teclas especiales**: permiten pulsar combinaciones una tecla tras otra; se activan con **cinco pulsaciones de Mayús**.
+- **Teclas de filtro**: ignoran repeticiones. **Teclado en pantalla**: **Win + Ctrl + O**.
+- **Temas de contraste** y tamaño del texto o del puntero.
+# Instalar, quitar y actualizar
+Las aplicaciones se instalan desde **Microsoft Store** o con un instalador (.exe, .msi, .msix). Para quitarlas: Configuración, **Aplicaciones, Aplicaciones instaladas**. **Windows Update** ofrece actualizaciones de calidad (mensuales) y de características (anuales); pueden **pausarse**. En equipos corporativos lo gestiona el departamento de informática y el usuario suele ser **estándar**, sin permisos para instalar.
+El **Control de cuentas de usuario (UAC)** oscurece la pantalla y pide confirmación cuando un programa quiere hacer cambios en el equipo.
+# Cuando algo se bloquea
+- Un programa no responde: **Ctrl + Mayús + Esc**, seleccionarlo y **Finalizar tarea**.
+- La pantalla no reacciona: **Ctrl + Alt + Supr**. Reiniciar el controlador gráfico: **Win + Ctrl + Mayús + B**.
+- Capturar un error para informática: **Impr Pant** o **Win + Mayús + S**. **Win + Impr Pant** guarda la imagen en Imágenes, Capturas de pantalla.
+> Suspender usa la RAM; hibernar, el disco.
+> Win + P: duplicar, extender o una sola pantalla.
+> Cinco pulsaciones de Mayús activan las teclas especiales.
+> UAC pide permiso antes de cambios en el sistema.
+@@ explo
+# Rutas y estructura
+Una **ruta absoluta** parte de la unidad: `C:\Expedientes\2026\acta.docx`. Una **relativa** parte de la carpeta actual. Las carpetas forman un **árbol**; la raíz es `C:\`. En una carpeta no puede haber dos elementos con el mismo nombre y extensión. Windows **no distingue mayúsculas de minúsculas** en los nombres.
+La longitud clásica de una ruta es de **260 caracteres**. Si se superan, algunas operaciones fallan: acorta nombres o carpetas intermedias.
+Nombres que ayudan: `2026-11-04_acta_comision_v02.docx`. La fecha en orden año, mes y día hace que el orden alfabético coincida con el cronológico.
+# Copiar y mover sin errores
+- **Copiar y pegar**: Ctrl + C y Ctrl + V. **Cortar y pegar**: Ctrl + X y Ctrl + V; el archivo no desaparece hasta que se pega.
+- Si ya existe uno igual: **reemplazar**, **omitir** o **comparar información** de ambos.
+- **Copiar como ruta de acceso**: Ctrl + Mayús + C.
+- **Deshacer** la última operación: Ctrl + Z, también con archivos.
+- Arrastrar con el **botón derecho** muestra un menú para elegir copiar, mover o crear acceso directo.
+## Tabla mental de arrastre
+Misma unidad: mueve. Otra unidad: copia. Con Ctrl: copia. Con Mayús: mueve. Con Alt: acceso directo.
+# Ordenar, agrupar y filtrar
+**Ordenar** cambia la secuencia (nombre, fecha, tipo, tamaño; ascendente o descendente). **Agrupar** crea bloques con encabezado. **Filtrar**, en la flecha de cada columna en vista Detalles, oculta lo que no cumple. El panel **Inicio** muestra acceso rápido, favoritos y recientes. Se ancla una carpeta con clic derecho, **Anclar a Acceso rápido**.
+# Búsqueda avanzada
+- `tipo:pdf`, `fechademodificación:hoy`, `tamaño:grande`, `autor:Gil`.
+- `informe NO borrador`, `acta O certificado`, `"acta de la comisión"`.
+- El **índice** acelera la búsqueda en carpetas incluidas; en las demás tarda más. Se configura en Privacidad y seguridad, Buscar en Windows.
+# Permisos y carpetas compartidas
+En unidades **NTFS** cada archivo tiene permisos: control total, modificar, lectura y ejecución, lectura y escritura. En una carpeta de red se combinan con los permisos del recurso compartido y se aplica el **más restrictivo**. Si aparece «Acceso denegado», se pide al servicio de informática: no se sortea copiando los datos a otro sitio.
+**Quitar hardware con seguridad** evita perder datos al extraer una memoria USB, sobre todo si hay escrituras pendientes. **Formatear** borra el contenido de una unidad y crea un sistema de archivos nuevo.
+# Comprimir y herramientas
+Una carpeta **.zip** agrupa y reduce archivos. Los .jpg, .mp4 y .docx apenas se reducen porque ya están comprimidos. Para extraer: **Extraer todo**. Windows 11 también abre y crea **.7z** y .tar en versiones recientes.
+- **Administrador de tareas, Rendimiento**: CPU, memoria, disco y red en tiempo real.
+- **Administrador de tareas, Aplicaciones de arranque**: desactiva programas que retrasan el inicio.
+- **Sensor de almacenamiento**: libera espacio de forma automática.
+- **Visor de eventos** (eventvwr): registros del sistema. **Servicios** (services.msc). **Monitor de recursos**.
+- **Símbolo del sistema** (cmd) y **PowerShell**, reunidos en **Terminal**: `dir` lista, `cd` cambia de carpeta, `ipconfig` muestra la configuración de red, `ping` comprueba conexión.
+> Empieza los nombres por año, mes y día para que el orden sea cronológico.
+> Al cortar, el original permanece hasta que se pega.
+> Permisos de red y NTFS: gana el más restrictivo.
+> Arrastrar con el botón derecho deja elegir qué hacer.
+@@ word
+# Practicar: un oficio en diez pasos
+- Abre un documento nuevo: **Ctrl + U**. Guárdalo: **F12**.
+- En **Disposición**, fija márgenes de 2,5 cm y orientación vertical.
+- Escribe el texto sin dar formato. Usa **Intro** solo para cambiar de párrafo.
+- Selecciona el asunto y aplica negrita: **Ctrl + N**.
+- Justifica el cuerpo: **Ctrl + J**. En Párrafo, espaciado posterior de 6 puntos: evita usar Intro para separar.
+- Inserta el membrete en el encabezado con **primera página diferente**.
+- Añade número de página en el pie: Insertar, **Número de página**.
+- Revisa con **F7**.
+- Comprueba en **Vista previa** (Ctrl + P).
+- Exporta a PDF: Archivo, **Exportar** o Guardar como.
+# Sangrías y tabuladores en la regla
+En la regla, el triángulo superior es la **sangría de primera línea**; el inferior, la **francesa**; el rectángulo, la **izquierda**. Los tabuladores se ponen con un clic y se quitan arrastrándolos fuera. Un **tabulador derecho con relleno de puntos** sirve para alinear importes o números de página. Distancia predeterminada entre tabuladores: **1,25 cm**.
+**Interlineado**: sencillo, 1,5, doble, mínimo, exacto y múltiple. **Conservar con el siguiente** evita que un título quede solo al final de la página.
+# Listas y estilos
+- **Viñetas, numeración y lista multinivel**. **Tab** baja de nivel; **Mayús + Tab** sube.
+- **Alt + Ctrl + 1, 2, 3** aplica Título 1, 2 y 3. Al modificar un estilo cambian **todos** los párrafos que lo usan.
+- **Ctrl + barra espaciadora** quita el formato de carácter. El estilo base es **Normal**.
+- **Ctrl + Mayús + C** y **Ctrl + Mayús + V**: copiar y pegar formato en versiones clásicas; en las recientes, Alt + Ctrl + C y Alt + Ctrl + V. Comprueba la que usa tu versión.
+# Buscar y reemplazar a fondo
+Permite distinguir mayúsculas, buscar palabras completas, usar **comodines**, y buscar **formato** o caracteres especiales: `^p` marca de párrafo, `^t` tabulación, `^l` salto de línea. Ejemplo útil: reemplazar `^p^p` por `^p` elimina párrafos vacíos dobles.
+**Mostrar todo** (Ctrl + Mayús + 8, botón ¶) enseña marcas no imprimibles: espacios, tabulaciones y saltos. Es la forma de averiguar por qué un texto se comporta de manera extraña.
+# Tablas con precisión
+**Ajustar**: ancho de columna, autoajustar al contenido o a la ventana. **Propiedades de tabla**: alineación, altura de fila, permitir que se divida entre páginas. Para borrar la tabla entera: seleccionarla y pulsar **Retroceso**; con **Supr** solo se borra el contenido. **Repetir filas de título** funciona si se marca desde la primera fila. En las fórmulas, `=SUM(ABOVE)`, `=SUM(LEFT)`, `=AVERAGE(ABOVE)`; se actualizan con **F9**.
+# Combinar correspondencia: errores típicos
+- El origen de datos debe tener los **encabezados en la primera fila**.
+- Un número con decimales de Excel puede perder formato: se ajusta con modificadores de campo, como `\# "0,00"`.
+- **Reglas**: Si... Entonces... Sino permite escribir «Estimada» o «Estimado» según un campo.
+- **Editar documentos individuales** genera un documento con todas las cartas; **Imprimir documentos** las envía directamente.
+# Objetos y ajuste del texto
+Una imagen puede estar **en línea con el texto** o flotante: cuadrado, estrecho, transparente, arriba y abajo, detrás o delante. **Recortar, comprimir, texto alternativo**. El **texto alternativo** es necesario para personas que usan lector de pantalla. **Revisar, Comprobar accesibilidad** detecta su falta, los títulos mal estructurados y el poco contraste.
+> Separar párrafos: con espaciado, no con Intro repetido.
+> Retroceso borra la tabla; Supr, solo su contenido.
+> Cambiar un estilo cambia todo lo que lo usa.
+> El símbolo ¶ muestra marcas ocultas.
+@@ excel
+# Un ejemplo completo: control de expedientes
+Imagina una hoja con columnas A Número, B Unidad, C Fecha de entrada, D Fecha de resolución y E Importe, con datos en las filas 2 a 101.
+- Días de tramitación en F2: `=D2-C2`, con formato número. Días laborables: `=DIAS.LAB(C2;D2)`.
+- Estado en G2: `=SI(D2="";"Pendiente";SI(F2>90;"Fuera de plazo";"En plazo"))`.
+- Expedientes de una unidad: `=CONTAR.SI(B2:B101;"Personal")`.
+- Importe de esa unidad: `=SUMAR.SI(B2:B101;"Personal";E2:E101)`.
+- Importe de Personal superior a 1.000: `=SUMAR.SI.CONJUNTO(E2:E101;B2:B101;"Personal";E2:E101;">1000")`. Observa que en **SUMAR.SI.CONJUNTO el rango de suma va primero**, y en SUMAR.SI, al final.
+- Media de días: `=PROMEDIO(F2:F101)`. Las celdas vacías no cuentan; los ceros, sí.
+- Nombre de la unidad a partir de su código en otra hoja: `=BUSCARV(B2;Unidades!$A$2:$B$20;2;FALSO)`. El rango lleva **dólares** para que no se mueva al copiar.
+# Referencias: practicar el copiado
+Copias `=B$2*$A5` de C5 a E8, es decir, dos columnas a la derecha y tres filas abajo. **B** avanza dos columnas y pasa a **D**; la fila **$2** no cambia; la columna **$A** no cambia; la fila **5** pasa a **8**. Resultado: `=D$2*$A8`.
+Al **cortar y pegar** una fórmula, sus referencias **no cambian**. Al insertar filas, Excel ajusta las referencias, incluidas las absolutas.
+# Fechas y horas por dentro
+Una fecha es un **número de serie**: el 1 corresponde al 1 de enero de 1900. Una hora es una **fracción de día**: las 12:00 valen 0,5. Por eso restar fechas da días. Para sumar más de 24 horas, formato `[h]:mm`. `=FIN.MES(A1;0)` da el último día del mes y `=FECHA.MES(A1;3)` suma tres meses.
+Dos cifras de año: de 00 a 29 se interpretan como 2000 a 2029; de 30 a 99, como 1930 a 1999, con la configuración habitual.
+# Formatos personalizados
+`#.##0,00 €` muestra miles y dos decimales; `0000` rellena con ceros a la izquierda; `dd/mm/aaaa` da fecha completa. El formato **no cambia el valor**: 2,456 con dos decimales se ve 2,46, pero se calcula con 2,456. Para cambiar el valor se usa **REDONDEAR**.
+**Combinar y centrar** conserva solo el contenido de la celda superior izquierda y dificulta ordenar y filtrar.
+# Ordenar, filtrar y resumir
+- **Ordenar por varios niveles**: por unidad y, dentro, por fecha. Marca «Mis datos tienen encabezados».
+- **Filtro avanzado**: criterios en un rango; puede copiar a otro lugar y extraer registros únicos.
+- **SUBTOTALES(9;rango)** suma solo lo visible tras filtrar; **SUMA** lo suma todo.
+- **Tabla dinámica**: arrastra Unidad a Filas, Estado a Columnas e Importe a Valores. Con clic derecho, **Resumir valores por** cambia suma por cuenta o promedio, y **Mostrar valores como** da porcentajes.
+# Imprimir bien
+En **Disposición de página**: orientación, **área de impresión**, ajustar a una página de ancho, **imprimir títulos** y líneas de cuadrícula. La vista **Vista previa de salto de página** permite arrastrar los saltos.
+# Atajos que ahorran tiempo
+- **Ctrl + flecha** salta al extremo de los datos; con **Mayús** además selecciona.
+- **Ctrl + Mayús + +** inserta celdas; **Ctrl + -** elimina. **Ctrl + barra espaciadora** selecciona la columna; **Mayús + barra espaciadora**, la fila.
+- El botón **Autosuma** (Inicio o Fórmulas) introduce SUMA con el rango que propone Excel. **Rellenar hacia abajo** está en Inicio, Edición.
+- **Mayús + F3** abre Insertar función. **F9** recalcula.
+> SUMAR.SI: rango de suma al final. SUMAR.SI.CONJUNTO: al principio.
+> El formato cambia lo que se ve, no lo que vale.
+> Fecha es número entero; hora, fracción de día.
+> SUBTOTALES respeta el filtro; SUMA no.
+@@ access
+# Diseñar una base de datos desde cero
+Caso: préstamos de una biblioteca. Primero, **qué cosas** hay que registrar: socios, libros y préstamos. Cada una es una tabla.
+- **Socios**: IdSocio (Autonumeración, clave), Nombre (Texto corto), Alta (Fecha/Hora), Activo (Sí/No).
+- **Libros**: IdLibro (Autonumeración, clave), Título, ISBN (indexado sin duplicados).
+- **Préstamos**: IdPréstamo (clave), IdSocio (Número, entero largo), IdLibro (Número, entero largo), FechaSalida, FechaDevolución.
+Un socio tiene muchos préstamos: relación **uno a varios** entre Socios y Préstamos. Lo mismo con Libros. Así, la relación **varios a varios** entre socios y libros queda resuelta con la tabla Préstamos. Los datos del socio **no se repiten** en cada préstamo: solo su identificador. Es la idea de la **normalización**.
+# Reglas y máscaras: ejemplos
+- **Regla de validación** en FechaDevolución a nivel de tabla: `[FechaDevolución]>=[FechaSalida]`. Para un porcentaje: `Entre 0 Y 1`.
+- **Texto de validación**: «La devolución no puede ser anterior a la salida».
+- **Máscara de entrada**: `00000` obliga a cinco dígitos, como un código postal. **0** dígito obligatorio, **9** opcional, **L** letra obligatoria, **?** letra opcional, **>** convierte a mayúsculas.
+- El código postal debe ser **Texto corto**, no número: si no, se pierde el cero inicial de 03001. Lo mismo ocurre con teléfonos y códigos.
+# Consultas resueltas
+- Préstamos sin devolver: criterio `Es Nulo` en FechaDevolución.
+- Préstamos de noviembre de 2026: `Entre #01/11/2026# Y #30/11/2026#`.
+- Con más de 30 días: campo `Días: Fecha()-[FechaSalida]` y criterio `>30`.
+- Préstamos por socio: botón **Totales**, agrupar por Nombre y **Cuenta** en IdPréstamo.
+- Socios **sin** préstamos: combinación externa izquierda y criterio Es Nulo, o el Asistente para buscar no coincidentes.
+En **SQL**: `SELECT Nombre, Count(*) FROM Socios INNER JOIN Préstamos ON Socios.IdSocio = Préstamos.IdSocio GROUP BY Nombre;`
+**Tipos de combinación**: solo coincidentes (interna), todos los de la izquierda, todos los de la derecha. Hacer **doble clic en la línea** de relación permite cambiarla.
+Antes de una consulta de **actualización o eliminación**, conviene verla primero como consulta de selección. Los cambios **no se deshacen** con Ctrl + Z.
+# Formularios e informes con criterio
+- Crear con **Formulario**, **Asistente**, **Formulario en blanco** o **Diseño**. Un formulario con **subformulario** muestra un socio arriba y sus préstamos debajo.
+- **Hoja de propiedades**: F4. Fichas Formato, Datos, Evento, Otras y Todas. El **origen del registro** es la tabla o consulta de la que toma datos.
+- **Cuadro combinado**: lista desplegable, reduce errores. **Botones de navegación** para moverse entre registros.
+- **Informes**: asistente de **etiquetas**; agrupar y ordenar; totales en el pie de grupo con `=Suma([Importe])` o `=Cuenta(*)`. Número de página: `="Página " & [Page] & " de " & [Pages]`.
+# Guardado y uso
+Los **datos** se guardan al pasar de un registro a otro, sin pulsar Guardar. Lo que se guarda expresamente es el **diseño** de los objetos. Varias personas pueden abrir la base a la vez en modo compartido; para cambiar la contraseña o el diseño hace falta **modo exclusivo**. **F2** alterna entre modo edición y navegación. **Ctrl + '** repite el valor del registro anterior.
+> Código postal y teléfono: Texto corto, para no perder ceros.
+> Datos: se guardan al cambiar de registro. Diseño: hay que guardarlo.
+> Máscara: 0 dígito obligatorio, 9 opcional, L letra obligatoria.
+> Una consulta de acción no se deshace.
+@@ outlook
+# Escribir un correo profesional
+- **Asunto** concreto: «Subsanación expediente 2026/145, plazo 10 de diciembre». No «Consulta».
+- Saludo, motivo en la primera línea, lo que se pide y para cuándo, despedida y **firma** con nombre, puesto y contacto.
+- **Para**: quien debe actuar. **CC**: quien debe saberlo. **CCO**: envíos a personas sin relación entre sí.
+- Revisar destinatarios y adjuntos **antes** de enviar. El autocompletado de direcciones causa muchas brechas de datos.
+- Los documentos con datos sensibles se envían cifrados o mediante un enlace con permisos, no como adjunto abierto.
+Un correo ordinario **no es una notificación administrativa** válida: esta exige los medios del art. 41 y siguientes de la Ley 39/2015.
+# Buscar y ordenar el buzón
+- Cuadro de búsqueda (**Ctrl + E**): `de:ana`, `asunto:acta`, `tienedatosadjuntos:sí`, `recibido:hoy`. Las palabras clave dependen del idioma y la versión.
+- **Carpetas de búsqueda**: vistas virtuales, como «No leídos» o «Marcados». **No mueven** los mensajes.
+- **Limpiar conversación** elimina mensajes redundantes. **Autoarchivar** traslada los antiguos en el Outlook clásico.
+- **Regla**: condición, acción y excepción. Ejemplo: si el remitente es nóminas, mover a la carpeta Nóminas, salvo si está marcado como importante. Las reglas de servidor funcionan aunque Outlook esté cerrado.
+- Atajos del clásico: **Ctrl + R** responder, **Ctrl + Mayús + R** responder a todos, **Ctrl + F** reenviar, **Ctrl + Intro** enviar, **Ctrl + Mayús + M** mensaje nuevo desde cualquier vista.
+# Reuniones sin malentendidos
+La **convocatoria** incluye asistentes obligatorios y opcionales, lugar o enlace de Teams, hora y **periodicidad**. Las respuestas son **aceptar, provisional o rechazar**; también se puede **proponer otra hora**. Quien organiza puede ver el seguimiento. Al modificar, se envía **actualización**; al cancelar, aviso de cancelación. Un calendario se **comparte** con distintos permisos: solo disponibilidad, títulos, todos los detalles, editar o **delegar**.
+# Teams en el trabajo diario
+- En un **canal**, las conversaciones se organizan en **publicaciones** con respuestas. Conviene responder en el hilo y no abrir otra publicación.
+- `@equipo` o `@canal` avisa a todos: úsalo solo cuando haga falta.
+- **Pestañas**: fijan archivos, planes o páginas. **Aplicaciones**: Planner para tareas, Forms para formularios, OneNote para notas.
+- **Invitados**: personas externas con acceso limitado.
+- **Límites**: un equipo tiene siempre el canal **General**, que no se puede eliminar.
+- En reuniones: **Ctrl + Mayús + M** silencia el micrófono y **Ctrl + Mayús + O** activa o desactiva la cámara. Grabar exige avisar a los asistentes y respetar la política del organismo.
+# OneDrive y SharePoint con orden
+- **Mover** un archivo compartido a otra ubicación puede cambiar quién tiene acceso. **Dejar de compartir** se gestiona en Administrar acceso.
+- Un enlace «cualquier persona» no identifica a quien entra: evítalo con datos personales.
+- Los elementos eliminados permanecen en la **papelera 30 días** en cuentas personales y **93 días** en cuentas profesionales.
+- Dos personas que editan sin conexión pueden generar **copias en conflicto**.
+- **Copia de seguridad de carpetas**: redirige Escritorio, Documentos e Imágenes a OneDrive.
+> Un correo ordinario no es una notificación administrativa.
+> Las carpetas de búsqueda no mueven mensajes.
+> Para, actúa; CC, se entera; CCO, no se ve.
+> Papelera de OneDrive profesional: 93 días.
+@@ internet
+# Cómo llega una página a tu pantalla
+Escribes `www.boe.es`. El navegador pregunta al **DNS** qué dirección IP tiene ese nombre. Con la respuesta, abre una conexión **TCP** al puerto **443** del servidor y negocia el cifrado **TLS**, comprobando el **certificado**. Después pide la página con **HTTP** y recibe HTML, estilos, imágenes y código, que dibuja en pantalla. El **router** de la oficina o de casa envía los paquetes hacia Internet y suele asignar las direcciones internas mediante **DHCP**.
+Códigos de respuesta que conviene reconocer: **200** correcto, **301** redirección permanente, **403** prohibido, **404** no encontrado, **500** error del servidor, **503** servicio no disponible.
+# Partes de una dirección
+En `https://sede.ejemplo.gob.es:443/tramites/ayudas.html?anio=2026#plazo`: **https** es el protocolo; **sede.ejemplo.gob.es**, el servidor; **443**, el puerto; **/tramites/ayudas.html**, la ruta; **anio=2026**, el parámetro; **plazo**, el fragmento.
+Para saber de quién es una web, lee el dominio **de derecha a izquierda** antes de la primera barra. En `boe.es.tramites-online.com`, el dominio real es `tramites-online.com`, no el BOE.
+# Privacidad en el navegador
+- **Cookies propias** (del sitio) y **de terceros** (de otros dominios, normalmente publicitarios). **Técnicas** (necesarias, no requieren consentimiento) y de **análisis o publicidad** (sí lo requieren). **De sesión** (se borran al cerrar) y **persistentes**.
+- Borrar **historial, caché y cookies** es útil si una página falla. Borrar cookies cierra sesiones.
+- **Guardar contraseñas** en un equipo compartido no es seguro. Usa un gestor autorizado.
+- **Certificado digital**: se instala en el navegador o en el almacén de Windows para identificarse en sedes electrónicas. **Autofirma** permite firmar documentos.
+# Servicios de Internet
+**Web** (HTTP), **correo** (SMTP, IMAP), **transferencia de archivos** (FTP, SFTP), **acceso remoto** (SSH, RDP), **voz sobre IP**, **mensajería**, **transmisión en directo** y **almacenamiento en la nube**. Las **redes sociales** institucionales siguen la guía de comunicación digital: identidad verificada, tono respetuoso y norma de participación.
+**Descargar** es traer datos a tu equipo; **cargar o subir**, enviarlos. El **ancho de banda** es la capacidad de la línea y la **latencia**, el retardo.
+# Asistentes de IA: ejemplos de uso en una oficina
+## Pedir bien
+Débil: «Hazme un correo». Mejor: «Redacta un correo de 80 palabras a una ciudadana para informarle de que falta el documento X. Tono cercano y claro. Plazo: 10 días hábiles. No incluyas datos personales». Si el resultado no sirve, **itera**: pide que acorte, que cambie el tono o que explique un punto.
+## Comprobar
+- Contrasta **normas, artículos, fechas y cifras** con el BOE. Los asistentes pueden inventar citas.
+- Relee por si ha omitido un matiz o ha dado por hecho algo.
+- No uses el asistente para **decidir** sobre derechos de personas. El **art. 22 RGPD** limita las decisiones basadas únicamente en tratamiento automatizado con efectos jurídicos.
+## Integrados en Microsoft 365
+**Copilot** en Word redacta y resume; en Excel sugiere fórmulas y análisis; en Outlook resume hilos; en Teams, reuniones; en PowerPoint crea borradores. En la versión profesional accede solo a lo que la persona **ya tiene permiso para ver**. La disponibilidad depende de la licencia y de la configuración del organismo.
+## Conceptos
+**IA generativa**: crea contenido. **Modelo de lenguaje**: predice texto probable. **Token**: fragmento de texto que procesa. **Ventana de contexto**: cantidad que puede tener en cuenta. **Aprendizaje automático**: aprende de datos sin reglas escritas a mano.
+> Lee el dominio de derecha a izquierda para saber de quién es la web.
+> Cookies técnicas: sin consentimiento. Publicitarias: con él.
+> 404 no encontrado; 403 prohibido; 500 error del servidor.
+> Toda cita legal de una IA se comprueba en el BOE.

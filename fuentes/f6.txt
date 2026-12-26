@@ -1,0 +1,266 @@
+@@ norma
+# Quién normaliza y qué vale cada documento
+**Norma técnica**: documento voluntario, aprobado por consenso por un organismo reconocido, con reglas o características para uso común. Pasa a ser **obligatoria** solo si una ley o un contrato la exige.
+- **Internacional**: **ISO**, **IEC** (electrotecnia), **UIT** (telecomunicaciones). Comité conjunto de TI: **ISO/IEC JTC 1**.
+- **Europea**: **CEN**, **CENELEC** y **ETSI**. Las normas **EN** deben adoptarse como nacionales y retirar las que las contradigan.
+- **Española**: **UNE**, Asociación Española de Normalización. `UNE-EN ISO/IEC 27001` indica adopción española de una norma europea que asume la internacional.
+- **De hecho**: IETF, W3C, IEEE, OASIS, OMG. Una norma **de facto** se impone por uso; **de iure**, por un organismo.
+**Etapas ISO**: propuesta, preparación, comité, **consulta pública** (DIS), aprobación (FDIS) y publicación. Revisión sistemática cada cinco años.
+**Reglamento (UE) 1025/2012**: normalización europea. **Norma armonizada**: elaborada a petición de la Comisión; cumplirla da **presunción de conformidad** con la legislación correspondiente. Ejemplo: EN 301 549 para accesibilidad: aunque la V4.1.1 se publicó en septiembre de 2026, la presunción de conformidad la da la versión **citada en el Diario Oficial**, que seguía siendo la V3.2.1.
+# Evaluación de la conformidad
+- **Ensayo**: determina características, en un **laboratorio** (ISO/IEC 17025). **Inspección**: examina y emite juicio (17020). **Certificación**: tercera parte declara conformidad: de sistemas (17021), de **productos** (17065) y de personas (17024).
+- **Acreditación**: reconoce la **competencia técnica** del que evalúa. En España, un único organismo: **ENAC**.
+Regla: ENAC **acredita** a la entidad; la entidad **certifica** a la empresa; UNE **elabora** la norma.
+**Primera parte**: el fabricante. **Segunda**: el cliente. **Tercera**: independiente. El **marcado CE** es una declaración del fabricante de que cumple la legislación europea; no es un sello de calidad.
+# Certificación de seguridad de productos
+**Common Criteria**, ISO/IEC 15408: **objeto de evaluación** (TOE), **perfil de protección** (necesidades de un tipo de producto), **declaración de seguridad** (lo que promete uno concreto). Niveles **EAL1 a EAL7**. Un EAL mayor significa **más garantía en la evaluación**, no necesariamente más funciones.
+En España, el **Organismo de Certificación** está en el **Centro Criptológico Nacional**; existe también **LINCE**, metodología ligera. El **catálogo CPSTIC** (guía CCN-STIC 105) lista productos aprobados y cualificados.
+**Reglamento (UE) 2019/881**, de Ciberseguridad: marco europeo de certificación con niveles **básico, sustancial y elevado**. Primer esquema: **EUCC**, basado en Common Criteria. **Reglamento (UE) 2024/2847**, de ciberresiliencia: requisitos para productos con elementos digitales, con aplicación plena en **diciembre de 2027**.
+# Pruebas de conformidad e interoperabilidad
+**Conformidad**: ¿cumple la norma? **Interoperabilidad**: ¿funciona con otros? Dos productos conformes pueden no entenderse si eligen opciones distintas. Por eso existen los **perfiles** que restringen opciones y los encuentros de pruebas entre fabricantes.
+Artefactos: declaración de conformidad de la implementación (**PICS**), suite de pruebas abstracta, lenguaje **TTCN-3**.
+Ejemplo: dos aplicaciones usan XML para facturas. Una envía la fecha como `2026-03-01` y otra espera `01/03/2026`. Ambas producen XML bien formado; falla el **esquema** acordado. Validar contra XSD y Schematron lo detecta antes de producción.
+# Normas que se cruzan con el temario
+- Seguridad: 27001 (certificable), 27002 (controles), 27005 (riesgos), 27017 y 27018 (nube), **27701** (privacidad). Continuidad: 22301. Servicio: 20000-1. Calidad del producto: 25010. IA: 42001. Accesibilidad: EN 301 549. Archivo: 14721 y 15489. Proyectos: 21502. Ciclo de vida: 12207.
+**ISO/IEC 27001:2022**: 93 controles en cuatro grupos: organizativos (37), personas (8), físicos (14) y tecnológicos (34). **Declaración de aplicabilidad**: qué controles se aplican y por qué.
+**ENS**: tiene su propia conformidad. Categoría **básica**: autoevaluación y declaración; **media y alta**: auditoría y **certificación** por entidad acreditada.
+Caso: un proveedor presenta un certificado 27001 de su sede de Valencia para alojar datos en un centro de Madrid. Hay que leer el **alcance**: si no incluye ese centro y servicio, no acredita lo que se pide.
+> UNE elabora, ENAC acredita y la entidad certifica.
+> Una norma es voluntaria salvo que la ley la exija.
+> EAL mide garantía, no potencia.
+> Conforme no siempre es interoperable.
+> Mira siempre el alcance del certificado.
+@@ php
+# Lenguaje: lo que hay que leer sin dudar
+Código entre `<?php` y `?>`. Variables con `$`, sensibles a mayúsculas; las funciones no. Tipado **dinámico**, con declaraciones de tipo opcionales y `declare(strict_types=1)`.
+- `'5' + 3` es **8**; `'5' . 3` es **"53"**. El punto **concatena**.
+- `0 == 'a'` es **falso** desde PHP 8; antes era verdadero. Usa `===`.
+- Comillas **dobles** interpretan variables; **simples**, no.
+- Valores falsos: `false`, `0`, `0.0`, `''`, `'0'`, `[]`, `null`.
+Ejercicio: `$a = [3, 1, 2]; sort($a); echo $a[0] . count($a);` muestra **13**: primer elemento 1, y 3 elementos.
+Ejercicio: `function suma(int ...$n): int { return array_sum($n); } echo suma(1, 2, 3);` muestra **6**.
+**Arrays**: indexados y asociativos, mapas ordenados. `foreach ($a as $k => $v)`. `array_map`, `array_filter`, `array_reduce`, `in_array`, `array_key_exists`.
+# Objetos y novedades por versión
+Clases con `public`, `protected` y `private`; **interfaces**, clases abstractas, **traits** (reutilizar métodos sin herencia múltiple), `static`, espacios de nombres. Métodos mágicos: `__construct`, `__get`, `__call`, `__toString`.
+- **7.4**: propiedades con tipo y funciones flecha. **8.0**: `match`, argumentos con nombre, **promoción de propiedades en el constructor**, operador `?->`, atributos y **JIT**. **8.1**: `enum`, `readonly` y fibras. **8.2**: clases `readonly`. **8.3**: constantes con tipo. **8.4**: *property hooks*. **8.5**: operador de tubería `|>`.
+`match` compara de forma estricta, devuelve valor y lanza error si ninguna rama coincide; `switch` compara de forma laxa y necesita `break`.
+Cada versión tiene **dos años** de soporte activo y **dos** más de seguridad.
+# Cómo se ejecuta una petición
+Navegador, servidor web (**Apache** o **Nginx**), intérprete, respuesta HTML o JSON. Modos: módulo de Apache, **PHP-FPM** (gestor de procesos FastCGI, lo habitual) y **CLI**. PHP nace y muere en cada petición: **no conserva estado**; se usan sesiones, base de datos o caché.
+**OPcache** guarda el código compilado. `php.ini`: `memory_limit`, `upload_max_filesize`, `post_max_size`, `max_execution_time`, `display_errors` (**desactivado** en producción).
+# Datos con PDO
+Conexión con `PDO` y consultas **preparadas**: `$s = $pdo->prepare('SELECT nombre FROM persona WHERE nif = :nif'); $s->execute(['nif' => $nif]); $f = $s->fetch();`.
+Activa `PDO::ERRMODE_EXCEPTION` y desactiva la emulación cuando el controlador lo permita. **Transacción**: `beginTransaction`, `commit`, `rollBack`. **mysqli** solo sirve para MySQL; PDO, para muchos gestores. Las funciones `mysql_*` desaparecieron en PHP 7.
+# Seguridad
+- **Inyección**: sentencias preparadas. **XSS**: `htmlspecialchars($t, ENT_QUOTES, 'UTF-8')` al **mostrar**. **CSRF**: testigo por sesión y cookies `SameSite`.
+- **Contraseñas**: `password_hash` y `password_verify`; nunca MD5 o SHA-1.
+- **Sesiones**: `session_regenerate_id(true)` al entrar; cookies `Secure`, `HttpOnly` y `SameSite`.
+- **Subidas**: comprobar tipo real, tamaño y nombre; guardar fuera del directorio público. **Inclusión**: no usar `include` con datos del usuario. **Deserialización**: evitar `unserialize` con datos externos.
+Caso: `echo "Hola " . $_GET['nombre'];` es **XSS reflejado**. Corrección: escapar la salida.
+# Ecosistema profesional
+**Composer**: dependencias; `composer.json` declara, **`composer.lock`** fija versiones exactas; `composer install` respeta el lock y `update` lo cambia. **Packagist**: repositorio. **PSR**: recomendaciones: **PSR-4** carga automática, **PSR-12** estilo, PSR-3 registro, PSR-7 mensajes HTTP.
+**Laravel**: Eloquent (Active Record), Blade, Artisan. **Symfony**: componentes, **Doctrine** (Data Mapper), Twig. **Gestores**: WordPress, Drupal, Moodle.
+**Calidad**: PHPUnit, **PHPStan** o Psalm (análisis estático), PHP-CS-Fixer, Xdebug. Despliegue en contenedor: imagen con PHP-FPM, Nginx aparte, configuración por entorno y migraciones controladas.
+Elegir PHP: equipo que lo domina, web con contenidos y alojamiento sencillo. Dudas: cálculo intensivo o conexiones persistentes masivas.
+> El punto concatena; el signo más, suma.
+> composer.lock fija las versiones.
+> Escapa al mostrar y prepara al consultar.
+> PHP no conserva estado entre peticiones.
+> match es estricto; switch, laxo.
+@@ datos
+# Estadística mínima que cae
+Datos: 4, 6, 6, 8, 11. Media: 35 / 5 = **7**. Mediana: **6**. Moda: **6**. Varianza poblacional: (9 + 1 + 1 + 1 + 16) / 5 = **5,6**; desviación típica, **2,37**.
+Un valor atípico mueve la **media** y apenas la **mediana**: para salarios se usa la mediana. **Rango intercuartílico** = Q3 − Q1; atípicos fuera de 1,5 veces ese rango.
+**Correlación** de Pearson, de −1 a 1; mide relación **lineal** y **no implica causa**. **Paradoja de Simpson**: una tendencia se invierte al agrupar.
+**Contraste**: hipótesis nula, valor p, nivel α. Error **tipo I**: rechazar una nula cierta. **Tipo II**: no rechazar una falsa. El valor p **no es** la probabilidad de que la hipótesis sea cierta.
+# Evaluar un modelo
+Matriz: 80 verdaderos positivos, 20 falsos positivos, 40 falsos negativos y 860 verdaderos negativos.
+- **Exactitud**: 940 / 1.000 = **94 %**. **Precisión**: 80 / 100 = **80 %**. **Exhaustividad**: 80 / 120 = **66,7 %**. **F1**: 2 × 0,8 × 0,667 / 1,467 = **0,727**. **Especificidad**: 860 / 880 = 97,7 %.
+Con solo un 12 % de positivos, decir siempre «no» acierta el 88 %: la exactitud engaña con clases desequilibradas.
+**Sobreajuste**: bien en entrenamiento, mal en prueba. Remedios: más datos, regularización, **validación cruzada**, modelo más simple. **Fuga de datos**: usar información que no existirá al predecir.
+**Regresión**: MAE, RMSE, R². **Agrupamiento**: silueta. **Supervisado**: con etiquetas; **no supervisado**: sin ellas; **por refuerzo**: recompensas.
+# CRISP-DM y ciclo
+Comprensión del **negocio**, de los **datos**, **preparación**, **modelado**, **evaluación** y **despliegue**. No es lineal. La preparación suele llevarse la mayor parte del tiempo. Tras el despliegue: vigilar **deriva**; el mundo cambia y el modelo se queda viejo.
+Preparar: nulos, duplicados, formatos, codificación de categorías, escalado, y separar entrenamiento, validación y prueba **antes** de ajustar.
+# Visualizar sin engañar
+Comparar: barras desde **cero**. Evolución: líneas. Distribución: histograma o caja. Relación: dispersión. Composición: barras apiladas. Mapa **coropleto**: tasas, no valores absolutos, o solo verás dónde vive más gente.
+Título con el mensaje, unidades, fuente y fecha; color accesible; texto alternativo y tabla de datos.
+# Gobierno del dato
+**DAMA-DMBOK**: once áreas alrededor del gobierno: arquitectura, modelado, almacenamiento, seguridad, integración, documentos, datos maestros, almacén e inteligencia, metadatos y calidad.
+Papeles: **propietario**, **administrador funcional** o *steward*, **custodio** técnico, **CDO** (responsable corporativo) y delegado de protección de datos, que asesora y supervisa la privacidad.
+**Normas UNE 0077** (gobierno), **0078** (gestión), **0079** (calidad), **0080** (evaluación de madurez) y **0081** (evaluación de la calidad de un conjunto). **ISO/IEC 25012**: características de calidad.
+Regla de calidad: «el código postal tiene cinco cifras y existe». Umbral 99 %, responsable y corrección **en origen**.
+# Plataformas de datos
+- **Almacén**: esquema al **escribir**, hechos y dimensiones. **Lago**: esquema al **leer**, datos en bruto; sin catálogo acaba en **pantano**. **Lakehouse**: formatos abiertos Delta, Iceberg o Hudi con transacciones.
+- **ETL** transforma antes de cargar; **ELT**, después. **Lotes** frente a **flujo**: Kafka, Flink. **Arquitectura medallón**: bronce, plata y oro. **Malla de datos**: dominios, dato como producto, plataforma de autoservicio y gobierno federado.
+**Estrella**: dimensiones desnormalizadas; **copo de nieve**, normalizadas. **Dimensión lentamente cambiante** tipo 1 sobrescribe; tipo 2 guarda historia con filas nuevas.
+# Reutilización y espacios de datos
+**Ley 37/2007**, reformada en 2021 por la **Directiva (UE) 2019/1024**. **Conjuntos de alto valor**: Reglamento de Ejecución (UE) **2023/138**, seis categorías: geoespacial, observación de la Tierra y medio ambiente, meteorología, estadística, sociedades y movilidad. Gratuitos, con API y descarga masiva.
+`datos.gob.es` federa catálogos con **DCAT-AP-ES**. **Cinco estrellas** de Berners-Lee: licencia abierta, estructurado, formato no propietario, URI y enlaces.
+**Reglamento (UE) 2022/868**, de Gobernanza de Datos: reutilización de datos protegidos, **intermediarios** y cesión altruista. **Reglamento (UE) 2023/2854**, de Datos: acceso a datos de productos conectados y **cambio de proveedor de nube**; aplicable desde el 12 de septiembre de **2025**. En trámite: el **Ómnibus Digital** sobre datos (propuesta de noviembre de 2025) quiere integrar en el Reglamento de Datos la Gobernanza de Datos y la Directiva de datos abiertos. A finales de 2026 **no está aprobado**: siguen vigentes las tres normas.
+**Espacio de datos**: participantes, reglas, conectores e identidad; cada uno conserva la **soberanía** sobre los suyos. Iniciativas: Gaia-X, IDSA, espacio europeo de datos **sanitarios**.
+# Semántica
+**RDF**: tripletas sujeto, predicado y objeto. **RDFS** y **OWL**: vocabularios y ontologías. **SPARQL**: consulta. **SKOS**: tesauros. **SHACL**: valida. Ejemplo: `:Valencia :perteneceA :ComunitatValenciana`.
+**Taxonomía** jerarquiza; **tesauro** añade equivalencias y relaciones; **ontología** define clases, propiedades y reglas que permiten **inferir**.
+> La mediana resiste valores atípicos.
+> Precisión: de lo que marcó, cuánto era cierto. Exhaustividad: de lo cierto, cuánto marcó.
+> Correlación no es causa.
+> Lago, esquema al leer; almacén, al escribir.
+> La calidad se corrige en origen.
+@@ ecom
+# Marco legal del comercio electrónico
+- **Ley 34/2002** (LSSI): **información general** (artículo 10): nombre, domicilio, correo, datos registrales, NIF y precios claros. **Comunicaciones comerciales** (21): prohibidas sin solicitud o autorización, salvo **cliente previo** con productos similares y baja sencilla. **Cookies** (22.2): informar y pedir consentimiento, salvo las técnicas. **Contratación** (23 a 29): validez sin acuerdo previo sobre medios electrónicos; confirmar la recepción en **24 horas**.
+- **Texto refundido de consumidores**, RDLeg 1/2007: información previa, botón con «**pedido con obligación de pago**», y **desistimiento** en **14 días naturales**. Si no se informó, se amplía **12 meses**. Excepciones: personalizados, perecederos, precintados por higiene, contenido digital iniciado con consentimiento.
+- **Garantía legal**: **tres años** en bienes, dos en contenido digital.
+- **Reglamento de Servicios Digitales** (UE) 2022/2065 y **de Mercados Digitales** (UE) 2022/1925.
+Caso: compra de una chaqueta el 2, recibida el 6. El plazo empieza al **recibirla**: hasta el día **20**.
+# Modelos y cadena de una venta
+**B2B, B2C, C2C, C2B, B2A y A2C**. **Tienda propia**, **mercado en línea**, **suscripción**, **envío directo** del proveedor (*dropshipping*), **venta por varios canales** y **omnicanal**, donde comparten existencias y datos.
+Embudo: visita, ficha, carrito, pago y compra. Ejercicio: 20.000 visitas, 1.200 carritos y 420 compras de 50 €. Conversión: **2,1 %**. Abandono de carrito: **65 %**. Ingresos: 21.000 €. Si la captación costó 4.200 €, coste por compra: **10 €**.
+# Pagar con tarjeta
+Actores: **titular**, **comercio**, **adquirente** (banco del comercio), **emisor** (banco del titular) y **red**. Fases: **autorización**, **captura**, **compensación y liquidación**.
+**PSD2**, Directiva (UE) 2015/2366: **autenticación reforzada** con dos factores de categorías distintas y **vinculación dinámica** con importe y beneficiario; abre cuentas a terceros: **iniciación de pagos** (PIS) e **información** (AIS). Excepciones: pequeño importe, bajo riesgo, suscripciones tras la primera.
+**3-D Secure 2**: el emisor evalúa el riesgo con datos del pedido y decide si pide reto. **PCI DSS 4**: doce requisitos; no se guarda el **código de seguridad** tras autorizar. Con pasarela alojada, el comercio reduce su alcance.
+**Transferencias inmediatas**: Reglamento (UE) 2024/886: en segundos, a cualquier hora, y **verificación del beneficiario**. **Bizum**: sobre transferencias inmediatas. **SEPA**: transferencias y adeudos en euros. **Contracargo**: el titular reclama a su banco.
+# Factura electrónica
+**Factura electrónica**: datos estructurados y tratables; un PDF escaneado no lo es para la obligación con el sector público. **Integridad y autenticidad**: firma, EDI o controles de gestión.
+**Ley 25/2013**: obligatoria para sociedades que facturan a las Administraciones; pueden excluirse por reglamento hasta **5.000 €**. **FACe** es el punto general de la AGE; exige códigos **DIR3** de oficina contable, órgano gestor y unidad tramitadora. **Facturae 3.2.x**, XML con firma **XAdES**. Norma europea **EN 16931**, con sintaxis **UBL 2.1** y **CII**.
+**Ley 18/2022**: obligación entre empresas y profesionales, desarrollada por el **RD 238/2026**. Obliga desde el **6 de octubre de 2027** a quien supera **8 millones** de euros de volumen de operaciones, y desde el **6 de octubre de 2028** al resto. **VERI*FACTU** (RD 1007/2023): registros de facturación encadenados con **huella** y código QR; el RDL 43/2026 aplazó su adaptación a **octubre de 2028**. **SII**: suministro inmediato del IVA en **cuatro días**.
+No confundas: **FACe** recibe facturas al sector público; **SII** envía registros a Hacienda; **VERI*FACTU** regula el programa.
+# Seguridad y confianza
+Fraudes: tarjetas robadas, suplantación, tiendas falsas, **toma de cuenta**. Medidas: autenticación, velocidad de compra, dirección, análisis de riesgo, TLS y revisión del código de terceros en la página de pago.
+Resolución de litigios: hojas de reclamaciones, Junta **Arbitral** de Consumo, tribunales. **Accesibilidad**: la **Ley 11/2023** transpone la Directiva (UE) 2019/882; el comercio electrónico debe ser accesible desde el **28 de junio de 2025**, salvo microempresas de servicios.
+> Desistimiento: 14 días desde que se recibe.
+> PSD2: dos factores de categorías distintas.
+> El código de seguridad de la tarjeta no se guarda.
+> FACe, sector público; SII, Hacienda.
+> Conversión: compras entre visitas.
+@@ telecom
+# Ley 11/2022, estructura para situarse
+**Ley General de Telecomunicaciones**, transpone el **Código Europeo**, Directiva (UE) 2018/1972. Las telecomunicaciones son **servicios de interés general** en **libre competencia**; solo son servicio público las de **seguridad nacional, defensa nacional, seguridad pública, seguridad vial y protección civil** (art. 4).
+Competencia **exclusiva del Estado** (art. 149.1.21.ª CE). **No** es objeto de esta ley el régimen de contenidos audiovisuales (Ley 13/2022) ni el de los servicios de la sociedad de la información.
+Objetivos: competencia, inversión en redes de **muy alta capacidad**, uso eficiente de espectro y numeración, cohesión, protección de usuarios, neutralidad tecnológica.
+# Operar en España
+**Notificación previa** al **Registro de Operadores**, que lleva la **CNMC**. No hace falta licencia para explotar redes o prestar servicios, salvo uso del **dominio público radioeléctrico** cuando la ley lo exige. Los servicios de comunicaciones interpersonales **independientes de la numeración**, como mensajería por Internet, tienen un régimen más ligero.
+**Derechos de ocupación** de propiedad privada y dominio público. Los ayuntamientos no pueden imponer restricciones absolutas; se usa **declaración responsable** para muchas instalaciones. **Compartición** de infraestructuras y coubicación.
+**Real Decreto 330/2016**: reduce el coste de desplegar: acceso a obra civil. Lo completa el **Reglamento (UE) 2024/1309**, de infraestructura de gigabit.
+# Quién hace qué
+- **CNMC**: análisis de mercados, **operadores con poder significativo**, obligaciones, conflictos, numeración y registro.
+- **Ministerio** para la Transformación Digital: política, **espectro**, servicio universal, inspección y sanción en su ámbito, atención al usuario.
+- **AEPD**: datos y secreto en lo que le corresponde. **ORECE** o BEREC: reguladores europeos. **UIT**: espectro y normas mundiales.
+**Análisis de mercados**: definir mercado, ver si hay competencia efectiva, declarar poder significativo e imponer obligaciones: transparencia, no discriminación, **separación contable**, acceso, **control de precios**, y como último recurso, separación funcional. Umbral de presunción: en torno al **40-50 %** de cuota junto con otros indicios.
+# Servicio universal y usuarios
+**Servicio universal**: acceso adecuado y asequible a **banda ancha** desde ubicación fija y a comunicaciones de voz, con independencia del lugar. Hasta el 31 de diciembre de 2026, la velocidad mínima es de **10 Mb/s** de bajada. El **RD 1026/2026**, de 18 de noviembre, la eleva a **100 Mb/s** de bajada y 5 de subida desde el **1 de enero de 2027**. Medidas para discapacidad y rentas bajas.
+**Derechos**: contrato con información resumida, **vigencia máxima de 24 meses**, aviso de prórroga, cambio de operador con **portabilidad** en un día hábil, desconexión de servicios, factura desglosada, compensación por interrupción y reclamación. **Oficina de Atención al Usuario de Telecomunicaciones**.
+**112**: gratuito y con localización del llamante. **Alertas públicas**: ES-Alert.
+**Neutralidad de red**: Reglamento (UE) 2015/2120. Prohíbe bloquear, ralentizar o discriminar, salvo ley, seguridad o congestión excepcional. **Itinerancia**: Reglamento (UE) 2022/612, sin recargo en la Unión hasta **2032**, con uso razonable.
+# Espectro radioeléctrico
+Bien de **dominio público** con titularidad y gestión del Estado. **Cuadro Nacional de Atribución de Frecuencias** (CNAF). Usos: **común** (bandas libres como 2,4 y 5 GHz, con límites), **especial** (radioaficionados) y **privativo** (autorización o **concesión**).
+Se asigna por orden de solicitud o por **licitación** si hay limitación. Duración, mercado secundario y tasas. **5G**: **700 MHz** (cobertura), **3,4 a 3,8 GHz** (equilibrio) y **26 GHz** (capacidad). Más frecuencia, más ancho de banda y menos alcance.
+**Emisiones**: el RD 1066/2001 fija límites de exposición basados en recomendación europea.
+# Seguridad y resiliencia
+Secreto de las comunicaciones (art. 18.3 CE), **interceptación** con autorización judicial, **conservación de datos** por la Ley 25/2007, cuya aplicación debe leerse con la jurisprudencia del Tribunal de Justicia. **Seguridad 5G**: Real Decreto-ley **7/2022** y Esquema Nacional de Seguridad de redes y servicios 5G (RD 443/2024): análisis de riesgos, suministradores de alto riesgo y diversificación.
+**Infracciones**: muy graves, hasta **20 millones de euros**; graves, hasta dos; leves, hasta 100.000. Si sanciona la **CNMC**: en las muy graves, de una a cinco veces el **beneficio bruto** obtenido o, si no puede calcularse, hasta el 2 % del volumen de negocios; en las graves, hasta el doble o el 1 %. Prescriben a los **tres, dos y un año** (arts. 109 y 113).
+Caso: una universidad ofrece Wi-Fi a sus estudiantes en régimen de **autoprestación**. No actúa como operador que presta servicio al público, aunque debe cumplir seguridad y uso del espectro.
+> Notificar al Registro de Operadores no es pedir licencia.
+> CNMC regula mercados; el Ministerio gestiona el espectro.
+> Permanencia máxima: 24 meses.
+> Neutralidad: no bloquear ni ralentizar sin causa legal.
+> Más frecuencia, más capacidad y menos alcance.
+@@ mail
+# Un mensaje, de extremo a extremo
+Agentes: **MUA** (cliente), **MSA** (envío), **MTA** (transporte), **MDA** (entrega). El cliente envía por **587** con STARTTLS o **465** con TLS implícito; entre servidores se usa **25**. El MTA busca el registro **MX**: gana el de **menor** número de preferencia. Se lee por **IMAP** (143, 993) o **POP3** (110, 995).
+Diálogo SMTP: `EHLO`, `MAIL FROM`, `RCPT TO`, `DATA`, punto en línea sola y `QUIT`. Respuestas: **2xx** correcto, **3xx** continúa, **4xx** fallo **temporal** (se reintenta), **5xx** **permanente** (rebota).
+**Sobre** y **cabecera** son distintos: `MAIL FROM` dirige los rebotes; `From:` es lo que ve la persona. Por eso se puede falsificar el remitente visible.
+Leer cabeceras: `Received` se añade **arriba** en cada salto; se lee de abajo arriba. `Message-ID`, `Reply-To`, `Return-Path`, `Authentication-Results`.
+# MIME y tamaño
+SMTP nació para ASCII de 7 bits. **MIME** define `Content-Type` y `Content-Transfer-Encoding`. **Base64** convierte 3 bytes en 4 caracteres: crece un **33 %**. Un adjunto de 15 MB ocupa unos 20 en tránsito.
+`multipart/alternative`: mismo contenido en texto y HTML. `multipart/mixed`: con adjuntos. `multipart/related`: imágenes incrustadas.
+# Autenticar el dominio
+- **SPF**: registro TXT con servidores autorizados, `v=spf1 ip4:192.0.2.10 include:proveedor.example -all`. Comprueba el dominio del **sobre**; se rompe con reenvíos. Máximo de **10** consultas DNS.
+- **DKIM**: firma cabeceras y cuerpo con clave privada; la pública está en `selector._domainkey.dominio`. Sobrevive a reenvíos si no se modifica.
+- **DMARC**: exige **alineación** de SPF o DKIM con el `From:` y dicta política: `none`, `quarantine` o `reject`, con informes `rua`.
+Despliegue sensato: `none` con informes, corregir emisores legítimos, `quarantine` y `reject`.
+**MTA-STS** y **DANE** obligan a TLS entre servidores. **ARC** conserva resultados en reenvíos. **BIMI** muestra el logotipo.
+**Cifrar contenido**: **S/MIME**, con certificados X.509 y jerarquía, u **OpenPGP**, con red de confianza. TLS protege el **canal**, no el mensaje almacenado.
+# Correo no deseado y ataques
+Capas: reputación de IP, listas negras (DNSBL), **lista gris**, filtros bayesianos, sandbox de adjuntos, reescritura de enlaces. **Compromiso de correo corporativo**: orden de pago falsa desde cuenta real o parecida; se combate con doble factor y **verificación por otro canal**. **Relé abierto**: servidor que reenvía correo de cualquiera; hay que evitarlo.
+Caso: un proveedor dice por correo que cambió de cuenta bancaria. SPF, DKIM y DMARC correctos. Puede ser su cuenta **comprometida**: se llama al número que ya consta.
+# Plataformas y mensajería
+**Exchange**, Microsoft 365, Postfix, Dovecot, Zimbra. Copias, archivado con retención legal, prevención de fuga, delegaciones y buzones compartidos.
+**XMPP**: extensible, en XML y federado; direcciones como `ana@org.example`. **Matrix**: federado, con historial replicado. **Signal** usa doble trinquete para **secreto hacia delante**. Mensajería de consumo para asuntos oficiales: problemas de archivo, control y protección de datos.
+**Colas de mensajes**, como **AMQP** o **MQTT**, comunican **aplicaciones**; no son mensajería entre personas.
+# Directorio y LDAP
+**X.500** definió el modelo; **LDAP** lo simplifica sobre TCP/IP: **389** y **636** con TLS. Árbol de entradas con **DN**: `cn=Ana Ruiz,ou=Personal,dc=org,dc=es`. **RDN**: la parte propia. **Clases de objeto** y atributos en un **esquema**.
+Operaciones: `bind`, `search` (base, **ámbito**: base, un nivel o subárbol; filtro), `add`, `modify`, `delete`, `unbind`. Filtro: `(&(objectClass=person)(|(ou=TI)(ou=RRHH)))`, personas de TI **o** RRHH. **LDIF**: formato de intercambio.
+Optimizado para **muchas lecturas y pocas escrituras**. **Active Directory**: LDAP, Kerberos y DNS; dominio, árbol, **bosque**, unidad organizativa, sitio, **catálogo global** (3268). **Replicación** multimaestro y cinco papeles **FSMO**: maestro de esquema y de nombres (bosque); RID, emulador PDC e infraestructura (dominio).
+> Menor preferencia MX, mayor prioridad.
+> 4xx se reintenta; 5xx rebota.
+> DMARC exige alineación con el From visible.
+> Base64 añade un tercio.
+> LDAP: 389; con TLS, 636.
+@@ chain
+# Construir un bloque con números
+Un bloque reúne transacciones, **hash del anterior**, marca de tiempo, **raíz de Merkle**, dificultad y nonce. Cambiar una transacción cambia su hash, la raíz y todos los bloques posteriores.
+**Árbol de Merkle** con 1.024 transacciones: demostrar que una está incluida requiere **10 hashes**, log₂ 1.024, no 1.024.
+**Prueba de trabajo**: hallar un hash con determinados ceros iniciales. Si se exigen 20 bits a cero, hacen falta de media 2²⁰, algo más de **un millón** de intentos; comprobarlo, uno.
+Confianza por **confirmaciones**: cuantos más bloques encima, más caro reescribir. **Doble gasto**: usar dos veces la misma unidad.
+# Consenso comparado
+- **PoW**: energía; abierta. Bitcoin. **PoS**: participación en depósito y penalización o *slashing*. **Ethereum** desde septiembre de 2022, con más de un 99 % menos de consumo.
+- **PoA**: validadores identificados. **PBFT**: tolera f fallos bizantinos con **3f + 1** nodos. **Raft**: solo fallos de **parada**, mayoría de 2f + 1.
+Ejercicio: red de 10 nodos con PBFT. 3f + 1 ≤ 10: f = **3**. Con Raft, 10 nodos toleran **4** caídas; 9, también 4.
+**Finalidad** probabilística (PoW) o **determinista** (PBFT). **Trilema**: descentralización, seguridad y escalabilidad.
+# Tipos de red
+**Pública sin permiso**, **pública con permiso**, **privada** y **de consorcio**. **Hyperledger Fabric**: identidades por **MSP**, pares que respaldan, servicio de **ordenación**, **canales**, *chaincode* y política de respaldo; flujo **ejecutar, ordenar, validar**. **Besu**: cliente de Ethereum para empresa. **Alastria**: consorcio español.
+Escalar: **segunda capa** (canales, *rollups* optimistas y de conocimiento cero), fragmentación y cadenas laterales.
+# Contratos inteligentes
+Código que se ejecuta en todos los nodos. En Ethereum, máquina **EVM**, lenguaje **Solidity** y pago en **gas**: gas usado × precio. Con 50.000 unidades a 20 gwei: 1.000.000 gwei = **0,001 ETH**.
+**Inmutables** por defecto: un fallo queda. Vulnerabilidades: **reentrada**, desbordamiento, control de acceso, dependencia de la hora, **oráculo** manipulado. Buenas prácticas: comprobar, actualizar estado y después interactuar; auditoría, límites y pausa.
+No son contratos jurídicos por sí mismos: pueden ejecutar parte de un acuerdo. El **Reglamento (UE) 2023/2854** fija requisitos para contratos inteligentes que ejecutan acuerdos de intercambio de datos.
+# Identidad, activos y regulación
+**Identidad autosoberana**: **DID** y **credenciales verificables** del W3C; emisor, titular y verificador. La cadena guarda claves y revocaciones, **no datos personales**.
+**RGPD**: choque con **supresión** y rectificación. Un hash de un dato personal puede seguir siendo **seudónimo**. Solución: datos fuera, referencia con sal dentro y responsables definidos.
+**MiCA**, Reglamento (UE) 2023/1114: fichas referenciadas a activos, **de dinero electrónico** y otras; proveedores autorizados. **eIDAS 2** crea el **libro mayor electrónico cualificado**, con presunción de orden cronológico e integridad. **NFT**: identifica un activo único; no transmite por sí solo derechos de autor. **ISO/TC 307**: normalización.
+# EBSI y la Administración
+**European Blockchain Services Infrastructure**: red con permiso de los Estados y la Comisión, hoy bajo el consorcio **EUROPEUM**. Casos: diplomas, trazabilidad documental, credenciales de seguridad social.
+Diplomas: la universidad **emite** una credencial firmada, la persona la **guarda** en su cartera y una empresa la **verifica** consultando claves y revocación, sin llamar a la universidad.
+# ¿Hace falta?
+Preguntas en orden: ¿hay varios que **escriben**? ¿No confían en un tercero? ¿Necesitan historial común inalterable? ¿Pueden compartirse esos datos? ¿Aceptan menos rendimiento? Si alguna respuesta es no, basta una **base de datos** con registro firmado y sellado de tiempo.
+Caso: un ministerio quiere impedir que se alteren sus propias actas. Un solo escritor y autoridad reconocida: **firma, sello de tiempo y archivo electrónico**. Blockchain sobra.
+> Merkle: prueba en log₂ n pasos.
+> PBFT: 3f + 1; Raft: 2f + 1.
+> Datos personales, fuera de la cadena.
+> Contrato inteligente no equivale a contrato jurídico.
+> Un solo escritor de confianza: base de datos.
+@@ apps
+# Decidir el tipo de aplicación
+- **Nativa**: Kotlin con **Jetpack Compose** o Swift con **SwiftUI**. Mejor rendimiento e integración; dos códigos.
+- **Multiplataforma**: **Flutter** (dibuja sus componentes), **React Native** (componentes nativos), **.NET MAUI**, **Kotlin Multiplatform** (comparte lógica).
+- **Híbrida**: web en un contenedor (**Capacitor**, Cordova). **PWA**: manifiesto, **service worker** y HTTPS; sin tienda, con límites según sistema.
+Ejemplo de decisión: trámite que se usa una vez al año: **web adaptable**, no app. Inspección de campo sin cobertura, con cámara y firma: **app** con modo sin conexión. Servicio diario con avisos: app o PWA.
+# Android por dentro
+Núcleo Linux, capa de abstracción de hardware, bibliotecas, **ART** (compila antes y durante la ejecución), marco y aplicaciones. Cada app tiene su **usuario Linux** y su espacio aislado.
+Componentes: **Activity** (pantalla), **Service** (segundo plano), **BroadcastReceiver** (avisos), **ContentProvider** (compartir datos). **Intent** explícito o implícito. **AndroidManifest.xml** declara componentes y permisos.
+Ciclo de Activity: `onCreate`, `onStart`, `onResume`, `onPause`, `onStop`, `onDestroy`. Al girar, se recrea: el estado va en un **ViewModel**. Tareas diferidas: **WorkManager**. Datos: **Room** sobre SQLite.
+Permisos **normales** (instalación) y **peligrosos** (en ejecución). **minSdk**: versión mínima; **targetSdk**: versión para la que se diseñó. Paquete **AAB** para la tienda; **APK**, instalable.
+# iOS por dentro
+Capas: núcleo Darwin, servicios, medios y **Cocoa Touch**. Estados: no iniciada, inactiva, activa, segundo plano y suspendida. **Info.plist** declara configuración y el **motivo** de cada permiso. **Core Data** o SwiftData, **Keychain** para secretos, **Secure Enclave** para claves. **ARC** gestiona memoria por recuento de referencias: cuidado con **ciclos**, que se rompen con `weak`.
+Distribución: App Store, **TestFlight**, empresa. En la Unión, el **Reglamento de Mercados Digitales** obligó a admitir tiendas alternativas.
+# Arquitectura y datos
+**MVVM** y flujo unidireccional; capas de interfaz, dominio y datos. **Sin conexión primero**: base local como fuente, cola de cambios y resolución de **conflictos** (última escritura, fusión o decisión de la persona).
+Red: reintentos con **espera exponencial**, compresión, paginación y caché. Batería: agrupar peticiones y usar **notificaciones push** (FCM en Android, APNs en iOS) en vez de preguntar cada minuto. El contenido sensible no viaja en el aviso: «Tiene una notificación nueva».
+# Seguridad móvil
+**OWASP MASVS** (requisitos) y **MASTG** (pruebas). Riesgos: secretos en el código, almacenamiento sin cifrar, TLS mal validado, permisos excesivos, bibliotecas con seguimiento.
+- Claves en **Keystore** o Keychain. **OAuth 2.0 con PKCE** en el navegador del sistema, no en una vista web incrustada. Biometría para desbloquear una **clave**, no como simple sí o no. **Certificate pinning** con plan de rotación.
+- La **ofuscación** dificulta, no protege secretos: el control importante está en el servidor.
+**MDM, MAM y EMM**; perfiles de trabajo; borrado selectivo. **BYOD** frente a **COPE**.
+# Publicar y medir
+Firma, versión (código entero creciente y nombre visible), ficha, clasificación por edad, **etiquetas de privacidad**, revisión. **Despliegue gradual**: 1 %, 10 %, 50 % y 100 %, con parada si suben los fallos. No se puede obligar a actualizar de inmediato: la API debe mantener **versiones** anteriores.
+Métricas: usuarios activos, **retención**, sesiones sin fallos, arranque, valoración. Ejercicio: 40.000 sesiones y 120 fallos: 99,7 % sin fallos.
+**Accesibilidad**: TalkBack y VoiceOver, objetivos táctiles amplios (48 dp en Android, 44 pt en iOS), tamaño de letra del sistema. El **RD 1112/2018** se aplica a apps del sector público; desde junio de **2021**.
+**Tendencias**: IA en el dispositivo, pantallas plegables, **passkeys**, credenciales de la cartera europea, funciones instantáneas y superaplicaciones.
+> Uso anual: web; uso diario o sin conexión: app.
+> El estado de pantalla va en ViewModel, no en la Activity.
+> PKCE y navegador del sistema para iniciar sesión.
+> La API convive con versiones antiguas.
+> Un secreto dentro de la app no es secreto.

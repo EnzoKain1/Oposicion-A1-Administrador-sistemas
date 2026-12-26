@@ -1,0 +1,288 @@
+@@ pj
+# Preguntas razonadas
+**¿Quién preside el Consejo General del Poder Judicial?** El Presidente del **Tribunal Supremo**. El Rey lo nombra a propuesta del propio Consejo, por mayoría de tres quintos. No lo elige el Gobierno ni el Congreso.
+**¿Puede un juez pertenecer a un partido?** No mientras esté en activo (art. 127). Sí a una **asociación profesional**. La prohibición alcanza a jueces, magistrados y **fiscales**.
+**¿Qué significa inamovible?** Que no puede ser separado, suspendido, trasladado ni jubilado sino por las causas y con las garantías de la **ley**. No significa que su puesto sea perpetuo.
+**Un ciudadano recurre una multa municipal.** Primero, vía administrativa: los actos del alcalde la agotan, así que cabe **reposición** potestativa. Después, sección de lo **contencioso-administrativo** del tribunal de instancia.
+**Una empresa reclama a otra una factura.** Orden **civil**. **Un trabajador de esa empresa reclama salarios.** Orden **social**. **La Administración impaga un contrato administrativo.** Orden **contencioso-administrativo**.
+**¿Quién nombra a los magistrados del Constitucional?** El Rey, a propuesta de Congreso (4), Senado (4), Gobierno (2) y Consejo General (2). Total, **doce**.
+**¿Cabe recurso de casación ante la Audiencia Nacional?** No: la casación es del **Tribunal Supremo**, con casos de casación autonómica ante los tribunales superiores de justicia.
+**¿Quién ejecuta las sentencias?** Juzgar y **hacer ejecutar lo juzgado** corresponde a jueces y tribunales. La Administración colabora, pero no decide si cumple.
+# Recursos judiciales en orden
+- **Reposición o reforma**: ante quien dictó la resolución interlocutoria.
+- **Apelación**: segunda instancia; revisa hechos y derecho. **Suplicación**: en lo social, ante el tribunal superior.
+- **Casación**: unifica doctrina y corrige infracciones; no es una tercera instancia.
+- **Revisión**: contra sentencias **firmes**, por motivos excepcionales como documentos nuevos o falsedad.
+- **Amparo**: Tribunal Constitucional, cuando se agotan las vías, con **especial trascendencia constitucional**. Plazo, desde resolución judicial, **30 días**; 20 si la vulneración procede del Gobierno o la Administración, y tres meses para actos parlamentarios.
+- **Tribunal Europeo de Derechos Humanos**: agotadas las vías internas, en **cuatro meses**. No anula la sentencia, pero su condena puede abrir una revisión.
+# Resoluciones: quién dicta qué
+- **Providencia**: ordena el proceso, sin motivación necesaria. **Auto**: decide cuestiones e incidentes, motivado. **Sentencia**: resuelve el fondo, con encabezamiento, antecedentes, **fundamentos de derecho** y **fallo**. Las tres, del juez.
+- **Diligencia de ordenación** y **decreto**: del **letrado** de la Administración de Justicia.
+Ejemplo: admitir una demanda puede hacerlo el letrado por decreto; inadmitirla corresponde al juez por auto.
+**Firme**: ya no cabe recurso. **Cosa juzgada**: no se puede volver a juzgar lo mismo entre las mismas partes.
+# Tribunal del Jurado
+**LO 5/1995**. Nueve titulares, dos suplentes y un magistrado. Delitos como homicidio, allanamiento de morada, cohecho o malversación. El jurado declara probados los **hechos** y la **culpabilidad**; el magistrado redacta la sentencia y fija la **pena**. Para declarar probado un hecho desfavorable se exigen **siete** votos; para la culpabilidad, **siete**; para la inculpabilidad, **cinco**.
+Ser jurado es un **derecho y un deber**, retribuido. Hace falta ser español, mayor de edad, estar en pleno ejercicio de los derechos políticos, saber leer y escribir, ser vecino de un municipio de la provincia del delito y tener aptitud suficiente. La discapacidad no excluye: la Administración de Justicia da los apoyos necesarios. Quien ejerce ciertos cargos jurídicos o políticos es incompatible.
+# Administración de Justicia digital
+**Real Decreto-ley 6/2023**: expediente judicial electrónico, actos **telemáticos**, sede judicial electrónica, Carpeta Justicia y tratamiento de datos. **Reparto de papeles**: la función de juzgar es estatal; los **medios personales y materiales** pueden depender de comunidades con competencias asumidas y, en el resto, del Ministerio.
+La LO 1/2025 exige en muchos asuntos civiles y mercantiles intentar antes un **medio adecuado de solución de controversias**, como mediación, conciliación u oferta confidencial.
+@@ age
+# Preguntas razonadas
+**¿Es alto cargo un subdelegado del Gobierno?** No se le incluye por serlo: su nivel es de subdirector general y es funcionario A1. El **Delegado** sí tiene condición de alto cargo.
+**Un ministro delega en un secretario de Estado y este quiere delegar en un director general.** Regla: **no cabe** subdelegar, salvo autorización expresa de una ley.
+**El director general avoca un expediente que tramita la subdirección.** Puede si es su superior y motiva la decisión. No necesita que la competencia fuera delegada antes.
+**Se crea una dirección general mediante orden ministerial.** Incorrecto: **real decreto** del Consejo de Ministros.
+**Un órgano colegiado de 9 miembros se reúne en primera convocatoria con presidenta, secretario y 3 miembros más.** Si el secretario es miembro, asisten 5: supera la **mitad** (4,5). Válida.
+**Un asunto no estaba en el orden del día.** Solo puede tratarse si asisten **todos** y se declara urgente por mayoría.
+**¿Qué organismo se rige por derecho privado en general?** La **entidad pública empresarial**, salvo en la formación de su voluntad, potestades administrativas y materias que la ley reserva.
+**¿Una sociedad mercantil estatal ejerce autoridad pública?** No puede disponer de facultades que impliquen ejercicio de **autoridad**, salvo que una ley lo atribuya de forma excepcional.
+# Principios de la organización
+**Artículo 103 CE**: servir con objetividad los intereses generales, con **eficacia, jerarquía, descentralización, desconcentración y coordinación**, y sometimiento pleno a la ley y al Derecho. **Memoriza la lista**: «eficiencia» está en la Ley 40/2015, no en el 103.
+**Artículo 3 de la Ley 40/2015**: servicio efectivo a los ciudadanos, simplicidad, participación, objetividad y transparencia, racionalización, buena fe, confianza legítima, lealtad institucional, responsabilidad, planificación por objetivos, eficacia, economía y **eficiencia**.
+- **Descentralizar**: traspasar a **otra persona jurídica**. **Desconcentrar**: a otro órgano de la **misma**. **Jerarquía**: dar órdenes y resolver recursos. **Coordinación**: unidad entre órganos sin dependencia. **Tutela**: control sobre entes con personalidad propia.
+**Órgano**: unidad con funciones de efectos jurídicos frente a terceros o de actuación preceptiva. Una mesa de trabajo sin esas funciones es una **unidad**.
+# Quién agota la vía administrativa en la AGE
+Actos del Consejo de Ministros, ministros y secretarios de Estado en sus competencias, los de órganos directivos con nivel de **director general o superior** en **materia de personal**, y los de máximos órganos de dirección de organismos y entidades, salvo que su ley diga otra cosa (artículo 114.2 de la Ley 39/2015).
+Ejemplo: un director general resuelve una subvención. No agota: **alzada** ante su superior. El mismo director general resuelve un asunto de personal: **agota**.
+# Gobierno: estructura y colaboración
+**Consejo de Ministros**, **Comisiones Delegadas**, Presidente, vicepresidentes y ministros. **Órganos de apoyo**: secretarios de Estado, **Comisión General de Secretarios de Estado y Subsecretarios** (prepara el Consejo; no decide por delegación), Secretariado del Gobierno y **gabinetes**, con personal eventual que no puede dictar actos.
+Los ministros **sin cartera** responden de una función concreta sin departamento. Las **deliberaciones** del Consejo son **secretas**.
+# Un organismo de principio a fin
+Propuesta con plan de actuación, informe de Hacienda, **ley** de creación, estatutos por real decreto, inscripción en INVENTE. Controles: **eficacia** por el ministerio de adscripción y **supervisión continua**. Al terminar su fin o perder viabilidad: **disolución**, liquidación o fusión. Los organismos **no pueden** crearse para duplicar servicios existentes.
+@@ infoadm
+# Preguntas razonadas
+**Una persona pide por teléfono el estado de la solicitud de su padre.** Es información **particular**: hace falta que sea interesado o acredite **representación**. Se le explica cómo apoderarla: comparecencia, Registro Electrónico de Apoderamientos o autorización.
+**Un periodista pide el sueldo de un subdirector general.** Es información pública; para puestos de libre designación o especial confianza suele prevalecer el **interés público**. Se da el dato sin información irrelevante, como descuentos personales.
+**Alguien pide un informe que habría que elaborar cruzando cinco bases.** Puede ser **reelaboración**, causa de inadmisión, pero hay que **justificarla**. Extraer un listado con una consulta sencilla no lo es.
+**Se presenta una queja anónima.** Las quejas formales requieren identificación y datos para contestar. Un hecho grave anónimo puede servir para investigar, y hay además **canales internos** de información conforme a la **Ley 2/2023**, que protege a quien informa.
+**Una persona presenta una petición de contenido imposible.** Se tramita y se responde motivando. Si es competencia de otra institución, se remite en el plazo legal y se comunica.
+**Un ciudadano pide que se le lea una notificación.** Se le ayuda a entenderla sin sustituir su voluntad, y se le indica **órgano, plazo y recurso**. No se le aconseja qué decidir como si fuera su abogado.
+# Orientar sin crear problemas
+Tres frases seguras: «Según la convocatoria publicada, el plazo termina el día 14»; «Esa valoración corresponde al órgano instructor»; «Le doy por escrito el enlace oficial».
+Tres frases peligrosas: «Seguro que se la conceden»; «Aunque se pase del plazo no ocurre nada»; «Eso no hace falta presentarlo», sin comprobarlo.
+Si te equivocas: corregir cuanto antes, dejar constancia y avisar a la unidad. El **plazo de un recurso** no se amplía por un error verbal, aunque pueda generar responsabilidad.
+# Plazos que se confunden
+Ejercicio: notificación el **martes 10 de marzo**.
+- **Diez días hábiles** para subsanar: cuentan desde el miércoles 11; se excluyen sábados, domingos y festivos. Sin festivos: termina el **martes 24**.
+- **Un mes** para recurrir: termina el **10 de abril**; si es inhábil, el primer día hábil siguiente.
+- Si el mes de vencimiento no tiene día equivalente, el **último** día del mes: del 31 de enero, vence el 28 o 29 de febrero.
+Un plazo «por horas» se cuenta de hora en hora, todas hábiles si el día lo es, y no puede superar **24 horas** expresado en horas.
+**Inhábil** en el municipio de residencia de la persona o en la sede del órgano: inhábil **en todo caso**.
+# Notificaciones que explica la oficina
+**En papel**: en el domicilio; si nadie recoge, segundo intento en los **tres días** siguientes a hora distinta, con diferencia mínima de **tres horas**. Si el primero fue antes de las **15:00**, el segundo debe ser después, y al revés. Puede recogerla cualquier mayor de **14 años** que se identifique. Si fracasa: anuncio en el **BOE**.
+**Electrónica**: por comparecencia en sede, **DEHú** o ambas. Se entiende **rechazada** a los **diez días naturales** sin acceder, si es obligatoria o elegida. El aviso al móvil **no es la notificación**: si no llega, la notificación sigue siendo válida.
+**Rechazada**: el procedimiento sigue. **Contenido**: texto íntegro, si agota la vía, recursos, órgano y plazo.
+# Colectivos y accesibilidad
+Lenguaje claro, lectura fácil, intérprete, documentos ampliados, cita accesible y prioridad razonable. La **Ley 11/2023** y el **RD 193/2023** desarrollan condiciones de accesibilidad de bienes y servicios a disposición del público. Un sitio web público debe tener **mecanismo de comunicación** para informar de barreras y **declaración de accesibilidad**.
+@@ atenc
+# Preguntas razonadas
+**Una señora no entiende la carta y se pone a llorar.** Primero la persona: asiento, tiempo y privacidad. Después el contenido: qué dice, qué puede hacer y hasta cuándo. No minimizar («no es nada»).
+**Un usuario insulta por una espera larga.** Reconocer la demora, límite respetuoso y opciones. Contestar con otro insulto agrava el conflicto y puede tener consecuencias disciplinarias.
+**Una persona ciega pide ayuda para rellenar un formulario.** Se lee **completo**, se escribe lo que dicta, se relee y firma ella. No se resume omitiendo cláusulas.
+**Un acompañante contesta por una persona con discapacidad intelectual.** Se devuelve la pregunta a la persona, con lenguaje sencillo; el acompañante apoya, no sustituye.
+**Llega alguien con un perro de asistencia.** Entra. El derecho de acceso no depende de que el resto del público esté conforme.
+**Un compañero comenta en voz alta el expediente de una vecina.** Vulnera el deber de **secreto**. Se le pide que pare y se comunica si procede.
+**Un usuario graba con el móvil.** Mantener el trato, evitar que se vean datos de terceros y seguir el protocolo del centro. No arrebatar el teléfono.
+# Diálogo: de la respuesta mala a la buena
+- Mala: «Eso no es aquí». Buena: «Ese trámite lo lleva el Registro Civil, en la calle Mayor, 4. Abre hasta las 14:00. ¿Le anoto la dirección?».
+- Mala: «Ya se lo he explicado». Buena: «Se lo explico de otra manera».
+- Mala: «Tiene que traer el modelo 030». Buena: «Falta el impreso para comunicar el cambio de domicilio. Lo puede rellenar aquí».
+- Mala: «El sistema no me deja». Buena: «Ahora mismo la aplicación no responde. Si lo desea, registro su escrito y le doy justificante».
+# Prevenir y trabajar en equipo
+**Prevención de agresiones**: diseño del puesto con salida, botón de aviso, formación, registro de incidentes, apoyo posterior. Después de un incidente: atender a la persona agredida, comunicar, denunciar si procede y revisar la causa.
+**Cuidado propio**: el **desgaste profesional** reúne agotamiento emocional, despersonalización y baja realización. Señales: cinismo, irritabilidad, insomnio. Medidas: pausas, rotación, reparto de casos difíciles y ayuda profesional.
+**Relevo**: contar al siguiente turno los casos abiertos. Dos informaciones distintas en la misma oficina dañan más que una espera.
+# Imagen y protocolo del puesto
+Puntualidad, identificación visible, mesa sin documentos ajenos, pantalla fuera de la vista del público. **Tratamiento**: usted por defecto; se cambia si la persona lo pide. Usar el nombre y el género con que la persona se presenta, con independencia de la tramitación registral, que sigue su procedimiento.
+**Interculturalidad**: no suponer por el aspecto. No elevar la voz a quien no domina el idioma; usar frases cortas y servicio de interpretación. Los menores no deben traducir asuntos delicados de su familia.
+# Caso completo de examen
+Un hombre con audífono pide duplicado de un documento, trae una autorización de su hermana y se queja de que la web no funciona. Orden: hablar de frente y ofrecer **bucle magnético**; separar tres asuntos: el **suyo**, el de la **hermana** (comprobar representación) y la **incidencia** de la web (tomar hora y pantalla, y ofrecer queja). Resolver el primero, indicar qué falta en el segundo y dar resguardo de la queja. Cerrar con un resumen **escrito**.
+@@ docreg
+# Preguntas razonadas
+**¿Certificado o copia auténtica?** Se pide probar que alguien está empadronado: **certificado**. Se pide que un título en papel valga en un expediente electrónico: **copia auténtica**.
+**Una empresa presenta un escrito en papel.** Se registra para no perder constancia y se **requiere subsanar** por vía electrónica. La fecha válida será la de la subsanación.
+**La sede estuvo caída el último día.** El órgano **puede** ampliar el plazo no vencido y debe publicar la incidencia y la ampliación. No es automático.
+**Un sobre dirigido a otra Administración llega a tu oficina.** Se admite y registra, y se envía por **SIR** si está integrada.
+**Un documento lleva CSV.** Cualquiera puede comprobarlo en la sede durante el tiempo que se indique. La copia impresa con CSV es auténtica si la emitió un órgano competente.
+**Un interesado quiere retirar el original de hace diez años.** Se consulta su estado y el calendario de conservación; lo digitalizado debió devolverse en su momento.
+**¿Se puede eliminar un expediente porque ocupa sitio?** No sin **dictamen** de la Comisión Superior Calificadora de Documentos Administrativos y autorización, en la AGE.
+# Hacer un oficio, un certificado y una diligencia
+**Oficio**: logotipo, destinatario, fecha, asunto, referencias, texto y firma. «Adjunto se remite el expediente 123/2026 para su informe».
+**Certificado**: identificación de quien certifica y su cargo; «CERTIFICA:»; hecho concreto; «Y para que conste, a petición de la interesada, se firma»; firma. No se certifica lo que se **supone** ni lo que otro archivo custodia.
+**Diligencia**: «Diligencia para hacer constar que en el día de hoy la interesada comparece y aporta el documento X». Fecha y firma.
+**Acta**: asistentes, orden del día, lugar y tiempo, puntos principales, acuerdos. La grabación puede acompañar al acta según el artículo 18 de la Ley 40/2015.
+# Contar sin fallos: tres ejercicios
+- Escrito enviado un viernes a las 23:58 con plazo ese día: **en plazo**. A las 00:01 del sábado: **fuera**.
+- Presentado en Correos el último día a las 13:00, sellado en la primera hoja: **en plazo**, aunque llegue tres días después.
+- Presentado por mensajería privada: cuenta el día en que **entra** en el registro.
+# Clasificar con un cuadro
+Cuadro funcional: 01 Órganos de gobierno; 02 Recursos humanos; 02.01 Selección; 02.02 Permisos; 03 Contratación; 03.01 Suministros; 04 Atención ciudadana; 04.01 Quejas.
+Solicitud de vacaciones de Ana: **02.02**, serie Permisos. Queja por ruido en la sala: **04.01**. Acta del comité de dirección: **01**. Oferta de una empresa para comprar sillas: **03.01**.
+Un cuadro por **funciones** resiste mejor los cambios que uno por unidades, porque los departamentos cambian de nombre.
+Ordenar: López de Haro, Luis; López, Antonio; López García, Eva; Lopes, Rui. Con criterio palabra a palabra: **Lopes; López, Antonio; López de Haro, Luis; López García, Eva**. Si las partículas se posponen, López Haro va después de López García: aplica la regla que fije el centro.
+# Transferir y conservar
+**Transferencia**: relación de entrega con serie, fechas extremas, número de cajas y signatura. Orden: acaba la tramitación, se expurga lo auxiliar (copias, borradores), se identifica y se entrega. La responsabilidad pasa con la **relación firmada**.
+**Condiciones de papel**: temperatura y humedad **estables**, orientativas de 18 a 21 °C y 45 a 55 %, sin luz directa, cajas libres de ácido, sin grapas metálicas. **Digital**: varias copias, comprobación de **integridad** con resúmenes, formatos vigentes, metadatos y migraciones. Una firma necesita **resellado** antes de que venza su certificado de sello.
+**Acceso**: derecho general, con límites. Documentos con datos que afecten a la intimidad: a los **25 años** de la muerte si se conoce, o **50** desde la fecha del documento, según la Ley 16/1985.
+@@ pge
+# Preguntas razonadas
+**El 1 de enero no hay presupuestos nuevos.** Se **prorrogan** los anteriores de forma automática, sin acto alguno. La prórroga no alcanza a créditos para programas que **terminaron**.
+**Una diputada presenta una enmienda que aumenta una inversión.** Necesita **conformidad del Gobierno**. Dentro de una sección, para prosperar en comisión, suele proponer **baja** de igual cuantía.
+**Un organismo quiere usar dinero de personal para comprar ordenadores.** **Transferencia de crédito**, con sus límites: del capítulo 1 al 6, con órgano competente y trámite.
+**Vende un coche oficial y quiere gastar lo ingresado.** Cabe una **generación de crédito**, que autoriza el ministro de Hacienda, pero solo en créditos de la **misma naturaleza económica**: lo obtenido por inmovilizado vuelve a inversión, no a gasto corriente (art. 53 LGP).
+**Llega una factura de diciembre en febrero.** Al ejercicio que terminó solo se imputan las obligaciones **reconocidas hasta fin de diciembre**. Puede pagarse con el presupuesto corriente si en el de origen se **anuló crédito** o si hay un crédito específico para ello; en otro caso hace falta una **norma con rango de ley** (art. 34 LGP). Excepción: los **atrasos de personal** y las **sentencias** van siempre al presupuesto vigente cuando se expide la orden de pago.
+**La intervención detecta falta de crédito.** **Reparo suspensivo**. No se «compensa» con otra partida sin modificar antes.
+**Un jefe de servicio encarga una reparación de palabra.** Sin procedimiento ni crédito: gasto **irregular**. Quien prestó de buena fe puede cobrar por la vía que evita el enriquecimiento injusto, y se depuran responsabilidades.
+# Calcular con el presupuesto
+Capítulos de gasto, en millones: 1, 40; 2, 12; 3, 2; 4, 60; 5, 3; 6, 15; 7, 20; 8, 6; 9, 10.
+- Operaciones **corrientes** (1 a 4): 114. **Capital** (6 y 7): 35. **No financieras** (1 a 7): **152**. **Financieras**: 16. Total: 168.
+Ingresos no financieros de 145: saldo no financiero de **−7**: **déficit** antes de ajustes de contabilidad nacional.
+Remanente: crédito definitivo 500.000; obligaciones reconocidas 460.000. **Remanente** 40.000. **Grado de ejecución**: 92 %. Pagado 400.000: pendiente de pago, 60.000; **cumplimiento**, 87 %.
+Plurianual: crédito inicial de 200.000. El año siguiente se pueden comprometer hasta **140.000**; el segundo, 120.000; el tercero y el cuarto, 100.000.
+# Estabilidad y deuda
+Tres reglas: **equilibrio o superávit estructural**, límite de **deuda** (60 % del PIB repartido: 44 % Administración central, 13 % comunidades y 3 % entidades locales) y **regla de gasto**. Desde **2024** se aplica un marco europeo reformado, con **planes fiscales a medio plazo** centrados en el gasto neto.
+Incumplir: medidas **preventivas**, **correctivas** (plan económico-financiero) y **coercitivas**. **AIReF** es la autoridad fiscal independiente. **Período medio de pago** a proveedores: 30 días como referencia.
+**Fondo de Contingencia**: no confundir con el fondo de rescate ni con el remanente. Atiende necesidades inaplazables sin crédito y se aplica por acuerdo del Consejo de Ministros.
+# Cuentas y transparencia
+**Plan General de Contabilidad Pública**: balance, resultado, cambios en patrimonio, flujos, **liquidación** y memoria. **Contabilidad financiera**: devengo. **Presupuestaria**: reconocimiento de derechos y obligaciones.
+**Cuentadantes**: titulares que rinden cuentas. La Intervención forma la Cuenta General; el Tribunal de Cuentas la examina en **seis meses** y la eleva a las Cortes. La información de ejecución se publica cada mes.
+@@ ue
+# Preguntas razonadas
+**¿Quién propone una ley europea?** Casi siempre la **Comisión**. El Parlamento y el Consejo pueden **pedirle** que proponga; la iniciativa ciudadana **invita**, no obliga.
+**¿Quién representa a la Unión en el exterior?** El **Presidente del Consejo Europeo** a su nivel, el **Alto Representante** en política exterior y la **Comisión** en lo demás.
+**España no transpone a tiempo una directiva. ¿Puede invocarla un ciudadano ante la Administración?** Sí, si la disposición es clara, precisa e incondicional y el plazo venció. No contra otro ciudadano. También cabe reclamar daños al **Estado**.
+**Un tribunal español cree que una ley nacional choca con un reglamento.** **Inaplica** la ley en ese caso; si duda, plantea cuestión prejudicial. No espera a que se derogue.
+**Votan 16 Estados a favor de 27 y suman el 63 % de la población.** 59 % de Estados, pero falta el **65 %**: **no** hay mayoría cualificada, salvo que la minoría no reúna cuatro Estados: si los contrarios que superan el 35 % fueran solo tres, se entendería alcanzada.
+**¿Aprueba el Consejo Europeo reglamentos?** No ejerce función legislativa. Lo hacen Parlamento y **Consejo**.
+**¿Es el euro moneda de todos los Estados?** No: **21** en 2026. Los que no tienen cláusula de exclusión se comprometen a adoptarlo al cumplir los criterios.
+# Criterios de convergencia
+Estabilidad de **precios**, **finanzas públicas** sin procedimiento de déficit excesivo (referencias del 3 % de déficit y 60 % de deuda), **tipo de cambio** dos años en el MTC II sin tensiones graves, y **tipos de interés** a largo plazo. Además, compatibilidad jurídica e independencia del banco central.
+**Eurosistema**: BCE y bancos centrales de países con euro. **SEBC**: BCE y todos los de la Unión. **Eurogrupo**: ministros de la zona euro, reunión informal con presidente propio.
+# Políticas principales
+- **Cohesión**: FEDER, **Fondo de Cohesión** (renta nacional por habitante inferior al 90 % de la media), **FSE+** y Fondo de Transición Justa. **Agricultura**: FEAGA y FEADER. **Investigación**: Horizonte Europa. **Educación**: Erasmus+. **Redes**: Conectar Europa.
+- **Competencia**: prohíbe acuerdos restrictivos (art. 101) y **abuso** de posición dominante (102), controla concentraciones y **ayudas de Estado** (107).
+- **Espacio de libertad, seguridad y justicia**: asilo, fronteras (**Frontex**), Europol, Eurojust, orden europea de detención y **Fiscalía Europea**, que persigue el fraude al presupuesto en los Estados participantes.
+- **Verde y digital**: neutralidad climática en 2050, reglamentos digitales.
+# Agencias que se preguntan
+**EUIPO**, Alicante, propiedad intelectual. **EU-OSHA**, Bilbao, seguridad y salud en el trabajo. **AECP**, Vigo, control de la pesca. Las tres, en **España**. **ENISA**, Atenas. **EMA**, Ámsterdam. **Frontex**, Varsovia. **Europol** y **Eurojust**, La Haya. **EASA**, Colonia.
+# Leer una referencia normativa
+`Reglamento (UE) 2016/679`: año y número. `Directiva 2014/24/UE`: en las anteriores a 2015, año y número con sigla al final. **Serie L** del Diario Oficial: legislación; **serie C**: comunicaciones. **EUR-Lex** ofrece todas las lenguas y el texto **consolidado**, que es informativo.
+Las **24 lenguas oficiales** tienen el mismo valor; si difieren, se busca el sentido común y el fin de la norma.
+@@ infbas
+# Preguntas razonadas
+**Un equipo va lento con diez programas abiertos y el disco trabaja sin parar.** Falta **RAM**: el sistema usa **memoria virtual** en disco. Solución: cerrar programas o ampliar memoria. Un procesador más rápido no lo arregla.
+**Un monitor 4K se ve a 30 Hz.** Cable o puerto que no da el ancho de banda. Se revisa la versión de HDMI o DisplayPort.
+**La hora se pierde al apagar.** Pila de la placa agotada.
+**Dos usuarios de igual contrato: uno a 600 Mb/s por cable y otro a 60 por Wi-Fi.** Banda de 2,4 GHz, distancia o interferencias. Pasar a 5 GHz, acercarse o usar cable.
+**¿Qué es un controlador?** Programa que permite al sistema usar un dispositivo. Sin él puede funcionar con uno **genérico** y menos funciones.
+**Un archivo pesa 3 kB y ocupa 4 kB en disco.** El **tamaño de asignación**: el archivo usa bloques completos.
+# Mantenimiento: qué hace cada cosa
+- **Desfragmentar**: discos magnéticos. **TRIM**: SSD. **Liberar espacio**: temporales. **Comprobar disco**: errores.
+- **Actualizar**: corrige fallos de seguridad. **Reiniciar**: libera memoria y aplica cambios. **Copia**: protege datos. **Antivirus**: detecta código dañino, sin sustituir a la prudencia.
+- **SAI**: tiempo para guardar y apagar; no es una copia.
+# Lógica y bases
+**AND**: 1 si ambos. **OR**: 1 si alguno. **XOR**: 1 si son distintos. **NOT**: invierte. 1010 AND 1100 = **1000**; OR = **1110**; XOR = **0110**.
+**Suma binaria**: 1011 + 0110 = **10001** (11 + 6 = 17). **Decimal a hexadecimal**: 200 = 12 × 16 + 8 = **C8**.
+**Codificación**: la letra A es 65 en ASCII, 41 en hexadecimal. «Ñ» en UTF-8 usa dos bytes; por eso un texto mal interpretado muestra «Ã‘».
+# Software: del sistema a la nube
+**Capas**: hardware, firmware, sistema operativo, aplicaciones y persona. **Aplicación web**: el navegador es el cliente. **Portátil**: se ejecuta sin instalar. **Suite ofimática**: LibreOffice (Writer, Calc, Impress, Base) y Microsoft 365. **Actualización** corrige; **versión nueva** añade o cambia.
+**Licencias**: una suscripción caducada puede dejar los documentos en modo lectura. Instalar una copia no autorizada incumple la ley y la política del organismo.
+# Red doméstica y del puesto
+**IP privada**: 10.x.x.x, 172.16 a 172.31 y 192.168.x.x. **Máscara**: separa red y equipo. **Puerta de enlace**: salida a otras redes. **DNS**: traduce nombres. **DHCP**: asigna la configuración. **MAC**: identifica la tarjeta.
+Diagnóstico en orden: cable o Wi-Fi, `ipconfig`, `ping` a la puerta de enlace, `ping` a una IP externa, `ping` a un nombre. Si falla solo el último: **DNS**. Si la IP empieza por 169.254: no respondió **DHCP**.
+@@ win
+# Preguntas razonadas
+**He borrado un acceso directo del escritorio. ¿He desinstalado el programa?** No: el acceso directo es un enlace. Desinstalar se hace en Aplicaciones instaladas.
+**No aparece la barra de tareas.** Puede estar en **ocultar automáticamente** o el Explorador bloqueado: Administrador de tareas, reiniciar **Explorador de Windows**.
+**Escribo y salen números en un portátil.** **Bloq Num** activado en teclado compacto.
+**Pulso una tecla cinco veces y aparece un aviso.** **Teclas especiales**, al pulsar Mayús.
+**Necesito una pantalla para la presentación y otra para mis notas.** Win + P, **Extender**. En Duplicar se vería lo mismo.
+**Quiero que el equipo no se suspenda al descargar.** Sistema, Inicio/apagado y batería, tiempos de pantalla y suspensión.
+**¿Qué diferencia hay entre cuenta estándar y administrador?** La estándar usa programas y cambia sus ajustes; la de administrador modifica el sistema y otras cuentas. En el trabajo se usa la **estándar**.
+**Un documento no se imprime.** Orden: impresora encendida y con papel, **predeterminada** correcta, cola sin pausa, cancelar trabajo bloqueado, reiniciar el servicio de cola y avisar.
+# Menús y clics
+- **Clic**: seleccionar. **Doble clic**: abrir. **Clic derecho** o **Mayús + F10**: menú contextual. **Rueda pulsada** en un enlace: pestaña nueva; en una pestaña: cerrarla.
+- En la barra de tareas: clic abre o alterna; **Mayús + clic**, ventana nueva; **Ctrl + Mayús + clic**, como administrador; clic central, otra ventana.
+**Vista previa**: al pasar el puntero por el icono se ven las ventanas. **Lista de accesos** (*Jump List*): clic derecho en el icono, con documentos recientes y tareas.
+# Teclado que ahorra tiempo
+- Texto: **Inicio** y **Fin** de línea; **Ctrl + Inicio** y **Ctrl + Fin** del documento; **Ctrl + flechas**, por palabras; con **Mayús**, seleccionan.
+- Diálogos: **Tab** avanza y Mayús + Tab retrocede; **barra espaciadora** marca casillas; flechas cambian opciones; **Alt + letra subrayada** activa.
+- Sistema: **Win + Ctrl + Intro**, Narrador; **Win + H**, dictado; **Win + K**, transmitir a pantalla; **Win + G**, barra de juego; **Win + T**, recorrer barra de tareas; **Win + Pausa**, información del sistema.
+- **Ctrl + Alt + Supr**: bloquear, cambiar usuario, cerrar sesión, contraseña y Administrador de tareas.
+# Almacenamiento, energía y privacidad
+**Sistema, Almacenamiento**: uso por categorías, **Sensor** y recomendaciones de limpieza. **Energía**: modos de eficiencia, equilibrado y rendimiento. **Ahorro de energía** reduce brillo y segundo plano.
+**Privacidad y seguridad**: permisos de cámara, micrófono y ubicación por aplicación; el indicador de la barra avisa si el micrófono está en uso. **Historial de actividad** y datos de diagnóstico se ajustan según la política.
+# Caso completo de examen
+Primer día: cambias la contraseña con **Ctrl + Alt + Supr**, anclas Word y Excel, conectas segundo monitor en **Extender**, subes la **escala** al 125 % sin cambiar resolución, eliges impresora, compruebas que la sesión se bloquea a los cinco minutos y usas **Win + L** al levantarte. Para trabajar con dos documentos, **Win + flecha izquierda** y eliges el otro en el asistente.
+@@ explo
+# Preguntas razonadas
+**No puedo borrar un archivo: «está en uso».** Está abierto en un programa o por otra persona. Cerrar, comprobar y repetir.
+**He borrado un archivo de una carpeta de red.** No está en tu Papelera. Se pide restaurar desde **Versiones anteriores** o copia del servidor.
+**Un acceso directo dice que no encuentra el elemento.** El original se movió, cambió de nombre o se borró. El enlace no contiene los datos.
+**Al copiar aparece «ya existe un archivo».** Comparar fecha y tamaño antes de reemplazar. **Reemplazar** pierde la versión de destino.
+**El nombre es demasiado largo.** Acortar carpetas o mover a una ruta más corta.
+**Cambio .xlsx por .pdf en el nombre.** No convierte nada: el contenido sigue siendo de Excel y no abrirá como PDF. Se usa **Exportar**.
+**Un ZIP abierto deja modificar un documento, pero no guarda.** Primero hay que **extraer**.
+# Vistas y columnas
+Iconos muy grandes a pequeños, **Lista**, **Detalles**, Mosaicos y **Contenido**. **Ctrl + rueda** cambia el tamaño. **Ctrl + Mayús + 6**, Detalles; Ctrl + Mayús + 2, iconos grandes. En Detalles, clic en encabezado **ordena**; clic derecho **añade columnas**; doble clic en el borde ajusta el ancho.
+**Opciones de carpeta**: abrir en Inicio o Este equipo, mostrar archivos protegidos, casillas de selección, restaurar valores.
+**Panel de navegación**: anclar carpetas; expandir hasta la carpeta abierta.
+# Nombrar y organizar
+Regla útil: `2026-03-15_Contrato-limpieza_v02.docx`. La fecha en orden **año, mes y día** ordena cronológicamente por nombre. Evitar «final», «final2» y nombres de personas con datos sensibles.
+Estructura: por **año o función**, no más de cuatro niveles, permisos por carpeta y no archivo a archivo. Un solo lugar para la versión buena; el resto, enlaces.
+Ejercicio: con nombres `Acta 1`, `Acta 2` y `Acta 10`, el Explorador ordena **1, 2, 10** porque interpreta números; otros programas muestran 1, 10, 2. Con `01`, `02`, `10` no hay duda.
+# Copiar seguro
+Copia de una carpeta importante: comprobar **número de elementos y tamaño** en Propiedades de origen y destino. `robocopy C:\Datos D:\Copia /E` copia con subcarpetas; `/MIR` crea **espejo** y **borra** en destino lo que no esté en origen: cuidado.
+**Archivos sin conexión** y OneDrive permiten trabajar sin red y sincronizar después. Si dos personas cambian lo mismo, aparece una **copia en conflicto** y alguien debe decidir.
+**Cifrar**: EFS en NTFS (**verde** o con candado según versión), BitLocker para la unidad, contraseña del documento o ZIP con **AES** en programas que lo admitan.
+# Administrador de tareas al detalle
+**Procesos**: consumo por aplicación. **Rendimiento**: gráficos de CPU, memoria, disco, Ethernet y GPU. **Historial**, **Inicio** (impacto en el arranque), **Usuarios**, **Detalles** (identificador y prioridad) y **Servicios**.
+Interpretar: memoria al 95 % y disco al 100 %, falta RAM. CPU al 100 % por un proceso, finalizar si no es del sistema. Red saturada, sincronización en curso. **Finalizar** pierde lo no guardado.
+**Monitor de recursos** da más detalle; **Monitor de confiabilidad** muestra la historia de fallos por día.
+@@ outlook
+# Preguntas razonadas
+**Reenvío un correo y no quiero que se vea mi conversación anterior.** Borrar el texto citado antes de enviar. Reenviar incluye todo.
+**He enviado un correo a la persona equivocada con datos personales.** Avisar de inmediato a responsable y **delegado de protección de datos**; recuperar el mensaje es poco fiable. Puede ser una **brecha**.
+**No encuentro un correo que sé que llegó.** Mirar **Otros**, **No deseado**, reglas, archivo y búsqueda en **todos los buzones**, no solo en la carpeta actual.
+**Un compañero de vacaciones no contesta.** La respuesta automática debe decir **fechas** y a quién acudir, sin detalles personales en la versión externa.
+**Quiero que mi compañera vea mi agenda sin los asuntos.** Compartir solo **disponibilidad**.
+**Dos personas editan el mismo Word a la vez.** **Coautoría**: guardado en OneDrive o SharePoint y formato moderno.
+**No puedo enviar un archivo de 60 MB.** Enlace de OneDrive con permiso a **personas específicas** y caducidad.
+# Reuniones de principio a fin
+Convocar con propósito, orden y documentos; **asistencia** obligatoria u opcional; sala como recurso; recordatorio. Respuestas: aceptar, **provisional**, rechazar, **proponer nueva hora**. Quien convoca ve el seguimiento.
+En la reunión: micrófono silenciado, presentar **ventana**, chat para enlaces, sondeo. Al acabar: **resumen, acuerdos, responsables y fecha**. Grabación solo si es necesaria, avisada y con acceso limitado.
+Cancelar una reunión envía aviso; **borrarla** del propio calendario sin cancelar deja a los demás esperando.
+# Reglas y orden de aplicación
+Las reglas se ejecutan **en orden**. «Detener el procesamiento de más reglas» evita que actúen las siguientes. Del servidor: funcionan con Outlook cerrado. Solo de cliente: necesitan la aplicación abierta, por ejemplo mover a un **.pst**.
+Ejercicio: regla 1, si es de Ana, mover a Ana y detener. Regla 2, si el asunto dice «urgente», categoría roja. Un «urgente» de Ana va a su carpeta y **no** recibe categoría.
+# Aplicaciones de Microsoft 365: cuál usar
+- **Teams**: hablar y reunirse. **SharePoint**: portal y documentos de equipo. **OneDrive**: documentos propios. **Planner**: tareas de equipo; **To Do**, personales. **Forms**: encuestas. **OneNote**: notas. **Loop**: componentes vivos. **Power Automate**: flujos. **Stream**: vídeo. **Bookings**: citas. **Power BI**: informes. **Lists**: listas.
+Para recoger la disponibilidad de 40 personas se usa **Forms** o una encuesta de programación, y no 40 correos. Para aprobar vacaciones con un aviso automático, **Power Automate** con una lista.
+# Permisos que se heredan
+En Teams, los miembros del equipo acceden a los archivos de canales **estándar**. En un canal **privado** solo entran sus miembros y tiene sitio propio. **Invitado**: persona externa añadida al equipo. **Acceso externo**: chatear con otra organización sin entrar en el equipo.
+Quitar a alguien de un chat no retira por fuerza el acceso a archivos compartidos por enlace: hay que revisar **Administrar acceso**.
+@@ internet
+# Preguntas razonadas
+**El navegador avisa «la conexión no es privada».** Certificado caducado, de otro dominio o hora del equipo mal. No introducir datos ni saltarse el aviso; comprobar dirección y avisar.
+**Una web se ve antigua tras actualizarla.** **Caché**: Ctrl + F5.
+**Firmo y sale «no hay certificados».** No instalado en ese navegador o almacén, tarjeta sin leer, **caducado** o Autofirma ausente. Firefox puede usar su propio almacén.
+**Un sitio pide aceptar cookies.** Rechazar debe ser **tan fácil** como aceptar. Las técnicas no necesitan consentimiento.
+**Descargo un PDF y el navegador lo abre.** Es su visor integrado; el icono de descarga lo guarda.
+**Recibo un QR en una carta.** Mirar la dirección antes de abrir. Un QR es solo un enlace.
+# Configurar el navegador
+Página de inicio, motor de búsqueda, descargas, idioma, permisos por sitio (cámara, ubicación, avisos), contraseñas, ventanas emergentes y borrado de datos. **Prevención de seguimiento** de Edge: básica, **equilibrada** y estricta. **SmartScreen** o Navegación segura: avisan de sitios peligrosos.
+**Modo Internet Explorer** de Edge: abre aplicaciones antiguas autorizadas. **Pestañas verticales**, grupos y lectura inmersiva. **Imprimir**: Ctrl + P, con opción de quitar encabezados o fondos.
+**Sincronizar** contraseñas con una cuenta personal en un equipo del trabajo mezcla ámbitos: no hacerlo.
+# Contraseñas y passkeys
+Gestor de contraseñas autorizado: una distinta por servicio. **Doble factor**: aplicación o **llave** mejor que SMS. **Passkey**: par de claves ligado al **dominio**; no puede escribirse en un sitio falso, por eso resiste el phishing.
+Si un servicio sufre una filtración: cambiar esa contraseña y todas donde se repitió, cerrar sesiones y revisar reenvíos del correo.
+# Escribir buenas peticiones a un asistente
+- Mala: «Hazme un escrito». Buena: «Redacta un correo de cuatro frases, tono cordial y claro, para avisar de que la oficina cierra el 24 de diciembre y reabre el 26. No añadas motivos».
+- **Contexto, tarea, formato, límites y comprobación**. Pedir que **señale lo que no sabe**. Dividir tareas largas. Dar un **ejemplo**.
+- **Iterar**: «más breve», «quita tecnicismos», «ponlo en tabla».
+Revisión humana en tres pasos: **hechos**, **tono y claridad**, **datos** que no deberían estar.
+Ejercicio: el asistente dice «según el artículo 21 de la Ley 39/2015, el plazo es de 15 días». El artículo trata de la obligación de resolver y fija otras reglas. La cita suena bien y es **falsa**: se comprueba en el BOE.
+# IA: conceptos en una línea
+**IA**: sistemas que infieren salidas a partir de entradas. **Aprendizaje automático**: aprende de datos. **Profundo**: redes de muchas capas. **Generativa**: crea contenido. **Modelo de lenguaje**: predice texto. **Token**: fragmento de texto. **Contexto**: lo que puede tener en cuenta a la vez.
+**Niveles del Reglamento europeo**: riesgo **inaceptable** (prohibido), **alto** (requisitos), de **transparencia** (informar) y **mínimo**. **Alfabetización en IA**: quienes la usan en el trabajo deben tener formación suficiente.
+Marcar contenido: si una imagen es ultrafalsa, hay que indicarlo en los casos previstos. **Derechos de autor**: que algo lo genere una IA no autoriza a copiar obras ajenas.

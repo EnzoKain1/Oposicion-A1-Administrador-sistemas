@@ -1,0 +1,112 @@
+@@ age
+# Lo que también se ha preguntado sobre la AGE
+El **Plan Anual Normativo** reúne las leyes y reglamentos que el Gobierno prevé aprobar al año siguiente. Lo coordina el **Ministerio de la Presidencia**, cuyo titular lo eleva al **Consejo de Ministros** para su aprobación antes del **30 de abril** (art. 25 de la Ley 50/1997). Si una propuesta no figuraba en el Plan, hay que justificarlo en la memoria (MAIN).
+La **Comisión General de Secretarios de Estado y Subsecretarios** prepara las reuniones del Consejo de Ministros. La preside un Vicepresidente o, en su defecto, el Ministro de la Presidencia.
+Para que una unidad sea **órgano administrativo** necesita funciones con efectos jurídicos frente a terceros o una actuación preceptiva. Un negociado que solo tramita no lo es.
+> El Plan Anual Normativo se eleva al Consejo de Ministros para su aprobación antes del 30 de abril.
+@@ ue
+# Formaciones y presidencias del Consejo
+El Consejo se reúne en varias formaciones. El Tratado de la Unión nombra dos: **Asuntos Generales** y **Asuntos Exteriores**. La primera da coherencia al trabajo de las demás y prepara el Consejo Europeo; la segunda la preside el Alto Representante.
+Las demás formaciones las preside un Estado durante **seis meses**, por un turno fijado de antemano. En **2025** fueron Polonia y Dinamarca; en **2026**, Chipre e Irlanda; en **2027** corresponden a Lituania y Grecia.
+> Chipre presidió el Consejo el primer semestre de 2026 e Irlanda, el segundo.
+@@ fp
+# Plazos de las comisiones de servicio y otros datos de examen
+Cuando se concede una **comisión de servicios** para ocupar otro puesto, el cese y la toma de posesión se hacen en **3 días** si no hay cambio de residencia. Si lo hay, el plazo es de **8 días** en las voluntarias y de **30** en las forzosas.
+No la confundas con la comisión de servicio que da derecho a **indemnización** por viaje. Esa dura, como regla, hasta **un mes** en territorio nacional y **tres** en el extranjero, según el Real Decreto 462/2002.
+La **movilidad por cambio de adscripción** traslada el puesto, con la persona que lo ocupa, a otra unidad. En los puestos directivos el sistema habitual es la **libre designación**.
+- Sin cambio de residencia: 3 días.
+- Con cambio, voluntaria: 8 días.
+- Con cambio, forzosa: 30 días.
+@@ fpd
+# Retribuciones diferidas e intervalo de niveles
+Las aportaciones que la Administración hace a planes de pensiones o seguros colectivos de su personal son **retribuciones diferidas**, según el artículo 29 del EBEP.
+Cada grupo tiene un intervalo de niveles de complemento de destino. Para el **subgrupo C2** va del **14 al 18**, como recogió el examen oficial de 2024.
+@@ pge
+# Escenarios presupuestarios plurianuales
+Los **escenarios presupuestarios** marcan los límites de ingresos y gastos para varios años, y dentro de ellos se elabora el presupuesto anual. Los confecciona el **Ministerio de Hacienda**, que informa al Consejo de Ministros.
+Las **inversiones reales** son el capítulo 6 y forman parte de las **operaciones de capital**, junto a las transferencias de capital del capítulo 7.
+Las fases del gasto son la aprobación, el compromiso, el reconocimiento de la obligación, la **ordenación del pago** y el pago material. La «ordenación del gasto» no existe como fase: es una trampa habitual.
+@@ atenc
+# Oficinas accesibles: lo que ha caído
+El Real Decreto **366/2007** regula la accesibilidad de las oficinas de atención. Deben tener señalización visible desde el exterior. Si la oficina **dispone de aparcamiento**, reservará un **número suficiente de plazas** para personas con movilidad reducida; la norma no fija una cifra.
+Los documentos e impresos se redactaban con lenguaje simple y directo, **sin siglas ni abreviaturas**; así lo preguntó el examen. Desde el **2 de enero de 2027** el artículo 13 remite al reglamento de accesibilidad cognitiva (**RD 707/2026**), que pide documentación clara y sencilla, con formularios y guías en **lectura fácil**. Su finalidad es garantizar la igualdad de oportunidades de las personas con discapacidad.
+La **recepción y acogida** consiste en ofrecer una orientación inmediata y **personalizada**, sobre todo a quien acude por primera vez.
+@@ infoadm
+# El Punto de Acceso General y las quejas
+El **Punto de Acceso General** de la Administración del Estado se regula en la Orden HAP/**1949/2014**. Su portal es administracion.gob.es y su sede, **sede.administracion.gob.es**. Se accede por Internet, en las oficinas de la red **060** y por el teléfono 060.
+La información **general** se da a cualquiera, sin acreditar nada. La **particular**, sobre un procedimiento concreto, solo se da a la persona interesada o a su representante.
+Quien presenta una queja recibe información de lo actuado en **20 días hábiles**. Cada unidad remite a su **inspección general de servicios** un informe anual en **enero**.
+@@ docreg
+# Sistema archivístico, archivos y registro
+Un **sistema archivístico** es el conjunto de normas, órganos, centros y medios con que se gestionan los documentos y los archivos.
+El **Consejo de Cooperación Archivística**, del Real Decreto 1708/2011, fomenta criterios comunes entre los archivos de las distintas administraciones. No administra patronatos ni dirige archivos concretos.
+El documento pasa por cuatro archivos: de **gestión** o de oficina, **central**, **intermedio** e **histórico**. El central coordina y controla los de gestión de su ministerio. No existe un «archivo superior».
+Para consultar documentos no hace falta **motivar** la solicitud.
+La Orden PCM/**1382/2021** regula el **Registro Electrónico General** de la Administración del Estado. Los documentos se cursan a su destino **sin dilación**.
+Los asientos pueden llevar anotaciones ordinarias, **provisionales** y **marginales**: las últimas añaden un dato a un asiento anterior sin borrarlo.
+> Gestión, central, intermedio e histórico. El «archivo superior» no existe.
+@@ infbas
+# Conceptos sueltos que han salido en exámenes
+**FLOPS** son las operaciones de coma flotante por segundo, y miden el rendimiento de cálculo. Un número con decimales, como 6,21, se guarda como dato de **coma flotante**.
+El **disipador** reparte el calor del procesador, y suele llevar un ventilador encima. La **tarjeta gráfica** convierte los datos en la imagen que envía a la pantalla.
+Un **plóter** es un dispositivo de salida que imprime o corta en gran formato, como planos. Un programa **CAD** sirve para el diseño asistido por ordenador.
+**Python** es un lenguaje de programación. **Intel** lanzó en 1971 el 4004, considerado el primer microprocesador comercial.
+Una **amenaza** es la causa posible de un incidente; una vulnerabilidad es la debilidad que aprovecha.
+> FLOPS mide rendimiento. El plóter es un periférico de salida.
+@@ win
+# Funciones de Windows que se han preguntado
+**Contenido destacado de Windows** muestra imágenes y sugerencias en la pantalla de bloqueo.
+**Enlace Móvil** conecta un teléfono Android o un iPhone con el equipo para ver mensajes, avisos y fotos, según el modelo.
+El **Centro de movilidad** reúne en los portátiles los ajustes de brillo, batería, pantallas externas y sincronización.
+En Configuración, Sistema, **Información** aparecen juntos el nombre del equipo y la edición de Windows. En Windows 10 se llamaba «Acerca de».
+El **Centro de actividades** de Windows 10 guardaba las últimas notificaciones. En Windows 11 se abren con **Win + N**.
+Se puede elegir cualquier navegador instalado como **navegador predeterminado**, en Configuración, Aplicaciones, Aplicaciones predeterminadas.
+Las **bibliotecas** habituales son Documentos, Imágenes, Música y Vídeos. «Programas» no lo es.
+@@ explo
+# Herramientas de diagnóstico
+El **Diagnóstico de memoria** de Windows comprueba la RAM. Para hacerlo tiene que **reiniciar** el equipo, así que guarda antes el trabajo.
+`certmgr.msc` abre los certificados del **usuario** y `certlm.msc`, los del **equipo**.
+La columna de **impacto en la energía** del Administrador de tareas señala qué programa gasta más batería.
+En la vista **Detalles** del Explorador se agregan columnas como autor o fecha de creación. Con el botón derecho, **Restaurar versiones anteriores** recupera una copia de la carpeta si hay copias activadas.
+@@ word
+# Detalles finos de Word
+Un **modelo 3D** se puede girar, inclinar, ajustar y encuadrar. No admite, en cambio, los ajustes de **saturación y tono** de una fotografía.
+El **lienzo de dibujo** crea un espacio para agrupar varias formas. Está en Insertar, Formas, al final de la lista.
+**Contar palabras**, en Revisar, muestra páginas, palabras, caracteres con y sin espacios, párrafos y líneas.
+El Portapapeles de Office guarda hasta **24 elementos**. Al copiar el número 25, se pierde el primero.
+**Ctrl + <** reduce el tamaño de la letra y **Ctrl + Mayús + <** lo aumenta. **Alt + Ctrl + O** inserta una nota al pie.
+Si pulsas la tecla de tabulación en la última celda de una tabla, se añade una **fila** nueva.
+> El Portapapeles de Office guarda 24 elementos.
+@@ excel
+# Funciones y fechas que se han preguntado
+**DIAS** resta dos fechas y pide primero la final: `=DIAS(A2;A3)`, con 02/02/2024 en A2 y 11/02/2024 en A3, da **−9**.
+Si escribes `20-2` en una celda con formato General, Excel lo toma por una fecha y muestra **20-feb**.
+El **R cuadrado** de una línea de tendencia va de **0 a 1**: cuanto más cerca de 1, mejor se ajusta la línea a los datos.
+Entre las funciones **financieras** están DB y **DDB**, para la amortización; **RENDTO**, para el rendimiento de un valor; y **CUPON.DIAS**, para los días de un cupón.
+`=TRUNCAR(A10;2)` corta a dos decimales sin redondear. `=REDONDEAR(A10;2)` sí redondea. Con 3,149 dan **3,14** y **3,15**.
+Para ver 21,00 % en una celda con formato de porcentaje, el valor guardado es **0,21**.
+@@ access
+# Límites y herramientas de Access
+Un campo **Datos adjuntos** puede guardar hasta **2 GB**, el mismo límite que el archivo entero. El nombre de un objeto o de un campo admite **64 caracteres**.
+El **Generador de expresiones** ayuda a escribir el cálculo de un campo calculado, un control o un criterio.
+Los asistentes de consultas son cuatro: sencilla, de **referencias cruzadas**, de **duplicados** y de **no coincidentes**. No hay un asistente de «consultas complejas».
+Los botones de un formulario ejecutan **macros** o código **VBA**.
+La propiedad **Indizado (sin duplicados)** o la opción **Único** impide repetir un valor.
+@@ outlook
+# Preguntas de Outlook que se repiten
+**Ctrl + 1** abre el correo; **Ctrl + 2**, el calendario; y **Ctrl + 3**, los contactos.
+Para mandar un mensaje a alguien que no estaba entre los destinatarios se usa **Reenviar**. Arrastrar un mensaje hasta **Tareas** crea una tarea con su contenido.
+La **limpieza del buzón** permite ver su tamaño, buscar mensajes por antigüedad o tamaño, autoarchivar y vaciar los elementos eliminados.
+Una dirección de correo tiene como máximo **320 caracteres** en teoría: 64 antes de la arroba, la propia arroba y 255 del dominio. En la práctica se recomienda no pasar de **254**.
+@@ internet
+# Servicios y términos de Internet
+**IRC** es un protocolo de conversación escrita en tiempo real, organizada en canales.
+**Apache** y Nginx son programas de **servidor web**. **WordPress** es un sistema de gestión de contenidos.
+Los navegadores ejecutan **JavaScript** de forma nativa.
+En el **alojamiento compartido** (*hosting*), varios clientes usan el mismo servidor. En uno dedicado, la máquina es para un solo cliente.
+Una dirección **IPv4** tiene 32 bits, repartidos en **4 octetos**. Cada uno va de 0 a 255 y se separa con puntos.
+Los dominios de país tienen **dos letras**, como .es o .pt. El **W3C** elabora los estándares de la web y sus pautas de accesibilidad.
+@@ win
+# Preparar y comprobar un equipo
+**Sysprep** generaliza una instalación de Windows: quita los datos propios del equipo, como su identificador, para poder clonar la imagen en otros.
+**chkdsk** comprueba el sistema de archivos. Con `/f` corrige los errores y con `/r` busca además sectores dañados. **sfc /scannow** revisa los archivos del propio Windows.

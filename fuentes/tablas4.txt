@@ -1,0 +1,1244 @@
+## +audi | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+norma internacional con directrices para auditar sistemas de gestión || ISO 19011
+marco de ISACA para gobierno y gestión de TI usado como referencia || COBIT 2019
+certificación de ISACA para auditores de sistemas || CISA
+informe de controles de un proveedor sobre seguridad, con opinión a lo largo de un periodo || SOC 2 tipo II
+informe de controles en una fecha concreta || SOC 2 tipo I
+probar que un control funcionó durante el periodo revisado || Prueba de cumplimiento
+comprobar directamente la exactitud de datos o saldos || Prueba sustantiva
+riesgo existente antes de considerar controles || Riesgo inherente
+riesgo de que un control no evite ni detecte un error || Riesgo de control
+riesgo de que el auditor no descubra un error existente || Riesgo de detección
+recorrer una transacción de principio a fin para entenderla || Prueba de recorrido
+selección en la que cada elemento tiene probabilidad conocida || Muestreo estadístico
+elección de casos por criterio profesional del auditor || Muestreo de juicio
+programas que extraen y analizan datos para auditar || CAAT
+módulo que registra operaciones sospechosas dentro de la aplicación || Auditoría continua embebida
+enviar datos ficticios a una entidad de prueba en producción || Prueba integrada (ITF)
+procesar datos reales con un programa del auditor y comparar || Simulación paralela
+control que evita que ocurra el error || Control preventivo
+control que descubre el error ya ocurrido || Control detectivo
+control que repara las consecuencias || Control correctivo
+control que suple la debilidad de otro || Control compensatorio
+impedir que una persona realice tareas incompatibles || Segregación de funciones
+registro del camino que siguió la evidencia y quién la tuvo || Cadena de custodia
+documentos que sostienen el trabajo y las conclusiones || Papeles de trabajo
+incumplimiento de un requisito detectado y documentado || No conformidad
+revisión de que se aplicaron las recomendaciones anteriores || Auditoría de seguimiento
+## acceso | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+norma de datos por cable que introdujo OFDM y hasta 10 Gb/s de bajada || DOCSIS 3.1
+norma de cable que añade dúplex completo y espectro extendido || DOCSIS 4.0
+equipo de cabecera que gestiona los cablemódems || CMTS
+red que combina fibra hasta un nodo y coaxial hasta el hogar || HFC
+frecuencias que usa el abonado para enviar datos en la red de cable || Canal ascendente
+ruido de muchos hogares que se suma hacia la cabecera || Ruido de ingreso o efecto embudo
+conversión entre luz y señal eléctrica en una red de cable || Nodo óptico
+llevar la digitalización de la capa física cerca del abonado || Remote PHY
+amplificador que compensa pérdidas en el coaxial || Amplificador de línea
+norma europea de televisión digital por cable || DVB-C2
+norma de televisión digital terrestre de segunda generación || DVB-T2
+norma de televisión por satélite de segunda generación || DVB-S2
+impedancia habitual del coaxial de televisión || 75 ohmios
+impedancia del coaxial clásico de datos || 50 ohmios
+dividir un nodo saturado en varios más pequeños || Segmentación de nodos
+canal que comparten todos los vecinos de un mismo nodo || Medio compartido
+reserva de ancho de banda para voz sobre cable || PacketCable
+sustituir el coaxial por fibra hasta la vivienda || Migración a FTTH
+modulación usada en canales de bajada de cable || QAM
+técnica que permite leer y corregir errores sin reenviar || Corrección de errores hacia delante (FEC)
+## +colab | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+escribir varias personas a la vez en un documento || Coedición
+página que cualquiera del grupo puede ampliar y corregir || Wiki
+diario de publicaciones ordenadas por fecha || Blog
+conversación por temas con respuestas en el tiempo || Foro
+tablero visual con columnas de tareas || Tablero Kanban
+persona que dinamiza y modera una comunidad digital || Community manager
+documento que fija tono, respuestas y crisis en redes || Guía de uso de redes sociales
+respuesta coordinada ante un daño a la reputación || Protocolo de crisis
+número de personas distintas que ven un contenido || Alcance
+veces que se muestra un contenido, incluidas repeticiones || Impresiones
+interacciones en relación con las personas alcanzadas || Tasa de interacción
+porcentaje de clics sobre las veces mostrado || CTR
+red social profesional || LinkedIn
+red descentralizada compatible con ActivityPub || Mastodon
+federación de servidores sociales que se comunican entre sí || Fediverso
+imagen con enlace que se lee con la cámara || Código QR
+formato para suscribirse a novedades de una web || RSS
+clasificar contenidos con etiquetas creadas por usuarios || Folksonomía
+pedir ideas o trabajo a una comunidad abierta || Crowdsourcing
+reunir muchas aportaciones pequeñas de dinero || Crowdfunding
+colaborar sin estar conectados al mismo tiempo || Trabajo asíncrono
+insignia que confirma la autenticidad de un perfil institucional || Verificación de cuenta
+## intranet | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+red privada de una organización con tecnologías de Internet || Intranet
+parte de la red abierta a socios autorizados || Extranet
+zona entre Internet y la red interna para servicios publicados || DMZ
+servidor que recibe peticiones y las reparte hacia servidores internos || Proxy inverso
+servidor que sale a Internet en nombre de los usuarios || Proxy directo
+entrar una vez y usar varias aplicaciones || Inicio de sesión único (SSO)
+acceso concedido por identidad y contexto, sin confiar en la ubicación || Zero Trust
+DNS que responde distinto dentro y fuera || DNS dividido
+red privada que une dos sedes por Internet || VPN de sitio a sitio
+red privada que conecta a un teletrabajador || VPN de acceso remoto
+enviar por la VPN solo el tráfico corporativo || Túnel dividido
+página que reúne servicios, noticias y aplicaciones internas || Portal corporativo
+pequeña aplicación mostrada dentro de un portal || Portlet
+buscador que recorre los repositorios de la organización || Buscador corporativo
+herramienta para publicar contenidos con flujo de aprobación || CMS
+adaptar lo mostrado según el perfil del empleado || Personalización
+direcciones privadas que empiezan por 10 || Bloque 10.0.0.0/8
+direcciones privadas entre 172.16 y 172.31 || Bloque 172.16.0.0/12
+servicio que asigna configuración de red automáticamente || DHCP
+norma que controla qué dispositivos entran en la red || IEEE 802.1X
+filtro que inspecciona peticiones a aplicaciones web || WAF
+## +hpc | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+aceleración limitada por la parte del programa que no se paraleliza || Ley de Amdahl
+aceleración que crece al aumentar el tamaño del problema || Ley de Gustafson
+operaciones en coma flotante por segundo || FLOPS
+una instrucción sobre muchos datos || SIMD
+varias instrucciones sobre varios datos || MIMD
+procesador clásico de una instrucción y un dato || SISD
+todos los procesadores acceden a la misma memoria con igual coste || UMA
+el coste de la memoria depende de a qué procesador está unida || NUMA
+biblioteca de paso de mensajes entre nodos || MPI
+directivas para paralelizar con memoria compartida || OpenMP
+plataforma de NVIDIA para calcular en GPU || CUDA
+estándar abierto para calcular en dispositivos heterogéneos || OpenCL
+red de baja latencia habitual en supercomputación || InfiniBand
+planificador de trabajos muy usado en clústeres || Slurm
+sistema de archivos paralelo para grandes clústeres || Lustre
+prueba que ordena la lista TOP500 || LINPACK
+lista de supercomputadores por eficiencia energética || Green500
+recursos de varias organizaciones unidos para un cálculo || Grid
+equipos independientes que trabajan como uno || Clúster
+acceso directo a la memoria de otro equipo sin su CPU || RDMA
+supercomputador del centro nacional de Barcelona || MareNostrum 5
+red española de centros de supercomputación || RES
+## +viab | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+suma de flujos actualizados menos la inversión || VAN
+tasa que hace cero el valor actual neto || TIR
+tiempo necesario para recuperar la inversión || Payback
+beneficio neto dividido entre la inversión || ROI
+coste de compra, uso, mantenimiento y retirada || TCO
+gasto en adquirir o construir un activo || CapEx
+gasto corriente de funcionamiento || OpEx
+valor de la mejor alternativa a la que se renuncia || Coste de oportunidad
+gasto ya hecho que no debe influir en la decisión || Coste hundido
+volumen en el que ingresos y costes se igualan || Punto muerto
+tasa que convierte dinero futuro en presente || Tasa de descuento
+cambiar una variable para ver su efecto || Análisis de sensibilidad
+puntuar opciones con criterios y pesos || Matriz de decisión ponderada
+comparar costes cuando el beneficio no se expresa en dinero || Análisis coste-eficacia
+probar en pequeño antes de comprar || Prueba de concepto
+pagar por usar un bien con opción de compra || Arrendamiento financiero
+repartir el coste del activo durante su vida útil || Amortización
+dificultad de cambiar de proveedor || Cautividad del proveedor
+adaptar un producto a la organización || Parametrización
+encargar fuera un servicio completo || Externalización
+condiciones técnicas, económicas, legales y operativas de un proyecto || Estudio de viabilidad
+## +disp | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+dejar que el empleado use su propio dispositivo || BYOD
+la empresa entrega el equipo y permite uso personal || COPE
+el empleado elige entre equipos aprobados || CYOD
+gestión centralizada de dispositivos || MDM
+gestión centralizada de aplicaciones || MAM
+gestión unificada de móviles, portátiles y otros || UEM
+separar datos personales y corporativos en el móvil || Contenedor o perfil de trabajo
+eliminar los datos a distancia tras un robo || Borrado remoto
+permitir conexión solo cerca de un lugar || Geovalla
+comunicación a pocos centímetros usada en pagos || NFC
+radio de corto alcance y bajo consumo para sensores || Bluetooth LE
+tarjeta SIM integrada que se activa por software || eSIM
+arquitectura de procesador predominante en móviles || ARM
+varios componentes reunidos en un solo chip || SoC
+acceso de administrador obtenido en Android || Root
+eliminar restricciones del sistema en iOS || Jailbreak
+instalar aplicaciones fuera de la tienda oficial || Sideloading
+alta automática de equipos nuevos en la gestión corporativa || Aprovisionamiento sin contacto
+conector y función que lleva vídeo por USB-C || DisplayPort Alt Mode
+norma de carga por USB de hasta 240 W || USB Power Delivery 3.1
+## +mant | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+corregir un fallo detectado en uso || Mantenimiento correctivo
+ajustar el programa a un nuevo sistema o una nueva ley || Mantenimiento adaptativo
+añadir o mejorar funciones pedidas || Mantenimiento perfectivo
+actuar antes de que aparezca el fallo || Mantenimiento preventivo
+norma sobre procesos de mantenimiento de software || ISO/IEC/IEEE 14764
+mejorar la estructura interna sin cambiar el comportamiento || Refactorización
+recuperar el diseño a partir del código || Ingeniería inversa
+rehacer un sistema existente para mejorarlo || Reingeniería
+repetir pruebas para detectar daños en lo que funcionaba || Pruebas de regresión
+estimar qué partes afecta una modificación || Análisis de impacto
+coste futuro de una solución rápida || Deuda técnica
+conjunto de versiones aprobadas que sirve de referencia || Línea base
+elemento sometido a control de cambios || Elemento de configuración
+base con los elementos de configuración y sus relaciones || CMDB
+arreglo urgente sobre producción || Hotfix
+volver a la versión anterior tras un fallo || Marcha atrás
+dos entornos iguales entre los que se cambia el tráfico || Despliegue azul-verde
+abrir la versión nueva a un pequeño porcentaje || Despliegue canario
+sustituir poco a poco un sistema antiguo rodeándolo || Patrón estrangulador
+número de versión con mayor, menor y parche || Versionado semántico
+usar ambos sistemas a la vez y comparar resultados || Ejecución en paralelo
+## +video | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+programa que comprime y descomprime vídeo o audio || Códec
+archivo que agrupa pistas de vídeo, audio y subtítulos || Contenedor
+códec también llamado AVC || H.264
+códec también llamado HEVC || H.265
+códec abierto promovido por la Alliance for Open Media || AV1
+códec también llamado VVC || H.266
+códec de audio abierto usado en videollamadas || Opus
+tecnología para vídeo en tiempo real en el navegador || WebRTC
+transmisión por HTTP creada por Apple || HLS
+transmisión adaptativa por HTTP normalizada por ISO || MPEG-DASH
+protocolo que transporta los flujos en tiempo real || RTP
+protocolo que informa de la calidad del flujo || RTCP
+protocolo que controla la reproducción de un flujo || RTSP
+transporte seguro y de baja latencia para contribución || SRT
+servidor que reenvía los flujos sin mezclarlos || SFU
+servidor que mezcla los flujos de una reunión || MCU
+red de servidores que acerca contenidos al usuario || CDN
+cambiar la calidad según el ancho de banda || Tasa adaptativa
+enviar un flujo a un grupo suscrito || Multidifusión
+imagen completa que no depende de otras || Fotograma I
+servidor que ayuda a descubrir la dirección pública || STUN
+servidor que retransmite cuando no hay conexión directa || TURN
+## +proto | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+boceto rápido en papel o gris || Prototipo de baja fidelidad
+maqueta interactiva muy parecida al producto || Prototipo de alta fidelidad
+esquema de la estructura de una pantalla || Wireframe
+imagen estática del aspecto final || Mockup
+prototipo que se descarta tras aprender || Prototipo desechable
+prototipo que crece hasta ser el producto || Prototipo evolutivo
+una persona simula las respuestas del sistema || Mago de Oz
+personaje que representa a un grupo de usuarios || Persona
+recorrido del usuario con pasos, emociones y problemas || Mapa de experiencia
+ordenar tarjetas para descubrir categorías || Card sorting
+buscar contenidos en una estructura sin diseño visual || Tree testing
+comparar dos versiones con usuarios reales || Prueba A/B
+revisión por expertos con principios de Nielsen || Evaluación heurística
+el tiempo de apuntar depende de distancia y tamaño || Ley de Fitts
+el tiempo de decidir crece con las opciones || Ley de Hick
+cuestionario de diez preguntas sobre usabilidad || SUS
+norma de diseño centrado en las personas || ISO 9241-210
+señal que indica cómo se usa un elemento || Affordance
+conjunto de componentes, estilos y reglas comunes || Sistema de diseño
+diseñar primero para la pantalla pequeña || Mobile first
+## resp | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+artículo de la Constitución que reconoce el derecho a indemnización || Artículo 106.2
+artículos de la Ley 40/2015 que regulan la materia || Artículos 32 a 37
+perjuicio que la persona no tiene obligación de soportar || Daño antijurídico
+suceso exterior, imprevisible e inevitable que exonera || Fuerza mayor
+suceso interno al servicio que no exonera || Caso fortuito
+unión entre el servicio y el daño || Nexo causal
+beneficio dejado de obtener y acreditado || Lucro cesante
+pérdida efectiva producida || Daño emergente
+sufrimiento personal indemnizable || Daño moral
+reclamar al empleado que actuó con dolo o culpa grave || Acción de regreso
+indemnizar mediante algo distinto de dinero || Compensación en especie
+órgano consultivo que interviene en reclamaciones estatales cuantiosas || Consejo de Estado
+fecha a la que se calcula la cuantía || Día en que se produjo la lesión
+jurisdicción que conoce de estas reclamaciones || Contencioso-administrativa
+contribución de la víctima al daño || Concurrencia de culpas
+daño que la ciencia no permitía prever || Riesgo del desarrollo
+procedimiento breve cuando la relación y el daño son claros || Tramitación simplificada
+órdenes directas de la Administración a un contratista que causan daño || Responsabilidad de la Administración contratante
+## elearn | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+plataforma que gestiona cursos, alumnos y notas || LMS
+sistema para crear y organizar contenidos de aprendizaje || LCMS
+curso abierto, masivo y en línea || MOOC
+curso en línea para un grupo pequeño || SPOC
+combinar sesiones presenciales y en línea || Aprendizaje mixto
+ver la teoría en casa y practicar en clase || Aula invertida
+píldoras formativas de pocos minutos || Microaprendizaje
+usar mecánicas de juego para motivar || Gamificación
+unidad digital reutilizable con un objetivo formativo || Objeto de aprendizaje
+almacén de experiencias xAPI || LRS
+conectar herramientas externas a una plataforma || LTI
+describir preguntas y exámenes intercambiables || QTI
+plataforma libre muy usada en educación || Moodle
+modelo de diseño en cinco fases || ADDIE
+clasificación de objetivos desde recordar a crear || Taxonomía de Bloom
+credencial digital que acredita un logro concreto || Insignia digital abierta
+adaptar el recorrido según resultados || Aprendizaje adaptativo
+usar datos de actividad para mejorar cursos || Analítica del aprendizaje
+persona que orienta y anima un curso || Tutor en línea
+## +eni | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+Real Decreto que regula el Esquema Nacional de Interoperabilidad || RD 4/2010
+capacidad de que los datos signifiquen lo mismo para todos || Interoperabilidad semántica
+acuerdos y procesos entre entidades || Interoperabilidad organizativa
+formatos, protocolos y conexiones compatibles || Interoperabilidad técnica
+posibilidad de usar los elementos a lo largo del tiempo || Interoperabilidad temporal
+directorio de unidades orgánicas y oficinas || DIR3
+código único de cada oficina o unidad || Código DIR3
+catálogo de procedimientos y servicios || SIA
+plataforma para consultar datos entre Administraciones || Plataforma de Intermediación de Datos
+conexión entre registros administrativos || SIR
+norma de intercambio de asientos registrales || SICRES 4.0
+plataforma de validación de certificados y firmas || @firma
+herramienta para comprobar y crear firmas en línea || VALIDe
+sistema de autenticación común || Cl@ve
+servicio de sellado de tiempo || TS@
+aplicación de gestión de expedientes y documentos electrónicos || Inside
+archivo electrónico definitivo ofrecido como servicio || Archive
+Reglamento europeo de interoperabilidad de 2024 || Reglamento (UE) 2024/903
+## telecom | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+Ley General de Telecomunicaciones vigente || Ley 11/2022
+autoridad que regula y supervisa la competencia || CNMC
+fijar condiciones a quien tiene poder significativo de mercado || Regulación ex ante
+conservar el número al cambiar de compañía || Portabilidad
+prestaciones garantizadas a precio asequible en todo el territorio || Servicio universal
+tratar todo el tráfico sin discriminar || Neutralidad de la red
+documento que reparte las bandas de frecuencia || CNAF
+organismo europeo de reguladores || BEREC
+organismo de la ONU para telecomunicaciones || UIT
+instituto europeo de normas de telecomunicaciones || ETSI
+usar el móvil en la Unión con las tarifas de casa || Itinerancia sin recargo
+acceso mayorista a conductos de Telefónica || Oferta MARCo
+operador móvil sin red de radio propia || OMV
+teléfono europeo de emergencias || 112
+uso de frecuencias sin título individual || Uso común del espectro
+derecho a instalar redes en suelo público o privado || Derecho de ocupación
+## +pert | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+fecha más temprana en que una tarea puede empezar || Inicio más temprano
+retraso posible sin mover el final || Holgura total
+retraso posible sin afectar a la tarea siguiente || Holgura libre
+secuencia más larga, sin holgura || Camino crítico
+punto señalado sin duración || Hito
+descomposición jerárquica del trabajo || EDT o WBS
+unidad más baja que se planifica y controla || Paquete de trabajo
+añadir recursos para acortar || Intensificación o crashing
+hacer en paralelo tareas que iban seguidas || Ejecución rápida
+repartir tareas para evitar sobrecargas || Nivelación de recursos
+relación en la que una empieza cuando acaba la otra || Fin a inicio
+relación en la que ambas comienzan juntas || Inicio a inicio
+tiempo de espera entre dos tareas || Retardo
+método con colchones y foco en el recurso limitado || Cadena crítica
+gráfico de barras sobre un calendario || Diagrama de Gantt
+red que usa tres estimaciones por tarea || PERT
+red con duraciones deterministas || CPM
+## sig | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+datos con puntos, líneas y polígonos || Modelo vectorial
+datos en una malla de celdas || Modelo ráster
+relaciones de vecindad y conexión entre elementos || Topología
+zona a cierta distancia de un elemento || Buffer
+modelo del terreno sin edificios ni árboles || MDT
+modelo que incluye edificios y vegetación || MDS
+medición con pulsos láser || LiDAR
+imagen aérea corregida geométricamente || Ortofoto
+superficie matemática que aproxima la Tierra || Elipsoide
+superficie de nivel medio del mar || Geoide
+sistema geodésico oficial en la España peninsular || ETRS89
+sistema geodésico oficial en Canarias || REGCAN95
+extensión espacial de PostgreSQL || PostGIS
+aplicación libre de escritorio || QGIS
+servidor libre de mapas en Java || GeoServer
+formato ligero de elementos basado en JSON || GeoJSON
+directiva europea de información espacial || INSPIRE
+asignar coordenadas a una dirección || Geocodificación
+## conv | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+acuerdo para un fin común sin precio de mercado || Convenio
+encargar una actividad material a otro órgano sin ceder competencia || Encomienda de gestión
+encargar a una entidad propia sin licitación || Encargo a medio propio
+declaración política sin compromisos exigibles || Protocolo general de actuación
+entidad con personalidad propia creada por varias Administraciones || Consorcio
+entrega de dinero sin contraprestación directa || Subvención
+grupo que vigila la ejecución de un convenio || Comisión de seguimiento
+explicación de necesidad e impacto económico que acompaña al convenio || Memoria justificativa
+registro estatal donde se inscriben los convenios || REOICO
+sociedad de capital público y privado para ejecutar un contrato || Sociedad de economía mixta
+contrato que traslada el riesgo de explotación de una obra || Concesión de obras
+contrato que traslada el riesgo de explotación de un servicio || Concesión de servicios
+fondo de datos que muestra las ayudas públicas || Base de Datos Nacional de Subvenciones
+parte mínima de actividad que un medio propio realiza para quien lo controla || Más del 80 %
+final anticipado de un convenio por incumplimiento || Resolución del convenio
+## +virt | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+software que ejecuta máquinas virtuales || Hipervisor
+hipervisor instalado directamente en el servidor || Tipo 1
+hipervisor que se ejecuta sobre un sistema || Tipo 2
+módulo de virtualización del núcleo Linux || KVM
+hipervisor de Microsoft || Hyper-V
+entorno libre que combina KVM y contenedores || Proxmox VE
+mover una máquina encendida entre servidores || Migración en vivo
+estado guardado en un instante || Instantánea
+asignar más recursos de los físicos || Sobresuscripción
+técnica que recupera memoria de una máquina virtual || Ballooning
+asignar disco según se usa || Aprovisionamiento ligero
+escritorio que se ejecuta en el centro de datos || VDI
+cómputo, red y disco unidos por software || Hiperconvergencia
+red definida por software || SDN
+medida de eficiencia energética de un centro || PUE
+separar aire frío y caliente entre filas || Pasillo frío y pasillo caliente
+servidores en un chasis común || Blade
+clasificación de disponibilidad de centros de datos || Tier del Uptime Institute
+## si | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+sistema que registra operaciones diarias || TPS
+sistema que resume información para mandos intermedios || MIS
+sistema que ayuda en decisiones poco estructuradas || DSS
+sistema con indicadores para la alta dirección || EIS
+sistema que imita el razonamiento de un especialista || Sistema experto
+hechos sin interpretar || Dato
+datos con contexto y utilidad || Información
+información asimilada para actuar || Conocimiento
+conocimiento difícil de expresar || Conocimiento tácito
+conocimiento escrito y transferible || Conocimiento explícito
+salida que vuelve para corregir el sistema || Retroalimentación
+tendencia al desorden de un sistema || Entropía
+el conjunto logra más que la suma || Sinergia
+capacidad de mantener el equilibrio || Homeostasis
+llegar al mismo resultado por caminos distintos || Equifinalidad
+sistema que intercambia con su entorno || Sistema abierto
+## ticsoc | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+diferencia de acceso, uso y capacidad digital || Brecha digital
+marco europeo de competencias digitales ciudadanas || DigComp
+informe europeo sobre el avance digital de los países || Informe sobre el estado de la Década Digital
+reglamento europeo sobre grandes guardianes de acceso || Reglamento de Mercados Digitales (DMA)
+reglamento europeo sobre contenidos ilícitos y plataformas || Reglamento de Servicios Digitales (DSA)
+reglamento europeo sobre acceso a datos de productos conectados || Reglamento de Datos
+reglamento europeo sobre altruismo e intermediarios de datos || Reglamento de Gobernanza de Datos
+reglamento europeo de inteligencia artificial || Reglamento (UE) 2024/1689
+cartera de identidad digital europea || EUDI Wallet
+sociedad que usa la información como recurso central || Sociedad de la información
+economía de encargos mediante aplicaciones || Economía de plataformas
+derecho a no contestar fuera de la jornada || Desconexión digital
+exceso de información que dificulta decidir || Infoxicación
+exclusión de quien no puede usar servicios digitales || Exclusión digital
+programa español de formación en competencias digitales básicas || Digitalízate
+proyectar tecnología accesible desde el inicio || Diseño universal
+## mercado | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+empresa pequeña, según la Unión, por plantilla || Menos de 50 personas
+empresa mediana, según la Unión, por plantilla || Menos de 250 personas
+microempresa, según la Unión, por plantilla || Menos de 10 personas
+eliminar barreras a la circulación de operadores en España || Ley 20/2013
+ley de impulso del emprendimiento innovador || Ley 28/2022
+ley de creación y crecimiento de empresas || Ley 18/2022
+entorno controlado para probar innovaciones || Espacio de pruebas
+inversión en empresas nuevas de alto potencial || Capital riesgo
+persona que invierte en fases iniciales || Inversor de proximidad
+apoyo intensivo y temporal a nuevas empresas || Aceleradora
+apoyo inicial con espacio y asesoramiento || Incubadora
+comprar para impulsar productos aún no existentes || Compra pública de innovación
+acuerdo entre competidores para fijar precios || Cártel
+aprovechar una posición dominante de forma ilícita || Abuso de posición de dominio
+ayudas públicas que falsean la competencia || Ayudas de Estado
+declaración que permite iniciar una actividad sin autorización previa || Declaración responsable
+## erp | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+sistema que integra los procesos de la empresa || ERP
+sistema que gestiona la relación con clientes || CRM
+sistema que coordina proveedores y suministro || SCM
+sistema que gestiona personal || HCM
+datos de referencia compartidos, como clientes o productos || Datos maestros
+adaptar mediante opciones previstas || Parametrización de un ERP
+modificar el código del producto || Desarrollo a medida
+poner en marcha todos los módulos a la vez || Implantación de golpe
+poner en marcha módulos poco a poco || Implantación por fases
+parte del CRM que apoya ventas y atención || CRM operacional
+parte del CRM que estudia datos de clientes || CRM analítico
+parte del CRM que coordina canales y equipos || CRM colaborativo
+lenguaje de programación de SAP || ABAP
+base de datos en memoria de SAP || SAP HANA
+ERP libre escrito en Python || Odoo
+informe que permite bajar del total al detalle || Exploración en profundidad
+## ecom | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+norma europea de semántica de factura electrónica || EN 16931
+formato español de factura usado en FACe || Facturae
+punto general de entrada de facturas estatal || FACe
+red europea de intercambio de documentos || Peppol
+lenguaje de documentos comerciales de OASIS || UBL
+norma de seguridad de datos de tarjetas || PCI DSS
+directiva europea de servicios de pago de 2015 || PSD2
+usar dos factores independientes al pagar || Autenticación reforzada
+protocolo que autentica pagos en comercio electrónico || 3-D Secure
+sustituir el número de tarjeta por otro valor || Tokenización
+sistema español de pago entre móviles || Bizum
+transferencia en euros en segundos || Transferencia inmediata
+servicio que conecta tienda y banco || Pasarela de pago
+devolución iniciada ante el banco emisor || Contracargo
+sistema de registro verificable de facturas || VERI*FACTU
+abandono del pedido antes de pagar || Abandono de carrito
+## chain | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+registro compartido y sincronizado entre nodos || Registro distribuido
+primer bloque de una cadena || Bloque génesis
+estructura que resume transacciones en árbol || Árbol de Merkle
+número que se cambia buscando un hash válido || Nonce
+validar gastando cálculo || Prueba de trabajo
+validar inmovilizando criptomonedas || Prueba de participación
+validar mediante identidades autorizadas || Prueba de autoridad
+programa que se ejecuta en la cadena || Contrato inteligente
+servicio que aporta datos externos a la cadena || Oráculo
+división de la cadena por reglas distintas || Bifurcación
+controlar la mayoría de la potencia || Ataque del 51 %
+activo digital único || NFT
+criptomoneda ligada a otro valor || Moneda estable
+reglamento europeo de criptoactivos || MiCA
+red de bloques europea para servicios públicos || EBSI
+plataforma permisionada de la Linux Foundation || Hyperledger Fabric
+## +riesgo | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+metodología española de análisis de riesgos || MAGERIT
+herramienta que apoya MAGERIT, del CCN || PILAR
+norma de gestión del riesgo de seguridad de la información || ISO/IEC 27005
+norma general de gestión del riesgo || ISO 31000
+algo con valor que conviene proteger || Activo
+causa potencial de un incidente || Amenaza
+debilidad que puede aprovecharse || Vulnerabilidad
+daño que produce la materialización || Impacto
+riesgo que queda tras las medidas || Riesgo residual
+riesgo que se está dispuesto a asumir || Apetito de riesgo
+porcentaje del activo que se pierde en un incidente || Factor de exposición
+pérdida esperada en un incidente || SLE
+pérdida esperada en un año || ALE
+frecuencia anual estimada || ARO
+documento que relaciona medidas aplicables y su justificación || Declaración de aplicabilidad
+## +osi | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+transmite bits por el medio || Capa física
+entrega tramas entre equipos vecinos || Capa de enlace
+encamina paquetes entre redes || Capa de red
+entrega extremo a extremo entre procesos || Capa de transporte
+organiza el diálogo y los puntos de control || Capa de sesión
+traduce, cifra y comprime datos || Capa de presentación
+ofrece servicios a los programas || Capa de aplicación
+añadir cabeceras al bajar por las capas || Encapsulación
+punto donde una capa accede al servicio de la inferior || SAP
+subcapa que controla el acceso al medio || MAC
+subcapa que identifica el protocolo superior en IEEE 802 || LLC
+conjunto de reglas entre capas iguales || Protocolo
+primitiva con la que se solicita un servicio || Request
+norma ISO del modelo de referencia || ISO/IEC 7498-1
+## +patr | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+garantizar una única instancia || Singleton
+delegar en subclases qué objeto crear || Factory Method
+crear familias de objetos relacionados || Abstract Factory
+construir un objeto complejo por pasos || Builder
+crear objetos copiando uno existente || Prototype
+adaptar una interfaz a otra esperada || Adapter
+añadir responsabilidades envolviendo un objeto || Decorator
+ofrecer una interfaz sencilla a un subsistema || Facade
+controlar el acceso a otro objeto || Proxy
+tratar igual objetos simples y compuestos || Composite
+avisar a varios objetos de un cambio || Observer
+intercambiar algoritmos en ejecución || Strategy
+encapsular una petición como objeto || Command
+cambiar el comportamiento según la situación interna || State
+fijar un esquema y dejar pasos a subclases || Template Method
+pasar una petición por varios manejadores || Chain of Responsibility
+## appsec | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+insertar órdenes en una consulta a la base || Inyección SQL
+ejecutar código en el navegador de otra persona || XSS
+aprovechar la sesión abierta para enviar una petición || CSRF
+hacer que el servidor consulte direcciones internas || SSRF
+leer archivos mediante entidades XML || XXE
+acceder al recurso de otro cambiando un identificador || IDOR
+salir de la carpeta permitida con secuencias de puntos || Path traversal
+cabecera que limita de dónde se carga contenido || CSP
+cabecera que obliga a usar HTTPS || HSTS
+atributo que impide leer una cookie desde JavaScript || HttpOnly
+separar datos y órdenes en la base de datos || Consulta parametrizada
+analizar código sin ejecutarlo || SAST
+probar la aplicación en ejecución desde fuera || DAST
+analizar dependencias con fallos conocidos || SCA
+lista de componentes de un programa || SBOM
+enviar entradas aleatorias para provocar fallos || Fuzzing
+## +estim | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+medir funcionalidad con entradas, salidas y archivos || Puntos de función
+norma del método IFPUG || ISO/IEC 20926
+norma del método COSMIC || ISO/IEC 19761
+modelo de Boehm basado en tamaño || COCOMO II
+votación con cartas para llegar a acuerdo || Planning poker
+rondas anónimas de expertos || Delphi
+usar un proyecto parecido como referencia || Estimación análoga
+sumar estimaciones de cada tarea || Estimación ascendente
+trabajo completado por iteración || Velocidad
+unidad relativa de esfuerzo en ágil || Punto de historia
+media ponderada de tres valores || Estimación de tres puntos
+la incertidumbre baja al avanzar el proyecto || Cono de incertidumbre
+añadir gente a un proyecto tardío lo retrasa más || Ley de Brooks
+el trabajo ocupa todo el tiempo disponible || Ley de Parkinson
+## +winsrv | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+directorio de usuarios y equipos de Microsoft || Active Directory
+servidor que autentica en un dominio || Controlador de dominio
+conjunto de dominios que comparten esquema || Bosque
+contenedor para organizar y aplicar directivas || Unidad organizativa
+configuración aplicada a usuarios o equipos || Directiva de grupo
+carpeta replicada con directivas y scripts || SYSVOL
+protocolo de autenticación predeterminado del dominio || Kerberos
+servidor web de Microsoft || IIS
+distribución centralizada de actualizaciones || WSUS
+instalación sin escritorio completo || Server Core
+sistema de archivos resistente a daños || ReFS
+varios servidores de archivos bajo un nombre || DFS
+lenguaje de administración con objetos || PowerShell
+servicio de identidad en la nube || Microsoft Entra ID
+## +soa | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+componente que enruta y transforma mensajes entre servicios || ESB
+lenguaje que describe un servicio SOAP || WSDL
+protocolo de mensajes basado en XML || SOAP
+estilo de servicios basado en recursos HTTP || REST
+especificación para describir API REST || OpenAPI
+consulta en la que el cliente elige campos || GraphQL
+llamadas binarias sobre HTTP/2 || gRPC
+un coordinador central dirige los servicios || Orquestación
+cada servicio reacciona sin coordinador || Coreografía
+punto único de entrada a los servicios || API Gateway
+cortar llamadas a un servicio que falla || Disyuntor
+serie de transacciones locales con compensación || Saga
+servicios pequeños desplegables por separado || Microservicios
+repetir una petición sin cambiar el resultado || Idempotencia
+## +transp | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+conmutar por etiquetas entre redes || MPLS
+varias longitudes de onda en una fibra con poca separación || DWDM
+pocas longitudes de onda muy separadas || CWDM
+jerarquía digital síncrona || SDH
+celdas de 53 bytes || ATM
+red óptica que encapsula varios clientes || OTN
+multiplexor que añade y extrae longitudes de onda || OADM
+amplificador óptico con erbio || EDFA
+Ethernet con servicios de operador || Carrier Ethernet
+router que pone o quita etiquetas en el borde || LER
+router que conmuta etiquetas en el núcleo || LSR
+protocolo entre sistemas autónomos || BGP
+camino definido por segmentos en el origen || Segment Routing
+servicio de red local sobre MPLS entre sedes || VPLS
+## img | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+puntos por pulgada || Resolución
+bits para representar cada píxel || Profundidad de color
+modelo de color de pantallas || RGB
+modelo de color de impresión || CMYK
+imagen descrita con fórmulas || Imagen vectorial
+imagen formada por píxeles || Mapa de bits
+formato con transparencia y sin pérdida || PNG
+formato con pérdida para fotografías || JPEG
+formato de documento para conservar a largo plazo || PDF/A
+convertir imagen en blanco y negro || Binarización
+corregir la inclinación de una página || Enderezado
+probabilidad de aceptar a un impostor || FAR
+probabilidad de rechazar al legítimo || FRR
+punto en que ambos errores coinciden || EER
+## norma | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+documento español elaborado por UNE || Norma UNE
+entidad española de acreditación || ENAC
+organismo europeo general de normalización || CEN
+organismo europeo electrotécnico || CENELEC
+consorcio de estándares de la web || W3C
+grupo que publica las RFC || IETF
+instituto que publica las normas 802 || IEEE
+comprobar que un producto cumple requisitos || Evaluación de la conformidad
+reconocer la competencia técnica de un laboratorio || Acreditación
+declarar una tercera parte que se cumple una norma || Certificación
+marca con la que el fabricante declara cumplir la legislación europea || Marcado CE
+norma europea citada en el Diario Oficial que da presunción de conformidad || Norma armonizada
+criterios comunes para evaluar seguridad de productos || ISO/IEC 15408
+requisitos para laboratorios de ensayo || ISO/IEC 17025
+## gobtic | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+marco de gobierno y gestión de ISACA || COBIT
+norma de gobierno de TI para la dirección || ISO/IEC 38500
+norma de gestión de servicios || ISO/IEC 20000-1
+marco de buenas prácticas de servicios || ITIL 4
+marco de arquitectura empresarial || TOGAF
+cuadro con perspectivas financiera, cliente, procesos y aprendizaje || Cuadro de mando integral
+fortalezas, debilidades, oportunidades y amenazas || DAFO
+entorno político, económico, social y tecnológico || PESTEL
+objetivos con resultados clave medibles || OKR
+indicador clave de rendimiento || KPI
+quién hace, responde, es consultado e informado || Matriz RACI
+tecnología usada sin conocimiento de informática || TI en la sombra
+seleccionar proyectos según valor y riesgo || Gestión de cartera
+agencia estatal responsable de servicios digitales comunes || AEAD
+## emerg | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+red de objetos conectados con sensores || Internet de las cosas
+réplica virtual de un sistema real || Gemelo digital
+procesar datos cerca de donde se generan || Computación en el borde
+máquinas que aprenden de ejemplos || Aprendizaje automático
+redes neuronales con muchas capas || Aprendizaje profundo
+aprender con datos etiquetados || Aprendizaje supervisado
+descubrir grupos sin etiquetas || Aprendizaje no supervisado
+aprender por recompensa || Aprendizaje por refuerzo
+arquitectura basada en atención || Transformer
+responder apoyándose en documentos recuperados || RAG
+robots de software que repiten tareas || RPA
+unidad de información cuántica || Cúbit
+fabricar capa a capa || Impresión 3D
+modelo que acierta en ejemplos y falla con nuevos || Sobreajuste
+## +arq | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+muestra los nodos físicos y dónde se ejecuta cada parte || Diagrama de despliegue
+muestra piezas de software e interfaces || Diagrama de componentes
+relación en la que la parte no vive sin el todo || Composición
+relación en la que la parte existe por separado || Agregación
+relación entre clase general y específica || Generalización
+número de instancias que participan || Multiplicidad
+organizar en presentación, negocio y datos || Arquitectura en capas
+aislar el dominio con puertos y adaptadores || Arquitectura hexagonal
+separar lecturas y escrituras || CQRS
+guardar cada cambio como hecho || Event sourcing
+modelo con contexto, contenedores, componentes y código || C4
+documento breve con una decisión y sus motivos || ADR
+límite dentro del que un modelo mantiene su significado || Contexto delimitado
+## calid | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+lo hace la propia organización con el modelo || Autoevaluación
+modelo europeo de excelencia || EFQM
+modelo para Administraciones europeas || CAF
+norma de requisitos de calidad || ISO 9001
+planificar, hacer, verificar y actuar || PDCA
+diagrama de causas y efectos || Ishikawa
+unos pocos motivos explican casi todos los fallos || Pareto
+comparar con las mejores prácticas || Benchmarking
+mejora continua en pequeños pasos || Kaizen
+rediseño radical de procesos || Reingeniería de procesos
+reducir la variación midiendo defectos || Seis Sigma
+compromisos publicados por un servicio || Carta de servicios
+## demo | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+personas que trabajan o buscan empleo || Población activa
+personas sin empleo que buscan y están disponibles || Población parada
+llegadas menos salidas de población || Saldo migratorio
+nacimientos menos defunciones || Crecimiento vegetativo
+encuesta trimestral del INE sobre empleo || EPA
+medida de paro de quienes están inscritos || Paro registrado
+paro por cambio de estructura productiva || Paro estructural
+paro ligado a épocas del año || Paro estacional
+paro ligado a una recesión || Paro cíclico
+paro mientras se cambia de trabajo || Paro friccional
+personas mayores entre personas jóvenes || Índice de envejecimiento
+## eco | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+valor de bienes y servicios finales producidos || PIB
+subida general y sostenida de precios || Inflación
+bajada general y sostenida de precios || Deflación
+estancamiento con subida de precios || Estanflación
+relación entre exportaciones e importaciones || Tasa de cobertura
+gastos públicos por encima de ingresos en un año || Déficit público
+total de lo que deben las Administraciones || Deuda pública
+diferencia de interés frente al bono alemán || Prima de riesgo
+desigualdad de renta entre 0 y 1 || Índice de Gini
+actividades que extraen recursos naturales || Sector primario
+## php | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+gestor de dependencias || Composer
+extensión de acceso a datos con sentencias preparadas || PDO
+marco con Eloquent y Blade || Laravel
+marco con componentes reutilizables y Twig || Symfony
+guardar una contraseña con sal automáticamente || password_hash
+comparar valor y tipo || Operador ===
+elegir alternativa si es nulo || Operador ??
+reutilizar métodos en varias clases || Trait
+estándar de carga automática || PSR-4
+gestor de procesos FastCGI || PHP-FPM
+## direc | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+motivar por poder, logro y afiliación || McClelland
+jerarquía de necesidades || Maslow
+factores higiénicos y motivadores || Herzberg
+teorías X e Y || McGregor
+papeles interpersonales, informativos y decisorios || Mintzberg
+estilo que cambia según la madurez del equipo || Liderazgo situacional
+estilo que inspira y cambia valores || Liderazgo transformacional
+estilo basado en premios y sanciones || Liderazgo transaccional
+buscar una solución en la que ambos ganan || Negociación integradora
+mejor alternativa si no hay acuerdo || MAAN o BATNA
+## lcsp | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+documento con condiciones jurídicas y económicas || Pliego de cláusulas administrativas
+documento con las características técnicas || Pliego de prescripciones técnicas
+importe máximo sin IVA que incluye prórrogas || Valor estimado
+límite máximo de gasto con IVA || Presupuesto base de licitación
+depósito que asegura el cumplimiento || Garantía definitiva
+dividir el contrato en partes || Lotes
+acuerdo previo con varias empresas para futuros pedidos || Acuerdo marco
+sistema electrónico abierto a nuevos proveedores || Sistema dinámico de adquisición
+recurso previo y gratuito ante un tribunal administrativo || Recurso especial
+persona que supervisa la ejecución || Responsable del contrato
+## +sgbd | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+esquema externo, conceptual e interno || Arquitectura ANSI/SPARC
+cambiar almacenamiento sin tocar el esquema conceptual || Independencia física
+cambiar el esquema conceptual sin tocar programas || Independencia lógica
+descripción de los datos guardada en el sistema || Diccionario de datos
+todo o nada en una transacción || Atomicidad
+las transacciones no se estorban || Aislamiento
+lo confirmado sobrevive a un fallo || Durabilidad
+escribir en el diario antes que en los datos || Registro anticipado
+leer datos aún no confirmados || Lectura sucia
+dos transacciones se esperan mutuamente || Interbloqueo
+varias versiones para que lecturas no bloqueen || MVCC
+confirmar en varios nodos con votación || Confirmación en dos fases
+## +libre | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+licencia con copyleft fuerte || GPL
+licencia con copyleft también para uso por red || AGPL
+licencia pensada para bibliotecas || LGPL
+licencia permisiva con cesión expresa de patentes || Apache 2.0
+licencia permisiva muy breve || MIT
+licencia europea de software || EUPL
+fundación creada por Richard Stallman || FSF
+entidad que mantiene la definición de código abierto || OSI (Open Source Initiative)
+crear un proyecto separado a partir de otro || Fork
+centro español de transferencia de tecnología || CTT
+ofrecer versión libre y otra comercial || Licencia dual
+obligación de mantener la licencia al redistribuir || Copyleft
+## +metr | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+proceso que estudia necesidades y alternativas || EVS
+proceso que especifica requisitos || ASI
+proceso que define arquitectura y diseño || DSI
+proceso que genera código y pruebas || CSI
+proceso que entrega y acepta el sistema || IAS
+proceso que atiende peticiones posteriores || MSI
+proceso de planificación estratégica || PSI
+interfaz que estima, planifica y sigue || Gestión de proyectos
+interfaz que vela por las revisiones y el plan de calidad || Aseguramiento de la calidad
+interfaz que controla versiones y cambios || Gestión de la configuración
+interfaz que analiza riesgos y protección || Seguridad
+prueba que realiza el usuario para dar conformidad || Prueba de aceptación
+## +agil | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+reunión diaria de quince minutos || Scrum diario
+lista ordenada de lo que necesita el producto || Pila del producto
+persona que maximiza el valor del producto || Propietario del producto
+persona que ayuda a aplicar Scrum || Scrum Master
+revisar lo construido con los interesados || Revisión del sprint
+mejorar la forma de trabajar del equipo || Retrospectiva
+criterios comunes para dar algo por acabado || Definición de terminado
+limitar el trabajo en curso || Kanban
+dos personas programan juntas || Programación en pareja
+escribir la prueba antes que el código || TDD
+eliminar todo lo que no aporta valor || Lean
+coordinar varios equipos con trenes de entrega || SAFe
+tiempo desde la petición hasta la entrega || Tiempo de entrega
+## +crip | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+cifrado simétrico estándar de bloques de 128 bits || AES
+algoritmo basado en factorizar números grandes || RSA
+acordar una clave por un canal inseguro || Diffie-Hellman
+criptografía asimétrica con claves más cortas || Curvas elípticas
+función resumen de 256 bits de la familia SHA-2 || SHA-256
+resumen con clave que da integridad y autenticación || HMAC
+modo que cifra y autentica a la vez || GCM
+modo que repite patrones y debe evitarse || ECB
+valor aleatorio añadido antes del resumen || Sal
+función lenta para guardar contraseñas || Argon2
+intercambio de claves resistente a ordenadores cuánticos || ML-KEM
+firma resistente a ordenadores cuánticos basada en retículos || ML-DSA
+que una clave robada no descifre sesiones pasadas || Secreto perfecto hacia delante
+## +wifi | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+norma llamada Wi-Fi 6 || 802.11ax
+norma llamada Wi-Fi 7 || 802.11be
+norma llamada Wi-Fi 5 || 802.11ac
+norma llamada Wi-Fi 4 || 802.11n
+método que escucha antes de transmitir y evita colisiones || CSMA/CA
+seguridad con intercambio SAE || WPA3
+seguridad con autenticación individual y servidor RADIUS || WPA2 o WPA3 Enterprise
+nombre de la red || SSID
+dos equipos que no se oyen y colisionan || Nodo oculto
+punto de acceso falso que imita al legítimo || Gemelo malvado
+tres canales de 2,4 GHz que no se solapan entre sí || 1, 6 y 11
+## datos | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+persona responsable del dato en un área de negocio || Propietario del dato
+persona que cuida la calidad y definición del dato a diario || Custodio o data steward
+directivo máximo de datos || CDO
+marco de gestión del dato de DAMA || DAMA-DMBOK
+inventario de conjuntos de datos con su descripción || Catálogo de datos
+datos que describen otros datos || Metadatos
+recorrido del dato desde el origen hasta el uso || Linaje
+vocabulario de términos acordados de la organización || Glosario de negocio
+vocabulario del W3C para catálogos de datos || DCAT
+norma internacional de calidad de datos || ISO/IEC 25012
+almacén que guarda datos en bruto || Lago de datos
+almacén estructurado para análisis || Almacén de datos
+arquitectura en la que cada dominio ofrece sus datos como producto || Malla de datos
+valores que no faltan donde deberían existir || Completitud
+ausencia de contradicciones entre sistemas || Consistencia
+datos que reflejan la realidad || Exactitud
+datos disponibles cuando hacen falta y al día || Actualidad
+portal español de datos abiertos || datos.gob.es
+esquema de cinco niveles de datos abiertos || Escala de Tim Berners-Lee
+lenguaje de consulta de datos enlazados || SPARQL
+modelo de sujeto, predicado y objeto || RDF
+eliminar la posibilidad de identificar a personas || Anonimización
+sustituir identificadores conservando información separada para revertirlo || Seudonimización
+## +disp | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+pantalla en la que cada píxel emite su propia luz || OLED
+pantalla con retroiluminación mediante diodos || LCD LED
+memoria de almacenamiento habitual en móviles || UFS
+unidad dedicada a cálculos de inteligencia artificial || NPU
+extensión de Wi-Fi para mostrar la pantalla en un televisor || Miracast
+## +nube | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+el cliente gestiona sistema y aplicaciones sobre infraestructura ajena || IaaS
+el cliente aporta código y el proveedor gestiona la plataforma || PaaS
+el cliente usa una aplicación terminada || SaaS
+ejecutar funciones por evento sin administrar servidores || FaaS
+nube para uso exclusivo de una organización || Nube privada
+nube compartida por entidades con intereses comunes || Nube comunitaria
+unión de nubes privadas y públicas || Nube híbrida
+usar varios proveedores a la vez || Multinube
+crecer y reducir según demanda || Elasticidad
+varios clientes comparten la misma plataforma || Multiinquilino
+publicación del NIST con la definición de nube || SP 800-145
+reparto de obligaciones de seguridad con el proveedor || Responsabilidad compartida
+trasladar una aplicación sin rediseñarla || Rehost
+rediseñar una aplicación para la nube || Refactor
+gestión del gasto en la nube || FinOps
+herramienta de infraestructura como código de HashiCorp || Terraform
+## +unix | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+orden que cambia permisos || chmod
+orden que cambia propietario || chown
+orden que busca texto con patrones || grep
+orden que lista procesos || ps
+gestor de servicios de la mayoría de distribuciones || systemd
+archivo con los puntos de montaje || /etc/fstab
+archivo con contraseñas cifradas || /etc/shadow
+programador clásico de tareas || cron
+núcleo del sistema || Kernel
+## +sgbd | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+las operaciones respetan las reglas de integridad || Consistencia de la transacción
+un valor cambia entre dos lecturas de la misma transacción || Lectura no repetible
+aparecen filas nuevas al repetir una consulta || Lectura fantasma
+nivel de aislamiento más estricto || Serializable
+## +net | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+máquina virtual de .NET || CLR
+código intermedio de .NET || CIL
+compilador que traduce al ejecutar || JIT
+marco web multiplataforma de Microsoft || ASP.NET Core
+mapeador de objetos a datos de Microsoft || Entity Framework Core
+consultas integradas en el lenguaje || LINQ
+gestor de paquetes de .NET || NuGet
+marco para interfaces multiplataforma con una base de código || .NET MAUI
+marco para interfaces web con C# || Blazor
+interfaces de escritorio con XAML || WPF
+comunicación en tiempo real en ASP.NET || SignalR
+archivo ejecutable o biblioteca con metadatos || Ensamblado
+espera sin bloquear el hilo || async y await
+liberación automática de memoria || Recolector de basura
+unidad básica compartida entre bibliotecas antiguas y nuevas || .NET Standard
+## +java | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+entorno para compilar y ejecutar || JDK
+máquina que ejecuta bytecode || JVM
+especificación de persistencia || JPA
+marco con inyección de dependencias muy usado || Spring
+## +marc | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+norma de datos en texto con pares clave y valor || JSON
+validación de documentos con espacios de nombres || XML Schema
+transformación de documentos || XSLT
+selección de nodos en un documento || XPath
+consulta de colecciones de documentos || XQuery
+definición clásica de estructura de un documento || DTD
+hoja que da estilo a páginas || CSS
+distribución en una dimensión || Flexbox
+distribución en filas y columnas || CSS Grid
+gráficos vectoriales en marcado || SVG
+fórmulas en marcado || MathML
+atributos de accesibilidad para componentes || WAI-ARIA
+## nofun | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+tiempo entre petición y respuesta || Latencia
+operaciones completadas por unidad de tiempo || Rendimiento o throughput
+añadir recursos a un mismo servidor || Escalado vertical
+añadir más servidores || Escalado horizontal
+porcentaje de tiempo en servicio || Disponibilidad del servicio
+tiempo medio entre fallos || MTBF
+tiempo medio de reparación || MTTR
+adaptar un producto a idiomas y regiones || Internacionalización
+facilidad para modificar un sistema || Mantenibilidad
+facilidad para trasladarlo a otro entorno || Portabilidad del software
+norma de calidad de producto software || ISO/IEC 25010
+## +ci | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+integrar cambios con frecuencia con pruebas automáticas || Integración continua
+tener siempre una versión lista para publicar con decisión humana || Entrega continua
+publicar automáticamente cada cambio que supera las pruebas || Despliegue continuo
+servidor de automatización libre con Jenkinsfile || Jenkins
+integración incluida en GitLab || GitLab CI/CD
+automatización incluida en GitHub || GitHub Actions
+repositorio de artefactos binarios || Nexus Repository
+análisis continuo de calidad de código || SonarQube
+el repositorio describe el estado deseado del entorno || GitOps
+herramienta GitOps para Kubernetes || Argo CD
+gestor de paquetes de Kubernetes || Helm
+archivo que describe una imagen de contenedor || Dockerfile
+activar funciones sin volver a desplegar || Feature flags
+ramas muy cortas sobre una principal || Trunk-based development
+frecuencia, plazo, fallos y recuperación de entregas || Métricas DORA
+analizar imágenes en busca de vulnerabilidades || Trivy
+## +metri | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+caminos independientes de un programa || Complejidad ciclomática
+dependencia entre módulos || Acoplamiento
+relación interna de un módulo || Cohesión
+porcentaje de código ejecutado por las pruebas || Cobertura
+defectos por mil líneas || Densidad de defectos
+método de objetivos, preguntas y métricas || GQM
+modelo de madurez de procesos por niveles || CMMI
+norma de evaluación de procesos || ISO/IEC 33000
+comprobar que se construye correctamente || Verificación
+comprobar que se construye lo que se necesita || Validación
+métricas de operadores y operandos || Halstead
+profundidad de herencia de una clase || DIT
+métodos ponderados de una clase || WMC
+norma de aseguramiento de calidad de un proyecto || IEEE 730
+revisión formal con papeles definidos || Inspección de Fagan
+modificar el código para medir si las pruebas lo detectan || Pruebas de mutación
+## +red | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+capacidad máxima de un canal con ruido || Teorema de Shannon
+frecuencia mínima de muestreo || Teorema de Nyquist
+pérdida de potencia con la distancia || Atenuación
+interferencia de un par sobre otro || Diafonía
+dividir por ranuras de tiempo || TDM
+dividir por bandas de frecuencia || FDM
+transmitir en un sentido y otro alternando || Semidúplex
+transmitir en ambos sentidos a la vez || Dúplex completo
+retardo que varía entre paquetes || Fluctuación o jitter
+## +cab | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+familia internacional de normas de cableado estructurado || ISO/IEC 11801
+fibra de núcleo pequeño y larga distancia || Monomodo
+fibra de núcleo mayor y distancia corta || Multimodo
+alimentar equipos por el cable de red || PoE
+## +osi | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+corresponde aproximadamente a la capa de red del modelo TCP/IP || Capa de Internet
+une física y enlace en el modelo TCP/IP || Capa de acceso a la red
+reúne sesión, presentación y aplicación en TCP/IP || Capa de aplicación de TCP/IP
+norma equivalente publicada por la UIT || Recomendación X.200
+## +voip | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+inicia, modifica y termina sesiones || SIP
+describe los medios de una sesión || SDP
+arquitectura de servicios IP del 3GPP || IMS
+centralita con telefonía IP || IP PBX
+## +lan | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+etiqueta que separa redes lógicas || IEEE 802.1Q
+evita bucles con convergencia rápida || RSTP
+agregar enlaces físicos || LACP
+versión de gestión con autenticación y cifrado || SNMPv3
+base de objetos gestionables || MIB
+aviso enviado por un equipo al gestor || Trap
+flujos de tráfico para análisis || NetFlow
+registro centralizado de mensajes || Syslog
+## acceso | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+fibra pasiva simétrica de 10 Gb/s || XGS-PON
+fibra pasiva de 2,5 Gb/s de bajada || GPON
+equipo de central en fibra pasiva || OLT
+equipo del abonado en fibra pasiva || ONT
+## mail | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+política que indica qué hacer si fallan SPF y DKIM || DMARC
+firma criptográfica del dominio en el correo || DKIM
+lista de servidores autorizados a enviar || SPF
+protocolo de acceso a directorios || LDAP
+## +sred | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+detecta y alerta sin bloquear || IDS
+detecta y bloquea tráfico || IPS
+reúne registros y correlaciona sucesos || SIEM
+protege y responde en los equipos || EDR
+automatiza la respuesta a incidentes || SOAR
+sistema señuelo || Honeypot
+saturar un servicio desde muchos orígenes || DDoS
+asociar una IP a una MAC falsa || Suplantación ARP
+respuestas falsas de nombres guardadas en caché || Envenenamiento de DNS
+situarse entre dos partes || Intermediario o MITM
+herramienta para descubrir puertos || Nmap
+herramienta para capturar tráfico || Wireshark
+motor libre de detección de intrusiones || Suricata
+analizador de vulnerabilidades de Tenable || Nessus
+base de tácticas y técnicas de atacantes || MITRE ATT&CK
+## contin | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+tiempo máximo previsto para recuperar un servicio || RTO
+pérdida máxima de datos admitida en tiempo || RPO
+estudio de efectos de una interrupción || BIA
+norma de continuidad de negocio || ISO 22301
+centro alternativo listo para funcionar de inmediato || Centro caliente
+centro alternativo con espacio y suministro, sin equipos || Centro frío
+## recursos | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+recurso ante el superior jerárquico || Alzada
+recurso ante el mismo órgano que dictó el acto || Reposición
+recurso contra actos firmes por causas tasadas || Extraordinario de revisión
+declarar perjudicial un acto propio antes de impugnarlo || Declaración de lesividad
+## resp | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+plazo general para reclamar || Un año
+plazo máximo para resolver y notificar la reclamación || Seis meses
+sentido del silencio en estas reclamaciones || Desestimatorio
+plazo de resolución en la tramitación simplificada || Treinta días
+## conv | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+duración máxima general de un convenio || Cuatro años
+prórroga máxima acordada antes de vencer || Cuatro años adicionales
+boletín en que se publican los convenios estatales || BOE
+norma estatal que regula convenios || Ley 40/2015
+## +iden | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+protocolo de federación basado en XML || SAML 2.0
+marco de autorización delegada con tokens || OAuth 2.0
+capa de identidad sobre OAuth 2.0 || OpenID Connect
+token firmado con cabecera, carga y firma || JWT
+permisos según el papel de la persona || RBAC
+permisos según atributos y contexto || ABAC
+autenticación con claves públicas sin contraseña || FIDO2
+código que cambia con el tiempo || TOTP
+gestión de cuentas con altos permisos || PAM
+altas y bajas automáticas de usuarios entre sistemas || SCIM
+protocolo que centraliza autenticación, autorización y registro de red || RADIUS
+sistema de tickets con centro de distribución de claves || Kerberos
+escritorio remoto de Microsoft || RDP
+acceso remoto cifrado a consola || SSH
+túnel moderno con criptografía fija y poco código || WireGuard
+túnel seguro sobre TLS muy extendido || OpenVPN
+## telecom | ¿Qué concepto, norma o elemento corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+código europeo que armoniza las comunicaciones electrónicas || Directiva (UE) 2018/1972
+norma europea para abaratar el despliegue de redes de gigabit || Reglamento (UE) 2024/1309
+norma europea sobre Internet abierta || Reglamento (UE) 2015/2120
+norma europea sobre itinerancia || Reglamento (UE) 2022/612
+## telecom | ¿Qué dato corresponde a %s según el RD 1026/2026? | -
+la velocidad mínima de bajada del servicio universal || 100 Mb/s
+la velocidad mínima de subida del servicio universal || 5 Mb/s
+la entrada en vigor del nuevo reglamento || 1 de enero de 2027
+los ingresos a partir de los que se contribuye a financiarlo || Más de 100 millones de euros anuales
+el plazo para dar el servicio solicitado || 30 días
+## +mod | ¿Qué concepto del modelado de datos corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+objeto del mundo real sobre el que se guarda información || Entidad
+propiedad que describe a una entidad || Atributo
+entidad que necesita la clave de otra para identificarse || Entidad débil
+número máximo de ocurrencias que se relacionan || Cardinalidad
+relación de una entidad consigo misma || Relación reflexiva
+relación en la que intervienen tres entidades || Relación ternaria
+conjunto mínimo de atributos que identifica una fila || Clave candidata
+clave candidata que no fue elegida como principal || Clave alternativa
+atributo que apunta a la clave de otra tabla || Clave ajena
+clave formada por varios atributos || Clave compuesta
+número de atributos de una relación || Grado
+número de tuplas de una relación || Cardinalidad de la relación
+todos los atributos contienen valores atómicos || 1FN
+ningún atributo no clave depende de una parte de la clave || 2FN
+ningún atributo no clave depende de otro no clave || 3FN
+todo determinante es clave candidata || FNBC
+se eliminan las dependencias multivaluadas no triviales || 4FN
+se eliminan las dependencias de reunión no implicadas por las claves || 5FN
+introducir redundancia a propósito para ganar rendimiento || Desnormalización
+dato que puede calcularse a partir de otros || Atributo derivado
+la clave principal no admite nulos || Integridad de entidad
+descomponer y volver a unir sin filas falsas || Descomposición sin pérdida
+## +est | ¿Qué estructura, algoritmo o formato corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+árbol cuyas hojas están enlazadas y guardan los datos || Árbol B+
+árbol binario de búsqueda autobalanceado por alturas || Árbol AVL
+estructura que extrae siempre el elemento de mayor prioridad || Montículo
+divide en mitades y mezcla, siempre en n log n || Mergesort
+elige un pivote y puede degradarse a n² || Quicksort
+busca en una lista ordenada descartando la mitad || Búsqueda binaria
+recorre un grafo por niveles con una cola || Recorrido en anchura
+## +adm | ¿Qué orden, archivo o herramienta corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+muestra el espacio libre de los sistemas de archivos || df
+muestra lo que ocupa un directorio || du
+envía una señal a un proceso || kill
+muestra y controla servicios en systemd || systemctl
+consulta el registro de systemd || journalctl
+muestra conexiones y puertos en Linux moderno || ss
+instala paquetes en Debian y Ubuntu || apt
+instala paquetes en Red Hat actual || dnf
+permite ejecutar órdenes como otra persona según reglas || sudo
+muestra las particiones y discos en árbol || lsblk
+visor de sucesos con registros de Sistema, Aplicación y Seguridad || Visor de eventos de Windows
+complementos de administración en una consola || MMC
+orden que actualiza las directivas de grupo || gpupdate
+## +int | ¿Qué elemento de Internet corresponde a esta descripción: %s? | ¿Cuál de estas descripciones corresponde a «%s»?
+método que pide un recurso sin modificarlo || GET
+método que envía datos para crear o procesar || POST
+método idempotente que sustituye un recurso || PUT
+método que modifica parcialmente un recurso || PATCH
+respuesta de recurso creado || 201
+redirección permanente || 301
+el contenido no ha cambiado desde la copia guardada || 304
+falta autenticarse || 401
+identidad conocida pero sin permiso || 403
+demasiadas peticiones || 429
+pasarela que no obtiene respuesta a tiempo || 504
+versión de HTTP sobre QUIC y UDP || HTTP/3
+versión de HTTP binaria con multiplexación sobre TCP || HTTP/2
+registro DNS que indica los servidores de correo || MX
+registro DNS que crea un alias || CNAME
+registro DNS para la resolución inversa || PTR
+registro DNS que indica qué autoridades pueden emitir certificados || CAA
+
+## +snmp | En la gestión de redes con SNMP, ¿qué es o qué hace: %s? | ¿Qué elemento u operación de SNMP corresponde a esta descripción: %s?
+GetRequest || Pide al agente el valor de uno o varios objetos concretos
+GetNextRequest || Pide el siguiente objeto en el orden de la MIB, útil para recorrer tablas
+GetBulkRequest || Pide un bloque grande de datos en una sola petición; existe desde SNMPv2
+SetRequest || Modifica el valor de un objeto en el dispositivo gestionado
+Trap || Aviso que el agente envía por iniciativa propia y sin confirmación de recepción
+InformRequest || Notificación que exige confirmación por parte de quien la recibe
+MIB || Base de información jerárquica que define los objetos que se pueden gestionar
+OID || Identificador numérico que sitúa un objeto dentro del árbol de gestión
+Agente || Programa que se ejecuta en el dispositivo y responde al gestor
+NMS || Estación central que consulta a los agentes y recibe sus avisos
+SMI || Reglas que fijan cómo se definen y se nombran los objetos gestionados
+
+## +snmp | ¿Qué puerto usa por defecto %s? | -
+Las consultas SNMP al agente || UDP 161
+La recepción de notificaciones trap de SNMP || UDP 162
+Syslog clásico, sin cifrar || UDP 514
+Syslog sobre TLS || TCP 6514
+La autenticación RADIUS || UDP 1812
+La contabilidad (accounting) de RADIUS || UDP 1813
+TACACS+ || TCP 49
+
+## +snmp | ¿Qué caracteriza en materia de seguridad a %s? | ¿Qué versión o nivel de SNMP se describe así: %s?
+SNMPv2c || Usa cadenas de comunidad que viajan en claro
+SNMPv3 noAuthNoPriv || Identifica al usuario, pero ni autentica los mensajes ni los cifra
+SNMPv3 authNoPriv || Autentica los mensajes sin cifrar su contenido
+SNMPv3 authPriv || Autentica los mensajes y además los cifra
+
+## +snmp | En la administración y monitorización de una red local, ¿para qué sirve %s? | ¿Qué tecnología de administración o monitorización de red responde a esta descripción: %s?
+NetFlow || Exporta registros de flujos de tráfico; tecnología creada por Cisco
+IPFIX || Estándar del IETF para exportar información de flujos, basado en NetFlow v9
+sFlow || Toma muestras de paquetes y contadores para vigilar enlaces de gran velocidad
+RMON || Extiende la MIB para que las sondas recojan estadísticas en remoto
+Un puerto espejo (SPAN) || Copia el tráfico de otros puertos para analizarlo
+LLDP || Descubre los equipos vecinos con un protocolo estándar, IEEE 802.1AB
+CDP || Descubre los equipos vecinos con un protocolo propietario de Cisco
+IEEE 802.1X || Controla el acceso al puerto de red mediante autenticación
+Syslog || Centraliza los mensajes de registro de equipos y servidores
+
+## +snmp | En el modelo FCAPS de gestión de redes, ¿de qué se ocupa la gestión de %s? | ¿Qué área del modelo FCAPS se ocupa de esto: %s?
+Fallos || Detectar, aislar y corregir averías
+Configuración || Inventariar los equipos y controlar los cambios en sus parámetros
+Contabilidad || Medir el uso de los recursos por usuario o departamento
+Prestaciones || Medir el rendimiento, la ocupación y la latencia
+Seguridad || Controlar quién accede a los recursos de la red y registrar los accesos
+
+## +adm | ¿Qué hace en Linux la orden %s? | ¿Qué orden de Linux sirve para esto: %s?
+uname -r || Muestra la versión del núcleo
+systemctl enable nginx || Hace que el servicio arranque con el sistema
+systemctl restart nginx || Reinicia el servicio en este momento
+journalctl -u nginx -n 50 || Muestra las últimas 50 líneas del registro de un servicio
+tail -f acceso.log || Sigue en vivo las líneas que se añaden a un archivo
+ip route show || Muestra la tabla de rutas
+fsck -y /dev/sdb1 || Repara un sistema de archivos sin pedir confirmación
+chmod u+x guion.sh || Da permiso de ejecución solo al propietario
+sealert || Explica los bloqueos de SELinux
+hostname -f || Muestra el nombre completo del equipo con su dominio
+
+## +adm | ¿Qué hace en Windows la orden %s? | ¿Qué orden de Windows sirve para esto: %s?
+ipconfig /flushdns || Vacía la caché de resolución DNS
+arp -d || Borra las entradas de la caché ARP
+route print || Muestra la tabla de rutas del equipo
+net user ana || Muestra los datos de una cuenta local
+iisreset || Reinicia el servidor web IIS
+appcmd add backup || Guarda una copia de la configuración de IIS
+netsh advfirewall show currentprofile || Muestra el perfil activo del cortafuegos
+repadmin /replsummary || Resume el estado de la replicación del Directorio Activo
+gpresult /r || Muestra las directivas de grupo aplicadas
+
+## +nube | ¿Qué hace la orden %s? | ¿Qué orden de Docker sirve para esto: %s?
+docker pull || Descarga una imagen de un registro
+docker run || Crea e inicia un contenedor a partir de una imagen
+docker ps -a || Lista todos los contenedores, también los parados
+docker kill || Detiene un contenedor de inmediato
+docker stop || Pide a un contenedor que termine de forma ordenada
+docker rm || Borra un contenedor
+docker rmi || Borra una imagen
+
+## +ci | ¿Qué hace %s? | ¿Qué orden u operación de control de versiones responde a esto: %s?
+git fetch || Descarga los cambios del servidor sin mezclarlos
+git pull || Descarga los cambios del servidor y los mezcla
+git cherry-pick || Copia un único commit a la rama actual
+git reflog || Muestra los movimientos recientes de las referencias
+git add || Pasa los cambios al estado staged
+Una pull request || Propone revisar y fusionar una rama en la plataforma
+
+## +net | ¿Para qué sirve %s? | ¿Qué clase, orden o método responde a esto: %s?
+LocalDateTime en Java || Guarda juntas una fecha y una hora, sin zona horaria
+assertThrows en JUnit 5 || Comprueba que se lanza la excepción esperada
+wsimport || Genera las clases de un cliente a partir de un WSDL
+dotnet add package || Añade un paquete NuGet a un proyecto
+mvn spring-boot:run || Arranca una aplicación Spring Boot con Maven
+
+## +marc | ¿Qué hace %s? | ¿Qué elemento de desarrollo web responde a esto: %s?
+JSON.parse() || Convierte un texto JSON en un objeto de JavaScript
+JSON.stringify() || Convierte un objeto de JavaScript en texto JSON
+onmouseover || Responde cuando el puntero se sitúa sobre el elemento
+border-radius || Redondea las esquinas de una caja
+maxlength || Limita los caracteres que admite un campo de formulario
+[(ngModel)] en Angular || Enlaza un dato en los dos sentidos entre la vista y el código
+$_SESSION en PHP || Guarda datos del usuario entre peticiones
+
+## +cab | ¿Qué hace en un conmutador Cisco %s? | ¿Qué instrucción de Cisco IOS sirve para esto: %s?
+switchport access vlan 10 || Asigna el puerto a una VLAN concreta
+switchport mode trunk || Prepara el puerto para transportar varias VLAN
+ip helper-address || Reenvía peticiones DHCP a un servidor de otra red
+switchport port-security mac-address sticky || Aprende la MAC del equipo conectado y permite guardarla

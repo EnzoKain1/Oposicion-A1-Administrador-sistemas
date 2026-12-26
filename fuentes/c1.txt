@@ -1,0 +1,557 @@
+@@ pj | El Poder Judicial, el CGPJ, el Tribunal Supremo y el Ministerio Fiscal
+# Principios constitucionales
+La Constitución dedica al Poder Judicial su **Título VI (arts. 117 a 127)**. La justicia **emana del pueblo** y se administra en nombre del Rey por jueces y magistrados **independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley** (art. 117.1). La norma de desarrollo es la **Ley Orgánica 6/1985, del Poder Judicial (LOPJ)**.
+- **Exclusividad**: juzgar y hacer ejecutar lo juzgado corresponde solo a los juzgados y tribunales que determinen las leyes.
+- **Unidad jurisdiccional**: es la base de la organización de los tribunales. La jurisdicción militar se limita al ámbito castrense y al estado de sitio. Se prohíben los **tribunales de excepción**.
+- **Gratuidad** cuando lo disponga la ley y, siempre, para quien acredite insuficiencia de recursos (art. 119).
+- **Publicidad** de las actuaciones, con las excepciones legales; procedimiento predominantemente **oral**, sobre todo en materia criminal; sentencias **motivadas** y pronunciadas en audiencia pública (art. 120).
+- **Responsabilidad del Estado** por error judicial o funcionamiento anormal de la Administración de Justicia (art. 121).
+- **Acción popular y Jurado** (art. 125): los ciudadanos participan en la Administración de Justicia. El Tribunal del Jurado se regula en la LO 5/1995.
+# El Consejo General del Poder Judicial
+El **CGPJ** es el **órgano de gobierno** del Poder Judicial (art. 122). No es un tribunal: no dicta sentencias ni revisa las de los jueces. Decide sobre nombramientos, ascensos, inspección y régimen disciplinario.
+Lo integran el **Presidente del Tribunal Supremo, que lo preside, y 20 vocales** nombrados por el Rey por **cinco años**. La Constitución exige que 12 sean jueces y magistrados, y que 8 se elijan entre abogados y otros juristas de reconocida competencia con **más de quince años** de ejercicio: 4 a propuesta del Congreso y 4 del Senado, por **mayoría de tres quintos**. La LOPJ atribuye también a las Cámaras la elección de los 12 vocales judiciales.
+# Organización de los tribunales
+## Órganos de ámbito nacional
+- **Tribunal Supremo**: con sede en Madrid y jurisdicción en toda España, es el órgano superior en todos los órdenes, **salvo en materia de garantías constitucionales** (art. 123). Tiene cinco salas: Primera (Civil), Segunda (Penal), Tercera (Contencioso-administrativo), Cuarta (Social) y Quinta (Militar). A su Presidente lo nombra el Rey a propuesta del CGPJ.
+- **Audiencia Nacional**: sede en Madrid. Conoce de delitos especialmente graves o complejos (terrorismo, por ejemplo) y tiene salas de Apelación, Penal, Contencioso-administrativo y Social.
+## Órganos territoriales
+- **Tribunales Superiores de Justicia**: culminan la organización judicial en cada comunidad autónoma, sin perjuicio de la jurisdicción del Supremo.
+- **Audiencias Provinciales**: órdenes civil y penal, con sede en la capital de provincia.
+- **Tribunales de Instancia**: los crea la **LO 1/2025**, que integra en un único órgano colegiado por partido judicial lo que antes eran juzgados unipersonales. Se organizan en secciones: civil, instrucción, familia, mercantil, violencia sobre la mujer, penal, contencioso-administrativo o social, entre otras. Hay además un **Tribunal Central de Instancia** para toda España.
+- **Oficinas de Justicia en los municipios**: acercan los trámites judiciales a cada municipio y dan apoyo al **juez de paz**, que sigue ejerciendo sus funciones.
+La división territorial judicial distingue **municipios, partidos judiciales, provincias y comunidades autónomas**.
+# El Ministerio Fiscal
+Su misión es **promover la acción de la justicia** en defensa de la legalidad, de los derechos de los ciudadanos y del interés público tutelado por la ley, velar por la independencia de los tribunales y procurar ante ellos el interés social (art. 124). Actúa por órganos propios conforme a dos parejas de principios: **unidad de actuación y dependencia jerárquica**, con sujeción a los de **legalidad e imparcialidad**. Al **Fiscal General del Estado** lo nombra el Rey a propuesta del Gobierno, oído el CGPJ.
+# Incompatibilidades
+Jueces, magistrados y fiscales en activo **no pueden desempeñar otros cargos públicos ni pertenecer a partidos políticos o sindicatos** (art. 127). Sí pueden constituir asociaciones profesionales.
+> CGPJ: Presidente más 20 vocales, 5 años, 12 judiciales y 8 juristas, elegidos por tres quintos.
+> El Supremo es superior en todo salvo en garantías constitucionales, que son del Tribunal Constitucional.
+> El Tribunal Constitucional no forma parte del Poder Judicial: está en el Título IX.
+> Ministerio Fiscal: unidad y dependencia jerárquica; legalidad e imparcialidad.
+> LO 1/2025: Tribunales de Instancia y Oficinas de Justicia en los municipios.
+? ¿Cuántos vocales tiene el Consejo General del Poder Judicial, además de su Presidente?
++ 20
+~ 12
+~ 15
+~ 21
+= El art. 122.3 CE fija 20 vocales nombrados por el Rey por cinco años, más el Presidente del Tribunal Supremo, que lo preside.
+? El Tribunal Supremo es el órgano jurisdiccional superior en todos los órdenes, salvo en materia de:
++ Garantías constitucionales
+~ Responsabilidad patrimonial
+~ Jurisdicción militar
+~ Conflictos laborales colectivos
+= Lo dice el art. 123.1 CE. Las garantías constitucionales corresponden al Tribunal Constitucional.
+? ¿Quién propone al Rey el nombramiento del Fiscal General del Estado?
++ El Gobierno, oído el CGPJ
+~ El CGPJ, oído el Gobierno
+~ El Congreso, por mayoría absoluta
+~ El Pleno del Tribunal Supremo
+= Art. 124.4 CE: a propuesta del Gobierno, oído el Consejo General del Poder Judicial.
+? ¿Cuál de estos principios rige la actuación del Ministerio Fiscal?
++ Dependencia jerárquica
+~ Inamovilidad
+~ Autonomía de cada fiscal
+~ Elección popular
+= El art. 124.2 CE cita unidad de actuación y dependencia jerárquica, con sujeción a legalidad e imparcialidad. La inamovilidad es propia de jueces y magistrados.
+? Según el art. 122 CE, los ocho juristas del CGPJ deben acreditar en su profesión más de:
++ Quince años de ejercicio
+~ Diez años de ejercicio
+~ Veinte años de ejercicio
+~ Cinco años de ejercicio
+= La Constitución exige abogados y otros juristas de reconocida competencia con más de quince años de ejercicio.
+? ¿Qué órgano culmina la organización judicial en el ámbito territorial de una comunidad autónoma?
++ El Tribunal Superior de Justicia
+~ La Audiencia Provincial
+~ La Audiencia Nacional
+~ El Consejo Consultivo autonómico
+= Art. 152.1 CE. La Audiencia Nacional tiene jurisdicción en toda España y los consejos consultivos no son órganos judiciales.
+? ¿Qué órganos creó la LO 1/2025 para agrupar los antiguos juzgados unipersonales de cada partido judicial?
++ Los Tribunales de Instancia
+~ Los Tribunales Comarcales
+~ Las Audiencias de Distrito
+~ Los Juzgados Decanos
+= La LO 1/2025, de eficiencia del Servicio Público de Justicia, crea un Tribunal de Instancia por partido judicial, organizado en secciones.
+
+@@ ccaa | Organización territorial del Estado: comunidades autónomas y Administración local
+# Principios generales
+El **Título VIII de la Constitución (arts. 137 a 158)** organiza el Estado en **municipios, provincias y comunidades autónomas**, con autonomía para gestionar sus intereses. Le acompañan los principios de **solidaridad** (art. 138), **igualdad** de derechos y obligaciones en todo el territorio y **libre circulación** (art. 139).
+# Las comunidades autónomas
+## Acceso a la autonomía
+- **Vía común (art. 143)**: iniciativa de las diputaciones y de dos tercios de los municipios cuya población represente la mayoría del censo de cada provincia, en seis meses. Tras cinco años podían ampliar competencias (art. 148.2).
+- **Vía especial (art. 151)**: exigía tres cuartas partes de los municipios y referéndum de iniciativa por mayoría absoluta de los electores de cada provincia. La siguió **Andalucía**.
+- **Disposición transitoria segunda**: territorios que ya habían plebiscitado un estatuto (Cataluña, País Vasco y Galicia).
+Hay **17 comunidades autónomas**, más las **ciudades con Estatuto de Autonomía de Ceuta y Melilla**, aprobadas por leyes orgánicas de 1995. La Constitución prohíbe la **federación** de comunidades (art. 145).
+## Estatutos y organización
+El **Estatuto de Autonomía** es la norma institucional básica y se aprueba por **ley orgánica**. Contiene la denominación, la delimitación territorial, las instituciones propias y las competencias asumidas. La organización típica incluye una **Asamblea legislativa** elegida por sufragio universal, un **Consejo de Gobierno** y un **Presidente**, elegido por la Asamblea entre sus miembros y nombrado por el Rey.
+## Competencias
+- **Art. 148**: materias que las comunidades pueden asumir (urbanismo, turismo, asistencia social, etc.).
+- **Art. 149.1**: materias de **competencia exclusiva del Estado** (nacionalidad, relaciones internacionales, defensa, legislación mercantil, bases del régimen jurídico de las Administraciones, etc.).
+- **Art. 149.3**: lo no atribuido expresamente al Estado puede corresponder a las comunidades; lo que no asuman los estatutos corresponde al Estado. El derecho estatal es, en todo caso, **supletorio** y, en caso de conflicto, **prevalece** en lo que no sea exclusivo de las comunidades.
+- **Art. 150**: tres mecanismos extraestatutarios: **leyes marco**, **leyes orgánicas de transferencia o delegación** y **leyes de armonización** (requieren mayoría absoluta de cada Cámara que aprecie su necesidad).
+## Control
+Lo ejercen el **Tribunal Constitucional** (disposiciones con fuerza de ley), el **Gobierno**, previo dictamen del Consejo de Estado (funciones delegadas), la **jurisdicción contencioso-administrativa** (administración autónoma y reglamentos) y el **Tribunal de Cuentas** (lo económico y presupuestario). El **art. 155** permite al Gobierno, previo requerimiento al Presidente de la comunidad y con **aprobación por mayoría absoluta del Senado**, adoptar medidas para obligarla a cumplir sus obligaciones.
+# La Administración local
+La norma básica es la **Ley 7/1985, Reguladora de las Bases del Régimen Local (LBRL)**. Son **entidades locales territoriales** el **municipio, la provincia y la isla**. También tienen la condición de entidades locales las comarcas, las áreas metropolitanas y las mancomunidades de municipios.
+## El municipio
+Sus elementos son **territorio, población y organización**. Goza de personalidad jurídica plena.
+- **Alcalde, Tenientes de Alcalde y Pleno** existen en todos los ayuntamientos. La **Junta de Gobierno Local** es obligatoria con **más de 5.000 habitantes**; el número de sus miembros no supera un tercio del número legal de concejales.
+- A los **concejales** los eligen los vecinos por sufragio universal; al **alcalde**, los concejales por mayoría absoluta. Si nadie la alcanza, es alcalde quien encabece la lista más votada.
+- **Concejo abierto**: régimen asambleario para municipios que tradicionalmente lo usan o donde lo aconsejen otras circunstancias.
+- **Servicios obligatorios (art. 26)**: en todos, alumbrado, cementerio, recogida de residuos, limpieza viaria, abastecimiento de agua, alcantarillado, acceso a núcleos y pavimentación. Con más de 5.000: parque, biblioteca y tratamiento de residuos. Con más de 20.000: protección civil, atención social inmediata, incendios e instalaciones deportivas. Con más de 50.000: transporte colectivo urbano y medio ambiente urbano.
+- El **padrón municipal** es el registro administrativo donde constan los vecinos.
+## La provincia y la isla
+La **provincia** es una entidad local con personalidad propia, formada por la agrupación de municipios, y división territorial para las actividades del Estado. Alterar sus límites exige **ley orgánica**. Su gobierno corresponde a la **Diputación** (Presidente, Vicepresidentes, Junta de Gobierno y Pleno). Las islas tienen **cabildos** en Canarias y **consejos insulares** en Baleares.
+> Estatutos: ley orgánica. Alteración de límites provinciales: también ley orgánica.
+> Art. 155: requerimiento al Presidente autonómico y mayoría absoluta del Senado.
+> Junta de Gobierno Local obligatoria con más de 5.000 habitantes.
+> Entidades territoriales: municipio, provincia e isla.
+> Leyes de armonización: interés general apreciado por mayoría absoluta de cada Cámara.
+? ¿Qué mayoría exige el art. 155 CE para aprobar las medidas propuestas por el Gobierno?
++ Mayoría absoluta del Senado
+~ Mayoría absoluta del Congreso
+~ Tres quintos de ambas Cámaras
+~ Mayoría simple del Senado
+= El art. 155.1 CE exige requerimiento previo al Presidente de la comunidad y, si no es atendido, aprobación por mayoría absoluta del Senado.
+? ¿A partir de qué población es obligatoria la Junta de Gobierno Local?
++ Más de 5.000 habitantes
+~ Más de 1.000 habitantes
+~ Más de 20.000 habitantes
+~ Más de 50.000 habitantes
+= Art. 20.1.b LBRL. En municipios menores existe si lo dispone su reglamento orgánico o lo acuerda el Pleno.
+? ¿Cuál de estas entidades es una entidad local territorial según la LBRL?
++ La isla
+~ La mancomunidad de municipios
+~ El área metropolitana
+~ La comarca
+= El art. 3.1 LBRL cita municipio, provincia e isla. Las demás son entidades locales, pero no territoriales.
+? La alteración de los límites provinciales debe aprobarse mediante:
++ Ley orgánica de las Cortes Generales
+~ Ley ordinaria del Estado
+~ Ley autonómica
+~ Real decreto del Consejo de Ministros
+= Art. 141.1 CE.
+? ¿Cuál de estos servicios deben prestar solo los municipios de más de 50.000 habitantes?
++ Transporte colectivo urbano de viajeros
+~ Biblioteca pública
+~ Prevención y extinción de incendios
+~ Alumbrado público
+= Biblioteca es a partir de 5.000, incendios a partir de 20.000 y el alumbrado es obligatorio en todos (art. 26 LBRL).
+? La federación de comunidades autónomas, según la Constitución:
++ No se admite en ningún caso
+~ Requiere ley orgánica
+~ Requiere autorización del Senado
+~ Se admite entre comunidades limítrofes
+= Art. 145.1 CE. Lo que sí caben son convenios y acuerdos de cooperación.
+
+@@ age | La Administración General del Estado y el sector público institucional
+# Marco normativo
+El **art. 103 CE** ordena que la Administración sirva con objetividad los intereses generales y actúe con los principios de **eficacia, jerarquía, descentralización, desconcentración y coordinación**, con sometimiento pleno a la ley y al Derecho. La **Ley 40/2015, de Régimen Jurídico del Sector Público (LRJSP)** organiza la Administración General del Estado (AGE) en su Título I, y la **Ley 50/1997, del Gobierno**, regula el Gobierno.
+La AGE comprende la **organización central**, la **territorial** y la **Administración General del Estado en el exterior**.
+# Órganos centrales
+## Superiores y directivos
+- **Órganos superiores**: ministros y secretarios de Estado.
+- **Órganos directivos**: subsecretarios, secretarios generales, secretarios generales técnicos, directores generales y subdirectores generales.
+Los órganos superiores fijan los planes de actuación; los directivos los desarrollan y ejecutan. Todos los directivos son **altos cargos salvo los subdirectores generales** y asimilados.
+## Funciones que conviene distinguir
+- **Ministro**: dirige el departamento y ejerce la potestad reglamentaria en su materia mediante **órdenes ministeriales**.
+- **Secretario de Estado**: responde de un sector de actividad y depende directamente del ministro.
+- **Subsecretario**: representación ordinaria del ministerio, dirección de los servicios comunes y jefatura superior del personal. Funcionario del subgrupo A1, nombrado por real decreto del Consejo de Ministros.
+- **Secretario general técnico**: producción normativa, asistencia jurídica y publicaciones. Tiene **categoría de director general** y depende del subsecretario.
+- **Secretario general**: figura excepcional, con **categoría de subsecretario**.
+- **Director general**: gestiona una o varias áreas funcionalmente homogéneas.
+- **Subdirector general**: responsable inmediato de la ejecución. Lo nombra el ministro, el secretario de Estado o el subsecretario del que dependa, entre funcionarios de carrera A1.
+Los **ministerios** se crean, modifican y suprimen por **real decreto del Presidente del Gobierno**. Subsecretarías, secretarías generales, secretarías generales técnicas, direcciones y subdirecciones generales, por real decreto del Consejo de Ministros. Los órganos inferiores a subdirección general, por orden ministerial, previa autorización del ministerio competente en función pública.
+# Órganos territoriales
+- **Delegado del Gobierno**: uno por comunidad autónoma, con sede donde radique el Consejo de Gobierno autonómico salvo que se decida otra cosa. Representa al Gobierno, **depende orgánicamente de la Presidencia del Gobierno**, dirige y supervisa los servicios de la AGE y tiene rango de subsecretario. Lo nombra el Consejo de Ministros por real decreto.
+- **Subdelegado del Gobierno**: en cada provincia, con nivel de subdirector general, bajo la dependencia inmediata del Delegado, que lo nombra por libre designación entre funcionarios A1. En las comunidades uniprovinciales el Delegado puede asumir sus funciones.
+- **Director insular**: en las islas que se determinen, con funciones similares a las del subdelegado.
+- **Servicios territoriales**: integrados o no integrados en las Delegaciones.
+- **Comisión Territorial de Asistencia al Delegado** y, para coordinar, la Comisión Interministerial de Coordinación de la Administración periférica.
+# La AGE en el exterior
+La regula la **Ley 2/2014, de la Acción y del Servicio Exterior del Estado**: embajadas (misiones diplomáticas permanentes), representaciones o misiones permanentes ante organizaciones internacionales, delegaciones, oficinas consulares e instituciones y organismos públicos en el exterior.
+# El sector público institucional estatal
+Según el **art. 84 LRJSP** lo integran:
+- **Organismos públicos**: **organismos autónomos** (derecho administrativo, actividades de fomento, prestación o gestión de servicios), **entidades públicas empresariales** (derecho privado salvo en las potestades administrativas, se financian mayoritariamente con ingresos de mercado) y **agencias estatales** (autonomía de gestión y contrato plurianual de gestión, recuperadas como categoría por la Ley 11/2020).
+- **Autoridades administrativas independientes**: supervisión o regulación con independencia, como la CNMC o la AEPD.
+- **Sociedades mercantiles estatales**: participación estatal superior al 50 % o control.
+- **Consorcios**, **fundaciones del sector público**, **fondos sin personalidad jurídica** y **universidades públicas no transferidas**.
+Los organismos públicos se crean **por ley** y sus estatutos se aprueban por real decreto. Todas las entidades se inscriben en el **Inventario de Entidades del Sector Público**, que gestiona la IGAE.
+# Órganos consultivos y de control
+El **Consejo de Estado** es el supremo órgano consultivo del Gobierno (art. 107 CE, LO 3/1980). El control interno corresponde a la **IGAE** y el externo al **Tribunal de Cuentas**.
+> Superiores: ministros y secretarios de Estado. Todos los demás son directivos.
+> SGT: categoría de director general. Secretario general: categoría de subsecretario.
+> Ministerios: real decreto del Presidente. Subdirecciones: real decreto del Consejo de Ministros.
+> Delegado: rango de subsecretario, dependencia orgánica de Presidencia. Subdelegado: nivel de subdirector general.
+> EPE: derecho privado con potestades administrativas puntuales; OOAA: derecho administrativo.
+? ¿Cuál de los siguientes es un órgano superior de la AGE?
++ Secretario de Estado
+~ Subsecretario
+~ Secretario general
+~ Director general
+= El art. 55.3 LRJSP reserva la condición de superiores a ministros y secretarios de Estado.
+? ¿Qué categoría tienen los secretarios generales técnicos?
++ Director general
+~ Subsecretario
+~ Subdirector general
+~ Secretario de Estado
+= Art. 65 LRJSP. La categoría de subsecretario es la de los secretarios generales.
+? ¿Mediante qué norma se crean los ministerios?
++ Real decreto del Presidente del Gobierno
+~ Ley ordinaria
+~ Real decreto del Consejo de Ministros
+~ Orden de Presidencia
+= Art. 57.3 LRJSP y art. 2.2.j de la Ley del Gobierno.
+? Los Delegados del Gobierno en las comunidades autónomas dependen orgánicamente de:
++ La Presidencia del Gobierno
+~ El Ministerio del Interior
+~ El Ministerio de Hacienda
+~ El Presidente de la comunidad autónoma
+= Art. 72.3 LRJSP. Funcionalmente, cada ministerio les imparte instrucciones en su materia.
+? ¿Quién ostenta la jefatura superior de todo el personal de un ministerio?
++ El Subsecretario
+~ El Ministro
+~ El Secretario General Técnico
+~ El Director General de Personal
+= Art. 63.1.f LRJSP.
+? ¿Cuál de estos órganos directivos no tiene la condición de alto cargo?
++ Subdirector general
+~ Director general
+~ Secretario general técnico
+~ Subsecretario
+= Art. 55.6 LRJSP: los titulares de órganos superiores y directivos son altos cargos, excepto los subdirectores generales y asimilados.
+? Las entidades públicas empresariales se rigen:
++ Por el derecho privado, salvo en lo que afecta a sus potestades administrativas y otros aspectos regulados
+~ Siempre por el derecho administrativo
+~ Solo por el derecho laboral
+~ Solo por sus estatutos
+= Art. 104 LRJSP. También son públicas la formación de la voluntad de sus órganos y lo que fijen la ley y sus estatutos.
+
+@@ ue | La Unión Europea: tratados, instituciones y derecho
+# Origen y evolución
+- **1951, París**: CECA (seis fundadores: Francia, Alemania, Italia, Bélgica, Países Bajos y Luxemburgo).
+- **1957, Roma**: CEE y Euratom.
+- **1986**: Acta Única Europea y adhesión de **España** y Portugal (efectos desde el 1 de enero).
+- **1992, Maastricht**: Tratado de la Unión Europea, ciudadanía europea y unión monetaria.
+- **1997 y 2001**: Ámsterdam y Niza.
+- **2007, Lisboa**: en vigor desde el **1 de diciembre de 2009**. Da a la Unión personalidad jurídica, valor vinculante a la Carta de Derechos Fundamentales y regula la retirada (**art. 50 TUE**), que aplicó el Reino Unido en 2020.
+Hoy la forman **27 Estados**. Los tratados vigentes son el **TUE** y el **TFUE**, con el mismo valor jurídico, además del Tratado Euratom.
+# Instituciones (art. 13 TUE)
+Son **siete**: Parlamento Europeo, Consejo Europeo, Consejo, Comisión Europea, Tribunal de Justicia de la UE, Banco Central Europeo y Tribunal de Cuentas.
+- **Parlamento Europeo**: representa a los ciudadanos, elegido por sufragio universal directo por **5 años**. Sede en **Estrasburgo**. Comparte con el Consejo la función legislativa y presupuestaria y elige al Presidente de la Comisión. En la legislatura 2024-2029 tiene **720 diputados**, 61 por España.
+- **Consejo Europeo**: jefes de Estado o de Gobierno, su Presidente (mandato de **dos años y medio**, renovable una vez) y el Presidente de la Comisión. Da los **impulsos y orientaciones políticas** y **no ejerce función legislativa**.
+- **Consejo**: un representante de cada Estado con rango ministerial, en distintas formaciones. La presidencia rota cada **seis meses**, salvo Asuntos Exteriores, que preside el Alto Representante. Regla general: **mayoría cualificada**, es decir, 55 % de los Estados (al menos 15) que reúnan el 65 % de la población.
+- **Comisión Europea**: promueve el interés general, tiene la **iniciativa legislativa**, ejecuta el presupuesto y es **guardiana de los tratados**. Un comisario por Estado, mandato de 5 años. Sede en Bruselas.
+- **Tribunal de Justicia de la UE**: Luxemburgo. Comprende el Tribunal de Justicia (un juez por Estado, asistido por abogados generales) y el Tribunal General (dos por Estado).
+- **Banco Central Europeo**: Fráncfort. Política monetaria del euro; objetivo principal, la **estabilidad de precios**.
+- **Tribunal de Cuentas**: Luxemburgo. Fiscaliza ingresos y gastos; un miembro por Estado, mandato de 6 años.
+No confundir: el **Consejo de Europa** (Estrasburgo) es otra organización internacional, y de ella depende el Tribunal Europeo de Derechos Humanos.
+# Órganos consultivos y otros
+**Comité Económico y Social Europeo**, **Comité Europeo de las Regiones**, **Banco Europeo de Inversiones** y **Defensor del Pueblo Europeo**, elegido por el Parlamento.
+# El derecho de la Unión
+## Fuentes
+- **Derecho originario**: tratados, protocolos, tratados de adhesión y Carta de Derechos Fundamentales.
+- **Derecho derivado (art. 288 TFUE)**: **reglamento** (alcance general, obligatorio en todos sus elementos y **directamente aplicable**), **directiva** (obliga en cuanto al **resultado**, y cada Estado elige forma y medios mediante la transposición), **decisión** (obligatoria en todos sus elementos; si designa destinatarios, solo para ellos), y **recomendaciones y dictámenes** (no vinculantes).
+## Principios de relación con los derechos nacionales
+- **Primacía**: sentencia *Costa contra ENEL* (1964).
+- **Efecto directo**: sentencia *Van Gend en Loos* (1963).
+- **Responsabilidad del Estado** por incumplimiento: sentencia *Francovich* (1991).
+- **Atribución, subsidiariedad y proporcionalidad**: delimitan y regulan el ejercicio de las competencias (art. 5 TUE).
+El **procedimiento legislativo ordinario** es la adopción conjunta por Parlamento y Consejo a propuesta de la Comisión. La **cuestión prejudicial** permite a los jueces nacionales preguntar al Tribunal de Justicia sobre la interpretación o validez del derecho europeo.
+# Presupuesto
+El **marco financiero plurianual** fija los límites de gasto por un mínimo de cinco años (en la práctica, siete: 2021-2027). La Unión se financia con recursos propios: derechos de aduana, una parte del IVA, una contribución por residuos de envases de plástico no reciclados y un porcentaje de la renta nacional bruta, el más importante.
+> Consejo Europeo: impulso político, no legisla. Consejo: colegisla con el Parlamento.
+> Reglamento: directamente aplicable. Directiva: obliga al resultado y se transpone.
+> Presidencia del Consejo Europeo: 2 años y medio. Presidencia rotatoria del Consejo: 6 meses.
+> Sedes: Parlamento en Estrasburgo, Comisión en Bruselas, TJUE y Tribunal de Cuentas en Luxemburgo, BCE en Fráncfort.
+> Primacía, Costa/ENEL; efecto directo, Van Gend en Loos; responsabilidad, Francovich.
+? ¿Qué institución de la UE no ejerce función legislativa alguna según el TUE?
++ El Consejo Europeo
+~ El Consejo
+~ El Parlamento Europeo
+~ Ninguna: todas legislan
+= Art. 15.1 TUE: da impulsos y define orientaciones y prioridades políticas, sin ejercer función legislativa.
+? ¿Qué acto de la UE es obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro?
++ El reglamento
+~ La directiva
+~ La recomendación
+~ El dictamen
+= Art. 288 TFUE. La directiva obliga solo en cuanto al resultado.
+? ¿Cuánto dura el mandato del Presidente del Consejo Europeo?
++ Dos años y medio, renovable una sola vez
+~ Cinco años, no renovable
+~ Seis meses, rotatorio
+~ Cuatro años, renovable
+= Art. 15.5 TUE. Lo que rota cada seis meses es la presidencia del Consejo.
+? ¿Qué sentencia estableció el principio de primacía del derecho comunitario?
++ Costa contra ENEL
+~ Van Gend en Loos
+~ Francovich
+~ Cassis de Dijon
+= Costa/ENEL es de 1964. Van Gend en Loos estableció el efecto directo; Francovich, la responsabilidad del Estado.
+? ¿Dónde tiene su sede el Tribunal de Cuentas Europeo?
++ Luxemburgo
+~ Bruselas
+~ Fráncfort
+~ La Haya
+= Comparte ciudad con el Tribunal de Justicia de la Unión Europea.
+? La mayoría cualificada en el Consejo, a propuesta de la Comisión, exige:
++ El 55 % de los Estados, al menos 15, que representen el 65 % de la población
+~ El 65 % de los Estados que representen el 55 % de la población
+~ Dos tercios de los Estados
+~ La mitad más uno de los Estados y de la población
+= Art. 16.4 TUE. Una minoría de bloqueo necesita al menos cuatro miembros del Consejo.
+? ¿Desde cuándo está en vigor el Tratado de Lisboa?
++ 1 de diciembre de 2009
+~ 13 de diciembre de 2007
+~ 1 de noviembre de 1993
+~ 1 de enero de 2002
+= Se firmó el 13 de diciembre de 2007 y entró en vigor el 1 de diciembre de 2009.
+
+@@ pge | El presupuesto del Estado y el control del gasto
+# Concepto y principios
+El **art. 134 CE** atribuye al **Gobierno la elaboración** de los Presupuestos Generales del Estado (PGE) y a las **Cortes Generales su examen, enmienda y aprobación**. Tienen **carácter anual**, incluyen la totalidad de gastos e ingresos del sector público estatal y consignan el importe de los beneficios fiscales. La norma de referencia es la **Ley 47/2003, General Presupuestaria (LGP)**, junto a la **LO 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera**, que desarrolla el art. 135 CE.
+- Principios clásicos: competencia, unidad, universalidad, anualidad, **especialidad** (cualitativa, cuantitativa y temporal), presupuesto bruto y no afectación.
+- Principios de la LO 2/2012: estabilidad, sostenibilidad, plurianualidad, transparencia, eficiencia, responsabilidad y lealtad institucional.
+La Ley de Presupuestos **no puede crear tributos**; puede modificarlos cuando una ley tributaria sustantiva lo prevea.
+# El ciclo presupuestario
+- **Elaboración**: la inicia la orden del Ministerio de Hacienda. El Gobierno presenta el proyecto en el **Congreso al menos tres meses antes** de la expiración de los del año anterior.
+- **Aprobación**: tramitación preferente. Si la ley no se aprueba antes del primer día del ejercicio, se **prorrogan automáticamente** los anteriores.
+- **Ejecución**: del 1 de enero al 31 de diciembre.
+- **Control y cuenta general**: el Tribunal de Cuentas examina la Cuenta General del Estado por delegación de las Cortes.
+Una enmienda que suponga **aumento de créditos o disminución de ingresos** requiere la conformidad del Gobierno.
+# Estructura
+## Clasificaciones del gasto
+- **Orgánica**: quién gasta (secciones y servicios).
+- **Por programas**: para qué se gasta (áreas de gasto, políticas, grupos de programas).
+- **Económica**: en qué se gasta (capítulos, artículos, conceptos).
+## Capítulos de gasto
+- Operaciones corrientes: **1** personal, **2** gastos corrientes en bienes y servicios, **3** gastos financieros, **4** transferencias corrientes.
+- **5** Fondo de contingencia y otros imprevistos.
+- Operaciones de capital: **6** inversiones reales, **7** transferencias de capital.
+- Operaciones financieras: **8** activos financieros, **9** pasivos financieros.
+## Capítulos de ingreso
+1 impuestos directos y cotizaciones, 2 impuestos indirectos, 3 tasas y otros ingresos, 4 transferencias corrientes, 5 ingresos patrimoniales, 6 enajenación de inversiones reales, 7 transferencias de capital, 8 y 9 activos y pasivos financieros.
+# Los créditos y sus modificaciones
+Los créditos son **limitativos**: no pueden adquirirse compromisos por importe superior, y los actos que lo incumplan son **nulos de pleno derecho**. Las modificaciones son:
+- **Transferencias**: traspasos entre créditos.
+- **Generaciones**: por ingresos no previstos o superiores a los previstos.
+- **Ampliaciones**: de créditos declarados ampliables.
+- **Créditos extraordinarios y suplementos**: gasto que no puede demorarse y sin crédito (extraordinario) o con crédito insuficiente (suplemento).
+- **Incorporaciones** de remanentes del ejercicio anterior.
+Los **gastos plurianuales** (art. 47 LGP) extienden sus efectos económicos a ejercicios posteriores: como regla, no más de cuatro ejercicios, con porcentajes máximos del 70 %, 60 %, 50 % y 50 % sobre el crédito inicial al que corresponda la operación.
+# Ejecución del gasto
+- **A, autorización**: se aprueba el gasto por importe determinado. No afecta a terceros.
+- **D, compromiso o disposición**: se acuerda el gasto con un tercero y vincula a la Hacienda.
+- **O, reconocimiento de la obligación**: se declara la deuda tras acreditar la prestación.
+- **K, propuesta de pago**; después, **ordenación del pago** y **pago material** por el Tesoro.
+Formas especiales: **pagos a justificar** (se justifica después, en tres meses con carácter general o seis en el extranjero) y **anticipos de caja fija** (provisiones permanentes para gastos periódicos).
+# El control
+- **Interno, IGAE**: **función interventora** (previa: fiscalización, intervención del reconocimiento, de la ordenación y del pago), **control financiero permanente** y **auditoría pública**. El **reparo suspensivo** detiene la tramitación hasta que se solvente.
+- **Externo, Tribunal de Cuentas**: supremo órgano fiscalizador (art. 136 CE, LO 2/1982), depende directamente de las Cortes. Doce consejeros, seis elegidos por cada Cámara, por **nueve años**.
+- **Político**: las Cortes Generales. La **AIReF** evalúa la sostenibilidad de las finanzas públicas.
+> Fases: A, D, O, K, P.
+> Capítulo 1 personal, 2 bienes y servicios, 4 transferencias corrientes, 6 inversiones reales.
+> El proyecto llega al Congreso al menos tres meses antes; si no se aprueba, prórroga automática.
+> Extraordinario: no hay crédito. Suplemento: hay, pero no llega.
+> IGAE: control interno. Tribunal de Cuentas: externo.
+? ¿Con qué antelación mínima debe presentar el Gobierno los PGE ante el Congreso?
++ Tres meses antes de que expiren los del año anterior
+~ Un mes antes de que expiren los del año anterior
+~ Seis meses antes de que expiren los del año anterior
+~ Dos meses antes de que expiren los del año anterior
+= Art. 134.3 CE.
+? ¿Qué capítulo de gasto corresponde a las inversiones reales?
++ Capítulo 6
+~ Capítulo 2
+~ Capítulo 4
+~ Capítulo 8
+= El 2 son gastos corrientes en bienes y servicios; el 4, transferencias corrientes; el 8, activos financieros.
+? ¿En qué fase de ejecución del gasto queda vinculada la Hacienda frente a un tercero?
++ Compromiso o disposición
+~ Autorización
+~ Propuesta de pago
+~ Retención de crédito
+= La autorización (A) no implica relaciones con terceros; el compromiso (D) sí es un acto con relevancia jurídica para terceros.
+? Si surge un gasto inaplazable para el que no existe crédito en el presupuesto, procede tramitar un:
++ Crédito extraordinario
+~ Suplemento de crédito
+~ Anticipo de caja fija
+~ Pago a justificar
+= El suplemento se usa cuando existe crédito, pero es insuficiente.
+? La clasificación que responde a en qué se gasta el dinero público es la:
++ Económica
+~ Orgánica
+~ Por programas
+~ Territorial
+= Orgánica: quién gasta. Por programas: para qué. Económica: en qué.
+? ¿Qué puede hacer la Ley de Presupuestos en materia tributaria?
++ Modificar tributos si lo prevé una ley tributaria sustantiva
+~ Crear tributos nuevos
+~ Crear y suprimir tributos
+~ Nada en absoluto
+= Art. 134.7 CE.
+? ¿Cuántos años dura el mandato de los consejeros del Tribunal de Cuentas?
++ Nueve
+~ Cinco
+~ Seis
+~ Doce
+= Son doce consejeros, seis designados por cada Cámara por mayoría de tres quintos, para nueve años (LO 2/1982).
+
+@@ fp | El personal funcionario: clases, selección, provisión y situaciones
+# Régimen jurídico
+El **art. 103.3 CE** reserva a la ley el estatuto de los funcionarios y el acceso conforme a **mérito y capacidad**; el art. 23.2 garantiza el acceso en condiciones de **igualdad**. La norma básica es el **texto refundido del Estatuto Básico del Empleado Público (TREBEP), RDLeg 5/2015**. En la AGE se completa con la Ley 30/1984 en lo vigente, el **RD 364/1995** (ingreso, provisión y promoción) y el RD 365/1995 (situaciones administrativas). El **RDL 6/2023** reguló para la AGE la planificación, la evaluación del desempeño y el personal directivo.
+# Clases de empleados públicos (art. 8 TREBEP)
+- **Funcionarios de carrera**: nombramiento legal, relación estatutaria, servicios retribuidos permanentes. Tienen reservadas las funciones que impliquen participación en potestades públicas o salvaguarda de intereses generales.
+- **Funcionarios interinos** (art. 10): por razones justificadas de necesidad y urgencia: **vacante** (máximo tres años), **sustitución transitoria**, **programas temporales** (no más de tres años, ampliable doce meses por las leyes de función pública) y **exceso o acumulación de tareas** (nueve meses en un periodo de dieciocho).
+- **Personal laboral**: contrato de trabajo; fijo, por tiempo indefinido o temporal.
+- **Personal eventual**: no permanente, funciones de **confianza o asesoramiento especial**. Nombramiento y cese libres; su servicio **no constituye mérito** para el acceso.
+El **personal directivo profesional** (art. 13) se designa por mérito, capacidad e idoneidad, con publicidad y concurrencia.
+# Grupos de clasificación (art. 76)
+- **A**, subgrupos **A1 y A2**: título universitario de Grado.
+- **B**: título de Técnico Superior.
+- **C1**: Bachiller o Técnico. **C2**: Graduado en ESO.
+Las **agrupaciones profesionales** no exigen titulación.
+# Selección
+Requisitos generales (art. 56): nacionalidad española o la que permita la ley, capacidad funcional, **16 años cumplidos** y no superar la edad de jubilación forzosa, no haber sido separado por expediente disciplinario ni inhabilitado, y titulación exigida.
+Sistemas: **oposición**, **concurso-oposición** y, solo por ley y con carácter excepcional, **concurso**. En la AGE el sistema ordinario es la oposición. Los órganos de selección son **colegiados**; no pueden formar parte de ellos el personal de elección o designación política, los interinos ni el personal eventual, y la pertenencia es a título individual. Las convocatorias reservan al menos el **10 % de las vacantes** para personas con discapacidad en la oferta estatal (el mínimo básico del TREBEP es el 7 %).
+La condición de funcionario se adquiere tras superar el proceso, ser **nombrado y publicado**, acatar la Constitución y **tomar posesión** en plazo.
+# Provisión de puestos
+- **Concurso**: procedimiento normal. Valora méritos, capacidades y, en su caso, aptitudes.
+- **Libre designación con convocatoria pública**: apreciación discrecional de la idoneidad, para puestos directivos y de especial responsabilidad.
+- Otras formas: comisión de servicios, adscripción provisional, redistribución de efectivos, reasignación, movilidad por salud o por violencia de género, permuta.
+Los puestos y sus requisitos figuran en la **relación de puestos de trabajo (RPT)**. La **Oferta de Empleo Público** se aprueba anualmente y se ejecuta en un plazo improrrogable de **tres años**.
+# Situaciones administrativas (art. 85)
+- **Servicio activo**.
+- **Servicios especiales**: por ejemplo, miembros del Gobierno, diputados con dedicación, letrados del Tribunal Constitucional. Reserva de puesto y cómputo del tiempo a todos los efectos.
+- **Servicio en otras Administraciones públicas**.
+- **Excedencia**: por **interés particular** (cinco años de servicios previos; no se cobra ni computa), por **agrupación familiar**, por **cuidado de familiares** (hasta **tres años**, computa y se reserva el puesto al menos dos años), por **violencia de género** o sexual y por **violencia terrorista**.
+- **Suspensión de funciones**: provisional (máximo seis meses en procedimiento disciplinario, salvo paralización imputable al interesado) o firme (máximo **seis años**).
+# Pérdida de la condición
+Renuncia, pérdida de la nacionalidad, **jubilación total**, sanción firme de separación del servicio e inhabilitación absoluta o especial firme.
+> Eventuales: confianza o asesoramiento; su tiempo no es mérito.
+> Interino por acumulación de tareas: 9 meses en 18.
+> Oferta de empleo: tres años improrrogables para ejecutarla.
+> Interés particular: cinco años previos. Cuidado de familiares: tres años como máximo.
+> C2: ESO. C1: Bachiller o Técnico. B: Técnico Superior.
+? ¿Qué titulación exige el subgrupo C2?
++ Graduado en Educación Secundaria Obligatoria
+~ Bachiller o Técnico
+~ Técnico Superior
+~ Ninguna
+= Art. 76 TREBEP. Bachiller o Técnico es C1; Técnico Superior, grupo B; sin titulación, agrupaciones profesionales.
+? ¿Quién puede formar parte de un órgano de selección?
++ Un funcionario de carrera a título individual
+~ Un funcionario interino
+~ El personal eventual
+~ Un cargo de designación política
+= Art. 60 TREBEP: excluye a personal de elección o designación política, interinos y eventuales. La pertenencia es siempre a título individual.
+? La excedencia voluntaria por interés particular requiere haber prestado servicios efectivos durante al menos:
++ Cinco años inmediatamente anteriores
+~ Un año inmediatamente anterior
+~ Dos años inmediatamente anteriores
+~ Diez años en total
+= Art. 89.2 TREBEP. Las leyes de función pública pueden fijar un periodo menor.
+? ¿Cuál es el procedimiento normal de provisión de puestos de trabajo?
++ El concurso
+~ La libre designación
+~ La comisión de servicios
+~ La adscripción provisional
+= Art. 79 TREBEP.
+? El nombramiento de interinos por exceso o acumulación de tareas tiene un plazo máximo de:
++ Nueve meses dentro de un periodo de dieciocho
+~ Seis meses dentro de un periodo de doce
+~ Tres años
+~ Doce meses dentro de un periodo de veinticuatro
+= Art. 10.1.d TREBEP, en la redacción de la Ley 20/2021.
+? La sanción de suspensión firme de funciones no puede exceder de:
++ Seis años
+~ Tres años
+~ Seis meses
+~ Diez años
+= Arts. 90.2 y 96.1.c TREBEP. Los seis meses son el límite general de la suspensión provisional.
+? El tiempo prestado como personal eventual:
++ No constituye mérito para el acceso a la función pública
+~ Puntúa la mitad que el de interino
+~ Da derecho a la condición de funcionario tras tres años
+~ Solo puntúa para la promoción externa
+= Art. 12.4 TREBEP: ni mérito para el acceso ni para la promoción interna.
+
+@@ fpd | Derechos, deberes, retribuciones, régimen disciplinario y protección social
+# Derechos
+## Individuales (art. 14 TREBEP)
+Inamovilidad en la condición de funcionario de carrera, desempeño efectivo de las funciones, progresión en la carrera y promoción interna, retribuciones, participación en objetivos, defensa jurídica, formación, intimidad, no discriminación, conciliación, libertad de expresión, seguridad y salud, vacaciones, jubilación y prestaciones de Seguridad Social.
+Los empleados públicos tienen derecho a la **intimidad en el uso de dispositivos digitales y a la desconexión digital** (art. 14.j bis). El **teletrabajo** se regula en el art. 47 bis.
+## Colectivos (art. 15)
+Libertad sindical, negociación colectiva, huelga con garantía de los servicios esenciales, conflictos colectivos y reunión. La representación unitaria corresponde a los **Delegados de Personal** (unidades de 6 a 49 funcionarios) y a las **Juntas de Personal** (a partir de 50), con mandato de **cuatro años**.
+## Tiempo de trabajo
+- **Vacaciones**: **22 días hábiles** por año natural, con días adicionales por antigüedad si se establecen.
+- **Asuntos particulares**: **6 días** al año, más los que correspondan por trienios.
+- **Permiso por nacimiento y cuidado**: **20 semanas** por progenitor (**34** en familias monoparentales), con seis obligatorias e ininterrumpidas. La última ampliación es del **RDL 42/2026**, en vigor desde el 26 de noviembre de 2026 y convalidado en diciembre, con régimen transitorio para la semana añadida.
+- **Fallecimiento** (art. 48.a bis): **10 días hábiles** por cónyuge, pareja de hecho o familiar de primer grado de consanguinidad. Para primer grado de afinidad y segundo grado, 3 días hábiles, o 5 si es en distinta localidad. Puede iniciarse en las cuatro semanas siguientes.
+- **Matrimonio o pareja de hecho**: 15 días.
+# Carrera profesional
+**Horizontal** (progresión sin cambiar de puesto), **vertical** (ascenso por provisión), **promoción interna vertical** (a un cuerpo de subgrupo superior) y **promoción interna horizontal**. Para la promoción interna se exigen los requisitos de ingreso, **dos años** de servicio activo en el subgrupo inferior y superar las pruebas. El **grado personal** se consolida por el desempeño de puestos de un nivel durante **dos años continuados o tres con interrupción**. Los puestos se clasifican en **30 niveles**.
+# Deberes y código de conducta
+El TREBEP (arts. 52 a 54) distingue **principios éticos** (respeto a la Constitución, imparcialidad, abstención en asuntos con interés personal, no aceptar tratos de favor, guardar secreto) y **principios de conducta** (trato respetuoso, cumplimiento de la jornada, obediencia salvo orden que constituya infracción manifiesta, cuidado de los recursos públicos, rechazo de regalos que vayan más allá de los usos habituales). Las **incompatibilidades** se rigen por la **Ley 53/1984**.
+# Retribuciones
+- **Básicas**: **sueldo** según grupo o subgrupo y **trienios**; también sus componentes en las pagas extraordinarias. Las fija la Ley de Presupuestos.
+- **Complementarias**: complemento de **destino** (nivel del puesto), **específico** (condiciones particulares), **productividad** (rendimiento) y **gratificaciones** por servicios extraordinarios fuera de la jornada.
+- **Pagas extraordinarias**: dos al año, en junio y diciembre.
+- **Indemnizaciones por razón del servicio**: RD 462/2002.
+Los interinos perciben las retribuciones básicas, incluidos los trienios, y las complementarias que correspondan.
+# Régimen disciplinario
+Principios: legalidad y tipicidad, irretroactividad de lo desfavorable y retroactividad de lo favorable, proporcionalidad, culpabilidad y presunción de inocencia.
+- **Faltas**: muy graves, graves y leves. Son muy graves, entre otras, el incumplimiento del deber de respeto a la Constitución, la discriminación, el acoso, el abandono del servicio, la violación de secretos y la obstaculización de libertades públicas.
+- **Sanciones**: separación del servicio, despido disciplinario, suspensión firme (hasta **6 años**), traslado forzoso, demérito y **apercibimiento**.
+- **Prescripción de faltas**: muy graves **3 años**, graves **2 años**, leves **6 meses**.
+- **Prescripción de sanciones**: muy graves **3 años**, graves **2 años**, leves **1 año**.
+Las sanciones por faltas muy graves y graves exigen **expediente**; las leves, procedimiento sumario con audiencia. En la AGE se aplica el RD 33/1986.
+# Protección social
+Los funcionarios civiles del Estado están en el régimen especial del **mutualismo administrativo** (RDL 4/2000), que gestiona **MUFACE**: asistencia sanitaria, incapacidad temporal, prestaciones sociales. Las pensiones de quienes ingresaron antes del **1 de enero de 2011** son de **Clases Pasivas**; quienes ingresan desde esa fecha se integran, a efectos de pensiones, en el **Régimen General de la Seguridad Social**.
+> Faltas: 3 años, 2 años, 6 meses. Sanciones: 3 años, 2 años, 1 año.
+> Vacaciones 22 días hábiles; asuntos particulares 6.
+> Promoción interna: dos años en el subgrupo inferior.
+> Junta de Personal desde 50 funcionarios.
+> Básicas: sueldo y trienios. Destino, específico y productividad son complementarias.
+? ¿En qué plazo prescriben las faltas disciplinarias leves?
++ Seis meses
+~ Un año
+~ Dos años
+~ Tres meses
+= Art. 97 TREBEP. El año es para las sanciones impuestas por faltas leves.
+? ¿Cuál de las siguientes es una retribución básica?
++ Los trienios
+~ El complemento de destino
+~ El complemento específico
+~ La productividad
+= Art. 23 TREBEP: sueldo y trienios. Las otras tres son complementarias.
+? ¿Cuántos días hábiles de vacaciones corresponden como mínimo por año completo de servicio?
++ 22
+~ 20
+~ 25
+~ 30
+= Art. 50 TREBEP. A estos efectos los sábados no son hábiles, salvo adaptaciones para horarios especiales.
+? ¿Cuántos años de servicio activo en el inferior subgrupo se exigen para la promoción interna?
++ Dos
+~ Uno
+~ Tres
+~ Cinco
+= Art. 18.2 TREBEP.
+? Se constituye Junta de Personal en unidades electorales con un censo mínimo de:
++ 50 funcionarios
+~ 6 funcionarios
+~ 30 funcionarios
+~ 100 funcionarios
+= Art. 39 TREBEP. Entre 6 y 49 funcionarios se eligen Delegados de Personal.
+? Un funcionario del Estado que ingresa hoy, a efectos de pensiones, queda incluido en:
++ El Régimen General de la Seguridad Social
+~ Clases Pasivas
+~ El Régimen Especial de Autónomos
+~ La mutualidad de su cuerpo exclusivamente
+= Desde el 1 de enero de 2011 los nuevos ingresos se integran en el Régimen General a efectos de pensiones, y conservan el mutualismo administrativo.
+? El complemento que retribuye el nivel del puesto es el de:
++ Destino
+~ Productividad
+~ Antigüedad
+~ Residencia
+= El complemento de destino va ligado al nivel del puesto; el específico, a sus condiciones particulares.

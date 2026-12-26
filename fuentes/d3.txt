@@ -1,0 +1,698 @@
+@@ fuentes
+# Reserva de ley y relación ley-reglamento
+La **reserva de ley** obliga a que ciertas materias se regulen por ley. Es **absoluta** cuando la ley agota la regulación y **relativa** cuando admite colaboración del reglamento con criterios suficientes. Ejemplos: derechos y libertades del Título I (art. 53.1), tributos (art. 31.3), sanciones (art. 25.1), estatuto de los funcionarios (art. 103.3). La **congelación de rango** es distinta: una materia regulada por ley solo puede cambiarse por otra ley, salvo **deslegalización** expresa.
+Los **bloques de legalidad**: la **vinculación positiva** exige habilitación previa para toda actuación administrativa que limite derechos. El art. 97 CE da al Gobierno potestad reglamentaria originaria; los ministros la ejercen en materias de su departamento.
+# Principios generales y precedente
+Los principios generales informan todo el ordenamiento: buena fe, proporcionalidad, confianza legítima, seguridad jurídica. El **precedente administrativo** no es fuente, pero apartarse de él exige **motivación** (art. 35 Ley 39/2015). Las circulares e instrucciones tampoco son reglamentos: obligan dentro de la organización.
+# Caso: ¿qué norma necesito?
+Un ministerio quiere obligar a las personas físicas a relacionarse solo electrónicamente en un procedimiento. El art. 14.3 de la Ley 39/2015 permite hacerlo **reglamentariamente** si se acredita que el colectivo tiene acceso y capacidad por razones económicas, técnicas o profesionales. Hará falta un **real decreto u orden** con memoria, consulta pública, audiencia e informe de la secretaría general técnica. Si se incluyera en una mera instrucción, no obligaría a la ciudadanía. Y si el texto vulnerase la ley, cabría recurso contencioso directo en dos meses o **recurso indirecto** al impugnar un acto de aplicación, sin límite por el plazo del reglamento.
+**Entrada en vigor**: las leyes, a los **veinte días** de su publicación completa en el BOE si no disponen otra cosa. La derogación puede ser expresa o tácita; por la derogación no recobran vigencia las normas derogadas antes.
+> Reserva de ley no es lo mismo que congelación de rango.
+> Recurso directo contra el reglamento: dos meses. Indirecto: al recurrir el acto.
+> Vacación de la norma: veinte días por defecto.
+@@ resp
+# La cuantificación y el pago
+La indemnización se calcula con criterios de la legislación fiscal, de expropiación y demás aplicables, valorando los precios de mercado. En muerte o lesiones puede tomarse como referencia el **baremo** de los seguros. Se valora **al día en que se produjo la lesión**, con actualización hasta la fecha en que termine el procedimiento e intereses de demora. Puede sustituirse por compensación en especie o pagos periódicos si conviene y lo acuerda el interesado.
+**Responsabilidad concurrente**: si varias Administraciones actúan de forma conjunta, responden **solidariamente**; en otros casos se atiende a competencia, interés e intensidad, y si no puede determinarse, también solidariamente.
+**Concesionarios y contratistas**: responde el **contratista** de los daños a terceros. Responde la **Administración** si el daño es consecuencia inmediata y directa de una **orden** suya, o de los **vicios del proyecto** en los contratos de obras (puede repetir contra quien lo redactó) o de suministro de fabricación (art. 196 LCSP).
+# El Estado legislador
+- **Norma inconstitucional**: se exige haber obtenido sentencia firme desestimatoria de un recurso contra el acto, en el que se hubiera alegado la inconstitucionalidad.
+- **Norma contraria al derecho de la Unión**: requisitos análogos; además, la norma debe conferir derechos a los particulares, el incumplimiento estar suficientemente caracterizado y existir relación de causalidad. El TJUE obligó en 2022 a revisar partes de este régimen por el principio de efectividad.
+# Caso TI resuelto
+Una Administración sufre una brecha: se filtran datos de 3.000 solicitantes por un servidor sin actualizar. Análisis: hay **funcionamiento anormal** (faltaban medidas exigibles por el ENS). El daño debe ser **efectivo**: el art. 82 RGPD reconoce daño moral, pero el TJUE exige probar un perjuicio, aunque no fija un umbral mínimo de gravedad. Hay nexo si la filtración permitió el fraude concreto. La actuación de un ciberdelincuente no excluye por sí sola la responsabilidad si las medidas eran insuficientes. La Administración, además, debe **notificar a la AEPD en 72 horas**, comunicar a los afectados si hay alto riesgo y valorar la acción contra el proveedor que debía aplicar los parches.
+> Responden solidariamente las Administraciones que actúan conjuntamente.
+> Contratista: responde él, salvo orden directa o vicio del proyecto.
+> Una brecha no genera indemnización automática: hay que probar el daño.
+@@ lcsp
+# Las fases de un expediente de contratación TI
+- **Necesidad e insuficiencia de medios**; elección del procedimiento; aprobación del gasto y los pliegos.
+- **Licitación** en la **Plataforma de Contratación del Sector Público**, obligatoria para el perfil de contratante. En abierto, plazos mínimos: 35 días en SARA (30 si la oferta es electrónica) y 15 en los demás, 26 en obras.
+- **Sobres o archivos**: documentación administrativa (declaración con el **DEUC**), criterios sujetos a **juicio de valor** y criterios **evaluables mediante fórmulas**. Los primeros se valoran antes de conocer los segundos.
+- **Ofertas anormalmente bajas**: se pide justificación; no cabe exclusión automática.
+- **Adjudicación** motivada, **formalización** y ejecución con **responsable del contrato**.
+En servicios intelectuales, los criterios de **calidad** deben representar al menos el **51 %** de la puntuación.
+# Modificar y resolver
+Las modificaciones **previstas en el pliego** no pueden superar el **20 %** del precio inicial ni establecer precios unitarios nuevos. Las **no previstas** solo caben por prestaciones adicionales, circunstancias imprevisibles o cambios no sustanciales (arts. 204 y 205). La **cesión** y la **subcontratación** tienen límites. Causas de resolución: incumplimiento de la obligación principal, demora, mutuo acuerdo, imposibilidad de ejecutar. Las **penalidades por demora** ordinarias son de 0,60 euros diarios por cada 1.000 del precio, IVA excluido.
+**Prohibición de contratar** (art. 71): condenas, sanciones graves, falta de estar al corriente. **Condiciones especiales de ejecución**: al menos una de tipo social, ético, medioambiental o de innovación.
+# Caso: renovar 800 portátiles y su soporte
+El valor estimado es de 720.000 euros sin IVA. Es un **contrato mixto**: suministro (equipos) y servicio (soporte); se aplica el régimen de la prestación principal por valor, el **suministro**. En la AGE supera 140.000 euros, por lo que es **SARA**. Si los portátiles están en el catálogo de contratación centralizada, hay que acudir a él. En el PPT: rendimiento mínimo sin citar marcas, cifrado de disco, garantía de cinco años, borrado seguro certificado, etiqueta ecológica. En los criterios: precio, ampliación de garantía, eficiencia energética. El SLA fija tiempo de sustitución y penalidad. Fraccionar en ocho compras de 90.000 para evitar publicidad sería ilegal.
+Alternativas: **compra**, **arrendamiento** (reparte el gasto en capítulo 2) o **dispositivo como servicio**. Decidir por el **coste total de propiedad**.
+> Primero se valora lo subjetivo; después, las fórmulas.
+> Modificación prevista: hasta el 20 % del precio inicial.
+> Servicios intelectuales: calidad, al menos el 51 %.
+> Contrato mixto: manda la prestación principal.
+@@ conv
+# Subvenciones: gestión y control
+- **Órgano concedente**: ministros y secretarios de Estado, y directores de organismos. **Instructor** y **comisión de valoración** elevan la propuesta. **Entidad colaboradora**: distribuye fondos o gestiona en nombre del concedente.
+- **Obligaciones del beneficiario**: cumplir el objetivo, justificar, someterse a control, comunicar otras ayudas, conservar documentos y dar **publicidad** a la financiación.
+- **Gastos subvencionables**: los que respondan indudablemente a la actividad, a precio no superior al de mercado. Si el gasto **supera** la cuantía del contrato menor, hay que pedir **tres ofertas**.
+- **Justificación**: cuenta justificativa, módulos o estados contables. Las ayudas concurrentes no pueden **superar el coste** de la actividad.
+- **Pago** tras justificar, salvo anticipos o pagos a cuenta previstos en las bases.
+Las ayudas a empresas que falsean la competencia son **ayudas de Estado** (art. 107 TFUE): exigen notificación previa a la Comisión salvo exención o régimen *de minimis*, con límite de **300.000 euros en tres años** por empresa única.
+# Diferenciar cuatro figuras
+- ¿Hay contraprestación e intereses contrapuestos? **Contrato**.
+- ¿Las partes persiguen un fin común y comparten medios? **Convenio**.
+- ¿Se entrega dinero para fomentar una actividad del beneficiario? **Subvención**.
+- ¿Se ordena una prestación a un ente propio controlado? **Encargo**.
+# Caso: compartir una plataforma
+Dos comunidades y un ministerio quieren desarrollar y mantener juntos una aplicación. Es un **convenio interadministrativo**: fin común, competencias propias. Debe incluir reparto de costes, propiedad intelectual y licencia, **comisión de seguimiento**, protección de datos (posible **corresponsabilidad**, art. 26 RGPD), seguridad según ENS y salida de una parte. El desarrollo que se encargue a una empresa se licita aparte. Si el código se comparte, se publica en el **Centro de Transferencia de Tecnología** para su reutilización.
+> Convenio: fin común. Contrato: intereses contrapuestos.
+> De minimis: 300.000 euros en tres años.
+> Las ayudas acumuladas no superan el coste de la actividad.
+@@ eco
+# Magnitudes que hay que saber interpretar
+- **PIB**: valor de los bienes y servicios finales producidos en un territorio en un periodo. Por la **demanda**: consumo + inversión + gasto público + exportaciones − importaciones. Por la **oferta**: suma de valores añadidos. Por las **rentas**: salarios, excedente e impuestos netos sobre la producción.
+- **PIB nominal y real**: el real descuenta la variación de precios. **PIB per cápita** divide por la población y no mide desigualdad; para eso se usa el **índice de Gini** (0 igualdad, 1 desigualdad máxima).
+- **Inflación**: aumento sostenido y general de precios. **IPC** (cesta de consumo) e **IPC armonizado** (comparable en la Unión). La **subyacente** excluye energía y alimentos no elaborados. El objetivo del BCE es el **2 % a medio plazo**.
+- **Déficit** es un flujo anual; **deuda**, el saldo acumulado. Referencias europeas: **3 %** y **60 %** del PIB. Las reglas fiscales reformadas en 2024 usan una senda de **gasto neto** por país.
+- **Productividad**: producción por hora o por ocupado. Explica gran parte del crecimiento a largo plazo.
+# Políticas económicas
+**Fiscal**: gasto e impuestos, en manos de cada Estado con reglas comunes. **Monetaria**: tipos de interés y liquidez, del BCE. Un país del euro **no puede devaluar** su moneda, así que ajusta por precios, salarios y productividad. **Estructural**: competencia, formación, innovación. **Industrial**: autonomía estratégica, semiconductores (**PERTE Chip**, reglamento europeo de chips).
+La **Comisión Nacional del Mercado de Valores** supervisa mercados; el **Banco de España**, entidades de crédito, dentro del **Mecanismo Único de Supervisión**.
+# Caso: usar un dato con rigor
+«La economía creció un 3 % y los precios un 3 %, así que estamos igual». Es falso si el 3 % es crecimiento **real**: ya descuenta precios. Si fuera nominal, el crecimiento real sería aproximadamente cero. Al redactar para un tribunal, indica **magnitud, periodo, fuente y si es dato provisional**, y evita proyectar una cifra trimestral a todo un año.
+> Déficit es flujo; deuda es saldo.
+> Real descuenta precios; nominal, no.
+> Con el euro no hay devaluación nacional.
+@@ demo
+# Leer las cifras de empleo: un ejercicio
+Población de 16 y más años: 1.000. Ocupados: 540. Parados: 60. Inactivos: 400.
+- Activos: 540 + 60 = **600**. **Tasa de actividad**: 600 / 1.000 = 60 %.
+- **Tasa de paro**: 60 / 600 = **10 %**. **Tasa de empleo**: 540 / 1.000 = 54 %.
+Si 20 parados dejan de buscar, los activos bajan a 580 y el paro a 40 / 580 = **6,9 %**, sin que nadie haya encontrado trabajo. Por eso la tasa de paro debe leerse junto a la de actividad: es el **efecto desánimo**. A la inversa, si la economía mejora y más personas buscan empleo, el paro puede subir temporalmente.
+Tipos de paro: **friccional** (búsqueda entre empleos), **estacional**, **cíclico** (falta de demanda) y **estructural** (desajuste entre cualificación y puestos).
+# Reto demográfico y pensiones
+El sistema español es **de reparto**: las cotizaciones de hoy pagan las pensiones de hoy. Factores de sostenibilidad: relación entre cotizantes y pensionistas, pensión media y productividad. Las reformas de 2021 y 2023 revalorizan las pensiones con el **IPC medio** y crearon el **mecanismo de equidad intergeneracional**, una cotización finalista. El **Pacto de Toledo** es la comisión parlamentaria de referencia. La edad ordinaria llega a **67 años** en 2027 para quien no alcance la cotización larga exigida.
+# Servicios digitales con perspectiva social
+Al diseñar un servicio público conviene mirar estos datos: personas mayores que viven solas, zonas sin cobertura, población extranjera que necesita otros idiomas. Caso: una ayuda que solo se pide por Internet deja fuera a una parte del grupo al que se dirige. Soluciones: **canal presencial asistido**, teléfono, apoderamiento, funcionario habilitado (art. 12 Ley 39/2015), formularios breves y **concesión proactiva** con datos que ya tiene la Administración.
+> Sin buscar empleo no se es parado, sino inactivo.
+> El paro puede bajar por desánimo.
+> Sistema de reparto: los cotizantes de hoy pagan las pensiones de hoy.
+@@ ticsoc
+# Medir la digitalización
+- **Encuesta TIC en hogares** y **en empresas** del INE; **ONTSI**, observatorio nacional; Eurostat; informe de la **Década Digital**.
+- Indicadores: hogares con banda ancha, usuarios frecuentes, compra en línea, uso de nube e IA en empresas, uso de administración electrónica.
+Interpretar con cuidado: que el 90 % use Internet no significa que el 90 % sepa **hacer un trámite**. El **efecto Mateo** describe que quienes ya tienen ventajas obtienen más beneficio de la tecnología.
+# Plataformas y poder de mercado
+Los **mercados de dos lados** conectan grupos distintos, como anunciantes y usuarios, y suelen subvencionar a uno de ellos. Las economías de escala, los efectos de red y los datos crean **barreras de entrada**. Instrumentos del DMA: interoperabilidad de mensajería, prohibición de la autopreferencia, portabilidad y libertad de elección de aplicaciones. El DSA impone a las **plataformas muy grandes** (más de 45 millones de usuarios en la Unión) evaluar **riesgos sistémicos**, someterse a auditoría y dar acceso a investigadores. En España, el coordinador de servicios digitales designado es la CNMC, pendiente de la habilitación legal completa.
+# Derechos digitales
+La **LO 3/2018** (Título X) recoge neutralidad, acceso universal, seguridad, educación digital, protección de menores, rectificación, olvido, intimidad en el trabajo y desconexión. La **Carta de Derechos Digitales** de 2021 **no es norma**: orienta. A escala europea existe la Declaración sobre los Derechos y Principios Digitales de 2022.
+# Caso: impacto en un puesto
+Una unidad tramita 40.000 ayudas al año. Una herramienta de IA extrae datos y prepara borradores. Tareas que se reducen: transcribir y comprobar fechas. Tareas que crecen: revisar casos dudosos, atender, mejorar criterios. Medidas: **formación**, rediseño del puesto, negociación con la representación del personal, información sobre algoritmos (la Ley 12/2021 reconoce ese derecho en las empresas), supervisión humana y medición de errores por colectivo. El ahorro de tiempo solo es valor público si se traduce en **plazos más cortos** o mejor atención.
+> La Carta de Derechos Digitales orienta, no obliga.
+> DSA: plataformas de más de 45 millones de usuarios, obligaciones reforzadas.
+> Automatizar tareas no equivale a eliminar puestos.
+@@ direc
+# Herramientas del directivo
+- **Análisis PESTEL**: factores políticos, económicos, sociales, tecnológicos, ecológicos y legales. **Mapa de grupos de interés**: poder e interés.
+- **Matriz de Eisenhower**: urgente e importante. Lo importante no urgente se **planifica**; lo urgente no importante se delega.
+- **Delegar** es asignar tarea, autoridad y recursos conservando la responsabilidad final.
+- **Reuniones**: objetivo, orden del día, tiempo, acuerdos con responsable y fecha.
+- **Retroalimentación**: concreta, próxima en el tiempo, sobre conductas y no sobre la persona.
+# Equipos
+Fases de **Tuckman**: formación, conflicto, normalización, desempeño y disolución. Roles de **Belbin**: nueve, agrupados en acción, sociales y mentales. El **pensamiento de grupo** (Janis) empuja a la unanimidad y oculta riesgos: se combate pidiendo objeciones expresas. La **seguridad psicológica** (Edmondson) permite reconocer errores a tiempo, algo crítico en incidentes de seguridad.
+# Gestión del cambio
+- **Lewin**: descongelar, cambiar, recongelar. **Kotter**: ocho pasos, desde crear urgencia hasta anclar el cambio en la cultura. **ADKAR**: conciencia, deseo, conocimiento, capacidad y refuerzo.
+- Causas de resistencia: pérdida de control, incertidumbre, sobrecarga, malas experiencias. Respuesta: participar, explicar, formar, conseguir victorias tempranas.
+# Evaluación del desempeño
+El TREBEP y el RDL 6/2023 la vinculan con la carrera, la formación y las retribuciones complementarias. Errores del evaluador: **efecto halo**, tendencia central, recencia, indulgencia. Conviene pactar objetivos observables y revisarlos durante el año.
+# Caso: conflicto entre desarrollo y seguridad
+Desarrollo quiere publicar el viernes; seguridad exige corregir una vulnerabilidad. **Posiciones**: publicar o no. **Intereses**: cumplir un plazo legal y no exponer datos. Opciones: publicar con la función afectada desactivada, medida compensatoria temporal en el WAF, o ampliar el plazo con aprobación del responsable del servicio. **Criterio objetivo**: gravedad CVSS y categoría ENS del sistema. La decisión de aceptar el riesgo corresponde al **responsable de la información o del servicio**, por escrito, no al jefe de proyecto. Después, se revisa el proceso para detectar antes la vulnerabilidad.
+> Delegar la tarea no traslada la responsabilidad final.
+> Kotter: ocho pasos. ADKAR: cinco.
+> Efecto halo: un rasgo contamina toda la evaluación.
+@@ calid
+# Herramientas de mejora
+- **Diagrama de Ishikawa**: causas de un problema. **Pareto**: el 20 % de las causas suele explicar el 80 % de los efectos. **Cinco porqués**: llegar a la causa raíz.
+- **SIPOC**: proveedores, entradas, proceso, salidas y clientes. **Mapa de la experiencia** ciudadana: fases, puntos de contacto y emociones.
+- **Lean**: eliminar desperdicios: esperas, transporte, reprocesos, exceso de trámites. **Seis Sigma**: reducir variabilidad con el ciclo **DMAIC** (definir, medir, analizar, mejorar, controlar); su objetivo es 3,4 defectos por millón.
+- **SERVQUAL**: compara expectativas y percepciones en cinco dimensiones: tangibles, fiabilidad, capacidad de respuesta, seguridad y empatía.
+- **Benchmarking**: aprender de los mejores.
+# Un sistema ISO 9001
+Se organiza en contexto, liderazgo, planificación, apoyo, operación, evaluación del desempeño y mejora. Exige **política y objetivos de calidad**, **auditorías internas**, **revisión por la dirección**, tratamiento de **no conformidades** y acciones correctivas. Usa **pensamiento basado en riesgos**. El certificado dura **tres años**, con auditorías de seguimiento anuales. La norma se revisa en estos años: verifica la edición vigente.
+Una **no conformidad** es un incumplimiento de requisito; la **corrección** arregla el caso y la **acción correctiva** elimina la causa.
+# Evaluar políticas públicas
+**Ex ante**, intermedia y **ex post**. Criterios: pertinencia, coherencia, eficacia, eficiencia, impacto y sostenibilidad. **Eficacia** es lograr el objetivo; **eficiencia**, lograrlo con menos recursos; **economía**, adquirirlos al menor coste. La evaluación de impacto busca saber qué habría pasado sin la política, con grupo de comparación.
+# Caso: una sede con muchas llamadas
+Una sede electrónica recibe 12.000 trámites y 5.000 llamadas al mes. Con Pareto, tres motivos suponen el 78 % de las llamadas: error de firma, duda sobre un documento y estado del expediente. Causas raíz: el aviso de error es incomprensible, el formulario pide un dato que la Administración ya tiene y no hay consulta de estado. Medidas: reescribir el mensaje, consultar por la plataforma de intermediación y publicar el estado. Indicadores: llamadas por cada cien trámites, abandono del formulario y satisfacción. Aumentar operadores habría tratado el **síntoma**.
+> Eficacia, objetivo; eficiencia, recursos.
+> Corrección arregla el caso; acción correctiva, la causa.
+> Pareto: pocas causas, muchos efectos.
+@@ mercado
+# Tipos de intervención de menor a mayor
+- **Comunicación previa**: se informa de datos y se puede empezar desde la presentación.
+- **Declaración responsable**: se manifiesta que se cumplen los requisitos; habilita desde su presentación, y la Administración **comprueba después**.
+- **Autorización o licencia**: control previo.
+La inexactitud, falsedad u omisión **esencial** de datos impide continuar con la actividad desde que se tiene constancia, sin perjuicio de responsabilidades. **No puede exigirse a la vez** una declaración responsable y una comunicación para la misma actividad.
+# El examen de necesidad y proporcionalidad
+Tres preguntas: ¿hay una **razón imperiosa de interés general**? ¿Existe **relación** entre la medida y esa razón? ¿Hay un medio **menos restrictivo**? Son sospechosos los requisitos de residencia, de establecimiento físico, de inscripción duplicada en cada territorio o las pruebas de necesidad económica.
+Tras la STC 79/2017 no hay reconocimiento automático de cualquier autorización en todo el país, pero siguen vigentes la prohibición de discriminación, la necesidad y la proporcionalidad, y los reconocimientos previstos en el derecho de la Unión.
+# Financiar una empresa innovadora
+Etapas: **presemilla, semilla, crecimiento y expansión**. Fuentes: recursos propios, *business angels*, capital riesgo, *crowdfunding* (Reglamento (UE) 2020/1503), préstamos participativos de ENISA, ayudas del CDTI. La **compra pública innovadora** permite a la Administración ser primer cliente. La ley de empresas emergentes prevé diferimiento de impuestos, mejor trato fiscal de las opciones sobre acciones y tipo reducido en el Impuesto sobre Sociedades en los primeros años con base positiva.
+# Caso: una norma autonómica
+Una comunidad exige a las empresas de mantenimiento informático tener oficina en su territorio para licitar. Análisis: limita el acceso a la actividad (art. 5 y 17 LGUM); no hay razón imperiosa que lo explique, ya que el servicio puede prestarse a distancia; es **discriminatorio** (art. 18). El operador puede pedir a la **CNMC** que recurra (art. 27). La reclamación ante la Secretaría para la Unidad de Mercado (art. 26, **un mes**) solo sirve si el contrato **no** admite **recurso especial** en materia de contratación; si lo admite, se recurren los pliegos por esa vía. Además, se vulnera la igualdad de trato entre licitadores. Lo correcto habría sido exigir un **tiempo de respuesta**, no un domicilio.
+> Declaración responsable: habilita desde que se presenta y se comprueba después.
+> Pide el resultado, no el lugar: tiempo de respuesta en vez de oficina.
+> No se acumulan comunicación y declaración para lo mismo.
+@@ si
+# Dimensionar paso a paso
+Caso: una sede debe atender un plazo final. Datos: 200.000 solicitudes en 20 días, con el 30 % el último día y el 20 % de ese día en la hora punta.
+- Último día: 60.000. Hora punta: **12.000 solicitudes**, 3,3 por segundo.
+- Cada solicitud genera unas 40 peticiones: **133 peticiones por segundo**.
+- Si cada petición tarda 0,3 segundos: 133 × 0,3 = **40 simultáneas** (Little).
+- Si un nodo atiende 25 a la vez con buen tiempo de respuesta, hacen falta 2, más uno por **redundancia N+1**, y margen para picos: **4 nodos**.
+- Almacenamiento: 200.000 × 3 MB = **600 GB**, más índices, copias y crecimiento.
+Se valida con pruebas de carga y se vigila durante el plazo. El cuello de botella suele estar en la **base de datos** o en un servicio externo, como la firma, no en el servidor web.
+La **utilización** influye de forma no lineal: en una cola simple M/M/1, el tiempo medio es *W = 1 / (μ − λ)*. Con capacidad 10 por segundo y llegada 5, W = 0,2 s; con llegada 9, W = 1 s. Trabajar al 90 % multiplica la espera por cinco.
+# Información y decisión
+**Simon** distingue decisiones **programadas** y **no programadas**, y habla de **racionalidad limitada**: se elige lo satisfactorio, no lo óptimo. Fases: inteligencia, diseño, elección y revisión. El exceso de información empeora la decisión: un buen sistema **filtra y prioriza**.
+La **gestión del conocimiento** separa **explícito** (documentado) y **tácito** (experiencia). El modelo **SECI** de Nonaka y Takeuchi describe socialización, externalización, combinación e interiorización. Riesgo típico en la Administración: el conocimiento se jubila con las personas o se queda en el proveedor.
+# Arquitectura de información
+Un organismo debería saber **qué información tiene, quién responde de ella, dónde está, quién la usa y cuánto dura**. El inventario se cruza con el **registro de actividades de tratamiento**, el inventario de activos del ENS y el cuadro de clasificación documental: mantener tres listas separadas crea contradicciones.
+> Dimensiona para el pico previsto y valida con pruebas.
+> Cerca del 100 % de uso, la espera se dispara.
+> N+1: un nodo más de los imprescindibles.
+> SECI: tácito y explícito se convierten uno en otro.
+@@ gobtic
+# De la estrategia a la cartera
+- **Alinear**: cada iniciativa responde a un objetivo de la organización.
+- **Priorizar** con criterios ponderados: valor para la ciudadanía, obligación legal, riesgo, coste, dependencias.
+- **Equilibrar**: mantener el servicio, evolucionar e innovar. Una regla orientativa es 70, 20 y 10.
+- **Revisar** cada trimestre y **cerrar** proyectos que ya no aportan valor.
+**Presupuesto**: gasto corriente (nube, servicios) e inversión (equipos, desarrollos). La nube traslada gasto del capítulo 6 al 2 y exige **control continuo** del consumo (*FinOps*).
+**Deuda técnica**: coste futuro de soluciones rápidas. Se registra, se estima y se reserva capacidad para reducirla.
+# Subcontratación y conocimiento
+Modelos: por **dedicación** (perfiles y horas), por **proyecto cerrado**, por **servicio** con SLA, por **producto o capacidad de equipo**. Riesgos: **dependencia del proveedor**, cesión ilegal, pérdida de conocimiento. Protección: propiedad del código, documentación, repositorios de la Administración, fase de **transferencia**, arquitectura propia y funcionariado con conocimiento técnico.
+# Gobierno de la IA
+Inventario de sistemas, clasificación por riesgo según el Reglamento, evaluación de **impacto en derechos fundamentales** cuando proceda, supervisión humana, registro de decisiones y compra con garantías. La **AESIA** supervisa y el responsable del despliegue no puede remitirse sin más al proveedor.
+# Caso: plan a tres años para un organismo
+**Diagnóstico**: 140 aplicaciones, 35 sin soporte, dos centros de datos sin redundancia, 12 contratos y ninguna arquitectura común. **Objetivos**: continuidad de servicios críticos, trámites completos en línea, reducción de aplicaciones a 90. **Líneas**: consolidar infraestructura y usar **NubeSARA** u otra nube con certificación ENS; adoptar servicios comunes (Cl@ve, Notific@, InSide); retirar duplicados; plataforma de integración; plan de personas. **Hoja de ruta**: primero, inventario, copias de seguridad y continuidad; luego, migración por oleadas; por último, optimización. **Indicadores**: disponibilidad, antigüedad media, trámites sin documentos aportados, coste por trámite. **Riesgos**: resistencia, falta de perfiles, plazos de contratación. El tribunal valora que se **justifique el orden** y que cada medida tenga responsable, coste e indicador.
+> Cada proyecto responde a un objetivo o no entra en la cartera.
+> La nube es gasto corriente y necesita control del consumo.
+> Primero continuidad y seguridad; después, mejora.
+@@ norma
+# Leer la referencia de una norma
+`UNE-EN ISO/IEC 27001:2023`: norma internacional de ISO e IEC, adoptada como europea y publicada en español por UNE en 2023. La edición internacional es de 2022. El **año** importa: los requisitos cambian entre ediciones y los pliegos deben citar la vigente. Una **especificación UNE** es un documento de elaboración más rápida que una norma.
+Normas que se confunden:
+- **27001** requisitos de gestión de seguridad; **27002** controles; **27005** riesgos; **27017 y 27018** nube y datos personales en nube; **27701** privacidad.
+- **20000-1** servicios; **22301** continuidad; **9001** calidad; **25010** calidad del producto; **12207** ciclo de vida del software; **15504 y 33000** evaluación de procesos; **42001** gestión de la inteligencia artificial; **30301** gestión documental.
+La edición de 2022 de la 27002 tiene **93 controles** en cuatro temas: organizativos, de personas, físicos y tecnológicos.
+# El proceso de certificación
+- Solicitud y alcance. El **alcance** delimita qué está certificado: una empresa «con ISO 27001» puede tenerla solo en una sede.
+- **Fase 1**: revisión documental. **Fase 2**: auditoría en la organización.
+- Plan de acciones sobre no conformidades, decisión y certificado de tres años con seguimientos.
+La **acreditación** según **ISO/IEC 17021-1** (certificación de sistemas), **17065** (producto), **17024** (personas) y **17025** (laboratorios). ENAC participa en acuerdos multilaterales, de modo que un certificado acreditado en otro Estado se acepta aquí.
+# Pruebas de conformidad e interoperabilidad
+Dos productos pueden cumplir la misma norma y no entenderse, porque la norma deja **opciones**. Por eso se definen **perfiles** y se organizan encuentros de prueba. En firma electrónica, ETSI ofrece comprobadores; en factura, validadores de EN 16931; en accesibilidad, comprobación con herramientas y revisión manual.
+# Caso: qué pedir en un pliego
+Se contrata un servicio en nube para datos de categoría **media**. Correcto: exigir **certificado de conformidad con el ENS** en categoría media o superior que cubra el servicio ofertado, y revisar el alcance. Exigir ISO 27001 como **solvencia** es posible con «o equivalente», pero **no sustituye al ENS**. Pedir una marca de producto sería restrictivo. Exigir estándares abiertos y formatos del catálogo del ENI evita dependencia. Un error habitual es pedir certificados sin relación con el objeto del contrato.
+> Mira siempre el año y el alcance.
+> ISO 27001 no sustituye a la certificación del ENS.
+> 27002:2022 tiene 93 controles en cuatro temas.
+@@ php
+# Una petición de principio a fin
+El servidor web recibe `/expedientes/145`. Si no es un archivo estático, lo pasa a PHP-FPM, que ejecuta `index.php`, el **controlador frontal**. El marco resuelve la **ruta**, pasa por los **middleware** (sesión, autenticación, CSRF), llama al **controlador**, que usa el **modelo** para consultar la base de datos y devuelve una **vista** en HTML o un JSON. Termina la petición y se libera la memoria.
+# Consulta segura con PDO
+`$st = $pdo->prepare('SELECT * FROM expediente WHERE id = :id');` `$st->execute(['id' => $id]);` `$fila = $st->fetch(PDO::FETCH_ASSOC);`
+Conviene `PDO::ATTR_ERRMODE` en modo excepción y desactivar la emulación de consultas preparadas. Las **transacciones** usan `beginTransaction`, `commit` y `rollBack`. Los nombres de tabla o columna **no pueden** ser parámetros: se comprueban contra una lista permitida.
+# Rendimiento y despliegue
+- **OPcache** activado; **precarga** en PHP 7.4 y posteriores. JIT ayuda sobre todo en cálculo intensivo, poco en aplicaciones web comunes.
+- Sesiones y caché en **Redis** cuando hay varios nodos: las sesiones en archivos locales rompen el balanceo.
+- Tareas largas a una **cola** con procesos trabajadores.
+- `composer install --no-dev --optimize-autoloader` en producción, con `composer.lock` versionado para instalar **exactamente** las mismas versiones.
+- Versiones con ciclo de soporte limitado: planificar actualizaciones anuales.
+# Tipado y calidad
+`declare(strict_types=1);` evita conversiones automáticas en las llamadas. Ejemplo de clase moderna: `final class Importe { public function __construct(public readonly int $centimos) {} }`. Herramientas: PHPUnit o Pest, PHPStan o Psalm, PHP-CS-Fixer, Xdebug.
+# Comparación rápida
+Frente a **Java**: PHP arranca antes y se despliega con facilidad; Java ofrece tipado más estricto y ecosistema corporativo amplio. Frente a **Node.js**: PHP sigue un modelo **síncrono por proceso**; Node usa un **bucle de eventos** no bloqueante, adecuado para muchas conexiones simultáneas. Frente a **.NET**: comparable en productividad con marcos modernos.
+# Caso: portal en PHP sin soporte
+Un portal municipal usa PHP 5.6 y consultas concatenadas. Prioridades: poner un WAF como medida temporal, inventariar extensiones, crear pruebas de los trámites críticos, migrar por fases a una versión con soporte, sustituir `mysql_*` (eliminado en PHP 7) por PDO, y mover secretos fuera del código. Reescribirlo todo de una vez aumenta el riesgo.
+> composer.lock garantiza las mismas versiones en todos los entornos.
+> Los identificadores SQL no se parametrizan: lista permitida.
+> Varios nodos: sesiones fuera del disco local.
+@@ datos
+# Preparar y evaluar: ejemplo numérico
+Un modelo revisa 10.000 solicitudes; 200 son fraudulentas. Marca 250 y acierta 150.
+- VP = 150, FP = 100, FN = 50, VN = 9.700.
+- **Precisión** = 150 / 250 = **60 %**. **Exhaustividad** = 150 / 200 = **75 %**. **F1** = 2 × 0,6 × 0,75 / 1,35 = **66,7 %**.
+- **Exactitud** = 9.850 / 10.000 = 98,5 %. Pero no marcar nada daría un 98 %: con clases desequilibradas, la exactitud engaña.
+Bajar el umbral aumenta la exhaustividad y reduce la precisión. La elección depende del **coste de cada error**: molestar a 100 personas honradas o dejar pasar 50 fraudes. La curva **ROC** y su área (**AUC**) resumen el comportamiento; con pocos positivos es más útil la curva de precisión y exhaustividad.
+**Fuga de datos**: usar en entrenamiento información que no existirá al predecir. **Separación temporal** del conjunto de prueba cuando los datos cambian con el tiempo.
+Tipos de variables: nominal, ordinal, discreta y continua. **Valores ausentes**: eliminar, imputar o tratarlos como categoría, según por qué faltan.
+# Visualizar con honestidad
+Eje en cero en barras, escalas iguales al comparar, evitar efectos 3D, no usar solo color, título con la conclusión, fuente y fecha. Un mapa que colorea totales suele mostrar solo dónde vive más gente: usa **tasas**.
+# Poner en marcha el gobierno del dato
+- **Fase 1**: patrocinio, oficina del dato, política y roles. **Fase 2**: inventario y glosario de negocio de los dominios prioritarios. **Fase 3**: reglas de calidad con umbrales y responsables. **Fase 4**: catálogo, linaje y autoservicio.
+- **Linaje**: de dónde viene un dato y qué transformaciones ha tenido. **Principios FAIR**: localizable, accesible, interoperable y reutilizable.
+- Regla de calidad ejemplo: «el 99 % de los expedientes cerrados tiene fecha de resolución». Se mide a diario, y quien responde es el dueño del dato, no el equipo técnico.
+# Caso: publicar un conjunto abierto
+Un organismo quiere abrir datos de ayudas. Pasos: comprobar competencia y **protección de datos** (agregar o anonimizar; con cinco beneficiarios en un pueblo hay riesgo de reidentificación), elegir formato **abierto y procesable** (CSV, JSON), describirlo con **DCAT-AP-ES**, asignar **licencia** abierta y URI estables, publicar en su portal y federarlo en **datos.gob.es**, y comprometer frecuencia de actualización. Un PDF con una tabla no cumple el objetivo: en la escala de **cinco estrellas** de Berners-Lee se queda en la primera.
+> Exactitud alta no significa buen modelo.
+> Umbral: decide el coste de cada tipo de error.
+> Compara territorios con tasas, no con totales.
+> Datos abiertos: formato procesable, licencia y actualización.
+@@ erp
+# Procesos de extremo a extremo
+- **De la compra al pago**: solicitud, pedido, recepción, factura, pago. El control clásico es la **conciliación a tres bandas**: pedido, albarán y factura.
+- **Del pedido al cobro**: oferta, pedido, entrega, factura, cobro.
+- **De la contratación a la jubilación**: alta, nómina, formación, baja.
+Módulos típicos: finanzas, control, compras y materiales, ventas, producción, calidad, recursos humanos. Los **datos maestros** (proveedores, artículos, cuentas) se comparten: un proveedor duplicado provoca pagos dobles.
+**Segregación de funciones**: quien da de alta un proveedor no debe aprobar pagos. Los ERP permiten detectar combinaciones de permisos incompatibles.
+# Nube, instalación propia o híbrido
+**SaaS multiinquilino**: actualizaciones frecuentes y poca personalización. **Instalación propia**: control total y mayor coste de operación. El enfoque de **núcleo limpio** (*clean core*) deja el estándar sin tocar y lleva las adaptaciones a extensiones conectadas por API. **ERP de dos niveles**: uno corporativo y otro ligero para filiales.
+# CRM: datos que importan
+Embudo: contacto, oportunidad, propuesta, cierre. **Segmentación RFM**: recencia, frecuencia e importe. **Valor de vida del cliente** y **tasa de abandono**. **NPS**: porcentaje de promotores (9 y 10) menos detractores (0 a 6). En el sector público se mide tiempo de resolución, contactos repetidos y satisfacción.
+# Cuadros e informes: niveles
+Estratégico (pocos indicadores, tendencia), táctico (comparación entre unidades) y operativo (cola de trabajo de hoy). Un informe que nadie usa se retira: conviene medir accesos. **Autoservicio** con modelo semántico común evita que cada unidad calcule distinto el mismo indicador.
+# Caso: sustituir quince aplicaciones de gestión económica
+Alternativas: ERP comercial, solución común de la AGE (**SOROLLA2**, **SIC'3**) o desarrollo propio. Para un organismo autónomo estatal, la **solución común** suele ganar: sin licencias, conectada con la contabilidad oficial y mantenida centralmente. Análisis de desajustes: tres necesidades sin cubrir; se resuelven cambiando el proceso (dos) y con un módulo externo (una). Migración: saldos y expedientes vivos; los cerrados, a consulta. Arranque el **1 de enero** para coincidir con el ejercicio presupuestario. Formación por perfiles y un mes de soporte reforzado. Riesgo principal: calidad de los datos de terceros, que se depura **antes** de migrar.
+> Conciliación a tres bandas: pedido, albarán y factura.
+> Núcleo limpio: adaptar fuera del estándar.
+> Los datos se depuran antes de migrar, no después.
+@@ elearn
+# Diseñar un curso que se termine
+- Objetivos observables: «al finalizar, tramitará una solicitud de acceso», no «conocerá la ley».
+- Unidades de 10 a 20 minutos, práctica frecuente, **retroalimentación inmediata**.
+- **Repetición espaciada** y recuperación activa: recordar sin mirar fija más que releer. Es la base de los tests de repaso.
+- Interacción entre participantes y tutor; calendario con hitos.
+- Evaluación coherente con el objetivo: si se quiere que sepa hacer, debe hacer.
+**Carga cognitiva** (Sweller): evitar información superflua. Principios de Mayer: la imagen con narración funciona mejor que con el mismo texto en pantalla.
+# Arquitectura de una plataforma
+LMS con base de datos, almacenamiento de contenidos, **aula virtual**, repositorio, analítica (**LRS**), identidad federada (SAML u OpenID Connect) e integración con el sistema de recursos humanos para registrar formación. En Moodle: cursos, actividades (foro, tarea, cuestionario, H5P), roles, cohortes, *plugins*, **cron** periódico. Escalar: varios servidores web, sesiones y caché en Redis, base de datos con réplica, vídeo en servicio aparte.
+**Credenciales digitales**: *Open Badges*, **microcredenciales** europeas y certificados con código de verificación.
+# Comparar normas con un ejemplo
+Un curso debe registrar que una persona vio un vídeo en el móvil, hizo una simulación fuera del LMS y aprobó un test. **SCORM** solo registra lo que ocurre en el curso lanzado desde el LMS y guarda estado, puntuación y tiempo. **xAPI** puede registrar las tres cosas. Si solo hace falta mover un curso clásico entre plataformas, SCORM 1.2 sigue siendo el más compatible.
+# Accesibilidad y datos
+Subtítulos y transcripción, contraste, navegación por teclado, tiempo ampliable en cuestionarios. Los datos de seguimiento son **personales**: informar, limitar accesos, no usarlos para fines disciplinarios sin base legal. La **supervisión remota de exámenes** con biometría exige un análisis muy riguroso y alternativas: la AEPD ha sido restrictiva.
+# Caso: formar a 5.000 personas en ciberseguridad en tres meses
+Presencial no llega. Propuesta: módulo asíncrono de 40 minutos en cuatro partes, prueba inicial para saltar lo sabido, simulación de *phishing* antes y después, sesiones síncronas para puestos de riesgo. **Kirkpatrick**: satisfacción (1), test (2), clics en la simulación y avisos enviados (3), incidentes por correo (4). El dato que importa a la dirección es el nivel 3: de un 22 % que pulsa a un 6 %, y de 40 avisos a 600.
+> Objetivo observable: verbo de acción, no «conocer».
+> SCORM sigue lo que pasa en el LMS; xAPI, lo que pasa en cualquier sitio.
+> Mide el comportamiento, no solo la satisfacción.
+@@ sig
+# Escala, precisión y errores
+La **escala 1:25.000** significa que 1 cm en el mapa son **250 m** en el terreno. Escala grande (1:1.000) da mucho detalle y poca superficie; pequeña (1:1.000.000), al revés. La **exactitud posicional** no mejora por ampliar en pantalla. Un error clásico es superponer capas en **ED50** y **ETRS89**: hay un desplazamiento de unos **200 metros**. Reproyectar no es cambiar la etiqueta del sistema: hay que **transformar** las coordenadas, con rejilla NTv2 si se necesita precisión.
+**GNSS**: GPS (Estados Unidos), **Galileo** (Unión Europea), GLONASS (Rusia) y BeiDou (China). Correcciones diferenciales y **RTK** alcanzan centímetros.
+# Consultas espaciales
+Con PostGIS, farmacias a menos de 500 metros de un centro de salud: `SELECT f.nombre FROM farmacia f JOIN centro c ON ST_DWithin(f.geom, c.geom, 500);` Funciona en metros si el sistema es proyectado, como EPSG:25830. En 4326 las unidades son **grados** y el resultado sería absurdo. Otras funciones: `ST_Intersects`, `ST_Buffer`, `ST_Area`, `ST_Transform`. El índice espacial **GiST** acelera la búsqueda por rectángulos envolventes.
+Relaciones topológicas (**DE-9IM**): disjunto, toca, cruza, dentro de, contiene, solapa, igual.
+# Teselas y rendimiento web
+Dibujar un mapa entero por cada usuario es lento. Se usan **teselas** de 256 píxeles por niveles de zoom, precalculadas y servidas desde caché o CDN. Las **teselas vectoriales** permiten cambiar el estilo en el cliente. **Simplificar geometrías** reduce el tamaño. Para grandes imágenes, **Cloud Optimized GeoTIFF** permite leer solo una parte.
+# Datos públicos españoles
+Catastro (cartografía y referencia catastral), **CartoCiudad** (callejero y geocodificación), **PNOA** (ortofotos y LiDAR), **SIGPAC** (parcelas agrícolas), Corine Land Cover y **SIOSE** (ocupación del suelo), INE (secciones censales), y **Copernicus** (satélites Sentinel) en Europa. La licencia del CNIG es compatible con **CC BY 4.0**.
+# Caso: localizar una nueva oficina
+Datos: población por sección censal, red de transporte, oficinas actuales, locales públicos disponibles. Método: **isócronas** de 30 minutos en transporte público, mejor que un círculo de radio fijo, porque ríos y vías importan; población no cubierta; ponderación por mayores de 65; comparación de tres locales. Resultado: mapa, tabla y supuestos. Protección de datos: usar datos **agregados**, no domicilios individuales. Publicar la capa final como WMS y WFS con metadatos según ISO 19115.
+> 1:25.000: un centímetro son 250 metros.
+> ED50 y ETRS89 difieren en unos 200 metros.
+> En grados no se miden metros: proyecta antes.
+> Isócrona mejor que radio para medir accesibilidad.
+@@ ecom
+# Un pago con tarjeta, paso a paso
+- El cliente introduce los datos en la página del **TPV virtual**, no en la tienda.
+- La **pasarela** los envía al **adquirente** (banco del comercio), que consulta por la red de la marca al **emisor** (banco del cliente).
+- **3-D Secure**: el emisor evalúa el riesgo y, si hace falta, pide autenticación en la aplicación del banco. Si hay autenticación, la **responsabilidad por fraude** suele pasar al emisor.
+- **Autorización** en segundos; **captura** al enviar el pedido; **liquidación** días después.
+- **Contracargo**: el cliente reclama a su banco. El comercio debe conservar pruebas de entrega.
+**Vinculación dinámica**: en pagos remotos, el código está ligado al importe y al beneficiario. Exenciones de autenticación reforzada: bajo importe (hasta 30 euros), bajo riesgo, beneficiario de confianza, pagos recurrentes iguales.
+El Parlamento Europeo aprobó en diciembre de 2026 la **PSD3** y un reglamento de servicios de pago que sustituirán a la PSD2: mira si ya se aplican. El **euro digital** está en preparación por el BCE.
+# Obligaciones de una tienda en línea
+Identificación del titular, condiciones, precio **con impuestos y gastos**, pasos del contrato, botón que indique **pedido con obligación de pago**, confirmación en 24 horas, desistimiento, garantía legal de **tres años** en bienes nuevos, política de privacidad y cookies. Excepciones al desistimiento: bienes personalizados, perecederos, precintados por higiene una vez abiertos, contenido digital ya iniciado con consentimiento. Los tribunales competentes suelen ser los del **domicilio del consumidor**.
+**IVA en la Unión**: ventanilla única (**OSS**) para ventas a distancia; umbral de 10.000 euros anuales.
+# Anatomía de una factura Facturae
+Tres bloques: **FileHeader** (versión, lote), **Parties** (emisor y receptor, con centros DIR3) e **Invoices** (cabecera, impuestos, totales, líneas, vencimientos). Firma **XAdES** envolvente. Estados en FACe: registrada, registrada en contabilidad, reconocida la obligación, pagada, rechazada. La **plataforma FACeB2B** sirve a subcontratistas.
+# Caso: tasa de un examen en línea
+Requisitos: identificar, calcular exenciones (desempleo, discapacidad, familia numerosa) **consultando de oficio**, pagar y presentar en un solo flujo. Diseño: formulario, consulta a la **plataforma de intermediación**, pasarela de la AEAT con **NRC** como justificante, registro de entrada y recibo. Fallo crítico: el pago se cobra y la sesión cae. Solución: operación **idempotente** con identificador único, consulta del estado del pago al volver, y conciliación diaria. Nunca se guarda el número de tarjeta. Alternativa presencial en entidad colaboradora.
+> TPV virtual: la tienda no toca el número de tarjeta.
+> Garantía legal: tres años. Desistimiento: 14 días.
+> Pagos: operaciones idempotentes y conciliación.
+@@ img
+# Calcular un proyecto de digitalización
+200.000 páginas A4 (8,27 × 11,69 pulgadas) a 300 ppp y 24 bits.
+- Píxeles: 2.481 × 3.507 = **8,7 millones**. Sin comprimir: 8,7 × 3 = **26 MB** por página, 5,2 TB en total.
+- En escala de grises (8 bits), un tercio. Con JPEG 2000 o compresión **MRC**, unos 100 a 300 kB: **20 a 60 GB**.
+- Dos escáneres de 60 páginas por minuto con un 50 % de aprovechamiento: 3.600 por hora; **56 horas** de captura, más preparación (quitar grapas, ordenar), que suele costar más que escanear.
+Control de calidad: muestreo estadístico, no revisar una de cada mil sin criterio. Metadatos mínimos de la NTI para la copia digitalizada.
+# Copia auténtica digitalizada
+La imagen necesita **resolución adecuada**, metadatos que acrediten su condición de copia y **firma** del órgano: sello electrónico en actuación automatizada o funcionario habilitado. El papel puede destruirse solo si lo permite el dictamen y la normativa aplicable.
+# Compresión: ideas clave
+**Sin pérdida**: RLE, LZW, Deflate, CCITT Grupo 4 (blanco y negro, documentos), JBIG2 en modo sin pérdida. Aviso: JBIG2 **con pérdida** puede sustituir un carácter por otro parecido, algo inaceptable en expedientes. **JPEG**: transforma bloques de 8 × 8 con la **DCT**, cuantifica y codifica con Huffman; el paso que pierde datos es la **cuantificación**. **JPEG 2000** usa *wavelets*.
+# OCR en la práctica
+Con un 98 % de acierto por carácter y 2.000 caracteres por página hay **40 errores por página**. Suficiente para buscar, insuficiente para rellenar un registro sin validar. **Extracción inteligente de documentos**: clasifica, localiza campos y asigna **confianza**; por debajo de un umbral, revisión humana. Reglas de validación: letra del NIF, fechas posibles, sumas que cuadran.
+# Biometría: elegir umbral
+Un control de acceso con FAR del 0,01 % y FRR del 2 %: uno de cada 10.000 impostores entra y dos de cada cien empleados deben repetir. En **identificación 1:N** el error crece con N: con 100.000 personas y FAR por comparación del 0,001 %, se espera **una coincidencia falsa** por búsqueda. Por eso una coincidencia nunca debe bastar por sí sola para una decisión.
+**Ataques**: presentación (foto, máscara), inyección de vídeo sintético, robo de plantillas. **ISO/IEC 30107** trata de detección de ataques de presentación. Para el **control horario**, la AEPD considera en su guía de 2023 que la biometría es tratamiento de alto riesgo y difícil de justificar habiendo alternativas.
+> JPEG pierde información en la cuantificación.
+> 98 % de acierto son decenas de errores por página.
+> En 1:N, el error crece con el tamaño de la base.
+> JBIG2 con pérdida no es apto para expedientes.
+@@ chain
+# Ejemplo mínimo de cadena
+Bloque 1: datos «A paga 5 a B», hash anterior 0000, hash propio 7f3a. Bloque 2: datos «B paga 2 a C», hash anterior **7f3a**, hash propio 91c2. Si alguien cambia el primer dato, su hash pasa a ser otro y el bloque 2 deja de enlazar. Para ocultarlo habría que recalcular **todos** los bloques posteriores y convencer a la mayoría de la red. Eso es lo que aporta el consenso: el hash por sí solo **detecta**, no impide.
+En **PoW** se busca un número (*nonce*) tal que el hash empiece por cierta cantidad de ceros. Encontrarlo cuesta; comprobarlo es inmediato. La dificultad se ajusta para mantener un ritmo: en Bitcoin, un bloque cada **10 minutos** de media, y la recompensa se reduce a la mitad cada 210.000 bloques.
+**Finalidad**: en Bitcoin es probabilística (se suelen esperar seis confirmaciones); en BFT es inmediata.
+# Escalar
+- **Capa 2**: canales de pago (Lightning) y *rollups* optimistas o de conocimiento cero, que agrupan operaciones y publican un resumen. **Fragmentación**: repartir datos.
+- **Pruebas de conocimiento cero**: demostrar que algo es cierto sin revelar el dato; por ejemplo, ser mayor de edad sin mostrar la fecha de nacimiento.
+# Hyperledger Fabric en una red de organismos
+Componentes: **pares** (guardan el libro y ejecutan código), **servicio de ordenación** (Raft o BFT), **autoridad de certificación**, **canales** para compartir solo entre algunos. Flujo: ejecutar, ordenar y validar. El código se llama **chaincode**. Las **colecciones privadas** guardan los datos en los pares autorizados y solo el hash en el canal.
+# Carteras y claves
+La clave privada **es** el control. Si se pierde, no hay recuperación; si la roban, no hay anulación. **Custodia propia o por terceros**, monedero físico, firma múltiple, frases de recuperación. En una organización, módulos **HSM** y procedimiento de relevo.
+# Caso: títulos universitarios verificables
+Problema: comprobar títulos entre países sin llamar a cada universidad. Diseño: la universidad emite una **credencial verificable** firmada, que la persona guarda en su cartera; en la red se publica solo el **identificador y clave pública del emisor** y el registro de **revocación**. El verificador comprueba firma, emisor y revocación sin contactar con la universidad. Ningún dato personal en la cadena. ¿Hace falta blockchain? Aporta un registro común de emisores entre Estados que no quieren un operador único; con una lista de confianza europea firmada también podría hacerse. Reconocer esa **alternativa** demuestra criterio ante el tribunal.
+> El hash detecta el cambio; el consenso lo hace costoso.
+> Conocimiento cero: probar sin revelar.
+> Fabric: ejecutar, ordenar y validar.
+> Pregunta siempre si basta una base de datos firmada.
+@@ bpmn
+# Errores frecuentes al modelar
+- Usar una compuerta exclusiva para **unir** caminos paralelos: se ejecuta dos veces lo que sigue. Una división paralela se cierra con **unión paralela**.
+- Cerrar una inclusiva con una paralela: el proceso queda **bloqueado** esperando un camino que nunca se activó.
+- Nombrar tareas con sustantivos: «Solicitud». Mejor verbo y objeto: «Revisar solicitud».
+- Escribir la pregunta en la compuerta y las respuestas en las salidas.
+- Conectar piscinas con flujo de secuencia. Mezclar niveles de detalle: usa **subprocesos**.
+Eventos de borde: pegados a una actividad. **Interruptores** (línea continua) la cancelan; **no interruptores** (discontinua) lanzan algo en paralelo, como un recordatorio a los siete días sin cancelar la espera.
+Marcadores: **bucle**, **instancia múltiple** en paralelo (tres líneas verticales) o secuencial (horizontales), y **ad hoc** (tilde).
+# Niveles de modelado
+**Descriptivo** (comprender), **analítico** (medir y mejorar) y **ejecutable** (motor). El mismo dibujo no sirve para los tres. Para medir: **tiempo de ciclo**, tiempo de trabajo, espera, coste, reproceso. **Eficiencia del flujo** = tiempo de trabajo / tiempo total. En trámites es habitual un 2 %: dos horas de trabajo en cuatro meses. Se mejora quitando **esperas**, no trabajando más deprisa.
+# Relación con UML
+- **Actividad**: similar a BPMN, con particiones; para algoritmos y flujos de sistema.
+- **Secuencia**: mensajes entre objetos en el tiempo; fragmentos **alt, opt, loop, par**.
+- **Estados**: vida de un objeto. Un expediente: iniciado, en instrucción, pendiente de subsanación, resuelto, notificado, archivado. Cada **transición** tiene evento, condición y acción: `recibida[completa]/registrar`.
+- **Comunicación**: mismo contenido que secuencia, con énfasis en los enlaces.
+# Caso: medir y rediseñar una ayuda
+Situación: 95 días de media. La minería de procesos muestra que el 40 % de los expedientes vuelve al interesado por un certificado que está en otra Administración, y que hay 21 días de espera para la firma. Rediseño: consulta automática del certificado, comprobación al rellenar el formulario, **tabla DMN** para casos claros, firma por lotes diaria y límite de 48 horas con aviso. La compuerta «¿caso claro?» manda el 60 % a **actuación administrativa automatizada** (art. 41 Ley 40/2015), que exige definir el órgano competente para programación, mantenimiento, supervisión, control de calidad y, en su caso, auditoría. Objetivo: 30 días.
+> División paralela, unión paralela.
+> Evento de borde no interruptor: avisa sin cancelar.
+> El tiempo de un trámite es sobre todo espera.
+> Actuación automatizada: órgano responsable definido.
+@@ nofun
+# Escribir un requisito no funcional verificable
+Plantilla: **qué atributo, en qué condiciones, qué medida, cómo se comprueba**.
+- Disponibilidad: «99,8 % mensual en horario de 8 a 22 horas, medido desde un punto externo cada minuto, excluidos mantenimientos avisados con siete días».
+- Usabilidad: «8 de cada 10 personas sin experiencia completan la solicitud en menos de 12 minutos en una prueba con 10 participantes».
+- Mantenibilidad: «cobertura de pruebas del 80 % en el dominio y ninguna vulnerabilidad crítica en el análisis estático».
+- Accesibilidad: «conforme con EN 301 549, verificado por revisión manual».
+Los atributos **chocan** entre sí: más seguridad puede añadir pasos; más disponibilidad cuesta más; la coherencia estricta penaliza la latencia. El método **ATAM** analiza esos compromisos con escenarios y un **árbol de utilidad**.
+# Disponibilidad: ejercicio
+Un servicio depende **en serie** de balanceador (99,99 %), dos servidores web en paralelo (99 % cada uno), base de datos (99,9 %) y firma externa (99,5 %).
+- Web: 1 − 0,01² = 99,99 %.
+- Total: 0,9999 × 0,9999 × 0,999 × 0,995 = **99,38 %**, unas **54 horas** de caída al año.
+Mejorar los servidores web no sirve: el eslabón débil es la **firma externa**. Solución: desacoplarla con una **cola** y presentar con firma diferida, o tener un segundo proveedor.
+Patrones de resiliencia: **reintento** con espera exponencial y aleatoriedad, **cortocircuito**, **compartimentos**, **tiempo límite**, **degradación** controlada, **idempotencia**.
+# Rendimiento: interpretar percentiles
+Media 200 ms, p95 900 ms, p99 4 s. Una página con 30 llamadas tiene una probabilidad de 1 − 0,99³⁰ = **26 %** de sufrir al menos una de esas lentas. Por eso se fijan objetivos de percentil y no de media. Primero se **mide** (trazas, perfilado), luego se cambia una cosa y se vuelve a medir.
+# Privacidad en el diseño: decisiones concretas
+- ¿Hace falta la fecha de nacimiento o basta «mayor de 18»? **Minimizar**.
+- Borrado: ¿qué ocurre en copias, registros y entornos de prueba? Datos **sintéticos** en pruebas.
+- Registro de accesos a expedientes sensibles y revisión periódica.
+- **k-anonimato**: cada combinación de atributos aparece al menos k veces. **Privacidad diferencial**: añade ruido calibrado.
+# Caso: aplicación de citas de salud
+Datos de **categoría especial**: EIPD obligatoria, cifrado, acceso por rol, trazas, alojamiento con ENS categoría alta en confidencialidad si así resulta de la valoración. Pico los lunes a las 8: escalado automático o **cola virtual**. El recordatorio por SMS dice «Tiene una cita mañana a las 10», sin especialidad.
+> Si no se puede comprobar, no es un requisito.
+> En serie manda el eslabón más débil.
+> Objetivos por percentil, no por media.
+> En pruebas, datos sintéticos.
+@@ conserv
+# TF-IDF con números
+Colección de 1.000 documentos. «Expediente» aparece en 900; «amianto», en 10. En un documento de 200 palabras, cada término aparece 4 veces.
+- TF de ambos: 4 / 200 = 0,02.
+- IDF (logaritmo decimal): expediente, log(1.000 / 900) = 0,046; amianto, log(1.000 / 10) = **2**.
+- TF-IDF: 0,0009 frente a **0,04**. El documento trata de amianto; «expediente» no distingue nada.
+**BM25** corrige dos cosas: satura el efecto de repetir y normaliza por longitud. La **búsqueda semántica** compara significados: encuentra «coche» al buscar «automóvil», pero puede fallar con códigos exactos. La **búsqueda híbrida** combina ambas.
+Un buen buscador corporativo respeta **permisos**: no debe mostrar ni el título de un documento al que no se tiene acceso.
+# RAG en una Administración
+Pasos: trocear documentos, calcular *embeddings*, guardarlos en índice vectorial, recuperar los fragmentos relevantes y pasarlos al modelo con la pregunta. Controles: **citar la fuente**, limitar a corpus oficial y vigente, medir respuestas sin apoyo, filtrar por permisos antes de recuperar y contestar «no consta» cuando falte base. Troceos demasiado grandes diluyen; demasiado pequeños pierden contexto.
+# Formatos y su futuro
+Preferir formatos **abiertos, documentados, extendidos y sin cifrado**: PDF/A, TIFF, XML, CSV con esquema, ODF. PDF/A-1 se basa en PDF 1.4; **PDF/A-2** admite JPEG 2000 y transparencias; **PDF/A-3** permite incrustar cualquier archivo, útil en facturas con XML. **PRONOM** es un registro de formatos y **DROID** los identifica. Una vigilancia tecnológica periódica decide cuándo migrar.
+Medios: disco (5 años), cinta **LTO** (15 a 30 años en buenas condiciones), nube con varias copias. La vida útil del **lector** suele acabar antes que la del soporte.
+# Calendario y fases del documento
+**Archivo de oficina, central, intermedio e histórico** también en electrónico, aunque no haya traslado físico: cambia la responsabilidad y el régimen de acceso. **Serie documental**: conjunto homogéneo de un procedimiento; a cada una se le asigna plazo. Eliminar exige dictamen, plazo cumplido, publicación y **acta**, con borrado seguro también en copias.
+# Caso: expediente que se consultará en 2060
+Se cierra un expediente de urbanismo. Acciones: foliar con índice firmado, convertir a PDF/A los documentos en formatos propietarios guardando también el original, metadatos **e-EMGDE**, sello de archivo **LTA** y resellado antes de que caduque o se debilite el algoritmo, hash en registro independiente, dos copias en sedes distintas, comprobación semestral de integridad y transferencia a **Archive**. Una URL a la aplicación de hoy no es conservación: la aplicación no existirá.
+> Un término raro en la colección distingue más.
+> PDF/A-3 admite archivos incrustados.
+> Resellar antes de que caduque la protección, no después.
+> El buscador debe respetar permisos.
+@@ itil
+# Un incidente grave, minuto a minuto
+- **08:05** la vigilancia detecta errores 500 en la sede. **08:07** se registra, se clasifica como **incidente grave** y se nombra un gestor.
+- **08:15** aviso en la página de estado: qué falla, a quién afecta y cuándo habrá nueva información.
+- **08:20** se revisan **cambios recientes**: hubo un despliegue a las 07:50. **08:26** se **revierte**. **08:31** servicio restaurado.
+- **Después**: se abre un **problema**. Causa: una consulta sin índice en una tabla que creció. Se crea el índice mediante **cambio normal**, se añade prueba de volumen y se documenta como error conocido entretanto.
+La causa raíz **no** se busca durante la caída si revertir restaura el servicio. La **revisión posterior sin culpables** se centra en el sistema, no en la persona.
+Indicadores: **MTTA** (reconocer), **MTTR** (restaurar), incidentes reabiertos, porcentaje resuelto en primer nivel, cambios fallidos.
+# Prioridad: matriz tipo
+Impacto alto y urgencia alta: prioridad 1. Impacto alto y urgencia baja, o al revés: 2 o 3. Bajo y bajo: 5. Un usuario importante no convierte en grave un problema de impresora: el procedimiento puede prever atención a cargos, pero sin alterar la matriz.
+# Un SLA que funciona
+- Servicio: sede electrónica. Horario: 24 horas. Disponibilidad: 99,8 % mensual (máximo **87 minutos** de caída en 30 días).
+- Tiempos: P1, respuesta en 15 minutos y restauración en 2 horas; P3, 8 horas laborables.
+- Medición externa; exclusiones tasadas; informe el día 5.
+- Penalidad progresiva: 5 % de la factura por cada décima por debajo, con tope.
+Si el proveedor de comunicaciones garantiza por contrato solo un 99,5 %, el 99,8 % **no es alcanzable** sin redundancia. Hay que alinear SLA, OLA y UC.
+**Presupuesto de error**: con objetivo del 99,9 % en 30 días hay **43 minutos**. Si se agotan, se frenan los despliegues y se trabaja en fiabilidad.
+# COBIT e ITIL juntos
+COBIT responde **qué** debe controlarse y quién decide; ITIL, **cómo** operar los servicios. ISO 20000 permite certificar, e ISO 27001 cubre la seguridad. Factores de diseño de COBIT 2019: estrategia, objetivos, perfil de riesgo, problemas actuales, amenazas, cumplimiento, papel de TI, modelo de abastecimiento, métodos de implantación, adopción tecnológica y tamaño.
+# Caso: el teléfono de soporte no da abasto
+3.000 llamadas al mes; 900 son **contraseñas**. Acciones: restablecimiento por la propia persona con doble factor, base de conocimiento, catálogo de peticiones con formularios, desvío del resto a segundo nivel con diagnóstico previo. Meta: resolver el 70 % en primer contacto y reducir un 30 % las llamadas en seis meses. La automatización de lo repetitivo libera tiempo para **problemas**.
+> Restaurar primero; buscar la causa después.
+> 99,9 % en 30 días son 43 minutos.
+> El SLA no puede prometer más que los contratos que lo sostienen.
+> COBIT, qué y quién; ITIL, cómo.
+@@ emerg
+# Evaluar si merece la pena
+Preguntas antes de adoptar: ¿qué **problema** resuelve? ¿Cuál es su madurez (TRL) y la de su proveedor? ¿Existe alternativa más simple? ¿Qué datos usa? ¿Cómo se sale? Avanzar por **prueba de concepto** (¿es posible?), **piloto** (¿funciona aquí?) y **producción** (¿se sostiene?). Fijar por adelantado el criterio para **parar**: muchos pilotos mueren sin decisión.
+# Migrar a criptografía poscuántica
+- **Inventario** de algoritmos, claves, certificados y dependencias.
+- Prioridad a datos que deban ser confidenciales más de diez años y a firmas de larga vida.
+- **Cripto-agilidad**: poder cambiar de algoritmo sin rehacer la aplicación.
+- **Esquemas híbridos** (clásico más ML-KEM) en TLS; claves simétricas de 256 bits.
+- Hoja de ruta europea: iniciar la transición en 2026, alto riesgo en 2030 y el resto en torno a 2035. El CCN publica recomendaciones propias.
+Las claves y firmas poscuánticas son **más grandes**: una clave pública ML-KEM-768 ocupa 1.184 bytes frente a los 32 de X25519; afecta a tarjetas y dispositivos pequeños.
+# IoT: arquitectura y números
+Capas: **percepción** (sensores), **red**, **plataforma** y **aplicación**. **Computación perimetral**: procesa cerca del origen para reducir latencia y tráfico.
+Ejemplo: 5.000 contenedores con sensor de llenado que envía 20 bytes cada hora: 2,4 MB al día. No hace falta 5G: basta **LoRaWAN** o **NB-IoT**, con baterías de años. LoRaWAN usa banda **sin licencia** y red propia; NB-IoT, banda licenciada y operador.
+**MQTT**: calidad de servicio 0 (como mucho una vez), 1 (al menos una) y 2 (exactamente una); temas jerárquicos con comodines `+` y `#`. **CoAP** es similar a HTTP sobre UDP.
+Seguridad: contraseñas únicas, arranque seguro, **actualizaciones firmadas** por aire, segmentación, inventario y fin de vida. El Reglamento de Ciberresiliencia exigirá gestión de vulnerabilidades durante el periodo de soporte; sus obligaciones principales se aplican desde el **11 de diciembre de 2027**, y las de notificación, desde el 11 de septiembre de 2026.
+# Gemelo digital y automatización
+Un **modelo** es estático; una **sombra digital** recibe datos del objeto; un **gemelo** además devuelve decisiones. **RPA** imita acciones en pantalla: rápida de implantar y **frágil** si cambia la interfaz. Úsala como puente mientras se construye una API.
+# Caso: ciudad de 80.000 habitantes
+Propuesta de alumbrado: LED con telegestión, sensores en calles poco transitadas, plataforma con **NGSI-LD** y datos abiertos. Ahorro previsto del 65 % en energía, amortización en seis años. Riesgos: dependencia del fabricante (exigir protocolo abierto y propiedad de los datos), ciberseguridad (red separada), percepción de vigilancia (sin cámaras; informar). La mejora viene en su mayor parte del **LED**, no de la «inteligencia»: decirlo con honestidad evita sobredimensionar la plataforma.
+> Empieza por el problema, no por la tecnología.
+> Cripto-agilidad: cambiar de algoritmo sin rehacer.
+> Pocos datos y mucha batería: LoRaWAN o NB-IoT.
+> RPA es un puente, no un destino.
+@@ acceso
+# Balance óptico de una PON
+Potencia de salida de la OLT: +3 dBm. Sensibilidad de la ONT: −27 dBm. **Presupuesto**: 30 dB.
+- Fibra: 15 km × 0,35 dB/km = 5,25 dB.
+- Divisor 1:64: 21 dB. Seis conectores × 0,3 = 1,8 dB. Cinco fusiones × 0,1 = 0,5 dB.
+- Total: **28,55 dB**. Margen: 1,45 dB. Es justo: conviene un divisor 1:32 (unos 17,5 dB), que deja casi 5 dB.
+Cada división por dos resta **3 dB** en teoría y unos 3,5 en la práctica. Un reparto 1:64 con GPON deja una media de 39 Mb/s por usuario si todos descargan a la vez; en la práctica no coinciden, y se vende con **sobresuscripción**.
+**GEM** es la encapsulación de GPON; el **T-CONT** agrupa tráfico de subida y el **DBA** reparte ancho de banda dinámicamente. **Cambio a XGS-PON**: convive en la misma fibra porque usa otras longitudes de onda (1.577 nm y 1.270 nm) con un elemento de coexistencia.
+# xDSL: por qué importa la distancia
+El cobre atenúa más cuanto mayor es la frecuencia. ADSL2+ usa hasta 2,2 MHz; VDSL2, hasta 30 o 35 MHz. A 300 metros, VDSL2 supera los 80 Mb/s; a 3 km, solo llega ADSL con pocos megas. Por eso VDSL necesita acercar el nodo.
+# Cable: compartir el medio
+Un nodo HFC con 300 hogares y 32 canales DOCSIS 3.0 de 8 MHz (unos 50 Mb/s cada uno) reparte **1,6 Gb/s** de bajada. Si se satura, se **divide el nodo**. EuroDOCSIS usa canales de 8 MHz; DOCSIS, de 6. En televisión, los canales se difunden a todos; el vídeo bajo demanda ocupa canal por usuario. **DVB-C** es la norma europea de televisión por cable. La cabecera recibe señales de satélite, TDT y estudio, las codifica y las multiplexa en **flujos de transporte MPEG**.
+Problemas clásicos: el **ruido de ingreso** de cada hogar se suma en el retorno (efecto embudo), y un conector mal puesto afecta a los vecinos.
+# Radio y satélite
+**OFDMA** reparte subportadoras entre usuarios en bloques de recursos: en LTE, 12 subportadoras de 15 kHz durante 0,5 ms. **MIMO** usa varias antenas; **agregación de portadoras** suma bandas. **Satélite geoestacionario**: 36.000 km, ida y vuelta de la señal unos 240 ms en un sentido y casi 500 ms por pregunta y respuesta; en órbita baja, a unos 550 km, 25 a 50 ms.
+# Caso: conectar 40 centros rurales
+Los criterios son el caudal, la latencia, el coste, el plazo y la continuidad. El resultado es que 28 sedes usan **FTTH** de un operador con calidad contratada; 8, **5G fijo** con antena exterior; y 4, satélites de **órbita baja**. Todas tienen un enlace de respaldo con otra tecnología, **SD-WAN** con cifrado y política por aplicación, y gestión central. Tender fibra propia a las cuatro más alejadas costaría veinte veces más. La decisión se revisa cada año, porque la cobertura cambia.
+> Cada división en dos resta unos 3,5 dB.
+> En HFC y PON la capacidad se comparte.
+> Respaldo por tecnología distinta, no por la misma zanja.
+@@ intranet
+# Diseñar la red de una sede
+200 puestos, telefonía IP, visitas, cámaras y servidores.
+- **VLAN**: usuarios, voz, gestión, cámaras, visitas y servidores. Direccionamiento: 10.20.0.0/16 para la sede; usuarios 10.20.10.0/24 (254 direcciones útiles), voz 10.20.20.0/24, etc.
+- **Encaminamiento entre VLAN** a través del cortafuegos para aplicar reglas. **Visitas**: solo Internet. **Cámaras**: solo con el grabador.
+- **802.1X** para autenticar equipos; **DHCP snooping** e inspección ARP; dos conmutadores de núcleo.
+- Salida a Internet por el **nodo corporativo**, con proxy, inspección y registro.
+La **DMZ** se separa con dos cortafuegos o dos interfaces. Flujo de un trámite: Internet, WAF y proxy inverso en DMZ, servidor de aplicaciones en zona interna, base de datos en zona restringida. **Nunca** conexión directa de la DMZ a la base de datos si puede evitarse.
+# Confianza cero, en concreto
+Componentes de NIST SP 800-207: **punto de decisión** (motor y administrador de políticas) y **punto de aplicación**. Señales: identidad, salud del equipo, ubicación, comportamiento, sensibilidad del recurso. Implantación gradual: identidad fuerte, inventario de equipos, segmentar lo crítico, sustituir la VPN amplia por acceso a aplicaciones, vigilancia continua. No es un producto que se compra.
+# Intranet que se usa
+Causas de fracaso: buscador malo, contenidos caducados, estructura según el organigrama y no según tareas. Mejoras: **propietario y fecha de revisión** en cada página, ordenar por tareas, analítica de búsquedas sin resultado, acceso móvil, contenidos personalizados por perfil. **Extranet** con terceros: identidad federada, caducidad de cuentas, acuerdo de confidencialidad, acceso mínimo y registro.
+# Cómo se consulta un dato por SARA
+Un ayuntamiento necesita comprobar que una persona está al corriente con la AEAT. Su aplicación llama a la **Plataforma de Intermediación (PID)** a través de SARA, con el protocolo **SCSP** (servicios web con firma y, en su caso, cifrado). La petición identifica al organismo, al procedimiento, al empleado y la **finalidad**. La AEAT responde sí o no, sin importes: **minimización**. Todo queda registrado para auditoría. El ciudadano pudo **oponerse**, salvo en potestades de verificación o inspección. Si hay datos tributarios, la ley exige **consentimiento expreso** cuando proceda.
+**SARA y Europa**: el **sistema de una sola vez** (OOTS), en marcha desde diciembre de 2023, intercambia documentos entre Estados con la infraestructura de eDelivery (AS4).
+# Caso: un organismo pequeño quiere entrar en SARA
+No necesita su propia área de conexión: puede hacerlo por su **PAS** (diputación o comunidad). Tareas: solicitud, plan de direccionamiento sin solapamientos (el **plan de direccionamiento e interconexión** de las Administraciones asigna rangos), cortafuegos, pruebas, contactos de seguridad y cumplimiento del ENS. Problema típico: usar 192.168.1.0/24 igual que otros cien municipios. Se resuelve con el rango asignado y NAT en el borde.
+> La DMZ no habla directamente con la base de datos.
+> PID con SCSP: cada consulta indica finalidad y queda registrada.
+> Confianza cero es un proceso, no un producto.
+> Rangos asignados para no solaparse en SARA.
+@@ mail
+# Seguir un mensaje
+ana@a.es escribe a luis@b.es. Su cliente lo entrega por el puerto **587** al servidor de a.es. Este consulta en DNS el **MX** de b.es, conecta al puerto **25** de ese servidor, negocia TLS y transfiere. El servidor de b.es comprueba **SPF** (¿la IP está autorizada por a.es?), **DKIM** (¿la firma cuadra con la clave pública publicada en DNS?) y **DMARC** (¿alguno de los dos pasa y está **alineado** con el dominio del campo De?). Si todo va bien, deposita el mensaje y Luis lo lee por **IMAP** en el 993.
+Las cabeceras **Received** se leen **de abajo arriba**: la inferior es la más antigua.
+Registros de ejemplo: `v=spf1 ip4:203.0.113.10 include:_spf.proveedor.es -all` y `v=DMARC1; p=quarantine; rua=mailto:dmarc@a.es`. **-all** rechaza lo no listado; **~all** solo lo marca. SPF admite como máximo **10 consultas DNS**. El **reenvío** rompe SPF, pero no DKIM si el mensaje no se modifica.
+Despliegue prudente de DMARC: `p=none` para recoger informes, corregir remitentes legítimos olvidados, `quarantine` y, por último, `reject`.
+# Dimensionar y operar
+5.000 buzones de 10 GB: 50 TB, más réplicas. **Alta disponibilidad** con réplica de bases, balanceo y dos MX. Retención, archivado, cuotas y continuidad. Límite de adjuntos: Base64 aumenta un tercio, así que un archivo de 15 MB ocupa 20 en tránsito. Correo y registro administrativo son cosas distintas: un escrito por correo ordinario **no** entra en registro.
+# LDAP con detalle
+Entrada en LDIF: `dn: uid=ana,ou=personas,dc=ejemplo,dc=es`, `objectClass: inetOrgPerson`, `cn: Ana Gil`, `sn: Gil`, `mail: ana@ejemplo.es`.
+- Filtros: `(&(objectClass=person)(|(sn=Gil)(sn=Ruiz)))` devuelve personas apellidadas Gil **o** Ruiz. `(!(mail=*))`, entradas sin correo.
+- Autenticar: la aplicación busca el DN por el uid y hace **bind** con ese DN y la contraseña. No debe leer la contraseña.
+- **Inyección LDAP**: escapar los caracteres `( ) * \` en la entrada.
+- **Replicación**: proveedor y consumidor, o multimaestro. **Referral**: remite a otro servidor.
+**Active Directory**: catálogo global en el puerto **3268**; roles **FSMO** (cinco: maestro de esquema y de nombres de dominio en el bosque; RID, PDC e infraestructura en el dominio); **directivas de grupo (GPO)** aplicadas en orden local, sitio, dominio y unidad organizativa.
+# Caso: suplantación del correo corporativo
+Varias empresas reciben facturas falsas «de» un ministerio. El diagnóstico revela un SPF con `~all`, dos sistemas de envío sin DKIM y ningún registro DMARC. El plan consiste en hacer un inventario de remitentes, activar DKIM en todos, endurecer DMARC hasta `reject`, vigilar los dominios parecidos y avisar a los posibles afectados. DMARC tiene un límite: no evita que alguien use `ministerio-pagos.com`. Ahí ayudan la vigilancia, la formación y publicar que nunca se piden cambios de cuenta por correo.
+> Received se lee de abajo arriba.
+> DMARC exige que SPF o DKIM pase y esté alineado.
+> El reenvío rompe SPF.
+> GPO: local, sitio, dominio y unidad organizativa.
+@@ apps
+# Elegir tecnología con criterio
+- ¿Formularios y consultas? **Web adaptable o PWA**.
+- ¿Cámara avanzada, NFC, segundo plano, máximo rendimiento? **Nativa** o multiplataforma con módulos nativos.
+- ¿Equipo pequeño y dos plataformas? **Flutter, React Native** o Kotlin Multiplatform.
+Coste oculto: actualizaciones anuales por cambios de sistema operativo, tiendas, dispositivos y soporte. Una app abandonada es un riesgo y daña la imagen del organismo.
+# Ciclo de vida y segundo plano
+Una actividad Android pasa por `onCreate`, `onStart`, `onResume`, `onPause`, `onStop` y `onDestroy`. Al **girar** la pantalla se recrea: el estado se guarda en un **ViewModel**. Las tareas diferibles usan **WorkManager**. iOS restringe más el segundo plano. El sistema puede matar la app en cualquier momento: guardar pronto.
+**Sin conexión**: base local como fuente principal, cola de operaciones pendientes, identificadores generados en el cliente, y regla de conflicto explícita: gana el último, gana el servidor o pide decidir.
+# Autenticación móvil segura
+OAuth 2.0 con **código de autorización y PKCE** en el navegador del sistema, no en un WebView (la app podría leer la contraseña). *Token* de acceso corto y de refresco **rotatorio**, guardados en Keystore o Keychain. Biometría para **desbloquear** la clave local, no para enviar la huella. **Enlaces de aplicación** verificados para la vuelta. **Fijación de certificado** solo con plan de rotación: mal gestionada, deja la app inservible.
+Riesgos habituales: datos en registros, copias automáticas del sistema, capturas en la vista de multitarea, API sin autorización por objeto, bibliotecas de terceros que recogen datos.
+# Calidad y publicación
+Pruebas unitarias, de interfaz (Espresso, XCUITest), en granja de dispositivos y con **lector de pantalla** (TalkBack, VoiceOver). Integración continua que firma con claves protegidas. **Despliegue gradual**: 5, 20 y 100 %, vigilando cierres inesperados. **Versión mínima** exigida por el servidor para poder retirar versiones inseguras. Las tiendas exigen declarar el **uso de datos**.
+# Notificaciones
+La app pide permiso y obtiene un **token**; el servidor lo envía a **FCM** o **APNs**, y estos al dispositivo. No garantizan entrega ni deben contener datos sensibles: «Tiene un aviso nuevo», y el contenido se ve tras autenticarse. **No sustituyen** a la notificación administrativa.
+# Caso: app para presentar partes de campo
+120 inspectores en zonas sin cobertura. Decisión: multiplataforma con módulo de cámara y GPS. Datos cifrados en local, sincronización al recuperar red, marca de tiempo del dispositivo y del servidor, firma con sello del organismo al recibir. Distribución por **MDM**, con borrado remoto. Accesibilidad según EN 301 549. Protección de datos: posición **solo** al registrar un parte, no seguimiento continuo de la jornada; informar a la representación del personal. Indicador: partes completos el mismo día, del 45 al 90 %.
+> OAuth en el navegador del sistema, no en un WebView.
+> La biometría desbloquea la clave local; no viaja.
+> Un aviso push no es una notificación administrativa.
+> Ubicación solo cuando hace falta.
+@@ appsec
+# Tres vulnerabilidades en código
+- **SQL**: `"SELECT * FROM u WHERE n='" + n + "'"`. Con n igual a `' OR '1'='1` devuelve todo. Corrección: parámetro `?` o con nombre. Un procedimiento almacenado que concatena dentro **también** es vulnerable.
+- **XSS**: `div.innerHTML = comentario`. Corrección: `textContent`, plantillas con escape automático, saneado si se admite HTML, y CSP con *nonce*.
+- **IDOR**: `GET /api/expedientes/1002` sin comprobar titularidad. Corrección: consulta con condición de propietario o política central de autorización. Usar identificadores aleatorios **dificulta** adivinar, pero no autoriza.
+# Sesiones y tokens
+Cookie de sesión `Secure; HttpOnly; SameSite=Lax`, identificador nuevo tras autenticar, caducidad por inactividad y absoluta, y cierre en servidor. Un **JWT** no puede revocarse fácilmente antes de caducar: vida corta y lista de revocados para casos graves. Errores conocidos: aceptar `alg: none`, confundir **HS256** con RS256, no validar `aud`. Guardar *tokens* en `localStorage` los expone a XSS; el patrón **BFF** los deja en el servidor.
+**Flujos OAuth**: código con PKCE (web y móvil), **credenciales de cliente** (entre máquinas), dispositivo. El implícito y el de contraseña están **desaconsejados** y desaparecen en OAuth 2.1.
+# Proteger una API
+- Validar entrada contra **esquema** (OpenAPI), tamaño y tipo. Rechazar campos inesperados: evita la **asignación masiva**.
+- **Límite de peticiones** por cliente; paginación máxima; tiempo límite.
+- Errores sin trazas internas. Registro con identificador de correlación, **sin** contraseñas ni datos sensibles.
+- Inventario de versiones: las API olvidadas son un objetivo frecuente.
+**XML**: firmar elementos concretos obliga a comprobar que se procesa **exactamente** lo firmado; si no, cabe el ataque de envoltura de firma. SAML ha sufrido fallos de este tipo: usar bibliotecas mantenidas.
+# Cadena de suministro
+Fijar versiones con archivo de bloqueo, comprobar *hashes*, repositorio intermedio propio, revisar paquetes nuevos (confusión de dependencias, nombres parecidos), **SBOM** por versión, firma de artefactos (**Sigstore**, Cosign), marco **SLSA**. Caso real de estudio: **Log4Shell** (CVE-2021-44228), donde el mayor problema fue no saber **dónde** se usaba la biblioteca.
+# Priorizar vulnerabilidades
+El análisis devuelve 400 hallazgos. Orden: ¿está expuesta a Internet? ¿Se explota activamente (catálogo KEV, EPSS alto)? ¿Qué datos alcanza? Una CVSS 7,5 en la sede con explotación conocida va **antes** que una 9,8 en un sistema aislado. Plazos orientativos: críticas expuestas, 48 a 72 horas; altas, 15 días. Si no hay parche: medida compensatoria y fecha de revisión.
+# Caso: API para gestorías
+Autenticación con **certificado de representante** o mTLS, OAuth por credenciales de cliente con alcances (`expedientes:leer`), autorización por objeto comprobando el **apoderamiento** vigente en REA, límite por gestoría, traza de cada acceso, entorno de pruebas con datos sintéticos, política de versiones con doce meses de aviso, y prueba de intrusión antes de abrir. Criterio de paso a producción: ninguna crítica o alta abierta.
+> Un identificador aleatorio no sustituye a la autorización.
+> JWT: vida corta y validar emisor, audiencia y algoritmo.
+> Prioriza por exposición y explotación, no solo por CVSS.
+> Sin inventario de componentes no hay respuesta rápida.
+@@ cibernac
+# El ENS aplicado a un sistema
+- **Valorar** información y servicios en las cinco dimensiones: disponibilidad, autenticidad, integridad, confidencialidad y trazabilidad. Niveles bajo, medio, alto.
+- **Categoría** del sistema: la marca el **nivel más alto** en cualquier dimensión. Disponibilidad media y confidencialidad alta: categoría **alta**.
+- **Declaración de aplicabilidad**: medidas del anexo II que corresponden, con refuerzos. La firma el responsable de la seguridad.
+- **Implantar, auditar** cada dos años en media y alta, y **certificar**. En básica, autoevaluación.
+El anexo II de 2022 reúne **73 medidas** en tres marcos: organizativo (4), operacional (33) y de protección (36). Los **perfiles de cumplimiento específicos** adaptan el conjunto a sectores o tamaños, como entidades locales.
+Principios básicos: seguridad como proceso integral, gestión basada en riesgos, prevención, detección, respuesta y conservación, líneas de defensa, vigilancia continua, reevaluación periódica y diferenciación de responsabilidades.
+# Obligaciones de notificación: quién avisa a quién
+- Organismo público con incidente de nivel **alto, muy alto o crítico**: **CCN-CERT**, por LUCIA.
+- Con datos personales: **AEPD** en 72 horas si hay riesgo; a los **afectados**, sin dilación, si es alto.
+- Indicios de delito: Fuerzas y Cuerpos de Seguridad, conservando evidencias.
+- Operador privado esencial: CSIRT de referencia y autoridad competente.
+Un mismo hecho puede exigir **varias** notificaciones: conviene tener plantillas y responsables decididos antes.
+# Ransomware: respuesta ordenada
+- **Contener**: aislar equipos de la red **sin apagarlos** si se puede (la memoria tiene evidencias), cortar propagación, bloquear cuentas usadas.
+- **Evaluar**: alcance, datos extraídos (doble extorsión), estado de las copias.
+- **Erradicar**: vía de entrada, persistencia, credenciales. Restablecer la cuenta **krbtgt** dos veces si cayó el directorio.
+- **Recuperar** desde copias verificadas, por prioridad de servicio, con vigilancia reforzada.
+- **No pagar**: recomendación oficial; no garantiza nada y financia el delito.
+- **Aprender**: informe, medidas y prueba.
+Lo que más reduce el daño, por experiencia de los CERT: doble factor en accesos remotos, copias **desconectadas**, parches, segmentación y EDR vigilado las 24 horas.
+# Inteligencia de amenazas
+**Indicadores de compromiso** (hash, IP, dominio), que caducan pronto; **tácticas, técnicas y procedimientos**, más estables: la **pirámide del dolor** de Bianco explica que cambiar de técnica cuesta al atacante mucho más que cambiar de IP. Formatos **STIX** y transporte **TAXII**; plataforma **MISP** (REYES en el CCN). **Protocolo TLP**: rojo, ámbar, verde y claro.
+**Centro de operaciones**: SIEM que correlaciona, SOAR que automatiza, analistas por niveles, casos de uso con reglas **Sigma** o YARA. Medir tiempo de detección y de respuesta, no número de alertas.
+# Caso: ayuntamiento de 15.000 habitantes tras un ataque
+Sin personal especializado. Plan de 90 días: doble factor y cierre de RDP expuesto (semana 1), copias desconectadas y prueba de restauración (semana 2), inventario y parches (mes 1), adhesión al **SOC virtual** de la diputación o comunidad y microCLAUDIA (mes 2), política de seguridad, roles y perfil ENS para entidades locales (mes 3). Presupuesto prioritario en lo básico: comprar una herramienta avanzada sin quien la atienda no protege.
+> La categoría ENS la fija la dimensión más alta.
+> Aislar antes que apagar.
+> Un incidente puede exigir varias notificaciones.
+> Copias desconectadas y doble factor, lo primero.
+@@ contin
+# Elegir estrategia con números
+Servicio: registro electrónico. Una hora de caída cuesta 8.000 euros, y a las 8 horas hay daño legal grave. **MTPD**: 8 horas.
+- Opción A, copia diaria y servidores por aprovisionar: RTO 24 horas. **Descartada**: supera el MTPD.
+- Opción B, réplica asíncrona y centro templado: RTO 2 horas, RPO 5 minutos, 90.000 euros al año.
+- Opción C, activo-activo: RTO casi cero, 300.000 euros al año.
+Si se esperan dos caídas en cinco años, B pierde unos 6.400 euros al año en caídas; C los evita por 210.000 más. **Gana B**, salvo que una obligación legal exija más.
+# Copias: detalles que fallan
+- **Consistencia**: copiar los archivos de una base de datos en marcha no sirve sin instantánea coherente o herramienta propia.
+- **Retención** abuelo, padre e hijo: diarias, semanales, mensuales. Con *ransomware* latente, una semana de copias puede estar cifrada entera.
+- **Cuentas separadas** para administrar copias, con doble factor. Es lo primero que ataca un intruso.
+- **Restaurar** completo dos veces al año y muestras cada mes; cronometrar. Un RTO de 2 horas con 40 TB a 500 MB/s es imposible: solo leerlos lleva **22 horas**.
+- Incluir configuración, claves de cifrado y certificados, no solo datos.
+**Una réplica no es una copia**: replica también el borrado y el cifrado malicioso.
+# Conmutar y volver
+El cambio al centro de respaldo sigue unos pasos: se declara la contingencia (quién decide y con qué criterio), se detienen las escrituras, se comprueba la réplica, se promueve, se cambian el DNS o las rutas (con el **TTL** bajo preparado de antes), se verifica con una lista de pruebas y se comunica. La **vuelta** suele ser más delicada: hay que resincronizar en sentido contrario y elegir una ventana. El peligro es el **cerebro dividido**, con dos centros que se creen principales; se evita con **quórum** y un testigo en un tercer sitio.
+Orden de arranque: red, DNS, hora, directorio, almacenamiento, bases de datos, aplicaciones, balanceo. Documentar dependencias circulares, como que el directorio virtual dependa de un sistema que necesita el directorio.
+# Personas y comunicación
+Lista de contactos en papel, sustitutos, sala o canal alternativo **fuera** del correo corporativo, portavoz único, mensajes preparados, relevos en crisis largas. Coordinación con autoprotección (Directriz Básica publicada por la **Orden INT/1068/2026**, en vigor desde el 11 de octubre de 2026; sustituye a la Norma Básica del RD 393/2007, que aún sale en test antiguos) y con proveedores críticos: pedir su RTO por contrato.
+# Ejercicio en mesa: guion
+Escenario: incendio en el centro principal un lunes a las 7:00 en fin de plazo. Inyecciones: a los 10 minutos, el responsable no contesta; a los 20, la prensa llama; a los 30, la réplica lleva 6 horas de retraso. Preguntas: ¿quién declara? ¿Se amplía el plazo y quién firma? ¿Se acepta perder 6 horas de registros o se espera? Resultado: acta con carencias, responsable y fecha. La carencia más frecuente es **quién decide**, no la técnica.
+> Descarta primero lo que no cumple el MTPD.
+> Una réplica no es una copia de seguridad.
+> El RTO real se mide restaurando.
+> Quórum contra el cerebro dividido.
+@@ telecom
+# Análisis de mercados paso a paso
+- **Definir** el mercado relevante, a partir de la recomendación de la Comisión: servicio y territorio.
+- **Analizar** si hay competencia efectiva. **Prueba de los tres criterios**: barreras de entrada altas y no transitorias, ausencia de tendencia a la competencia, e insuficiencia del derecho de la competencia.
+- **Identificar** operadores con poder significativo, individual o conjunto.
+- **Imponer** obligaciones proporcionadas o retirarlas. Consulta nacional y notificación a la Comisión y al BEREC.
+La regulación es **ex ante**, a diferencia del derecho de la competencia, que actúa **ex post** contra acuerdos y abusos. En banda ancha, España ha regulado el acceso mayorista de forma **geográfica**: menos obligaciones donde compiten varias redes. El acceso a **conductos** (oferta MARCo) fue decisivo para el despliegue de fibra.
+Tipos de acceso mayorista: **desagregación del bucle** (cobre), acceso virtual a la fibra (**NEBA local**), acceso indirecto, coubicación e interconexión. **Terminación** de llamadas: tarifa única europea.
+# Espectro
+Títulos: el uso privativo se otorga por concesión, a veces mediante **licitación**; el espectro puede transferirse o cederse con autorización. Bandas de 5G: **700 MHz** (cobertura), **3,5 GHz** (capacidad) y **26 GHz** (muy alta capacidad, corto alcance). El **segundo dividendo digital** liberó 700 MHz de la televisión. Redes privadas: parte de 26 GHz para autoprestación. Niveles de exposición: **RD 1066/2001**. **Tasa por reserva** del dominio público radioeléctrico.
+**Ciberseguridad 5G**: RDL 7/2022, con proveedores de alto riesgo y diversificación de la cadena de suministro.
+# Neutralidad de red: casos
+- Priorizar **todo** el vídeo por congestión excepcional: posible si es temporal, transparente y por categoría técnica.
+- Bloquear una aplicación de voz para proteger tarifas: **prohibido**.
+- No descontar datos de una red social concreta (*zero rating*): el TJUE lo consideró incompatible en 2020 y 2021 cuando el trato depende de la aplicación.
+- **Servicios especializados**, como la televisión IP gestionada: permitidos si hay capacidad suficiente y no degradan Internet.
+# Administraciones que explotan redes
+Pueden hacerlo a través de entidades con **separación contable**, neutralidad y no discriminación. Rige el principio de **inversor privado**, con excepciones si hay fallo de mercado (art. 13). El Wi-Fi que un ayuntamiento da en sus locales, o en espacios públicos cercanos, como **accesorio** de sus servicios no tiene que cumplir esas condiciones, y no exige inscribirse en el Registro de Operadores si no es una actividad económica. Ofrecerlo a toda la ciudad sí puede afectar a la competencia. Las ayudas a banda ancha son **ayudas de Estado**: zonas blancas (sin red), grises (una) y negras (varias).
+**Sanciones** de la LGTel: hasta **20 millones de euros** en las muy graves, o porcentajes de beneficio.
+# Caso: obra municipal y despliegue de fibra
+Un operador pide licencia para canalizar una avenida recién asfaltada. La normativa local no puede imponer restricciones **absolutas** al despliegue; sí medidas proporcionadas. Solución: usar conductos existentes, coordinar con la obra prevista (RD 330/2016 obliga a informar y a atender solicitudes razonables de acceso), declaración responsable en lugar de licencia cuando la ley lo permite, y **conductos municipales** en cada nueva urbanización abiertos a todos. El **Reglamento (UE) 2024/1309** de infraestructura de gigabit refuerza plazos y coordinación.
+> CNMC regula antes; competencia sanciona después.
+> 700 MHz cobertura; 3,5 GHz capacidad; 26 GHz corto alcance.
+> Zero rating por aplicación: contrario al reglamento.
+> Una ordenanza no puede prohibir sin más el despliegue.
+@@ iam
+# OpenID Connect por dentro
+La persona pulsa «Entrar». La aplicación redirige al proveedor con `response_type=code`, `client_id`, `scope=openid profile`, `redirect_uri`, `state` (contra CSRF), `nonce` y el reto PKCE. Tras autenticarse, vuelve con un **código** de un solo uso. La aplicación lo canjea en el servidor por *ID token*, *token* de acceso y, en su caso, de refresco. Comprueba firma con las claves públicas (**JWKS**), `iss`, `aud`, `exp` y `nonce`. Solo entonces crea la sesión.
+**ID token**: dice **quién** es, para la aplicación. **Token de acceso**: permite llamar a la **API**. Usar el primero para llamar a una API es un error común.
+Punto de descubrimiento: `/.well-known/openid-configuration`.
+# SAML comparado
+Vuelta por el navegador con formulario POST y aserción XML firmada: emisor, sujeto, condiciones (audiencia y ventana temporal), atributos y **contexto de autenticación**. **Cl@ve** se integra mediante SAML 2.0 con el perfil **eIDAS**, y ofrece niveles de garantía **bajo, sustancial y alto**. Un trámite fija el nivel mínimo: consultar un estado puede ser bajo; cobrar una ayuda, sustancial o alto. La integración moderna prevé también OpenID Connect y la **cartera europea**.
+**Cierre único de sesión**: difícil en ambos; no confiar en que cerrar una aplicación cierre todas.
+# Kerberos en cuatro pasos
+- El cliente pide un **TGT** al AS, probando que conoce su clave. Con el TGT pide al **TGS** un tique para el servicio.
+- Presenta el tique al servicio, que lo descifra con su propia clave. La contraseña **nunca** viaja por la red.
+- Ataques: **Kerberoasting** (cuentas de servicio con contraseña débil), **golden ticket** (robo de la clave krbtgt), *pass-the-ticket*. Defensas: cuentas de servicio gestionadas, AES, rotación, vigilancia.
+# Diseñar roles sin que exploten
+Partir de funciones reales, no de personas. **Jerarquía** de roles, **atributos** para lo contextual (unidad, horario), y **excepciones con caducidad**. Revisión semestral por quien conoce el trabajo, con listado comprensible. Señal de alarma: más roles que empleados. **Incompatibles**: crear y aprobar el mismo gasto.
+Altas y bajas automáticas desde recursos humanos: el día del cese se bloquea la cuenta. El traslado interno es el caso olvidado: se añaden permisos nuevos y no se quitan los viejos (**acumulación de privilegios**).
+**Cuentas de emergencia**: dos, sin depender del proveedor de identidad, custodiadas y con alerta en cada uso.
+# Acceso remoto: comparar opciones
+- **VPN completa**: sencilla y conocida; una vez dentro, alcance amplio. **ZTNA**: por aplicación; requiere inventario.
+- **VDI**: el dato no sale; coste de servidores y gráficos. **Equipo corporativo gestionado**: base recomendable en teletrabajo; el equipo personal obliga a aislar.
+Capacidad de VPN: 1.500 personas × 1,5 Mb/s de media = **2,25 Gb/s**. En túnel dividido, la videoconferencia sale directa y alivia mucho.
+# Caso: implantar inicio único en 60 aplicaciones
+Inventario por protocolo: 25 aceptan SAML u OIDC, 20 LDAP, 15 propias. Orden: doble factor y nuevas aplicaciones, luego las 25, después **proxy de autenticación** para antiguas, y retirar o reescribir las que queden. Alta disponibilidad del proveedor de identidad en dos sedes: si cae, cae todo. Comunicación y soporte reforzado las dos primeras semanas. Indicadores: aplicaciones integradas, llamadas por contraseñas, cuentas huérfanas (objetivo cero), porcentaje con factor resistente a *phishing*.
+> ID token para la aplicación; token de acceso para la API.
+> Cl@ve: niveles bajo, sustancial y alto.
+> Al cambiar de puesto, también se quitan permisos.
+> El proveedor de identidad necesita alta disponibilidad.

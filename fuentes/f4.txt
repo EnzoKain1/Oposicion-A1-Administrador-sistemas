@@ -1,0 +1,359 @@
+@@ conv
+# Convenios: artículos 47 a 53 de la Ley 40/2015
+**Artículo 47**: acuerdos con efectos jurídicos para un **fin común**. No son convenios los protocolos generales ni instrumentos parecidos sin compromisos exigibles. Un convenio **no puede tener por objeto prestaciones propias de los contratos**: se aplicaría la ley de contratos según su verdadera naturaleza.
+Tipos: **interadministrativos**; **intradministrativos**, entre entidades de una misma Administración; entre Administración y **sujeto privado**; y los que no son tratado internacional con órganos de otros Estados.
+**Requisitos** (48): mejorar la eficiencia, eliminar duplicidades, ser **financieramente sostenibles**, y que la aportación no supere los gastos de ejecución. Si incluyen subvenciones, cumplen también la Ley 38/2003.
+**Contenido** (49): sujetos y capacidad; competencia; objeto y actuaciones; obligaciones económicas por anualidades; consecuencias del incumplimiento; **mecanismos de seguimiento**; régimen de modificación, que exige unanimidad salvo pacto; y **vigencia**: máximo **cuatro años**, prorrogables por otros **cuatro**.
+**Trámites** (50): **memoria justificativa** de necesidad, impacto económico y **carácter no contractual**. En la AGE: informe del servicio jurídico, y autorización de Hacienda en los casos previstos. Los convenios estatales se perfeccionan con el consentimiento, se inscriben en el **REOICO** en cinco días hábiles y se publican en el BOE.
+**Extinción** (51 y 52): cumplimiento o causa de resolución: fin del plazo, acuerdo unánime, incumplimiento (con **requerimiento** previo), decisión judicial u otra prevista. Se liquidan las aportaciones.
+**Remisión al Tribunal de Cuentas** (53): convenios cuyos compromisos económicos superen los **600.000 €**, en tres meses.
+# Encomienda y encargo: no confundir
+**Encomienda de gestión** (art. 11 de la Ley 40/2015): actividades **materiales o técnicas** entre órganos o entidades de derecho público, por eficacia o falta de medios. No puede tener por objeto prestaciones contractuales. No cede titularidad. Entre órganos de la misma Administración, según su norma o acuerdo; entre Administraciones distintas, mediante **convenio**, con salvedades. Se publica.
+**Encargo a medio propio** (arts. 32 y 33 de la Ley 9/2017): ejecución directa de prestaciones contractuales con compensación por **tarifas**. Requisitos:
+- **Control análogo** al que se ejerce sobre los propios servicios.
+- Más del **80 %** de su actividad para la entidad o entidades que lo controlan.
+- Si es ente de personificación jurídico-privada, **capital o patrimonio íntegramente público**.
+- Reconocimiento expreso en **estatutos**, con conformidad del poder adjudicador y verificación de medios.
+El medio propio puede contratar con terceros hasta el **50 %** de la cuantía, con excepciones. El límite no se aplica a los medios propios que prestan servicios informáticos a la Administración. **No puede** licitar en los contratos de quien lo controla; si nadie se presenta, sí se le puede encargar la prestación. En el Estado, los encargos de 12 millones de euros o más necesitan autorización del Consejo de Ministros.
+Ejemplos estatales: **TRAGSA**, ISDEFE e Ineco en sus ámbitos.
+# Subvenciones, de la planificación al reintegro
+**Concepto** (Ley 38/2003, art. 2): disposición dineraria de una Administración a favor de personas públicas o privadas, **sin contraprestación directa**, sujeta a un objetivo, proyecto o comportamiento, y con fin de **utilidad pública o interés social**. Desde la **Ley 4/2026** quedan fuera de la ley las ayudas de emergencia social que gestionan los servicios sociales.
+Principios: publicidad, transparencia, concurrencia, objetividad, igualdad, eficacia y eficiencia. Antes: **Plan Estratégico de Subvenciones** y **bases reguladoras**.
+**Procedimiento**: convocatoria, instrucción, evaluación por órgano colegiado, propuesta provisional, audiencia, propuesta definitiva y resolución. Plazo máximo de **seis meses** desde la publicación; el silencio es **desestimatorio**.
+**Concesión directa**: previstas **nominativamente** en los presupuestos, impuestas por ley, o por razones de interés público, social, económico o humanitario.
+**Beneficiario**: cumplir, justificar, someterse a control, comunicar otras ayudas, estar al corriente con Hacienda y Seguridad Social, dar **publicidad** y conservar documentos. **Entidad colaboradora**: distribuye fondos o ayuda en la gestión.
+**Justificación**: cuenta justificativa, módulos o estados contables. **Subcontratación**: solo si la normativa de la ayuda la permite, hasta el porcentaje que fije; si no fija ninguno, el **50 %**.
+**Reintegro**: por falsedad, incumplimiento, falta de justificación u obstrucción. Con **intereses de demora**. Prescribe a los **cuatro años**. Infracciones leves, graves y muy graves; prescriben también a los cuatro años.
+Ejercicio: ayuda de 20.000 € para un proyecto de 40.000 €. Se justifican 30.000. Si las bases aplican proporcionalidad, corresponde 20.000 × 30.000 / 40.000 = **15.000** y se reintegran **5.000**, más intereses si se pagó por anticipado.
+# Colaboración público-privada
+El contrato específico de colaboración público-privada **desapareció** con la Ley 9/2017. Hoy se usan **concesiones de obra y de servicios**, donde el concesionario asume el **riesgo operacional**: puede no recuperar la inversión en condiciones normales. También sociedades de economía mixta, patrocinio, mecenazgo y compra pública de innovación.
+**Riesgo operacional**: de **demanda** (menos usuarios) o de **suministro** (disponibilidad o calidad). Si la Administración garantiza ingresos y elimina el riesgo, no hay concesión, sino servicios u obra.
+Contabilidad: en **SEC 2010**, quien asume la mayoría de los riesgos y beneficios registra el activo. Afecta al déficit.
+Ventajas: capital, experiencia, innovación. Riesgos: coste financiero mayor, rigidez, asimetría de información, rescate. Remedios: indicadores medibles, reparto claro de riesgos, transparencia y plan de **reversión**.
+# Elegir figura
+- Universidad y ministerio investigan juntos y comparten resultados: **convenio**.
+- Ministerio paga a una universidad por un curso concreto a precio de mercado: **contrato**.
+- Un organismo pide a otro que digitalice expedientes sin pagar más que gastos: **encomienda**.
+- Organismo ordena a su sociedad instrumental desarrollar una aplicación con tarifas: **encargo**.
+- Ayuda a asociaciones para alfabetización digital, por convocatoria: **subvención**.
+- Empresa construye y explota una red y cobra a usuarios: **concesión**.
+> Convenio: cuatro años más cuatro.
+> Encargo: control análogo y 80 % de actividad.
+> Subvención: sin contraprestación directa.
+> Concesión: el riesgo operacional pasa al concesionario.
+> Más de 600.000 €: remisión al Tribunal de Cuentas.
+@@ eco
+# Constitución económica
+- **Artículo 38**: libertad de empresa en la **economía de mercado**. **33**: propiedad privada, con función social. **128**: toda la riqueza está subordinada al interés general; se reconoce la **iniciativa pública** y pueden reservarse servicios esenciales por ley. **129**: participación y cooperativas. **130**: modernización de todos los sectores. **131**: planificación. **40**: progreso y pleno empleo. **135**: estabilidad.
+Es un modelo **mixto**: mercado con intervención pública y Estado social.
+# Del Plan de Estabilización a hoy
+- **1959**: Plan de Estabilización, fin de la autarquía. **1964-1975**: planes de desarrollo. **1977**: Pactos de la Moncloa frente a la inflación.
+- **1986**: entrada en la Comunidad Europea. **1999**: euro como moneda de cuenta; **2002**, billetes. **2008-2013**: crisis financiera e inmobiliaria. **2020**: pandemia, con una caída del PIB sin precedentes en tiempos de paz. **2021-2026**: Plan de Recuperación.
+Rasgos actuales: economía terciarizada, **tejido de pymes y microempresas**, peso del turismo, avance de las renovables, exportación creciente de servicios no turísticos, paro superior a la media europea, productividad moderada, deuda pública alta y diferencias territoriales.
+# Contabilidad nacional en tres caminos
+El PIB da lo mismo por tres vías:
+- **Oferta**: suma de valores añadidos brutos más impuestos netos sobre productos.
+- **Demanda**: consumo + inversión + gasto público + exportaciones − importaciones.
+- **Rentas**: remuneración de asalariados + excedente bruto y rentas mixtas + impuestos netos sobre producción e importaciones.
+Ejercicio: consumo 600, inversión 220, gasto público 230, exportaciones 380, importaciones 360. PIB = 600 + 220 + 230 + 380 − 360 = **1.070**.
+**Nominal**: a precios corrientes. **Real**: descuenta precios. **Deflactor** = nominal / real × 100. Si el nominal crece un 5 % y los precios un 3 %, el real crece cerca del **1,9 %**: 1,05 / 1,03.
+**PIB per cápita**: PIB entre población. **Paridad de poder adquisitivo**: corrige diferencias de precios entre países.
+# Sector primario
+Agricultura, ganadería, pesca y silvicultura. Entre el 2 y el 3 % del valor añadido, con más peso en exportación y en territorio. Fortalezas: **aceite de oliva**, hortofrutícola, porcino, vino. Problemas: agua, relevo generacional, costes, tamaño de las explotaciones y precios en origen.
+Instrumentos: **Política Agrícola Común** 2023-2027 (pagos directos, **ecorregímenes**, desarrollo rural), Política Pesquera Común con **totales admisibles de capturas**, y la **Ley 12/2013** de la cadena alimentaria, que prohíbe comprar por debajo del coste efectivo de producción.
+Digitalización: sensores, riego de precisión, satélite, cuaderno digital de explotación, trazabilidad.
+# Sector industrial y energía
+Manufacturas en torno al **11-12 %** del PIB, lejos del objetivo europeo orientativo del 20 %. Ramas: **automoción**, agroalimentaria, química y farmacéutica, metalurgia, maquinaria. España es uno de los primeros fabricantes europeos de vehículos.
+Retos: tamaño, I+D, electrificación, precio de la energía, semiconductores y autonomía estratégica. Instrumentos: **PERTE**, incentivos regionales, CDTI, ley de industria.
+**Energía**: renovables por encima de la mitad de la generación eléctrica. Marcos: **PNIEC**, Ley 7/2021 de cambio climático, neutralidad en **2050**. Agentes: **OMIE** (mercado diario), **Red Eléctrica** (operador del sistema), **Enagás** (gas), **CNMC** (regulador). El apagón del **28 de abril de 2025** puso en primer plano el control de tensión y la resiliencia.
+**Construcción**: sector cíclico, muy ligado al crédito y a la vivienda.
+# Servicios
+Cerca de **tres cuartas partes** del valor añadido. **Turismo**, alrededor del 12-13 % del PIB, con estacionalidad y presión sobre vivienda y recursos. Comercio, transporte y logística, finanzas, educación, sanidad y servicios a empresas. Las **TIC** exportan servicios y piden perfiles escasos.
+**De mercado** y **no de mercado**: estos se valoran por su coste, porque no tienen precio de venta. Es importante al medir productividad pública.
+# Comercio exterior y competitividad
+**Balanza de pagos**: cuenta **corriente** (bienes, servicios, rentas), cuenta de **capital** y cuenta **financiera**. España suele tener déficit de bienes y superávit de servicios, y saldo corriente positivo desde 2012.
+**Tasa de cobertura** = exportaciones / importaciones × 100. Con 380 y 400: **95 %**.
+Unos **dos tercios** de las exportaciones de bienes van a la Unión Europea. Riesgos: aranceles, concentración, energía, tipos de cambio.
+Apoyo: **ICEX** España Exportación e Inversiones, oficinas económicas y comerciales, **COFIDES**, **CESCE** (seguro de crédito), líneas ICO y **FIEM**. La política comercial es competencia **exclusiva** de la Unión; en la OMC negocia la Comisión.
+Formas de internacionalizarse: exportar, licenciar, franquicia, alianza y **filial**. A más control, más inversión y riesgo.
+# Agenda 2030
+Resolución de la ONU de **septiembre de 2015**: **17 objetivos** y **169 metas**. Cinco esferas: personas, planeta, prosperidad, paz y alianzas. En España, **Estrategia de Desarrollo Sostenible 2030**, Consejo de Desarrollo Sostenible, y exámenes voluntarios ante Naciones Unidas.
+Aplicación TI: comprar equipos eficientes (12 y 13), accesibilidad (10), brecha digital (4 y 5), reutilización de datos (16), y centros de datos con menor PUE (7 y 9).
+> PIB por demanda: C + I + G + X − M.
+> Real es nominal sin precios.
+> Cobertura: exportaciones entre importaciones.
+> La política comercial es exclusiva de la Unión.
+> 17 objetivos y 169 metas.
+@@ demo
+# Población: cómo se mide
+Fuentes: **Padrón continuo**, **Censo anual** elaborado con registros, **Estadística Continua de Población**, movimiento natural y migraciones. **INE** produce; Eurostat armoniza.
+- **Tasa bruta de natalidad**: nacimientos / población media × 1.000. **Mortalidad**: igual con defunciones.
+- **Indicador coyuntural de fecundidad**: España ronda **1,1** hijos por mujer; el reemplazo está en **2,1**.
+- **Esperanza de vida**: supera los **83 años**, de las más altas del mundo.
+- **Índice de envejecimiento**: mayores de 64 / menores de 16 × 100. **Tasa de dependencia**: menores de 16 y mayores de 64 / población de 16 a 64 × 100.
+Ejercicio: 7 millones de menores de 16, 10 de mayores de 64 y 32 de 16 a 64. Envejecimiento: 10 / 7 × 100 = **143**. Dependencia: 17 / 32 × 100 = **53 %**.
+Dinámica: saldo **vegetativo negativo** desde hace años; la población crece por la **inmigración** y ronda los **49-50 millones**. Pirámide en forma de bulbo, con base estrecha. Concentración en Madrid y litoral, **despoblación** interior.
+Consecuencias: pensiones, sanidad, cuidados, vivienda, escuelas, servicios rurales y relevo en la propia Administración.
+# Estructura social
+**Clases y ocupaciones**, renta, educación y origen determinan oportunidades. Medidas de desigualdad: **índice de Gini**, de 0 (igualdad) a 1 o 100 (concentración total); **S80/S20**, renta del 20 % más rico entre la del 20 % más pobre. **AROPE**: riesgo de pobreza o exclusión; combina pobreza relativa (menos del **60 %** de la mediana), carencia material y baja intensidad de empleo.
+Hogares: aumentan los **unipersonales** y los monoparentales, la mayoría encabezados por mujeres. El **ingreso mínimo vital** (Ley 19/2021) protege a hogares vulnerables y lo gestiona el INSS. El **Real Decreto-ley 35/2026** crea el **título de familia monoparental**, con categoría general y especial, y acerca su protección a la de las familias numerosas; los beneficios pueden pedirse desde el **1 de enero de 2027**.
+# Mercado de trabajo: medir
+**EPA**: encuesta **trimestral** a unos 65.000 hogares. **Tasa de actividad** = activos / población de 16 y más. **Empleo** = ocupados / población de 16 y más. **Paro** = parados / **activos**.
+Ejercicio: 42 millones de 16 y más, 24,7 activos y 22,2 ocupados. Actividad: **58,8 %**. Empleo: **52,9 %**. Parados: 2,5; paro: 2,5 / 24,7 = **10,1 %**.
+Dato real, tercer trimestre de 2026: 25,44 millones de activos, 22,85 de ocupados y 2,59 de parados. Tasa de actividad, **59,52 %**; tasa de paro, **10,18 %**. Cambia cada trimestre: cita siempre la fecha.
+Trampa: si personas desanimadas dejan de buscar, baja la tasa de paro sin que haya más empleo.
+Rasgos: paro estructural y juvenil altos en comparación con Europa, estacionalidad, segmentación, brecha de género, vacantes sin cubrir en tecnología, cuidados y construcción.
+# Contratos y reforma de 2021
+El **Real Decreto-ley 32/2021** hizo del contrato **indefinido** la regla y eliminó el de obra o servicio.
+- **Temporal por circunstancias de la producción**: hasta seis meses, ampliable a un año por convenio; o **90 días** al año no continuados en campañas previsibles.
+- **Por sustitución** de persona trabajadora.
+- **Formativos**: en **alternancia** y para la obtención de **práctica profesional**.
+- **Fijo-discontinuo**: trabajos estacionales o intermitentes.
+**Encadenamiento**: 18 meses en un periodo de 24 convierten en fijo. **ERTE** y mecanismo **RED**: ajustar horas en vez de despedir.
+En noviembre de 2026, el **Real Decreto-ley 39/2026** cambió, entre otras cosas, el periodo de prueba y la transparencia salarial. El **periodo de prueba** queda en **seis meses** como máximo para técnicos titulados y **dos meses** para el resto (**tres** en empresas de menos de 25 personas). En contratos temporales de seis meses o más, **un mes**; si duran menos, se reduce en proporción.
+Sus cambios en **transparencia retributiva**, que incorporan la Directiva (UE) 2023/970, son:
+- **Ofertas de empleo**: deben indicar la retribución inicial. No se puede preguntar por el historial de sueldos. También se aplica al empleo público, según su propia normativa.
+- **Derecho individual de información**: respuesta por escrito, en **dos meses** como máximo, sobre el sueldo propio y las medias por sexo de quienes hacen el mismo trabajo o uno de igual valor.
+- **Justificación en el registro**: con **50** o más personas, si la diferencia entre sexos llega al **25 %**; con **100** o más, basta el **5 %**.
+- **Prescripción**: **tres años** para reclamar por discriminación retributiva, desde que cesa.
+- Son nulas las cláusulas que prohíben revelar la retribución propia.
+# Políticas de empleo
+**Activas**: orientación, formación, incentivos a la contratación, emprendimiento. **Pasivas**: prestación y subsidio por desempleo.
+**Ley 3/2023, de Empleo**: prevé transformar el SEPE en **Agencia Española de Empleo**, por real decreto, define la **empleabilidad** e **intermediación**, y fija colectivos de atención prioritaria. **Sistema Nacional de Empleo**: SEPE y servicios autonómicos. Las comunidades gestionan las políticas activas; las prestaciones las gestiona el Estado.
+Instrumentos: Estrategia Española de Apoyo Activo al Empleo, **Garantía Juvenil**, **EURES** (movilidad europea), Fondo Social Europeo Plus.
+**Prestación contributiva**: exige cotizar al menos **360 días** en los seis años anteriores; duración de 120 a 720 días; **70 %** de la base reguladora los primeros 180 días y **60 %** después, según la redacción vigente desde 2023.
+# Igualdad en el empleo
+**Brecha salarial**: diferencia media de ganancia por hora. No ajustada compara a todos; **ajustada** descuenta sector, jornada o antigüedad. Causas: parcialidad, cuidados, segregación y **techo de cristal**.
+Instrumentos: **planes de igualdad** en empresas de **50 o más** personas, registro retributivo, auditoría retributiva, permisos iguales e intransferibles. **Directiva (UE) 2023/970** de transparencia retributiva.
+**Discapacidad**: cuota del **2 %** en empresas de 50 o más trabajadores; empresas para la inclusión laboral de personas con discapacidad, antes centros especiales de empleo; empleo con apoyo. **Dependencia**: Ley 39/2006, grados **I moderada, II severa y III gran dependencia**, y programa individual de atención. La **Ley 4/2026** reformó discapacidad y dependencia: resolución en **tres meses** como máximo (antes, seis), y asimilación automática del grado I a una discapacidad del **33 %** y de los grados II y III, al **65 %**.
+# Uso de estos datos en un proyecto TI
+Diseñar la cita previa de un servicio con un 30 % de usuarios mayores de 74 años: mantener canal telefónico y presencial, letra grande, recordatorios y representación. Medir abandono por edad, sin guardar más datos de los necesarios. Publicar resultados **agregados** para evitar identificar a personas en municipios pequeños.
+> Paro se divide entre activos, no entre población.
+> Reemplazo generacional: 2,1 hijos por mujer.
+> El crecimiento viene de la inmigración.
+> Activas orientan y forman; pasivas pagan.
+> Gini 0 es igualdad.
+@@ direc
+# Marco del directivo público
+**Directivo público profesional** (art. 13 TREBEP): funciones directivas profesionales, designación por **mérito, capacidad e idoneidad**, publicidad y concurrencia; evaluación por eficacia, eficiencia y resultados; sus condiciones **no son materia de negociación colectiva**.
+**Altos cargos**: **Ley 3/2015**. Idoneidad, dedicación exclusiva, declaración de actividades y bienes, abstención, y limitación durante los **dos años** posteriores al cese. Supervisa la **Oficina de Conflictos de Intereses**.
+**Papeles directivos de Mintzberg**: diez, en tres familias. **Interpersonales** (cabeza visible, líder, enlace), **informativos** (monitor, difusor, portavoz) y **de decisión** (emprendedor, gestor de anomalías, asignador de recursos, negociador).
+**Habilidades de Katz**: técnicas, humanas y conceptuales. Al ascender pesan más las **conceptuales**; las humanas importan en todos los niveles.
+# Planificar y decidir
+**Misión** (para qué existimos), **visión** (adónde vamos), **valores**. **Estratégico** (tres a cinco años), **táctico** (un año) y **operativo** (semanas).
+**Objetivos SMART**: específicos, medibles, alcanzables, relevantes y con plazo. Mal: «mejorar la atención». Bien: «bajar la espera media de 14 a 8 minutos antes del 30 de junio».
+**OKR**: objetivo cualitativo y de dos a cinco resultados clave medibles. **DAFO** describe; **CAME** decide: corregir debilidades, afrontar amenazas, mantener fortalezas y explotar oportunidades. **PESTEL**: factores del entorno.
+**Decidir**: definir el problema, criterios, alternativas, elegir, ejecutar y revisar. **Racionalidad limitada**, de Simon: se busca una opción **satisfactoria**, no la óptima.
+Sesgos: **confirmación**, **anclaje** al primer dato, **disponibilidad**, **coste hundido**, **pensamiento de grupo**. Remedio: asignar a alguien la crítica y comparar con datos externos.
+**Matriz de Eisenhower**: urgente e importante, hacer; importante no urgente, **planificar**; urgente no importante, delegar; ni una ni otra, eliminar. **Pareto**: pocas causas explican la mayoría de los efectos.
+# Teorías que se preguntan
+- **Taylor**, tiempos y métodos. **Fayol**, catorce principios y funciones: planificar, organizar, dirigir, coordinar y controlar. **Weber**, burocracia. **Mayo**, relaciones humanas en Hawthorne.
+- **Maslow**: fisiológicas, seguridad, sociales, estima, autorrealización. **Herzberg**: **higiénicos** (sueldo, condiciones) evitan insatisfacción; **motivadores** (logro, reconocimiento) motivan. **McGregor**: teoría **X**, control; **Y**, confianza. **McClelland**: logro, afiliación y poder. **Vroom**: expectativa × instrumentalidad × valencia. **Adams**: equidad. **Locke**: metas.
+En la expectativa de Vroom los factores se **multiplican**: si uno es cero, no hay motivación.
+# Liderazgo situacional con ejemplo
+Hersey y Blanchard: **dirigir**, **persuadir**, **participar**, **delegar**, según competencia y compromiso.
+- Recién llegada con ganas y sin experiencia: **dirigir**. Con algo de experiencia y desánimo: **persuadir** o guiar. Competente e insegura: **participar** o apoyar. Experta y comprometida: **delegar**.
+**Rejilla de Blake y Mouton**: interés por personas y por producción. **Kurt Lewin**: autocrático, democrático y laissez-faire. **Goleman**: inteligencia emocional: autoconciencia, autorregulación, motivación, empatía y habilidades sociales.
+**Poder**, French y Raven: legítimo, de recompensa, coercitivo, **experto** y de referencia.
+# Conflicto y negociación
+**Thomas y Kilmann**: **competir**, **colaborar**, **ceder**, **evitar** y **compromiso**. No hay uno bueno siempre: en una emergencia, competir; si importa la relación y el asunto, colaborar; si el asunto es trivial, evitar.
+**Método de Harvard**: separar personas de problema; centrarse en **intereses**, no en posiciones; inventar opciones; usar **criterios objetivos**. **BATNA** o MAAN: tu mejor alternativa si no hay acuerdo; marca hasta dónde ceder.
+Ejemplo: desarrollo exige publicar el viernes; seguridad, retrasar dos semanas. **Posiciones** opuestas. **Intereses**: cumplir una fecha legal y no publicar fallos críticos. Opción: publicar el trámite obligatorio, corregir lo crítico, dejar lo secundario tras una marca de función y fijar fecha.
+**Distributiva**: reparto de una cantidad fija. **Integradora**: crear valor. **Mediación**: ayuda sin decidir. **Arbitraje**: el tercero decide.
+# Equipos y personas
+**Tuckman**: formación, tormenta, normas, desempeño y disolución. El conflicto inicial es normal; exige reglas claras. **Belbin**: nueve roles; un equipo de perfiles idénticos falla.
+**Reuniones**: propósito, orden del día, quien decide, tiempo y acta con responsables y fechas. Si solo se informa, basta un documento.
+**Delegar**: resultado esperado, límites, recursos, seguimiento. Se delega la **autoridad**; la **responsabilidad** ante el superior se mantiene.
+**Retroalimentación**: situación, conducta e impacto. «En la reunión de ayer interrumpiste tres veces; el equipo dejó de participar».
+**Evaluación del desempeño** (art. 20 TREBEP): criterios previos, objetivos, sin discriminación. Errores: **halo**, tendencia central, recencia, indulgencia.
+# Gestionar el cambio
+**Lewin**: descongelar, cambiar y recongelar. **Kotter**, ocho pasos: urgencia, coalición, visión, comunicación, quitar obstáculos, **victorias tempranas**, consolidar y anclar en la cultura. **ADKAR**: conciencia, deseo, conocimiento, habilidad y refuerzo.
+Resistencia: falta de información, pérdida de control, exceso de trabajo, mala experiencia. No siempre es mala voluntad: puede señalar un **riesgo real**.
+Caso: se sustituye la aplicación de expedientes. Personas usuarias en el diseño, piloto en una unidad, formación en la semana previa, apoyo presencial en el arranque, medición de incidencias y retirada del sistema viejo con fecha conocida.
+> Se delega autoridad, no responsabilidad última.
+> Intereses, no posiciones.
+> Higiénicos evitan malestar; motivadores motivan.
+> Simon: racionalidad limitada.
+> DAFO describe; CAME decide.
+@@ calid
+# Burocracia: virtudes y disfunciones
+Weber describió un **tipo ideal**: normas escritas, jerarquía, división del trabajo, mérito, impersonalidad, expediente y dedicación. Aporta igualdad y previsibilidad.
+**Disfunciones**, de Merton y Crozier: **desplazamiento de fines** (la norma se vuelve objetivo), rigidez, papeleo, evitación de decisiones, círculo vicioso de control. **Parkinson**: el trabajo se expande hasta llenar el tiempo disponible.
+La solución no es suprimir garantías, sino distinguir las que protegen derechos de las cargas **inútiles**.
+# Tres modelos de gestión pública
+- **Administración tradicional**: legalidad, procedimiento, administrado.
+- **Nueva gestión pública**, desde los años ochenta: eficiencia, resultados, competencia, **cliente**, agencias. Críticas: fragmentación, valores de mercado, equidad.
+- **Gobernanza**: redes, participación, transparencia, **ciudadano corresponsable**, valor público.
+**Valor público**, de Moore: resultado valioso, legitimidad y **capacidad** operativa; el triángulo falla si falta un vértice.
+**Libro Blanco de la Gobernanza Europea** (2001): apertura, participación, responsabilidad, eficacia y coherencia. **Buena administración**: artículo 41 de la Carta de Derechos Fundamentales de la Unión.
+**Gobierno abierto**: transparencia, participación y colaboración. España pertenece a la **Alianza para el Gobierno Abierto** desde 2011 y aprueba planes de acción.
+# Marco de calidad de la AGE
+**Real Decreto 951/2005**, seis programas:
+- Análisis de la **demanda** y evaluación de la **satisfacción**.
+- **Cartas de servicios**.
+- **Quejas y sugerencias**.
+- **Evaluación** de la calidad de las organizaciones.
+- **Reconocimiento**: certificación y premios.
+- **Observatorio** de la Calidad de los Servicios Públicos.
+**Instituto para la Evaluación de Políticas Públicas** y, por la **Ley 27/2022**, institucionalización de la evaluación en la AGE y creación prevista de una **agencia estatal**.
+# EFQM, CAF, ISO 9001 e ISO 9004
+**EFQM 2020 y su revisión 2025**: siete criterios en tres bloques. **Dirección**: propósito, visión y estrategia; cultura y liderazgo. **Ejecución**: implicar a grupos de interés; crear valor sostenible; gestionar funcionamiento y transformación. **Resultados**: percepción de grupos de interés; rendimiento estratégico y operativo. Lógica de evaluación **REDER**: resultados, enfoque, despliegue, evaluación, revisión y refinamiento.
+**CAF 2020**: nueve criterios; cinco **agentes** (liderazgo, estrategia, personas, alianzas y recursos, procesos) y cuatro de **resultados** (ciudadanos, personas, responsabilidad social, rendimiento clave). Gratuito y europeo.
+**ISO 9001**: requisitos, certificable. Edición vigente: **2026** (16 de septiembre), que sustituye a la de 2015; los certificados antiguos valen hasta el 30 de septiembre de 2029. Contexto, liderazgo, planificación con **riesgos**, apoyo, operación, evaluación y mejora. Siete principios: enfoque al cliente, liderazgo, compromiso de las personas, enfoque a procesos, mejora, decisiones basadas en evidencia y gestión de relaciones.
+**ISO 9004:2018**: orientación para el **éxito sostenido** con herramienta de autoevaluación en niveles de madurez; **no se certifica**. **ISO 9000**: vocabulario. **ISO 19011**: directrices de auditoría. **ISO/IEC 20000-1**: servicios de TI, certificable.
+Regla: ¿quieres **certificado**? ISO 9001. ¿Diagnóstico amplio para mejorar? EFQM o CAF. ¿Ir más allá del cumplimiento? ISO 9004.
+# Medir la calidad percibida
+**SERVQUAL**: diferencia entre expectativas y percepciones en cinco dimensiones: **tangibles, fiabilidad, capacidad de respuesta, seguridad y empatía**. **SERVPERF**: mide solo percepciones.
+**NPS** = promotores (9 y 10) − detractores (0 a 6). Con 50 % y 20 %: **30**. En servicios públicos sin alternativa conviene acompañarlo de facilidad de uso y resolución.
+Muestra: para estimar una proporción con error del 5 % y confianza del 95 % en población grande hacen falta unas **385** respuestas válidas. Si solo contestan los descontentos, aumentar el número no quita el **sesgo**.
+# Herramientas de mejora
+Siete básicas: **hoja de recogida**, **histograma**, **Pareto**, **causa-efecto** (Ishikawa), **dispersión**, **estratificación** y **gráfico de control**.
+- **Gráfico de control**: límites a tres desviaciones; un punto fuera indica **causa especial**. Los límites no son los objetivos.
+- **Cinco porqués**: llegar a la causa raíz. **5S**: clasificar, ordenar, limpiar, estandarizar y disciplina. **AMFE**: gravedad × ocurrencia × detección.
+- **Lean**: eliminar **desperdicio**: esperas, transporte, exceso de proceso, inventario, movimiento, defectos, sobreproducción y talento sin usar. **Seis Sigma**: reducir variación; DMAIC: definir, medir, analizar, mejorar y controlar.
+Ejercicio AMFE: fallo con gravedad 8, ocurrencia 3 y detección 5: NPR = **120**. Otro con 6, 6 y 2: **72**. Se ataca antes el primero, y siempre se revisa una gravedad alta aunque el número sea bajo.
+# Calidad en un centro de sistemas
+Un indicador por dimensión: **disponibilidad** del servicio, **tiempo de resolución**, incidencias reabiertas, cambios fallidos, satisfacción y accesibilidad. Encadena con procesos: si el 40 % de incidencias son contraseñas olvidadas, la mejora no es contratar soporte, sino **autoservicio** de recuperación segura.
+Simplificar: suprimir documentos que ya tiene la Administración, usar datos intermediados, declaración responsable, silencio positivo cuando proceda, y **medir la carga** con el Modelo de Costes Estándar: precio × tiempo × frecuencia × población.
+> ISO 9001 certifica; ISO 9004 orienta.
+> CAF: cinco agentes y cuatro resultados.
+> SERVQUAL compara expectativa y percepción.
+> El gráfico de control distingue causa común y especial.
+> Valor público: valor, legitimidad y capacidad.
+@@ mercado
+# Unidad de mercado: ley y sentencias
+**Ley 20/2013**, de Garantía de la Unidad de Mercado (LGUM), reformada por la **Ley 18/2022**. Base: artículo **139.2 CE**. Finalidad: que las condiciones de acceso y ejercicio de actividades económicas no fragmenten el mercado nacional.
+Principios: **no discriminación** (3), **cooperación y confianza mutua** (4), **necesidad y proporcionalidad** (5), **simplificación de cargas** (7) y **transparencia** (8).
+La **STC 79/2017** anuló el principio de **eficacia nacional** en su formulación general y la suspensión automática. La reforma de 2022 reforzó la cooperación y precisó las razones que justifican límites.
+**Medios de intervención** (17): **autorización**, solo si concurren razones de orden público, seguridad, salud pública, medio ambiente, escasez de recursos o cuando lo exija el derecho europeo; **declaración responsable**; **comunicación**; o ninguna.
+**Vías de protección**:
+- **Artículo 26**: reclamación ante la **Secretaría para la Unidad de Mercado**, en un mes, alternativa a los recursos.
+- **Artículo 28**: información sobre obstáculos, sin plazo.
+- **Artículo 27**: la **CNMC** puede impugnar ante la **Audiencia Nacional**.
+Caso: un ayuntamiento exige local en el municipio para dar clases a domicilio. Discrimina por **establecimiento**: vulnera los artículos 3 y 18.
+# Servicios y Directiva 2006/123/CE
+**Ley 17/2009**: libre acceso a actividades de servicios; el régimen de autorización es **excepcional** y debe ser **no discriminatorio, necesario y proporcionado**. **Ley 25/2009**, llamada ómnibus: adapta muchas leyes. **Ventanilla única**: hacer los trámites a distancia por un punto. Excluidos: financieros, transporte, sanidad, juego, seguridad privada y otros.
+**Ley 12/2012**: elimina licencias previas para comercios de hasta **750 m²** en actividades del anexo.
+# Declaración responsable y comunicación
+Artículo **69** de la Ley 39/2015. Permiten empezar **desde el día de su presentación**, sin perjuicio de comprobación, control e inspección. La inexactitud, falsedad u omisión de carácter **esencial** impide continuar desde que se conoce, con posible responsabilidad penal, civil o administrativa.
+La Administración pasa del control **previo** al control **posterior**: necesita planificar inspecciones por riesgo y cruzar datos.
+# Crear una empresa: formas y trámites
+- **Empresario individual**: sin capital mínimo, responsabilidad con todo su patrimonio. **Emprendedor de responsabilidad limitada**: protege la vivienda habitual en ciertas condiciones.
+- **Sociedad limitada**: capital mínimo de **1 €** desde la Ley 18/2022; hasta llegar a 3.000, debe destinar a reserva legal al menos el 20 % del beneficio y los socios responden de la diferencia en caso de liquidación.
+- **Sociedad anónima**: **60.000 €**, con al menos el 25 % desembolsado. **Cooperativa** y **sociedad laboral**.
+Trámites: certificación de denominación, estatutos, escritura, NIF, **Registro Mercantil**, alta censal, Seguridad Social y licencias o declaración responsable. Con **CIRCE** y **DUE**, por medios electrónicos, en plazos breves con estatutos tipo.
+# Empresas emergentes
+**Ley 28/2022**: nueva creación o menos de **cinco años** (siete en biotecnología, energía, industria y otros sectores estratégicos), sede y mayoría de plantilla en España, **innovadora**, no cotizada, sin reparto de dividendos y no surgida de operaciones societarias. Facturación anual por debajo del límite legal de **10 millones**.
+Ventajas: tipo reducido del **15 %** en el impuesto de sociedades el primer ejercicio con base positiva y los tres siguientes, aplazamientos, deducción por inversión, tratamiento de **opciones sobre acciones**, y visado para **teletrabajo internacional**. **ENISA** certifica.
+# Financiación por fases
+Fondos propios y allegados; **ángeles inversores**; **capital semilla**; **capital riesgo** en series; deuda; salida por venta o bolsa. **Financiación participativa**: Reglamento (UE) 2020/1503.
+Pública: **ENISA** (préstamos participativos), **CDTI** (I+D+i), **ICO** (líneas), SEPIDES, fondos europeos, Consejo Europeo de Innovación.
+**Préstamo participativo**: interés variable según evolución de la empresa; se considera patrimonio neto a ciertos efectos mercantiles y cobra **después** de los acreedores comunes.
+**Morosidad**: Ley 3/2004. Pago entre empresas: **30 días**, ampliables por pacto hasta **60**. La Ley 18/2022 impulsa la **factura electrónica** entre empresas.
+Ejercicio: caja de 180.000 € y consumo neto mensual de 15.000. Autonomía: **12 meses**. Si ingresa 5.000 más al mes, 180.000 / 10.000 = **18**.
+# La Administración como motor
+- Datos abiertos, compra pública innovadora, entornos de prueba (**Ley 7/2020** para el sector financiero), propiedad industrial (**OEPM**), oficinas Acelera Pyme.
+- **Regulación inteligente**: evaluar impacto en competencia y pymes; «**pensar primero a pequeña escala**»; evaluación posterior.
+- Error común: pedir el mismo documento en cada convocatoria. Solución: interoperabilidad y verificación automática.
+> Límite: necesidad, proporcionalidad y no discriminación.
+> Declaración responsable: se empieza ya y se comprueba después.
+> Sociedad limitada desde 1 €.
+> Empresa emergente: la certifica ENISA.
+> CNMC impugna ante la Audiencia Nacional.
+@@ si
+# Teoría general de sistemas aplicada
+Un **sistema** es un conjunto de elementos relacionados con un fin. Tiene **entradas, proceso, salidas, retroalimentación, límites y entorno**. **Abierto**: intercambia con el entorno; las organizaciones lo son.
+- **Sinergia**: el todo supera a la suma. **Entropía**: tendencia al desorden. **Homeostasis**: equilibrio mediante ajustes. **Equifinalidad**: se llega al mismo fin por caminos distintos. **Subsistema y suprasistema**.
+- **Ley de la variedad requerida**, de Ashby: el control debe tener al menos tanta variedad como lo controlado. Un formulario rígido no puede atender casos muy diversos.
+**Sistema de información**: personas, datos, procesos, tecnología y normas que recogen, tratan, almacenan y distribuyen información para una organización. El **sistema informático** es solo su parte automatizada.
+# Clases de sistemas con ejemplo público
+- **TPS**, transacciones: registro de entrada, nómina.
+- **MIS**, información de gestión: informe mensual de expedientes por unidad.
+- **DSS**, apoyo a la decisión: simular el efecto de cambiar un umbral de renta.
+- **EIS** o ESS, dirección: cuadro de mando del subsecretario.
+- **OAS**, ofimática; **KWS**, trabajo del conocimiento; **ES**, sistemas expertos; **ERP, CRM, SCM**, integrados.
+Decisiones **estructuradas** (regla fija), **semiestructuradas** y **no estructuradas**. Una TPS resuelve las primeras; un DSS ayuda en las segundas; las terceras necesitan sobre todo criterio.
+# Información: calidad y valor
+Dimensiones: **exactitud, completitud, consistencia, actualidad, unicidad, validez, accesibilidad, relevancia y trazabilidad**.
+Medir: en 10.000 registros hay 400 sin código postal y 150 duplicados. Completitud del campo: **96 %**. Unicidad: **98,5 %**.
+Coste de la mala calidad, regla **1-10-100**: prevenir cuesta 1, corregir 10 y sufrir el fallo 100. Es una orientación, no una ley.
+**Valor de la información perfecta**: diferencia entre decidir sabiendo y sin saber. Ejemplo: proyecto con 60 % de ganar 100 y 40 % de perder 80. Sin información: 0,6 × 100 − 0,4 × 80 = **28**. Con información perfecta: solo se hace si sale bien, 0,6 × 100 = **60**. Vale como máximo **32**.
+# Teoría de la información
+**Entropía**: H = − Σ p log₂ p. Moneda equilibrada: **1 bit**. Dado de ocho caras: **3 bits**. Si un suceso es seguro, **0**.
+Ejercicio: cuatro símbolos con probabilidades 1/2, 1/4, 1/8 y 1/8. H = 0,5 + 0,5 + 0,375 + 0,375 = **1,75 bits**. Un código fijo usa 2 bits; uno de **Huffman** (0, 10, 110, 111) alcanza 1,75.
+**Capacidad de Shannon**: C = B log₂(1 + S/N). Con 3.000 Hz y S/N de 1.000 (30 dB): 3.000 × 9,97 ≈ **29,9 kb/s**.
+**Redundancia** útil: detectar y corregir errores. Un bit de paridad detecta un número **impar** de errores; un código con distancia mínima d detecta d − 1 y corrige ⌊(d − 1)/2⌋.
+# Dimensionar un sistema
+Pasos: **demanda** (usuarios, operaciones, crecimiento), **perfil** (pico y valle), **recurso por operación**, **capacidad con margen**, prueba y revisión.
+Ejercicio: 120.000 trámites al día, 20 % en la hora punta, 6 peticiones por trámite. 24.000 trámites/h × 6 = 144.000 peticiones/h = **40 por segundo**. Con un factor de pico de 3 dentro de la hora: **120 por segundo**.
+CPU: 50 ms por petición: 120 × 0,05 = **6 núcleos** ocupados. Con objetivo de uso del 60 %: **10 núcleos**. Con redundancia N+1 en nodos de 4 núcleos: 3 nodos dan 12; uno más, **4 nodos**.
+**Ley de Little**: L = λ × W. 120 peticiones/s y 0,25 s: **30** simultáneas.
+**Cola M/M/1**: tiempo de respuesta = S / (1 − U). Con S = 50 ms: al 50 %, 100 ms; al 80 %, **250**; al 90 %, **500**. Por eso no se planifica al 95 %.
+**Almacenamiento**: 120.000 × 2 MB × 250 días = **60 TB** al año; con dos copias, 180 TB. **Red**: 120 peticiones/s × 200 kB = 24 MB/s = **192 Mb/s**.
+**Amdahl**: con un 90 % paralelizable y 10 procesadores: 1 / (0,1 + 0,09) = **5,26**; el límite es 10.
+# Economía y ciclo
+**CAPEX** e **OPEX**; **TCO**. Punto de equilibrio nube frente a propio: propio 300.000 € iniciales y 5.000 al mes; nube 13.000 al mes. 300.000 / 8.000 = **37,5 meses**. Antes sale mejor la nube; después, lo propio, si la carga es estable.
+Costes ocultos: migración, formación, salida, paralelo, seguridad y personal.
+# La información en la Administración
+**Ciclo**: creación o captura, uso, difusión, conservación y eliminación. Rasgos: legalidad, **un solo aporte** del ciudadano, transparencia, protección de datos, patrimonio documental y reutilización.
+**Arquitectura de información**: modelo de datos corporativo, datos maestros, catálogo, flujos y responsables. Señales de mala arquitectura: tres listas distintas de municipios, hojas de cálculo como sistema oficial e informes que no cuadran.
+**Sociotécnico**: técnica y organización se diseñan juntas. Una aplicación perfecta con un procedimiento malo produce errores más deprisa.
+> El sistema informático es parte del sistema de información.
+> Entropía máxima con sucesos igual de probables.
+> Little: L = λW.
+> Al acercarse al 100 % de uso, la espera se dispara.
+> Informatizar un mal proceso lo hace malo y rápido.
+@@ gobtic
+# Gobernanza TIC de la AGE tras 2024
+**Real Decreto 1125/2024**: organización e instrumentos operativos para la Administración digital. Sustituye al RD 806/2014.
+Órganos: la comisión de estrategia de ámbito **interministerial** (CETIC), las **comisiones ministeriales** de administración digital, y las unidades TIC de cada ministerio y organismo. La **Agencia Estatal de Administración Digital** (AEAD) ejecuta y presta servicios comunes; sus estatutos se aprobaron por el **RD 1118/2024**. Desde junio de 2026 (RD 466/2026) tiene **cinco órganos directivos**: Administración Digital, Prestación de Infraestructuras y Operaciones, Ciberseguridad, Tecnologías Disruptivas e Integridad de los Datos, y Secretaría General.
+Instrumentos: estrategia TIC, planes departamentales de transformación digital, **medios y servicios comunes** de uso obligatorio, proyectos de interés prioritario e informes técnicos previos a la contratación.
+Pregunta típica: la AEAD **ejecuta**; la CETIC **decide** la estrategia; la comisión ministerial **coordina** el departamento.
+# Gobierno, gestión y operación
+- **Gobierno**: qué se decide, quién y para qué valor. Evaluar, dirigir y supervisar.
+- **Gestión**: planificar, construir, ejecutar y controlar.
+- **Operación**: que el servicio funcione cada día.
+**ISO/IEC 38500**, seis principios clásicos: responsabilidad, estrategia, adquisición, rendimiento, conformidad y comportamiento humano. La edición de 2024 los reorganiza y pone el **propósito** en el centro.
+**COBIT 2019**: 40 objetivos en cinco dominios: **EDM** (gobierno), **APO**, **BAI**, **DSS** y **MEA** (gestión). Cascada de metas: necesidades, metas empresariales, metas de alineamiento y objetivos.
+**Derechos de decisión**, de Weill y Ross: principios, arquitectura, infraestructura, necesidades de aplicaciones e inversión; con estilos como monarquía de negocio, monarquía TI, federal, duopolio, feudal y anarquía.
+# Alinear estrategia y tecnología
+**Modelo de Henderson y Venkatraman**: estrategia de negocio, estrategia TI, infraestructura organizativa e infraestructura TI; ajuste vertical e integración horizontal.
+**Cadena de valor**, de Porter: actividades primarias y de apoyo. **Cinco fuerzas** para el sector privado; en lo público interesa más el análisis de **partes interesadas**: poder e interés.
+**Matriz de McFarlan**: aplicaciones **estratégicas**, **operativas clave**, de **soporte** y **potenciales**. No se invierte igual: una de soporte se estandariza; una potencial se prueba con poco gasto.
+**Modelo de Nolan**: etapas de madurez del proceso de datos: iniciación, contagio, control, integración, administración de datos y madurez.
+# Plan de sistemas, paso a paso
+- **Situación**: inventario de aplicaciones, contratos, coste, riesgos, personal.
+- **Requisitos** de la estrategia del organismo y normativos.
+- **Modelo objetivo**: procesos, información, aplicaciones y tecnología.
+- **Brechas** y **proyectos**.
+- **Cartera** priorizada, **hoja de ruta**, recursos y gobierno.
+- **Seguimiento** y revisión anual.
+En **Métrica v3** es el proceso **PSI**, de PSI 1 a PSI 9, desde el inicio hasta la presentación y aprobación.
+Priorizar: 40 % valor público, 30 % obligación legal, 20 % riesgo de no hacerlo, 10 % facilidad.
+- Renovar cortafuegos sin soporte: 5, 8, 10, 7 → 2 + 2,4 + 2 + 0,7 = **7,1**.
+- App nueva de noticias: 4, 0, 1, 8 → 1,6 + 0 + 0,2 + 0,8 = **2,6**.
+- Notificación electrónica: 8, 10, 8, 5 → 3,2 + 3 + 1,6 + 0,5 = **8,3**.
+Orden: notificación, cortafuegos y app. Los proyectos legales con fecha pueden tratarse aparte, como obligatorios.
+# Cuadro de mando de una unidad TIC
+**Kaplan y Norton**: financiera, cliente, procesos internos, y aprendizaje y crecimiento. En lo público, la perspectiva del **ciudadano o misión** suele situarse arriba y la presupuestaria actúa como restricción.
+- Ciudadanía: trámites completados sin ayuda, satisfacción.
+- Procesos: cambios fallidos, tiempo de despliegue.
+- Aprendizaje: horas de formación, rotación.
+- Presupuesto: ejecución, porcentaje dedicado a mantener frente a **transformar**.
+**Mapa estratégico**: relaciones causa-efecto. Formación en pruebas, menos fallos, más trámites completados.
+**Adelantado**: cobertura de pruebas. **Retrasado**: incidencias en producción. Un cuadro con treinta indicadores no dirige nada.
+**Control**: comparar con el plan, analizar **desviación** y corregir. Desviación = real − previsto. Presupuesto 400.000 y gasto 440.000: **+10 %**. Hay que ver si se hizo más trabajo o costó más.
+# Organizar y dotar el centro
+Funciones: dirección, arquitectura, desarrollo, sistemas y redes, explotación, seguridad, soporte, proyectos y calidad. **Separación de tareas**: quien desarrolla no despliega sin control, y seguridad no depende de explotación.
+Estructuras: funcional, por producto, **matricial**. **Topologías de equipo**: alineado con flujo, plataforma, facilitador y subsistema complicado.
+**Subcontratar**: conservar dentro **arquitectura, seguridad, gestión de contratos y conocimiento del dominio**. Riesgos: dependencia, pérdida de control, cesión ilegal, fuga de datos. **ANS** con penalidades y plan de salida desde el primer día.
+**Perfiles**: ausencia de una persona clave como riesgo; documentación, rotación y formación.
+**Presupuesto**: capítulo 1 personal; 2, servicios, nube y mantenimiento; 6, equipos y desarrollos activables. **Imputación**: *showback* informa del coste a cada unidad; *chargeback* lo repercute. **FinOps**: control continuo del gasto en nube.
+# Gobernar la IA y los datos
+Inventario de sistemas de IA, clasificación por riesgo según el Reglamento (UE) 2024/1689, responsable, evaluación de impacto cuando corresponda, **supervisión humana**, registro de actividad y alfabetización del personal. **ISO/IEC 42001**: sistema de gestión de IA, certificable.
+Decidir no usar IA también es gobernar: si una regla sencilla resuelve el caso, es más barata y explicable.
+> Gobierno evalúa, dirige y supervisa; gestión ejecuta.
+> CETIC decide; AEAD ejecuta.
+> Lo estratégico no se subcontrata a ciegas.
+> Cuadro de mando: pocos indicadores y relacionados.
+> El plan se revisa cada año.

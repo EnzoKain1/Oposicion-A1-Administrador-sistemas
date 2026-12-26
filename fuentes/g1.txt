@@ -1,0 +1,399 @@
+@@ perif | Periféricos: conexión, impresión, almacenamiento, imagen y sonido
+# Qué es un periférico
+Un **periférico** es un dispositivo que comunica el ordenador con el exterior o le da servicio adicional. Se clasifican así:
+- **Entrada**: teclado, ratón, escáner, micrófono, cámara, lector de códigos, tableta digitalizadora.
+- **Salida**: monitor, impresora, altavoces, trazador (*plotter*), proyector.
+- **Entrada y salida**: pantalla táctil, auriculares con micrófono, multifunción, tarjeta de red.
+- **Almacenamiento**: discos, memorias USB, cintas, unidades ópticas.
+La CPU no habla directamente con el dispositivo, sino con su **controlador** o interfaz, que tiene registros de datos, estado y control. El **driver** es el programa que permite al sistema operativo manejarlo. No los confundas: el controlador es hardware y el driver, software.
+Tres técnicas de entrada y salida:
+- **Programada** (*polling*): la CPU pregunta una y otra vez. Sencilla y poco eficiente.
+- **Por interrupciones**: el dispositivo avisa cuando está listo.
+- **DMA**, acceso directo a memoria: un controlador mueve bloques entre el dispositivo y la memoria sin pasar por la CPU, que solo interviene al principio y al final.
+# Interfaces de conexión
+**USB**: conexión en caliente, alimentación por el propio cable, topología en **estrella escalonada** y hasta **127** dispositivos por controlador.
+- USB 1.1, 12 Mb/s. **USB 2.0**, 480 Mb/s. **USB 3.2 Gen 1**, 5 Gb/s; Gen 2, 10; Gen 2x2, 20. **USB4**, 40 Gb/s, y su versión 2, hasta 80 en simétrico.
+- Tipos de transferencia: **control**, **masiva** (*bulk*, discos), **interrupción** (ratón) e **isócrona** (audio y vídeo, sin reintentos).
+- **USB Power Delivery** 3.1 llega a **240 W**. **USB-C** es el conector reversible: puede llevar USB, vídeo o Thunderbolt, según el equipo.
+Internas: **SATA III**, 6 Gb/s; **SAS**, para servidores, hasta 24 Gb/s y dúplex completo; **PCI Express**, por carriles (x1, x4, x16), donde cada generación casi dobla a la anterior: PCIe 3.0, cerca de 1 GB/s por carril; 4.0, 2; 5.0, 4. **NVMe** es el protocolo de los SSD sobre PCIe; **M.2** es solo el formato físico y puede ser SATA o NVMe.
+Inalámbricas: **Bluetooth**, 2,4 GHz; **Wi-Fi Direct**; **NFC**, 13,56 MHz y unos centímetros; infrarrojos.
+Antiguas que aún se preguntan: **RS-232** (serie), paralelo **IEEE 1284** (impresoras), **PS/2**, **FireWire** o IEEE 1394 y **eSATA**.
+# Impresión
+- **Láser**: un tambor fotosensible se carga, el láser dibuja la imagen, el **tóner** se adhiere, pasa al papel y el **fusor** lo fija con calor. Orden: carga, exposición, revelado, transferencia, fusión y limpieza.
+- **Inyección de tinta**: **térmica** (una burbuja expulsa la gota) o **piezoeléctrica** (un cristal se deforma).
+- **Matricial**: agujas y cinta; única que permite **papel autocopiativo**. Velocidad en **cps**.
+- **Térmica**: papel sensible; tiques y etiquetas. **Sublimación**: fotos y tarjetas. **Plotter**: planos.
+Parámetros: resolución en **ppp**, velocidad en **ppm**, ciclo de trabajo mensual, memoria, dúplex y coste por página. **Lenguajes**: **PCL**, **PostScript** y PDF directo. Una impresora **GDI** depende del sistema operativo para componer la página.
+En red: puerto **9100** (RAW), **515** (LPD), **631** (IPP). En Windows, la **cola** la gestiona el servicio *Spooler*; en Linux, **CUPS**, con interfaz web en el puerto 631. Un **servidor de impresión** centraliza colas, controladores y permisos.
+Caso: una impresora de red saca hojas con símbolos extraños. Lo más probable es un **controlador o lenguaje equivocado**. Si no sale nada y la cola crece, reinicia el servicio de cola y comprueba la IP.
+# Almacenamiento
+**Disco duro**: tiempo de acceso = **búsqueda + latencia rotacional + transferencia**. La latencia media es media vuelta: a 7.200 rpm, 60 / 7.200 / 2 = **4,17 ms**. A 15.000 rpm, **2 ms**.
+Capacidad = cilindros × cabezas × sectores por pista × bytes por sector. Con 1.024 cilindros, 16 cabezas, 63 sectores y 512 bytes: 528.482.304 bytes, **504 MiB**.
+**SSD**: sin partes móviles. Celdas **SLC** (1 bit), **MLC** (2), **TLC** (3) y **QLC** (4): a más bits, más barato y menos resistente. **TRIM** informa de bloques libres y el **reparto de desgaste** alarga su vida, medida en **TBW**. No se desfragmenta.
+**Óptico**: CD, 700 MB y láser infrarrojo de 780 nm; DVD, 4,7 GB por capa y 650 nm; Blu-ray, **25 GB** por capa y 405 nm.
+**Cinta LTO**: acceso **secuencial**, barata para copias y desconectada por naturaleza. LTO-9: 18 TB sin comprimir.
+**SMART** vigila la salud del disco. **RAID** 0, 1, 5, 6 y 10: capacidad útil con cuatro discos de 2 TB: **8, 2 en espejo de cuatro, 6, 4 y 4 TB**.
+# Imagen: pantallas y tarjetas gráficas
+**LCD** con retroiluminación LED: paneles **TN** (rápidos, poco ángulo), **IPS** (color y ángulo) y **VA** (contraste). **OLED**: cada píxel emite luz, negro puro y riesgo de quemado.
+- Resoluciones: **Full HD** 1920 × 1080; QHD 2560 × 1440; **4K UHD** 3840 × 2160, cuatro veces Full HD; 8K 7680 × 4320.
+- **Refresco** en hercios. **Tiempo de respuesta** en milisegundos. **Brillo** en nits. Tamaño: **diagonal** en pulgadas.
+- Memoria de una pantalla: 1920 × 1080 × 24 bits = 6.220.800 bytes, unos **5,9 MiB** por imagen. A 60 imágenes por segundo, sin comprimir, cerca de **3 Gb/s**.
+Conexiones: **HDMI** y **DisplayPort** llevan vídeo y audio digitales; DisplayPort permite **encadenar** monitores (MST). **DVI**: digital, analógico o ambos. **VGA**: analógico, 15 pines.
+# Digitalizar y reproducir
+**Escáner**: CCD (más calidad) o CIS (más fino y barato). Resolución **óptica** frente a interpolada. Interfaces de programación **TWAIN**, WIA y **SANE** en Linux. Un A4 a 300 ppp en color ocupa unos **26 MB** sin comprimir.
+**Audio**: se muestrea y cuantifica. Calidad CD: 44.100 Hz, 16 bits, 2 canales: 44.100 × 16 × 2 = **1.411 kb/s**. Un minuto, unos **10,6 MB**. Sin pérdida: WAV, **FLAC**. Con pérdida: MP3, AAC, **Opus**.
+**Códecs de vídeo**: **H.264** (AVC), **H.265** (HEVC), **AV1** (libre) y VP9. **Contenedor** es otra cosa: MP4, MKV o WebM guardan vídeo, audio y subtítulos.
+# Videoconferencia en el puesto
+Elementos: cámara, micrófono, altavoz o auriculares, códec y red. En sala: cámara PTZ, micrófonos de mesa con **cancelación de eco**, pantalla y sistema de control.
+- Protocolos: **H.323** y **SIP** para establecer; **RTP** para los medios y **RTCP** para controlar la calidad; **WebRTC** en el navegador.
+- **MCU** mezcla los flujos y envía uno a cada persona; **SFU** reenvía sin mezclar y consume menos servidor.
+- Valores orientativos: latencia menor de 150 ms, fluctuación menor de 30 y pérdida menor del 1 %.
+Si alguien se oye a sí mismo, hay **eco** porque otra persona no usa auriculares. Si la imagen va a saltos y la voz es correcta, falta **ancho de banda de subida**. Si nadie te oye, revisa el permiso del micrófono o el dispositivo elegido.
+# Administrar periféricos
+En Windows: **Administrador de dispositivos** y Configuración. Un triángulo amarillo señala fallo de controlador. En Linux: `lsusb`, `lspci`, `lsblk`, `dmesg` y **udev**, que crea los archivos de `/dev`.
+Seguridad: bloquear USB no autorizados con directivas, cifrar memorias extraíbles, desactivar la ejecución automática, borrar el disco de las multifunción al retirarlas y usar **impresión retenida**.
+> El controlador es hardware; el driver, software.
+> DMA mueve datos sin pasar por la CPU.
+> USB: 127 dispositivos por controlador.
+> M.2 es la forma; NVMe, el protocolo.
+> Latencia a 7.200 rpm: 4,17 ms.
+> Contenedor no es códec.
+? ¿Qué técnica de entrada y salida transfiere bloques entre un dispositivo y la memoria sin que la CPU mueva cada dato?
++ DMA
+~ Entrada y salida programada
+~ Interrupciones vectorizadas
+~ Memoria virtual
+= La CPU solo interviene al iniciar y al terminar la transferencia.
+? ¿Cuál es la latencia rotacional media de un disco de 7.200 rpm?
++ 4,17 ms
+~ 8,33 ms
+~ 2 ms
+~ 7,2 ms
+= Es el tiempo de media vuelta: 60 / 7.200 / 2 segundos.
+? ¿Cuántos dispositivos admite como máximo un controlador USB?
++ 127
+~ 64
+~ 255
+~ 32
+= La dirección es de 7 bits y la cero queda reservada.
+? ¿Qué transferencia USB es la adecuada para audio en tiempo real?
++ Isócrona
+~ Masiva
+~ De control
+~ De interrupción
+= Garantiza ancho de banda, sin reintentar los datos perdidos.
+? ¿Qué impresora permite copias en papel autocopiativo?
++ Matricial
+~ Láser
+~ De inyección de tinta
+~ Térmica directa
+= Es la única de ellas que imprime por impacto.
+? ¿En qué puerto escucha el protocolo IPP?
++ 631
+~ 9100
+~ 515
+~ 445
+= 9100 es la impresión directa o RAW y 515, LPD.
+? Un SSD con celdas QLC guarda por celda:
++ 4 bits
+~ 1 bit
+~ 2 bits
+~ 3 bits
+= SLC guarda 1, MLC 2 y TLC 3.
+? ¿Qué término describe solo un formato físico y no un protocolo?
++ M.2
+~ NVMe
+~ SATA
+~ USB4
+= Una unidad M.2 puede usar SATA o NVMe.
+? ¿Cuánto ocupa sin comprimir una imagen de 1920 × 1080 a 24 bits por píxel?
++ 6.220.800 bytes
+~ 2.073.600 bytes
+~ 49.766.400 bytes
+~ 8.294.400 bytes
+= Son 2.073.600 píxeles por 3 bytes.
+? ¿Cuál de estos es un contenedor multimedia y no un códec?
++ MKV
+~ H.265
+~ AV1
+~ Opus
+= El contenedor reúne pistas de vídeo, audio y subtítulos.
+? ¿Qué sistema gestiona la impresión en la mayoría de distribuciones Linux?
++ CUPS
+~ Samba
+~ udev
+~ systemd-print
+= Su interfaz web usa el puerto 631.
+? En una videoconferencia, ¿qué componente reenvía los flujos sin mezclarlos?
++ SFU
+~ MCU
+~ STUN
+~ RTCP
+= La MCU sí los mezcla y necesita más capacidad de proceso.
+@@ prog | Fundamentos de programación: tipos, control, funciones y estructura de un programa
+# De un problema a un programa
+Un **algoritmo** es una secuencia **finita**, **ordenada** y **definida** de pasos que resuelve un problema. Se representa con **pseudocódigo** o **diagramas de flujo**: óvalo para inicio y fin, rectángulo para proceso, rombo para decisión y romboide para entrada y salida.
+**Teorema de la programación estructurada** (Böhm y Jacopini, 1966): cualquier programa puede escribirse con **secuencia, selección e iteración**. No hace falta `goto`.
+- **Compilado**: se traduce entero antes de ejecutarse (C, Go, Rust). **Interpretado**: se traduce al ejecutar. **Intermedio**: a código de máquina virtual (Java, C#), con compilación al vuelo o **JIT**.
+- Fases del compilador: análisis **léxico** (componentes), **sintáctico** (estructura), **semántico** (tipos), código intermedio, optimización y generación. El **enlazador** une módulos y bibliotecas; el **cargador** lo lleva a memoria.
+- Error de compilación: falta un paréntesis. De ejecución: dividir entre cero. **Lógico**: el programa funciona, pero el resultado está mal; es el más difícil de encontrar.
+# Tipos de datos y su representación
+**Enteros con signo** en **complemento a dos**: con n bits, de −2ⁿ⁻¹ a 2ⁿ⁻¹ − 1. Con 8 bits, de **−128 a 127**; con 16, de −32.768 a 32.767; con 32, unos ±2.147 millones. Sin signo, de 0 a 2ⁿ − 1.
+Calcular −5 en 8 bits: 5 es 00000101; se invierte, 11111010; se suma 1: **11111011**.
+**Desbordamiento**: con 8 bits, 127 + 1 da **−128**.
+**Reales** en **IEEE 754**: simple, 32 bits (1 de signo, **8** de exponente, **23** de mantisa); doble, 64 bits (1, **11** y **52**). `0.1 + 0.2` no es exactamente `0.3`: para dinero se usan tipos **decimales** y para comparar, un margen.
+**Carácter**: ASCII, 7 bits y 128 símbolos; **Unicode** asigna un número a cada carácter y **UTF-8** lo codifica en **1 a 4 bytes**, compatible con ASCII. La ñ ocupa 2 bytes en UTF-8. **Lógico**: verdadero o falso.
+**Tipado**: **estático** (se comprueba al compilar) o **dinámico** (al ejecutar); **fuerte** (no mezcla tipos sin permiso) o **débil**. Python es dinámico y fuerte; JavaScript, dinámico y débil; Java, estático y fuerte.
+**Conversión** implícita, de menor a mayor, y **explícita** (*casting*), que puede perder datos: `(int) 3.9` da **3** en Java.
+# Constantes, variables y operadores
+Una **variable** tiene nombre, tipo, valor, **ámbito** (dónde se ve) y **tiempo de vida**. Una **constante** no cambia.
+- Aritméticos: `+ - * / %`. En Java y C, `7 / 2` es **3** entre enteros, y `7 % 2`, **1**. En Python, `7 / 2` es 3.5 y `7 // 2`, 3.
+- Incremento: con `x = 5`, `y = x++` deja **y = 5** y x = 6; `y = ++x` deja ambos en 6.
+- Lógicos: `&&` y `||` evalúan en **cortocircuito**: si el primero decide, el segundo no se calcula. `if (p != null && p.edad > 18)` es seguro por eso.
+- De **bits**: `&`, `|`, `^` (o exclusivo), `~`, `<<` y `>>`. `6 & 3` = 110 y 011 = **2**; `6 | 3` = **7**; `6 ^ 3` = **5**; `3 << 2` = **12**, cada desplazamiento a la izquierda multiplica por 2.
+- **Precedencia**: paréntesis, unarios, multiplicación, suma, comparación, Y, O y asignación. `2 + 3 * 4 > 10 && !false` es **verdadero**.
+**Leyes de De Morgan**: no (A y B) equivale a (no A) **o** (no B). «No es cierto que sea mayor y funcionario» significa «no es mayor o no es funcionario».
+# Selección e iteración
+`if`, `if-else`, `switch`. En C y Java clásico, un `case` sin `break` **continúa** con el siguiente. **Operador ternario**: `nota >= 5 ? "apto" : "no apto"`.
+- **while**: comprueba **antes**; puede ejecutarse cero veces. **do-while**: comprueba **después**; al menos **una**. **for**: número de vueltas conocido.
+- `break` sale del bucle; `continue` salta a la vuelta siguiente.
+Traza de un bucle: `s = 0; for (i = 1; i <= 10; i += 3) s += i;` i vale 1, 4, 7 y 10; s = **22**. Vueltas: **4**.
+Otra: `x = 20; while (x > 1) x = x / 3;` con enteros: 20, 6, 2, 0. Termina con x = **0** tras 3 vueltas.
+Error clásico: **desajuste en uno**. Recorrer un vector de 10 elementos con `i <= 10` accede a la posición 10, que no existe: van de **0 a 9**.
+Bucles anidados: uno de n dentro de otro de n ejecuta n² veces. Si el interior va de i a n, n(n + 1) / 2: con n = 5, **15**.
+# Procedimientos, funciones y parámetros
+Una **función** devuelve un valor; un **procedimiento**, no. Ventajas: reutilizar, dividir y probar.
+- **Por valor**: se pasa una **copia**; el original no cambia. **Por referencia**: se pasa la dirección; los cambios se ven fuera.
+- **Java pasa siempre por valor**, pero en los objetos ese valor es la **referencia**: cambiar un atributo se nota fuera; asignar otro objeto al parámetro, no.
+Ejemplo: `intercambia(int a, int b)` en Java no altera las variables de quien llama.
+**Ámbito**: una variable local tapa a otra global con el mismo nombre. **Sobrecarga**: mismo nombre y distintos **parámetros**; cambiar solo el tipo devuelto no basta.
+**Cohesión** alta (cada función hace una cosa) y **acoplamiento** bajo (depende poco de otras).
+# Recursividad
+Función que se llama a sí misma. Necesita **caso base** y un paso que se acerque a él. Cada llamada ocupa un registro en la **pila**; si no termina, **desbordamiento de pila**.
+Factorial: `f(n) = n <= 1 ? 1 : n * f(n - 1)`. f(5) = **120**, con 5 llamadas.
+Fibonacci ingenuo repite cálculos y es **exponencial**; guardando resultados (**memorización**) es lineal.
+Traza: `m(a, b)` devuelve a si b es 0 y, si no, `m(b, a % b)`. m(48, 18): (18, 12), (12, 6), (6, 0) = **6**. Es el **algoritmo de Euclides**.
+# Vectores, matrices, registros y cadenas
+**Vector**: elementos del **mismo tipo**, contiguos, con acceso directo por índice. Dirección de `v[i]` = base + i × tamaño. Con base 1000 y enteros de 4 bytes, `v[5]` está en **1020**.
+**Matriz** por **filas**: posición de `m[i][j]` = i × columnas + j. En una de 4 × 6, `m[2][3]` es la posición **15**.
+**Registro** (`struct`): campos de tipos **distintos**. **Enumeración**: valores con nombre. **Puntero**: guarda una dirección; en C, `*p` es el contenido y `&x`, la dirección.
+En C, una cadena termina en el carácter nulo: "TAI" ocupa **4** bytes. En Java y C#, las cadenas son **inmutables**: concatenar en un bucle crea muchos objetos; para eso está `StringBuilder`. En Java se comparan con `equals`, no con `==`.
+# Memoria, excepciones y estructura
+**Pila**: variables locales y llamadas, se libera sola. **Montículo** (*heap*): memoria dinámica, liberada a mano (C) o por el **recolector de basura** (Java, C#, Python). **Fuga de memoria**: se reserva y no se libera.
+**Excepciones**: `try`, `catch`, `finally`. `finally` se ejecuta haya error o no. En Java, las **comprobadas** obligan a tratarlas o declararlas; las derivadas de `RuntimeException`, no.
+Estructura habitual: importaciones, declaraciones, función principal (`main`) y funciones auxiliares. Buenas prácticas: nombres claros, funciones cortas, comentarios que expliquen el **porqué** y sin números mágicos.
+**Complejidad**: acceso a un vector, O(1); búsqueda lineal, O(n); **binaria**, O(log n) y exige orden; burbuja, O(n²); mezcla, O(n log n).
+> Complemento a dos con 8 bits: de −128 a 127.
+> do-while se ejecuta al menos una vez.
+> x++ devuelve el valor antiguo; ++x, el nuevo.
+> Java pasa por valor, también las referencias.
+> Vector de n elementos: índices de 0 a n − 1.
+> Euclides: m(a, b) = m(b, a mod b).
+? ¿Qué valor tiene s al terminar: s = 0; for (i = 1; i <= 10; i += 3) s += i;?
++ 22
+~ 55
+~ 12
+~ 21
+= i toma los valores 1, 4, 7 y 10.
+? Con x = 5, después de y = x++, ¿cuánto valen y y x?
++ y vale 5 y x vale 6
+~ y vale 6 y x vale 6
+~ y vale 6 y x vale 5
+~ y vale 5 y x vale 5
+= El operador posterior devuelve el valor antiguo y luego incrementa.
+? ¿Qué rango tiene un entero de 8 bits en complemento a dos?
++ De −128 a 127
+~ De −127 a 127
+~ De −128 a 128
+~ De 0 a 255
+= El rango de 0 a 255 corresponde a un entero sin signo.
+? ¿Cuál es el resultado de 6 ^ 3 con el operador o exclusivo a nivel de bits?
++ 5
+~ 2
+~ 7
+~ 216
+= 110 y 011 difieren en el primer y el último bit: 101.
+? ¿Qué bucle garantiza al menos una ejecución de su cuerpo?
++ do-while
+~ while
+~ for
+~ for-each
+= Comprueba la condición al final.
+? ¿Cómo se representa −5 en complemento a dos con 8 bits?
++ 11111011
+~ 10000101
+~ 11111010
+~ 01111011
+= Se invierten los bits de 00000101 y se suma 1.
+? En una matriz de 4 filas y 6 columnas almacenada por filas, ¿qué posición ocupa m[2][3]?
++ 15
+~ 11
+~ 14
+~ 20
+= 2 × 6 + 3, contando desde cero.
+? ¿Cuántos bits dedica IEEE 754 de simple precisión al exponente?
++ 8
+~ 11
+~ 23
+~ 7
+= Los 11 bits corresponden a la doble precisión, y 23 son los de la mantisa.
+? ¿Qué devuelve m(48, 18) si m(a, b) es a cuando b = 0 y m(b, a % b) en otro caso?
++ 6
+~ 12
+~ 18
+~ 2
+= Es el algoritmo de Euclides para el máximo común divisor.
+? En Java, un método recibe un objeto y asigna otro nuevo al parámetro. Fuera del método, la variable original:
++ Sigue apuntando al objeto inicial
+~ Apunta al objeto nuevo
+~ Queda a null
+~ Provoca una excepción
+= Se pasa por valor una copia de la referencia.
+? ¿Qué error es lógico?
++ Calcular la media dividiendo entre un número equivocado
+~ Olvidar un punto y coma
+~ Usar una variable sin declarar en Java
+~ Dividir entre cero
+= El programa compila y no falla, pero el resultado es incorrecto.
+? La negación de «A y B» equivale a:
++ no A o no B
+~ no A y no B
+~ A o B
+~ no A y B
+= Es una de las leyes de De Morgan.
+? ¿Qué estructura permite agrupar campos de tipos distintos bajo un nombre?
++ Registro
+~ Vector
+~ Matriz
+~ Cadena
+= El vector y la matriz contienen elementos del mismo tipo.
+@@ sqlp | Programación en bases de datos: procedimientos, funciones, eventos y disparadores
+# Por qué programar dentro de la base de datos
+SQL es **declarativo**: dices qué quieres. Los gestores añaden un lenguaje **procedimental**: **PL/SQL** en Oracle, **T-SQL** en SQL Server, **PL/pgSQL** en PostgreSQL y uno basado en **SQL/PSM** en MySQL y MariaDB.
+Ventajas: menos tráfico de red, reglas en un solo lugar, permisos sobre el procedimiento y no sobre las tablas. Inconvenientes: dependencia del gestor, pruebas y control de versiones más difíciles y carga en el servidor.
+Bloque de PL/SQL: `DECLARE` (declaraciones, opcional), `BEGIN` (obligatorio), `EXCEPTION` (opcional) y `END;`. La asignación es `:=`.
+# Procedimiento y función
+- **Procedimiento almacenado**: realiza una tarea; se invoca con `CALL` o `EXEC`. Parámetros **IN**, **OUT** e **INOUT**.
+- **Función**: **devuelve un valor** y puede usarse dentro de una consulta. En general no debe modificar datos.
+Ejemplo en MySQL:
+- `CREATE PROCEDURE sube_sueldo(IN p_grupo CHAR(2), IN p_pct DECIMAL(5,2), OUT p_filas INT)`
+- `BEGIN`
+- `UPDATE empleados SET sueldo = sueldo * (1 + p_pct / 100) WHERE grupo = p_grupo;`
+- `SET p_filas = ROW_COUNT();`
+- `END`
+Llamada: `CALL sube_sueldo('C1', 2, @n);` y después `SELECT @n;`.
+Con 2 como porcentaje, un sueldo de 1.500 pasa a **1.530**. Ejecutarlo dos veces lo sube **dos veces**: 1.560,60.
+Ejemplo de función en PL/SQL: `CREATE FUNCTION iva(p NUMBER) RETURN NUMBER IS BEGIN RETURN p * 0.21; END;`. Uso: `SELECT importe, iva(importe) FROM facturas;`.
+# Variables, control y cursores
+`SELECT campo INTO variable FROM ... WHERE ...` debe devolver **una** fila. En PL/SQL, si no hay ninguna salta **NO_DATA_FOUND**; si hay varias, **TOO_MANY_ROWS**.
+`%TYPE` copia el tipo de una columna y `%ROWTYPE`, el de una fila: si cambia la tabla, el código se adapta.
+**Cursor**: recorre un resultado **fila a fila**. Pasos: **declarar, abrir** (`OPEN`), **leer** (`FETCH`) y **cerrar** (`CLOSE`). Atributos en PL/SQL: `%FOUND`, `%NOTFOUND`, `%ROWCOUNT`, `%ISOPEN`. El bucle `FOR fila IN cursor` abre, lee y cierra solo.
+Un cursor es **lento** frente a una sola instrucción por conjuntos. Subir un 2 % fila a fila a 50.000 empleados frente a un único `UPDATE`: mismo resultado, mucho más tiempo. Úsalo solo si cada fila necesita una lógica que SQL no expresa.
+# Disparadores
+Un **disparador** (*trigger*) se ejecuta **automáticamente** ante un suceso. No se llama ni recibe parámetros.
+- **Momento**: `BEFORE` (validar o cambiar valores), `AFTER` (auditar, actualizar otras tablas) o `INSTEAD OF` (en **vistas**).
+- **Suceso**: `INSERT`, `UPDATE`, `DELETE`. En algunos gestores, también sucesos **DDL** o de conexión.
+- **Nivel**: por **fila** (`FOR EACH ROW`) o por **sentencia**. Un `UPDATE` que cambia 200 filas dispara **200** veces el de fila y **una** el de sentencia.
+Valores: **NEW** y **OLD** (`:NEW` y `:OLD` en Oracle; tablas `inserted` y `deleted` en SQL Server).
+- En `INSERT` solo existe **NEW**. En `DELETE`, solo **OLD**. En `UPDATE`, ambos.
+Ejemplo de auditoría: `CREATE TRIGGER aud_sueldo AFTER UPDATE ON empleados FOR EACH ROW INSERT INTO historico(id, antes, despues, momento) VALUES (OLD.id, OLD.sueldo, NEW.sueldo, NOW());`
+Ejemplo de validación en MySQL: en un `BEFORE INSERT`, `IF NEW.sueldo < 0 THEN SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Sueldo no válido'; END IF;`. La inserción se **rechaza**.
+Riesgos: efectos ocultos, **disparadores en cascada**, bucles y lentitud en cargas masivas. En Oracle, consultar desde un disparador de fila la misma tabla que lo activó da el error de **tabla mutante**. Si basta con una restricción `CHECK`, `UNIQUE` o `FOREIGN KEY`, es preferible: es más clara y rápida.
+# Eventos programados
+Un **evento** se ejecuta en una **fecha o cada cierto tiempo**, no por un cambio en los datos.
+- MySQL: `CREATE EVENT limpia ON SCHEDULE EVERY 1 DAY DO DELETE FROM sesiones WHERE caduca < NOW();`. Requiere activar `event_scheduler`.
+- Oracle: `DBMS_SCHEDULER`. SQL Server: **Agente SQL Server**. PostgreSQL: extensión `pg_cron` o el `cron` del sistema.
+Regla para el test: ¿lo activa un **cambio** en los datos? Disparador. ¿Lo activa el **reloj**? Evento. ¿Lo activa **alguien**? Procedimiento.
+# Transacciones y errores
+`BEGIN` o `START TRANSACTION`, `COMMIT`, `ROLLBACK` y **SAVEPOINT** para deshacer una parte.
+Ejemplo: insertar A; `SAVEPOINT p1`; insertar B; `ROLLBACK TO p1`; insertar C; `COMMIT`. Quedan **A y C**.
+En Oracle y MySQL, una sentencia **DDL** como `CREATE TABLE` confirma **implícitamente** lo pendiente. En PostgreSQL y SQL Server, el DDL sí puede deshacerse.
+Tratar errores: `EXCEPTION WHEN ... THEN` en PL/SQL y PostgreSQL; `TRY ... CATCH` en T-SQL; `DECLARE ... HANDLER` en MySQL. Un bloque que captura todo y no hace nada **oculta** el problema.
+**Niveles de aislamiento**: lectura no confirmada permite **lecturas sucias**; confirmada las evita; repetible evita que una fila leída cambie; **serializable** evita también las filas **fantasma**.
+# Vistas, permisos y seguridad
+**Vista**: consulta con nombre; no guarda datos. **Materializada**: sí los guarda y hay que refrescarla. `WITH CHECK OPTION` impide insertar por la vista filas que ella no mostraría.
+Dar `EXECUTE` sobre un procedimiento permite operar sin acceso directo a las tablas. En **derechos del definidor**, se ejecuta con permisos de quien lo creó; en **derechos del invocador**, con los de quien lo llama.
+**SQL dinámico**: construir la instrucción como texto. Concatenar valores del usuario permite **inyección** también dentro de un procedimiento. Solución: parámetros (`EXECUTE IMMEDIATE ... USING`, `sp_executesql`).
+# Consultas avanzadas que acompañan a este tema
+- **Orden lógico**: FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY. Por eso un alias del SELECT no sirve en WHERE.
+- **NULL**: `= NULL` nunca es verdadero; se usa `IS NULL`. `COUNT(*)` cuenta filas y `COUNT(col)`, valores **no nulos**. `NOT IN` con un nulo en la lista no devuelve filas.
+- **Funciones de ventana**: `ROW_NUMBER() OVER (PARTITION BY unidad ORDER BY sueldo DESC)` numera sin agrupar. Con valores 90, 90 y 80: `RANK` da 1, 1, **3**; `DENSE_RANK`, 1, 1, **2**.
+- **CTE recursiva**: `WITH RECURSIVE` recorre jerarquías, como un organigrama.
+- `UNION` quita repetidos; `UNION ALL`, no. `DELETE` borra filas con condición; `TRUNCATE` vacía la tabla; `DROP` la elimina.
+> Disparador, por un cambio; evento, por el reloj; procedimiento, por una llamada.
+> INSERT solo tiene NEW; DELETE, solo OLD.
+> INSTEAD OF se usa en vistas.
+> Por fila se dispara tantas veces como filas afectadas.
+> Un cursor es más lento que una sentencia por conjuntos.
+? Un UPDATE modifica 200 filas. ¿Cuántas veces se ejecuta un disparador definido con FOR EACH ROW?
++ 200
+~ 1
+~ 2
+~ 400
+= Uno de sentencia se ejecutaría una sola vez.
+? ¿Qué valores están disponibles en un disparador de DELETE?
++ Solo OLD
+~ Solo NEW
+~ OLD y NEW
+~ Ninguno
+= No hay fila nueva; en INSERT ocurre lo contrario.
+? ¿Qué tipo de disparador permite hacer modificable una vista compleja?
++ INSTEAD OF
+~ BEFORE
+~ AFTER
+~ De sentencia
+= Sustituye la operación por el código que se escriba.
+? Se quiere borrar cada noche las sesiones caducadas. En MySQL lo más adecuado es:
++ Un evento
+~ Un disparador
+~ Una vista
+~ Una clave foránea
+= Lo activa el reloj y no un cambio en los datos.
+? Se inserta A, se crea SAVEPOINT p1, se inserta B, se ejecuta ROLLBACK TO p1, se inserta C y se hace COMMIT. ¿Qué queda?
++ A y C
+~ A, B y C
+~ Solo C
+~ Solo A
+= Se deshace lo hecho después del punto de guardado.
+? ¿Qué diferencia a una función de un procedimiento almacenado?
++ Devuelve un valor y puede usarse en una consulta
+~ Se ejecuta automáticamente
+~ No admite parámetros
+~ Siempre modifica datos
+= La ejecución automática es propia de los disparadores.
+? En PL/SQL, un SELECT INTO que no encuentra ninguna fila provoca:
++ NO_DATA_FOUND
+~ TOO_MANY_ROWS
+~ ZERO_DIVIDE
+~ Que la variable valga cero
+= TOO_MANY_ROWS aparece cuando devuelve más de una.
+? ¿Cuál es el orden correcto de uso de un cursor explícito?
++ Declarar, abrir, leer y cerrar
+~ Abrir, declarar, leer y cerrar
+~ Declarar, leer, abrir y cerrar
+~ Leer, declarar, cerrar y abrir
+= OPEN, FETCH y CLOSE son las instrucciones tras la declaración.
+? Con los valores 90, 90 y 80, ¿qué posición da RANK() al último?
++ 3
+~ 2
+~ 1
+~ 4
+= DENSE_RANK le daría 2, porque no deja huecos.
+? ¿Qué hace WITH CHECK OPTION en una vista?
++ Impide insertar o modificar filas que la vista no mostraría
+~ Comprueba que la vista tenga índice
+~ Guarda físicamente los datos
+~ Permite solo consultas
+= Obliga a respetar la condición WHERE de la vista.
+? Una columna tiene los valores 5, NULL y 7. ¿Qué devuelve COUNT(columna)?
++ 2
+~ 3
+~ 12
+~ NULL
+= COUNT(*) devolvería 3 porque cuenta filas.
+? Para guardar el sueldo anterior cada vez que cambie, se usa un disparador:
++ AFTER UPDATE que inserte OLD y NEW en un histórico
+~ BEFORE INSERT que lea OLD
+~ AFTER DELETE que lea NEW
+~ INSTEAD OF sobre la tabla
+= En UPDATE existen los dos valores.

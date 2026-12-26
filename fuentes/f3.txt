@@ -1,0 +1,355 @@
+@@ fp
+# Las clases de personal, criterio a criterio
+- **Carrera**: nombramiento, permanente, sistema selectivo, derecho administrativo, orden contencioso.
+- **Interino**: nombramiento, temporal, procedimiento ágil que respeta igualdad, mérito y capacidad, derecho administrativo.
+- **Laboral**: contrato, puede ser **fijo**, **por tiempo indefinido** o **temporal**, Estatuto de los Trabajadores y convenio, orden social.
+- **Eventual**: nombramiento y cese **libres**, funciones expresamente calificadas de **confianza o asesoramiento especial**, cesa con la autoridad, no puede ser mérito para el acceso ni la promoción.
+- **Directivo profesional**: designación por mérito, capacidad e idoneidad, con publicidad y concurrencia. Si es laboral, contrato de **alta dirección**.
+**Reserva a funcionarios**: ejercicio de potestades públicas y salvaguarda de intereses generales (art. 9.2). Por eso quien impone una sanción o da fe de una copia es funcionario.
+**Interinos**, cuatro supuestos del artículo 10: **vacante** (máximo tres años, con cobertura por proceso selectivo), **sustitución** transitoria del titular, **programa** temporal (máximo tres años, ampliable doce meses por ley de función pública) y **exceso o acumulación de tareas** (nueve meses en un periodo de dieciocho). El incumplimiento del plazo máximo da lugar a **compensación económica** de veinte días por año, con límite de doce mensualidades.
+# Ordenar el empleo público
+- **Oferta de Empleo Público**: necesidades con dotación que deben cubrirse con personal de nuevo ingreso. Se ejecuta en un plazo **improrrogable de tres años**. La aprueba cada año el órgano de gobierno y se publica.
+- **Relación de puestos de trabajo** (RPT): denominación, grupos, cuerpos, sistema de provisión y retribuciones complementarias. Es **pública**.
+- **Plantilla**: relación presupuestaria de plazas. No equivale a la RPT.
+- **Registro de personal**: en la AGE, Registro Central de Personal. No contiene datos sobre raza, religión u opinión.
+- **Planes de ordenación**: análisis de necesidades, movilidad, formación, promoción e incorporación.
+# Selección con detalle
+Principios del artículo 55: igualdad, mérito, capacidad, **publicidad** de convocatorias y bases, **transparencia**, **imparcialidad y profesionalidad** de los miembros, **independencia** y discrecionalidad técnica, **adecuación** entre pruebas y funciones, y **agilidad** sin perder objetividad.
+**Tribunales**: colegiados, con tendencia a la **paridad**. **No pueden formar parte** el personal de elección o designación política, los **interinos** y el **eventual**. Se pertenece a título **individual**, nunca en representación de nadie.
+**Nacionalidad**: ciudadanos de la Unión, salvo puestos que impliquen participación directa o indirecta en el poder público; también cónyuges y descendientes en los términos legales. Los extranjeros con **residencia legal** pueden ser **laborales**.
+**Discapacidad**: el artículo 59 reserva un mínimo del **7 %** de las vacantes de la oferta, con al menos un **2 %** para discapacidad intelectual, hasta alcanzar progresivamente el 2 % de los efectivos. En la **AGE**, la reserva mínima es del **10 %** desde el Real Decreto-ley 6/2023. Fíjate en qué norma cita la pregunta. Adaptaciones de tiempo y medios.
+No se pueden declarar aprobados **más** aspirantes que plazas convocadas, salvo que la convocatoria lo prevea; si hay renuncias antes del nombramiento o la toma de posesión, se puede pedir **relación complementaria**.
+**Adquirir la condición**: superar el proceso, **nombramiento** publicado, **acto de acatamiento** de la Constitución y **toma de posesión** en plazo. El orden es ese.
+# Carrera, promoción y grado
+**Grado personal**: cada funcionario consolida el nivel del puesto que desempeñe **dos años seguidos o tres con interrupción**. Si obtiene un puesto superior en más de dos niveles, consolida cada dos años dos niveles por encima del que tenía, sin pasar del del puesto.
+Intervalos de niveles en la AGE: **A1**, 24 a 30; **A2**, 20 a 26; **C1**, 16 a 22; **C2**, 14 a 18, según el RDL 6/2023.
+**Promoción interna**: del C2 al C1 cabe con la titulación o, a falta de ella, con la **antigüedad de diez años** en el C2, o de cinco y un curso específico, según la disposición adicional que se mantiene de la Ley 30/1984. Al A2 se exige titulación universitaria.
+# Provisión: plazos y garantías
+- **Concurso**: órgano colegiado, valoración de méritos. En la AGE hay que permanecer **dos años** en el puesto para poder participar, con excepciones. El plazo para solicitar es de **quince días hábiles**.
+- **Libre designación**: cese discrecional. Quien cesa queda a disposición y se le asigna un puesto conforme a su carrera.
+- **Movilidad forzosa** por necesidades de servicio: motivada, respetando retribuciones y condiciones esenciales. Si hay cambio de residencia, prioridad a la **voluntariedad** e indemnización.
+- **Permuta**, **reingreso** al servicio activo, **atribución temporal de funciones**.
+Toma de posesión del nuevo destino en la AGE: **tres días hábiles** si no hay cambio de localidad y **un mes** si lo hay. El cese se produce en los tres días hábiles siguientes a la resolución.
+# Situaciones, una tabla mental
+- **Servicio activo**: derechos y deberes plenos.
+- **Servicios especiales**: cobra el puesto que ocupa, más trienios. Tiempo **computa** y hay reserva.
+- **Otras Administraciones**: se integra en la función pública de destino; conserva la condición en origen.
+- **Excedencia por interés particular**: cinco años de servicios efectivos **inmediatamente anteriores**; no se cobra, **no computa** y no hay reserva. No se concede con expediente disciplinario en curso.
+- **Agrupación familiar**: cónyuge que resida en otra localidad por puesto definitivo; no exige servicios previos ni computa.
+- **Cuidado de familiares**: hasta **tres años** por cada hijo o familiar hasta segundo grado que no pueda valerse. Computa. Reserva del puesto **dos años**; después, uno de la misma localidad y retribución.
+- **Violencia de género, sexual o terrorista**: sin servicios previos ni plazo mínimo.
+- **Suspensión de funciones**: firme, si supera **seis meses** se pierde el puesto. Máximo seis años.
+# Jubilación y pérdida
+**Voluntaria**, **forzosa** al cumplir **65 años**, por incapacidad permanente. Puede solicitarse prolongar el servicio activo hasta los **70**; la Administración resuelve de forma motivada.
+La **jubilación parcial** del personal funcionario depende de su desarrollo normativo: no la des por aplicable sin comprobarlo.
+**Rehabilitación**: por causa de nacionalidad o incapacidad, cuando desaparece la causa. Tras una condena, con carácter **excepcional** y a petición, atendiendo a las circunstancias. La **separación** disciplinaria no se rehabilita así.
+# Practicar con enunciados
+- «El personal eventual puede integrar un tribunal». **No**.
+- «Una interina consolida grado». En principio es propio del funcionario de carrera; revisa la jurisprudencia europea sobre no discriminación si la pregunta la cita.
+- «Quien está en excedencia por interés particular acumula trienios». **No**.
+- «La OEP debe ejecutarse en tres años». **Sí**.
+- «Una funcionaria del C2 con doce años y sin Bachillerato quiere promocionar al C1». **Puede**, por antigüedad, si la convocatoria aplica esa disposición.
+> Nombramiento, acatamiento y toma de posesión, en ese orden.
+> Interino por vacante: tres años como máximo.
+> OEP: tres años improrrogables.
+> C2: niveles del 14 al 18.
+> Grado: dos años seguidos o tres con interrupción.
+@@ fpd
+# Derechos individuales y colectivos, ordenados
+**Individuales** (art. 14): inamovilidad; desempeño efectivo; carrera; retribuciones; participar en los objetivos; **defensa jurídica** en procedimientos por el ejercicio legítimo; formación en horario laboral; intimidad y **propia imagen y dignidad**; no discriminación; conciliación; intimidad digital y **desconexión**; libertad de expresión; seguridad y salud; vacaciones y permisos; jubilación; Seguridad Social; libre asociación profesional.
+**Ejercidos colectivamente** (art. 15): libertad **sindical**, **negociación colectiva**, **huelga** con servicios esenciales garantizados, conflictos colectivos y **reunión**.
+# Jornada, vacaciones y teletrabajo
+La jornada la fija cada Administración. En la AGE rige la **Resolución de 14 de abril de 2026**, en vigor desde el 16 de abril: jornada general de **35 horas semanales** de promedio, **1.533 horas anuales**. En puestos de especial dedicación, 37,5. Antes eran 37,5 y 40. La pausa diaria es de **30 minutos** y cuenta como trabajo efectivo.
+**Vacaciones**: **22 días hábiles** por año completo de servicio o la parte proporcional; los sábados no cuentan. Si coinciden con incapacidad, embarazo o permisos por nacimiento, se disfrutan después aunque acabe el año, dentro de los **dieciocho meses** siguientes en caso de incapacidad.
+**Asuntos particulares**: **seis** días al año, más los que se reconozcan por antigüedad.
+**Teletrabajo** (art. 47 bis): **voluntario y reversible**, salvo casos excepcionales; autorización expresa; compatible con lo presencial; mismos derechos; la Administración proporciona los medios.
+# Retribuciones con ejemplo
+- **Sueldo**: igual para cada subgrupo en todo el Estado. **Trienios**: por cada tres años, en el subgrupo en que se cumplen.
+- **Extras**: dos al año, **junio y diciembre**. Cada una suma sueldo y trienios, en la cuantía que fije la norma, y una mensualidad de complementos de destino y específico.
+- **Destino**, según nivel del puesto o grado consolidado. **Específico**, condiciones particulares; uno por puesto. **Productividad**, rendimiento; es **pública** para el resto del personal del organismo y no crea derecho para el futuro. **Gratificaciones**, servicios fuera de jornada, nunca fijas.
+- **Indemnizaciones por razón del servicio** (RD 462/2002): dietas, desplazamiento, residencia eventual, traslado y asistencias. **No son retribución**.
+Las cuantías cambian: para **2027** se aprobó una subida del **4,5 %** por el Real Decreto-ley 37/2026, convalidado el 26 de noviembre. No memorices importes sin fecha.
+Ejemplo: C2 con siete años, los tres primeros como interino y el resto de carrera. Tiene **dos trienios**: los servicios previos se reconocen por la **Ley 70/1978**.
+**Descuento**: la parte de jornada no realizada sin justificar da lugar a deducción, que **no es sanción**.
+# Deberes y código de conducta
+Principios del artículo 52: objetividad, integridad, neutralidad, responsabilidad, imparcialidad, confidencialidad, dedicación al servicio público, transparencia, ejemplaridad, austeridad, accesibilidad, eficacia, honradez, igualdad entre mujeres y hombres y respeto a la diversidad.
+**Éticos** (53): no contraer obligaciones que generen conflicto de intereses, no influir en la agilización de trámites sin causa justa, secreto y discreción.
+**De conducta** (54): trato respetuoso, cumplir la jornada, obedecer salvo ilegalidad **manifiesta**, informar a los ciudadanos, administrar con austeridad, rechazar regalos fuera de los usos, conservar documentos, formarse, prevenir riesgos, proponer mejoras y atender en la **lengua oficial** solicitada.
+# Incompatibilidades por casos
+- Dar clase como **asociado** en universidad pública, a tiempo parcial: autorizable.
+- Trabajar por la tarde en una gestoría que tramita ante tu organismo: **incompatible**.
+- Escribir un libro o colaborar ocasionalmente en congresos: **exceptuado**.
+- Tener más del **10 %** del capital de una empresa que contrata con el sector público: prohibido.
+- Administrar el alquiler de un piso propio: **exceptuado**.
+Resolver sobre la segunda actividad corresponde, en la AGE, a la **Oficina de Conflictos de Intereses**. Ejercerla sin autorización puede ser falta muy grave si da lugar a incompatibilidad.
+# Disciplina: del hecho a la sanción
+**Muy graves** (art. 95): incumplir el respeto a la Constitución; discriminación y acoso; abandono; acuerdos manifiestamente ilegales; revelar **secretos oficiales**; negligencia en su custodia; incumplimiento notorio de funciones; violar la imparcialidad para influir en elecciones; desobediencia abierta; prevalerse de la condición; obstaculizar libertades públicas y sindicales; coaccionar en huelga; no atender servicios esenciales; incumplir incompatibilidades; no comparecer ante comisiones de investigación; acoso laboral.
+**Graves y leves**: las fija la ley; en la AGE sigue útil el **RD 33/1986**. Por ejemplo, la **desconsideración** grave con el ciudadano es grave, y la incorrección, leve.
+**Sanciones** (art. 96): separación; despido disciplinario del laboral; suspensión firme de hasta **seis años**; traslado forzoso; **demérito**; apercibimiento.
+**Garantías**: procedimiento previo, con **expediente** para graves y muy graves y sumario con audiencia para leves; separación de instructor y sancionador; presunción de inocencia. **Suspensión provisional**: máximo seis meses salvo paralización imputable al interesado; se cobran retribuciones básicas y prestaciones por hijo.
+Si hay **delito**, se comunica al Ministerio Fiscal. Los **hechos probados** en sentencia firme vinculan a la Administración.
+Una persona pasa 15 días sin acudir ni justificarse. Se abre un expediente, se formula el pliego de cargos, se reciben las alegaciones y se dictan la propuesta y la resolución. Si se califica como abandono del servicio, es una falta muy grave.
+# Seguridad Social: régimen general y mutualismo
+**Régimen General**: laborales, interinos y, para **pensiones**, funcionarios que ingresaron desde el 1 de enero de 2011. **MUFACE**: asistencia sanitaria, farmacia, incapacidad temporal, prestaciones sociales de los funcionarios civiles del Estado, que eligen cada año entre entidad concertada y servicio público. **ISFAS** es la equivalente para Defensa y **MUGEJU** para Justicia. **Clases Pasivas**: pensiones de quienes ingresaron antes de esa fecha.
+**Acción protectora**: asistencia sanitaria, incapacidad temporal, nacimiento y cuidado de menor, incapacidad permanente, jubilación, muerte y supervivencia, desempleo (laborales e interinos), protección familiar.
+**Incapacidad temporal**: duración máxima de **365 días**, prorrogable **180** si se prevé curación.
+**Entidades gestoras**: **INSS** (prestaciones económicas), **INGESA** (sanidad en Ceuta y Melilla), **IMSERSO** (mayores y no contributivas), **ISM** (mar). **Tesorería General**: afiliación, cotización y recaudación; es servicio común.
+**Orden**: afiliación, única para toda la vida; **alta**, en cada empleo; cotización; baja.
+# Representación, negociación y huelga
+- **Delegados de personal**: de 6 a 30 funcionarios, uno; de 31 a 49, tres. **Juntas de Personal**: desde 50. Mandato de **cuatro años**.
+- **Mesas**: General de las Administraciones Públicas, generales de cada Administración y sectoriales. Legitimadas las organizaciones **más representativas** y las que tengan el **10 %** en el ámbito.
+- **Huelga**: se deduce la retribución, sin que sea sanción ni afecte a prestaciones sociales. No hay derecho de huelga para Fuerzas Armadas ni cuerpos de seguridad de naturaleza militar, ni para la Policía Nacional.
+- **Laborales**: comités de empresa y delegados de personal según el Estatuto de los Trabajadores.
+> Vacaciones: 22 días hábiles.
+> Dietas e indemnizaciones no son retribución.
+> Afiliación, una vez en la vida; alta, en cada empleo.
+> MUFACE no paga la pensión de jubilación.
+> Suspensión provisional: seis meses como regla.
+@@ win
+# Configurar paso a paso: doce tareas de examen
+- **Cambiar la resolución**: clic derecho en el escritorio, Configuración de pantalla, Resolución de pantalla.
+- **Conectar un proyector**: Win + P y elegir Duplicado, Extender, Solo segunda pantalla o Solo pantalla de PC.
+- **Cambiar el programa que abre los PDF**: Configuración, Aplicaciones, Aplicaciones predeterminadas; o clic derecho en el archivo, Abrir con, Elegir otra aplicación, Siempre.
+- **Añadir una impresora**: Configuración, Bluetooth y dispositivos, Impresoras y escáneres, Agregar dispositivo.
+- **Fijar la impresora predeterminada**: desactivar «Permitir que Windows administre mi impresora predeterminada» y elegirla.
+- **Agregar un idioma de teclado**: Hora e idioma, Idioma y región. Se alterna con **Win + barra espaciadora**.
+- **Ajustar fecha y hora**: Hora e idioma, Fecha y hora.
+- **Ver la dirección IP**: Red e Internet, propiedades de la conexión; o `ipconfig` en el Terminal.
+- **Activar luz nocturna**: Sistema, Pantalla.
+- **Evitar que un programa arranque solo**: Administrador de tareas, Aplicaciones de arranque; o Configuración, Aplicaciones, Inicio.
+- **Conocer la versión**: Win + R y `winver`; o Sistema, Información.
+- **Restablecer el equipo**: Sistema, Recuperación. Permite conservar los archivos personales.
+# Escritorios virtuales y concentración
+**Win + Tab** abre la Vista de tareas. **Win + Ctrl + D** crea un escritorio, **Win + Ctrl + flechas** cambia entre ellos y **Win + Ctrl + F4** cierra el actual, cuyas ventanas pasan al contiguo. Cada uno puede tener nombre y fondo propios.
+**Sesión de concentración**: en Reloj o en la zona de notificaciones; silencia avisos, oculta indicadores de la barra y pone un temporizador. **No molestar** silencia los avisos sin temporizador.
+# Buscar bien
+Al abrir Inicio y escribir, la búsqueda ofrece pestañas: Todo, Aplicaciones, Documentos, Web, Configuración y otras. Sobre un resultado, el panel derecho muestra acciones: Ejecutar como **administrador**, Abrir ubicación, Anclar a Inicio o a la barra.
+Ejecutar como administrador muestra el **Control de cuentas de usuario** (UAC), que pide confirmación o credenciales. Sirve para que un programa no cambie el sistema sin conocimiento de la persona.
+# Seguridad en el equipo
+- **Seguridad de Windows**: antivirus y protección contra amenazas, cuentas, firewall y red, control de aplicaciones y navegador, seguridad del dispositivo, rendimiento y opciones de familia.
+- **Windows Hello**: PIN, huella o rostro. El PIN está vinculado al **equipo** y no viaja por la red.
+- **Bloqueo dinámico**: bloquea al alejar un móvil vinculado por Bluetooth.
+- **BitLocker**: cifra unidades completas. Conviene guardar la **clave de recuperación**.
+- **Protección contra ransomware**: acceso controlado a carpetas.
+# Recuperar el equipo
+- **Restaurar sistema**: vuelve a un punto anterior del sistema y programas, **sin tocar** documentos.
+- **Restablecer este PC**: reinstala Windows.
+- **Entorno de recuperación**: Mayús + Reiniciar. Da acceso a reparación de inicio, símbolo del sistema y **modo seguro**, que carga solo lo indispensable.
+- **Desinstalar actualizaciones**: Windows Update, Historial de actualizaciones.
+Caso: tras instalar un controlador, el equipo no arranca bien. Orden sensato: modo seguro, revertir el controlador, restaurar sistema y, solo al final, restablecer.
+# Distinguir combinaciones parecidas
+- **Alt + Tab**: cambiar de ventana. **Win + Tab**: Vista de tareas. **Ctrl + Tab**: cambiar de **pestaña**.
+- **Alt + F4**: cerrar la aplicación o, en el escritorio, menú de apagado. **Ctrl + F4** o **Ctrl + W**: cerrar documento o pestaña.
+- **Win + D**: mostrar u ocultar escritorio. **Win + M**: minimizar todo. **Win + Mayús + M**: restaurar lo minimizado.
+- **Win + L**: bloquear. **Win + X**: menú de vínculos rápidos. **Win + número**: abrir la aplicación anclada en esa posición. **Win + Inicio**: minimizar todas menos la activa. **Win + coma**: echar un vistazo al escritorio.
+- **F2**: cambiar nombre. **F5**: actualizar. **F11**: pantalla completa. **F10**: activar la barra de menús.
+# Novedades y elementos retirados
+**Copilot** es una aplicación aparte; en la Administración rige la política del organismo sobre datos. **Internet Explorer** está retirado: lo sustituye **Edge**, con un modo compatible para sitios antiguos. **WordPad** y los **temporizadores de Cortana** ya no forman parte del sistema. El menú contextual reducido amplía sus opciones con «**Mostrar más opciones**» o **Mayús + F10**.
+> winver muestra la versión de Windows.
+> Restaurar sistema no borra documentos.
+> El PIN de Windows Hello pertenece al equipo.
+> Win + Ctrl + D crea un escritorio virtual.
+> UAC pide permiso antes de cambios de administrador.
+@@ explo
+# Doce tareas del Explorador
+- **Crear carpeta**: Ctrl + Mayús + N.
+- **Cambiar nombre a varios a la vez**: seleccionar, F2, escribir y aceptar. Resultado: `Acta (1)`, `Acta (2)`.
+- **Seleccionar todo**: Ctrl + E o Ctrl + A. **Invertir selección**: menú de los tres puntos.
+- **Ver propiedades**: Alt + Intro. **Mostrar panel de vista previa**: Alt + P. **Panel de detalles**: Alt + Mayús + P.
+- **Subir un nivel**: Alt + flecha arriba. **Atrás**: Alt + flecha izquierda o Retroceso.
+- **Ir a la barra de direcciones**: Alt + D o Ctrl + L.
+- **Nueva ventana**: Ctrl + N. **Nueva pestaña**: Ctrl + T. **Cerrar pestaña**: Ctrl + W.
+- **Ver extensiones**: Ver, Mostrar, Extensiones de nombre de archivo.
+- **Ver ocultos**: Ver, Mostrar, Elementos ocultos.
+- **Comprimir**: clic derecho, Comprimir en. Windows 11 crea ZIP, 7z y TAR. **Extraer todo** para descomprimir.
+- **Crear acceso directo**: arrastrar con **Alt** pulsada, o clic derecho y Mostrar más opciones.
+- **Abrir el Terminal en la carpeta**: clic derecho en zona vacía, Abrir en Terminal.
+# Arrastrar: qué ocurre
+- Misma unidad: **mueve**. Distinta unidad: **copia**.
+- Con **Ctrl**: copia siempre. Con **Mayús**: mueve siempre. Con **Alt**: acceso directo.
+- Con el **botón derecho**: al soltar, un menú pregunta.
+Ejercicio: arrastras `informe.docx` de `C:\Datos` a `D:\Copia`. Quedan **dos** archivos. Si lo arrastras de `C:\Datos` a `C:\Archivo`, queda **uno**.
+# Papelera, borrados y recuperación
+Van a la Papelera los elementos borrados de **discos locales**. No van los borrados con **Mayús + Supr**, los de unidades de **red**, los de muchas memorias **USB** y los que superan el tamaño asignado. Cada unidad tiene su Papelera y el tamaño se cambia en Propiedades.
+**Restaurar** devuelve el archivo a su **ubicación original**. En OneDrive hay otra papelera en la nube.
+**Historial de archivos** guarda versiones en una unidad externa o de red. **Versiones anteriores**: Propiedades del archivo.
+# Buscar con precisión
+- `presupuesto` busca en nombre y, en ubicaciones **indizadas**, también en contenido.
+- `*.xlsx` todos los libros. `acta?.docx` acta1, actaB, pero no acta10.
+- `tipo:=carpeta`, `fecha:esta semana`, `tamaño:>10MB`, `autor:Ana`.
+- `"informe final"` frase exacta. `informe NO borrador` excluye.
+- **Guardar búsqueda** crea un archivo que se actualiza cada vez que se abre.
+Ejercicio: carpeta con `nota1.txt`, `nota12.txt` y `notaA.docx`. El patrón `nota?.txt` encuentra solo **nota1.txt**. `nota*.txt` encuentra los **dos** de texto.
+# Permisos, compartir y red
+- **NTFS**: permisos por usuario y grupo: control total, modificar, lectura y ejecución, mostrar contenido, lectura, escritura. **Denegar** suele prevalecer sobre permitir.
+- **Compartir**: Propiedades, Compartir. Si coinciden permisos de recurso compartido y NTFS, vale el **más restrictivo**.
+- **Ruta UNC**: `\\servidor\expedientes`. **Unidad de red**: letra asignada; puede reconectarse al iniciar sesión.
+- **Uso compartido en proximidad**: envía a equipos cercanos por Bluetooth y Wi-Fi.
+Caso: tienes «Lectura» en el recurso compartido y «Modificar» en NTFS. Desde la red solo puedes **leer**.
+# Sistemas de archivos y unidades
+- **NTFS**: permisos, cifrado, cuotas, compresión y archivos grandes.
+- **FAT32**: muy compatible; archivos de hasta **4 GB** menos un byte.
+- **exFAT**: memorias externas con archivos grandes.
+- **ReFS**: servidores y grandes volúmenes.
+**Formatear** borra la estructura: **rápido** no comprueba sectores; el completo, sí. **Expulsar** una memoria antes de quitarla evita perder datos pendientes.
+Caso: un vídeo de 6 GB no se copia a una memoria con 20 GB libres. Está en **FAT32**. Se formatea en exFAT, después de guardar su contenido.
+# Herramientas: cuál abrir
+- Equipo lento: **Administrador de tareas**, ficha Rendimiento, para ver CPU, memoria, disco y red.
+- Poco espacio: **Sensor de almacenamiento** o `cleanmgr`.
+- Disco con errores: Propiedades, Herramientas, Comprobar; o `chkdsk`.
+- Tarea periódica: **Programador de tareas**. Error repetido: **Visor de eventos**. Dispositivo que falla: **Administrador de dispositivos**.
+- Particiones: **Administración de discos**. Datos del equipo: `msinfo32`. Servicios: `services.msc`. Configuración de arranque: `msconfig`.
+- Ayudar a distancia: **Asistencia rápida**. Conectarse a otro equipo: **Conexión a Escritorio remoto**, `mstsc`.
+**Desfragmentar** agrupa fragmentos en discos **magnéticos**. En un **SSD** se usa **TRIM**.
+> Misma unidad, mover; distinta unidad, copiar.
+> Mayús + Supr no pasa por la Papelera.
+> El asterisco, varios caracteres; la interrogación, uno.
+> Entre compartido y NTFS manda el más restrictivo.
+> FAT32 no admite archivos de 4 GB o más.
+@@ outlook
+# Redactar y enviar: opciones que se preguntan
+- **Para**, **CC** (copia visible) y **CCO** (copia oculta). El campo CCO se muestra en Opciones, Mostrar campos.
+- **Importancia** alta o baja; **confirmación de entrega** (llegó al servidor) y **de lectura** (la abrió, si el destinatario acepta).
+- **Retrasar entrega** o Programar envío; **votación** con botones; **responder a** otra dirección.
+- **Deshacer envío**: unos segundos de margen que se configuran. **Recuperar mensaje**: solo dentro de la misma organización y en las condiciones del servicio.
+- **Firma**: texto, imagen y enlaces; distinta para mensajes nuevos y respuestas.
+- **Adjuntar** archivo o insertar **vínculo** de OneDrive con permisos. El vínculo evita duplicados y permite retirar el acceso.
+**Responder** va al remitente; **Responder a todos**, a remitente, Para y CC; **Reenviar** conserva los adjuntos, mientras que responder **no** los incluye.
+Caso: convocatoria a 60 personas externas. Usa **CCO**: ponerlas en Para o CC revelaría sus direcciones y puede ser una **brecha de datos personales**.
+# Organizar la bandeja
+- **Carpetas**, **categorías** de color y **marcas** de seguimiento: un mensaje está en una carpeta y puede tener varias categorías.
+- **Reglas**: condición, acción y excepción. Ejemplo: si el asunto contiene «factura», mover a Facturas, salvo que lo envíe mi jefa.
+- **Bandeja Prioritaria** y Otros. **Conversación**: agrupa mensajes; **Ignorar** mueve los siguientes a Eliminados.
+- **Archivar** aparta sin borrar. **Correo no deseado**: remitentes seguros y bloqueados.
+- **Carpeta de búsqueda**: muestra mensajes que cumplen un criterio, **sin moverlos**.
+- **Pasos rápidos**: varias acciones con un clic.
+- **Respuestas automáticas**: periodo, texto para la organización y texto para fuera.
+Búsqueda: `de:ana`, `asunto:"acta de enero"`, `tieneadjuntos:sí`, `recibido:esta semana`.
+# Calendario y reuniones
+- **Cita**: solo tuya. **Evento**: día completo. **Reunión**: invita a otras personas y reserva recursos.
+- **Asistente para programación**: muestra huecos libres.
+- **Mostrar como**: libre, provisional, ocupado, fuera de la oficina, trabajando en otro lugar. **Privada** oculta los detalles.
+- **Periodicidad**: al cambiar una reunión periódica puedes modificar solo una o **toda la serie**.
+- **Compartir calendario**: ver disponibilidad, títulos, detalles, editar o delegar. **Delegado**: actúa en nombre de otra persona.
+**Contactos**: persona; **lista o grupo de contactos**: varias direcciones propias; **grupo de Microsoft 365**: buzón, calendario y archivos comunes. **Tareas**: integradas con To Do y Planner.
+Atajos de Outlook clásico: Ctrl + 1 correo, Ctrl + 2 calendario, Ctrl + 3 contactos, Ctrl + 4 tareas; Ctrl + U nuevo elemento en español (Ctrl + N en el nuevo Outlook); Ctrl + R responder; Ctrl + F reenviar; Ctrl + Intro enviar.
+# Protocolos y formatos
+**IMAP** sincroniza el servidor; **POP3** descarga; **SMTP** envía; **Exchange** o MAPI sincroniza correo, calendario y contactos. `.msg` es un mensaje de Outlook; `.eml`, formato general; **`.pst`**, archivo de datos local; **`.ost`**, copia sin conexión.
+El **Outlook nuevo** es distinto del **clásico**: algunas funciones, como los complementos COM, solo existen en el clásico. En un test, fíjate en qué versión cita la convocatoria.
+# Teams: equipos, canales y reuniones
+- **Chat**: personas concretas. **Equipo**: grupo estable. **Canal**: tema dentro del equipo; **estándar**, para todos; **privado**, para algunos; **compartido**, también con otras organizaciones.
+- Archivos del canal: **SharePoint**. Archivos del chat: **OneDrive** de quien los envía.
+- **@mención** a persona, canal o equipo. **Estado**: disponible, ocupado, no molestar, ausente.
+- **Reunión**: sala de espera, organizador, moderador y asistente; compartir pantalla o ventana; **levantar la mano**; salas para grupos; grabación y transcripción, con aviso y base legal.
+- Compartir solo una **ventana** evita mostrar notificaciones y otros documentos.
+Atajos: **Ctrl + Mayús + M** silencia el micrófono; **Ctrl + Mayús + O** activa la cámara.
+# OneDrive: estados y permisos
+- **Nube azul**: solo en línea. **Círculo blanco con marca verde**: disponible localmente, puede liberarse. **Círculo verde relleno**: siempre en el dispositivo. **Flechas**: sincronizando. **Cruz roja**: error.
+- **Archivos a petición**: se ven sin ocupar espacio. **Liberar espacio** los deja solo en línea.
+- **Compartir**: cualquiera con el vínculo, personas de la organización, con acceso existente o **personas específicas**; ver o **editar**; caducidad y contraseña según política.
+- **Historial de versiones**: recupera una anterior. **Restaurar OneDrive**: devuelve toda la unidad a un día de los últimos **treinta**.
+- **Papelera** de OneDrive profesional: hasta **93 días** según configuración.
+Diferencia: **OneDrive**, archivos de una persona; **SharePoint**, de un equipo u organización.
+Caso: borras una carpeta sincronizada pensando que solo la quitas del equipo. Se borra **también en la nube** y para quienes la usaban. Lo correcto era Liberar espacio.
+> CCO para destinatarios que no se conocen.
+> Responder no incluye los adjuntos; reenviar, sí.
+> Una regla actúa; una carpeta de búsqueda solo muestra.
+> Archivos del canal, SharePoint; del chat, OneDrive.
+> Borrar sincronizado borra en la nube.
+@@ internet
+# De una dirección a una página
+Escribes `https://sede.ejemplo.gob.es:443/tramites?id=25#requisitos`:
+- **https**: protocolo. **sede.ejemplo.gob.es**: servidor; `.es` es el dominio de primer nivel. **443**: puerto. **/tramites**: ruta. **?id=25**: consulta. **#requisitos**: sección dentro de la página.
+Qué ocurre: el navegador pregunta al **DNS**, obtiene la **IP**, abre conexión, negocia el cifrado **TLS** comprobando el **certificado**, pide la página y dibuja HTML, CSS e imágenes.
+Dominios: **genéricos** (.com, .org), **territoriales** (.es, .fr, .eu) y restringidos, como **.gob.es**, que solo puede usar la Administración. `gob-es.com` **no** es un dominio oficial.
+Códigos frecuentes: **404**, no encontrada; **403**, prohibida; **500**, error del servidor; **503**, no disponible; **301**, movida de forma permanente.
+# Historia y organismos en breve
+**ARPANET**, 1969; TCP/IP desde 1983; **World Wide Web**, propuesta por Tim Berners-Lee en el CERN en 1989. **ICANN** coordina nombres y direcciones; **IETF** publica las **RFC**; **W3C** elabora estándares de la web; **Red.es** gestiona los `.es`.
+Internet es la **red**; la web es **uno** de sus servicios, como el correo, la transferencia de archivos o la voz.
+# El navegador a fondo
+- **Caché**: copia de recursos para ir más rápido. **Cookies**: datos que guarda un sitio; **propias** o **de terceros**, de **sesión** o **persistentes**. **Historial**: páginas visitadas.
+- Borrar la caché no borra las contraseñas si no se marca esa casilla. **Ctrl + F5** recarga sin caché.
+- **Ventana privada**: Ctrl + Mayús + N en Edge y Chrome; Ctrl + Mayús + P en Firefox. No guarda historial ni cookies al cerrar. **No oculta** la navegación al organismo, al operador ni al sitio.
+- **Favoritos**: Ctrl + D. **Descargas**: Ctrl + J. **Historial**: Ctrl + H. **Reabrir pestaña cerrada**: Ctrl + Mayús + T. **Barra de direcciones**: Ctrl + L. **Zoom**: Ctrl + signo más o menos; Ctrl + 0 vuelve al 100 %.
+- **Extensiones**: añaden funciones y pueden leer lo que visitas. En el puesto, solo las autorizadas.
+- **Perfiles**: separan favoritos y sesiones. **Motor de búsqueda** no es navegador: Google es un buscador; Chrome, un navegador.
+# Buscar con método
+- `"copia auténtica"` frase exacta. `-anuncio` excluye. `site:boe.es` limita a un sitio. `filetype:pdf` limita al formato. `OR` alternativa. `2024..2026` rango de números.
+- Ejemplo: `site:administracion.gob.es "cita previa" filetype:pdf`.
+Evaluar un resultado: autoría, **fecha**, fuente primaria, finalidad, coincidencia con otras fuentes. Los **anuncios** aparecen marcados y pueden imitar sedes oficiales.
+# Certificados y sedes
+El **candado** indica conexión cifrada con el servidor cuyo certificado es válido; **no garantiza** que el sitio sea honrado. Hay que mirar el **dominio**.
+Requisitos para firmar: certificado instalado o DNIe con PIN y lector, **Autofirma** si la sede la usa y hora del equipo correcta. Error habitual: certificado **caducado** o seleccionado el de otra persona.
+**Cl@ve Móvil**, **Cl@ve PIN** y **Cl@ve Permanente** permiten identificarse. Una sede oficial nunca pide la contraseña por correo.
+# Amenazas al navegar
+- **Phishing**: suplantación por correo; **smishing**, por SMS; **vishing**, por voz; **quishing**, con código QR.
+- **Pharming**: manipula el DNS para llevar a un sitio falso aunque escribas bien la dirección.
+- **Descarga involuntaria**, **falsa actualización del navegador**, **ventanas de soporte técnico** falsas.
+- **Suplantación con voz o vídeo generados por IA**: verifica por otro canal, sobre todo si piden dinero o datos.
+Caso: SMS de «paquete retenido, pague 1,95 €» con enlace acortado. No pulsar, no pagar, informar y borrar. Si se introdujo la tarjeta: avisar al banco, cambiar claves y **denunciar**. Ayuda: **017**.
+# Asistentes de IA en el trabajo administrativo
+Un asistente genera texto **probable**, no necesariamente cierto. Puede **inventar** artículos o sentencias.
+**Buena petición**: contexto, tarea, formato, tono, límites y ejemplo. «Eres auxiliar en una oficina de registro. Resume este texto público en cinco puntos, en lenguaje claro, y señala lo que no aparezca».
+Reglas:
+- Usar solo herramientas **autorizadas**. **No introducir** datos personales, expedientes, claves ni información reservada.
+- **Comprobar** cifras, fechas y citas en la fuente oficial. La persona responde del resultado.
+- No decidir por ella: el **artículo 22 del RGPD** limita las decisiones basadas únicamente en tratamiento automatizado que produzcan efectos jurídicos.
+- **Transparencia**: el Reglamento (UE) 2024/1689 exige informar a quien interactúa con un sistema de IA en los casos previstos y prohíbe algunas prácticas.
+**Copilot** en Microsoft 365: en Word redacta y resume; en Excel propone fórmulas y análisis; en Outlook resume hilos; en Teams, reuniones. Accede a lo que la persona **ya puede ver**: si los permisos están mal, los mostrará.
+**Sesgo**: resultados injustos por datos o diseño. **Alucinación**: contenido inventado con apariencia correcta. **Instrucción** o *prompt*: petición que se da al modelo.
+# Practicar con enunciados
+- «El candado asegura que la página es de la Administración». **Falso**.
+- «La ventana privada impide que el organismo vea qué sitios visitas». **Falso**.
+- «Internet y web son sinónimos». **Falso**.
+- «Para limitar la búsqueda al BOE se escribe site:boe.es». **Verdadero**.
+- «Puedo pegar un expediente en un asistente gratuito si borro el nombre». **No**: puede seguir siendo identificable y la herramienta no está autorizada.
+> El dominio importa más que el candado.
+> Ventana privada no es anonimato.
+> El pharming altera el DNS; el phishing engaña a la persona.
+> La IA puede inventar citas: se comprueban siempre.
+> Internet es la red; la web, un servicio.
+@@ infbas
+# Unidades y cálculo, sin fallos
+- **Bit** (b) y **byte** (B), ocho bits. Velocidad de red, en bits por segundo; tamaño de archivo, en bytes.
+- Decimales: kB, 1.000; MB, 1.000 kB. Binarias: **KiB**, 1.024; **MiB**, 1.024 KiB. Muchos test usan KB como 1.024: lee el enunciado.
+- Orden: kilo, mega, giga, **tera, peta, exa, zetta, yotta**.
+Ejercicio: descargar 750 MB a 100 Mb/s. 750 × 8 = 6.000 megabits; 6.000 / 100 = **60 segundos**, sin contar pérdidas.
+Ejercicio: fotos de 4 MB en una tarjeta de 32 GB, en decimales: 32.000 / 4 = **8.000** fotos.
+Ejercicio: disco de 1 TB decimal visto en Windows: 10¹² / 1.024³ = **931 GiB**.
+# Arquitectura y ciclo de instrucción
+**Von Neumann**: datos e instrucciones comparten memoria. **Harvard**: memorias separadas.
+Ciclo: **búsqueda** de la instrucción, **decodificación**, **ejecución** y almacenamiento. El **contador de programa** guarda la dirección de la siguiente; el **registro de instrucción**, la actual.
+**Buses**: de **datos**, de **direcciones** y de **control**. Con un bus de direcciones de 32 líneas se alcanzan 2³² posiciones: 4 GiB si cada una es un byte.
+**CISC**, instrucciones complejas (x86); **RISC**, sencillas y uniformes (ARM). **GPU**: gráficos y cálculo paralelo. **NPU**: operaciones de IA.
+**Placa base**: zócalo, *chipset*, ranuras **DIMM**, **PCI Express**, conectores **SATA** y **M.2**, pila de la configuración. **Fuente**: convierte corriente alterna en continua.
+# Ficheros: extensiones que hay que reconocer
+- Texto: .txt, .docx, .odt, .rtf, .pdf. Hojas: .xlsx, .csv, .ods. Presentaciones: .pptx, .odp. Bases: .accdb, .mdb.
+- Imagen: .jpg (pérdida), .png (sin pérdida, transparencia), .gif (animación, 256 colores), .svg (vectorial), .tif, .webp. Audio: .mp3, .wav, .flac. Vídeo: .mp4, .mkv, .avi.
+- Comprimidos: .zip, .rar, .7z. Ejecutables: .exe, .msi, .bat, .ps1. Web: .html, .css, .js. Macros: **.docm, .xlsm**.
+Un archivo `factura.pdf.exe` es un **ejecutable**: por eso conviene mostrar las extensiones.
+# Copias de seguridad con un caso
+- **Completa**: todo. **Diferencial**: cambios desde la última **completa**. **Incremental**: cambios desde la última copia de **cualquier** tipo.
+Completa el domingo y fallo el jueves por la mañana. Con diferenciales diarias: completa y la del **miércoles**. Con incrementales: completa, lunes, martes y miércoles.
+Incremental: rápida de hacer y lenta de restaurar. Diferencial: al revés.
+**3-2-1**: tres copias, dos soportes, una fuera. **Sincronizar no es copiar**: un borrado se replica. Una copia que nunca se ha restaurado no está comprobada.
+# Seguridad: del concepto a la decisión
+- **Confidencialidad**: solo quien debe. **Integridad**: sin cambios no autorizados. **Disponibilidad**: cuando se necesita. **Autenticidad**: quién lo hizo. **Trazabilidad**: qué se hizo y cuándo.
+Asocia: ransomware afecta sobre todo a la **disponibilidad**; alterar una nota, a la **integridad**; perder un portátil sin cifrar, a la **confidencialidad**.
+**Factores de autenticación**: algo que **sabes**, que **tienes** o que **eres**. Contraseña y PIN son el **mismo** tipo: no forman doble factor.
+**Cifrado simétrico**: una clave. **Asimétrico**: pública y privada. **Resumen o hash**: no se descifra. **Firma electrónica**: se crea con la privada y se comprueba con la pública.
+**Incidente**: no apagar sin instrucciones, desconectar de la red, avisar, anotar qué ocurrió y conservar pruebas. Si hay datos personales, el responsable notifica a la **AEPD** en **72 horas** cuando proceda.
+**ENS**: Real Decreto **311/2022**. Categorías básica, media y alta. Todo el personal debe conocer sus normas.
+# Sostenibilidad y ergonomía
+**Pantalla**: borde superior a la altura de los ojos o algo por debajo, a unos 50 a 70 cm, sin reflejos. Codos en ángulo recto, pies apoyados, pausas breves. El **RD 488/1997** regula el trabajo con pantallas.
+**RAEE**: residuos de aparatos eléctricos y electrónicos; no van a la basura común. Antes de retirar un equipo, **borrado seguro** o destrucción del disco.
+# Practicar con enunciados
+- «La RAM conserva los datos al apagar». **Falso**: es volátil.
+- «100 Mb/s son 100 MB por segundo». **Falso**: 12,5.
+- «El software libre es siempre gratuito». **Falso**.
+- «Un gusano necesita un archivo anfitrión». **Falso**: es el virus.
+- «Contraseña y pregunta secreta son doble factor». **Falso**: ambas son algo que sabes.
+> Byte, ocho bits: divide entre 8 para pasar de Mb a MB.
+> Diferencial, desde la completa; incremental, desde la última.
+> Doble factor: categorías distintas.
+> Sincronizar no es hacer copia.
+> RAM volátil; SSD y disco, no.

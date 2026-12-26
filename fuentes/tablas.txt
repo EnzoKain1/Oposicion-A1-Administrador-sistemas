@@ -1,0 +1,635 @@
+## win | ¿Qué hace la combinación %s en Windows 11? | ¿Qué combinación de Windows 11 %s?
+Windows + E || abre el Explorador de archivos
+Windows + D || muestra el escritorio
+Windows + L || bloquea el equipo
+Windows + I || abre Configuración
+Windows + R || abre el cuadro Ejecutar
+Windows + S || abre la búsqueda
+Windows + V || abre el historial del portapapeles
+Windows + A || abre la configuración rápida
+Windows + N || abre las notificaciones y el calendario
+Windows + P || elige cómo proyectar en otra pantalla
+Windows + U || abre las opciones de accesibilidad
+Windows + X || abre el menú de vínculos rápidos
+Windows + Z || muestra los diseños de acople
+Windows + Tab || abre la Vista de tareas
+Alt + F4 || cierra la ventana activa
+Windows + W || abre los widgets
+Windows + Ctrl + D || crea un escritorio virtual
+Windows + Ctrl + O || abre el teclado en pantalla
+## explo | ¿Qué hace %s en el Explorador de archivos? | ¿Con qué se consigue lo siguiente en el Explorador: %s?
+F2 || cambia el nombre del elemento
+F5 || actualiza la ventana
+Alt + Intro || muestra las propiedades
+Ctrl + Mayús + N || crea una carpeta
+Ctrl + T || abre una pestaña
+Mayús + Supr || elimina sin pasar por la Papelera
+Alt + P || muestra el panel de vista previa
+Ctrl + Mayús + C || copia la ruta de acceso
+Alt + flecha arriba || sube a la carpeta superior
+Ctrl + Z || deshace la última operación
+## explo | ¿Qué tipo de archivo corresponde a la extensión %s? | ¿Qué extensión corresponde a %s?
+.docx || un documento de Word
+.xlsx || un libro de Excel
+.accdb || una base de datos de Access
+.pptx || una presentación de PowerPoint
+.zip || una carpeta comprimida
+.exe || un programa ejecutable
+.txt || un texto sin formato
+.csv || datos separados por comas o punto y coma
+.mp3 || un archivo de audio
+.lnk || un acceso directo
+## word | En Word en español, ¿qué hace %s? | En Word en español, ¿qué combinación %s?
+Ctrl + N || aplica negrita
+Ctrl + K || aplica cursiva
+Ctrl + S || aplica subrayado
+Ctrl + G || guarda el documento
+Ctrl + A || abre un documento
+Ctrl + U || crea un documento nuevo
+Ctrl + E || selecciona todo
+Ctrl + T || centra el párrafo
+Ctrl + Q || alinea a la izquierda
+Ctrl + D || alinea a la derecha
+Ctrl + J || justifica el párrafo
+Ctrl + B || abre la búsqueda en Navegación
+Ctrl + L || abre Reemplazar
+Ctrl + Intro || inserta un salto de página
+Mayús + Intro || inserta un salto de línea
+F12 || abre Guardar como
+F7 || revisa la ortografía y la gramática
+Mayús + F7 || abre los sinónimos
+Alt + Ctrl + O || inserta una nota al pie
+Alt + Ctrl + L || inserta una nota al final
+## word | ¿En qué ficha de Word está %s? | ¿Qué opción se encuentra en la ficha %s de Word?
+la opción Encabezado || Insertar
+la opción Interlineado || Inicio
+la opción Orientación de la página || Disposición
+la opción Insertar cita || Referencias
+la opción Iniciar combinación de correspondencia || Correspondencia
+la opción Control de cambios || Revisar
+la opción Regla || Vista
+la opción Bordes de página || Diseño
+## excel | ¿Qué hace la función %s de Excel? | ¿Qué función de Excel %s?
+CONTAR || cuenta las celdas con números
+CONTARA || cuenta las celdas no vacías
+CONTAR.BLANCO || cuenta las celdas vacías
+CONTAR.SI || cuenta las celdas que cumplen un criterio
+SUMAR.SI || suma las celdas que cumplen un criterio
+PROMEDIO || calcula la media aritmética
+MEDIANA || devuelve el valor central
+RESIDUO || devuelve el resto de una división
+ENTERO || redondea hacia abajo hasta el entero inferior
+LARGO || devuelve el número de caracteres de un texto
+EXTRAE || devuelve caracteres del interior de un texto
+IZQUIERDA || devuelve los primeros caracteres de un texto
+DERECHA || devuelve los últimos caracteres de un texto
+NOMPROPIO || pone en mayúscula la primera letra de cada palabra
+ESPACIOS || quita los espacios sobrantes de un texto
+HOY || devuelve la fecha actual sin la hora
+AHORA || devuelve la fecha y la hora actuales
+DIAS.LAB || cuenta los días laborables entre dos fechas
+SI.ERROR || devuelve un valor alternativo si la fórmula falla
+COINCIDIR || devuelve la posición de un valor en un rango
+PAGO || calcula la cuota de un préstamo
+UNICOS || devuelve los valores sin repetir
+JERARQUIA.EQV || devuelve el puesto de un número en una lista
+K.ESIMO.MAYOR || devuelve el valor que ocupa un puesto por tamaño
+## excel | ¿Qué indica el error %s en Excel? | ¿Qué error muestra Excel cuando %s?
+#¡DIV/0! || se divide entre cero
+#N/D || no se encuentra el valor buscado
+#¿NOMBRE? || no se reconoce un texto de la fórmula
+#¡REF! || la referencia a una celda no es válida
+#¡VALOR! || un argumento es de un tipo incorrecto
+#¡NUM! || un valor numérico no es válido
+#¡NULO! || dos rangos no tienen intersección
+#¡DESBORDAMIENTO! || el resultado de la matriz no tiene sitio
+## excel | ¿Qué hace %s en Excel? | ¿Qué combinación o tecla de Excel %s?
+F2 || edita la celda activa
+F4 al editar una referencia || alterna entre relativa, absoluta y mixta
+F9 || recalcula el libro
+F11 || crea un gráfico en una hoja nueva
+Mayús + F11 || inserta una hoja
+Mayús + F3 || abre Insertar función
+Ctrl + 1 || abre Formato de celdas
+Ctrl + T || convierte el rango en tabla
+Ctrl + Inicio || va a la celda A1
+Ctrl + AvPág || pasa a la hoja siguiente
+Alt + Intro || inserta un salto de línea en la celda
+Ctrl + Mayús + L || activa o quita los filtros
+## access | En Access, ¿para qué sirve lo siguiente: %s? | En Access, ¿qué elemento %s?
+la tabla || almacena los datos
+la consulta || selecciona, calcula o modifica datos
+el formulario || facilita introducir y ver registros
+el informe || presenta los datos para imprimirlos
+la macro || automatiza una serie de acciones
+el módulo || contiene código de Visual Basic
+la clave principal || identifica cada registro sin repetirse
+la máscara de entrada || controla cómo se escriben los datos
+la regla de validación || limita los valores que se aceptan
+el índice || acelera la búsqueda por un campo
+## access | ¿Qué hace en Access una consulta %s? | ¿Qué tipo de consulta de Access %s?
+de selección || muestra registros sin modificarlos
+de actualización || cambia valores de registros existentes
+de eliminación || borra registros de una tabla
+de datos anexados || agrega registros a una tabla existente
+de creación de tabla || genera una tabla nueva con el resultado
+de referencias cruzadas || resume datos en filas y columnas
+de parámetros || pide un valor cada vez que se ejecuta
+## outlook | ¿Qué permite en Outlook lo siguiente: %s? | ¿Qué elemento de Outlook %s?
+una regla || aplica acciones automáticas a los mensajes
+una categoría || clasifica elementos con un color
+un paso rápido || ejecuta varias acciones con un clic
+una carpeta de búsqueda || reúne mensajes que cumplen un criterio sin moverlos
+el asistente para programación || compara la disponibilidad de los asistentes
+la respuesta automática || contesta sola durante una ausencia
+la marca de seguimiento || señala un mensaje para actuar después
+la firma || añade un texto final a los mensajes
+## outlook | ¿Qué característica define en Microsoft 365 a %s? | ¿Qué elemento de Microsoft 365 %s?
+un canal estándar || es visible para todo el equipo
+un canal privado || es visible solo para parte del equipo
+un canal compartido || admite personas que no son del equipo
+el chat || guarda sus archivos en el OneDrive de quien los envía
+SharePoint || guarda los archivos de los canales de un equipo
+Planner || organiza tareas en tableros
+Forms || crea formularios y encuestas
+OneNote || reúne notas en cuadernos
+## infbas | ¿Qué hace este tipo de amenaza: %s? | ¿Qué amenaza %s?
+virus || infecta archivos y necesita que se ejecuten
+gusano || se propaga por la red sin intervención
+troyano || se hace pasar por un programa legítimo
+ransomware || cifra los datos y exige un rescate
+spyware || recopila información sin permiso
+keylogger || registra las pulsaciones del teclado
+adware || muestra publicidad no deseada
+rootkit || oculta la presencia de un intruso en el sistema
+phishing || suplanta a una entidad por correo para robar datos
+vishing || engaña mediante una llamada de voz
+## infbas | ¿Qué función cumple %s? | ¿Qué componente %s?
+la ALU || realiza operaciones aritméticas y lógicas
+la unidad de control || interpreta y coordina las instrucciones
+la memoria RAM || guarda temporalmente lo que se está usando
+la memoria caché || acelera el acceso a los datos más usados
+la placa base || conecta los componentes del equipo
+la fuente de alimentación || suministra corriente a los componentes
+la tarjeta gráfica || genera la imagen que muestra el monitor
+la tarjeta de red || comunica el equipo con la red
+el SSD || almacena datos de forma permanente sin partes móviles
+## internet | ¿Qué hace %s en el navegador? | ¿Qué combinación del navegador %s?
+Ctrl + T || abre una pestaña
+Ctrl + W || cierra la pestaña actual
+Ctrl + Mayús + T || reabre la última pestaña cerrada
+Ctrl + H || muestra el historial
+Ctrl + J || muestra las descargas
+Ctrl + D || guarda la página en favoritos
+Ctrl + F || busca texto en la página
+F11 || activa la pantalla completa
+Ctrl + Mayús + Supr || abre el borrado de datos de navegación
+Ctrl + L || selecciona la barra de direcciones
+## internet | ¿Para qué sirve %s? | ¿Qué protocolo o servicio %s?
+HTTPS || transfiere páginas web con cifrado
+DNS || traduce nombres de dominio a direcciones IP
+DHCP || asigna direcciones IP automáticamente
+FTP || transfiere archivos
+SMTP || envía correo electrónico
+IMAP || sincroniza el buzón con el servidor
+SSH || permite el acceso remoto cifrado por consola
+NTP || sincroniza la hora
+## docreg | ¿Qué contiene o para qué sirve %s? | ¿Qué documento %s?
+la resolución || decide y pone fin a un procedimiento
+el acta || deja constancia de lo tratado en una sesión
+el certificado || acredita un hecho que consta en los archivos
+el informe || ofrece una opinión o valoración técnica
+la notificación || comunica un acto a la persona interesada
+la solicitud || inicia un procedimiento a petición de una persona
+el oficio || comunica asuntos entre órganos administrativos
+la diligencia || hace constar un hecho dentro del expediente
+## docreg | ¿Qué servicio presta %s? | ¿Qué plataforma pública %s?
+Cl@ve || identifica a las personas ante las Administraciones
+Notific@ || gestiona el envío de notificaciones
+SIR || intercambia asientos entre registros
+FACe || recibe facturas electrónicas de proveedores
+@firma || valida certificados y firmas
+InSide || gestiona expedientes y documentos electrónicos
+Archive || conserva el archivo electrónico definitivo
+GEISER || es una aplicación de registro de entrada y salida
+DEHú || reúne las notificaciones de una persona en un punto
+Autofirma || permite firmar documentos en el propio equipo
+## atenc | En la comunicación, ¿qué es %s? | En la comunicación, ¿qué elemento %s?
+el emisor || elabora y transmite el mensaje
+el receptor || recibe e interpreta el mensaje
+el canal || es el medio por el que circula el mensaje
+el código || es el conjunto de signos compartidos
+el contexto || es la situación que rodea la comunicación
+la retroalimentación || confirma cómo se ha entendido el mensaje
+el ruido || dificulta la recepción del mensaje
+## infoadm | ¿Qué plazo corresponde a %s? | -
+contestar una queja del RD 951/2005 || 20 días hábiles
+resolver una solicitud de acceso a la información pública || Un mes, ampliable a otro
+contestar una petición de la LO 4/2001 || Tres meses
+subsanar una solicitud incompleta según la Ley 39/2015 || Diez días hábiles
+acudir al Defensor del Pueblo desde que se conocen los hechos || Un año
+subsanar un escrito de petición de la LO 4/2001 || 15 días
+## recursos | ¿Qué plazo corresponde a %s? | -
+interponer alzada contra un acto expreso || Un mes
+resolver un recurso de alzada || Tres meses
+interponer recurso contencioso-administrativo contra un acto expreso || Dos meses
+declarar la lesividad de un acto anulable favorable || Cuatro años
+reclamar responsabilidad patrimonial || Un año
+el rechazo de una notificación electrónica a la que no se accede || Diez días naturales
+resolver la responsabilidad patrimonial || Seis meses
+## pj | ¿De qué asuntos conoce %s del Tribunal Supremo? | ¿Qué sala del Tribunal Supremo %s?
+la Sala Primera || conoce de lo civil
+la Sala Segunda || conoce de lo penal
+la Sala Tercera || conoce de lo contencioso-administrativo
+la Sala Cuarta || conoce de lo social
+la Sala Quinta || conoce de lo militar
+## pj | ¿Qué función desempeña %s? | ¿Qué órgano o figura %s?
+el Consejo General del Poder Judicial || gobierna a jueces y magistrados
+el Ministerio Fiscal || promueve la acción de la justicia
+el Tribunal Constitucional || es el intérprete supremo de la Constitución
+el letrado de la Administración de Justicia || ejerce la fe pública judicial
+el Tribunal Supremo || es superior en todos los órdenes jurisdiccionales
+el Tribunal Superior de Justicia || culmina la organización judicial en una comunidad autónoma
+el Defensor del Pueblo || defiende los derechos del Título I como comisionado de las Cortes
+## ccaa | ¿Qué regula el artículo %s de la Constitución? | ¿Qué artículo de la Constitución %s?
+148 || enumera las competencias que pueden asumir las comunidades
+149 || enumera las competencias exclusivas del Estado
+150 || prevé leyes marco, de transferencia y de armonización
+155 || permite medidas para obligar a una comunidad a cumplir
+140 || garantiza la autonomía de los municipios
+141 || define la provincia como entidad local
+156 || reconoce la autonomía financiera de las comunidades
+145 || prohíbe la federación de comunidades
+## ccaa | ¿Qué hace en el gobierno local %s? | ¿Qué órgano local %s?
+el Pleno || aprueba el presupuesto y las ordenanzas
+el alcalde || preside la corporación y dicta bandos
+la Junta de Gobierno Local || asiste al alcalde en sus atribuciones
+los tenientes de alcalde || sustituyen al alcalde por orden de nombramiento
+la Diputación || gobierna y administra la provincia
+el cabildo || gobierna una isla canaria
+el concejo abierto || gobierna mediante asamblea de todos los electores
+## ue | ¿Dónde tiene su sede %s? | -
+el Banco Central Europeo || Fráncfort
+la Comisión Europea || Bruselas
+el Parlamento Europeo || Estrasburgo
+el Tribunal de Justicia de la UE || Luxemburgo
+Europol || La Haya
+la Agencia de la Unión Europea para la Ciberseguridad || Atenas
+la Oficina de Propiedad Intelectual de la UE || Alicante
+## ue | ¿Qué hizo el tratado o acta de %s? | ¿Qué tratado o acta %s?
+París, 1951 || creó la Comunidad Europea del Carbón y del Acero
+Roma, 1957 || creó la Comunidad Económica Europea y Euratom
+Acta Única Europea, 1986 || impulsó el mercado interior para finales de 1992
+Maastricht, 1992 || creó la Unión Europea y la ciudadanía europea
+Lisboa, 2007 || dio personalidad jurídica a la Unión
+## ue | ¿Qué hace %s? | ¿Qué institución de la Unión %s?
+el Consejo Europeo || define las orientaciones políticas generales
+la Comisión Europea || propone la legislación y vela por los tratados
+el Parlamento Europeo || representa a los ciudadanos y colegisla
+el Consejo || representa a los Gobiernos y colegisla
+el Tribunal de Justicia || garantiza la interpretación uniforme del derecho europeo
+el Banco Central Europeo || dirige la política monetaria del euro
+el Tribunal de Cuentas || fiscaliza ingresos y gastos de la Unión
+## age | ¿Qué hace %s en un ministerio? | En un ministerio, ¿qué cargo %s?
+el ministro || dirige el departamento y dicta órdenes ministeriales
+el secretario de Estado || dirige un sector de actividad bajo el ministro
+el subsecretario || dirige los servicios comunes y el personal
+el secretario general técnico || se ocupa de la producción normativa y las publicaciones
+el director general || gestiona áreas funcionalmente homogéneas
+el subdirector general || ejecuta de forma inmediata los proyectos bajo un director
+## age | ¿Qué efecto tiene %s? | ¿Qué figura %s?
+la delegación de competencias || traslada el ejercicio, no la titularidad
+la avocación || atrae al superior un asunto concreto
+la encomienda de gestión || encarga actividades materiales o técnicas
+la delegación de firma || permite firmar sin alterar la competencia
+la suplencia || cubre una vacante, ausencia o enfermedad
+la desconcentración || traslada titularidad y ejercicio a un órgano dependiente
+## pge | ¿Qué capítulo de gasto recoge %s? | ¿Qué recoge el %s de gasto?
+los gastos de personal || Capítulo 1
+los gastos corrientes en bienes y servicios || Capítulo 2
+los gastos financieros || Capítulo 3
+las transferencias corrientes || Capítulo 4
+el fondo de contingencia || Capítulo 5
+las inversiones reales || Capítulo 6
+las transferencias de capital || Capítulo 7
+los activos financieros || Capítulo 8
+los pasivos financieros || Capítulo 9
+## pge | ¿Qué ocurre en la fase de %s? | ¿En qué fase del gasto %s?
+autorización || se aprueba el gasto sin efectos ante terceros
+compromiso || se vincula a la Hacienda con un tercero
+reconocimiento de la obligación || se declara la deuda tras acreditar la prestación
+propuesta de pago || se solicita que se ordene el pago
+pago material || se entrega el dinero al acreedor
+## fp | ¿Qué caracteriza al personal %s? | ¿Qué personal %s?
+funcionario de carrera || ocupa puestos de forma permanente por nombramiento legal
+funcionario interino || cubre necesidades urgentes y temporales como funcionario
+laboral || presta servicios mediante contrato de trabajo
+eventual || realiza funciones de confianza o asesoramiento especial
+directivo profesional || realiza funciones directivas definidas en normas específicas
+## fp | ¿Qué titulación corresponde al %s? | ¿A qué grupo o subgrupo corresponde %s?
+grupo A || el título universitario de Grado
+grupo B || el título de Técnico Superior
+subgrupo C1 || el título de Bachiller o Técnico
+subgrupo C2 || el título de Graduado en ESO
+conjunto de agrupaciones profesionales || ninguna titulación exigida
+## fpd | ¿Qué retribuye %s? | ¿Qué concepto retributivo %s?
+el sueldo || retribuye la pertenencia a un subgrupo
+el trienio || retribuye cada tres años de servicio
+el complemento de destino || retribuye el nivel del puesto
+el complemento específico || retribuye condiciones particulares del puesto
+la productividad || retribuye el especial rendimiento
+las gratificaciones || retribuyen servicios extraordinarios fuera de la jornada
+## fpd | ¿Cuál es el plazo de prescripción de %s? | -
+las faltas muy graves || Tres años
+las faltas graves || Dos años
+las faltas leves || Seis meses
+las sanciones por faltas leves || Un año
+los derechos y obligaciones de la Hacienda Pública estatal || Cuatro años
+## fuentes | ¿Qué norma aprueba %s? | -
+el desarrollo directo de un derecho fundamental || Ley orgánica
+un texto refundido || Real decreto legislativo
+una medida urgente del Gobierno con rango de ley || Real decreto-ley
+un reglamento del Consejo de Ministros || Real decreto
+un reglamento de un ministro || Orden ministerial
+## lcsp | ¿Qué es %s en contratación pública? | ¿Qué documento o figura de la contratación %s?
+el pliego de prescripciones técnicas || describe las características de la prestación
+el pliego de cláusulas administrativas || fija derechos y obligaciones de las partes
+la mesa de contratación || asiste al órgano y valora las ofertas
+el DEUC || es la declaración responsable normalizada europea
+el responsable del contrato || supervisa la ejecución
+el acuerdo marco || fija condiciones para contratos posteriores
+## norma | ¿De qué trata la norma %s? | ¿Qué norma %s?
+ISO/IEC 27001 || fija requisitos de gestión de la seguridad
+ISO/IEC 27002 || describe controles de seguridad
+ISO/IEC 27005 || orienta la gestión de riesgos de seguridad
+ISO/IEC 20000-1 || fija requisitos de gestión de servicios
+ISO 22301 || fija requisitos de continuidad del negocio
+ISO 9001 || fija requisitos de gestión de la calidad
+ISO/IEC 25010 || define el modelo de calidad del producto software
+ISO/IEC 12207 || describe procesos del ciclo de vida del software
+ISO/IEC 38500 || trata del gobierno de las tecnologías
+ISO/IEC 42001 || fija requisitos de gestión de la inteligencia artificial
+ISO/IEC 15408 || recoge los criterios comunes de evaluación de seguridad
+ISO 14721 || describe el modelo de archivo abierto OAIS
+## norma | ¿Qué hace la entidad %s? | ¿Qué entidad %s?
+UNE || normaliza en España
+ENAC || acredita a certificadores y laboratorios en España
+ETSI || normaliza telecomunicaciones en Europa
+CENELEC || normaliza electrotecnia en Europa
+IETF || publica los documentos RFC de Internet
+W3C || elabora recomendaciones para la web
+IEEE || elabora las normas 802 de redes
+OMG || mantiene UML y BPMN
+## mail | ¿Qué servicio usa por defecto el puerto %s? | ¿Qué puerto usa por defecto %s?
+25 || SMTP entre servidores
+587 || envío de correo autenticado
+993 || IMAP sobre TLS
+995 || POP3 sobre TLS
+389 || LDAP
+636 || LDAP sobre TLS
+53 || DNS
+88 || Kerberos
+3268 || catálogo global de Active Directory
+## mail | ¿Qué hace %s? | ¿Qué mecanismo del correo %s?
+SPF || indica qué servidores pueden enviar por un dominio
+DKIM || firma el mensaje con la clave del dominio
+DMARC || fija la política ante fallos de autenticación
+MIME || permite adjuntos y varios tipos de contenido
+S/MIME || cifra y firma mensajes con certificados X.509
+STARTTLS || pasa a cifrada una conexión ya abierta
+## appsec | ¿En qué consiste %s? | ¿Qué ataque %s?
+la inyección SQL || altera una consulta mediante la entrada
+el XSS || ejecuta código en el navegador de otra persona
+el CSRF || aprovecha la sesión abierta de la víctima
+el SSRF || hace que el servidor llame a otros recursos
+el XXE || abusa de entidades externas en XML
+el clickjacking || engaña para pulsar sobre una página oculta
+el recorrido de directorios || accede a archivos fuera de la ruta prevista
+## appsec | ¿Qué es %s? | ¿Qué técnica o recurso %s?
+SAST || analiza el código fuente sin ejecutarlo
+DAST || prueba la aplicación en ejecución
+SCA || localiza dependencias vulnerables
+SBOM || es el inventario de componentes del software
+CVE || identifica una vulnerabilidad concreta
+CWE || clasifica tipos de debilidad
+CVSS || puntúa la gravedad de una vulnerabilidad
+EPSS || estima la probabilidad de explotación
+## cibernac | ¿Para qué sirve la herramienta %s del CCN? | ¿Qué herramienta del CCN %s?
+LUCIA || gestiona ciberincidentes
+PILAR || analiza riesgos
+INES || recoge el estado de seguridad de los organismos
+CLARA || comprueba la configuración técnica de los equipos
+ELENA || simula técnicas de cibervigilancia
+microCLAUDIA || protege frente a código dañino con vacunas
+REYES || comparte inteligencia de amenazas
+## itil | ¿Qué es en ITIL %s? | ¿Qué concepto de ITIL %s?
+un incidente || interrumpe o degrada un servicio
+un problema || es la causa de uno o más incidentes
+un error conocido || está analizado, pero sin resolver
+una petición de servicio || es una solicitud habitual de un usuario
+un cambio estándar || está preautorizado por su bajo riesgo
+la CMDB || registra los elementos de configuración
+un SLA || acuerda niveles de servicio con el cliente
+un OLA || acuerda niveles entre unidades internas
+## contin | ¿Qué mide %s? | ¿Qué parámetro %s?
+el RTO || es el tiempo objetivo para recuperar el servicio
+el RPO || es la pérdida de datos admisible
+el MTPD || es la interrupción máxima tolerable
+el MBCO || es el nivel mínimo de servicio aceptable
+el MTTR || es el tiempo medio de reparación
+el MTBF || es el tiempo medio entre fallos
+## iam | ¿Cómo asigna permisos el modelo %s? | ¿Qué modelo de acceso %s?
+DAC || deja que decida el propietario del recurso
+MAC || usa etiquetas de seguridad obligatorias
+RBAC || asigna permisos según el rol
+ABAC || decide según atributos y contexto
+ACL || lista permisos en cada recurso
+## iam | ¿Para qué sirve %s? | ¿Qué protocolo o estándar %s?
+SAML 2.0 || intercambia aserciones XML de identidad
+OAuth 2.0 || delega la autorización de acceso a recursos
+OpenID Connect || añade autenticación sobre OAuth
+Kerberos || autentica con tiques y clave simétrica
+RADIUS || centraliza la autenticación de acceso a la red
+SCIM || automatiza altas y bajas de cuentas
+FIDO2 || autentica con claves ligadas al dominio
+TOTP || genera códigos temporales a partir de la hora
+## bpmn | ¿Qué representa en BPMN %s? | ¿Qué elemento de BPMN %s?
+la piscina || representa a un participante
+la calle || representa un rol dentro del participante
+el rombo || representa una compuerta
+el rectángulo redondeado || representa una actividad
+el círculo de borde fino || representa un evento de inicio
+el círculo de borde grueso || representa un evento de fin
+la línea discontinua entre piscinas || representa un flujo de mensaje
+## sig | ¿Qué ofrece el servicio %s del OGC? | ¿Qué servicio del OGC %s?
+WMS || devuelve imágenes de mapa
+WMTS || sirve teselas pregeneradas
+WFS || devuelve objetos vectoriales
+WCS || devuelve coberturas ráster con sus valores
+CSW || consulta catálogos de metadatos
+WPS || ejecuta procesos geográficos
+## elearn | ¿Para qué sirve la especificación %s? | ¿Qué especificación %s?
+SCORM || empaqueta cursos y los comunica con el LMS
+xAPI || registra experiencias dentro y fuera del LMS
+LTI || conecta herramientas externas
+QTI || describe preguntas y exámenes
+LOM || describe metadatos de objetos de aprendizaje
+## datos | ¿Para qué sirve %s? | ¿Qué estándar o herramienta %s?
+RDF || representa datos como sujeto, predicado y objeto
+SPARQL || consulta grafos RDF
+OWL || define ontologías
+SKOS || representa tesauros y vocabularios
+DCAT || describe catálogos de datos
+Apache Spark || procesa grandes volúmenes en memoria distribuida
+Apache Kafka || transmite flujos de eventos
+## chain | ¿Qué caracteriza a %s? | ¿Qué mecanismo o concepto %s?
+la prueba de trabajo || exige resolver un problema de cómputo
+la prueba de participación || elige validadores que depositan fondos
+la prueba de autoridad || usa validadores conocidos y autorizados
+el árbol de Merkle || resume las transacciones de un bloque
+el contrato inteligente || ejecuta condiciones programadas
+el oráculo || aporta datos externos a la cadena
+## acceso | ¿Qué función tiene %s? | ¿Qué equipo %s?
+la OLT || termina la fibra pasiva en la central
+la ONT || termina la fibra en casa del usuario
+el divisor óptico || reparte la señal sin alimentación
+el DSLAM || concentra líneas xDSL
+el CMTS || gestiona los cablemódems
+el nodo óptico || une fibra y coaxial en una red HFC
+## intranet | ¿Qué es %s? | ¿Qué red o elemento %s?
+SARA || conecta las Administraciones españolas
+TESTA || conecta las Administraciones con las instituciones europeas
+RedIRIS || es la red académica española
+GÉANT || interconecta las redes académicas europeas
+la DMZ || aísla los servidores publicados en Internet
+la extranet || da acceso controlado a terceros
+## img | ¿Qué reconoce la tecnología %s? | ¿Qué tecnología %s?
+OCR || reconoce caracteres impresos
+ICR || reconoce escritura manual
+OMR || detecta marcas en posiciones fijas
+MICR || lee caracteres de tinta magnética
+## apps | ¿Qué es %s? | ¿Qué tecnología o componente %s?
+Kotlin || es el lenguaje recomendado para Android
+Swift || es el lenguaje principal en iOS
+Flutter || usa Dart y dibuja su propia interfaz
+React Native || usa JavaScript con componentes nativos
+FCM || entrega notificaciones push en Android
+APNs || entrega notificaciones push en iPhone
+Gradle || construye proyectos Android
+## php | ¿Qué es %s en el ecosistema PHP? | En el ecosistema PHP, ¿qué herramienta %s?
+Composer || gestiona las dependencias
+Packagist || es el repositorio principal de paquetes
+PHPUnit || ejecuta pruebas unitarias
+Twig || genera vistas mediante plantillas
+Doctrine || relaciona objetos y tablas
+OPcache || guarda en memoria el código compilado
+PDO || ofrece una interfaz común de acceso a datos
+## ecom | ¿Qué relación describe %s? | ¿Qué modelo %s?
+B2B || vende entre empresas
+B2C || vende de empresa a consumidor
+C2C || vende entre particulares
+B2G || vende de empresa a Administración
+C2B || ofrece del particular a la empresa
+## telecom | ¿Qué hace %s? | ¿Qué organismo %s?
+la CNMC || define y analiza los mercados de comunicaciones
+el BEREC || reúne a los reguladores europeos de comunicaciones
+la UIT || coordina las telecomunicaciones a escala mundial
+el INCIBE || ayuda en ciberseguridad a ciudadanía y empresas
+Red.es || gestiona los dominios .es
+la AEPD || supervisa la protección de datos en España
+## direc | ¿Qué propuso %s? | ¿Quién %s?
+Maslow || ordenó las necesidades en una pirámide
+Herzberg || distinguió factores higiénicos y motivadores
+McGregor || formuló las teorías X e Y
+Vroom || explicó la motivación por expectativas
+Kotter || describió ocho pasos para el cambio
+Tuckman || describió las fases de un equipo
+Kaplan y Norton || crearon el cuadro de mando integral
+Fisher y Ury || desarrollaron el método Harvard de negociación
+## calid | ¿Qué permite %s? | ¿Qué herramienta de calidad %s?
+el diagrama de Ishikawa || ordena las causas de un problema
+el diagrama de Pareto || señala las pocas causas más importantes
+los cinco porqués || busca la causa raíz preguntando
+el SIPOC || resume proveedores, entradas, proceso, salidas y clientes
+el ciclo PDCA || planifica, hace, verifica y actúa
+DMAIC || reduce la variabilidad en Seis Sigma
+## gobtic | ¿Qué significa en Métrica v3 %s? | ¿Qué proceso de Métrica v3 %s?
+PSI || planifica los sistemas de información
+EVS || estudia la viabilidad del sistema
+ASI || analiza el sistema
+DSI || diseña el sistema
+CSI || construye el sistema
+IAS || implanta y acepta el sistema
+MSI || mantiene el sistema
+## conserv | ¿Qué papel tiene %s? | ¿Qué elemento de conservación %s?
+el SIP || entrega contenido al archivo
+el AIP || se conserva en el archivo
+el DIP || se facilita a quien consulta
+PREMIS || describe metadatos de conservación
+METS || empaqueta metadatos y estructura
+Dublin Core || describe recursos con quince elementos básicos
+## emerg | ¿Para qué se usa %s? | ¿Qué tecnología %s?
+MQTT || publica y suscribe mensajes ligeros
+LoRaWAN || conecta sensores a larga distancia en banda libre
+NB-IoT || conecta sensores con red móvil licenciada
+OPC UA || intercambia datos en entornos industriales
+ML-KEM || encapsula claves resistentes a ordenadores cuánticos
+ML-DSA || firma con resistencia a ordenadores cuánticos
+RPA || automatiza tareas imitando acciones en pantalla
+## nofun | ¿Qué hace este patrón: %s? | ¿Qué patrón o técnica %s?
+el cortocircuito || deja de llamar a un servicio que falla
+el reintento con espera || repite la llamada tras una pausa creciente
+el compartimento || aísla recursos para contener un fallo
+la caché || reutiliza respuestas para reducir la carga
+la cola || desacopla en el tiempo a quien pide y a quien procesa
+la idempotencia || permite repetir una operación sin duplicar su efecto
+## erp | ¿De qué se ocupa %s? | ¿Qué sistema %s?
+SIC'3 || lleva la contabilidad de la Administración del Estado
+SOROLLA2 || apoya la gestión económica de los centros gestores
+NEDAES || calcula nóminas de la Administración
+FACe || recibe facturas electrónicas de los proveedores
+un CRM || gestiona la relación con clientes o ciudadanía
+un ERP || integra los procesos internos en una base común
+## si | ¿Qué apoya un sistema de tipo %s? | ¿Qué tipo de sistema %s?
+TPS || registra las operaciones diarias
+MIS || ofrece informes periódicos a mandos intermedios
+DSS || ayuda en decisiones semiestructuradas
+EIS || muestra indicadores a la alta dirección
+ERP || integra los procesos de la organización
+## eco | ¿Qué mide o indica %s? | ¿Qué indicador %s?
+el PIB || mide el valor de la producción final de un periodo
+el IPC || mide la variación de los precios de consumo
+el índice de Gini || mide la desigualdad en la distribución
+el déficit público || indica cuánto superan los gastos a los ingresos en un año
+la deuda pública || indica el saldo acumulado pendiente
+la balanza de pagos || recoge las transacciones con el exterior
+## demo | ¿Cómo se calcula la %s? | -
+tasa de paro || Parados entre activos
+tasa de actividad || Activos entre población de 16 y más años
+tasa de empleo || Ocupados entre población de 16 y más años
+tasa de dependencia || Menores y mayores entre población en edad de trabajar
+## ticsoc | ¿De qué trata %s? | ¿Qué norma o texto %s?
+el Reglamento de Servicios Digitales || ordena los servicios intermediarios y sus contenidos
+el Reglamento de Mercados Digitales || impone obligaciones a los guardianes de acceso
+la Ley 10/2021 || regula el trabajo a distancia
+la Ley 12/2021 || presume laboral el reparto mediante plataformas
+la Carta de Derechos Digitales || orienta sobre derechos digitales sin ser norma
+el Reglamento de Inteligencia Artificial || clasifica sistemas según su riesgo
+## mercado | ¿De qué trata %s? | ¿Qué ley %s?
+la Ley 20/2013 || garantiza la unidad de mercado
+la Ley 14/2013 || apoya a los emprendedores
+la Ley 18/2022 || facilita la creación y el crecimiento de empresas
+la Ley 28/2022 || fomenta las empresas emergentes
+la Ley 17/2009 || libera el acceso a actividades de servicios
+la Ley 3/2013 || crea la CNMC
+## resp | ¿Qué ocurre con la responsabilidad patrimonial en caso de %s? | -
+fuerza mayor || No hay indemnización
+silencio tras seis meses || Se entiende desestimada
+reclamación después de un año || El derecho ha prescrito
+dolo o culpa grave del empleado || La Administración le reclama de oficio
+## conv | ¿Qué caracteriza a %s? | ¿Qué figura %s?
+el convenio || persigue un fin común entre las partes
+el contrato || intercambia prestaciones con intereses contrapuestos
+la subvención || entrega dinero sin contraprestación directa
+el encargo a medio propio || ordena una prestación a un ente controlado
+la encomienda || encarga tareas técnicas entre órganos públicos

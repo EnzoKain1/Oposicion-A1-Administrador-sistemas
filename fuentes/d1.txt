@@ -1,0 +1,210 @@
+@@ pj
+# Derechos ante la Justicia y plantas judiciales
+El **art. 24 CE** reconoce la **tutela judicial efectiva** sin indefensión, y en su apartado segundo el juez ordinario predeterminado por la ley, la defensa y asistencia de letrado, la información de la acusación, un proceso público sin dilaciones indebidas y con todas las garantías, los medios de prueba pertinentes, no declarar contra uno mismo, no confesarse culpable y la **presunción de inocencia**.
+La **planta judicial** es el número y distribución de órganos (Ley 38/1988); la **demarcación** es su ámbito territorial. El Estado fija ambas. Las comunidades autónomas participan en la organización de las demarcaciones y muchas gestionan los medios materiales y personales de la Administración de Justicia, pero **no existe un poder judicial autonómico**: los tribunales son siempre del Estado.
+## Los órdenes jurisdiccionales
+- **Civil**: conflictos entre particulares y todo lo no atribuido a otro orden. Es el orden residual.
+- **Penal**: delitos. Está reservado a la jurisdicción penal cualquier proceso por delito.
+- **Contencioso-administrativo**: actos y reglamentos de las Administraciones.
+- **Social**: contratos de trabajo, convenios y Seguridad Social.
+- La jurisdicción **militar** es especial y culmina en la Sala Quinta del Supremo.
+# Carrera judicial y personal al servicio de la Justicia
+La **Carrera Judicial** tiene tres categorías: **juez, magistrado y magistrado del Tribunal Supremo**. Se ingresa sobre todo por oposición y paso por la **Escuela Judicial**; hay también turnos para juristas de reconocida competencia. La **inamovilidad** impide separar, suspender, trasladar o jubilar a un juez salvo por las causas y con las garantías de la ley.
+- **Letrados de la Administración de Justicia** (antes secretarios judiciales): ejercen la **fe pública judicial**, dirigen la oficina judicial e impulsan el proceso. Dependen del Ministerio de Justicia.
+- **Cuerpos generales**: Gestión Procesal, Tramitación Procesal y Auxilio Judicial. **Médicos forenses** entre los especiales.
+- **Policía judicial** (art. 126): depende de jueces, tribunales y Ministerio Fiscal en la averiguación del delito.
+# Cómo distinguir órganos que se confunden
+- **Tribunal Supremo y Tribunal Constitucional**: el primero es la cúspide del Poder Judicial; el segundo es un órgano independiente, compuesto por **12 miembros** nombrados por el Rey para **nueve años** y renovado por terceras partes cada tres.
+- **CGPJ y Ministerio de Justicia**: el Consejo gobierna a los jueces; el Ministerio aporta medios y propone leyes.
+- **Tribunal de Cuentas**: no pertenece al Poder Judicial, aunque tiene jurisdicción contable propia.
+- **Tribunal del Jurado**: **nueve jurados** y un magistrado que lo preside. Emite veredicto; el magistrado dicta sentencia.
+- **Tribunales consuetudinarios**: la LOPJ reconoce cuatro (art. 19): el Tribunal de las Aguas de la Vega Valenciana, el Consejo de Hombres Buenos de Murcia, el Juzgado Privativo de Aguas de Orihuela y el Tribunal del Comuner del Rollet de Gràcia de Aldaia.
+# Un caso para fijarlo
+Una persona recibe una sanción de un ministerio y la recurre sin éxito en vía administrativa. Acudirá al orden **contencioso-administrativo**, y el órgano concreto depende de quién dictó el acto. Si agotada la vía judicial cree vulnerado un derecho fundamental, puede presentar **recurso de amparo** ante el Tribunal Constitucional, que no revisa los hechos: solo la lesión del derecho. Por último, puede acudir al Tribunal Europeo de Derechos Humanos, que pertenece al Consejo de Europa.
+> Los tribunales son del Estado: no hay poder judicial autonómico.
+> Categorías: juez, magistrado y magistrado del Supremo.
+> El Jurado tiene nueve miembros más el magistrado presidente.
+> La fe pública judicial la ejercen los letrados de la Administración de Justicia.
+@@ ccaa
+# Detalle de los estatutos y su reforma
+El contenido mínimo del estatuto está en el **art. 147 CE**: denominación, delimitación del territorio, organización y sede de las instituciones propias, competencias asumidas y bases para el traspaso de servicios. Su reforma sigue el procedimiento que cada estatuto fija y requiere siempre **aprobación por las Cortes mediante ley orgánica**. Los aprobados por la vía del 151 exigen además **referéndum** entre los electores inscritos.
+La lista de las diecisiete comunidades incluye cuatro forales o con especialidades conocidas: País Vasco y **Navarra** (que accedió por la disposición adicional primera, mediante la LO 13/1982, de Reintegración y Amejoramiento del Régimen Foral) tienen **régimen de concierto o convenio económico**; Canarias tiene un régimen económico y fiscal propio.
+## Tipos de competencias
+- **Exclusivas**: un solo titular legisla y ejecuta.
+- **Compartidas**: el Estado dicta las **bases** y la comunidad las desarrolla y ejecuta (por ejemplo, sanidad o régimen estatutario de los funcionarios).
+- **Ejecutivas**: el Estado legisla y la comunidad ejecuta (legislación laboral, propiedad intelectual).
+## Financiación
+El **art. 156** reconoce autonomía financiera con coordinación y solidaridad; la desarrolla la **LO 8/1980 (LOFCA)**. Recursos: impuestos cedidos, recargos, impuestos propios, transferencias, patrimonio y crédito. El **Fondo de Compensación Interterritorial** corrige desequilibrios y se destina a gastos de inversión (art. 158.2).
+El **Senado** es la Cámara de representación territorial. La cooperación se canaliza por **conferencias sectoriales**, la **Conferencia de Presidentes**, comisiones bilaterales y convenios.
+# Más sobre los municipios
+## Órganos y competencias
+- **Pleno**: controla al gobierno local, aprueba el planeamiento general, el reglamento orgánico, las ordenanzas y los **presupuestos**, y vota la moción de censura. Celebra sesión ordinaria cada mes en municipios de más de 20.000 habitantes; cada dos meses entre 5.001 y 20.000; cada tres en los de hasta 5.000.
+- **Alcalde**: dirige el gobierno y la administración, representa al ayuntamiento, convoca y preside el Pleno, dicta **bandos**, es jefe superior del personal y de la **policía municipal**.
+- **Moción de censura**: la propone la mayoría absoluta de concejales, con candidato alternativo.
+- **Municipios de gran población** (Título X LBRL): más de 250.000 habitantes; capitales de provincia de más de 175.000, y otros supuestos que apruebe la asamblea autonómica. Tienen distritos, Junta de Gobierno con más competencias y comisión de sugerencias y reclamaciones.
+## Potestades
+Reglamentaria y de autoorganización, tributaria y financiera, de programación, expropiatoria, sancionadora, de ejecución forzosa y revisión de oficio. Las **ordenanzas** se tramitan con aprobación inicial del Pleno, **información pública** mínima de **30 días** y aprobación definitiva; entran en vigor tras su publicación íntegra en el boletín de la provincia y el transcurso de **15 días hábiles**.
+Las competencias pueden ser **propias, delegadas** o distintas de ambas, estas últimas solo si no ponen en riesgo la sostenibilidad financiera (Ley 27/2013).
+## Otras entidades
+- **Mancomunidad**: asociación voluntaria de municipios para obras y servicios. **Comarca** y **área metropolitana**: las crean las comunidades autónomas por ley.
+- **Diputación provincial**: coordina servicios municipales, asiste a los municipios, sobre todo a los de menor capacidad, y presta servicios supramunicipales. A los diputados provinciales los eligen los concejales: es **elección indirecta**.
+> Navarra accedió por el Amejoramiento del Fuero (LO 13/1982).
+> Fondo de Compensación Interterritorial: gastos de inversión.
+> Ordenanza: aprobación inicial, 30 días de información pública y aprobación definitiva.
+> Los diputados provinciales no los votan directamente los vecinos.
+@@ age
+# Competencia y sus alteraciones
+La competencia es **irrenunciable** y la ejerce el órgano que la tiene atribuida como propia (art. 8 Ley 40/2015). Conviene no mezclar las figuras que la alteran:
+- **Delegación (art. 9)**: transfiere el **ejercicio**, no la titularidad. Los actos se consideran dictados por el órgano **delegante**. Se publica en el boletín oficial y es revocable. No cabe delegar asuntos de relaciones con la Jefatura del Estado, la adopción de disposiciones generales ni la resolución de recursos contra actos propios del delegado. No se puede subdelegar salvo que una ley lo permita.
+- **Avocación (art. 10)**: el superior atrae un **asunto concreto**. Se motiva y se notifica a los interesados. Contra el acuerdo no cabe recurso autónomo.
+- **Encomienda de gestión (art. 11)**: actividades materiales o técnicas.
+- **Delegación de firma (art. 12)**: solo la firma; no altera la competencia ni necesita publicación.
+- **Suplencia (art. 13)**: por vacante, ausencia o enfermedad. No altera la competencia ni requiere publicación.
+Los **conflictos de atribuciones** solo se plantean entre órganos de una misma Administración **no relacionados jerárquicamente**, en asuntos sin procedimiento finalizado.
+# Órganos colegiados
+Se rigen por los **arts. 15 a 22**. Para constituirse válidamente hacen falta **presidente y secretario, o sus suplentes, y la mitad al menos de los miembros**. Pueden reunirse a distancia. Los acuerdos se adoptan por **mayoría de votos**; el presidente dirime los empates salvo que se disponga otra cosa. No se tratan asuntos fuera del orden del día, salvo que estén **todos los miembros** y la urgencia se declare por mayoría. El **acta** la levanta el secretario y recoge asistentes, orden del día, circunstancias de lugar y tiempo, puntos principales y acuerdos.
+# Principios de actuación y funcionamiento
+El **art. 3 Ley 40/2015** añade a los constitucionales los de servicio efectivo a la ciudadanía, simplicidad, claridad y proximidad, participación, objetividad y transparencia, racionalización, buena fe, confianza legítima y lealtad institucional, responsabilidad, planificación por objetivos, eficacia y eficiencia. Las Administraciones se relacionan entre sí **por medios electrónicos**.
+**Instrucciones y órdenes de servicio** (art. 6): dirigen la actividad de los órganos dependientes; su incumplimiento no afecta por sí solo a la validez de los actos.
+# El Gobierno y sus órganos de colaboración
+La Ley 50/1997 regula Presidente, Vicepresidentes, ministros, **Consejo de Ministros** y **Comisiones Delegadas**. Apoyan al Gobierno la **Comisión General de Secretarios de Estado y Subsecretarios**, que prepara el Consejo de Ministros y no puede adoptar acuerdos por delegación, el Secretariado del Gobierno y los **gabinetes**. El **Gobierno en funciones** se limita al despacho ordinario de los asuntos públicos: no puede presentar proyectos de ley ni aprobar el proyecto de presupuestos.
+# Cómo resolver una pregunta de rangos
+Ordena de mayor a menor: ministro, secretario de Estado, subsecretario (y secretario general, Delegado del Gobierno), director general (y secretario general técnico), subdirector general (y Subdelegado del Gobierno). Después pregúntate quién nombra: los altos cargos, por **real decreto del Consejo de Ministros**; los subdirectores, el ministro, secretario de Estado o subsecretario del que dependan.
+> Delegación: el acto es del delegante. Firma y suplencia: no se publican.
+> Avocar es atraer un asunto concreto, con motivación.
+> Quórum: presidente, secretario y la mitad de los miembros.
+> La Comisión General de Secretarios de Estado y Subsecretarios no adopta acuerdos por delegación.
+@@ ue
+# Las competencias de la Unión
+- **Exclusivas (art. 3 TFUE)**: unión aduanera, competencia para el mercado interior, política monetaria de los países del euro, conservación de recursos biológicos marinos y política comercial común.
+- **Compartidas (art. 4)**: mercado interior, política social, cohesión, agricultura y pesca, medio ambiente, consumidores, transportes, energía, y espacio de libertad, seguridad y justicia.
+- **De apoyo (art. 6)**: salud humana, industria, cultura, turismo, educación, protección civil y cooperación administrativa.
+Lo no atribuido a la Unión corresponde a los Estados: es el principio de **atribución**. Los parlamentos nacionales vigilan la **subsidiariedad** mediante el sistema de alerta temprana.
+# Cómo se elabora una norma
+- La **Comisión** propone. Un millón de ciudadanos de al menos una cuarta parte de los Estados puede invitarla a hacerlo: **iniciativa ciudadana europea**.
+- **Primera lectura**: Parlamento y Consejo. **Segunda lectura**, si no coinciden. **Comité de conciliación** y tercera lectura, en su caso. En la práctica, casi todo se acuerda en **diálogos tripartitos**.
+- Procedimientos **especiales**: consulta y aprobación, cuando uno de los dos decide con participación del otro.
+- Publicación en el **Diario Oficial de la Unión Europea**, serie L. Salvo que se diga otra cosa, los reglamentos entran en vigor a los **veinte días**.
+# El control judicial
+- **Recurso por incumplimiento**: contra un Estado; suele iniciarlo la Comisión y puede acabar en multa.
+- **Recurso de anulación**: contra actos de la Unión, en **dos meses**.
+- **Recurso por omisión**: por inactividad de las instituciones.
+- **Cuestión prejudicial**: la plantea un juez nacional; es **obligatoria** para el tribunal cuya decisión no admita recurso.
+- **Recurso por responsabilidad extracontractual**: daños causados por la Unión.
+# Presidentes y sistema de elección
+- **Presidente del Consejo Europeo**: lo eligen los jefes de Estado o de Gobierno por mayoría cualificada.
+- **Presidente de la Comisión**: propuesto por el Consejo Europeo teniendo en cuenta las elecciones, y **elegido por el Parlamento** por mayoría de sus miembros. El colegio completo se somete a voto de aprobación. El Parlamento puede aprobar una **moción de censura** por dos tercios de los votos emitidos que representen la mayoría de sus miembros.
+- **Alto Representante** para Asuntos Exteriores: vicepresidente de la Comisión y presidente del Consejo de Asuntos Exteriores. Lo apoya el **Servicio Europeo de Acción Exterior**.
+- **Presidente del Parlamento**: elegido por los eurodiputados para **dos años y medio**.
+# La ciudadanía y el espacio común
+Es ciudadano de la Unión quien tenga la **nacionalidad de un Estado miembro**. Incluye libre circulación y residencia, sufragio en elecciones municipales y europeas en el Estado de residencia, protección diplomática y consular de otros Estados, petición al Parlamento y queja al Defensor del Pueblo Europeo. El **espacio Schengen** suprime los controles en fronteras interiores; no coincide con la Unión: Irlanda no participa y sí lo hacen Noruega, Islandia, Suiza y Liechtenstein. Tampoco coincide la **zona euro**, que no integran todos los miembros.
+> Exclusivas: aduanas, competencia, moneda del euro, recursos marinos y comercio exterior.
+> Reglamento: entra en vigor a los veinte días si no dice otra cosa.
+> El Parlamento elige al Presidente de la Comisión a propuesta del Consejo Europeo.
+> Schengen, Unión y zona euro son conjuntos distintos.
+@@ pge
+# Un gasto de principio a fin
+Imagina que un ministerio compra 40 sillas por 6.000 euros, IVA incluido.
+- **Retención de crédito (RC)**: se certifica que hay crédito en el capítulo 6 (inventariable) o 2 (no inventariable) y se reserva.
+- **Autorización (A)**: el órgano competente aprueba el gasto.
+- **Compromiso (D)**: se adjudica y nace el vínculo con la empresa.
+- **Reconocimiento de la obligación (O)**: llegan las sillas, se firma la conformidad y se registra la factura.
+- **Propuesta de pago (K)**, **ordenación** y **pago**: el Tesoro transfiere.
+Los documentos contables agrupan fases: **AD**, **ADO** o **ADOK** en gastos sencillos. En un contrato menor es habitual tramitar juntas varias.
+# Las prescripciones y el cierre
+El derecho a reconocer o liquidar créditos a favor o en contra de la Hacienda Pública **prescribe a los cuatro años**. El ejercicio coincide con el **año natural**. Se imputan a él los derechos liquidados durante el año y las obligaciones reconocidas hasta el fin de **diciembre** por gastos realizados dentro del ejercicio. Los créditos no usados **se anulan**, salvo los que puedan incorporarse.
+# Contenido de los Presupuestos
+Los PGE incluyen los presupuestos de los órganos constitucionales con dotación diferenciada, la AGE, los organismos autónomos, la Seguridad Social, las agencias estatales y demás entidades del sector público administrativo, y los presupuestos de explotación y capital de las entidades empresariales y fundacionales.
+El proyecto se acompaña de un **articulado**, los estados de gastos e ingresos y documentación complementaria: memorias, anexo de inversiones, liquidación del año anterior, informe económico y financiero, y memoria de beneficios fiscales.
+## Tramitación en las Cortes
+Congreso: presentación, enmiendas a la totalidad y debate de totalidad, enmiendas parciales, ponencia, Comisión de Presupuestos y Pleno. Después, Senado, que puede enmendar o vetar. La aprobación final es del Congreso. Antes, el Gobierno aprueba los **objetivos de estabilidad** y el **límite de gasto no financiero**, conocido como techo de gasto.
+# Estabilidad presupuestaria
+El **art. 135 CE** da prioridad absoluta al pago de los intereses y el capital de la deuda y prohíbe el déficit estructural por encima de los márgenes de la Unión. La **LO 2/2012** prevé medidas preventivas, correctivas (planes económico-financieros) y coercitivas. El **periodo medio de pago** a proveedores no debe superar **30 días**.
+# Tasas y otros ingresos
+- **Impuesto**: se exige sin contraprestación. **Tasa**: por usar el dominio público o recibir un servicio público que no sea voluntario o no preste el sector privado. **Contribución especial**: por el beneficio que da una obra pública. **Precio público**: cuando el servicio es voluntario y también lo presta el sector privado.
+- Impuestos directos: IRPF, Sociedades. Indirectos: IVA, especiales.
+La tasa del examen de una oposición estatal se paga con el **modelo 790**.
+> RC, A, D, O, K, P: reserva, aprueba, compromete, reconoce, propone y paga.
+> Prescripción de derechos y obligaciones: cuatro años.
+> Prioridad absoluta del pago de la deuda: art. 135 CE.
+> Tasa, servicio obligatorio; precio público, servicio voluntario.
+@@ fp
+# El proceso selectivo paso a paso
+- **Oferta de empleo público**, por real decreto del Consejo de Ministros, y **convocatoria** en el BOE. Las bases **vinculan** a la Administración, al tribunal y a los aspirantes.
+- **Solicitudes**: 20 días hábiles. **Lista provisional** de admitidos y excluidos, con **10 días hábiles** para subsanar, y lista definitiva.
+- **Fase de oposición**, calificación y relación de aprobados. No puede proponerse a **más aspirantes que plazas convocadas**.
+- **Documentación**, nombramiento como funcionario **en prácticas** si hay curso selectivo o periodo de prácticas, **nombramiento de carrera** en el BOE y toma de posesión en **quince días naturales**, o **un mes** si hay que cambiar de localidad (RDL 6/2023, art. 114).
+Se llama a los aspirantes por orden alfabético a partir de la letra que resulta del **sorteo anual**. Los actos del tribunal se recurren en **alzada** ante quien nombró a su presidente. Quien aprueba sin plaza no obtiene derecho alguno, salvo lo que diga la convocatoria.
+## Reserva para personas con discapacidad
+La adaptación de tiempos y medios se pide en la solicitud. El grado mínimo es del **33 %**. Dentro del cupo hay reserva específica para discapacidad intelectual.
+# Cuerpos y puestos
+Los funcionarios se agrupan en **cuerpos, escalas y especialidades**, que se crean, modifican y suprimen por ley. En la AGE son generales, entre otros: Superior de Administradores Civiles (A1), Gestión (A2), General Administrativo (C1) y **General Auxiliar (C2)**. En sistemas: Superior de Sistemas y Tecnologías (A1), Gestión de Sistemas e Informática (A2) y Técnicos Auxiliares de Informática (C1).
+El **grado** pertenece a la persona; el **nivel**, al puesto. Los intervalos en la AGE son: A1, 24 a 30; A2, 20 a 26; B, 18 a 24; C1, 16 a 22; C2, 14 a 18. Los fijó el **RDL 6/2023**, hasta que haya un reglamento. Los del RD 364/1995 (A1, 20 a 30; A2, 16 a 26; C1, 11 a 22; C2, 9 a 18) son los **antiguos**, y aparecen como respuesta trampa.
+La **RPT** indica denominación, grupo, forma de provisión, complementos y requisitos. Es pública.
+# Más sobre las situaciones
+- **Servicios especiales**: se conserva destino de la misma localidad y retribución de trienios. Se computa a efectos de ascensos, trienios y derechos pasivos.
+- **Excedencia por violencia de género**: sin tiempo mínimo de servicios previos ni plazo de permanencia; reserva del puesto los **seis primeros meses**, prorrogables hasta un máximo de dieciocho; retribución íntegra durante los **dos primeros meses**.
+- **Agrupación familiar**: el cónyuge debe residir en otra localidad por tener puesto definitivo en el sector público. No exige tiempo mínimo.
+- **Expectativa de destino y excedencia forzosa**: propias de los planes de empleo de la AGE.
+- **Reingreso**: por concurso, libre designación o adscripción provisional.
+## Suspensión
+La **provisional** es una medida cautelar: se cobran las retribuciones básicas y prestaciones por hijo a cargo. Si no hay sanción de suspensión o separación, se abona lo dejado de percibir. La **firme** superior a seis meses hace perder el puesto.
+# Trampas frecuentes
+- Interino no es sinónimo de temporal laboral: es funcionario.
+- La **libre designación** exige convocatoria pública. No equivale a nombramiento sin publicidad.
+- El personal **eventual** no participa en procesos de provisión.
+- El **concurso** como sistema selectivo es excepcional; como sistema de provisión, es el normal.
+> Subsanar: diez días hábiles. Toma de posesión en la AGE: quince días naturales, o un mes si cambias de localidad.
+> No se aprueba a más aspirantes que plazas convocadas.
+> El grado es de la persona; el nivel, del puesto.
+> Concurso: normal para proveer, excepcional para seleccionar.
+@@ fpd
+# Permisos: qué puede pedir un funcionario
+Los permisos del art. 48 son **retribuidos** salvo que se indique lo contrario.
+- **Accidente o enfermedad graves, hospitalización o intervención** de cónyuge, pareja de hecho o familiar hasta primer grado, o conviviente: **5 días hábiles**. De segundo grado: 4 días hábiles.
+- **Traslado de domicilio** sin cambio de residencia: **un día**.
+- **Exámenes finales** y pruebas definitivas de aptitud: los días de su celebración.
+- **Lactancia de un hijo menor de doce meses**: una hora diaria de ausencia, divisible en dos fracciones, o reducción de jornada, o acumulación en jornadas completas.
+- **Guarda legal**: reducción de jornada con la **disminución de retribuciones** que corresponda, para cuidado de menor de doce años y otros supuestos.
+- **Deber inexcusable de carácter público o personal**, por el tiempo indispensable.
+- **Matrimonio o inscripción de pareja de hecho**: 15 días.
+El art. 49 regula nacimiento, adopción, violencia de género o sexual, cuidado de hijo con cáncer u otra enfermedad grave y **permiso parental** de hasta ocho semanas, hasta que el menor cumpla ocho años.
+**Vacaciones por antigüedad en la AGE**: 23 días hábiles con 15 años de servicio, 24 con 20, 25 con 25 y 26 con 30. **Asuntos particulares adicionales**: dos días al cumplir el sexto trienio y uno más por cada trienio desde el octavo.
+# Procedimiento disciplinario
+- Lo **inicia siempre de oficio** el órgano competente: por iniciativa propia, orden superior, petición razonada o denuncia.
+- Hay **separación entre fase instructora y sancionadora**, encomendadas a órganos distintos.
+- El instructor formula **pliego de cargos**; el interesado contesta en diez días y propone prueba; después llega la **propuesta de resolución**.
+- La **separación del servicio** en la AGE corresponde al ministro.
+- Si los hechos pueden ser delito, se comunica al Ministerio Fiscal y el procedimiento queda en suspenso hasta la resolución judicial. Los hechos probados en sentencia firme vinculan a la Administración.
+Los funcionarios que induzcan a otros a cometer faltas incurren en la misma responsabilidad; quien encubra faltas consumadas muy graves o graves con daño grave para la Administración o los ciudadanos también responde.
+# Leer una nómina
+**Devengos**: sueldo, trienios, complemento de destino, específico, productividad. **Descuentos**: retención de IRPF, cuota de MUFACE, cotización a Seguridad Social o derechos pasivos.
+Ejemplo: una persona del C2 con dos trienios cobra el sueldo de C2 y sus dos trienios; si promociona al C1, el sueldo pasa a ser de C1, pero los **trienios antiguos se cobran con el valor del grupo en que se perfeccionaron**. Los importes cambian cada año con la Ley de Presupuestos o norma equivalente.
+Los descuentos por **huelga** corresponden a los días no trabajados y no son sanción. Las diferencias entre jornada debida y realizada sin justificar se deducen también sin carácter sancionador.
+# Incompatibilidades
+La **Ley 53/1984** parte de una regla: **un solo puesto en el sector público**, salvo excepciones como docencia universitaria a tiempo parcial. La actividad privada exige **reconocimiento de compatibilidad** y no puede menoscabar los deberes ni la imparcialidad. Quedan fuera de la ley la administración del patrimonio personal, la producción literaria, artística o científica, y la colaboración ocasional en coloquios y cursos.
+# Prevención y conciliación
+La **Ley 31/1995** se aplica al empleo público con peculiaridades. Los **delegados de prevención** y el Comité de Seguridad y Salud son los órganos de participación. Los **planes de igualdad** y protocolos frente al acoso son obligatorios en la AGE.
+> El procedimiento disciplinario siempre se inicia de oficio.
+> Quien instruye no sanciona.
+> Los trienios se cobran con el valor del grupo en que se consolidaron.
+> Regla de incompatibilidad: un puesto público, y la actividad privada con reconocimiento previo.
+@@ recursos
+# Plazos y notificaciones: la base de cualquier recurso
+- Los plazos en **días** se entienden **hábiles**: se excluyen sábados, domingos y festivos. En **meses o años**, el plazo vence el mismo ordinal del mes o año de vencimiento.
+- El cómputo empieza el **día siguiente** a la notificación o publicación. Si el último día es inhábil, se prorroga al primer día hábil siguiente.
+- Ejemplo: una resolución notificada el **14 de marzo** puede recurrirse en alzada hasta el **14 de abril**. Si es domingo, hasta el lunes 15, si es hábil. Si se notifica el 31 de enero, el mes vence el último día de febrero.
+- La **notificación electrónica** se entiende practicada al acceder a su contenido, y **rechazada** si pasan **10 días naturales** desde su puesta a disposición sin acceder.
+- En papel, si nadie se hace cargo, se repite **una vez** dentro de los tres días siguientes, en hora distinta. Tras los dos intentos, anuncio en el **BOE**.
+- Una notificación debe contener el texto íntegro, si pone fin o no a la vía administrativa, los recursos que proceden, el órgano y el plazo.
+# Qué actos se pueden recurrir
+Las **resoluciones** y los **actos de trámite cualificados**: los que deciden directa o indirectamente el fondo, impiden continuar, producen indefensión o perjuicio irreparable. Contra los demás trámites se alegan las razones en la resolución final.
+**Ponen fin a la vía administrativa** (art. 114): resoluciones de alzada, las de órganos sin superior jerárquico, acuerdos y pactos finalizadores, responsabilidad patrimonial, y en la AGE los actos de Gobierno, ministros y secretarios de Estado, y de directivos con nivel de director general o superior en materia de personal.
+## Escrito y tramitación
+Contenido (art. 115): nombre e identificación, acto recurrido y razón de la impugnación, lugar, fecha y firma, órgano al que se dirige. **Causas de inadmisión**: incompetencia, falta de legitimación, acto no recurrible, plazo vencido o carencia manifiesta de fundamento. La resolución no puede **agravar la situación inicial** del recurrente: prohibición de reforma a peor.
+# Silencio administrativo
+En procedimientos iniciados **a solicitud**, la regla es el silencio **positivo**. Es negativo, entre otros casos, en el derecho de petición, transferencia de dominio público, impugnación de actos y responsabilidad patrimonial. El **doble silencio** lo invierte: si se recurre en alzada un silencio negativo y tampoco se resuelve, se entiende **estimado**, salvo en las materias excluidas. En procedimientos **de oficio** con efectos desfavorables, el transcurso del plazo produce **caducidad**.
+> Días, hábiles; meses, de fecha a fecha.
+> Rechazo electrónico: diez días naturales.
+> Prohibida la reforma a peor.
+> Doble silencio en alzada: estimatorio.

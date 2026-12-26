@@ -1,0 +1,800 @@
+@@ atenc | Atención al público y a las personas con discapacidad
+# Acogida e información
+La atención al público es la cara visible de la Administración. Se presta por canal **presencial, telefónico y telemático**, y en todos rigen los mismos valores: respeto, claridad, imparcialidad, confidencialidad y eficacia. Cada persona tiene derecho a ser tratada con respeto y deferencia y a ser **asistida en el uso de medios electrónicos** (art. 13 Ley 39/2015).
+## Fases de una atención presencial
+- **Acogida**: saludo, contacto visual, disposición.
+- **Escucha y averiguación**: preguntas abiertas para comprender y cerradas para concretar; reformular lo entendido.
+- **Respuesta**: informar, gestionar u orientar al órgano competente.
+- **Despedida**: comprobar que la persona sabe cuál es el paso siguiente.
+# Comunicación
+Elementos: **emisor, receptor, mensaje, canal, código y contexto**; la **retroalimentación** confirma la comprensión. Comunicación **verbal** y **no verbal**: esta incluye la **kinesia** (gestos), la **proxemia** (distancia) y la **paralingüística** (tono, volumen, ritmo). Barreras frecuentes: tecnicismos, ruido, prejuicios y falta de escucha.
+Estilos: **pasivo, agresivo y asertivo**. El asertivo expresa la postura propia respetando al otro.
+# Atención telefónica
+Identificar el organismo, hablar despacio y claro, tomar nota de los datos, avisar antes de poner en espera o transferir y resumir al final. Como falta la imagen, el tono transmite casi toda la actitud. No se facilitan datos personales sin **comprobar la identidad**.
+# Situaciones difíciles
+Mantener la calma, dejar que la persona se exprese, no tomarlo como algo personal, mostrar comprensión, centrarse en los hechos y ofrecer una alternativa posible. No se promete lo que no depende de uno. Si hay riesgo, se avisa a la persona responsable o a seguridad.
+# Personas con discapacidad
+El **RDLeg 1/2013** aprueba el texto refundido de la Ley General de derechos de las personas con discapacidad, y el **RD 366/2007** fija las condiciones de accesibilidad en las relaciones con la AGE.
+- Dirigirse **a la persona**, no a su acompañante. Preguntar antes de ayudar.
+- **Movilidad reducida**: situarse a la altura de los ojos; no apoyarse en la silla.
+- **Discapacidad visual**: identificarse, describir verbalmente, ofrecer el brazo, avisar al marcharse; no distraer al perro guía.
+- **Discapacidad auditiva**: hablar de frente, con buena luz y vocalizando sin gritar; escribir si hace falta; facilitar **lengua de signos** (Ley 27/2007) o bucle magnético.
+- **Discapacidad intelectual**: frases sencillas, tiempo suficiente, **lectura fácil**, trato acorde a la edad.
+- **Autismo** (TEA): entorno tranquilo, lenguaje literal y pictogramas, que la Ley 6/2022 incluye en la **accesibilidad cognitiva**.
+Las oficinas deben contar con puestos **adaptados**, itinerarios accesibles y señalización. El término correcto es **persona con discapacidad**.
+> Habla siempre con la persona, no con quien la acompaña.
+> Asertivo: ni pasivo ni agresivo.
+> Kinesia, gestos; proxemia, distancia; paralingüística, voz.
+> Pregunta antes de ayudar.
+? Al atender a una persona sorda con intérprete, ¿a quién debe dirigirse el empleado?
++ A la persona sorda
+~ Al intérprete
+~ A ambos por escrito
+~ Al familiar de más edad
+= El intérprete facilita la comunicación, pero el interlocutor es la persona atendida.
+? ¿Qué estudia la proxemia?
++ El uso del espacio y la distancia entre personas
+~ El tono y el ritmo de la voz
+~ Los gestos y las posturas
+~ El significado de las palabras
+= Los gestos son la kinesia; la voz, la paralingüística.
+? El estilo de comunicación que defiende la postura propia respetando la ajena es:
++ Asertivo
+~ Pasivo
+~ Agresivo
+~ Persuasivo
+= Es el recomendado para la atención al público, sobre todo ante quejas.
+? Al acompañar a una persona ciega, lo adecuado es:
++ Ofrecerle el brazo y dejar que ella se agarre
+~ Cogerla del brazo y empujarla suavemente
+~ Tirar de su bastón
+~ Caminar detrás dando instrucciones
+= Así percibe los movimientos de quien guía y mantiene el control.
+? ¿Qué real decreto regula las condiciones de accesibilidad para relacionarse con la AGE?
++ RD 366/2007
+~ RD 951/2005
+~ RD 203/2021
+~ RD 208/1996
+= El 951/2005 trata de calidad; el 203/2021, de actuación por medios electrónicos; el 208/1996, de información administrativa.
+
+@@ infoadm | Información administrativa, iniciativas, quejas y peticiones
+# La información administrativa
+El **RD 208/1996** regula los servicios de información administrativa y atención al ciudadano.
+- **Información general**: identificación, fines, competencias, estructura y localización de organismos; requisitos de procedimientos. Se facilita **sin exigir acreditar legitimación**.
+- **Información particular**: estado o contenido de los procedimientos en tramitación e identidad del personal responsable. Solo a **quienes tengan la condición de interesados** o a sus representantes.
+Funciones de la atención personalizada: **recepción y acogida, orientación e información, gestión, recepción de iniciativas o sugerencias, recepción de quejas y reclamaciones, y asistencia** para ejercer el derecho de petición.
+# Dónde se presta
+- **Oficinas de asistencia en materia de registros**: asisten en la identificación, firma y presentación de solicitudes, y expiden copias auténticas.
+- Oficinas de información y atención de ministerios, Delegaciones y Subdelegaciones.
+- **Teléfono 060**, **Punto de Acceso General** (administracion.gob.es) y sedes electrónicas.
+La **Carpeta Ciudadana** permite consultar expedientes, notificaciones y datos propios.
+# Quejas y sugerencias
+Las regula el **RD 951/2005**. Pueden presentarse de forma presencial, por correo postal o por medios electrónicos. La unidad responsable informa de las actuaciones en **20 días hábiles** desde que recibe la queja. Transcurrido el plazo, el ciudadano puede dirigirse a la **Inspección General de Servicios** del departamento.
+**No tienen la consideración de recurso administrativo**, ni su presentación interrumpe los plazos de la normativa vigente. Tampoco condicionan el ejercicio de otras acciones o derechos.
+# Las reclamaciones y otras vías
+No confundas la queja con:
+- **Recursos administrativos** (alzada, reposición): impugnan un acto.
+- **Reclamación ante el Consejo de Transparencia y Buen Gobierno**: por denegación de acceso a información pública, en **un mes**.
+- **Queja ante el Defensor del Pueblo**: gratuita, sin abogado, en el plazo máximo de **un año** desde que se conocen los hechos.
+- **Reclamación de responsabilidad patrimonial**: pide una indemnización.
+# El derecho de petición
+Está en el **art. 29 CE** y lo desarrolla la **Ley Orgánica 4/2001**.
+- **Titulares**: toda persona natural o jurídica, con independencia de su nacionalidad, **individual o colectivamente**.
+- **Forma**: por **escrito**, por cualquier medio que acredite su autenticidad. Debe constar identidad, lugar para notificaciones, objeto y destinatario.
+- **Objeto**: cualquier asunto de competencia del destinatario que no tenga un procedimiento específico.
+- **Plazos**: acuse de recibo en **10 días**; contestación en **tres meses** desde la presentación.
+- **Fuerzas Armadas** o cuerpos sometidos a disciplina militar: solo **individualmente** y conforme a su legislación.
+> Información general: sin legitimación. Particular: solo interesados.
+> Queja: 20 días hábiles; no es recurso y no interrumpe plazos.
+> Petición: por escrito, respuesta en tres meses, art. 29 CE.
+> Defensor del Pueblo: un año. Consejo de Transparencia: un mes.
+? ¿A quién se facilita la información administrativa particular?
++ A quienes tengan la condición de interesados o a sus representantes
+~ A cualquier ciudadano
+~ Solo a abogados colegiados
+~ A cualquier empleado público
+= Art. 3 del RD 208/1996. La general se da sin acreditar legitimación.
+? ¿Qué efecto tiene presentar una queja sobre el plazo para recurrir?
++ Ninguno: no lo interrumpe
+~ Lo suspende hasta la respuesta
+~ Lo interrumpe y vuelve a empezar
+~ Lo amplía 20 días
+= Las quejas del RD 951/2005 no son recursos ni paralizan plazos.
+? ¿En qué plazo debe contestarse una petición amparada por la LO 4/2001?
++ Tres meses desde su presentación
+~ Un mes desde su presentación
+~ 20 días hábiles
+~ Seis meses desde el acuse de recibo
+= Art. 11.1 de la LO 4/2001.
+? Los miembros de las Fuerzas Armadas pueden ejercer el derecho de petición:
++ Solo individualmente y según su legislación específica
+~ Solo de forma colectiva
+~ En ningún caso
+~ Individual y colectivamente
+= Art. 29.2 CE.
+? ¿Qué número de teléfono corresponde a la información de la Administración General del Estado?
++ 060
+~ 012
+~ 016
+~ 112
+= El 012 es de información autonómica en muchas comunidades; el 016, de violencia de género; el 112, de emergencias.
+
+@@ docreg | Documento, registro y archivo
+# El documento
+Documento es toda información registrada en un soporte. Los **documentos administrativos** son los emitidos válidamente por los órganos de las Administraciones. Según el **art. 26 de la Ley 39/2015** se emiten **por escrito, a través de medios electrónicos**, salvo que su naturaleza exija otra forma. Un documento electrónico válido contiene información archivada según un formato, datos de identificación, **referencia temporal**, **metadatos mínimos** y las **firmas electrónicas** que correspondan.
+## Tipos habituales
+- **De decisión**: resoluciones, acuerdos.
+- **De transmisión**: notificaciones, comunicaciones, publicaciones.
+- **De constancia**: actas, certificados, certificaciones de acto presunto.
+- **De juicio**: informes.
+- **De los ciudadanos**: solicitudes, denuncias, alegaciones, recursos.
+## Copias
+Las **copias auténticas** tienen la **misma validez y eficacia** que los originales (art. 27). El interesado no tiene que aportar documentos **elaborados por cualquier Administración** ni los que ya haya aportado antes, salvo que se oponga a la consulta o una norma lo exija (art. 28).
+# El expediente
+Según el art. 70, es el **conjunto ordenado de documentos y actuaciones** que sirven de antecedente y fundamento a la resolución. Tiene formato electrónico, se folia mediante un **índice electrónico autenticado** y no incluye la información auxiliar o de apoyo (notas, borradores, comunicaciones internas).
+# El registro
+Cada Administración dispone de un **Registro Electrónico General** (art. 16). En él se anota todo documento presentado o que se reciba, y también puede anotarse la **salida** de documentos dirigidos a otros órganos o particulares.
+- El asiento recoge número, epígrafe, fecha y hora, identificación del interesado, órgano remitente y destinatario, y referencia al contenido. Se entrega un **recibo** con copia.
+- **Dónde presentar**: registro electrónico, **oficinas de Correos**, representaciones diplomáticas u oficinas consulares, **oficinas de asistencia en materia de registros** y donde establezcan las disposiciones vigentes.
+- El registro electrónico admite documentos **todos los días del año, 24 horas**. Lo presentado en **día inhábil** se entiende presentado en la **primera hora del primer día hábil siguiente**.
+- Los documentos en papel se **digitalizan** y se devuelven al interesado, salvo excepciones.
+**SIR** es el Sistema de Interconexión de Registros, que permite el intercambio entre Administraciones. **ORVE** y **GEISER** son aplicaciones que lo usan.
+# El archivo
+Marco: **Ley 16/1985, del Patrimonio Histórico Español**, y **RD 1708/2011**, del Sistema Español de Archivos. Un archivo es a la vez el conjunto de documentos, el local y la institución.
+- **De oficina o de gestión**: documentos en trámite o de uso frecuente. Hasta unos cinco años desde el fin del trámite.
+- **Central o general** del ministerio: hasta unos quince años.
+- **Intermedio**: documentos de consulta esporádica. En la AGE, el **Archivo General de la Administración** (Alcalá de Henares).
+- **Histórico**: conservación permanente. El **Archivo Histórico Nacional**, por ejemplo.
+Valor **primario** (administrativo, legal, fiscal) y **secundario** (informativo, histórico).
+## Criterios de ordenación
+**Alfabético**, **numérico**, **alfanumérico**, **cronológico**, **geográfico** y por **asuntos**. El principio archivístico básico es el de **procedencia**: no mezclar fondos de distinto origen y respetar el orden original.
+El **archivo electrónico único** guarda los documentos de procedimientos finalizados (art. 17) en un formato que garantice autenticidad, integridad y conservación.
+> Copia auténtica: misma validez que el original.
+> Registro electrónico: 24 horas; día inhábil cuenta como primera hora del siguiente hábil.
+> Las notas y borradores no forman parte del expediente.
+> Archivos: oficina, central, intermedio e histórico.
+? Un escrito presentado en el registro electrónico un domingo se entiende presentado:
++ La primera hora del primer día hábil siguiente
+~ El mismo domingo a todos los efectos
+~ El viernes anterior
+~ No es válido
+= Art. 31.2.b de la Ley 39/2015, salvo que una norma permita expresamente la recepción en día inhábil.
+? ¿Qué documento no forma parte del expediente administrativo?
++ Un borrador interno
+~ Un informe preceptivo
+~ La resolución
+~ La notificación
+= Art. 70.4 de la Ley 39/2015: queda fuera la información auxiliar o de apoyo.
+? ¿Qué sistema permite intercambiar asientos registrales entre Administraciones?
++ SIR
+~ Cl@ve
+~ @firma
+~ FACe
+= Cl@ve identifica, @firma valida firmas y certificados, y FACe recibe facturas electrónicas.
+? El Archivo General de la Administración es un archivo:
++ Intermedio
+~ De oficina
+~ Central
+~ Histórico municipal
+= Está en Alcalá de Henares y recibe fondos de los archivos centrales de los ministerios.
+? El principio de procedencia obliga a:
++ No mezclar documentos de distintos organismos productores
+~ Ordenar siempre por fecha
+~ Destruir los documentos a los cinco años
+~ Archivar por orden alfabético
+= Es el principio fundamental de la archivística, junto con el respeto al orden original.
+
+@@ infbas | Informática básica y seguridad de la información
+# Hardware y software
+- **Hardware**: componentes físicos. **Software**: programas y datos. **Firmware**: programa grabado en el dispositivo, como la **UEFI o BIOS**.
+- **CPU**: ejecuta instrucciones. Contiene la **unidad de control**, la **unidad aritmético-lógica (ALU)** y los **registros**. Su frecuencia se mide en gigahercios.
+- **Placa base**: une los componentes. Los **buses** transportan datos, direcciones y control.
+# Memoria y almacenamiento
+- **RAM**: volátil, de lectura y escritura; guarda lo que se está usando.
+- **ROM**: no volátil. **Caché**: pequeña y muy rápida, entre CPU y RAM.
+- De más rápida a más lenta: **registros, caché, RAM, SSD, disco duro, cinta**.
+- **SSD**: sin partes móviles, más rápido. **HDD**: platos magnéticos. **USB**, tarjetas y discos ópticos como soportes extraíbles.
+## Unidades
+**1 byte = 8 bits**. En decimal: 1 kB = 1.000 bytes, y siguen MB, GB, TB, PB. En binario: 1 KiB = 1.024 bytes, y siguen MiB, GiB, TiB. Los exámenes suelen usar 1.024 como factor. La velocidad de red se mide en **bits** por segundo: 100 Mb/s equivalen a 12,5 MB/s.
+# Periféricos
+- **Entrada**: teclado, ratón, escáner, micrófono, cámara web.
+- **Salida**: monitor, impresora, altavoces.
+- **Entrada y salida**: pantalla táctil, equipo multifunción, tarjeta de red, memoria USB.
+Conectores: **USB-A y USB-C**, **HDMI**, DisplayPort, **RJ-45** (red), jack de audio.
+# Software
+- **De sistema**: sistema operativo y controladores (*drivers*). **De aplicación**: Word, navegador. **De programación**: compiladores, editores.
+- **Sistema operativo**: gestiona procesos, memoria, archivos, dispositivos y usuarios. Ejemplos: Windows, Linux, macOS, Android, iOS. Características: **multitarea, multiusuario, multiproceso**.
+- **Sistemas de archivos**: NTFS (Windows), FAT32 (archivos de menos de 4 GB), exFAT, ext4 (Linux).
+# Seguridad de la información
+Tres propiedades básicas, **confidencialidad, integridad y disponibilidad**, a las que el Esquema Nacional de Seguridad añade **autenticidad y trazabilidad**.
+## Amenazas
+- **Virus**: se adjunta a un archivo. **Gusano**: se propaga solo. **Troyano**: aparenta ser legítimo.
+- **Ransomware**: cifra los datos y pide rescate. **Spyware**: espía. **Keylogger**: registra pulsaciones. **Adware**: publicidad.
+- **Phishing**: suplanta por correo; **smishing**, por SMS; **vishing**, por voz.
+## Buenas prácticas
+- Contraseñas largas y distintas, gestor de contraseñas y **doble factor**.
+- Actualizar, usar antivirus y **cortafuegos**, bloquear la sesión al ausentarse (**Windows + L**).
+- No abrir adjuntos ni enlaces dudosos; comprobar el dominio real.
+- **Copias de seguridad**, regla **3-2-1**: tres copias, dos soportes, una fuera.
+- Tipos de copia: **completa**, **incremental** (cambios desde la última copia de cualquier tipo) y **diferencial** (cambios desde la última completa).
+- Ante un incidente: no apagar por iniciativa propia ni borrar pruebas; avisar cuanto antes al servicio de informática.
+> 8 bits son un byte. Red en bits, archivos en bytes.
+> RAM volátil; ROM y SSD no volátiles.
+> Incremental: desde la última copia. Diferencial: desde la última completa.
+> El gusano se propaga solo; el virus necesita un archivo anfitrión.
+? ¿Cuál de estas memorias es más rápida?
++ Caché
+~ RAM
+~ SSD
+~ Disco duro
+= La caché está entre la CPU y la RAM. Solo los registros son más rápidos.
+? ¿Cuál de estos dispositivos es de entrada y salida?
++ Pantalla táctil
+~ Escáner
+~ Teclado
+~ Altavoz
+= Muestra información y recoge las pulsaciones.
+? Un programa malicioso que cifra los archivos y pide un pago se llama:
++ Ransomware
+~ Spyware
+~ Gusano
+~ Adware
+= La mejor defensa es tener copias de seguridad fuera de línea.
+? ¿Qué guarda una copia de seguridad diferencial?
++ Los cambios desde la última copia completa
+~ Los cambios desde la última copia de cualquier tipo
+~ Todos los datos siempre
+~ Solo los archivos del sistema
+= Guardar los cambios desde la última copia de cualquier tipo es la copia incremental.
+? ¿Cuál es el tamaño máximo aproximado de un archivo en FAT32?
++ 4 GB
+~ 2 GB
+~ 32 GB
+~ 1 TB
+= NTFS y exFAT admiten archivos mucho mayores.
+? Una línea de 200 Mb/s descarga en condiciones ideales, por segundo:
++ 25 MB
+~ 200 MB
+~ 20 MB
+~ 1.600 MB
+= Se divide entre 8, porque un byte son 8 bits.
+
+@@ win | Windows 11: entorno, escritorio, ventanas y menú Inicio
+# El escritorio
+Es la pantalla principal tras iniciar sesión. Contiene **iconos**, **fondo** y la **barra de tareas**. Haciendo clic derecho en una zona vacía se accede a Ver, Ordenar por, Nuevo, Configuración de pantalla y Personalizar.
+- **Papelera de reciclaje**: guarda lo eliminado hasta vaciarla. Los archivos borrados con **Mayús + Supr** no pasan por ella, y normalmente tampoco los de unidades extraíbles o de red.
+- **Escritorios virtuales**: **Win + Ctrl + D** crea uno, **Win + Ctrl + flechas** cambia y **Win + Ctrl + F4** cierra.
+# Barra de tareas y menú Inicio
+En Windows 11 los iconos aparecen **centrados** de forma predeterminada; pueden alinearse a la izquierda en Configuración, Personalización, Barra de tareas. Incluye Inicio, Buscar, Vista de tareas, aplicaciones ancladas y abiertas, y a la derecha la bandeja del sistema, la red, el volumen, la batería y el reloj.
+El **menú Inicio** muestra **aplicaciones ancladas**, la lista completa de aplicaciones, contenido recomendado, el usuario y el botón de **inicio/apagado** (suspender, apagar, reiniciar). Con **clic derecho en Inicio** o **Win + X** se abre el menú de vínculos rápidos: Administrador de dispositivos, Terminal, Administrador de discos, etc.
+# Ventanas
+- Botones: **minimizar, maximizar o restaurar y cerrar**. Doble clic en la barra de título maximiza o restaura.
+- **Diseños de acople** (*Snap Layouts*): **Win + Z** o pasar el puntero por maximizar. **Win + flechas** acopla la ventana.
+- **Alt + Tab** cambia entre ventanas; **Win + Tab** abre la Vista de tareas; **Alt + F4** cierra.
+- **Win + D** muestra el escritorio; **Win + M** minimiza todo; **Win + Inicio** minimiza todas menos la activa.
+# Cuadros de diálogo
+Controles típicos: **botones de opción** (solo una), **casillas de verificación** (varias), listas desplegables, cuadros de texto, controles deslizantes, fichas. Los puntos suspensivos en un comando indican que abrirá un cuadro de diálogo.
+# Configuración y ayuda
+- **Configuración**: **Win + I**. Categorías como Sistema, Bluetooth y dispositivos, Red e Internet, Personalización, Aplicaciones, Cuentas, Hora e idioma, Accesibilidad, Privacidad y seguridad, y Windows Update.
+- **Panel de control**: sigue existiendo para opciones clásicas.
+- **Accesibilidad**: **Win + U**. Lupa (**Win + signo más**), Narrador (**Win + Ctrl + Intro**), contraste, teclas especiales.
+- **Cuentas**: Microsoft o local; administrador o estándar. Inicio con PIN, huella o rostro (**Windows Hello**).
+# Atajos generales
+- **Win + E**: Explorador. **Win + R**: Ejecutar. **Win + S**: Buscar. **Win + L**: bloquear.
+- **Win + V**: historial del portapapeles. **Win + Mayús + S**: Recortes. **Win + punto**: emojis.
+- **Win + A**: configuración rápida. **Win + N**: notificaciones y calendario. **Win + P**: proyectar.
+- **Ctrl + Mayús + Esc**: Administrador de tareas. **Ctrl + C, X, V, Z**: copiar, cortar, pegar y deshacer.
+> Win + D muestra el escritorio; Win + E abre el Explorador; Win + L bloquea.
+> Win + Z: diseños de acople. Win + V: historial del portapapeles.
+> Botón de opción: una sola. Casilla: varias.
+> Mayús + Supr elimina sin pasar por la Papelera.
+? ¿Qué combinación abre el historial del portapapeles en Windows 11?
++ Windows + V
+~ Ctrl + V
+~ Windows + C
+~ Alt + V
+= Hay que activarlo la primera vez. Ctrl + V pega el último elemento.
+? ¿Qué ocurre al pulsar Windows + L?
++ Se bloquea el equipo
+~ Se cierra la sesión
+~ Se abre la Lupa
+~ Se abre la biblioteca
+= Los programas siguen abiertos y se pide la credencial para volver.
+? En un cuadro de diálogo, ¿qué control permite marcar varias opciones a la vez?
++ Casillas de verificación
+~ Botones de opción
+~ Control deslizante
+~ Botón de comando
+= Los botones de opción son excluyentes.
+? ¿Con qué atajo se elimina un archivo sin enviarlo a la Papelera?
++ Mayús + Supr
+~ Ctrl + Supr
+~ Alt + Supr
+~ Supr
+= Pide confirmación y no puede restaurarse desde la Papelera.
+? ¿Qué combinación crea un escritorio virtual nuevo?
++ Windows + Ctrl + D
+~ Windows + D
+~ Windows + Tab
+~ Windows + Ctrl + F4
+= Windows + D muestra el escritorio, Windows + Tab abre la Vista de tareas y Windows + Ctrl + F4 cierra el escritorio virtual.
+? ¿Qué atajo abre los diseños de acople de ventanas?
++ Windows + Z
+~ Windows + A
+~ Windows + X
+~ Windows + P
+= A es configuración rápida, X el menú de vínculos rápidos y P la proyección.
+
+@@ explo | Explorador de archivos y herramientas de Windows 11
+# El Explorador de archivos
+Se abre con **Win + E**. En Windows 11 tiene **pestañas** (**Ctrl + T** abre una) y una barra de comandos simplificada: Nuevo, Cortar, Copiar, Pegar, Cambiar nombre, Compartir, Eliminar, Ordenar y Ver.
+- **Panel de navegación**: Inicio, Galería, OneDrive, Este equipo, Red.
+- **Barra de direcciones**: ruta, por ejemplo C:\Usuarios\Ana\Documentos. **Alt + D** o **F4** llevan a ella.
+- **Vistas**: iconos muy grandes, grandes, medianos y pequeños, lista, **detalles**, mosaicos y contenido.
+- **Panel de vista previa**: **Alt + P**. **Panel de detalles**: **Alt + Mayús + P**.
+# Archivos y carpetas
+Un nombre no puede contener **\ / : * ? " < > |**. La **extensión** indica el tipo: .docx, .xlsx, .pdf, .zip, .exe. Para verlas: Ver, Mostrar, Extensiones de nombre de archivo.
+- **Atributos**: solo lectura y oculto. **Propiedades**: **Alt + Intro**.
+- **Selección**: contigua con **Mayús + clic**; salteada con **Ctrl + clic**; todo con **Ctrl + A** (en muchos programas en español, Ctrl + E).
+- **Arrastrar**: dentro de la misma unidad **mueve**; a otra unidad **copia**. Con **Ctrl** siempre copia, con **Mayús** siempre mueve y con **Alt** crea un acceso directo.
+- **F2** renombra, **F5** actualiza, **Ctrl + Mayús + N** crea una carpeta.
+- **Acceso directo**: archivo .lnk que apunta al original. Borrarlo no borra el original.
+- **Comprimir**: clic derecho, Comprimir. Las carpetas .zip se abren sin instalar nada.
+# Búsqueda
+En el cuadro de búsqueda del Explorador (**Ctrl + F** o **F3**) se usan **comodines**: el asterisco (`*`) sustituye cualquier número de caracteres y **?** uno solo. Ejemplo: `inf*.docx`. También hay filtros por fecha, tipo y tamaño, y los operadores Y, O, NO. **Win + S** busca aplicaciones, archivos, configuración y web.
+# Bibliotecas y unidades
+Las **bibliotecas** (Documentos, Imágenes, Música, Vídeos) **agrupan** contenido de varias carpetas sin moverlo. En **Este equipo** se ven unidades y dispositivos. Conectar a unidad de red asigna una letra a una carpeta compartida (\\servidor\recurso).
+# Herramientas del sistema
+- **Administrador de tareas** (**Ctrl + Mayús + Esc**): procesos, rendimiento, aplicaciones de arranque, usuarios, servicios.
+- **Liberador de espacio** y **Sensor de almacenamiento**: eliminan temporales.
+- **Desfragmentar y optimizar unidades**: desfragmenta discos duros; en SSD envía la orden **TRIM**.
+- **Comprobación de errores** (chkdsk).
+- **Restaurar sistema**: vuelve a un punto anterior **sin afectar a documentos personales**.
+- **Historial de archivos** y **Copia de seguridad de Windows**.
+- **Seguridad de Windows**: antivirus (Defender), cortafuegos.
+- **Información del sistema** (msinfo32), **Administrador de dispositivos**, **Editor del Registro** (regedit), Configuración del sistema (msconfig).
+# Accesorios
+Bloc de notas (.txt), Paint, Recortes, Calculadora, Grabadora de sonidos. **WordPad se retiró** en la versión 24H2.
+> Misma unidad, mueve; distinta unidad, copia.
+> Asterisco: varios caracteres. Interrogación: uno.
+> F2 renombra; F5 actualiza; Alt + Intro, propiedades.
+> Restaurar sistema no toca los documentos personales.
+? Si arrastras un archivo de una carpeta a otra de la misma unidad sin pulsar ninguna tecla, el archivo:
++ Se mueve
+~ Se copia
+~ Se duplica con otro nombre
+~ Genera un acceso directo
+= Entre unidades distintas, la acción predeterminada es copiar.
+? ¿Qué archivos encuentra la búsqueda `acta?.docx`?
++ acta1.docx, pero no acta12.docx
+~ acta12.docx, pero no acta1.docx
+~ Todos los que contienen acta
+~ Solo acta.pdf
+= El signo de interrogación representa un solo carácter.
+? ¿Cuál de estos caracteres está permitido en un nombre de archivo de Windows?
++ El guion bajo _
+~ Los dos puntos :
+~ El asterisco *
+~ La barra vertical |
+= Están prohibidos: \ / : * ? " < > |
+? ¿Qué tecla cambia el nombre del elemento seleccionado?
++ F2
+~ F5
+~ F4
+~ F11
+= F5 actualiza, F4 muestra la barra de direcciones y F11 pone pantalla completa.
+? ¿Qué le ocurre a un documento si se borra su acceso directo?
++ Nada
+~ Se elimina también
+~ Pasa a la Papelera
+~ Queda como solo lectura
+= El acceso directo solo guarda la ruta.
+? ¿Qué hace Restaurar sistema con los documentos personales?
++ No los modifica
+~ Los elimina
+~ Los devuelve a una versión anterior
+~ Los mueve a OneDrive
+= Afecta a archivos del sistema, programas, controladores y Registro.
+
+@@ word | Word de Microsoft 365
+# Entorno
+Cinta con las fichas **Archivo, Inicio, Insertar, Dibujar, Diseño, Disposición, Referencias, Correspondencia, Revisar, Vista** y Ayuda. **Ctrl + F1** oculta o muestra la cinta. La **barra de herramientas de acceso rápido** es personalizable. Extensión **.docx**; con macros **.docm**; plantilla **.dotx**.
+Vistas: modo lectura, **diseño de impresión**, diseño web, esquema y borrador.
+# Escritura y selección
+- **Doble clic** selecciona la palabra; **triple clic**, el párrafo; **Ctrl + clic**, la frase; **Ctrl + E**, todo.
+- **Intro** crea párrafo; **Mayús + Intro**, salto de línea; **Ctrl + Intro**, salto de página.
+- **Ctrl + Inicio** y **Ctrl + Fin**: principio y final del documento.
+- **Ctrl + B** abre Navegación para buscar; **Ctrl + L**, Reemplazar; **Ctrl + I**, Ir a.
+# Atajos en español
+- **Ctrl + G** guardar, **F12** guardar como, **Ctrl + A** abrir, **Ctrl + U** nuevo, **Ctrl + P** imprimir.
+- **Ctrl + N** negrita, **Ctrl + K** cursiva, **Ctrl + S** subrayado.
+- **Ctrl + T** centrar, **Ctrl + Q** izquierda, **Ctrl + D** derecha, **Ctrl + J** justificar.
+- **Ctrl + Z** deshacer, **Ctrl + Y** rehacer, **F7** ortografía, **Mayús + F3** cambia mayúsculas y minúsculas.
+# Formato
+- **Fuente**: tipo, tamaño, efectos, subíndice, superíndice.
+- **Párrafo**: alineación, **sangrías** (izquierda, derecha, primera línea, francesa), interlineado y espaciado. **Control de líneas viudas y huérfanas**: evita líneas sueltas al principio o final de página.
+- **Tabulaciones**: izquierda, centrada, derecha, decimal y barra; pueden llevar relleno.
+- **Copiar formato** (la brocha): un clic lo aplica una vez; **doble clic**, varias.
+- **Estilos**: conjuntos de formato. Los de título permiten la **tabla de contenido automática**.
+# Página y secciones
+En la ficha **Disposición**: márgenes, orientación, tamaño, columnas, saltos. Un **salto de sección** permite distintas orientaciones, márgenes, columnas o encabezados en un mismo documento. Los encabezados se editan con doble clic en el margen; hay opción de **primera página diferente** y de **páginas pares e impares diferentes**.
+# Objetos y tablas
+**Insertar**: tablas, imágenes, formas, SmartArt, gráficos, cuadros de texto, hipervínculos, marcadores, símbolos. En las tablas: combinar y dividir celdas, repetir filas de título, ordenar, **convertir texto en tabla** y fórmulas como **=SUM(ABOVE)**. Con **Tab** en la última celda se añade una fila.
+# Referencias y correspondencia
+- **Referencias**: tabla de contenido, **notas al pie** (Alt + Ctrl + O) y al final (Alt + Ctrl + L), citas, títulos de ilustraciones, índice, referencias cruzadas.
+- **Combinar correspondencia**: cartas, correos, sobres, etiquetas o directorio. Pasos: tipo de documento, **origen de datos** (Excel, Access, contactos), insertar campos combinados, vista previa y finalizar.
+# Revisión y colaboración
+**Control de cambios** (Ctrl + Mayús + E), comentarios, aceptar o rechazar, **comparar** y **combinar**, restringir edición, idioma y sinónimos (**Mayús + F7**). Con el documento en OneDrive hay **coautoría** en tiempo real, autoguardado e historial de versiones. En **Archivo, Información** se protege con contraseña y se **inspecciona** el documento para quitar metadatos.
+> En Word en español: Ctrl + N negrita, Ctrl + K cursiva, Ctrl + S subrayado, Ctrl + G guardar.
+> Cambiar la orientación de una sola página exige saltos de sección.
+> Tabla de contenido automática: se apoya en los estilos de título.
+> Doble clic en la brocha: copia el formato varias veces.
+? En Word en español, ¿qué combinación aplica negrita?
++ Ctrl + N
+~ Ctrl + B
+~ Ctrl + K
+~ Ctrl + G
+= Ctrl + B abre la búsqueda, Ctrl + K es cursiva y Ctrl + G guarda.
+? ¿Qué hay que insertar para que una sola página esté en horizontal?
++ Saltos de sección
+~ Saltos de página
+~ Saltos de columna
+~ Saltos de línea
+= La orientación es una propiedad de la sección.
+? ¿En qué ficha está la opción de tabla de contenido?
++ Referencias
+~ Insertar
+~ Disposición
+~ Vista
+= Usa los estilos de título del documento.
+? ¿Qué efecto tiene pulsar Mayús + Intro?
++ Salto de línea dentro del mismo párrafo
+~ Párrafo nuevo
+~ Salto de página
+~ Salto de sección
+= El párrafo nuevo es Intro y el salto de página, Ctrl + Intro.
+? ¿Qué extensión tiene un documento de Word con macros?
++ .docm
+~ .docx
+~ .dotx
+~ .doc
+= .dotx es plantilla sin macros; .dotm, plantilla con macros.
+? Un triple clic sobre el texto selecciona:
++ El párrafo
+~ La palabra
+~ La línea
+~ Todo el documento
+= Triple clic en el margen izquierdo sí selecciona el documento completo.
+? ¿Cuál no puede ser origen de datos en una combinación de correspondencia?
++ Una imagen JPG
+~ Un libro de Excel
+~ Una tabla de Access
+~ Los contactos de Outlook
+= El origen debe tener registros y campos.
+
+@@ excel | Excel de Microsoft 365
+# Libro, hojas y celdas
+Un **libro** (.xlsx, con macros **.xlsm**, plantilla .xltx) contiene hojas de **1.048.576 filas y 16.384 columnas** (la última es **XFD**). La **celda activa** se identifica por columna y fila. Un **rango** se escribe A1:C5; rangos no contiguos se unen con punto y coma.
+- **Mayús + F11** inserta una hoja. **Ctrl + AvPág** y **Ctrl + RePág** cambian de hoja. **Ctrl + Inicio** va a A1.
+- **F2** edita la celda. **Alt + Intro** hace un salto de línea dentro. **Ctrl + ;** inserta la fecha actual.
+- **Controlador de relleno**: copia o genera series. **Relleno rápido** (Ctrl + Mayús + E) detecta patrones.
+# Fórmulas y referencias
+Empiezan por **=**. Prioridad: paréntesis, porcentaje, **exponente ^**, multiplicación y división, suma y resta, concatenación **&**, comparación.
+- **Relativa A1**: cambia al copiar. **Absoluta $A$1**: fija. **Mixta $A1 o A$1**. **F4** alterna entre ellas.
+- Otra hoja: Hoja2!A1. Otro libro: [Libro.xlsx]Hoja1!A1. También hay **nombres definidos**.
+# Funciones frecuentes
+- **SUMA, PROMEDIO, MAX, MIN, MEDIANA, MODA.UNO, REDONDEAR, ENTERO, RESIDUO**.
+- **CONTAR** (números), **CONTARA** (no vacías), **CONTAR.BLANCO**, **CONTAR.SI**, **CONTAR.SI.CONJUNTO**.
+- **SUMAR.SI(rango; criterio; rango_suma)**, **SUMAR.SI.CONJUNTO**, **PROMEDIO.SI**.
+- **SI(prueba; valor_si_verdadero; valor_si_falso)**, **Y, O, NO, SI.ERROR, SI.CONJUNTO**.
+- **BUSCARV(valor; matriz; columna; [ordenado])**: busca en la **primera columna**; con **FALSO** exige coincidencia exacta. **BUSCARH** lo hace en filas. **BUSCARX** busca en cualquier dirección. **INDICE** y **COINCIDIR**.
+- Texto: **CONCAT, UNIRCADENAS, IZQUIERDA, DERECHA, EXTRAE, LARGO, MAYUSC, MINUSC, NOMPROPIO, ESPACIOS**.
+- Fecha: **HOY, AHORA, DIA, MES, AÑO, DIAS.LAB, SIFECHA**.
+- Financieras: **PAGO, VA, VF**.
+- Matrices dinámicas: **UNICOS, FILTRAR, ORDENAR, SECUENCIA**.
+# Errores
+- **#¡DIV/0!** división entre cero. **#N/D** valor no encontrado. **#¿NOMBRE?** texto no reconocido.
+- **#¡REF!** referencia no válida. **#¡VALOR!** tipo de dato incorrecto. **#¡NUM!** número no válido. **#¡NULO!** rangos sin intersección.
+- **#¡DESBORDAMIENTO!** la matriz no tiene sitio. **#####** la columna es estrecha o la fecha es negativa.
+# Formato y datos
+- **Formato de celdas**: **Ctrl + 1**. Un porcentaje es el número multiplicado por 100 en pantalla. **Formato condicional**: aplica aspecto según reglas.
+- **Ordenar**, **filtrar** (**Ctrl + Mayús + L**), **validación de datos** (listas desplegables), **quitar duplicados**, **texto en columnas**, **subtotales**, consolidar.
+- **Tabla**: **Ctrl + T**; filtros, filas con bandas, referencias estructuradas y expansión automática.
+- **Análisis de hipótesis**: **buscar objetivo**, administrador de escenarios, tabla de datos. **Solver** es un complemento.
+# Gráficos y tablas dinámicas
+Tipos: columnas, líneas (evolución), circular (partes de un total, una serie), barras, dispersión (relación entre variables), combinados. **F11** crea un gráfico en hoja aparte; **Alt + F1**, incrustado. Los **minigráficos** caben en una celda.
+La **tabla dinámica** resume datos con áreas de **filtros, columnas, filas y valores**. **No se actualiza sola** de forma predeterminada: hay que pulsar Actualizar. La **segmentación de datos** filtra con botones.
+# Vista, impresión y protección
+**Inmovilizar paneles**, dividir, área de impresión, ajustar a una página, **repetir filas en la parte superior**. **Proteger hoja** impide cambiar celdas **bloqueadas** (lo están todas de forma predeterminada, pero solo surte efecto al proteger). **Proteger libro** protege la estructura.
+> F4 fija referencias: $A$1.
+> CONTAR cuenta números; CONTARA, celdas no vacías.
+> BUSCARV busca en la primera columna de la matriz; FALSO es coincidencia exacta.
+> La tabla dinámica hay que actualizarla.
+> 1.048.576 filas y 16.384 columnas (XFD).
+? Si en C1 está `=A1*$B$1` y se copia a C3, el resultado es:
++ =A3*$B$1
+~ =A1*$B$1
+~ =A3*$B$3
+~ =C3*$B$1
+= La referencia relativa avanza dos filas y la absoluta no cambia.
+? ¿Qué función cuenta las celdas no vacías de un rango?
++ CONTARA
+~ CONTAR
+~ CONTAR.SI
+~ CONTAR.BLANCO
+= CONTAR solo tiene en cuenta celdas con números.
+? ¿Qué error aparece al dividir entre una celda vacía?
++ #¡DIV/0!
+~ #¡VALOR!
+~ #N/D
+~ #¡REF!
+= Una celda vacía se trata como cero.
+? ¿Cuál es el resultado de `=SI(5>3;"A";"B")`?
++ A
+~ B
+~ VERDADERO
+~ #¿NOMBRE?
+= La prueba lógica es verdadera, así que devuelve el segundo argumento.
+? En `=BUSCARV(E1;A1:C10;3;FALSO)`, el número 3 indica:
++ La columna de la matriz cuyo valor se devuelve
+~ La fila donde se busca
+~ El número de resultados
+~ Los decimales del resultado
+= Se busca E1 en la columna A y se devuelve el valor de la columna C.
+? ¿Cuál es el resultado de `=2+3*2^2`?
++ 14
+~ 20
+~ 100
+~ 38
+= Primero la potencia (4), después el producto (12) y por último la suma.
+? ¿Qué tecla alterna entre referencias relativas, absolutas y mixtas?
++ F4
+~ F2
+~ F9
+~ F11
+= F2 edita, F9 recalcula y F11 crea un gráfico en una hoja nueva.
+? Una columna muestra ##### cuando:
++ El contenido no cabe en el ancho de la columna
+~ La fórmula tiene un nombre desconocido
+~ Falta un argumento
+~ La celda está protegida
+= También ocurre con fechas u horas negativas.
+
+@@ access | Access de Microsoft 365
+# Conceptos
+Access es un **sistema gestor de bases de datos relacionales** de escritorio. Extensión **.accdb** (la antigua era .mdb). Tamaño máximo de **2 GB**. Un **registro** es una fila; un **campo**, una columna.
+Objetos: **tablas** (guardan los datos), **consultas**, **formularios**, **informes**, **macros** y **módulos**. Todos se ven en el **panel de navegación**. Solo las tablas almacenan datos.
+# Tablas
+Vistas principales: **Hoja de datos** (introducir registros) y **Diseño** (definir campos).
+## Tipos de datos
+**Texto corto** (hasta 255 caracteres), **Texto largo**, **Número**, Número grande, **Fecha/Hora**, **Moneda**, **Autonumeración**, **Sí/No**, Objeto OLE, Hipervínculo, **Datos adjuntos**, Calculado y Asistente para búsquedas.
+## Propiedades de los campos
+- **Tamaño del campo**, **Formato** (cómo se ve), **Máscara de entrada** (cómo se escribe), **Título**.
+- **Valor predeterminado**, **Regla de validación** y **Texto de validación** (mensaje de error).
+- **Requerido**, **Permitir longitud cero**, **Indexado** (sí con duplicados o sin duplicados).
+## Clave principal
+Identifica cada registro de forma única: **no admite duplicados ni nulos**. Puede formarse con varios campos.
+# Relaciones
+En Herramientas de base de datos, Relaciones. Tipos: **uno a uno, uno a varios** (la más común) y **varios a varios**, que se resuelve con una **tabla intermedia**.
+La **integridad referencial** impide registros huérfanos. Opciones: **actualizar en cascada** y **eliminar en cascada** los registros relacionados. Para activarla, los campos deben ser del mismo tipo (Autonumeración con Número entero largo) y el campo principal, clave o índice único.
+# Consultas
+- **De selección**: muestran datos y permiten ordenar, filtrar, calcular y agrupar.
+- **De parámetros**: piden un valor, que se escribe entre corchetes: `[Introduzca la provincia]`.
+- **De referencias cruzadas**: resumen con filas y columnas.
+- **De acción**: **creación de tabla, anexar, actualizar y eliminar**. Modifican datos y se ejecutan con el botón Ejecutar.
+- **SQL**: unión, paso a través y definición de datos.
+Criterios: `Entre 10 Y 20`, `Como "A*"`, `Es Nulo`, `No Es Nulo`, `>=#01/01/2026#` (las fechas van entre almohadillas). Condiciones en la **misma fila** equivalen a **Y**; en filas distintas, a **O**. Campo calculado: `Total: [Precio]*[Cantidad]`.
+# Formularios
+Sirven para introducir y consultar datos. Vistas: Formulario, Presentación y Diseño. Pueden ser simples, divididos, de varios elementos o tener **subformularios**. Controles **dependientes** (ligados a un campo), **independientes** y **calculados**.
+# Informes
+Presentan datos para **imprimir**; no se usan para editarlos. Secciones: encabezado y pie de **informe** (una vez), de **página** (en cada una) y de **grupo**, más **detalle** (cada registro). Vistas: Informe, Presentación, Diseño y **Vista preliminar**.
+# Mantenimiento
+**Compactar y reparar** reduce tamaño y corrige daños. **Cifrar con contraseña** exige abrir en modo exclusivo.
+> Solo las tablas guardan datos.
+> Clave principal: ni nulos ni duplicados.
+> Consultas de acción: crear tabla, anexar, actualizar y eliminar.
+> Misma fila de criterios, Y; filas distintas, O.
+> Formato: cómo se ve. Máscara: cómo se introduce.
+? ¿Qué objeto de Access almacena los datos?
++ La tabla
+~ La consulta
+~ El formulario
+~ El informe
+= Los demás objetos los muestran, filtran o presentan.
+? ¿Cuál de estas es una consulta de acción?
++ De datos anexados
+~ De selección
+~ De referencias cruzadas
+~ De parámetros
+= Las de acción son creación de tabla, anexar, actualizar y eliminar.
+? ¿Qué propiedad controla la forma en que se introducen los datos en un campo?
++ Máscara de entrada
+~ Formato
+~ Título
+~ Texto de validación
+= El formato solo afecta a cómo se muestran.
+? ¿Cómo se resuelve una relación de varios a varios?
++ Con una tabla intermedia
+~ Con una consulta de unión
+~ Duplicando la clave principal
+~ Activando eliminar en cascada
+= La tabla intermedia tiene dos relaciones de uno a varios.
+? ¿Qué opción impide que existan pedidos de un cliente que no está en la tabla de clientes?
++ La integridad referencial
+~ La máscara de entrada
+~ El índice con duplicados
+~ La autonumeración
+= Evita los registros huérfanos.
+? En la cuadrícula de diseño de una consulta, dos criterios escritos en filas distintas se combinan con:
++ O
+~ Y
+~ NO
+~ Entre
+= En la misma fila se combinan con Y.
+? ¿Cuántos caracteres admite como máximo un campo de Texto corto?
++ 255
+~ 64
+~ 1.024
+~ 65.535
+= Para más extensión se usa Texto largo.
+
+@@ outlook | Outlook, Teams y OneDrive
+# Correo electrónico
+Una dirección tiene la forma **usuario@dominio**. Protocolos: **SMTP** para enviar; **POP3** descarga los mensajes e **IMAP** los mantiene sincronizados en el servidor. En Microsoft 365 el buzón está en **Exchange Online**.
+## Campos
+**Para**, **CC** (copia visible) y **CCO** (copia oculta: los demás no ven a esos destinatarios). El CCO es lo indicado para envíos a muchas personas que no se conocen entre sí, por protección de datos.
+## Acciones
+- **Responder**, **Responder a todos** y **Reenviar** (mantiene los adjuntos; al responder no se incluyen).
+- Opciones: importancia alta o baja, confirmación de **entrega** y de **lectura**, retrasar entrega, firma.
+- **Recuperar mensaje**: solo dentro de la organización y con limitaciones.
+# Organización del correo en Outlook
+- Carpetas: Bandeja de entrada, Borradores, Elementos enviados, Elementos eliminados, **Correo no deseado**, Archivo.
+- **Reglas**: acciones automáticas según remitente, asunto, etc. **Pasos rápidos**: varias acciones con un clic.
+- **Categorías** de color, **marcas de seguimiento**, **bandeja Prioritarios y Otros**, vista de **conversación**.
+- **Respuestas automáticas** (fuera de la oficina), diferenciadas para dentro y fuera de la organización.
+- Archivos de datos: **.pst** (local, exportación) y **.ost** (copia sincronizada). Un mensaje guardado es **.msg**.
+- Atajos del Outlook clásico: **Ctrl + 1** correo, **Ctrl + 2** calendario, **Ctrl + 3** contactos, **Ctrl + 4** tareas.
+# Calendario, contactos y tareas
+- **Cita**: solo ocupa tu calendario. **Reunión**: invita a otras personas. **Evento**: dura el día completo.
+- Estados: libre, provisional, ocupado, fuera de la oficina. **Asistente para programación**: compara disponibilidades.
+- **Contactos** y **listas de contactos**. **Tareas** sincronizadas con Microsoft To Do.
+Existe el Outlook clásico y el **nuevo Outlook para Windows**, con una interfaz parecida a la web y funciones que pueden variar.
+# Microsoft Teams
+Es el entorno de colaboración: **chat, equipos, reuniones, llamadas y archivos**.
+- **Equipo**: grupo de personas. **Canal**: espacio por tema. **Estándar** (todo el equipo), **privado** (parte del equipo) y **compartido** (también con personas externas al equipo).
+- Los archivos de un **canal estándar** se guardan en **SharePoint**; los enviados en un **chat**, en el **OneDrive** de quien los envía.
+- **Reuniones**: sala de espera, compartir pantalla, grabación, transcripción, salas para grupos, levantar la mano. Roles de **organizador, coorganizador, moderador y asistente**.
+- **@nombre** menciona; estados de presencia: disponible, ocupado, no molestar, ausente.
+# OneDrive
+Almacenamiento personal en la nube, integrado en el Explorador.
+- **Iconos de estado**: **nube azul**, solo en línea; **marca verde con fondo blanco**, disponible localmente (puede liberarse); **círculo verde relleno con marca blanca**, conservar siempre en este dispositivo; **flechas**, sincronizando.
+- **Archivos a petición**: se ven sin ocupar espacio.
+- **Compartir**: enlace con permiso de **ver o editar**, para personas concretas, la organización o cualquiera; con caducidad y contraseña según la configuración.
+- **Historial de versiones**, papelera propia y **coautoría**.
+- **OneDrive** es personal; **SharePoint** es del equipo u organización.
+> CCO oculta destinatarios. Reenviar conserva los adjuntos; responder, no.
+> Cita: solo tú. Reunión: con invitados. Evento: día completo.
+> Archivos de un canal, en SharePoint. Archivos de un chat, en OneDrive.
+> IMAP sincroniza; POP3 descarga; SMTP envía.
+? ¿Dónde se guardan los archivos compartidos en un canal estándar de Teams?
++ En el sitio de SharePoint del equipo
+~ En el OneDrive de quien los sube
+~ En el buzón de Exchange
+~ En el equipo local del organizador
+= Los de un chat privado sí van al OneDrive de quien los envía.
+? ¿Qué campo debe usarse para que los destinatarios no vean las direcciones de los demás?
++ CCO
+~ CC
+~ Para
+~ Asunto
+= CC es una copia visible para todos.
+? En Outlook, una actividad que reserva tiempo solo en el calendario propio, sin invitar a nadie, es:
++ Una cita
+~ Una reunión
+~ Una tarea
+~ Una regla
+= La reunión incluye invitados y convocatoria.
+? ¿Qué protocolo mantiene los mensajes sincronizados en el servidor?
++ IMAP
+~ SMTP
+~ POP3
+~ FTP
+= POP3 está pensado para descargar y SMTP para enviar.
+? En OneDrive, el icono de una nube azul indica que el archivo:
++ Está disponible solo en línea
+~ Se está sincronizando
+~ Tiene un error
+~ Se conserva siempre en el dispositivo
+= Se descarga al abrirlo y no ocupa espacio local.
+? ¿Qué herramienta de Outlook mueve automáticamente los mensajes de un remitente a una carpeta?
++ Las reglas
+~ Las categorías
+~ Las firmas
+~ Los pasos rápidos
+= Los pasos rápidos requieren pulsar un botón.
+? Al pulsar Responder a un mensaje con adjuntos, los adjuntos:
++ No se incluyen
+~ Se incluyen siempre
+~ Se convierten en enlaces
+~ Se eliminan del mensaje original
+= Para conservarlos hay que usar Reenviar.
+
+@@ internet | Internet, navegadores y asistentes de IA en el trabajo
+# Qué es Internet
+Red mundial de redes que se comunican con la familia de protocolos **TCP/IP**. La **web** es solo uno de sus servicios.
+- **Dirección IP**: identifica un equipo. IPv4 usa 32 bits (192.168.1.10); IPv6, 128.
+- **DNS**: traduce nombres de dominio a direcciones IP.
+- **URL**: `https://www.ejemplo.es/tramites?id=5` se compone de protocolo, servidor, ruta y parámetros.
+- **HTTP** transfiere páginas; **HTTPS** añade cifrado **TLS**. El candado indica conexión cifrada, **no que el sitio sea fiable**.
+- **Intranet**: red privada con tecnología de Internet. **Extranet**: abre parte de ella a terceros autorizados.
+Dominios de primer nivel: genéricos (.com, .org) y territoriales (.es, que gestiona **Red.es**; .eu). Las webs de la Administración estatal usan **.gob.es**.
+# Navegadores
+**Microsoft Edge, Google Chrome, Mozilla Firefox, Safari**. No confundas navegador con **buscador** (Google, Bing).
+- **Favoritos o marcadores**, **historial**, **descargas**, pestañas, extensiones, página de inicio.
+- **Caché**: copia local para cargar antes. **Cookies**: pequeños archivos que guardan información de la visita (sesión, preferencias, seguimiento).
+- **Navegación privada** (InPrivate, Incógnito): no conserva historial ni cookies al cerrar. **No oculta** la actividad al proveedor, a la empresa ni al sitio visitado.
+## Atajos comunes
+**Ctrl + T** pestaña nueva, **Ctrl + W** cierra pestaña, **Ctrl + Mayús + T** reabre la cerrada, **Ctrl + H** historial, **Ctrl + J** descargas, **Ctrl + D** añade a favoritos, **Ctrl + F** busca en la página, **F5** recarga, **Ctrl + F5** recarga sin caché, **F11** pantalla completa.
+# Buscar bien
+- **Comillas**: frase exacta. **Guion** delante: excluye. **OR**: una u otra. **site:** limita a un dominio. **filetype:** limita a un formato.
+- Ejemplo: `"oferta de empleo público" site:boe.es filetype:pdf`.
+Evalúa la fuente: autoría, fecha, finalidad y contraste.
+# Asistentes de inteligencia artificial
+Los asistentes generativos, como **Microsoft 365 Copilot**, producen texto, resúmenes, imágenes o fórmulas a partir de una **instrucción** (*prompt*).
+## Usos adecuados
+Resumir documentos o reuniones, redactar borradores, proponer fórmulas de Excel, reorganizar información, traducir de forma orientativa.
+## Una buena instrucción
+Indica **objetivo, contexto, fuente y formato**. Ejemplo: «Resume este informe en cinco puntos para un responsable sin formación técnica».
+## Límites y riesgos
+- **Alucinaciones**: respuestas falsas con apariencia correcta. Hay que **verificar** siempre.
+- **Sesgos** heredados de los datos de entrenamiento.
+- **Datos personales o confidenciales**: no introducirlos en herramientas **no autorizadas** por la organización.
+- **Propiedad intelectual** y falta de cita de fuentes.
+## Uso responsable
+La **decisión y la responsabilidad son de la persona**. El **Reglamento (UE) 2024/1689** clasifica los sistemas por riesgo: **prohibido, alto, de transparencia y mínimo**. Exige, entre otras cosas, informar de que se interactúa con un sistema de IA. En España supervisa la **AESIA**.
+> HTTPS protege la conexión; no garantiza que la web sea legítima.
+> Navegación privada: no guarda en tu equipo, pero no te hace anónimo.
+> Navegador no es buscador.
+> IA: verificar siempre y no introducir datos personales en herramientas no autorizadas.
+? ¿Qué hace el sistema DNS?
++ Traduce nombres de dominio a direcciones IP
+~ Cifra las comunicaciones web
+~ Asigna direcciones IP automáticamente
+~ Bloquea páginas peligrosas
+= El cifrado corresponde a TLS y la asignación automática, a DHCP.
+? La navegación InPrivate o de incógnito:
++ No conserva el historial en el equipo al cerrar
+~ Oculta la dirección IP
+~ Impide que la empresa vea el tráfico
+~ Protege frente a virus
+= La actividad sigue siendo visible para el proveedor, la organización y los sitios visitados.
+? ¿Qué búsqueda devuelve solo resultados del BOE?
++ oposiciones site:boe.es
+~ oposiciones filetype:boe
+~ -boe.es oposiciones
+~ "boe.es oposiciones"
+= El operador site: limita la búsqueda a un dominio.
+? ¿Qué combinación reabre la última pestaña cerrada?
++ Ctrl + Mayús + T
+~ Ctrl + T
+~ Ctrl + W
+~ Ctrl + H
+= Ctrl + T abre una nueva, Ctrl + W la cierra y Ctrl + H muestra el historial.
+? Una alucinación de un asistente de IA es:
++ Una respuesta falsa presentada como cierta
+~ Un fallo de conexión
+~ Un sesgo de género
+~ Un ataque informático
+= Por eso el resultado debe contrastarse siempre con la fuente.
+? Antes de pegar datos personales de un expediente en un asistente de IA, lo correcto es:
++ No hacerlo si la herramienta no está autorizada por la organización
+~ Hacerlo si el asistente es gratuito
+~ Hacerlo si se borra después la conversación
+~ Cambiar solo el apellido
+= Sería un tratamiento de datos sin garantías. Cambiar un apellido no anonimiza.
+? El candado de HTTPS en el navegador indica que:
++ La conexión está cifrada
+~ El sitio pertenece a la Administración
+~ La página no contiene fraude
+~ Los datos no se guardan
+= Muchas páginas de phishing también usan HTTPS.

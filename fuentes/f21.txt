@@ -1,0 +1,47 @@
+@@ si
+# Demanda latente y capacidad
+La **demanda latente** es el trabajo que no llega a ejecutarse por falta de recursos. No aparece en las gráficas de uso: cuando se amplía el sistema, sale a la luz y puede volver a llenarlo. Por eso, al dimensionar no basta con proyectar el consumo actual; hay que preguntar qué se está dejando de hacer.
+Las fórmulas de **Erlang** sirven para dimensionar **telecomunicaciones**, como las líneas de una centralita o los agentes de un centro de llamadas.
+@@ nofun
+# Tres familias de requisitos no funcionales
+La clasificación de Sommerville distingue los requisitos **de producto**, como el rendimiento o la usabilidad; los **organizativos**, que nacen de las normas internas y los estándares del cliente; y los **externos**, que vienen de fuera, como la **legislación**, la ética o la interoperabilidad con otros organismos.
+> Cumplir una ley es un requisito externo.
+@@ telecom
+# Compatibilidad electromagnética y ayudas al 5G
+La **Directiva 2014/30/UE** regula la compatibilidad electromagnética de los equipos: no deben emitir perturbaciones excesivas y deben resistir las del entorno.
+Los programas **UNICO 5G** reparten ayudas al despliegue. **Redes Pasivas** financia torres, energía y obra civil; **Redes Activas**, el equipamiento activo y la infraestructura auxiliar en zonas sin cobertura 4G de al menos 50 Mb/s; y **Backhaul** lleva fibra hasta los emplazamientos.
+@@ cibernac
+# Ciberespionaje en la Estrategia de 2019
+El objetivo primero de la **Estrategia Nacional de Ciberseguridad** de 2019 trata de la seguridad y la resiliencia de las redes del sector público y de los servicios esenciales. Dentro de él, las acciones contra el **ciberespionaje** prestan especial atención a proteger el **patrimonio tecnológico** de España.
+@@ ue
+# El Banco Central Europeo en detalle
+El **BCE** define y ejecuta la política monetaria de la zona euro junto con los bancos centrales nacionales. Además, el sistema realiza operaciones de divisas y **posee y gestiona las reservas oficiales de divisas** de los Estados miembros.
+Sus órganos rectores son el **Consejo de Gobierno** y el **Comité Ejecutivo**. El Parlamento y el Consejo no le dictan la política monetaria: es independiente.
+@@ pge
+# Leer una aplicación presupuestaria
+En la aplicación **15.01.923M.227.99**, el 15 es la sección; el 01, el servicio; **923M**, el **programa**; 227, el concepto; y 99, el subconcepto. Es decir: quién gasta, para qué y en qué.
+**PGELex** es la aplicación con que se tramitan las iniciativas legislativas que los ministerios proponen incluir en el proyecto de Presupuestos.
+Las cuentas del **Tribunal de Cuentas** tienen una particularidad: él mismo elabora su presupuesto y lo aprueban las Cortes Generales.
+@@ fuentes
+# Cuándo se puede prescindir de la audiencia pública
+El trámite de audiencia e información pública de una norma solo puede omitirse si existen **graves razones de interés público**, que se justifican en la memoria. La tramitación urgente acorta el plazo, pero no lo suprime. Además, no se aplica a las normas **presupuestarias** ni a las que regulan **órganos, cargos y autoridades** del Gobierno (art. 26.6 de la Ley 50/1997). El plazo mínimo es de 15 días hábiles, reducible a 7.
+@@ recursos
+# El plazo del recurso contencioso-administrativo
+Contra un acto **expreso** que pone fin a la vía administrativa hay **dos meses**, contados desde el día **siguiente** a la notificación o publicación. El artículo 46 de la Ley 29/1998 fija **seis meses** para el acto **presunto**, desde el día siguiente a aquel en que se produce.
+Para el examen se responde lo que dice la ley. En la práctica, el Tribunal Constitucional ha considerado que ese plazo de seis meses no puede perjudicar a quien sufre un silencio negativo.
+@@ demo
+# El plan de 130 medidas
+El **Plan de 130 Medidas ante el Reto Demográfico** se ordena en diez ejes. El segundo, «Transición digital y plena conectividad territorial», incluye la cobertura de banda ancha y programas de **capacitación digital en la Formación Profesional**.
+@@ ticsoc
+# Planes de digitalización que se confunden
+El **Plan de Digitalización de Pymes 2021-2025** tiene cinco ejes: digitalización básica, apoyo a la gestión del cambio, **innovación disruptiva y emprendimiento digital**, apoyo a la digitalización sectorial, y coordinación, eficiencia y reformas.
+El **Plan Nacional de Competencias Digitales** busca formar a la ciudadanía, con prioridad para los colectivos en riesgo de exclusión, además del alumnado, las personas trabajadoras y los especialistas.
+La estrategia **Industria Conectada 4.0** tiene tres objetivos: aumentar el valor añadido y el empleo industrial, favorecer un modelo español para la industria del futuro, y desarrollar **palancas competitivas** que impulsen las exportaciones.
+@@ direc
+# Personal directivo y liderazgo situacional
+Los puestos de **personal directivo público profesional** de la Administración del Estado no pueden cubrirse de manera **provisional**. Quien dirige una dirección general es un alto cargo, y no entra en esta categoría.
+En el liderazgo **situacional** de Hersey y Blanchard, quien dirige adapta su estilo a la preparación y a la motivación de sus **colaboradores**, y no al sector económico.
+@@ contin
+# Infraestructura de disponibilidad del sistema
+Una infraestructura de disponibilidad vigila de forma continua el estado de los nodos de un clúster. Si uno falla, lleva su carga a otro que funciona y reduce la interrupción. No equivale a una copia de seguridad: no recupera datos borrados.
+El **RTO** debe ser igual o menor que el **MTD**, el tiempo máximo que el negocio puede tolerar la parada.

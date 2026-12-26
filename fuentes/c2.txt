@@ -1,0 +1,575 @@
+@@ fuentes | Las fuentes del derecho administrativo
+# Sistema de fuentes
+El **art. 1.1 del Código Civil** enumera las fuentes: **ley, costumbre y principios generales del derecho**. La **jurisprudencia complementa** el ordenamiento. En derecho administrativo la costumbre tiene un papel residual y destacan dos piezas: la ley y el reglamento. El **art. 9.3 CE** garantiza legalidad, jerarquía normativa, publicidad, irretroactividad de las disposiciones sancionadoras no favorables, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad.
+Las normas se relacionan por **jerarquía** (una inferior no contradice a la superior) y por **competencia** (cada ordenamiento regula lo suyo: Estado, comunidades, Unión Europea).
+# La ley
+- **Constitución**: norma suprema, con aplicación directa.
+- **Ley orgánica** (art. 81): desarrollo de **derechos fundamentales y libertades públicas**, estatutos de autonomía, régimen electoral general y otras previstas. Exige **mayoría absoluta del Congreso** en una votación final sobre el conjunto.
+- **Ley ordinaria**: mayoría simple. Puede aprobarla el Pleno o una comisión con competencia legislativa plena (art. 75).
+- **Leyes autonómicas**: mismo rango que las estatales; se relacionan con ellas por competencia.
+# Normas del Gobierno con rango de ley
+## Decreto-ley (art. 86)
+Requiere **extraordinaria y urgente necesidad**. Es provisional y no puede afectar al ordenamiento de las instituciones básicas del Estado, a los derechos, deberes y libertades del Título I, al régimen de las comunidades autónomas ni al derecho electoral general. El **Congreso lo convalida o deroga en 30 días** desde su promulgación. Puede además tramitarse como proyecto de ley por urgencia.
+## Decreto legislativo (arts. 82 a 85)
+Nace de una **delegación expresa** de las Cortes, para materia concreta y con plazo. No cabe en materias de ley orgánica. Hay dos modalidades: **texto articulado**, por **ley de bases**, y **texto refundido**, por **ley ordinaria**. Si el Gobierno se excede (*ultra vires*), los tribunales ordinarios pueden controlarlo.
+# El reglamento
+Norma escrita de rango inferior a la ley dictada por la Administración. La **potestad reglamentaria** corresponde al Gobierno (art. 97 CE). Las formas en el Estado son **real decreto** (del Presidente o del Consejo de Ministros), **orden de comisión delegada** y **orden ministerial**.
+- **Límites**: reserva de ley, jerarquía, competencia, procedimiento e irretroactividad. No pueden tipificar delitos, infracciones ni establecer tributos.
+- **Clases**: ejecutivos (desarrollan una ley; requieren dictamen del Consejo de Estado), independientes y de necesidad.
+- **Inderogabilidad singular**: una resolución particular no puede vulnerar un reglamento, aunque proceda de un órgano superior (art. 37 Ley 39/2015).
+- **Control**: recurso contencioso directo e indirecto. Contra ellos no cabe recurso administrativo. Los que vulneran una norma superior son **nulos de pleno derecho**.
+El procedimiento de elaboración incluye plan anual normativo, **consulta pública previa**, memoria del análisis de impacto normativo, audiencia e información pública (art. 26 Ley del Gobierno). Los **principios de buena regulación** son necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia (art. 129 Ley 39/2015).
+# Tratados internacionales
+Publicados oficialmente en España, forman parte del ordenamiento interno (art. 96) y prevalecen sobre las normas internas en caso de conflicto, salvo la Constitución. Hace falta **ley orgánica** para atribuir competencias constitucionales a una organización internacional (art. 93) y **autorización de las Cortes** en los casos del art. 94.1.
+> Ley orgánica: mayoría absoluta del Congreso en votación final sobre el conjunto.
+> Decreto-ley: convalidación en 30 días por el Congreso, no por el Senado.
+> Texto articulado, ley de bases. Texto refundido, ley ordinaria.
+> Contra un reglamento no cabe recurso administrativo.
+? ¿En qué plazo debe pronunciarse el Congreso sobre la convalidación de un decreto-ley?
++ 30 días desde su promulgación
+~ 15 días desde su publicación
+~ Dos meses desde su aprobación
+~ Seis meses desde su entrada en vigor
+= Art. 86.2 CE.
+? La delegación legislativa para refundir varios textos legales en uno solo se otorga por:
++ Ley ordinaria
+~ Ley de bases
+~ Ley orgánica
+~ Real decreto
+= Art. 82.2 CE. La ley de bases se usa para textos articulados.
+? El principio de inderogabilidad singular de los reglamentos significa que:
++ Una resolución particular no puede vulnerar lo establecido en una disposición general
+~ Un reglamento no puede derogarse nunca
+~ Un reglamento no puede modificar otro
+~ Solo la ley puede derogar un reglamento
+= Art. 37 de la Ley 39/2015, incluso si la resolución procede de un órgano de igual o superior jerarquía.
+? ¿Cuál de estas materias puede regularse por decreto-ley si concurre urgente necesidad?
++ La modificación de créditos para atender una catástrofe
+~ El régimen electoral general
+~ Las libertades públicas del Título I
+~ El régimen de las comunidades autónomas
+= El art. 86.1 CE excluye las otras tres.
+
+@@ recursos | Revisión de actos, recursos administrativos y contencioso-administrativo
+# Invalidez de los actos
+- **Nulidad de pleno derecho (art. 47 Ley 39/2015)**: lesión de derechos susceptibles de amparo, incompetencia manifiesta por materia o territorio, contenido imposible, infracción penal, omisión total del procedimiento, adquisición de facultades sin requisitos esenciales y otras previstas por ley.
+- **Anulabilidad (art. 48)**: cualquier infracción del ordenamiento, incluida la desviación de poder. El defecto de forma solo anula si impide al acto alcanzar su fin o causa indefensión.
+- Técnicas de conservación: transmisibilidad limitada, **conversión, conservación y convalidación**.
+# Revisión de oficio
+- **Actos nulos (art. 106)**: en cualquier momento, previo **dictamen favorable del Consejo de Estado** u órgano consultivo autonómico. Si se inicia de oficio, caduca a los **seis meses**.
+- **Declaración de lesividad (art. 107)**: para actos anulables favorables. Plazo de **cuatro años** desde que se dictó el acto; después se impugna ante el orden contencioso.
+- **Revocación (art. 109)** de actos desfavorables mientras no prescriban, y **rectificación de errores** materiales en cualquier momento.
+# Recursos administrativos
+- **Alzada**: contra actos que **no agotan** la vía administrativa. Resuelve el superior jerárquico. Plazo de interposición: **un mes** si el acto es expreso; en cualquier momento si es presunto. Resolución: **tres meses**. Silencio desestimatorio, salvo el doble silencio.
+- **Potestativo de reposición**: contra actos que **agotan** la vía. Resuelve el mismo órgano. Un mes para interponer y **un mes** para resolver. No se puede ir al contencioso hasta que se resuelva o se entienda desestimado.
+- **Extraordinario de revisión**: contra actos **firmes**, por error de hecho que resulte del expediente (**cuatro años**), o por documentos esenciales, documentos falsos o delito (**tres meses**).
+La interposición **no suspende** la ejecución, salvo que una disposición diga lo contrario o el órgano lo acuerde por perjuicios de difícil reparación o causa de nulidad. Si en **un mes** desde la entrada de la solicitud de suspensión no hay resolución expresa, se entiende suspendida.
+El error en la calificación del recurso no impide su tramitación si se deduce su carácter. Un recurso puede sustituirse por procedimientos de impugnación o arbitraje si la ley lo prevé.
+# El recurso contencioso-administrativo
+Lo regula la **Ley 29/1998 (LJCA)**. Procede contra disposiciones generales y actos que agoten la vía administrativa, contra la **inactividad** y contra la **vía de hecho**.
+- **Plazo**: **dos meses** desde la publicación o notificación del acto expreso. Frente al silencio, la jurisprudencia constitucional entiende que el plazo no corre mientras no haya resolución expresa.
+- **Vía de hecho**: 10 días desde que acaba el plazo de 10 días que tiene la Administración para atender el requerimiento, o, sin requerimiento, 20 días desde que se inició la actuación.
+- **Agosto** es inhábil salvo para la protección de derechos fundamentales.
+- **Procedimiento abreviado**: personal, extranjería y asuntos de cuantía no superior a 30.000 euros.
+- Contra las sentencias caben apelación y **casación**, que exige **interés casacional objetivo**.
+> Alzada: tres meses para resolver. Reposición: uno.
+> Lesividad: cuatro años. Nulidad: en cualquier momento, con dictamen favorable.
+> Revisión extraordinaria: cuatro años por error de hecho; tres meses en los demás casos.
+> Contencioso: dos meses desde el acto expreso.
+? ¿Cuál es el plazo máximo para resolver y notificar un recurso de alzada?
++ Tres meses
+~ Un mes
+~ Dos meses
+~ Seis meses
+= Art. 122.2 de la Ley 39/2015. El mes corresponde al de reposición.
+? La Administración puede declarar lesivo un acto favorable anulable en el plazo de:
++ Cuatro años desde que se dictó
+~ Un año desde su notificación
+~ Seis meses desde que se dictó
+~ En cualquier momento
+= Art. 107.2 de la Ley 39/2015. En cualquier momento se revisan los nulos.
+? ¿Contra qué actos procede el recurso extraordinario de revisión?
++ Actos firmes en vía administrativa
+~ Actos de trámite no cualificados
+~ Disposiciones de carácter general
+~ Cualquier acto que no agote la vía
+= Art. 125 de la Ley 39/2015, y solo por las causas tasadas.
+? El plazo general para interponer recurso contencioso-administrativo contra un acto expreso es de:
++ Dos meses
+~ Un mes
+~ Seis meses
+~ Quince días
+= Art. 46.1 LJCA.
+? Un acto dictado prescindiendo total y absolutamente del procedimiento legalmente establecido es:
++ Nulo de pleno derecho
+~ Anulable
+~ Irregular no invalidante
+~ Inexistente
+= Art. 47.1.e de la Ley 39/2015.
+
+@@ resp | La responsabilidad patrimonial de las Administraciones públicas
+# Fundamento
+El **art. 106.2 CE** reconoce a los particulares el derecho a ser indemnizados por toda lesión en sus bienes y derechos, salvo **fuerza mayor**, si es consecuencia del funcionamiento de los servicios públicos. Los principios están en los **arts. 32 a 37 de la Ley 40/2015** y el procedimiento, en la Ley 39/2015.
+# Características
+Es **directa** (se reclama a la Administración, no a su personal), **objetiva** (basta el funcionamiento normal o anormal) y de **reparación integral**. Alcanza a todas las Administraciones.
+# Requisitos
+- Daño **efectivo, evaluable económicamente e individualizado** respecto de una persona o grupo.
+- **Antijuridicidad**: el particular no tiene el deber jurídico de soportarlo.
+- **Nexo causal** con el funcionamiento del servicio. Puede romperse o moderarse por culpa de la víctima o hecho de un tercero.
+- Ausencia de **fuerza mayor** (suceso externo e inevitable). El caso fortuito sí se indemniza.
+- No se indemnizan los daños imprevisibles según el estado de los conocimientos científicos o técnicos.
+La anulación de un acto **no presupone** por sí misma derecho a indemnización. La ley regula de forma específica la responsabilidad del **Estado legislador** por normas inconstitucionales o contrarias al derecho de la Unión.
+# Procedimiento
+- **Plazo**: el derecho **prescribe al año** del hecho o de la manifestación de su efecto lesivo; en daños físicos o psíquicos, desde la curación o determinación de las secuelas.
+- **Inicio** de oficio o a solicitud.
+- **Informe** preceptivo del servicio causante. **Dictamen** del Consejo de Estado u órgano autonómico si la indemnización reclamada es **igual o superior a 50.000 euros** o la cuantía que fije la ley autonómica.
+- **Resolución** en **seis meses**; el silencio es **desestimatorio**. Pone fin a la vía administrativa.
+- La **tramitación simplificada** cabe si la relación causal, la valoración y la cuantía son inequívocas.
+# Responsabilidad del personal
+La Administración, tras indemnizar, **exigirá de oficio en vía administrativa** a sus autoridades y personal la responsabilidad en que hubieran incurrido por **dolo, culpa o negligencia graves** (acción de regreso, art. 36). La responsabilidad penal se exige conforme a su legislación.
+# Ejemplo en un servicio TI
+Una caída de la sede electrónica que impide presentar una solicitud el último día puede generar daño. La Administración puede ampliar los plazos por incidencia técnica (art. 32.4 Ley 39/2015), lo que reduce el perjuicio y el riesgo de reclamación.
+> Prescribe al año; seis meses para resolver; silencio negativo.
+> La fuerza mayor excluye; el caso fortuito, no.
+> Acción de regreso: dolo, culpa o negligencia graves.
+> Dictamen consultivo desde 50.000 euros.
+? ¿En qué plazo prescribe el derecho a reclamar responsabilidad patrimonial?
++ Un año
+~ Seis meses
+~ Cuatro años
+~ Cinco años
+= Art. 67.1 de la Ley 39/2015.
+? ¿Qué circunstancia excluye la responsabilidad patrimonial de la Administración?
++ La fuerza mayor
+~ El caso fortuito
+~ El funcionamiento normal del servicio
+~ La ausencia de culpa del funcionario
+= Art. 106.2 CE y art. 32.1 de la Ley 40/2015. Es una responsabilidad objetiva.
+? La Administración puede repetir contra su personal cuando haya mediado:
++ Dolo, culpa o negligencia graves
+~ Cualquier grado de negligencia
+~ Solo dolo
+~ Sentencia penal firme en todo caso
+= Art. 36.2 de la Ley 40/2015.
+? Transcurridos seis meses sin resolución expresa en un procedimiento de responsabilidad patrimonial, la reclamación:
++ Puede entenderse desestimada
+~ Se entiende estimada
+~ Caduca
+~ Se remite al Consejo de Estado
+= Art. 91.3 de la Ley 39/2015.
+
+@@ lcsp | Los contratos del sector público y la compra pública de tecnologías
+# Marco y ámbito
+La **Ley 9/2017, de Contratos del Sector Público (LCSP)** transpone las Directivas 2014/23/UE y 2014/24/UE. Distingue **Administraciones públicas**, otros **poderes adjudicadores** y resto de entidades del sector público. Sus principios son libertad de acceso, publicidad, transparencia, igualdad de trato, integridad y eficiente utilización de los fondos.
+# Tipos de contratos
+**Obras, concesión de obras, concesión de servicios, suministro, servicios** y mixtos. Los contratos de las Administraciones pueden ser **administrativos** o **privados**.
+En TI conviene distinguir:
+- **Suministro**: adquisición o arrendamiento de equipos y sistemas para tratar la información, sus dispositivos y programas, y la **cesión del derecho de uso** de estos últimos.
+- **Servicios**: **desarrollo a medida** de programas de ordenador, mantenimiento, explotación.
+# Regulación armonizada (SARA)
+Los umbrales se revisan cada dos años. Para 2026-2027: **5.404.000 euros** en obras y concesiones; **140.000 euros** en suministros y servicios de la AGE; **216.000 euros** en los del resto de entidades.
+# Preparación
+- **Expediente**: motivar la necesidad, justificar el procedimiento, no fraccionar para eludir umbrales y dividir en **lotes** salvo motivo válido.
+- **Presupuesto base de licitación** (con IVA, límite máximo de gasto) frente a **valor estimado** (sin IVA, con prórrogas y opciones; determina el procedimiento).
+- **Pliego de cláusulas administrativas particulares (PCAP)** y **pliego de prescripciones técnicas (PPT)**. Las prescripciones no citan marcas salvo excepción, y entonces con la mención «o equivalente».
+- **Consultas preliminares del mercado** (art. 115).
+- **Solvencia** económica y técnica, o **clasificación** (obras de 500.000 euros o más).
+# Procedimientos de adjudicación
+- **Abierto**: cualquier empresario interesado; sin negociación.
+- **Abierto simplificado** y su variante abreviada (obras inferiores a 80.000 euros; suministros y servicios inferiores a 60.000, salvo prestaciones intelectuales).
+- **Restringido**: solo quienes sean seleccionados.
+- **Con negociación**, con o sin publicidad en supuestos tasados.
+- **Diálogo competitivo** y **asociación para la innovación**.
+- **Contrato menor**: obras de valor inferior a **40.000 euros**; suministros o servicios inferior a **15.000**. Duración máxima de **un año**, sin prórroga.
+Los criterios de adjudicación atienden a la **mejor relación calidad-precio**. La adjudicación corresponde al órgano de contratación, asistido por la **mesa de contratación**. La garantía definitiva es, en general, del **5 % del precio final ofertado, IVA excluido**.
+# Racionalización
+- **Acuerdos marco**: hasta cuatro años, salvo casos excepcionales.
+- **Sistemas dinámicos de adquisición**: totalmente electrónicos y abiertos durante su vigencia; muy usados en TI.
+- **Centrales de contratación**. En la AGE, la **Dirección General de Racionalización y Centralización de la Contratación** gestiona el catálogo centralizado de equipos, software y servicios.
+# Particularidades de la compra TI
+- Las iniciativas de la AGE pasan por la planificación digital y el **informe técnico** previsto en la normativa de gobernanza TIC.
+- Antes de comprar hay que consultar el **directorio de aplicaciones reutilizables** (art. 157 Ley 40/2015).
+- Los pliegos incorporan **ENS**, **ENI**, protección de datos, accesibilidad, propiedad intelectual del desarrollo, plan de reversión y **acuerdos de nivel de servicio** con penalidades.
+- **Compra pública de innovación**: precomercial y de tecnología innovadora.
+# Ejecución y recursos
+Prerrogativas de la Administración: interpretar, resolver dudas, modificar, declarar responsabilidad, suspender y resolver. El pago se realiza en **30 días** desde la aprobación de las certificaciones o documentos de conformidad. Los contratos de servicios duran como máximo **cinco años**, prórrogas incluidas. El **recurso especial en materia de contratación** es potestativo, se interpone en **15 días hábiles** y lo resuelve el Tribunal Administrativo Central de Recursos Contractuales en el Estado.
+> Menor: 40.000 en obras y 15.000 en suministros y servicios, sin IVA.
+> Desarrollo a medida: servicios. Licencias de uso: suministro.
+> Valor estimado sin IVA; presupuesto base de licitación con IVA.
+> Recurso especial: 15 días hábiles, potestativo.
+? El desarrollo de programas de ordenador a medida se califica como contrato de:
++ Servicios
+~ Suministro
+~ Obras
+~ Concesión de servicios
+= Art. 16.3.b LCSP: los programas a medida se consideran contratos de servicios.
+? ¿Cuál es el límite de valor estimado de un contrato menor de servicios?
++ Inferior a 15.000 euros
+~ Inferior a 40.000 euros
+~ Inferior a 60.000 euros
+~ Inferior a 18.000 euros
+= Art. 118.1 LCSP. Los 40.000 son para obras.
+? El valor estimado de un contrato:
++ No incluye el IVA y tiene en cuenta las eventuales prórrogas
+~ Incluye el IVA y excluye las prórrogas
+~ Coincide siempre con el presupuesto base de licitación
+~ Se fija tras la adjudicación
+= Art. 101 LCSP.
+? ¿En qué plazo se interpone el recurso especial en materia de contratación?
++ Quince días hábiles
+~ Un mes
+~ Dos meses
+~ Diez días naturales
+= Art. 50 LCSP.
+? ¿Qué técnica de racionalización es un proceso totalmente electrónico al que pueden incorporarse empresas durante toda su vigencia?
++ El sistema dinámico de adquisición
+~ El acuerdo marco
+~ El contrato basado
+~ El diálogo competitivo
+= Arts. 223 y siguientes LCSP. En el acuerdo marco las partes quedan cerradas.
+? ¿Cuál es, con carácter general, el importe de la garantía definitiva?
++ 5 % del precio final ofertado, IVA excluido
+~ 3 % del presupuesto base de licitación
+~ 10 % del valor estimado
+~ 5 % del valor estimado con IVA
+= Art. 107.1 LCSP.
+
+@@ conv | Convenios, encargos, colaboración público-privada y subvenciones
+# Convenios
+Los arts. **47 a 53 de la Ley 40/2015** los definen como acuerdos **con efectos jurídicos** adoptados por las Administraciones entre sí o con sujetos privados **para un fin común**. No pueden tener por objeto prestaciones propias de los contratos.
+- **Tipos**: interadministrativos, intradministrativos, con sujetos de derecho privado y los no constitutivos de tratado internacional.
+- **Contenido mínimo**: sujetos, competencia, objeto, compromisos económicos, consecuencias del incumplimiento, seguimiento, modificación y vigencia.
+- **Duración**: no superior a **cuatro años**, prorrogable por acuerdo unánime hasta **cuatro años adicionales**.
+- **Tramitación**: memoria justificativa e informes. En el Estado, la eficacia exige inscripción en el **registro electrónico estatal (REOICO)** y se publican en el BOE.
+Los **protocolos generales de actuación**, sin compromisos jurídicos exigibles, no son convenios.
+# Encomiendas de gestión y encargos
+- **Encomienda de gestión (art. 11 Ley 40/2015)**: actividades **materiales o técnicas** a otros órganos o entidades de derecho público por eficacia o falta de medios. **No supone cesión de la titularidad de la competencia**. No puede encubrir un contrato.
+- **Encargo a medio propio (art. 32 LCSP)**: a una entidad sobre la que se ejerce un control análogo al de los propios servicios y que realiza **más del 80 %** de su actividad para quien la controla. Compensación por **tarifas**. Ejemplos en el Estado: Tragsa, ISDEFE o SEGIPSA. Desde el **RDL 40/2026** (disposición adicional 59.ª de la LCSP), también pueden serlo los agentes públicos estatales del Sistema Español de Ciencia, Tecnología e Innovación que cumplan esos requisitos.
+# Colaboración público-privada
+La LCSP eliminó el contrato de colaboración público-privada como tipo propio. Hoy se articula mediante **concesión de obras, concesión de servicios** (con transferencia del **riesgo operacional**), sociedades de economía mixta, asociación para la innovación y, en los fondos europeos, los **PERTE**.
+# Subvenciones
+**Ley 38/2003, General de Subvenciones**, y su reglamento (RD 887/2006).
+- **Concepto**: disposición dineraria **sin contraprestación directa**, sujeta al cumplimiento de un objetivo o conducta, para una actividad de utilidad pública o interés social.
+- **Principios**: publicidad, transparencia, concurrencia, objetividad, igualdad, no discriminación, eficacia y eficiencia.
+- **Procedimiento ordinario**: **concurrencia competitiva**, siempre iniciado de oficio por convocatoria. Plazo máximo de resolución de **seis meses**; silencio desestimatorio.
+- **Concesión directa**: nominativas en los presupuestos, impuestas por ley o por razones de interés público, social, económico o humanitario.
+- **Plan estratégico de subvenciones** previo y **bases reguladoras**.
+- **Base de Datos Nacional de Subvenciones (BDNS)**: sistema nacional de publicidad.
+- **Reintegro**: por incumplimiento, falsedad o falta de justificación, con interés de demora. **Prescribe a los cuatro años**.
+> Convenio: fin común, cuatro años más cuatro.
+> Encomienda: no cede la titularidad. Medio propio: más del 80 % de actividad.
+> Subvención: sin contraprestación directa; procedimiento ordinario, concurrencia competitiva.
+? ¿Cuál es la duración inicial máxima de un convenio, salvo que una norma prevea más?
++ Cuatro años
+~ Dos años
+~ Cinco años
+~ Diez años
+= Art. 49.h de la Ley 40/2015, con prórroga de hasta cuatro años adicionales.
+? La encomienda de gestión:
++ No supone cesión de la titularidad de la competencia
+~ Transfiere la titularidad y el ejercicio de la competencia
+~ Equivale a una delegación de firma
+~ Permite encargar prestaciones propias de un contrato a cualquier empresa
+= Art. 11.2 de la Ley 40/2015.
+? ¿Qué parte de su actividad debe realizar un medio propio para el ente que lo controla?
++ Más del 80 %
+~ Más del 50 %
+~ Al menos el 90 %
+~ El 100 %
+= Art. 32.2.b LCSP.
+? El procedimiento ordinario de concesión de subvenciones es:
++ La concurrencia competitiva
+~ La concesión directa
+~ El procedimiento negociado
+~ El convenio
+= Art. 22.1 de la Ley 38/2003.
+
+@@ eco | El modelo económico español y los sectores productivos
+# Rasgos del modelo
+España es una economía de mercado, **abierta** e integrada en la Unión Europea y el euro, con un peso dominante de los **servicios**. La Constitución reconoce la libertad de empresa (art. 38), la iniciativa pública económica (art. 128) y la planificación por ley (art. 131).
+- **Etapas**: autarquía (1939-1959), **Plan de Estabilización de 1959**, desarrollismo, crisis del petróleo y **Pactos de la Moncloa (1977)**, integración europea (1986), adopción del euro (1999, billetes en 2002), burbuja y crisis de 2008, pandemia de 2020 y recuperación con fondos europeos.
+- **Debilidades estructurales**: desempleo elevado, productividad moderada, tamaño empresarial reducido, deuda pública alta y envejecimiento.
+- **Fortalezas**: infraestructuras, turismo, energías renovables, sector agroalimentario y conectividad de fibra.
+Las cifras (PIB, paro, déficit) cambian cada trimestre: consulta el **INE** y el **Banco de España** antes del examen y cita siempre la fecha.
+# Desarrollo sostenible y Agenda 2030
+La **Agenda 2030** de Naciones Unidas (2015) fija **17 Objetivos de Desarrollo Sostenible y 169 metas**. En España el desarrollo se apoya en la Estrategia de Desarrollo Sostenible 2030, la Ley 7/2021, de cambio climático y transición energética, y el Plan Nacional Integrado de Energía y Clima.
+El **Plan de Recuperación, Transformación y Resiliencia** canaliza en España los fondos **NextGenerationEU**, con cuatro ejes: transición ecológica, transformación digital, cohesión social y territorial, e igualdad de género.
+# Sectores
+- **Primario**: agricultura, ganadería, pesca y silvicultura. Poco peso en el PIB, mucho en exportación y territorio. Marco: **Política Agrícola Común** (FEAGA y FEADER) y Política Pesquera Común.
+- **Industrial**: automoción, agroalimentario, química, farmacéutica, metalurgia. Reconversión en los años ochenta; hoy, digitalización, descarbonización y autonomía estratégica.
+- **Energía**: gran avance de eólica y solar; dependencia exterior en hidrocarburos.
+- **Construcción**: muy cíclico, clave en la expansión anterior a 2008.
+- **Servicios**: comercio, transporte, finanzas, TIC, servicios públicos. El **turismo** sitúa a España entre los primeros destinos del mundo; retos: estacionalidad, saturación y digitalización.
+# Internacionalización
+La **balanza de pagos** se divide en **cuenta corriente, cuenta de capital y cuenta financiera**. España compensa el déficit de bienes con el superávit de servicios, sobre todo turismo. La Unión Europea es el principal socio comercial. Apoyan la internacionalización **ICEX España Exportación e Inversiones**, **CESCE** (seguro de crédito), **COFIDES** y las oficinas económicas y comerciales. En el plano multilateral actúan la **OMC**, el **FMI**, el **Banco Mundial** y la **OCDE**.
+> Plan de Estabilización: 1959. Pactos de la Moncloa: 1977. Adhesión: 1986.
+> Agenda 2030: 17 objetivos y 169 metas.
+> Balanza de pagos: corriente, capital y financiera.
+> No memorices cifras coyunturales sin fecha y fuente.
+? ¿Cuántos Objetivos de Desarrollo Sostenible y metas fija la Agenda 2030?
++ 17 objetivos y 169 metas
+~ 8 objetivos y 21 metas
+~ 15 objetivos y 150 metas
+~ 17 objetivos y 230 metas
+= Los 8 objetivos eran los de Desarrollo del Milenio (2000-2015).
+? ¿Qué medida de 1959 marcó el fin de la etapa autárquica?
++ El Plan de Estabilización
+~ Los Pactos de la Moncloa
+~ El primer Plan de Desarrollo
+~ La Ley de Reconversión Industrial
+= Liberalizó la economía y el comercio exterior. Los Pactos de la Moncloa son de 1977.
+? ¿En qué cuenta de la balanza de pagos se registran los ingresos por turismo?
++ Cuenta corriente
+~ Cuenta de capital
+~ Cuenta financiera
+~ Errores y omisiones
+= La cuenta corriente recoge bienes, servicios (turismo incluido), renta primaria y renta secundaria.
+? ¿Qué entidad gestiona en España el seguro de crédito a la exportación por cuenta del Estado?
++ CESCE
+~ ICEX
+~ CDTI
+~ ENISA
+= ICEX promociona la internacionalización; CDTI financia innovación; ENISA, préstamos participativos a pymes.
+
+@@ demo | Estructura social, mercado de trabajo y políticas de empleo
+# Demografía
+La población española roza los 50 millones y crece por la **inmigración**, ya que el saldo vegetativo es negativo desde mediados de la década de 2010. Rasgos principales: **baja fecundidad** (muy por debajo del reemplazo, 2,1 hijos por mujer), **alta esperanza de vida**, **envejecimiento** y concentración en costas y Madrid frente a la despoblación interior (el **reto demográfico**).
+- Conceptos: tasa de natalidad, de mortalidad, saldo vegetativo, saldo migratorio, índice sintético de fecundidad, **tasa de dependencia**.
+- Fuentes: INE, padrón municipal y Estadística Continua de Población.
+# Mercado de trabajo
+- **Población activa**: personas de 16 y más años ocupadas o paradas. **Inactivos**: estudiantes, jubilados, etc.
+- **Tasa de actividad**: activos entre población de 16 y más. **Tasa de paro**: parados entre **activos**. **Tasa de empleo**: ocupados entre población de 16 y más.
+- **EPA** (INE, trimestral, encuesta con criterios de la OIT) frente a **paro registrado** (SEPE, mensual, demandantes inscritos). No miden lo mismo.
+Rasgos históricos: paro superior a la media europea, paro juvenil y femenino altos, estacionalidad y temporalidad. La **reforma laboral del RDL 32/2021** hizo del contrato indefinido la regla, suprimió el de obra o servicio, reforzó el **fijo discontinuo** y creó el **mecanismo RED**. La temporalidad del sector privado bajó con fuerza desde entonces.
+# Políticas de empleo
+Las regula la **Ley 3/2023, de Empleo**. La ley autoriza transformar el **SEPE** en la **Agencia Española de Empleo** mediante un real decreto; hasta que se apruebe, actúa el SEPE, integrado con los servicios autonómicos en el **Sistema Nacional de Empleo**.
+- **Activas**: orientación, formación, incentivos, emprendimiento. Se ejecutan sobre todo por las comunidades.
+- **Pasivas**: protección por desempleo, contributiva y asistencial.
+- Instrumentos: Estrategia Española de Apoyo Activo al Empleo, Plan Anual y Sistema Público Integrado de Información.
+- En la UE: Estrategia Europea de Empleo, Fondo Social Europeo Plus, Garantía Juvenil y red EURES.
+# Igualdad e inclusión
+La brecha salarial, la conciliación y la segregación ocupacional siguen siendo retos. Marco principal: LO 3/2007 (igualdad), LO 1/2004 (violencia de género), Ley 15/2022 (igualdad de trato), Ley 4/2023 (personas trans y LGTBI), RDLeg 1/2013 (discapacidad) y Ley 39/2006 (dependencia). El **ingreso mínimo vital** es una prestación no contributiva de la Seguridad Social creada en 2020.
+> Tasa de paro: parados entre activos, no entre población total.
+> EPA: INE, trimestral. Paro registrado: SEPE, mensual.
+> Ley 3/2023, de Empleo: Agencia Española de Empleo.
+> Reemplazo generacional: 2,1 hijos por mujer.
+? La tasa de paro se calcula como el cociente entre parados y:
++ Población activa
+~ Población total
+~ Población ocupada
+~ Población de 16 y más años
+= La población de 16 y más es el denominador de las tasas de actividad y empleo.
+? ¿Qué organismo elabora la Encuesta de Población Activa?
++ El INE
+~ El SEPE
+~ El CIS
+~ El Banco de España
+= Es trimestral y sigue criterios de la OIT. El SEPE publica el paro registrado.
+? ¿Qué cambio introdujo el RDL 32/2021 en la contratación?
++ Suprimió el contrato de obra o servicio determinado
+~ Creó el contrato de emprendedores
+~ Eliminó el contrato fijo discontinuo
+~ Amplió a tres años el contrato eventual
+= Además reforzó el fijo discontinuo y presumió indefinido el contrato de trabajo.
+? Las prestaciones por desempleo son políticas de empleo:
++ Pasivas
+~ Activas
+~ Mixtas
+~ Estructurales
+= Las activas buscan mejorar la empleabilidad: orientación, formación, incentivos.
+
+@@ ticsoc | Impacto de las TIC en la sociedad, la economía y el empleo
+# Sociedad de la información
+Es la fase en que la creación, distribución y uso de información pasan a ser actividad económica y cultural central. La **sociedad del conocimiento** añade la capacidad de convertir esa información en valor. Autores de referencia: Daniel Bell (sociedad postindustrial) y Manuel Castells (sociedad red).
+# La brecha digital
+Desigualdad en el **acceso**, el **uso** y el **aprovechamiento** de la tecnología.
+- **Primera brecha**: acceso a equipos y conexión. **Segunda**: competencias. **Tercera**: resultados y beneficios.
+- **Factores**: edad, renta, formación, género, territorio y discapacidad.
+- **Respuestas**: servicio universal, cobertura rural, competencias digitales (marco europeo **DigComp**), accesibilidad, alternativas presenciales y asistencia en el uso de medios electrónicos.
+El **índice DESI** seguía la digitalización de los países de la Unión; desde 2023 se integra en el informe sobre el estado de la **Década Digital**, cuyos objetivos para **2030** se agrupan en cuatro ejes: competencias, infraestructuras, empresas y servicios públicos. Entre ellos: 80 % de la población con competencias digitales básicas, 20 millones de especialistas TIC y el 100 % de los servicios públicos esenciales en línea.
+# Nuevos hábitos de consumo de información
+Consumo móvil, bajo demanda y en vídeo; información a través de redes sociales; **economía de la atención**; personalización algorítmica, con riesgo de cámaras de eco; **desinformación** y contenidos sintéticos. La Unión respondió con el **Reglamento de Servicios Digitales** (2022/2065), el **Reglamento de Mercados Digitales** (2022/1925) y el Reglamento Europeo sobre la Libertad de los Medios de Comunicación.
+# Impacto económico
+- **Productividad**: automatización y reducción de costes de transacción. La **paradoja de Solow** señaló que la mejora tardaba en verse en las estadísticas.
+- **Efectos de red** y mercados donde el ganador se lleva casi todo; **ley de Metcalfe**.
+- **Economía de plataformas**, datos como activo, comercio electrónico, *software* como servicio.
+- **Costes marginales** cercanos a cero en bienes digitales.
+# Impacto en el empleo
+La tecnología **destruye tareas, transforma puestos y crea ocupaciones**. La polarización afecta sobre todo a tareas rutinarias de cualificación media. Fenómenos: teletrabajo (**Ley 10/2021** en el sector privado; art. 47 bis TREBEP en el público), trabajo en plataformas (la **Ley 12/2021**, conocida como ley *rider*, presume la laboralidad del reparto), desconexión digital (LO 3/2018) y necesidad de **recualificación** permanente. La inteligencia artificial generativa extiende el efecto a tareas cognitivas.
+> Brecha digital: acceso, uso y aprovechamiento.
+> Década Digital 2030: competencias, infraestructuras, empresas y servicios públicos.
+> DSA: servicios digitales. DMA: mercados y guardianes de acceso.
+> Ley 10/2021: trabajo a distancia. Ley 12/2021: reparto y plataformas.
+? La segunda brecha digital se refiere principalmente a:
++ Las competencias para usar la tecnología
+~ El acceso a la conexión
+~ El precio de los terminales
+~ La cobertura 5G
+= La primera es de acceso; la tercera, de beneficios obtenidos.
+? ¿Qué norma europea impone obligaciones a los guardianes de acceso?
++ El Reglamento de Mercados Digitales
+~ El Reglamento de Servicios Digitales
+~ El Reglamento de Gobernanza de Datos
+~ El Reglamento eIDAS
+= El DMA regula a los gatekeepers. El DSA se ocupa de los contenidos y la responsabilidad de los intermediarios.
+? ¿Qué marco europeo describe las competencias digitales de la ciudadanía?
++ DigComp
+~ DESI
+~ ECTS
+~ EQAVET
+= DESI es un índice de digitalización de países, no un marco de competencias.
+? La paradoja de Solow alude a que:
++ La inversión en informática no se reflejaba en las estadísticas de productividad
+~ El valor de una red crece con el cuadrado de sus usuarios
+~ La potencia de cálculo se duplica cada dos años
+~ El coste marginal digital crece con el uso
+= El valor de la red según sus usuarios es la ley de Metcalfe, y la duplicación periódica de potencia, la ley de Moore.
+
+@@ direc | Función gerencial, liderazgo y gestión de personas
+# La función gerencial pública
+El directivo público traduce objetivos políticos en resultados con recursos limitados. Actúa en tres direcciones: hacia **arriba** (autoridad política), hacia **abajo** (organización) y hacia **fuera** (ciudadanía y otros actores). Mark Moore lo resumió en el **triángulo estratégico**: valor público, legitimidad y apoyo, y capacidad operativa.
+Diferencias frente al sector privado: sujeción al principio de legalidad, objetivos múltiples y difíciles de medir, menor autonomía sobre personas y presupuesto, escrutinio público y ciclos políticos.
+Funciones clásicas de Fayol: **planificar, organizar, dirigir, coordinar y controlar**. Mintzberg añadió los roles **interpersonales, informativos y decisorios**.
+# Planificación y objetivos
+- **Misión** (para qué existe la organización), **visión** (qué quiere ser) y **valores**.
+- **DAFO**, análisis de grupos de interés, **dirección por objetivos** (Drucker) y objetivos SMART.
+- **Cuadro de mando integral** (Kaplan y Norton): perspectivas financiera, cliente, procesos internos, aprendizaje y crecimiento.
+# Liderazgo
+- **Rasgos** y **comportamiento** (Lewin: autocrático, democrático, *laissez-faire*).
+- **Rejilla de Blake y Mouton**: interés por las personas y por la producción.
+- **Liderazgo situacional** (Hersey y Blanchard): dirigir, persuadir, participar y delegar, según la madurez del equipo.
+- **Transaccional** frente a **transformacional** (Burns, Bass). **Emocional** (Goleman).
+# Motivación
+- **Maslow**: fisiológicas, seguridad, sociales, reconocimiento y autorrealización.
+- **Herzberg**: factores **higiénicos** (evitan insatisfacción: salario, condiciones) y **motivadores** (logro, reconocimiento).
+- **McGregor**: teoría X y teoría Y. **McClelland**: logro, poder y afiliación. **Vroom**: expectativas.
+# Conflicto y negociación
+Estilos de Thomas-Kilmann: **competir, colaborar, comprometerse, evitar y acomodarse**. El **método Harvard** (Fisher y Ury) propone separar personas y problema, centrarse en **intereses y no en posiciones**, generar opciones de mutuo beneficio y usar criterios objetivos. El **MAAN** (o BATNA) es la mejor alternativa a un acuerdo negociado. Negociación **distributiva** (suma cero) frente a **integradora**.
+# Aplicación a un equipo TI
+Un equipo mixto de funcionarios y proveedores exige roles claros, transferencia de conocimiento, evitar la **cesión ilegal de trabajadores** (la dirección del personal externo es del contratista) y resolver la deuda técnica sin ocultarla a la dirección.
+> Harvard: intereses, no posiciones. MAAN: mejor alternativa sin acuerdo.
+> Herzberg: el salario es higiénico, no motivador.
+> Hersey y Blanchard: el estilo depende de la madurez del colaborador.
+> Cuadro de mando integral: cuatro perspectivas.
+? Según Herzberg, el salario es un factor:
++ Higiénico
+~ Motivador
+~ De autorrealización
+~ De logro
+= Su ausencia genera insatisfacción, pero su presencia no motiva por sí sola.
+? El método Harvard de negociación recomienda centrarse en:
++ Los intereses
+~ Las posiciones
+~ Las concesiones sucesivas
+~ La autoridad de cada parte
+= Además: separar personas del problema, crear opciones y usar criterios objetivos.
+? ¿Qué modelo adapta el estilo de dirección a la madurez de los colaboradores?
++ El liderazgo situacional de Hersey y Blanchard
+~ La rejilla de Blake y Mouton
+~ La teoría X e Y de McGregor
+~ La pirámide de Maslow
+= Sus estilos son dirigir, persuadir, participar y delegar.
+? ¿Cuál no es una perspectiva del cuadro de mando integral clásico?
++ Competidores
+~ Financiera
+~ Procesos internos
+~ Aprendizaje y crecimiento
+= La cuarta es la del cliente.
+
+@@ calid | Modernización, gobernanza y calidad en los servicios públicos
+# De la burocracia a la gobernanza
+- **Modelo burocrático** (Max Weber): jerarquía, normas, mérito, especialización, expediente. Aporta igualdad e imparcialidad; sus **disfunciones** (Merton) son rigidez, lentitud y orientación al trámite.
+- **Nueva gestión pública** (años ochenta): importa técnicas privadas: gestión por objetivos, agencias, externalización, competencia y ciudadano como cliente.
+- **Gobernanza**: red de actores públicos y privados, participación, transparencia, rendición de cuentas. La Comisión Europea fijó en 2001 cinco principios de buena gobernanza: **apertura, participación, responsabilidad, eficacia y coherencia**.
+# La calidad en la AGE
+El **RD 951/2005** establece el marco general para la mejora de la calidad en la AGE, con seis programas:
+- Análisis de la demanda y evaluación de la satisfacción.
+- **Cartas de servicios**: compromisos de calidad y medidas de subsanación.
+- **Quejas y sugerencias**: contestación en **20 días hábiles**. No son recursos administrativos ni interrumpen plazos.
+- Evaluación de la calidad de las organizaciones.
+- Reconocimiento.
+- Observatorio de la calidad.
+La **evaluación de políticas públicas** tiene marco propio en la **Ley 27/2022**.
+# Modelos de excelencia
+- **EFQM**: modelo europeo. La versión 2013 tenía **nueve criterios** (cinco agentes facilitadores y cuatro resultados). El modelo vigente se organiza en **Dirección, Ejecución y Resultados**, con **siete criterios**, y usa el esquema de evaluación **REDER** (resultados, enfoque, despliegue, evaluación y revisión).
+- **CAF** (Marco Común de Evaluación): adaptado al sector público, gratuito, con autoevaluación en nueve criterios.
+- **EVAM**: modelo español de Evaluación, Aprendizaje y Mejora, para organizaciones que empiezan.
+# Normas ISO de gestión
+- **ISO 9000**: fundamentos y vocabulario. **ISO 9001**: requisitos, **certificable**. **ISO 9004**: gestión para el **éxito sostenido**, orientativa y **no certificable**.
+- Siete principios: enfoque al cliente, liderazgo, compromiso de las personas, enfoque a procesos, mejora, decisiones basadas en la evidencia y gestión de las relaciones.
+- Ciclo **PDCA** de Deming: planificar, hacer, verificar y actuar.
+# TIC como palanca
+La administración electrónica pasó de la **Ley 11/2007** a integrarse en las Leyes **39 y 40/2015** y el **RD 203/2021**. En la UE destacan el Reglamento **2018/1724** (pasarela digital única y principio de una sola vez), **eIDAS2** (Reglamento 2024/1183) y el Reglamento **2024/903** (Europa Interoperable). El rediseño de procedimientos debe preceder a su digitalización: digitalizar un mal trámite solo lo hace más rápido.
+> ISO 9001 se certifica; ISO 9004 no.
+> EFQM actual: Dirección, Ejecución y Resultados; siete criterios; REDER.
+> Quejas y sugerencias: 20 días hábiles; no son recursos.
+> Libro Blanco 2001: apertura, participación, responsabilidad, eficacia y coherencia.
+? ¿Cuál de estas normas contiene requisitos certificables?
++ ISO 9001
+~ ISO 9000
+~ ISO 9004
+~ ISO 19011
+= ISO 9000 es vocabulario, ISO 9004 es orientación para el éxito sostenido e ISO 19011 trata de auditorías.
+? ¿En qué plazo debe la AGE responder a una queja o sugerencia?
++ 20 días hábiles
+~ 10 días hábiles
+~ Un mes
+~ Tres meses
+= Art. 16 del RD 951/2005.
+? ¿Cómo se estructura el modelo EFQM vigente?
++ Dirección, Ejecución y Resultados
+~ Agentes, Procesos y Personas
+~ Planificar, Hacer, Verificar y Actuar
+~ Enfoque, Cliente y Mejora
+= Tiene siete criterios repartidos en esos tres bloques.
+? ¿Qué modelo de evaluación está diseñado específicamente para el sector público?
++ CAF
+~ ISO 9004
+~ Malcolm Baldrige
+~ Seis Sigma
+= Se basa en EFQM y es de uso libre para las Administraciones.
+
+@@ mercado | Dinamización económica, emprendimiento y unidad de mercado
+# Unidad de mercado
+El **art. 139.2 CE** prohíbe medidas que obstaculicen la libertad de circulación y establecimiento o la libre circulación de bienes. La **Ley 20/2013, de garantía de la unidad de mercado (LGUM)**, modificada por la Ley 18/2022, desarrolla este mandato.
+- **Principios**: no discriminación, cooperación y confianza mutua, **necesidad y proporcionalidad**, simplificación de cargas y transparencia.
+- El principio de **eficacia nacional** fue anulado en su formulación original por la **STC 79/2017**.
+- **Autorización**: solo por razones de orden público, seguridad, salud pública, medio ambiente o escasez de recursos, entre otras. Antes hay que valorar la **declaración responsable** o la **comunicación** (art. 69 Ley 39/2015).
+- **Mecanismos de protección**: reclamación ante la **Secretaría para la Unidad de Mercado**, información sobre obstáculos y recurso contencioso especial de la **CNMC**.
+La **Directiva 2006/123/CE**, de servicios, se transpuso por la **Ley 17/2009**.
+# Emprendimiento
+- **Ley 14/2013, de apoyo a los emprendedores**: emprendedor de responsabilidad limitada, puntos de atención al emprendedor y visados y residencia para emprendedores, profesionales muy cualificados, investigadores y teletrabajadores internacionales. El visado para inversores, conocido como *golden visa*, desapareció el **3 de abril de 2025** (LO 1/2025). El acuerdo extrajudicial de pagos que creó esta ley tampoco existe ya: lo suprimió la reforma concursal de 2022.
+- **Ley 18/2022, de creación y crecimiento de empresas**: **sociedad limitada con 1 euro** de capital, impulso de la constitución telemática, **factura electrónica obligatoria** entre empresarios y profesionales (desarrollada por el RD 238/2026), lucha contra la morosidad.
+- **Ley 28/2022, de empresas emergentes** (*startups*): requisitos de antigüedad (cinco años, siete en sectores estratégicos), carácter innovador, sede en España y certificación por **ENISA**; ventajas fiscales y visado para teletrabajo internacional.
+# Instrumentos
+**CIRCE** es el Centro de Información y Red de Creación de Empresas; con el **Documento Único Electrónico (DUE)** se constituye una sociedad en línea. Financiación y apoyo: **ICO**, **ENISA**, **CDTI**, **Red.es** y las sociedades de garantía recíproca. El programa **Kit Digital** subvencionó la digitalización de pymes.
+# Reducción de cargas
+**Modelo de costes estándar** para medirlas, ventanillas únicas, principio de una sola vez, silencio positivo como regla y análisis de impacto normativo.
+> LGUM: Ley 20/2013. Necesidad y proporcionalidad son el corazón de la ley.
+> STC 79/2017: anuló la eficacia nacional en su redacción original.
+> Ley 18/2022: capital mínimo de 1 euro.
+> Empresas emergentes: certifica ENISA.
+? ¿Quién certifica que una empresa es emergente según la Ley 28/2022?
++ ENISA
+~ CDTI
+~ El Registro Mercantil
+~ La AEAT
+= ENISA evalúa el carácter innovador y la escalabilidad del modelo de negocio.
+? Tras la Ley 18/2022, el capital social mínimo de una sociedad limitada es de:
++ 1 euro
+~ 3.000 euros
+~ 60.000 euros
+~ 100 euros
+= Mientras no alcance 3.000 euros se aplican reglas especiales de reserva y responsabilidad.
+? ¿Qué principio de la LGUM exige elegir el medio menos restrictivo al limitar una actividad económica?
++ Necesidad y proporcionalidad
+~ Confianza legítima
+~ Lealtad institucional
+~ Subsidiariedad
+= Art. 5 de la Ley 20/2013.
+? ¿Qué sentencia anuló el principio de eficacia en todo el territorio nacional de la LGUM?
++ STC 79/2017
+~ STC 31/2010
+~ STC 53/1985
+~ STC 292/2000
+= La 292/2000 trata de protección de datos y la 31/2010, del Estatuto de Cataluña.

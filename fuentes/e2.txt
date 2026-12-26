@@ -1,0 +1,354 @@
+@@ win
+# Versiones y requisitos de Windows 11
+Windows 11 salió en octubre de 2021. Exige procesador de 64 bits compatible, **4 GB de RAM**, **64 GB de almacenamiento**, arranque **UEFI con arranque seguro** y chip **TPM 2.0**, que guarda claves de cifrado. Windows 10 dejó de tener soporte general el **14 de octubre de 2025**.
+Ediciones: **Home** (doméstica), **Pro** (unión a dominio, BitLocker, Escritorio remoto como equipo de destino, directivas de grupo) y **Enterprise y Education** (gestión corporativa). La versión se consulta en Configuración, Sistema, **Información**, o escribiendo `winver` en Ejecutar. Solo hay versión de 64 bits, aunque ejecuta programas de 32.
+# El arranque y el inicio de sesión
+Al encender, la UEFI comprueba el equipo, localiza el **gestor de arranque** y carga el núcleo de Windows. Después aparece la **pantalla de bloqueo**, con hora y avisos; una tecla o un clic lleva a la **pantalla de inicio de sesión**.
+Tipos de cuenta:
+- **Local**: solo existe en ese equipo. **Microsoft**: sincroniza ajustes, OneDrive y tienda. **De trabajo o centro educativo**: gestionada por la organización.
+- **Administrador**: instala y cambia la configuración de todos. **Estándar**: usa programas y cambia solo lo suyo. Lo recomendable es trabajar con cuenta estándar.
+El **PIN** de Windows Hello parece más débil que una contraseña, pero está ligado a **ese equipo** y no sirve para entrar desde otro. Si un equipo no arranca bien, el **entorno de recuperación** ofrece reparación de inicio, restaurar sistema, desinstalar actualizaciones y **modo seguro**, que carga solo los controladores básicos para diagnosticar.
+**Restablecer este PC** reinstala Windows con dos opciones: **mantener mis archivos** (se pierden las aplicaciones) o **quitar todo**.
+# El escritorio con detalle
+Los iconos del sistema (Este equipo, Red, Papelera, Panel de control, archivos del usuario) se muestran u ocultan en Personalización, Temas, **Configuración de iconos de escritorio**. En el menú contextual, **Ver** cambia el tamaño, organiza automáticamente, alinea a la cuadrícula u oculta todos los iconos; estos no se borran al ocultarlos.
+Un icono con una **flecha** pequeña es un acceso directo. El escritorio es también una **carpeta** del usuario: `C:\Usuarios\nombre\Desktop`. Guardar ahí muchos archivos no es buena idea si la organización no la incluye en las copias de seguridad.
+**Papelera**: tiene un tamaño máximo por unidad. Cuando se llena, los elementos más antiguos se eliminan. Un archivo mayor que ese límite se borra directamente. **Restaurar** devuelve el elemento a su ubicación original. Vaciarla no destruye los datos de forma segura: podrían recuperarse con herramientas especiales.
+# La barra de tareas con detalle
+De izquierda a derecha: Inicio, Buscar, Vista de tareas, Widgets, aplicaciones, y en el extremo la **bandeja del sistema**, el indicador de teclado, el grupo de red, volumen y batería, fecha y hora, y una franja final para **mostrar el escritorio**.
+- Una aplicación **anclada** permanece aunque esté cerrada. La abierta lleva una **marca** debajo; la activa, una más larga.
+- **Win + número** abre o activa la aplicación que ocupa ese lugar. **Mayús + clic** en una abierta inicia otra ventana.
+- Al pasar el puntero se ven **miniaturas**. Clic derecho muestra la **lista de accesos** (*jump list*) con documentos recientes; también con **Alt + Win + número**.
+- Un clic en red, volumen o batería abre la **configuración rápida**; un clic en la fecha, el calendario y las notificaciones.
+- La flecha hacia arriba muestra los **iconos ocultos** de la bandeja.
+En Windows 11 la barra está por defecto en la parte **inferior**. Hasta 2026 no se podía mover; desde las actualizaciones de **septiembre de 2026** (y en la versión **26H2**) también puede ir **arriba, a la izquierda o a la derecha**: Configuración, Personalización, Barra de tareas, Comportamientos. Un test anterior a esa fecha dará por buena «solo abajo». Se puede ocultar automáticamente y elegir en qué pantallas aparece.
+# El menú Inicio con detalle
+Se abre con la tecla **Windows**, con **Ctrl + Esc** o con un clic. Al empezar a escribir con el menú abierto, se inicia la **búsqueda**. Las aplicaciones ancladas se reordenan arrastrando y pueden agruparse en **carpetas** soltando una sobre otra. En la lista completa, un clic en una letra muestra el **abecedario** para saltar.
+Junto al botón de encendido se pueden mostrar carpetas como Configuración, Documentos o Descargas (Personalización, Inicio, Carpetas). La zona de **recomendaciones** muestra archivos recientes y aplicaciones añadidas; puede reducirse en Configuración, algo aconsejable si se comparte pantalla.
+**Diferencia que se pregunta**: anclar a **Inicio** coloca la aplicación en el menú; anclar a la **barra de tareas**, en la barra. Desanclar no desinstala.
+# Trabajar con varias ventanas
+- **Acoplar** arrastrando: al borde lateral, media pantalla; a una esquina, un cuarto; al borde superior, muestra diseños o maximiza.
+- **Win + flecha izquierda o derecha**: media pantalla. **Win + flecha arriba**: maximiza. **Win + flecha abajo**: restaura y después minimiza.
+- **Asistente de acople**: tras colocar una, ofrece las demás para completar el espacio. Un **grupo de acople** se recupera junto desde la barra.
+- **Win + Mayús + flecha izquierda o derecha**: pasa la ventana a otro monitor.
+- **Agitar** la barra de título minimiza las demás, si la función está activada.
+- **Alt + barra espaciadora** abre el menú de control de la ventana: restaurar, mover, tamaño, minimizar, maximizar, cerrar.
+**Alt + Tab** recorre ventanas; **Alt + Mayús + Tab**, al revés. **Alt + Esc** cambia sin mostrar el selector. **Win + coma** deja ver el escritorio un momento.
+Un **escritorio virtual** separa tareas: correo en uno y expediente en otro. Una ventana puede llevarse a otro o mostrarse en todos desde la Vista de tareas. Al cerrar un escritorio, sus ventanas pasan al contiguo: **no se cierran**.
+# Cuadros de diálogo y menús: vocabulario
+- **Botón de comando**: ejecuta una acción. El resaltado se activa con Intro; **Esc** equivale a Cancelar.
+- **Aplicar** guarda los cambios sin cerrar; **Aceptar** guarda y cierra.
+- **Cuadro de lista** muestra varias opciones; **lista desplegable**, solo la elegida; **cuadro combinado** permite además escribir.
+- **Control de número**: flechas para subir o bajar. **Deslizador**. **Ficha o pestaña**: Ctrl + Tab pasa a la siguiente.
+- **Tab** avanza por los controles; **barra espaciadora** marca una casilla. Una letra **subrayada** se activa con Alt más esa letra.
+- En un menú, una opción **atenuada** no está disponible ahora; una **flecha** abre un submenú; una **marca** indica que está activa; los **puntos suspensivos** llevan a un cuadro de diálogo.
+# Configuración: dónde está cada cosa
+- **Sistema**: pantalla, sonido, notificaciones, concentración, energía, almacenamiento, multitarea, activación, solucionar problemas, recuperación, portapapeles, escritorio remoto, información.
+- **Bluetooth y dispositivos**: impresoras, móvil vinculado, ratón, panel táctil, lápiz, cámaras, USB.
+- **Red e Internet**: Wi-Fi, Ethernet, VPN, modo avión, proxy, zona con cobertura inalámbrica.
+- **Personalización**: fondo, colores, temas, pantalla de bloqueo, Inicio, barra de tareas, fuentes.
+- **Aplicaciones**: instaladas, predeterminadas, inicio automático.
+- **Cuentas**; **Hora e idioma**; **Juegos**; **Accesibilidad**; **Privacidad y seguridad**; **Windows Update**.
+Cambiar el programa que abre los PDF: Aplicaciones, **Aplicaciones predeterminadas**, o clic derecho en el archivo, Abrir con, Elegir otra aplicación, **Siempre**. Establecer la impresora predeterminada: hay que desactivar primero que Windows la administre.
+# Portapapeles, capturas y texto
+El **portapapeles** guarda un elemento; con el **historial**, hasta **25**. Los que se **anclan** sobreviven al reinicio. No conviene usarlo con contraseñas, y la sincronización entre equipos debe seguir la política del organismo.
+**Recortes**: modo rectángulo, ventana, pantalla completa y forma libre; también graba vídeo de la pantalla y **reconoce texto** de una imagen. **Impr Pant** abre Recortes o copia la pantalla según la configuración; **Alt + Impr Pant** copia la ventana activa. Antes de enviar una captura, comprueba que no muestre datos personales.
+**Win + H** activa el **dictado por voz**. **Win + punto** abre emojis, símbolos y caracteres especiales.
+# Preguntas con trampa
+- «Cerrar una ventana» y «minimizarla»: al minimizar, el programa **sigue funcionando**.
+- «Bloquear» y «cerrar sesión»: al bloquear, los programas siguen abiertos.
+- «Apagar» y «suspender»: suspendido consume algo de energía y conserva el trabajo en memoria; si se agota la batería sin hibernar, se pierde lo no guardado.
+- «Escritorio» y «escritorio virtual»: los archivos del escritorio son los **mismos** en todos los virtuales.
+- Win + M minimiza todo; **Win + Mayús + M** restaura lo minimizado. Win + D muestra el escritorio y, al repetirlo, vuelve.
+> Desanclar no desinstala; ocultar no borra.
+> Al cerrar un escritorio virtual, sus ventanas pasan a otro.
+> Aplicar guarda sin cerrar; Aceptar guarda y cierra.
+> El PIN solo vale en ese equipo.
+> El historial del portapapeles guarda hasta 25 elementos.
+@@ explo
+# La ventana del Explorador, zona a zona
+- **Pestañas** arriba. **Ctrl + Tab** cambia de una a otra; **Ctrl + W** la cierra. **Ctrl + N** abre otra ventana.
+- **Botones** atrás, adelante, **subir** al nivel superior y actualizar. Atrás recorre lo visitado; subir va a la carpeta que contiene la actual: no son lo mismo.
+- **Barra de direcciones** con la ruta en **migas**: cada nivel es pulsable y su flecha muestra las carpetas hermanas. Al hacer clic en la zona vacía se ve la ruta como texto y se puede copiar.
+- **Barra de comandos**, que cambia según lo seleccionado: en una imagen aparece Girar; en un .zip, Extraer todo.
+- **Panel de navegación**, lista de archivos, panel de **detalles** o **vista previa** y **barra de estado** con el número de elementos y el tamaño seleccionado.
+**Mostrar más opciones** en el menú contextual, o **Mayús + F10**, abre el menú clásico completo. **Opciones** (los tres puntos) lleva a **Opciones de carpeta**, con tres fichas: General, Ver y Buscar. Allí se decide abrir con uno o dos clics, mostrar archivos ocultos, ocultar extensiones o restaurar las vistas.
+# Unidades y carpetas del sistema
+Cada unidad tiene una **letra**. C: suele ser el disco del sistema; las A: y B: quedaron reservadas para disquetes. Al conectar una memoria USB recibe la siguiente letra libre. Un disco físico puede tener varias **particiones**, cada una con su letra.
+- `C:\Windows`: sistema. `C:\Archivos de programa`: aplicaciones de 64 bits. `C:\Archivos de programa (x86)`: de 32 bits.
+- `C:\Usuarios`: una carpeta por persona, el **perfil**, con Escritorio, Documentos, Descargas, Imágenes, Música y Vídeos.
+- `C:\Usuarios\nombre\AppData`: configuración de programas; está **oculta**.
+No se borran archivos de Windows ni de Archivos de programa a mano: los programas se **desinstalan**. Para saber qué ocupa espacio: Configuración, Sistema, **Almacenamiento**.
+# Crear, nombrar y organizar
+Para crear una carpeta: Nuevo, Carpeta, o Ctrl + Mayús + N. Nombres **reservados** que Windows no admite: CON, PRN, AUX, NUL, COM1 o LPT1. Un nombre no puede terminar en espacio ni en punto. Dos archivos pueden llamarse igual si tienen **extensión distinta** o están en **carpetas distintas**.
+Si se seleccionan varios y se renombra uno con F2, todos toman el mismo nombre con número: `acta (1)`, `acta (2)`. Mientras se renombra, **Tab** pasa al siguiente elemento.
+Si se cambia la extensión, el archivo **no se convierte**: pasar `informe.docx` a `informe.pdf` renombrando lo deja inservible hasta recuperar la extensión. Convertir exige Guardar como o Exportar.
+Una estructura que funciona en una unidad administrativa: `Año \ Procedimiento \ Número de expediente \ Documentos`. Evita más de cuatro o cinco niveles y carpetas llamadas «Varios».
+# Copiar, mover y eliminar: ejercicios
+- Arrastrar `acta.docx` de `C:\A` a `C:\B`: se **mueve**; en A ya no está.
+- Arrastrarlo de `C:\A` a una memoria `E:`: se **copia**; queda en los dos sitios.
+- Arrastrarlo a E: con **Mayús**: se **mueve**. Arrastrarlo a C:\B con **Ctrl**: se **copia**.
+- Borrar un archivo de la memoria USB con Supr: se elimina **sin pasar por la Papelera** normalmente.
+- Copiar y pegar en la **misma carpeta**: crea «acta - copia.docx».
+- Cortar y luego copiar otra cosa: el corte se **cancela** y el primero permanece en su sitio.
+- Intentar borrar un archivo abierto en Word: aviso de que **está en uso**.
+Pistas durante el arrastre: aparece **Mover a**, **Copiar en** o **Crear vínculo en**, así que se puede comprobar antes de soltar.
+Al copiar una carpeta sobre otra con el mismo nombre, Windows **combina** ambas y pregunta por los archivos repetidos.
+# Propiedades y atributos
+Clic derecho, Propiedades, o Alt + Intro. En un archivo: tipo, programa que lo abre, ubicación, **tamaño** y **tamaño en disco**, fechas de creación, modificación y último acceso, y atributos. El tamaño en disco suele ser algo mayor porque se reservan bloques completos o **clústeres**: un archivo de 1 KB puede ocupar 4.
+- **Solo lectura**: se puede abrir, pero al guardar pedirá otro nombre. **Oculto**: no se ve salvo que se pida.
+- **Avanzados**: listo para archivar, indizar contenido, **comprimir** y **cifrar** (EFS, en ediciones profesionales).
+- Fichas adicionales: **Seguridad** (permisos), **Detalles** (metadatos, con opción de quitarlos), **Versiones anteriores**.
+En una unidad: espacio usado y libre, sistema de archivos, **Liberar espacio**, ficha **Herramientas** (comprobar errores y optimizar) y **Compartir**.
+# Vistas, orden y grupos
+**Iconos muy grandes y grandes**: fotos. **Lista**: muchos nombres. **Detalles**: columnas configurables con clic derecho en el encabezado. **Mosaicos**: icono, tipo y tamaño. **Contenido**: una línea por archivo con más datos. **Ctrl + rueda** cambia entre vistas; **Ctrl + Mayús + 6** aplica Detalles.
+Cada carpeta recuerda su vista. Para aplicarla a todas las del mismo tipo: Opciones de carpeta, Ver, **Aplicar a las carpetas**. Al ordenar por nombre, `doc2` va antes que `doc10`: Windows ordena los números por su **valor**.
+# Búsquedas resueltas
+Carpeta con: acta1.docx, acta2.docx, acta10.docx, actas.xlsx, informe.docx, Acta_final.pdf.
+- `acta?.docx`: acta1 y acta2. **No** acta10, porque la interrogación es un solo carácter.
+- `acta*.docx`: acta1, acta2 y acta10.
+- `acta*.*`: los anteriores más actas.xlsx y Acta_final.pdf. Las mayúsculas no importan.
+- `*.docx`: los tres de actas y el informe.
+- `????.*`: archivos con nombre de cuatro letras; aquí, ninguno.
+La búsqueda del Explorador empieza en la **carpeta actual** e incluye las **subcarpetas** salvo que se indique lo contrario en Opciones de búsqueda. También puede buscar en el **contenido**. Filtros de fecha: `fechademodificación:01/11/2026..30/11/2026`. De tamaño: `tamaño:>10MB`.
+# Compartir en red
+Una carpeta se comparte con clic derecho, Propiedades, **Compartir**. Su ruta de red o **UNC** es `\\equipo\recurso`. **Conectar a unidad de red** asigna letra y permite **conectar de nuevo al iniciar sesión**. Si aparece con una cruz roja, se ha perdido la conexión: comprueba red o VPN antes de avisar.
+Dos personas que abren el mismo documento en una carpeta de red: la segunda suele recibirlo en **solo lectura**. Es una diferencia con OneDrive y SharePoint, donde hay coautoría.
+Perfil de red **privada** (equipo visible) o **pública** (oculto, recomendable en cafeterías y aeropuertos).
+# Herramientas del sistema con criterio
+- **Administrador de tareas**, fichas: Procesos, Rendimiento, Historial de aplicaciones, Aplicaciones de arranque, Usuarios, Detalles y Servicios.
+- **Liberador de espacio** (`cleanmgr`): temporales, miniaturas, papelera, y con permisos, archivos del sistema como restos de actualizaciones.
+- **Desfragmentar** (`dfrgui`): por defecto programado una vez por semana. En un disco duro **reordena fragmentos**; en un SSD solo optimiza.
+- **chkdsk**: `chkdsk C: /f` corrige errores del sistema de archivos; `/r` busca además sectores defectuosos. En la unidad del sistema se ejecuta al reiniciar.
+- **Restaurar sistema** (`rstrui`): usa **puntos de restauración**, automáticos o manuales. Puede quitar programas instalados después del punto; no toca documentos.
+- **Historial de archivos**: copia versiones de las carpetas personales en una unidad **externa o de red**.
+- **Administración de discos** (`diskmgmt.msc`): particiones y letras. **Administrador de dispositivos** (`devmgmt.msc`): un **triángulo amarillo** indica un problema de controlador.
+- **Monitor de confiabilidad**: línea temporal de fallos. **Programador de tareas** (`taskschd.msc`): ejecuta programas a una hora.
+- **Seguridad de Windows**: protección antivirus, cuenta, **firewall**, control de aplicaciones, seguridad del dispositivo, y **acceso controlado a carpetas** contra ransomware.
+- **Cifrado BitLocker**: protege todo el disco si roban el equipo. La **clave de recuperación** de 48 dígitos se guarda fuera de él.
+# Accesorios
+- **Bloc de notas**: texto sin formato; ahora con pestañas y guardado automático de sesión. Extensión .txt.
+- **Paint**: imágenes de mapa de bits, .png de forma predeterminada; capas y eliminación de fondo en versiones recientes.
+- **Calculadora**: modos estándar, científica, gráfica, **programador** (binario, octal, hexadecimal), cálculo de fechas y conversores.
+- **Reloj**: alarmas, temporizador, sesiones de concentración. **Notas rápidas**, **Grabadora de sonidos**, **Fotos**, **Mapa de caracteres** (`charmap`).
+- **Asistencia rápida** (Ctrl + Win + Q): otra persona ve o controla el equipo con un código. Solo con el servicio de informática: es una vía habitual de **fraude telefónico**.
+> Atrás vuelve a lo visitado; subir va a la carpeta superior.
+> Renombrar la extensión no convierte el archivo.
+> acta?.docx no encuentra acta10.docx.
+> El tamaño en disco puede ser mayor que el tamaño.
+> Triángulo amarillo en Administrador de dispositivos: problema de controlador.
+> En red pública, el equipo queda oculto.
+@@ outlook
+# La ventana de Outlook
+Zonas: **cinta**, clásica o simplificada; **barra de módulos** (Correo, Calendario, Personas, Tareas); **panel de carpetas**; **lista de mensajes**; **panel de lectura**, a la derecha, abajo o desactivado; y barra de búsqueda. El número junto a una carpeta indica los mensajes **no leídos**.
+Se puede arrastrar un mensaje al módulo **Calendario** para crear una cita con su contenido, o a **Tareas** para convertirlo en tarea. Los mensajes no leídos aparecen en **negrita**. El menú contextual permite marcarlos como leídos o no leídos.
+La bandeja **Prioritarios** aprende de lo que abres; un mensaje importante puede acabar en **Otros**. Con clic derecho, «Mover siempre a Prioritarios».
+# Configurar una cuenta
+Datos necesarios: nombre, dirección, contraseña, y si no es automática, servidores. Ejemplo: entrada `imap.organismo.es`, puerto **993** con SSL/TLS; salida `smtp.organismo.es`, puerto **587** con STARTTLS y autenticación.
+- **Exchange o Microsoft 365**: sincroniza correo, calendario, contactos y tareas. **IMAP**: solo correo y carpetas. **POP3**: descarga la bandeja de entrada; puede dejar copia en el servidor unos días.
+- Consecuencia práctica: si borras en el móvil un mensaje con IMAP, desaparece también del ordenador. Con POP3 descargado antes, no.
+**Modo caché** de Exchange: guarda copia local (.ost) y permite trabajar sin conexión. Los mensajes escritos entonces esperan en la **bandeja de salida**.
+Un **buzón compartido** (por ejemplo, registro@) lo usan varias personas sin contraseña propia. Permisos distintos: **enviar como** (aparece solo el buzón) y **enviar en nombre de** (aparecen ambos).
+# Redactar: opciones que se preguntan
+- **Formato**: **HTML** (predeterminado, admite imágenes y estilos), **texto enriquecido** (propio de Outlook) y **texto sin formato**.
+- **Importancia** alta o baja: solo es un indicador. **Confidencialidad**: normal, personal, privado, confidencial; también es informativa y **no protege** el contenido. Para proteger existen las **etiquetas de confidencialidad** y el cifrado.
+- **Confirmación de entrega**: el servidor del destinatario lo recibió. **Confirmación de lectura**: se abrió; la persona puede **negarse** a enviarla.
+- **Retrasar entrega**, **caducidad**, **botones de voto**, **dirigir respuestas a** otra dirección.
+- **Adjuntar**: copia del archivo o **vínculo de OneDrive** con permisos. Un clip indica que hay adjuntos.
+- **@nombre** en el cuerpo resalta a la persona y la añade a Para.
+- **Firma**: varias, con una para mensajes nuevos y otra para respuestas.
+**Responder a todos** a un correo en el que estabas en **CCO** descubre que lo recibiste. Es un error con consecuencias.
+**Recuperar un mensaje** funciona de forma fiable solo dentro de la misma organización con Microsoft 365. No es un modo seguro de corregir una filtración: si se envían datos personales a quien no debía, hay que **comunicarlo** como posible brecha.
+# Reglas, paso a paso
+Caso: los avisos del sistema de registro deben ir a su carpeta y marcarse en azul, salvo los que digan «URGENTE».
+- Clic derecho en un aviso, Reglas, **Crear regla**, o Archivo, **Administrar reglas y alertas**.
+- **Condición**: de esa dirección. **Acción**: mover a la carpeta y asignar categoría. **Excepción**: asunto con URGENTE.
+- Elegir si se aplica ahora a los mensajes ya recibidos.
+Las reglas se ejecutan **en orden**; «Detener el procesamiento de más reglas» evita que actúen las siguientes. Las que solo funcionan con el programa abierto se llaman **de cliente**: por ejemplo, reproducir un sonido o imprimir.
+**Correo no deseado**: listas de remitentes **seguros** y **bloqueados**. Conviene revisar la carpeta: puede haber mensajes legítimos. **Marcar como phishing** avisa al sistema de seguridad.
+# Calendario: casos
+- Vistas: **día, semana laboral, semana, mes y programación** (varios calendarios en horizontal).
+- **Periódica**: diaria, semanal, mensual o anual. Al modificarla se elige **solo esta** o **toda la serie**.
+- **Aviso** 15 minutos antes de forma predeterminada. **Zona horaria** por reunión.
+- **Varios calendarios**: en paralelo o **superpuestos**. **Grupo de calendarios** para un equipo.
+- Una sala o un vehículo es un **recurso** al que se invita y que acepta automáticamente si está libre.
+- Privada: quien comparte tu calendario ve la franja ocupada, sin detalles.
+**Compartir y delegar no es igual**: compartir deja ver o editar; un **delegado** puede además responder convocatorias en tu nombre.
+Si rechazas una reunión, desaparece de tu calendario; con **provisional**, queda reservada con trama. **Reenviar** una convocatoria informa a quien organiza.
+# Contactos y tareas
+Un **contacto** guarda varias direcciones, teléfonos, cumpleaños y notas; se intercambia como **.vcf** (vCard). Una **lista de contactos** es personal; un **grupo de Microsoft 365** tiene buzón, calendario y archivos compartidos. La **lista global de direcciones** contiene a toda la organización.
+**Tarea**: inicio, vencimiento, estado (no comenzada, en curso, completada, a la espera, aplazada), porcentaje y prioridad. Marcar un mensaje para **seguimiento** lo muestra en tareas pendientes. **Mi día** en To Do se vacía cada noche; las tareas no se borran.
+# Teams, función por función
+- **Actividad**: menciones, respuestas y avisos. **Chat**: uno a uno o en grupo, fuera de los equipos. **Equipos**, **Calendario**, **Llamadas**, **Archivos**.
+- **Crear un equipo** crea a la vez un grupo de Microsoft 365, un sitio de SharePoint y un buzón de grupo. Roles: **propietario, miembro e invitado**. Conviene tener al menos dos propietarios.
+- **Privacidad del equipo**: privado (hay que ser añadido), público (cualquiera de la organización entra) o de toda la organización.
+- Un canal **privado o compartido** tiene su **propio sitio** de SharePoint, separado del principal.
+- Formato: en el cuadro de mensaje, **Mayús + Intro** baja de línea; Intro envía. Se puede editar, eliminar, guardar, traducir y marcar como **importante** o **urgente**, que repite el aviso.
+- **Buscar**: Ctrl + E. Escribir `/` muestra comandos.
+## Reuniones
+**Reunirse ahora**, programadas o de canal. **Sala de espera**: se decide quién entra directamente. **Moderador** puede compartir y admitir; **asistente**, participar. **Compartir**: pantalla, ventana, PowerPoint Live o pizarra. Compartir **solo la ventana** necesaria evita mostrar correos. **Levantar la mano**, reacciones, chat, encuestas, subtítulos, fondos y **salas para grupos**. La grabación se guarda en el OneDrive de **quien organiza** la reunión (hasta 2024, en el de quien pulsaba Grabar) o en SharePoint si es de canal, y puede tener **caducidad**.
+**Estados**: Ocupado sigue recibiendo avisos; **No molestar** los silencia, salvo contactos prioritarios. El estado cambia solo según el calendario y la actividad.
+# OneDrive y SharePoint, con casos
+- Escribes en un avión sobre un archivo «solo en línea»: **no se puede abrir**. Antes debiste marcar **Mantener siempre en este dispositivo**.
+- El disco está lleno: clic derecho, **Liberar espacio**. El archivo queda en la nube.
+- Has borrado un archivo sincronizado en el Explorador: se borra **también en la nube** y en otros equipos. Está en la **papelera de OneDrive**.
+- Has guardado encima por error: clic derecho, **Historial de versiones**, restaurar.
+- Un cifrado malicioso afectó a muchos archivos: **Restaurar OneDrive** a un momento de los últimos **30 días**.
+- Alguien deja el organismo: su OneDrive se conserva un tiempo limitado. Los documentos de trabajo deben estar en el **sitio del equipo**, no en espacios personales.
+Permisos en SharePoint: **propietarios** (control total), **integrantes** (editar) y **visitantes** (leer). Los permisos se **heredan** de la biblioteca salvo que se rompa la herencia. **Desproteger** (reservar) un archivo impide que otros lo editen hasta que se protege de nuevo. **Metadatos** en columnas permiten filtrar sin crear carpetas.
+**Compartir o copiar**: enviar tres copias por correo crea tres versiones; un enlace mantiene **una sola**.
+# Qué herramienta usar
+- Comunicación formal con otra unidad o con el exterior: **correo**. Notificación con efectos jurídicos: **Notific@**, no el correo.
+- Pregunta rápida: **chat**. Asunto de un equipo que conviene que quede visible: **canal**.
+- Documento en el que trabajan varios: **archivo compartido con coautoría**. Encuesta: **Forms**. Reparto de tareas: **Planner**.
+- Decisión compleja: **reunión** con orden del día y acta.
+> La confidencialidad de un mensaje es informativa: no lo cifra.
+> Responder a todos desde CCO te descubre.
+> Enviar como muestra solo el buzón; en nombre de, a los dos.
+> Borrar en la carpeta sincronizada borra en la nube.
+> Un canal privado tiene su propio sitio de SharePoint.
+> Un delegado puede responder convocatorias por ti.
+@@ infbas
+# De los primeros ordenadores a hoy
+Generaciones por tecnología: **primera**, válvulas de vacío (ENIAC, 1945); **segunda**, transistores; **tercera**, circuitos integrados; **cuarta**, microprocesador (Intel 4004, 1971); la quinta se asocia a la inteligencia artificial y el paralelismo. El **IBM PC** es de 1981. La **ley de Moore** observó que el número de transistores por chip se duplicaba cada dos años.
+La **arquitectura de Von Neumann** guarda programas y datos en la **misma memoria**. Sus partes: CPU, memoria principal, entrada y salida, y buses. La arquitectura **Harvard** separa memoria de instrucciones y de datos.
+Tipos de equipos: **superordenador** (cálculo científico), **mainframe** (muchas transacciones), **servidor**, **estación de trabajo**, ordenador personal, portátil, tableta, teléfono y sistemas **embebidos**, como el de un cajero.
+# El procesador y sus números
+- **Frecuencia** en gigahercios: ciclos por segundo. Entre familias distintas no basta para comparar: cuenta también el trabajo por ciclo.
+- **Núcleos** e hilos: tareas simultáneas. **Caché** L1, L2 y L3: de más pequeña y rápida a mayor y más lenta.
+- **32 y 64 bits**: con 32 bits de direcciones se alcanzan 4 GB de memoria.
+- Arquitecturas **x86-64** (Intel, AMD) y **ARM** (móviles, equipos de bajo consumo). **CISC** y **RISC**: instrucciones complejas o reducidas.
+- **GPU**: miles de cálculos en paralelo, para gráficos e IA. **NPU**: acelera tareas de IA con poco consumo.
+Registros que se preguntan: **contador de programa** (dirección de la siguiente instrucción), **registro de instrucción** (la actual), **acumulador** y registro de estado.
+# La memoria con detalle
+**RAM**: la **DRAM** es la principal y necesita refresco; la **SRAM** forma la caché, más rápida y cara. Módulos **DIMM** en sobremesa y **SO-DIMM** en portátiles. DDR4 y DDR5 no son intercambiables.
+**ROM**: PROM (se graba una vez), **EPROM** (se borra con luz ultravioleta), **EEPROM** (eléctricamente) y **flash**, la de los SSD, USB y tarjetas.
+**Memoria virtual**: el disco simula más RAM. Ampliarla evita bloqueos, no da velocidad.
+# Almacenamiento: comparar
+- **Disco duro**: platos que giran a 5.400 o 7.200 revoluciones por minuto, cabezas, **pistas, sectores y cilindros**. Unos 150 MB/s. Barato por terabyte, sensible a golpes.
+- **SSD SATA**: unos 550 MB/s. **SSD NVMe** por PCI Express: de 3.000 a más de 10.000 MB/s. Formato **M.2**, que describe la forma, no la velocidad.
+- **Óptico**: **CD** 700 MB, **DVD** 4,7 GB (una capa), **Blu-ray** 25 GB (una capa). R se graba una vez; RW o RE, muchas.
+- **Cinta**: copias a largo plazo. **NAS**: almacenamiento en red.
+**RAID**: 0 reparte y acelera sin protección; 1 duplica; 5 reparte con paridad y soporta la pérdida de un disco, con tres como mínimo. RAID **no sustituye** a la copia de seguridad.
+**Partición**: división lógica. Tabla **MBR** (hasta 2 TB y cuatro primarias) o **GPT** (moderna). **Formatear** crea el sistema de archivos. El formato **rápido** no borra realmente los datos.
+# Conversiones: ejercicios resueltos
+- 10110 en binario: 16 + 4 + 2 = **22**.
+- 25 a binario: 16 + 8 + 1 = **11001**.
+- FF en hexadecimal: 15 × 16 + 15 = **255**. En binario, 11111111.
+- 3A en hexadecimal: 3 × 16 + 10 = **58**.
+- 1 1 0 1 0 1 1 0 agrupado de cuatro en cuatro: 1101 0110, es decir, **D6**.
+- 5 TiB en GiB: 5 × 1.024 = **5.120**.
+- 20.480 KiB en MiB: 20.480 / 1.024 = **20**.
+- ¿Cuántos archivos de 5 MB caben en 4 GB, con factor 1.024? 4.096 / 5 = 819,2: **819**.
+- Bajar 3 GB (3.000 MB) a 300 Mb/s: 24.000 / 300 = **80 segundos**.
+Orden de unidades: kilo, mega, giga, tera, **peta, exa, zetta, yotta**.
+Operaciones lógicas: **AND** es 1 si ambos son 1; **OR**, si alguno es 1; **XOR**, si son distintos; **NOT** invierte.
+# Periféricos y conexiones
+- **Escáner**: resolución óptica en ppp y OCR. **Multifunción**: imprime, copia y escanea.
+- **Monitor**: tamaño en pulgadas de la **diagonal**, resolución, frecuencia de refresco en hercios, tipo de panel (IPS, VA, OLED).
+- **Lector de tarjetas**: DNI electrónico y tarjetas de empleado. **Lector de código de barras**. **SAI**: batería que mantiene el equipo durante un corte eléctrico.
+- **USB 2.0** 480 Mb/s, **USB 3.2** de 5 a 20 Gb/s, **USB4 y Thunderbolt** 40 Gb/s o más. **USB-C** es la forma del conector, no la velocidad.
+- Vídeo: **VGA** (analógico, azul), **DVI**, **HDMI** y **DisplayPort** (digitales, con audio los dos últimos).
+- **Conexión en caliente**: conectar sin apagar.
+Una impresora que no imprime: comprobar papel y tóner, que sea la **predeterminada**, que no esté **en pausa** o sin conexión, y la **cola**; después, reiniciarla.
+# El sistema operativo por dentro
+Funciones: gestionar **procesos**, **memoria**, **archivos**, **entrada y salida**, **usuarios y seguridad**, e **interfaz**, gráfica o de línea de órdenes. El **núcleo** o *kernel* habla con el hardware; el **shell** interpreta órdenes.
+- **Monotarea y multitarea**; **monousuario y multiusuario**; **monoproceso y multiproceso**; en **tiempo real**, para control industrial; **en red** y distribuidos.
+- **Linux**: libre, de Linus Torvalds (1991). Distribuciones: Ubuntu, Debian, Fedora. **macOS**: Apple. **UNIX**: 1969, Bell Labs. **ChromeOS**, basado en la web.
+- **Android** tiene núcleo Linux; **iOS** e **iPadOS** son de Apple.
+Un **proceso** es un programa en ejecución. Un **servicio** funciona en segundo plano sin ventana.
+# Redes básicas
+- **PAN** (personal), **LAN** (local), **MAN** (metropolitana), **WAN** (extensa). **WLAN**, local inalámbrica.
+- **Conmutador** o *switch*: une equipos de una red local. **Router**: une redes distintas. **Punto de acceso**: da Wi-Fi. **Módem**: adapta la señal. El equipo del operador suele reunir los cuatro.
+- Topologías: **estrella** (la habitual), bus, anillo, malla.
+- **MAC**: dirección física de 48 bits, única de cada tarjeta. **IP**: dirección lógica, que cambia según la red.
+- Wi-Fi: usar **WPA2 o WPA3**; WEP es inseguro. Las bandas de 2,4 GHz llegan más lejos y las de 5 y 6 GHz son más rápidas.
+Sin Internet, por orden: ¿está activo el modo avión?, ¿cable o Wi-Fi conectado?, ¿funciona en otros equipos?, ¿se resuelve reiniciando el router?, ¿falla solo una web?
+# Seguridad: medidas y ejemplos
+- **Contraseña robusta**: larga, única y sin datos personales. Una frase de cuatro o cinco palabras no relacionadas es mejor que `Madrid2026!`. No se cambia por rutina, sino si hay sospecha, según las recomendaciones actuales, siempre que la política del organismo no diga otra cosa.
+- **Doble factor**: contraseña más código o llave. Dos contraseñas **no** son doble factor.
+- **Actualizaciones**: corrigen fallos ya conocidos por los atacantes.
+- **Cifrado**: protege en reposo (disco) y en tránsito (HTTPS). **Firma electrónica**: garantiza autoría, integridad y no repudio; no oculta el contenido.
+- **Mínimo privilegio**: cada persona accede solo a lo que necesita.
+Otros ataques: **denegación de servicio** (satura), **fuerza bruta** (prueba claves), **hombre en el medio** (intercepta), **día cero** (fallo sin parche), **botnet** (red de equipos infectados), **bomba lógica** (se activa con una condición), **puerta trasera** (acceso oculto).
+**Copias**: lunes completa; martes a viernes, incremental. Fallo el viernes antes de la copia: hay que restaurar **la completa y las tres incrementales**, en orden. Con diferenciales bastarían **la completa y la del jueves**. La incremental tarda menos en hacerse; la diferencial, menos en recuperarse.
+Dimensiones del ENS con ejemplos: **confidencialidad**, solo lo ve quien debe; **integridad**, nadie lo altera; **disponibilidad**, funciona cuando se necesita; **autenticidad**, se sabe quién es; **trazabilidad**, queda constancia de quién hizo qué.
+> USB-C es un conector, no una velocidad.
+> RAID no es copia de seguridad.
+> Dos contraseñas no son doble factor.
+> Incremental: completa más todas las incrementales. Diferencial: completa más la última.
+> FF es 255; 11001 es 25.
+> MAC física de 48 bits; IP lógica.
+@@ internet
+# Historia y organización
+- **1969**: **ARPANET**, financiada por el Departamento de Defensa de Estados Unidos. **1971**: primer correo electrónico con arroba, Ray Tomlinson.
+- **1983**: ARPANET adopta **TCP/IP**, de Vinton Cerf y Robert Kahn, y Paul Mockapetris define el **DNS** (RFC 882 y 883).
+- **1989-1991**: **Tim Berners-Lee** crea la **web** en el CERN. **1993**: Mosaic, navegador gráfico popular. **1994**: se funda el W3C.
+Nadie es dueño de Internet. **ICANN** coordina nombres y direcciones; **IANA** es la función que los reparte; **IETF** elabora normas técnicas; **W3C**, las de la web. En Europa, las direcciones IP las asigna **RIPE NCC**. Parte de esta historia y de los protocolos salió del programa del C2 en 2026, según las webs consultadas: confírmalo en la convocatoria.
+**Web 1.0**: páginas estáticas. **2.0**: participación, blogs, redes sociales, wikis. **Web semántica**: datos comprensibles por máquinas. **Web profunda**: lo que no indexan los buscadores, como tu correo o un expediente; la **web oscura** es una pequeña parte que exige programas como Tor. Profunda **no** significa ilegal.
+# Conectarse a Internet
+**Fibra (FTTH)**, cable, móvil 4G y 5G, satélite. **Ancho de banda** en Mb/s; **latencia** en milisegundos. Una videollamada necesita poca velocidad y **baja latencia**; una descarga, lo contrario. Conexión **simétrica**: misma velocidad de subida y bajada.
+**Wi-Fi público**: otra persona puede observar el tráfico no cifrado o crear una red con nombre parecido. Mejor compartir datos del móvil o usar la **VPN** del organismo. La VPN crea un **túnel cifrado** hasta la red de la organización; no convierte en seguro un sitio fraudulento.
+# Direcciones: aprender a leerlas
+- `https://sede.agenciatributaria.gob.es/`: dominio registrado **agenciatributaria.gob.es**; **sede** es subdominio.
+- `https://agenciatributaria.gob.es.verificar-datos.com/`: el dominio es **verificar-datos.com**. Fraude probable.
+- `https://correos-paquete.top/pago`: nombre conocido en un dominio ajeno. Fraude probable.
+- `http://192.168.1.1`: dirección privada, normalmente el router de casa.
+- `mailto:` abre el correo; `ftp://`, transferencia; `file:///`, archivo local.
+Un **código QR** es solo una dirección en otra forma: hay que mirar a dónde lleva antes de abrir. Los **acortadores** ocultan el destino.
+Dominios territoriales: .es, .pt, .fr, **.uk** (Reino Unido), .de. Con tildes y ñ se pueden registrar dominios internacionalizados.
+# El navegador, función por función
+- **Barra de direcciones**, que también busca. **Página de inicio** y **nueva pestaña** pueden ser distintas.
+- **Favoritos**: se guardan en carpetas y en la barra de favoritos, que se muestra con **Ctrl + Mayús + B**. Se exportan como archivo HTML.
+- **Grupos de pestañas** en Edge. Las **Colecciones** se retiraron en junio de 2026 (versión 149); lo guardado pasa a Favoritos. **Anclar pestaña**: queda pequeña y se abre al iniciar. **Fijar o silenciar** con clic derecho.
+- **Zoom**: Ctrl + signo más, Ctrl + signo menos y **Ctrl + 0** para volver al 100 %.
+- **Lectura inmersiva** (F9 en Edge): quita distracciones y lee en voz alta.
+- **Imprimir** o guardar en PDF: Ctrl + P. **Ver código fuente**: Ctrl + U. **Herramientas de desarrollo**: F12.
+- **Perfiles**: separan trabajo y vida personal, con favoritos y contraseñas propias.
+- **Extensiones**: añaden funciones y pueden leer lo que ves. Solo las autorizadas.
+- **Permisos** por sitio: ubicación, cámara, micrófono, notificaciones y ventanas emergentes. Desde el icono a la izquierda de la dirección.
+- **Alt + flecha izquierda** vuelve atrás; **Ctrl + 1 a 8** va a esa pestaña y **Ctrl + 9**, a la última.
+Un trámite se queda en blanco o no avanza: probar **otra ventana privada**, borrar la **caché de ese sitio**, permitir **ventanas emergentes**, comprobar que el **certificado** está instalado y vigente, y probar otro navegador.
+**Certificado caducado o no válido**: el navegador muestra una advertencia. No se debe continuar si vas a introducir datos.
+# Buscar información con precisión
+- `ayudas alquiler Valencia` encuentra páginas con esas palabras en cualquier orden.
+- `"ayudas al alquiler"` exige la frase. `ayudas -jóvenes` excluye. `ayudas OR subvenciones`, cualquiera.
+- `site:gva.es ayudas alquiler`: solo en esa web. `site:gob.es`: en todas las estatales.
+- `filetype:pdf bases convocatoria`: solo PDF. `intitle:convocatoria`: en el título.
+- `"ley * del procedimiento administrativo"`: el asterisco sustituye palabras.
+- **Herramientas** permite limitar por fecha. **Búsqueda por imagen**: localiza el origen de una foto.
+Los primeros resultados pueden ser **anuncios**, marcados como patrocinado: hay webs que cobran por trámites **gratuitos** aprovechando esto. Para un trámite, entra desde **administracion.gob.es** o la sede.
+Valorar una página: ¿quién la publica?, ¿tiene fecha?, ¿cita la norma?, ¿qué interés tiene?, ¿coincide con una fuente oficial? En normativa, el **BOE consolidado** es práctico, pero su texto es **informativo**; el valor oficial está en la publicación original.
+# Trámites electrónicos desde el navegador
+Medios de identificación: **certificado electrónico** (por ejemplo, de la FNMT), **DNI electrónico** y **Cl@ve** (PIN o móvil y permanente). El certificado de persona física de la FNMT se solicita en línea, se **acredita la identidad** en una oficina o por vídeo y se **descarga en el mismo equipo y navegador**. Exportarlo con **clave privada** genera un archivo **.pfx o .p12** protegido con contraseña: es como la llave de casa.
+**Identificarse** y **firmar** son cosas distintas: entrar en la sede no firma la solicitud. Al terminar se descarga el **justificante de registro**, con número, fecha y hora. Un **CSV**, código seguro de verificación, permite comprobar en la sede que una copia impresa es auténtica.
+# Asistentes de IA: comprender para usar bien
+Un modelo de lenguaje **predice la continuación más probable** de un texto. No consulta una base de verdades: por eso escribe con la misma seguridad algo cierto y algo inventado. Algunos asistentes **buscan en la web** o en tus documentos y muestran **citas**; hay que abrirlas, porque la cita puede no decir lo que afirma.
+Tipos de sistema: **generativo** (texto, imagen, voz, código), **predictivo** (estima un valor), **de clasificación** y **conversacional**. Un **chatbot** de reglas responde guiones cerrados: no todo chat es IA generativa.
+## Instrucciones con método
+Fórmula útil: **papel, tarea, contexto, formato y límites**.
+- «Actúa como auxiliar de información. Resume el texto que pego en 5 puntos para una persona sin conocimientos jurídicos. No añadas nada que no esté en el texto. Si falta un dato, dilo».
+- «Convierte esta lista en una tabla con columnas fecha, órgano y plazo».
+- «Escribe una fórmula de Excel en español que cuente los expedientes de la columna C con más de 90 días. Explica cada parte».
+- «Señala frases ambiguas de este borrador y propone alternativas».
+Dar un **ejemplo** del resultado deseado mejora la respuesta. En textos largos, pedir por partes. Si contradice una norma que conoces, no discutas con el asistente: **comprueba la fuente**.
+## Qué no hacer
+- Pegar nombres, NIF, datos de salud o expedientes en una herramienta sin autorización. **Seudonimizar** (cambiar nombres por códigos) **sigue siendo** tratar datos personales.
+- Dar por buena una cita legal, un cálculo o una fecha sin verificar.
+- Presentar un resumen automático como si fuera el documento.
+- Usarlo para valorar a personas, conceder o denegar.
+- Subir documentos internos o con derechos de autor a servicios externos.
+## El Reglamento europeo en lo que te afecta
+- **Riesgo inaceptable**, prohibido: puntuación social, manipulación que cause daño, inferir emociones en el trabajo salvo razones médicas o de seguridad. Aplicable desde el **2 de febrero de 2025**.
+- **Alto riesgo**: por ejemplo, sistemas para evaluar el acceso a prestaciones públicas esenciales o para seleccionar personal. Exigen supervisión humana, registros y calidad de datos. El Reglamento (UE) 2026/1744 aplazó estas obligaciones: **2 de diciembre de 2027** para los sistemas independientes y **2 de agosto de 2028** para los integrados en productos.
+- **Transparencia**: avisar de que se habla con una máquina y marcar contenidos artificiales.
+- **Riesgo mínimo**: filtros de correo o correctores, sin obligaciones específicas.
+- **Alfabetización**: las organizaciones deben procurar que su personal tenga conocimientos suficientes.
+Detectar contenido sintético: desconfía de una llamada con la **voz clonada** de un superior que pide algo urgente. Cuelga y llama tú al número conocido.
+# Netiqueta y huella digital
+No escribir todo en mayúsculas (equivale a gritar), respetar la privacidad ajena, citar fuentes, revisar antes de publicar. La **huella digital** es el rastro de lo que publicas y de lo que otros publican de ti; el **derecho de supresión** permite pedir que se retiren datos en ciertos casos. En redes, un empleado público distingue su opinión personal de la posición del organismo y no difunde información conocida por su puesto.
+> La web es un servicio de Internet, no Internet entero.
+> Lee el dominio de derecha a izquierda hasta el nombre registrado.
+> Identificarse en la sede no equivale a firmar.
+> Un modelo de lenguaje predice texto: no garantiza que sea cierto.
+> Cambiar nombres por códigos no deja de ser tratar datos personales.
+> El BOE consolidado es informativo; el oficial es el original.

@@ -1,0 +1,279 @@
+# word
+¿Qué combinación abre un documento nuevo en Word en español? || Ctrl + U || Ctrl + N || Ctrl + A || Ctrl + W || Ctrl + N es negrita y Ctrl + A abre un documento existente.
+¿Qué combinación centra un párrafo en Word en español? || Ctrl + T || Ctrl + C || Ctrl + E || Ctrl + J || Ctrl + C copia, Ctrl + E selecciona todo y Ctrl + J justifica.
+¿Qué hace Ctrl + J en Word en español? || Justifica el párrafo || Alinea a la izquierda || Une dos párrafos || Inserta una nota al pie || La alineación izquierda es Ctrl + Q y la derecha, Ctrl + D.
+La sangría en la que todas las líneas menos la primera están desplazadas se llama: || Francesa || De primera línea || Derecha || Negativa || Es típica de listas y bibliografías.
+¿En qué ficha se encuentra Combinar correspondencia? || Correspondencia || Insertar || Referencias || Revisar || Es la ficha propia para cartas, sobres y etiquetas.
+¿En qué ficha se cambian los márgenes de página? || Disposición || Diseño || Vista || Insertar || Diseño contiene temas, marca de agua, color y bordes de página.
+¿Dónde está la opción Marca de agua? || En la ficha Diseño || En la ficha Insertar || En la ficha Vista || En la ficha Revisar || Forma parte del grupo Fondo de página.
+¿Qué evita el control de líneas viudas y huérfanas? || Que quede una línea aislada al inicio o al final de una página || Que haya palabras repetidas || Que una tabla se divida || Que falten números de página || Es una opción de formato de párrafo.
+¿Qué hace la tecla F7 en Word? || Revisa ortografía y gramática || Abre el diccionario de sinónimos || Actualiza un campo || Repite la última acción || Los sinónimos se abren con Mayús + F7 y los campos se actualizan con F9.
+¿Qué combinación cambia entre mayúsculas y minúsculas el texto seleccionado? || Mayús + F3 || Ctrl + F3 || Alt + F3 || Mayús + F7 || Alterna minúsculas, mayúsculas y tipo título.
+Al pulsar Tab en la última celda de una tabla de Word: || Se añade una fila || Se sale de la tabla || Se añade una columna || Se inserta un tabulador || Dentro de una celda, el tabulador se inserta con Ctrl + Tab.
+¿Qué extensión tiene una plantilla de Word sin macros? || .dotx || .docx || .dotm || .docm || .dotm es la plantilla con macros.
+¿Qué tecla actualiza los campos seleccionados, como una tabla de contenido? || F9 || F5 || F12 || F2 || F5 abre Ir a y F12, Guardar como.
+¿Qué función permite ver las inserciones y eliminaciones hechas por otras personas? || Control de cambios || Combinar correspondencia || Historial del portapapeles || Estilos || Está en la ficha Revisar.
+# excel
+¿Cuál es el resultado de `=RESIDUO(17;5)`? || 2 || 3 || 3,4 || 12 || 17 entre 5 da 3 y sobran 2.
+¿Cuál es el resultado de `=REDONDEAR(12,345;1)`? || 12,3 || 12,35 || 12,4 || 12 || Con un decimal, el siguiente dígito es 4 y se redondea a la baja.
+¿Cuál es el resultado de `=EXTRAE("OPOSITOR";2;3)`? || POS || OPO || SIT || PO || Toma 3 caracteres desde la posición 2.
+¿Cuál es el resultado de `=LARGO("Hola mundo")`? || 10 || 9 || 2 || 11 || El espacio también cuenta.
+¿Qué función suma solo las celdas que cumplen un criterio? || SUMAR.SI || CONTAR.SI || SUMA || SI || CONTAR.SI cuenta celdas, no las suma.
+¿Qué devuelve `=Y(4>2;3>5)`? || FALSO || VERDADERO || 1 || #¡VALOR! || Y exige que todas las condiciones se cumplan.
+¿Qué error indica que Excel no reconoce el nombre de una función? || #¿NOMBRE? || #¡REF! || #N/D || #¡NUM! || Suele deberse a una errata.
+¿Qué error aparece si se elimina una celda a la que apunta una fórmula? || #¡REF! || #¡DIV/0! || #¡NULO! || #N/D || La referencia deja de ser válida.
+¿Cuál es la última columna de una hoja de Excel? || XFD || ZZZ || IV || AMJ || Son 16.384 columnas. IV era la última en el formato .xls.
+¿Qué combinación inserta la fecha actual como valor fijo? || Ctrl + ; || Ctrl + : || Ctrl + F || Alt + F1 || La función HOY() cambia cada día; el atajo escribe un valor fijo.
+¿Qué combinación hace un salto de línea dentro de una celda? || Alt + Intro || Ctrl + Intro || Mayús + Intro || Tab || Ctrl + Intro rellena todas las celdas seleccionadas.
+¿Qué opción mantiene visible la primera fila al desplazarse? || Inmovilizar paneles || Dividir || Ocultar || Autofiltro || Está en la ficha Vista.
+¿Qué herramienta calcula el valor de entrada necesario para que una fórmula dé un resultado concreto? || Buscar objetivo || Validación de datos || Consolidar || Texto en columnas || Se encuentra en Análisis de hipótesis.
+En la referencia `$B3`, al copiar la fórmula: || La columna no cambia y la fila sí || La fila no cambia y la columna sí || No cambia nada || Cambian ambas || El dólar fija lo que tiene justo detrás.
+¿Qué gráfico es más adecuado para mostrar el reparto de un total en una sola serie? || Circular || Líneas || Dispersión || Radial || Líneas se usa para evolución y dispersión para relación entre dos variables.
+¿Cuál es el resultado de `=CONTAR(A1:A4)` si las celdas contienen 5, "hola", 8 y una celda vacía? || 2 || 3 || 4 || 1 || CONTAR solo tiene en cuenta números. CONTARA daría 3.
+# access
+¿Qué vista se utiliza para definir los campos y sus tipos en una tabla? || Vista Diseño || Vista Hoja de datos || Vista preliminar || Vista Informe || En Hoja de datos se introducen los registros.
+¿Qué extensión tiene una base de datos de Access actual? || .accdb || .mdb || .xlsx || .dbx || .mdb es el formato anterior a 2007.
+¿Qué tipo de datos asigna un número consecutivo de forma automática? || Autonumeración || Número || Moneda || Calculado || Suele usarse como clave principal.
+¿Entre qué signos se escriben las fechas en los criterios de una consulta? || Almohadillas (#) || Comillas dobles || Corchetes || Paréntesis || Los corchetes se usan para campos y parámetros.
+¿Qué criterio muestra los nombres que empiezan por M? || Como "M*" || Como "*M" || = "M" || Entre "M" || El asterisco sustituye a cualquier conjunto de caracteres.
+¿Qué criterio localiza los registros con un campo vacío? || Es Nulo || = 0 || Vacío || No || Un valor nulo es distinto de cero.
+¿Qué tipo de consulta añade registros a una tabla existente? || De datos anexados || De actualización || De creación de tabla || De selección || La de actualización modifica valores de registros que ya existen.
+¿En qué sección de un informe se imprime un total general una sola vez al final? || Pie de informe || Pie de página || Detalle || Encabezado de grupo || El pie de página aparece en todas las páginas.
+¿Qué opción elimina los pedidos de un cliente al borrar al cliente? || Eliminar en cascada los registros relacionados || Actualizar en cascada || Compactar y reparar || Quitar duplicados || Requiere exigir integridad referencial.
+¿Qué herramienta reduce el tamaño del archivo de base de datos? || Compactar y reparar || Analizador de tablas || Dividir base de datos || Vista Presentación || También corrige daños leves.
+Una consulta que pide un valor al ejecutarse es una consulta: || De parámetros || De referencias cruzadas || De unión || De eliminación || El texto entre corchetes se muestra como pregunta.
+Un campo de un registro equivale en una tabla a: || Una columna || Una fila || Una relación || Un índice || La fila es el registro.
+# outlook
+¿Qué carpeta guarda los mensajes escritos y no enviados? || Borradores || Bandeja de salida || Elementos enviados || Archivo || La bandeja de salida contiene los que están pendientes de transmitir.
+Una respuesta que se envía sola mientras estás de vacaciones se configura en: || Respuestas automáticas || Firmas || Categorías || Pasos rápidos || Permite textos distintos para dentro y fuera de la organización.
+¿Qué extensión tiene un archivo de datos personales exportado de Outlook clásico? || .pst || .ost || .msg || .eml || .ost es la copia sincronizada y .msg, un mensaje suelto.
+¿Qué acción conserva los archivos adjuntos del mensaje original? || Reenviar || Responder || Responder a todos || Archivar respuesta || Al responder no se incluyen los adjuntos.
+¿Qué herramienta compara los huecos libres de varios asistentes a una reunión? || Asistente para programación || Vista de conversación || Reglas || Historial de versiones || Muestra la disponibilidad de cada persona.
+En Teams, un canal visible solo para algunos miembros del equipo es: || Privado || Estándar || General || Público || Se distingue con un candado.
+¿Quién puede ver un archivo de OneDrive recién creado? || Solo su propietario || Toda la organización || Cualquiera con Internet || El equipo de SharePoint || Es privado hasta que se comparte.
+¿Qué permite el historial de versiones de OneDrive? || Recuperar una versión anterior de un archivo || Ver la lista de visitantes || Programar correos || Cifrar un archivo || Es útil tras una modificación por error.
+El icono de círculo verde relleno con marca blanca en OneDrive significa: || Conservar siempre en este dispositivo || Solo en línea || Error de sincronización || Archivo compartido || Estos archivos ocupan espacio y se abren sin conexión.
+La edición simultánea de un documento por varias personas se llama: || Coautoría || Combinación || Consolidación || Vinculación || Requiere guardar el archivo en OneDrive o SharePoint.
+¿Qué protocolo se encarga del envío de correo? || SMTP || IMAP || POP3 || HTTP || IMAP y POP3 sirven para acceder al buzón.
+# win
+¿Qué combinación muestra el escritorio? || Windows + D || Windows + E || Windows + M + Alt || Windows + S || Al repetirla se recuperan las ventanas.
+¿Qué combinación abre Configuración? || Windows + I || Windows + C || Windows + O || Windows + X || Windows + X abre el menú de vínculos rápidos.
+¿Qué combinación abre la herramienta Recortes para capturar una zona? || Windows + Mayús + S || Alt + Impr Pant || Windows + P || Ctrl + Mayús + S || Alt + Impr Pant copia la ventana activa.
+¿Cómo están alineados por defecto los iconos de la barra de tareas en Windows 11? || Centrados || A la izquierda || A la derecha || En vertical || Se puede cambiar a la izquierda en Personalización.
+¿Qué abre Windows + R? || El cuadro Ejecutar || El Explorador || La grabadora || El Registro || Permite iniciar programas por su nombre.
+¿Qué combinación cierra la ventana activa? || Alt + F4 || Ctrl + F4 || Alt + Tab || Windows + F4 || Ctrl + F4 cierra el documento o la pestaña en muchos programas.
+¿Qué combinación abre el Administrador de tareas directamente? || Ctrl + Mayús + Esc || Ctrl + Alt + Supr || Windows + T || Alt + Esc || Ctrl + Alt + Supr muestra antes una pantalla de opciones.
+¿Qué sucede al hacer doble clic en la barra de título de una ventana? || Se maximiza o se restaura || Se cierra || Se minimiza || Cambia de nombre || Equivale a pulsar el botón central.
+¿Qué permite Windows Hello? || Iniciar sesión con rostro, huella o PIN || Hacer videollamadas || Buscar en Internet || Sincronizar archivos || Es el sistema de autenticación de Windows.
+¿Qué combinación abre la Vista de tareas? || Windows + Tab || Alt + Tab || Ctrl + Tab || Windows + T || Muestra las ventanas y los escritorios virtuales.
+¿Qué combinación abre el selector de emojis? || Windows + punto || Windows + coma || Ctrl + E || Alt + punto || También ofrece símbolos y GIF.
+# explo
+¿Qué combinación crea una carpeta nueva en el Explorador? || Ctrl + Mayús + N || Ctrl + N || Ctrl + T || Alt + N || Ctrl + N abre otra ventana y Ctrl + T, otra pestaña.
+¿Qué combinación muestra las propiedades del elemento seleccionado? || Alt + Intro || Ctrl + Intro || Mayús + F10 || F3 || Mayús + F10 abre el menú contextual.
+Al arrastrar un archivo de C: a D: sin pulsar ninguna tecla: || Se copia || Se mueve || Se crea un acceso directo || Se comprime || Entre unidades distintas se copia.
+¿Qué tecla hay que mantener pulsada para seleccionar archivos no contiguos? || Ctrl || Mayús || Alt || Tab || Con Mayús se selecciona un bloque contiguo.
+¿Qué extensión corresponde a un archivo comprimido? || .zip || .exe || .txt || .csv || .exe es un ejecutable.
+¿Qué herramienta optimiza un disco SSD? || Desfragmentar y optimizar unidades, con la orden TRIM || Restaurar sistema || Administrador de dispositivos || Editor del Registro || En los SSD no reordena datos: informa de los bloques libres.
+¿Qué búsqueda localiza todos los libros de Excel que empiezan por «presupuesto»? || presupuesto*.xlsx || presupuesto?.xlsx || *presupuesto.xls || presupuesto.* || El asterisco sustituye cualquier número de caracteres.
+¿Qué hace una biblioteca de Windows? || Reúne contenido de varias carpetas sin moverlo || Copia los archivos a la nube || Comprime carpetas || Cifra documentos || Es una vista agrupada.
+¿Qué vista del Explorador muestra columnas con fecha, tipo y tamaño? || Detalles || Lista || Mosaicos || Iconos grandes || Pulsando un encabezado se ordena por esa columna.
+¿Cómo se accede a una carpeta compartida de otro equipo? || \\equipo\carpeta || //carpeta@equipo || C:\equipo\carpeta || equipo:carpeta || Es una ruta UNC.
+# infbas
+¿Qué parte de la CPU realiza las operaciones aritméticas y lógicas? || La ALU || La unidad de control || El bus || La ROM || La unidad de control interpreta y coordina las instrucciones.
+¿Qué memoria pierde su contenido al apagar el equipo? || RAM || ROM || SSD || Flash USB || Es memoria volátil.
+¿Cuántos MiB son 3 GiB? || 3.072 || 3.000 || 3.024 || 300 || 3 × 1.024 = 3.072.
+¿Qué conector se usa para el cable de red de par trenzado? || RJ-45 || HDMI || RJ-11 || USB-C || RJ-11 es el de telefonía.
+¿Qué es un controlador o driver? || El programa que permite al sistema manejar un dispositivo || Un tipo de virus || Un cable || Un procesador de textos || Es software de sistema.
+¿Qué propiedad de la seguridad garantiza que los datos no se han alterado? || Integridad || Confidencialidad || Disponibilidad || Trazabilidad || La confidencialidad limita quién accede.
+El fraude mediante mensajes SMS que suplantan a una entidad se llama: || Smishing || Vishing || Spyware || Spam || Vishing es por llamada de voz.
+¿Qué significa la regla 3-2-1 de copias de seguridad? || Tres copias, dos soportes, una fuera || Tres discos, dos claves, un usuario || Tres días, dos semanas, un mes || Tres copias completas y dos incrementales || Protege frente a fallo del equipo, del soporte y del edificio.
+¿Cuál es software de sistema? || Linux || Excel || Firefox || PowerPoint || Los otros son programas de aplicación.
+¿Cuál de estos sistemas de archivos es el habitual en Windows? || NTFS || ext4 || APFS || HFS+ || ext4 es de Linux; APFS y HFS+, de Apple.
+# internet
+¿Qué combinación abre una pestaña nueva en el navegador? || Ctrl + T || Ctrl + N || Ctrl + W || Ctrl + P || Ctrl + N abre una ventana y Ctrl + W cierra la pestaña.
+¿Qué son las cookies? || Pequeños archivos que guardan información de la visita || Programas antivirus || Direcciones IP || Copias de seguridad || Pueden servir para mantener la sesión o para seguimiento.
+¿Cuántos bits tiene una dirección IPv4? || 32 || 64 || 128 || 48 || IPv6 tiene 128 y la dirección MAC, 48.
+¿Cuál de estos es un buscador y no un navegador? || Bing || Edge || Firefox || Safari || Un navegador es el programa que muestra páginas.
+Para buscar una frase exacta en un buscador se utilizan: || Comillas || Corchetes || Asteriscos || Guiones || El guion delante de una palabra la excluye.
+¿Qué combinación guarda la página actual en favoritos? || Ctrl + D || Ctrl + F || Ctrl + H || Ctrl + J || Ctrl + F busca, Ctrl + H abre el historial y Ctrl + J, las descargas.
+¿Qué hace Ctrl + F5 en un navegador? || Recarga la página sin usar la caché || Cierra el navegador || Pone pantalla completa || Imprime || F5 recarga y puede usar la caché.
+¿Cómo se llama la instrucción que se da a un asistente de IA generativa? || Prompt || Cookie || Token de sesión || URL || Conviene que indique objetivo, contexto, fuente y formato.
+¿Quién responde del contenido de un informe redactado con ayuda de IA? || La persona que lo firma o utiliza || El asistente || El fabricante del navegador || Nadie || La herramienta apoya, pero no decide.
+Una red privada con tecnología de Internet para el personal de una organización es una: || Intranet || Extranet || Red social || VPN pública || La extranet abre parte de ella a terceros.
+¿Qué organismo gestiona los dominios .es? || Red.es || ICANN || INCIBE || RedIRIS || ICANN coordina el sistema a nivel mundial.
+# atenc
+¿Qué recoge la kinesia? || Los gestos y movimientos corporales || La distancia || El tono de voz || El vocabulario || La distancia es la proxemia y el tono, la paralingüística.
+¿Quién codifica el mensaje en un proceso de comunicación? || El emisor || El receptor || El canal || El contexto || El receptor lo descodifica.
+Al atender a una persona en silla de ruedas durante un rato, conviene: || Situarse a la altura de sus ojos || Apoyarse en la silla || Hablar con su acompañante || Elevar la voz || La silla forma parte de su espacio personal.
+¿Qué técnica consiste en repetir con otras palabras lo que ha dicho la persona? || Reformulación || Interrupción || Negociación || Proxemia || Comprueba que se ha entendido bien.
+¿Qué tipo de pregunta es «¿Trae usted el documento de identidad?»? || Cerrada || Abierta || Retórica || Proyectiva || Se responde con sí o no.
+¿Qué ley regula las lenguas de signos españolas? || Ley 27/2007 || Ley 39/2006 || Ley 19/2013 || Ley 4/2023 || La 39/2006 es la de dependencia.
+Ante una persona muy alterada, la primera actuación adecuada es: || Escuchar con calma sin interrumpir || Responder en el mismo tono || Pedirle que vuelva otro día || Ignorarla || Permitir el desahogo rebaja la tensión.
+# infoadm
+¿Qué real decreto regula los servicios de información administrativa y atención al ciudadano? || RD 208/1996 || RD 366/2007 || RD 203/2021 || RD 311/2022 || El 311/2022 es el Esquema Nacional de Seguridad.
+¿Quién puede ejercer el derecho de petición? || Toda persona natural o jurídica, con independencia de su nacionalidad || Solo los españoles || Solo los mayores de edad españoles || Solo las asociaciones || Art. 1 de la LO 4/2001.
+La queja ante el Defensor del Pueblo debe presentarse, desde el conocimiento de los hechos, en: || Un año || Un mes || Seis meses || Cinco años || Es gratuita y no necesita abogado ni procurador.
+¿En qué artículo de la Constitución está el derecho de petición? || 29 || 24 || 105 || 9 || El 105 trata del acceso a archivos y registros y de la audiencia.
+Una sugerencia presentada a un ministerio tiene por objeto: || Proponer una mejora del servicio || Anular una resolución || Pedir una indemnización || Suspender un plazo || Se tramita igual que la queja, según el RD 951/2005.
+El plazo para reclamar ante el Consejo de Transparencia por una denegación expresa es de: || Un mes || Diez días || Tres meses || Un año || Art. 24 de la Ley 19/2013. La reclamación sustituye a los recursos administrativos.
+El horario y la dirección de una oficina pública son información: || General || Particular || Reservada || Personal || Se facilita sin exigir legitimación.
+# docreg
+¿Qué validez tiene una copia auténtica? || La misma que el original || La mitad || Solo informativa || Válida durante un año || Art. 27 de la Ley 39/2015.
+¿Qué documento acredita hechos o actos, como un acta? || De constancia || De juicio || De decisión || De transmisión || Los informes son documentos de juicio.
+¿Dónde puede presentarse también una solicitud dirigida a la Administración? || En las oficinas de Correos || En cualquier comisaría || En una notaría || En un juzgado || Art. 16.4 de la Ley 39/2015.
+¿Qué archivo guarda los documentos en trámite? || De oficina || Central || Intermedio || Histórico || Después pasan al archivo central.
+¿Qué real decreto establece el Sistema Español de Archivos? || RD 1708/2011 || RD 208/1996 || RD 951/2005 || RD 1112/2018 || El 1112/2018 es de accesibilidad de webs y aplicaciones.
+Ordenar expedientes por año y mes es una ordenación: || Cronológica || Alfabética || Geográfica || Por asuntos || Atiende a la fecha.
+El índice electrónico de un expediente sirve para: || Garantizar su integridad y permitir su recuperación || Resumir la resolución || Calcular los plazos || Identificar al instructor || Se autentica para que no se añadan ni quiten documentos.
+# pj
+¿En qué Título de la Constitución se regula el Poder Judicial? || Título VI || Título V || Título IX || Título IV || El IX es del Tribunal Constitucional.
+¿Quién preside el Consejo General del Poder Judicial? || El Presidente del Tribunal Supremo || El Ministro de Justicia || El Rey || El Fiscal General del Estado || Art. 122.3 CE.
+¿Qué sala del Tribunal Supremo conoce del orden contencioso-administrativo? || La Tercera || La Primera || La Segunda || La Cuarta || Primera, civil; Segunda, penal; Cuarta, social; Quinta, militar.
+¿En nombre de quién se administra la justicia? || Del Rey || Del Gobierno || Del pueblo || Del Tribunal Supremo || Emana del pueblo, pero se administra en nombre del Rey (art. 117.1 CE).
+El mandato de los vocales del CGPJ es de: || Cinco años || Cuatro años || Seis años || Nueve años || Nueve años duran los magistrados del Tribunal Constitucional.
+# ccaa
+¿Cuántas comunidades autónomas tiene España? || 17 || 15 || 19 || 50 || Además, Ceuta y Melilla son ciudades con Estatuto de Autonomía.
+¿Con qué tipo de ley se aprueban los estatutos de autonomía? || Ley orgánica || Ley de bases || Ley ordinaria || Ley de armonización || Art. 81.1 CE.
+¿Quién elige al alcalde con carácter general? || Los concejales || Los vecinos directamente || El Delegado del Gobierno || La Diputación || Los vecinos lo eligen solo en concejo abierto.
+¿Qué entidades gobiernan las islas Canarias a nivel insular? || Los cabildos || Los consejos insulares || Las diputaciones || Las mancomunidades || Los consejos insulares son de Baleares.
+¿Qué artículo de la Constitución enumera las competencias exclusivas del Estado? || 149 || 148 || 150 || 155 || El 148 recoge las que pueden asumir las comunidades.
+# ue
+¿Cuántos Estados forman hoy la Unión Europea? || 27 || 28 || 25 || 30 || El Reino Unido salió en 2020.
+¿Qué institución tiene, como regla general, la iniciativa legislativa? || La Comisión Europea || El Consejo Europeo || El Parlamento Europeo || El Tribunal de Justicia || Art. 17.2 TUE.
+¿Cada cuántos años se elige el Parlamento Europeo? || 5 || 4 || 6 || 7 || Por sufragio universal directo, libre y secreto.
+¿Desde qué fecha es miembro España? || 1 de enero de 1986 || 1 de enero de 1978 || 12 de junio de 1985 || 1 de enero de 1993 || El 12 de junio de 1985 se firmó el tratado de adhesión.
+¿Dónde tiene su sede el Banco Central Europeo? || Fráncfort || Bruselas || Estrasburgo || París || Su objetivo principal es la estabilidad de precios.
+# age
+¿Quién nombra a los Subdelegados del Gobierno? || El Delegado del Gobierno || El Consejo de Ministros || El Ministro del Interior || El Presidente del Gobierno || Por libre designación entre funcionarios del subgrupo A1.
+¿Qué órgano es el supremo órgano consultivo del Gobierno? || El Consejo de Estado || El Tribunal de Cuentas || El Consejo de Ministros || El Consejo Económico y Social || Art. 107 CE.
+¿Qué ley regula la organización de la AGE? || Ley 40/2015 || Ley 39/2015 || Ley 50/1997 || Ley 7/1985 || La 50/1997 es la del Gobierno y la 7/1985, la de bases de régimen local.
+¿Quién dirige la AGE en el territorio de una comunidad autónoma? || El Delegado del Gobierno || El Presidente autonómico || El Subdelegado || El Alcalde de la capital || Art. 154 CE.
+¿Cuál es un organismo público según la Ley 40/2015? || Un organismo autónomo || Una sociedad mercantil estatal || Una fundación pública || Un consorcio || También lo son las entidades públicas empresariales y las agencias estatales.
+# pge
+¿Quién aprueba los Presupuestos Generales del Estado? || Las Cortes Generales || El Gobierno || El Ministerio de Hacienda || El Tribunal de Cuentas || El Gobierno los elabora y las Cortes los examinan, enmiendan y aprueban.
+¿Qué capítulo recoge los gastos de personal? || 1 || 2 || 4 || 6 || El 2 son bienes y servicios.
+Si los presupuestos no se aprueban antes del primer día del ejercicio: || Se prorrogan automáticamente los anteriores || Se paraliza el gasto público || Se aprueban por real decreto || Se convocan elecciones || Art. 134.4 CE.
+¿Qué ley es la General Presupuestaria? || Ley 47/2003 || Ley 38/2003 || Ley 9/2017 || LO 2/2012 || La 38/2003 es la General de Subvenciones.
+Reconocer la deuda tras comprobar la prestación corresponde a la fase: || O || A || D || P || Reconocimiento de la obligación.
+# fp
+¿Qué edad mínima se exige para acceder al empleo público? || 16 años || 18 años || 17 años || 21 años || Art. 56 TREBEP.
+¿Cuál es el plazo improrrogable para ejecutar la oferta de empleo público? || Tres años || Un año || Dos años || Cinco años || Art. 70 TREBEP.
+El personal que realiza funciones de confianza o asesoramiento especial es: || Eventual || Interino || Laboral || Directivo || Cesa, en todo caso, cuando cesa la autoridad a la que asiste.
+¿Cuál es la duración máxima de la excedencia por cuidado de cada hijo? || Tres años || Un año || Dos años || Cinco años || Art. 89.4 TREBEP.
+Un funcionario nombrado miembro del Gobierno pasa a la situación de: || Servicios especiales || Excedencia voluntaria || Suspensión || Servicio en otras Administraciones || Art. 87 TREBEP.
+# fpd
+¿En qué plazo prescriben las sanciones impuestas por faltas leves? || Un año || Seis meses || Dos años || Tres años || Los seis meses son para las faltas.
+¿Cuántos días de permiso por asuntos particulares fija el TREBEP? || Seis || Tres || Ocho || Diez || Art. 48.k. Pueden sumarse días por trienios.
+¿Cuál de estas sanciones solo se impone por faltas muy graves? || Separación del servicio || Apercibimiento || Demérito || Traslado voluntario || Arts. 95 y 96 TREBEP.
+¿Qué ley regula las incompatibilidades del personal de las Administraciones? || Ley 53/1984 || Ley 30/1984 || Ley 9/1987 || Ley 31/1995 || La 31/1995 es la de prevención de riesgos laborales.
+¿Qué entidad gestiona el mutualismo de los funcionarios civiles del Estado? || MUFACE || ISFAS || MUGEJU || INSS || ISFAS es para las Fuerzas Armadas y MUGEJU, para Justicia.
+# eco
+¿Qué acuerdos de 1977 pactaron medidas económicas entre partidos y agentes sociales? || Los Pactos de la Moncloa || El Pacto de Toledo || El Plan de Estabilización || Los Acuerdos de Maastricht || El Pacto de Toledo, de 1995, trata de pensiones.
+¿Qué fondo europeo financia el desarrollo rural en la PAC? || FEADER || FEAGA || FEDER || FSE+ || FEAGA financia pagos directos y medidas de mercado.
+¿Qué instrumento europeo financia el Plan de Recuperación español? || NextGenerationEU || Horizonte Europa || Erasmus+ || InvestEU || Se canaliza sobre todo por el Mecanismo de Recuperación y Resiliencia.
+¿Cuál es la fuente oficial de la contabilidad nacional en España? || INE || CIS || CNMV || ICEX || El Banco de España elabora la balanza de pagos.
+# demo
+El saldo vegetativo es la diferencia entre: || Nacimientos y defunciones || Inmigrantes y emigrantes || Activos y parados || Matrimonios y divorcios || Inmigración menos emigración es el saldo migratorio.
+¿Qué ley regula hoy la política de empleo? || Ley 3/2023 || RDL 3/2015 || Ley 56/2003 || RDL 32/2021 || El RDL 32/2021 es la reforma laboral.
+¿Qué red europea facilita la movilidad laboral? || EURES || ENISA || EURODAC || ERASMUS || Conecta los servicios de empleo.
+# ticsoc
+¿Cuál es el objetivo europeo de población con competencias digitales básicas para 2030? || 80 % || 100 % || 50 % || 65 % || Lo fija el programa de la Década Digital.
+¿Quién acuñó la idea de sociedad red? || Manuel Castells || Daniel Bell || Alvin Toffler || Peter Drucker || Bell teorizó la sociedad postindustrial.
+¿Qué norma regula en España el trabajo a distancia en el sector privado? || Ley 10/2021 || Ley 12/2021 || LO 3/2018 || Ley 3/2023 || La Ley 12/2021 trata del reparto en plataformas.
+# direc
+¿Qué es el MAAN en una negociación? || La mejor alternativa a un acuerdo negociado || El margen máximo de concesión || La primera oferta || El acuerdo mínimo legal || También se conoce como BATNA.
+¿Quién formuló la dirección por objetivos? || Peter Drucker || Henri Fayol || Max Weber || Elton Mayo || Fayol enumeró las funciones de la administración.
+¿Qué estilo busca satisfacer plenamente a ambas partes en un conflicto? || Colaborar || Comprometerse || Competir || Acomodarse || El compromiso reparte concesiones.
+# calid
+¿Qué real decreto fija el marco general de calidad en la AGE? || RD 951/2005 || RD 208/1996 || RD 4/2010 || RD 806/2014 || Incluye cartas de servicios y quejas y sugerencias.
+¿Quién describió el modelo burocrático ideal? || Max Weber || Robert Merton || Mark Moore || Frederick Taylor || Merton analizó sus disfunciones.
+¿Qué ley regula la evaluación de políticas públicas en la AGE? || Ley 27/2022 || Ley 19/2013 || Ley 40/2015 || Ley 28/2022 || La 28/2022 es la de empresas emergentes.
+# mercado
+¿Qué ley garantiza la unidad de mercado? || Ley 20/2013 || Ley 17/2009 || Ley 14/2013 || Ley 3/2013 || La 17/2009 es la de libre acceso a las actividades de servicios.
+¿Qué documento permite constituir una empresa de forma telemática? || DUE || DIR3 || DEUC || CPV || El DEUC se usa en contratación pública.
+¿Quién puede interponer el recurso especial en defensa de la unidad de mercado? || La CNMC || La AIReF || ENISA || El ICO || Lo tramita la Audiencia Nacional.
+# si
+Un sistema que procesa las altas y pagos diarios de una organización es un: || TPS || DSS || EIS || OLAP || Procesamiento de transacciones, en el nivel operacional.
+En la teoría de sistemas, la tendencia al desorden se llama: || Entropía || Homeostasis || Sinergia || Equifinalidad || La homeostasis es la tendencia al equilibrio.
+Añadir más servidores de características similares es escalar: || En horizontal || En vertical || En serie || En profundidad || Escalar en vertical es ampliar un nodo.
+# gobtic
+¿Qué proceso de Métrica v3 aborda la planificación estratégica? || PSI || EVS || ASI || CSI || EVS es el estudio de viabilidad; ASI, análisis; CSI, construcción.
+¿Qué evalúa la matriz BCG? || Crecimiento del mercado y cuota relativa || Riesgo e impacto || Coste y plazo || Oferta y demanda || Sus cuadrantes son estrella, vaca, interrogante y perro.
+En el ENS, ¿quién decide las medidas para satisfacer los requisitos de seguridad de la información y los servicios? || El responsable de la seguridad || El responsable del servicio || El responsable de la información || El delegado de protección de datos || Los responsables de información y servicio fijan los requisitos.
+# norma
+¿Qué declara el marcado CE? || Que el producto cumple la legislación aplicable de la Unión || Que es de alta calidad || Que se fabricó en Europa || Que está certificado por ENAC || No es una marca de origen ni de calidad.
+¿Qué organización publica las recomendaciones de HTML y accesibilidad web WCAG? || W3C || IETF || ECMA || ISO || HTML lo mantiene hoy WHATWG en colaboración con W3C.
+¿Quién aprueba las normas de la familia 802? || IEEE || IETF || ETSI || OASIS || Por ejemplo, 802.3 y 802.11.
+# elearn
+¿Qué norma describe preguntas y exámenes intercambiables entre plataformas? || QTI || LTI || LOM || CAM || LTI conecta herramientas externas.
+¿Dónde se almacenan los registros de xAPI? || En un LRS || En un LMS obligatoriamente || En un CMS || En un LDAP || Learning Record Store.
+Un curso masivo y abierto en línea se denomina: || MOOC || SCORM || SPOC || LCMS || SPOC es la variante privada y de grupo pequeño.
+# sig
+¿Qué directiva crea la infraestructura europea de información espacial? || INSPIRE, 2007/2/CE || PSD2, 2015/2366 || NIS, 2016/1148 || 2019/1024 || Transpuesta por la Ley 14/2010.
+Obtener coordenadas a partir de una dirección postal se llama: || Geocodificación || Georradar || Proyección || Rasterización || La operación contraria es la geocodificación inversa.
+¿En qué huso UTM está Canarias? || 28 || 29 || 30 || 31 || La Península ocupa los husos 29, 30 y 31.
+# ecom
+El comercio entre empresas se denomina: || B2B || B2C || C2C || B2G || B2G es con la Administración.
+¿Qué norma de seguridad se aplica al tratamiento de datos de tarjetas? || PCI DSS || ISO 9001 || SOX || WCAG || Un TPV virtual reduce mucho su alcance para el comercio.
+¿Qué ley impulsa la factura electrónica en el sector público? || Ley 25/2013 || Ley 34/2002 || Ley 18/2022 || Ley 59/2003 || La 18/2022 la extiende a las relaciones entre empresas.
+# img
+¿Qué formato de imagen es vectorial? || SVG || PNG || JPEG || TIFF || Escala sin perder calidad.
+¿Qué modelo de color se utiliza en impresión? || CMYK || RGB || HSV || YUV || RGB es aditivo y se usa en pantallas.
+Comprobar la huella contra una sola plantilla registrada es: || Verificación || Identificación || Segmentación || Digitalización || Es una comparación 1:1.
+# chain
+¿Qué contiene cada bloque que lo enlaza con el anterior? || El hash del bloque anterior || La clave privada del minero || La dirección IP del nodo || El árbol completo de la cadena || Por eso alterar un bloque invalida los siguientes.
+¿Qué estándar de Ethereum define tokens no fungibles? || ERC-721 || ERC-20 || BIP-39 || EIP-55 || ERC-20 es para tokens fungibles.
+¿Qué reglamento europeo regula los mercados de criptoactivos? || MiCA || DORA || DSA || eIDAS || Reglamento (UE) 2023/1114.
+# emerg
+¿Qué fase sigue al pico de expectativas en el ciclo de Gartner? || Abismo de desilusión || Meseta de productividad || Rampa de consolidación || Lanzamiento || Después vienen la consolidación y la productividad.
+¿Qué protocolo ligero de publicación y suscripción es común en IoT? || MQTT || SMTP || SNMP || LDAP || Usa un intermediario que distribuye mensajes por temas.
+Una réplica virtual conectada a un objeto o proceso real es: || Un gemelo digital || Una realidad aumentada || Un cúbit || Un sandbox || Permite simular y predecir.
+# intranet
+¿Dónde conviene situar un servidor web accesible desde Internet? || En una DMZ || En la red de usuarios || En la VLAN de gestión || En el equipo del administrador || Queda aislado de la red interna.
+¿Cuál es la red académica española? || RedIRIS || SARA || GÉANT || TESTA || GÉANT es la red europea que interconecta las nacionales.
+¿Qué RFC define el direccionamiento privado IPv4? || RFC 1918 || RFC 791 || RFC 2616 || RFC 5321 || La 791 define IPv4.
+# acceso
+¿Qué velocidad ofrece XGS-PON? || 10 Gb/s simétricos || 2,5 Gb/s simétricos || 40 Gb/s simétricos || 1 Gb/s asimétrico || GPON ofrece 2,5 y 1,25 Gb/s.
+¿Qué elemento conecta la fibra y el coaxial en una red HFC? || El nodo óptico || La OLT || El DSLAM || La ONT || El DSLAM pertenece a xDSL.
+¿Qué equipo de la central termina las líneas ADSL? || DSLAM || CMTS || OLT || BTS || CMTS es del cable y OLT, de la fibra pasiva.
+# telecom
+¿Cuál es la ley general de telecomunicaciones vigente? || Ley 11/2022 || Ley 9/2014 || Ley 32/2003 || Ley 34/2002 || La 9/2014 fue derogada por la de 2022.
+¿Qué instrumento reparte las bandas de frecuencia en España? || El CNAF || El DIR3 || La ICT || El BEREC || Cuadro Nacional de Atribución de Frecuencias.
+¿Qué organismo reúne a los reguladores europeos de comunicaciones? || BEREC || ENISA || ETSI || UIT || En español, ORECE.
+# php
+¿Qué superglobal contiene los datos enviados por un formulario con método POST? || $_POST || $_GET || $_SERVER || $_FILES || Los archivos subidos llegan en $_FILES.
+¿Qué ocurre si `require` no encuentra el archivo? || Se detiene la ejecución con error || Muestra un aviso y continúa || No ocurre nada || Lo crea vacío || include solo emite un aviso.
+¿Qué operador concatena cadenas en PHP? || El punto || El signo más || La coma || El ampersand || El signo más suma números.
+# datos
+¿Cuál es la primera fase de CRISP-DM? || Comprensión del negocio || Preparación de los datos || Modelado || Despliegue || Le sigue la comprensión de los datos.
+¿Qué vocabulario se utiliza para describir catálogos de datos abiertos? || DCAT || SPARQL || METS || LDIF || En España se aplica el perfil DCAT-AP-ES.
+¿Qué técnica estima el rendimiento de un modelo repartiendo los datos en varias particiones? || Validación cruzada || Normalización || Regularización || Agrupamiento || Reduce la dependencia de una única división.
+# lcsp
+¿Cuál es la duración máxima de un contrato menor? || Un año || Seis meses || Dos años || Cuatro años || Art. 29.8 LCSP, y no admite prórroga.
+¿Qué documento describe las características técnicas de lo que se compra? || El pliego de prescripciones técnicas || El pliego de cláusulas administrativas particulares || La memoria económica || El acta de recepción || El PCAP recoge los pactos y condiciones que definen derechos y obligaciones.
+¿Cuál es la duración máxima general de un acuerdo marco? || Cuatro años || Dos años || Cinco años || Un año || Art. 219.2 LCSP, salvo casos excepcionales justificados.
+Antes de adquirir una aplicación, una Administración debe: || Consultar el directorio de aplicaciones disponibles para su reutilización || Pedir autorización a la CNMC || Publicar el código fuente || Comprar la licencia más barata || Art. 157 de la Ley 40/2015.
+¿Quién resuelve en el Estado el recurso especial en materia de contratación? || El Tribunal Administrativo Central de Recursos Contractuales || El Tribunal de Cuentas || El Consejo de Estado || La Audiencia Nacional || La Audiencia Nacional conoce después del contencioso.
+# fpd
+¿Cuántos días hábiles de permiso corresponden por fallecimiento de un familiar de primer grado de consanguinidad? || 10 || 3 || 5 || 15 || Art. 48.a bis TREBEP, según el RDL 42/2026.
+¿Cuántas semanas dura el permiso por nacimiento para cada progenitor, con carácter general? || 20 || 16 || 19 || 32 || El RDL 42/2026 lo amplió de 19 a 20 semanas; en familias monoparentales son 34.
+# +gobab
+¿Cuáles son los tres pilares clásicos del gobierno abierto? || Transparencia, participación y colaboración || Eficacia, jerarquía y coordinación || Legalidad, igualdad y mérito || Publicidad, concurrencia y objetividad || Proceden del memorando de Obama de 2009.
+¿Cuántos Objetivos de Desarrollo Sostenible tiene la Agenda 2030? || 17 || 8 || 15 || 169 || 169 es el número de metas.
+¿Qué organización aprobó la Agenda 2030? || Naciones Unidas || La Unión Europea || La OCDE || El Consejo de Europa || La Asamblea General la adoptó en septiembre de 2015.
+¿Cómo se llama la iniciativa internacional de gobierno abierto de la que forma parte España? || Alianza para el Gobierno Abierto || Pacto Mundial || Carta Magna Digital || Foro Económico Mundial || España pertenece a ella (OGP) desde 2011 y presenta planes de acción.
+¿Qué ODS trata de paz, justicia e instituciones sólidas? || El 16 || El 5 || El 10 || El 13 || El 5 es igualdad de género, el 10 reducción de desigualdades y el 13 acción por el clima.
+¿Qué ODS se dedica a la igualdad de género? || El 5 || El 4 || El 8 || El 1 || El 4 es educación de calidad, el 8 trabajo decente y el 1 fin de la pobreza.
+Que la ciudadanía opine sobre una norma antes de redactarla es: || Una consulta pública previa || Un recurso de alzada || Una declaración responsable || Una iniciativa popular || Art. 133 de la Ley 39/2015.
+La rendición de cuentas consiste en: || Explicar y responder por las decisiones y el uso de los recursos || Aprobar el presupuesto || Publicar ofertas de empleo || Contratar auditorías externas siempre || Es uno de los elementos del gobierno abierto.
+# +colab
+¿Qué herramienta permite que varias personas editen páginas enlazadas y conserva su historial? || Wiki || Blog || Foro || Podcast || El blog publica entradas en orden cronológico inverso.
+¿Qué formato permite suscribirse a las novedades de una web? || RSS || SMTP || PDF || LDAP || Es un canal de sindicación en XML, como Atom.
+En la guía de comunicación digital de la AGE se da prioridad a que los contenidos sean: || Claros, accesibles y con una imagen institucional coherente || Técnicos y extensos || Publicados solo en papel || Exclusivos para dispositivos móviles || Busca homogeneidad, accesibilidad y lenguaje comprensible.
+¿Qué cualidad define una herramienta de trabajo colaborativo síncrona? || Los participantes interactúan a la vez || Solo admite mensajes diferidos || No necesita conexión || No guarda archivos || Una videoconferencia es síncrona; el correo, asíncrono.
+# +audi
+En una auditoría informática, la independencia del auditor significa que: || No tiene intereses ni responsabilidades en lo que audita || Trabaja siempre solo || Es funcionario || No entrega informe || Sin independencia, la opinión pierde valor.
+¿Cada cuánto exige el ENS una auditoría ordinaria en sistemas de categoría media o alta? || Al menos cada dos años || Cada año || Cada cinco años || Solo tras un incidente || Art. 31 del RD 311/2022.
+Un control que impide que ocurra un error es: || Preventivo || Detectivo || Correctivo || Compensatorio || El detectivo lo descubre y el correctivo lo repara.
+¿Qué organización concede la certificación CISA para auditores? || ISACA || (ISC)² || PMI || AXELOS || (ISC)² concede CISSP y PMI, PMP.
+¿Qué técnica comprueba un control siguiendo una operación de principio a fin? || Prueba de recorrido || Muestreo estadístico || Análisis de brechas || Entrevista || Confirma que el control existe y funciona como se describe.

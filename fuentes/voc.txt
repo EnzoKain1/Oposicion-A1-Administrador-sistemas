@@ -1,0 +1,1590 @@
+@@ acceso
+# Vocabulario que cae en los test
+- **DSLAM**: equipo de la central que concentra las líneas xDSL. **Bucle local**: el tramo que une la casa del abonado con la central.
+- **FTTN**: la fibra llega hasta un nodo del barrio y el resto sigue por cobre. **FTTH**: la fibra llega hasta la vivienda.
+- En la red de cable: **canal ascendente**, las frecuencias que usa el abonado para enviar; **segmentación de nodos**, dividir un nodo saturado en varios más pequeños; **Remote PHY**, llevar la digitalización de la capa física cerca del abonado.
+- Normas de televisión digital: **DVB-T2**, terrestre de segunda generación; **DVB-S2**, por satélite de segunda generación; **DVB-C2**, por cable.
+- Coaxial: **75 ohmios** es la impedancia habitual del cable de televisión; **50 ohmios**, la del coaxial clásico de datos.
+- **FEC** (corrección de errores hacia delante): añade redundancia para corregir errores sin pedir que se reenvíe.
+@@ access
+# Piezas de Access que se confunden
+- **Macro**: automatiza una serie de acciones sin programar. **Campo calculado**: obtiene su valor de otros campos.
+- **Regla de validación**: limita los valores admitidos y rechaza los que no cumplen la condición. **Texto de validación**: el aviso que ve el usuario.
+- **Consulta de parámetros**: pide un valor cada vez que se ejecuta.
+@@ IV.1
+# Órdenes de administración, de un vistazo
+- Linux: `uname -r`, versión del núcleo; `df`, espacio libre de los sistemas de archivos; `ss`, conexiones y puertos; `ip route show`, tabla de rutas; `systemctl restart nginx`, reinicia ese servicio.
+- `fsck -y /dev/sdb1` repara un sistema de archivos **sin pedir confirmación**; se usa con la partición desmontada. `sealert` explica los bloqueos de SELinux.
+- Windows, red: `ipconfig /flushdns`, vacía la caché DNS; `arp -d`, borra la caché ARP; `route print`, tabla de rutas; `netsh advfirewall show currentprofile`, perfil activo del cortafuegos.
+- Windows, servicios: `iisreset`, reinicia el servidor web IIS; `appcmd add backup`, guarda una copia de su configuración; `repadmin /replsummary`, resume la replicación del Directorio Activo.
+- **MMC**: consola que reúne los complementos de administración de Windows.
+@@ I.9
+# Vocabulario que cae en los test
+- **Autofirma** permite firmar documentos en el equipo del usuario. **Apoder@** inscribe apoderamientos para actuar ante la AGE.
+- **Actuación administrativa automatizada**: la que se produce por medios electrónicos sin intervención directa de un empleado público.
+- **Dimensión semántica** de la interoperabilidad: que el dato se interprete igual en origen y en destino. **Cotejo por CSV**: comprobar en la sede un documento impreso.
+- NTI de **Protocolos de intermediación de datos**: define los agentes (cedente, cesionario, emisor, requirente) y las condiciones del intercambio.
+@@ age
+# Para no confundir
+- El **ministro** dirige su departamento y dicta **órdenes ministeriales**; el real decreto lo aprueba el Consejo de Ministros o el Presidente.
+@@ III.2
+# Vocabulario que cae en los test
+- **Definición de terminado** (*Definition of Done*): criterios comunes y conocidos para dar un incremento por acabado.
+@@ apps
+# Formatos de paquete
+- **IPA** es el paquete de las aplicaciones de iOS. En Android, **APK** se instala en el equipo y **AAB** se sube a la tienda.
+@@ appsec
+# Ataques y defensas en una frase
+- **IDOR** o control de acceso defectuoso: cambiar `?id=1001` por `?id=1002` y ver el expediente de otro. Falta comprobar en el servidor si ese usuario puede acceder a ese objeto.
+- ***Clickjacking***: engañar para que se pulse sobre una página oculta. ***Path traversal*** o recorrido de directorios: salir de la carpeta permitida con secuencias `../`.
+- **Consulta parametrizada**: separa los datos de la orden SQL y evita la inyección. ***Fuzzing***: enviar entradas aleatorias o mal formadas para provocar fallos.
+- **SBOM**: lista de los componentes que forman un programa.
+@@ III.9
+# Vocabulario que cae en los test
+- **Modelo C4**: describe la arquitectura en cuatro niveles: contexto, contenedores, componentes y código. **ADR**: documento breve que recoge una decisión de arquitectura y por qué se tomó.
+- **Multiplicidad**: número de instancias que participan en una asociación. **Contexto delimitado**: frontera dentro de la que un modelo mantiene su significado.
+- ***Event sourcing***: guardar cada cambio como un hecho, en vez de solo el estado final.
+- **Segregación de interfaces** (la I de SOLID): mejor varias interfaces pequeñas que una general.
+@@ atenc
+# Cómo actuar en cada caso
+- Persona **sorda que lee los labios**: mirarla de frente, con luz y sin taparse la boca. **Sordociega**: preguntar por su sistema de comunicación y dirigirse a ella, no solo a su mediador.
+- Persona **en silla de ruedas**: situarse a su altura y no tocar la silla sin permiso; el mostrador debe tener una zona rebajada.
+- Persona **ciega** que recibe documentos: formato electrónico accesible, audio o braille. Persona que **tartamudea**: dejar que termine, sin completar sus frases.
+- Persona **mayor sin medios digitales**: ofrecer asistencia por funcionario habilitado.
+- Persona **muy enfadada**: escuchar, mantener el tono y centrarse en la solución. Si grita por la espera: bajar el tono, reconocer la demora y dar una salida concreta.
+- **Llamada equivocada** de unidad: transferirla avisando y explicando el motivo.
+# Técnicas, normas e indicadores
+- **Empatía**: comprender la situación y la emoción del otro. **Escucha activa**: atender, demostrarlo y comprobar lo entendido. **Reformulación**: repetir con otras palabras lo que ha dicho la persona.
+- **Barrera semántica**: la que aparece por usar palabras que no se comparten, como la jerga administrativa.
+- Normas: accesibilidad de webs y aplicaciones públicas, **RD 1112/2018**; dependencia, **Ley 39/2006**; cartas de servicios y quejas en la AGE, **RD 951/2005**.
+- **Índice de satisfacción**: personas satisfechas entre personas encuestadas. **Tasa de ausencias**: citas no presentadas entre citas concedidas.
+@@ II.11
+# Vocabulario de auditoría
+- **Prueba de recorrido** (*walkthrough*): seguir una operación de principio a fin para confirmar que el control existe y funciona como se describe.
+- Control **preventivo**: evita que ocurra el fallo. **Detectivo**: lo descubre. **Correctivo**: restablece la situación. **Compensatorio**: suple la debilidad de otro control.
+- **Pista de auditoría**: permite reconstruir quién hizo qué y cuándo. **Segregación de funciones**: que una misma persona no haga tareas incompatibles.
+- **Auditoría continua embebida**: módulo que registra operaciones sospechosas dentro de la propia aplicación. **CAAT**: programas que extraen y analizan datos para auditar.
+@@ bpmn
+# Símbolos que hay que reconocer
+- La **compuerta** se dibuja con un **rombo**. **Exclusiva**: un único camino. **Paralela**: todos los caminos a la vez. **Basada en eventos**: sigue el camino del suceso que ocurra antes.
+- **Evento temporizador**: espera una fecha o un plazo.
+@@ IV.8
+# Vocabulario de cableado e interconexión
+- **Categoría 6**: hasta 250 MHz. **6A**: hasta 500 MHz. **Categoría 8**: hasta 2.000 MHz en distancias cortas. **1000BASE-T** funciona sobre los cuatro pares de un UTP de categoría 5 o superior.
+- Enlace permanente: **90 metros** como máximo; canal completo, 100. **Panel de parcheo**: ordena las terminaciones del cableado.
+- Fibra **monomodo**: un solo modo de propagación, larga distancia. **Multimodo**: varios modos, corta distancia, porque cada uno llega en un momento distinto (dispersión modal).
+- `switchport port-security mac-address sticky` (Cisco IOS): el conmutador aprende la MAC del equipo conectado y permite guardarla en la configuración.
+@@ calid
+# Enfoques en una frase
+- **Nueva gestión pública**: traslada técnicas de la empresa y mira resultados. **Gobernanza**: coordina en red a gobiernos, sociedad y empresas.
+- **Reingeniería**: rediseño radical de los procesos. **Kaizen**: mejora poco a poco y de forma continua. **Pareto**: unos pocos motivos explican casi todos los fallos.
+- **ISO 10002**: directrices para tratar quejas.
+@@ ccaa
+# Para no confundir
+- La **federación** de comunidades autónomas no se admite en ningún caso (art. 145.1 CE). Sí caben convenios y acuerdos de cooperación.
+- El **bando** es la disposición o aviso que dicta el alcalde. La ordenanza, en cambio, la aprueba el Pleno.
+@@ chain
+# Vocabulario que cae en los test
+- **Bloque génesis**: el primero de la cadena. **Nonce de minado**: número que se modifica hasta que el resumen cumple la dificultad.
+- **Ataque del 51 %**: controlar la mayoría del poder de consenso. **Moneda estable** (*stablecoin*): criptomoneda ligada al valor de otro activo.
+@@ III.6 IV.4
+# Git y despliegue, orden por orden
+- `git clone` copia un repositorio remoto en el equipo; `git push` envía confirmaciones al remoto; `git pull` trae sus cambios y los integra; `git branch` lista o crea ramas.
+- `git rebase` vuelve a aplicar confirmaciones sobre otra base; `git revert` crea una confirmación nueva que deshace otra; `git stash` aparta cambios sin confirmar; `git reflog` muestra los movimientos recientes de las referencias.
+- Los tres estados de un archivo en Git: **modificado** (*modified*), **preparado** (*staged*) y **confirmado** (*committed*).
+- **Despliegue azul-verde**: dos entornos idénticos entre los que se cambia el tráfico. **Canario**: abrir la versión nueva a un porcentaje pequeño. **Marca de función** (*feature flag*): activar o desactivar una característica sin desplegar.
+- **Desarrollo basado en tronco** (*trunk-based*): ramas muy cortas sobre una principal. **Versionado semántico**: mayor, menor y parche.
+- **Maven**: gestiona dependencias y ciclo de construcción en Java. **Dockerfile**: describe cómo se construye una imagen. **Helm**: gestor de paquetes de Kubernetes. **Trivy**: busca vulnerabilidades en las imágenes.
+@@ cibernac
+# Herramientas y teléfonos
+- **017**: teléfono de ayuda en ciberseguridad de INCIBE. **ELENA**: simulador de técnicas de cibervigilancia del CCN.
+@@ II.16
+# Vocabulario que cae en los test
+- **Wiki**: varias personas editan las páginas y queda historial. **Blog**: entradas en orden cronológico inverso. **Foro**: conversación por temas y asíncrona.
+- **Coautoría** o coedición: escribir varias personas a la vez en el mismo documento. **Folksonomía**: clasificar con etiquetas libres que ponen los usuarios.
+- ***Crowdsourcing***: pedir ideas o trabajo a una comunidad abierta. ***Crowdfunding***: reunir muchas aportaciones pequeñas de dinero.
+- **Guía PRESS**: orienta la presencia de la AGE en redes sociales. **Verificación de cuenta**: insignia que confirma que un perfil institucional es auténtico.
+- **Impresiones**: veces que se muestra un contenido, con repeticiones. **CTR**: clics entre impresiones. **Crisis de reputación**: exige una respuesta rápida, veraz y coordinada.
+- Creative Commons, siempre citando: **BY-SA**, modificar si se comparte con la misma licencia; **BY-ND**, usar sin modificar; **BY-NC**, solo sin fines comerciales; **CC0**, se renuncia a los derechos en la medida posible.
+# Lenguas en las webs públicas
+La Guía de Comunicación Digital entiende por **lenguas cooficiales** las que reconocen como tales los Estatutos de Autonomía. Para elegir idioma se usa su nombre, no una **bandera**.
+# Normas de gestión documental
+**ISO 30300**: sistemas de gestión para los documentos. **OAIS** (ISO 14721): archivo a largo plazo. **CMIS** (OASIS): que gestores de contenidos distintos se entiendan.
+@@ conserv
+# Vocabulario que cae en los test
+- En OAIS, el **DIP** es el paquete que se facilita a quien consulta. El SIP es el que se ingresa y el AIP, el que se conserva.
+- **Emulación**: reproducir el entorno original para abrir documentos antiguos. **Resellado de tiempo**: prolonga la validez probatoria de una firma.
+- **Palabra vacía** (*stopword*): la que se descarta al buscar por aportar poco significado.
+@@ contin
+# Vocabulario que cae en los test
+- **MTTR**: tiempo medio de reparación. **MTBF**: tiempo medio entre fallos. **Copia inmutable**: no puede modificarse ni borrarse durante un plazo.
+- **Centro caliente**: listo para funcionar de inmediato. **Templado**: con equipos, pero sin datos al día. **Frío**: solo el espacio y las instalaciones.
+@@ conv
+# Para no confundir
+- La **prórroga** de un convenio debe acordarse **antes** de que venza (art. 49.h de la Ley 40/2015). Si ya venció, no cabe prorrogarlo.
+- **Contrato**: intercambia prestaciones a cambio de un precio. **Delegación de competencias**: traslada el ejercicio, no la titularidad. **Consorcio**: entidad con personalidad propia creada por varias Administraciones.
+- **Concurrencia competitiva**: compara las solicitudes y las ordena. **Concesión directa**: sin comparar, solo en casos tasados.
+- La **orden de bases** fija las reglas permanentes de la ayuda; la **BDNS** publica y centraliza la información. El derecho a exigir el reintegro prescribe a los **cuatro años**.
+@@ I.2
+# Artículos que se preguntan por su número
+- **67**: nadie puede ser a la vez diputado y senador, y no hay mandato imperativo. **68**: composición del Congreso. **69**: composición del Senado.
+- De los doce magistrados del Tribunal Constitucional, el **Gobierno propone dos**, sin votación parlamentaria. El **Defensor del Pueblo** defiende los derechos del Título I como alto comisionado de las Cortes.
+@@ I.3
+# Artículos que se preguntan por su número
+- **98**: composición del Gobierno. **103**: principios de la Administración. **104**: Fuerzas y Cuerpos de Seguridad. **105**: audiencia y acceso a archivos. **106**: control judicial de la potestad reglamentaria.
+@@ datos
+# Vocabulario que cae en los test
+- **Custodio técnico**: opera y protege el sistema donde se guarda el dato. **Glosario de negocio**: términos acordados por la organización. **Linaje**: recorrido del dato desde su origen hasta su uso.
+- **Completitud**: que no falten valores donde deberían existir.
+- Clasificador: la **precisión** dice qué parte de lo marcado era correcto; la **exhaustividad** (*recall*), qué parte de los casos reales se detectó.
+- **Deriva del modelo**: el resultado empeora porque los datos cambian con el tiempo.
+@@ demo
+# Vocabulario de población y empleo
+- Crecimiento de la población = **saldo vegetativo** (nacimientos menos defunciones) + **saldo migratorio** (entradas menos salidas). Con −8.000 y +15.000, aumenta en 7.000.
+- **Tasa de dependencia**: compara la población en edad no laboral con la potencialmente activa.
+- Paro **friccional**: mientras se cambia de trabajo. **Estructural**: no encajan la cualificación ofrecida y la pedida. **Cíclico**: sube en las recesiones. **Estacional**: ligado a épocas del año.
+- **Afiliación**: altas en la Seguridad Social. **Paro registrado**: quienes están inscritos en los servicios de empleo. La EPA, en cambio, es una encuesta.
+- Contrato **fijo-discontinuo**: trabajar cada temporada en la misma actividad. **Garantía Juvenil**: para jóvenes que ni trabajan ni estudian. **EURES**: empleo en otro país europeo.
+@@ direc
+# Autores y técnicas en una frase
+- **Taylor**: administración científica del trabajo. **Maslow**: jerarquía o pirámide de necesidades. **Herbert Simon**: racionalidad limitada.
+- Estilo ***laissez-faire***: deja hacer con mínima intervención. Liderazgo **transaccional**: premios y sanciones.
+- ***Coaching***: ayuda a alcanzar metas mediante preguntas. ***Mentoring***: una persona con experiencia la transmite a otra. ***Feedback* 360 grados**: opinan superiores, iguales y colaboradores.
+- Negociación **integradora**: busca que ambos ganen. **ZOPA**: espacio en el que el acuerdo resulta posible para las dos partes. **BATNA**: la mejor alternativa si no hay acuerdo.
+@@ IV.15
+# Vocabulario de dispositivos
+- **SoC**: varios componentes en un solo chip. **ARM**: arquitectura predominante en móviles. **NPU**: unidad dedicada a cálculos de inteligencia artificial. **UFS**: memoria de almacenamiento habitual en móviles.
+- **OLED**: cada píxel emite su propia luz. **LCD LED**: necesita retroiluminación, que se hace con diodos.
+- **NFC**: comunicación a pocos centímetros, usada en pagos. **Bluetooth**: en 2,4 GHz; **Bluetooth LE**, de bajo consumo para sensores. **Miracast**: muestra la pantalla en un televisor por Wi-Fi.
+- **DisplayPort Alt Mode**: lleva vídeo por USB-C. **USB Power Delivery 3.1**: carga de hasta 240 W.
+- **Geovalla**: permitir o avisar según el lugar donde está el equipo.
+@@ docreg
+# Quién hace qué
+- **Solicitud**: inicia un procedimiento a petición de una persona. **Certificado**: acredita un hecho que consta en los archivos. **Informe**: opinión o valoración técnica.
+- **Cl@ve**: identifica a las personas ante las Administraciones. **@firma**: valida certificados y firmas. **Autofirma**: permite firmar en el propio equipo.
+- **GEISER**: aplicación de registro de entrada y salida. **Notific@**: gestiona el envío de notificaciones. **DEHú**: reúne las notificaciones de una persona en un punto.
+- **FACe**: recibe las facturas electrónicas de los proveedores. **Archive**: conserva el archivo electrónico definitivo.
+# Papel que no se devuelve en el momento
+Los documentos en papel que no se puedan devolver al presentarlos se digitalizan y quedan **seis meses** a disposición del interesado para que los recoja. La misma regla vale para los dispositivos electrónicos entregados (RD 203/2021).
+@@ I.8
+# Papel que no se devuelve en el momento
+Los documentos en papel que no se puedan devolver al presentarlos se digitalizan y quedan **seis meses** a disposición del interesado para que los recoja. La misma regla vale para los dispositivos electrónicos entregados (RD 203/2021).
+@@ eco
+# Vocabulario económico
+- **PIB**: valor de los bienes y servicios finales producidos en un territorio. PIB = C + I + G + X − M. Con C 60, I 20, G 20, X 30 y M 25 sale **105**. **RNB**: lo que obtienen los residentes, dentro y fuera del país.
+- **Déficit público**: gastos por encima de los ingresos en un año. **Balanza de pagos**: transacciones con el exterior. **Prima de riesgo**: diferencia entre el interés del bono español y el del alemán.
+- **Estanflación**: estancamiento con subida de precios. **Deflación**: bajada general y sostenida de los precios. **Productividad**: producción entre recursos utilizados.
+- Política **monetaria**: en la zona del euro la decide el **Banco Central Europeo**, que fija los tipos. Política **fiscal**: ingresos y gastos públicos.
+- **Sector primario**: extrae recursos naturales, incluida la **silvicultura** (actividad forestal).
+- **INE**: contabilidad nacional. **AIReF**: sostenibilidad de las finanzas públicas. **ICEX**: promoción de la exportación. **Red Eléctrica**: operación del sistema eléctrico.
+@@ ecom
+# Vocabulario que cae en los test
+- Autenticación reforzada de PSD2: **dos categorías distintas** entre conocimiento (contraseña, PIN), posesión (móvil, tarjeta) e inherencia (huella, cara). PIN y huella la cumplen; contraseña y PIN, no.
+- **Facturae**: formato XML español de factura electrónica. **UBL**: lenguaje de documentos comerciales de OASIS. **Bizum**: sistema español de pago entre móviles.
+- **Contracargo**: devolución que el cliente pide a su banco, el emisor de la tarjeta.
+@@ elearn
+# Vocabulario que cae en los test
+- Aprendizaje **combinado** o mixto (*b-learning*): mezcla sesiones presenciales y en línea. **Microaprendizaje**: piezas muy breves con un solo objetivo. Formación **síncrona**: docente y alumnos al mismo tiempo.
+- **MOOC**: curso masivo y abierto. **SPOC**: curso en línea para un grupo pequeño. **Tutor en línea**: orienta y anima el curso.
+- **Gamificación**: usar mecánicas de juego para motivar. **Insignia digital abierta**: credencial que acredita un logro concreto.
+@@ emerg
+# Vocabulario que cae en los test
+- **Fabricación aditiva** o impresión 3D: construye objetos capa a capa. **ML-DSA**: firma poscuántica normalizada, basada en retículos.
+@@ erp
+# Vocabulario que cae en los test
+- Ventaja de un ERP frente a aplicaciones aisladas: **una base de datos común**; el dato se introduce una vez y lo comparten todos los módulos.
+- Implantación **de golpe** (*big bang*): todo el sistema en una fecha. **Por fases**: áreas o sedes de forma escalonada. **Migración de datos**: limpiar y trasladar la información al sistema nuevo.
+- **SCM**: proveedores y suministro. **HCM**: gestión de personal. **CRM**: relación con clientes o ciudadanos. **ABAP**: lenguaje de programación de SAP. **Odoo**: ERP libre escrito en Python.
+- **SOROLLA2**: gestión económica de los centros gestores de la AGE.
+@@ III.2 II.15
+# Estimar con una cuenta sencilla
+Si cada punto de función cuesta 10 horas, 300 puntos son **3.000 horas**. **Estimación análoga**: tomar como referencia un proyecto parecido. **Ascendente**: sumar lo que cuesta cada tarea.
+@@ excel
+# Funciones y errores que se preguntan
+- **RESIDUO**: resto de una división. **NOMPROPIO**: pone en mayúscula la primera letra de cada palabra. **SUSTITUIR**: cambia un texto por otro. **EXTRAE**: `=EXTRAE("OPOSITOR";2;3)` da **POS**, tres caracteres desde el segundo.
+- **SI.ERROR**: valor alternativo si la fórmula falla. **UNICOS**: valores sin repetir. **FILTRAR**: filas que cumplen una condición.
+- **JERARQUIA.EQV**: puesto que ocupa un número en una lista. **K.ESIMO.MAYOR**: al revés, el valor que ocupa un puesto (el segundo mayor, por ejemplo).
+- `#¡DIV/0!`: se divide entre cero. `#¡VALOR!`: un argumento es de tipo incorrecto. `#####`: el contenido no cabe en la columna, o es una fecha negativa.
+- **Ctrl + Mayús + L**: activa o quita los filtros.
+@@ explo
+# Extensiones, comodines y sistemas de archivos
+- `.xlsx`, libro de Excel; `.docx`, documento de Word; `.pptx`, presentación de PowerPoint; `.accdb`, base de datos de Access; `.csv`, datos separados por comas o punto y coma; `.mp3`, audio.
+- Comodines: `?` es **un solo** carácter y `*`, cualquier número. `acta?.docx` encuentra acta1.docx, pero no acta12.docx.
+- No se admiten en un nombre: `\ / : * ? " < > |`. El guion bajo sí.
+- `taskmgr` abre el Administrador de tareas (también Ctrl + Mayús + Esc) y `services.msc`, la consola de Servicios.
+- **NTFS**: Windows. **ext4**: habitual en Linux. **APFS**: equipos actuales de Apple. **Formatear** una unidad hace perder su estructura de archivos.
+@@ fp
+# Casos que se preguntan
+- **Interino**: cubre necesidades urgentes y temporales como funcionario. Ni interinos, ni eventuales, ni cargos de elección o designación política pueden formar parte de un **tribunal de selección**.
+- **Eventual**: su tiempo de servicio **no** es mérito para el acceso ni para la promoción interna.
+- **Servicio en otras Administraciones**: destino obtenido en otra por provisión o por transferencia. **Suspensión firme**: por condena penal o sanción disciplinaria.
+- **Excedencia por cuidado de familiares**: hasta tres años, y cuenta para trienios y carrera.
+@@ fpd
+# Conductas: correcta o no
+- Negarse a cumplir una orden **claramente ilegal** es correcto, y debe comunicarse a la inspección. Tramitar el expediente de un hermano incumple el **deber de abstención**.
+- Aceptar un viaje pagado por un contratista es contrario al código ético: excede los usos sociales. Escribir un artículo fuera de jornada es actividad **exceptuada** de incompatibilidad, si no nace de una relación de servicios.
+- Carrera **horizontal**: progresar de grado sin cambiar de puesto. **Vertical**: ascender en la estructura de puestos. **Evaluación del desempeño**: mide la conducta profesional y los resultados.
+- **Mesa General de Negociación**: trata las materias comunes de funcionarios, estatutarios y laborales.
+@@ fuentes
+# Artículos y rasgos que se preguntan
+- **82**: delegación legislativa. **83**: límites de las leyes de bases. **86**: decreto-ley. **87**: iniciativa legislativa. **88**: proyectos de ley. **91**: sanción y promulgación. **92**: referéndum consultivo. **106**: control judicial de los reglamentos.
+- **Decreto-ley**: extraordinaria y urgente necesidad, y convalidación en **30 días**. No puede afectar a las instituciones básicas, los derechos del Título I, el régimen de las comunidades autónomas ni el derecho electoral. Sí puede, por ejemplo, modificar créditos para atender una catástrofe.
+- **Reglamento**: lo dicta el Gobierno y está subordinado a la ley. **Orden ministerial**: la aprueba el titular de un ministerio.
+@@ I.4
+# Vocabulario de gobierno abierto
+- **Consulta pública previa**: pedir opinión **antes** de redactar la norma (art. 133 de la Ley 39/2015). **Datos abiertos**: con licencia y formato que permitan reutilizarlos.
+- **Meta** de un ODS: resultado concreto que se quiere alcanzar. **Indicador**: mide el avance. **Localización** de la Agenda 2030: adaptarla a regiones y municipios.
+# Ley 19/2013: casos resueltos
+- La solicitud **no** tiene que motivarse, y puede hacerla cualquier persona, sea o no española. Si no hay respuesta en plazo, se entiende **desestimada**.
+- Si afecta a derechos de un tercero identificado, se le da audiencia **quince días**. Si obliga a **reelaborar** la información, cabe inadmitirla, siempre de forma motivada.
+- Las retribuciones de un alto cargo son información **económica y presupuestaria**. Formato preferente: claro, estructurado, comprensible y reutilizable.
+- Las entidades privadas que reciben muchas ayudas públicas también deben cumplir la publicidad activa, en los casos que fija la ley.
+@@ gobtic
+# Vocabulario que cae en los test
+- **Matriz BCG**: crecimiento del mercado y cuota relativa; estrella, vaca, interrogante y perro. **PESTEL**: entorno político, económico, social, tecnológico, ecológico y legal.
+- **Cartera de proyectos**: reúne las iniciativas y las prioriza según su valor. **Catálogo de servicios**: qué ofrece TI y en qué condiciones.
+- **TOGAF**: método cíclico para desarrollar la arquitectura empresarial. **Modelo de madurez**: sitúa a la organización en niveles de evolución.
+- **Indicador adelantado**: anticipa resultados futuros. **TI en la sombra** (*shadow IT*): tecnología usada sin que lo sepa informática.
+@@ II.1
+# Vocabulario que cae en los test
+- **Slurm**: planificador de trabajos muy usado en clústeres de supercomputación.
+- Dentro de **MIMD** se distingue por el **acoplamiento**: fuerte, si los procesadores comparten memoria (multiprocesadores); débil, si cada uno tiene la suya y se comunican por mensajes (multicomputadores).
+- Formatos de servidor: torre, *rack*, *blade* (varios en un chasis que comparte alimentación y red) y equipos para HPC.
+- USB 2.0 llega a 480 Mbps y **USB 3.0, a 5 Gbps**, unas diez veces más. **Thunderbolt** 3 y 4 ofrecen 40 Gbps; Thunderbolt 5, 80.
+@@ img
+# Vocabulario que cae en los test
+- **Binarización**: pasar la imagen a blanco y negro. **Corrección de inclinación** (*deskew*): enderezar el documento antes del reconocimiento.
+- **Prueba de vida**: comprobar que la persona está presente y detectar fotos, máscaras o vídeos ante el sensor.
+@@ infbas
+# Componentes y cuentas
+- **ALU**: operaciones aritméticas y lógicas. **Caché**: acelera el acceso a los datos más usados. **Fuente de alimentación**: da corriente a los componentes. **Tarjeta gráfica**: genera la imagen del monitor. **SSD**: guarda datos de forma permanente y sin partes móviles.
+- 1 GiB = 1.024 MiB, así que 3 GiB son **3.072 MiB**.
+- **Virus**: infecta archivos y necesita que se ejecuten. **Gusano**: se propaga solo por la red. **Windows 11** es un sistema operativo **propietario**.
+@@ infoadm
+# Casos y artículos que se preguntan
+- Ley 39/2015: **14**, relación electrónica; **17**, archivo de documentos; **21**, obligación de resolver; **27**, copias auténticas; **30**, cómputo de plazos; **68**, subsanación.
+- Una persona física, como un jubilado que reclama por sí mismo, **puede elegir el canal**. Para dar información general **no** se pide el DNI.
+- **Queja**: manifiesta insatisfacción con un servicio; no es un recurso ni interrumpe plazos. **Derecho de petición**: derecho fundamental (art. 29 CE).
+- La **carta de servicios** debe fijar compromisos medibles.
+@@ IV.13
+# Vocabulario que cae en los test
+- **504**: la pasarela no obtuvo respuesta a tiempo. **Registro MX**: indica los servidores de correo del dominio.
+- **FTPS** implícito: puerto **990** para el control y **989** para los datos. SFTP es otra cosa: va sobre SSH, en el 22.
+@@ internet
+# Vocabulario que cae en los test
+- **Alucinación** de un asistente de IA: respuesta falsa que parece cierta. Del informe responde siempre **la persona que lo firma o utiliza**.
+- **IMAP**: sincroniza el buzón con el servidor. **NTP**: sincroniza la hora. **404**: la página no se encuentra.
+- En un buscador, **OR** acepta una palabra u otra. **Ctrl + Mayús + Supr** abre el borrado de datos de navegación.
+@@ intranet
+# Vocabulario que cae en los test
+- El bloque privado **172.16.0.0/12** va de 172.16.0.0 a 172.31.255.255; 172.31.4.10 es privada y 172.32.0.1, no.
+- **SSO**: entrar una vez y usar varias aplicaciones. **DHCP**: asigna la configuración de red. **IEEE 802.1X**: controla qué dispositivos entran en la red.
+- **Gestión del conocimiento**: captura y comparte lo que sabe la organización. **Gestor de contenidos**: publica páginas sin programar. ***Portlet***: pequeña aplicación dentro de un portal.
+@@ lcsp
+# Artículos y rasgos que se preguntan
+- **16**: contrato de suministro. **44**: recurso especial. **103**: revisión de precios. **119**: tramitación urgente.
+- El recurso especial en el Estado lo resuelve el **TACRC** (Tribunal Administrativo Central de Recursos Contractuales); después cabe el contencioso ante la Audiencia Nacional.
+- Al dividir en **lotes** cuenta el **valor total**: así no se eluden los umbrales.
+- **Pliego de cláusulas administrativas**: derechos y obligaciones. **Pliego de prescripciones técnicas**: características de la prestación. **DEUC**: declaración responsable normalizada europea. **Garantía definitiva**: asegura el cumplimiento.
+- **Restringido**: primero se elige a los candidatos y solo ellos presentan oferta. **Negociado sin publicidad**: casos tasados, como la exclusividad técnica. **Concurso de proyectos**: un jurado elige planos o proyectos.
+- **Acuerdo marco**: fija condiciones para contratos futuros con una o varias empresas. **Consulta preliminar**: preguntar al mercado antes de iniciar la licitación.
+- El RDL 40/2026 permite que los agentes públicos estatales de ciencia sean **medios propios**, si cumplen el artículo 32.
+@@ mail
+# Detalles que se preguntan
+- Registros MX: gana el **número menor**. Con MX 10 mail1 y MX 20 mail2, se envía primero a mail1 y mail2 queda de respaldo.
+- Respuestas SMTP: **4xx**, fallo temporal, se reintenta más tarde; **5xx**, permanente.
+- Puertos: **DNS, 53**; **Kerberos, 88**.
+@@ II.9 III.12
+# Vocabulario que cae en los test
+- `nav` agrupa enlaces de navegación. **MathML**: fórmulas matemáticas en marcado.
+- `[(ngModel)]` en Angular enlaza un dato en los dos sentidos entre la vista y el código. `$_SESSION` en PHP guarda datos del usuario entre peticiones.
+@@ mercado
+# Vocabulario que cae en los test
+- **Ley 3/2013**: crea la CNMC. **Ley 20/2013**: unidad de mercado; su principio de **no discriminación** prohíbe distinguir por el lugar de residencia o establecimiento.
+- ***Sandbox* regulatorio**: probar innovaciones bajo supervisión y con reglas controladas. **Abuso de posición de dominio**: aprovechar esa posición de forma ilícita.
+- **Microempresa**: menos de 10 personas. **Incubadora**: apoyo inicial, con espacio y asesoramiento. **Aceleradora**: apoyo intensivo y temporal. **Inversor de proximidad** (*business angel*): invierte en las fases iniciales.
+@@ III.13
+# Vocabulario que cae en los test
+- CMMI: nivel 1, inicial; **2, gestionado**; **3, definido**; 4, gestionado cuantitativamente; **5, en optimización**.
+- **Verificación**: ¿se construye bien? **Validación**: ¿se construye lo que se necesita? **Revisión por pares**: examinar el código antes de integrarlo.
+- **BANG**, de DeMarco: mide el tamaño funcional a partir de los modelos de análisis, con independencia de cómo se implemente. Comparte con los puntos de función el punto de vista del usuario.
+@@ III.10 III.11
+# Vocabulario que cae en los test
+- `LocalDateTime` (Java): fecha y hora juntas, **sin zona horaria**. `assertThrows` (JUnit 5): comprueba que se lanza la excepción esperada.
+- `wsimport`: genera las clases de un cliente a partir de un WSDL. `mvn spring-boot:run`: arranca una aplicación Spring Boot con Maven.
+@@ nofun
+# Vocabulario que cae en los test
+- Componentes **en serie**: las disponibilidades se multiplican. 0,99 × 0,98 = **97,02 %**. En paralelo, se multiplican las indisponibilidades.
+- **Escalado vertical**: más recursos en la misma máquina. **Horizontal**: más máquinas. ***Throughput***: operaciones por unidad de tiempo. **Prueba de estrés**: busca el punto de rotura.
+- **Cortocircuito**: dejar de llamar a un servicio que falla. **Reintento con espera**: repetir tras una pausa creciente. **Caché**: reutilizar respuestas. **Idempotencia**: repetir sin duplicar el efecto.
+@@ norma
+# Normas que se preguntan por su número
+- **ISO 22301**: continuidad del negocio. **ISO 14721**: modelo de archivo abierto OAIS. **IEEE**: elabora las normas 802 de redes.
+@@ II.1 II.7
+# La nube en frases cortas
+- **IaaS**: máquinas, redes y almacenamiento; por ejemplo, alquilar máquinas virtuales. **PaaS**: entorno para desplegar código sin administrar servidores. **SaaS**: aplicación lista para usar, como el correo web. **FaaS**: funciones que se ejecutan ante sucesos y se cobran por ejecución. **DaaS**: escritorios remotos.
+- **Privada**: una sola organización. **Comunitaria**: varias con intereses comunes. **Híbrida**: privada y pública unidas. **Multinube**: varios proveedores a la vez.
+- **Responsabilidad compartida**: en PaaS el entorno de ejecución lo cuida el proveedor; en SaaS, los usuarios y permisos siguen siendo de la organización.
+- **Elasticidad**: ajustar los recursos a la demanda. **Zona de disponibilidad**: centros aislados dentro de una región. **Multiinquilino**: varios clientes en la misma plataforma.
+- **NIST SP 800-145**: la definición de nube. ***Rehost***: trasladar sin rediseñar. ***Refactor***: rediseñar para la nube. **FinOps**: gestión del gasto. **Dependencia del proveedor**: dificultad para cambiar de plataforma.
+- Vigilancia en AWS (CCN-STIC 887G): **CloudTrail** registra las llamadas a la API, **GuardDuty** detecta amenazas y **Security Hub** reúne los hallazgos.
+@@ II.7
+# Espacios de nombres de Kubernetes
+Un clúster nuevo trae cuatro: **default**, donde va lo que no indica otro; **kube-system**, para los componentes del sistema; **kube-public**, legible por todos; y **kube-node-lease**, para las señales de vida de los nodos.
+@@ II.8
+# Detalles que se preguntan
+- Capa de **presentación** (6): traduce, cifra y comprime; ahí se sitúa el formato JPEG. Un **repetidor** trabaja en la capa física (1).
+- **RSVP** reserva recursos para flujos **unidireccionales**: si la comunicación va en los dos sentidos, hacen falta dos reservas. Las pide el **receptor**.
+- OSPF, área ***stub***: no entran las rutas externas. Sus routers conocen sus redes, las del resto del sistema OSPF y una **ruta por defecto** para lo de fuera. En una ***totally stubby*** tampoco entran las de otras áreas.
+- **HDLC** tiene tres modos: respuesta normal (NRM), respuesta asíncrona (ARM) y balanceado asíncrono (ABM).
+- **Tiempo de convergencia**: lo que tardan los *routers* en ponerse de acuerdo tras un cambio.
+@@ outlook
+# Opciones que se confunden
+- **Categoría**: clasifica con un color. **Marca de seguimiento**: señala un mensaje para actuar después. **Respuesta automática**: contesta sola durante una ausencia. **Retrasar entrega**: guarda el mensaje hasta la hora indicada.
+- Teams: **canal privado**, visible solo para parte del equipo; **canal compartido**, admite a personas de fuera del equipo; **sala de espera**, retiene a los asistentes hasta que se les admite.
+- **Planner**: tareas en tableros. **OneNote**: notas en cuadernos.
+@@ II.15
+# Vocabulario de planificación
+- **Hito**: punto importante **sin duración**. Dependencia **fin-inicio** (fin a inicio): una tarea empieza cuando acaba la otra. Dependencia **inicio-inicio** (inicio a inicio): una puede empezar cuando empieza la otra. **Retardo** (*lag*): espera entre dos tareas.
+- **Camino crítico**: la ruta **más larga**. Entre 12, 15 y 9 días, son 15. **Holgura** = inicio más tardío − inicio más temprano: 7 − 4 = 3 días.
+- **Ejecución rápida** (*fast tracking*): solapar tareas que iban en serie. **Nivelación de recursos**: repartir tareas para evitar sobrecargas.
+- **CPI menor que 1**: lo hecho ha costado más de lo previsto.
+# Vocabulario económico de un proyecto
+- **Coste hundido**: ya se gastó y no debe influir en la decisión. **Punto muerto**: volumen en que ingresos y costes se igualan. **VAN positivo**: el proyecto crea valor con esa tasa de descuento.
+- **CapEx**: gasto en adquirir un activo. **OpEx**: gasto corriente. **Arrendamiento financiero**: pagar por usar un bien, con opción de compra. **Cautividad del proveedor**: dificultad para cambiarlo.
+- Para comparar ofertas o alternativas con unidades distintas, primero se **normalizan** las puntuaciones (por ejemplo, como fracción del máximo), después se ponderan y por último se ordenan.
+@@ pge
+# Fases y modificaciones en una frase
+- **Autorización**: se aprueba el gasto, sin efectos ante terceros. **Compromiso**: se adquiere con un tercero. **Reconocimiento**: se acepta la deuda. **Propuesta de pago**: se pide que se ordene. **Pago material**: se entrega el dinero.
+- **Transferencia**: mueve dotación de un crédito a otro, y puede crear créditos nuevos. **Ampliación**: eleva un crédito declarado ampliable. **Suplemento**: el crédito existe, pero no basta. **Crédito extraordinario**: no existe crédito.
+- **Anticipo de tesorería**: pagar gastos inaplazables antes de que termine la tramitación. **Auditoría pública**: verificación posterior y sistemática.
+@@ php
+# Funciones que se preguntan
+- `explode()` divide una cadena en un array; `implode()` hace lo contrario. `json_encode()` convierte un valor en JSON.
+- `htmlspecialchars()` convierte los caracteres especiales y evita XSS. `session_start()` inicia o reanuda la sesión.
+- `$_GET` contiene los parámetros de la URL. `??` elige una alternativa si el valor es nulo. **Doctrine**: relaciona objetos y tablas.
+@@ prog
+# Dos trampas clásicas
+- Con x = 5, `y = x++` deja **y = 5 y x = 6**: el operador posterior devuelve el valor antiguo y después suma. Con `++x` valdrían 6 los dos.
+- En Java, asignar un objeto nuevo al **parámetro** no cambia la variable original: se pasa por valor una copia de la referencia.
+@@ III.3 III.14
+# Vocabulario de prototipos y usabilidad
+- **Prototipo evolutivo**: crece hasta ser el sistema final. **Desechable**: solo sirve para aprender. ***Mockup***: imagen estática del aspecto final.
+- ***Affordance***: lo que sugiere cómo se usa un elemento. **SUS**: cuestionario de diez preguntas sobre usabilidad. ***Mobile first***: diseñar primero para la pantalla pequeña.
+@@ recursos
+# Para no confundir
+- **112** de la Ley 39/2015: objeto y clases de recursos. **Anulabilidad**: infringe el ordenamiento, pero sin causa de nulidad.
+- **Revocación**: la Administración retira un acto **de gravamen** que ya no conviene mantener, dentro de los límites legales. Para uno favorable haría falta revisión de oficio o lesividad.
+@@ resp
+# Requisitos y casos
+- El daño debe ser **efectivo** (lesión real, no una expectativa), **evaluable** (se puede valorar en dinero) e **individualizado** (en una persona o grupo). **Reparación integral**: dejar indemne a la víctima. **Daño moral**: sufrimiento indemnizable.
+- Que un tribunal **anule** un acto no da por sí solo derecho a indemnización.
+- No la hay si la víctima causó el daño (se rompe el **nexo causal**), ni si se reclama después del **año** de curarse (prescribe). Puede haberla si una sede da un dato erróneo que causa un gasto probado.
+- **Riesgo del desarrollo**: daño que la ciencia no permitía prever; no se indemniza. **Tramitación simplificada**: cuando la relación y el daño son claros.
+@@ II.10 II.13
+# Vocabulario de riesgos
+- **Amenaza**: suceso que puede causar un daño. **Riesgo potencial**: sin contar las medidas existentes. **Riesgo residual**: el que queda con ellas. **Apetito de riesgo**: el que se está dispuesto a asumir.
+- **SLE**: pérdida esperada en un incidente. **ARO**: frecuencia anual estimada. **ALE** = SLE × ARO: pérdida esperada en un año.
+- **Declaración de aplicabilidad**: relación de las medidas que se aplican y su justificación.
+@@ II.5
+# Vocabulario que cae en los test
+- **Registro anticipado** (WAL): se escribe en el diario **antes** que en los datos.
+- La **clave primaria** no admite nulos; una restricción **UNIQUE** sí puede admitirlos.
+@@ si
+# Vocabulario que cae en los test
+- **Sistema experto**: imita el razonamiento de un especialista. **Capacidad pico**: la carga máxima que el sistema debe soportar.
+@@ sig
+# Vocabulario que cae en los test
+- **Georreferenciación**: asignar coordenadas reales a un objeto o a una imagen. **Ortofoto**: imagen aérea corregida geométricamente, de forma que se puede medir sobre ella.
+- ***Buffer***: zona a una distancia dada de un objeto. **WPS**: servicio del OGC que ejecuta procesos geográficos.
+@@ IV.9
+# Vocabulario de gestión de red
+- **FCAPS**: **fallos** (detectar, aislar y corregir averías), **configuración**, **contabilidad**, **prestaciones** (rendimiento, ocupación, latencia) y **seguridad** (quién accede y su registro).
+- **SNMPv2c**: comunidad en claro. **SNMPv3 authPriv**: autentica y además cifra. **LLDP** (IEEE 802.1AB): descubre vecinos con un protocolo estándar; **CDP** hace lo mismo, pero es propietario de Cisco.
+@@ II.6
+# Vocabulario que cae en los test
+- **Saga**: serie de transacciones locales con otras que compensan si algo falla. **Disyuntor** (*circuit breaker*): cortar las llamadas a un servicio que falla. **Idempotencia**: repetir una petición sin cambiar el resultado.
+- **UDDI** tiene tres partes: páginas **blancas** (quién es), **amarillas** (qué hace) y **verdes** (cómo se usa).
+@@ telecom
+# Vocabulario que cae en los test
+- **OMV**: operador móvil sin red de radio propia. **Operador con peso significativo**: puede recibir obligaciones específicas de la CNMC.
+- **UIT**: organismo de la ONU para las telecomunicaciones. **ETSI**: instituto europeo de normas. **INCIBE**: ayuda en ciberseguridad a ciudadanía y empresas.
+@@ ticsoc
+# Vocabulario que cae en los test
+- **Alvin Toffler**: autor de *La tercera ola*. **Infoxicación**: exceso de información que dificulta decidir. **Huella digital**: rastro de datos que deja una persona en la red.
+- **Soberanía digital**: reducir la dependencia de proveedores externos. **Economía circular**: alargar la vida de los equipos y reutilizar materiales. **Diseño universal**: tecnología accesible desde el inicio.
+- **Reglamento de IA**: clasifica los sistemas según su riesgo. **Reglamento de Gobernanza de Datos**: altruismo de datos e intermediarios.
+@@ ue
+# Órganos que se preguntan
+- **OLAF**: investiga administrativamente el fraude contra el presupuesto de la Unión. **Fiscalía Europea**: lo persigue penalmente. **Eurojust**: coopera entre autoridades judiciales. **Frontex**: apoya el control de las fronteras exteriores.
+- La **cuestión prejudicial** la plantea un **juez nacional** ante el Tribunal de Justicia; después, el propio juez resuelve su litigio. **Comité de las Regiones**: representa a entes regionales y locales.
+@@ IV.16
+# Vocabulario de vídeo
+- **MPEG-DASH**: norma abierta de transmisión adaptable por HTTP. ***Bitrate* adaptable**: la calidad cambia según el ancho de banda. **RTSP**: controla la reproducción como un mando a distancia.
+- ***Multicast***: un solo flujo para un grupo suscrito; en IPv4 se gestiona con **IGMP**. **CDN**: acerca copias del contenido a los usuarios.
+- **STUN**: ayuda a descubrir la dirección pública. **TURN**: retransmite cuando no hay conexión directa.
+- Si la voz llega a trozos, hay **fluctuación o pérdida** de paquetes; si los participantes se pisan al hablar, **latencia** alta.
+@@ IV.6
+# Vocabulario que cae en los test
+- **Aprovisionamiento ligero** (*thin*): el disco virtual ocupa espacio según se usa. **Migración en vivo**: mover una máquina encendida entre servidores. **Servidor *blade***: comparte alimentación y red en un chasis.
+- **RAID 6** pierde dos discos: con seis de 4 TB quedan (6 − 2) × 4 = **16 TB**.
+- En la sala de equipos **no** se usa polvo seco para apagar: daña los equipos. Se usan agentes gaseosos limpios o agua nebulizada.
+@@ IV.14
+# Vocabulario que cae en los test
+- **Búfer de fluctuación**: iguala la llegada irregular de los paquetes. **G.711**: 64 kb/s sin cabeceras.
+- **DTMF** (recomendación Q.23): cada tecla combina **dos frecuencias**, una del grupo bajo y otra del alto.
+- En la arquitectura TISPAN, **NASS** gestiona la conexión a la red, con asignación **dinámica** de direcciones IP; **RACS** reserva los recursos y controla la calidad.
+- **SDP** describe la sesión: medio, códec, direcciones, puertos y tiempos. No dice el tamaño de los datos.
+- **Secráfono**: equipo que cifra la voz de forma analógica.
+@@ IV.11
+# Vocabulario que cae en los test
+- **Nodo oculto**: dos equipos que ven al punto de acceso, pero no se oyen entre sí, y colisionan. Se alivia con RTS/CTS.
+- **MU-MIMO** atiende a varios equipos a la vez con antenas distintas; **OFDMA** reparte el canal en subportadoras y reduce la espera. En un **ESS**, los puntos de acceso cercanos usan **canales distintos**.
+@@ win
+# Verdadero o falso
+- **Minimizar** no cierra el programa. **Hibernar** guarda la sesión en disco y permite apagar. **Restaurar sistema** no borra los documentos: afecta al sistema y a los programas.
+- **Luz nocturna**: reduce la luz azul de la pantalla.
+@@ word
+# Dónde está cada cosa
+- Ficha **Referencias**: citas, notas e índices. **Correspondencia**: combinar correspondencia. **Revisar**: ortografía y control de cambios. **F7**: ortografía y gramática.
+- **Plantilla**: base para documentos nuevos. **Referencia cruzada**: enlaza con un título, figura o nota.
+- El origen de datos de una combinación debe tener registros y campos: un libro de Excel sirve; una imagen JPG, no.
+@@ IV.5
+# Grabación por zonas
+En **ZBR** (*Zoned Bit Recording*) las pistas exteriores de un disco, que son más largas, llevan **más sectores** que las interiores. Así se aprovecha mejor la superficie y se lee más rápido por fuera.
+@@ II.17
+# Web Semántica
+Se apoya en XML, **RDF**, **RDFS**, **OWL** y **SPARQL**. OWL 1 tiene tres variantes, de menos a más expresiva: **Lite, DL y Full**.
+**Inteligencia artificial distribuida**: varios agentes cooperan y se coordinan para resolver un problema que ninguno resuelve solo.
+@@ IV.12
+# Vocabulario que cae en los test
+- **CRAM-MD5**: autenticación por **desafío y respuesta** para correo (POP, IMAP). Evita enviar la contraseña en claro, pero hoy está superado.
+- CCN-STIC 140 clasifica los productos de seguridad por familias. Su anexo **A.1** trata del **control de acceso a red** (NAC).
+@@ II.3
+# Vocabulario que cae en los test
+- **Kivy**: biblioteca de Python para interfaces gráficas multiplataforma, también en móviles.
+@@ IV.13
+# Ámbitos de la ciudad inteligente
+Economía, movilidad, medio ambiente, personas, **calidad de vida** (*smart living*) y gobierno. «Smart thinking» no es uno de ellos.
+@@ emerg
+# Aprendizaje automático y conexión, en una frase
+- **Supervisado**: aprender con datos etiquetados. **No supervisado**: descubrir grupos sin etiquetas. **Por refuerzo**: aprender por recompensa. **Aprendizaje profundo**: redes neuronales con muchas capas. **Sobreajuste**: acierta en los ejemplos y falla con datos nuevos.
+- **Computación en el borde** (*edge*): procesar cerca del lugar donde se generan los datos. **LPWAN**: conectar sensores a larga distancia con poco consumo, como LoRaWAN o NB-IoT. **Algoritmo de Shor**: factorizar enteros con un ordenador cuántico.
+@@ ticsoc
+# Más nombres propios
+- **Marshall McLuhan**: la aldea global. **EUDI Wallet**: cartera europea de identidad digital. **Desconexión digital**: protege el descanso fuera del horario. **Inclusión digital**: que nadie quede fuera por edad, renta o discapacidad.
+@@ direc
+# Más autores
+- **Peter Drucker**: dirección por objetivos. **Kaplan y Norton**: cuadro de mando integral, con cuatro perspectivas (financiera, clientes, procesos internos, y aprendizaje y crecimiento). Los competidores no son una de ellas.
+@@ mercado
+# Leyes de apoyo a la empresa
+- **Ley 14/2013**: apoyo a los emprendedores. **Ley 28/2022**: fomento de las empresas emergentes. **Proporcionalidad**: elegir el medio menos restrictivo para lograr el fin.
+@@ si
+# Dos tipos de conocimiento
+- **Explícito**: escrito y transferible. **Tácito**: basado en la experiencia y difícil de expresar.
+@@ gobtic
+# Siglas y normas que se preguntan
+- Métrica v3: **PSI**, planificación; **EVS**, viabilidad; **ASI**, análisis; **DSI**, diseño; **CSI**, construcción; **IAS**, implantación y aceptación; **MSI**, mantenimiento.
+- **ISO/IEC 20000-1**: norma certificable de gestión de servicios. **ITIL 4**: marco de buenas prácticas de servicios. **Indicador de resultado**: mide lo ya conseguido.
+@@ datos
+# Herramientas en una frase
+- **SPARQL**: consulta grafos RDF. **Apache Spark**: procesa grandes volúmenes en memoria distribuida. **Apache Kafka**: transmite flujos de eventos.
+- **Seudonimización**: sustituir los identificadores conservando aparte la información que permite volver atrás. Sigue siendo dato personal; el **anonimizado**, no.
+@@ II.15
+# Amortizar y adaptar
+- **Amortización**: repartir el coste de un activo entre sus años de uso. **Parametrización**: adaptar un producto con las opciones previstas, sin programar.
+- **ROI** = beneficio neto / inversión: 30 entre 120 es el **25 %**. **Holgura negativa**: el plan no llega a la fecha impuesta.
+@@ II.1
+# Órdenes de Docker
+- `docker pull` descarga una imagen de un registro. `docker run` crea e inicia un contenedor a partir de una imagen. `docker ps -a` lista todos, también los parados.
+- `docker stop` pide a un contenedor que termine de forma ordenada; `docker kill` lo detiene de inmediato. `docker rm` borra un contenedor; `docker rmi` borra una imagen.
+@@ II.10 II.13
+# Las cuatro respuestas al riesgo
+**Evitar**: eliminar la actividad que lo origina. **Mitigar**: reducirlo con medidas. **Transferir**: compartirlo con un tercero, como un seguro. **Aceptar**: asumirlo de forma consciente.
+@@ intranet
+# Más vocabulario
+- ***Zero Trust***: el acceso se concede por identidad y contexto, no por estar dentro de la red. **VPN de sitio a sitio**: red privada que une dos sedes por Internet. **CMS**: herramienta para publicar contenidos. **Personalización**: adaptar lo mostrado según el perfil del empleado.
+@@ IV.6
+# Más vocabulario
+- **Sobresuscripción**: asignar más recursos virtuales de los físicos que hay. **Hiperconvergencia**: cómputo, red y almacenamiento unidos por software.
+@@ II.6
+# Colas y publicaciones
+- **Punto a punto**: cada mensaje lo recibe un consumidor. **Publicación-suscripción**: cada mensaje llega a todos los interesados.
+@@ III.11
+# Más vocabulario
+- `async` y `await` permiten operaciones sin bloquear el hilo. **Recolector de basura**: libera la memoria automáticamente. **LINQ**: consultas escritas en el propio lenguaje sobre colecciones, bases de datos y XML.
+@@ II.14
+# Licencias en una frase
+- **MIT**: permisiva y muy breve. **GPL**: exige que lo derivado siga siendo libre. **EUPL**: la de la Unión Europea, con textos equivalentes en sus lenguas.
+@@ erp
+# Más vocabulario
+- **Exploración en profundidad** (*drill-down*): bajar del total al detalle en un informe. **Parametrización de un ERP**: adaptarlo con las opciones previstas, sin tocar el código.
+@@ sig
+# Más vocabulario
+- **LiDAR**: medición con pulsos láser. **PostGIS**: extensión espacial de PostgreSQL.
+@@ nofun
+# Más vocabulario
+- **Internacionalización**: preparar el producto para distintos idiomas y regiones. **Portabilidad**: facilidad para trasladarlo a otro entorno. **Compartimento** (*bulkhead*): aislar recursos para contener un fallo.
+- **Seudonimización**: separa la identidad de los datos y es reversible con información adicional. **Minimización**: recoger solo los datos necesarios.
+@@ III.9
+# Estilos de arquitectura
+- **Monolito**: toda la aplicación se despliega como una unidad. **Dirigida por eventos**: los componentes reaccionan a sucesos publicados. **Balanceador**: reparte peticiones entre servidores.
+@@ III.8
+# Más vocabulario
+- Mantenimiento **correctivo**: arregla defectos detectados. ***Hotfix***: arreglo urgente sobre producción.
+@@ IV.7
+# Más vocabulario
+- **Fluctuación** (*jitter*): retardo que varía entre paquetes. **Latencia**: el retardo medio.
+@@ IV.8
+# Zonas de una red de almacenamiento
+- En una SAN, el ***zoning*** limita en el conmutador qué equipos se ven y el ***LUN masking*** limita qué volúmenes ve cada servidor.
+@@ IV.15
+# Radio de 5G
+- **5G NR** usa OFDM con separación **variable** entre subportadoras, según la banda y el servicio.
+@@ IV.16
+# Más vocabulario
+- **Contenedor** de vídeo: archivo que agrupa pistas de vídeo, audio y subtítulos, como MP4 o MKV. No es lo mismo que el **códec**, que comprime. **Multidifusión**: enviar un flujo a un grupo suscrito.
+@@ I.9
+# Más normas técnicas
+- **Catálogo de Estándares**: enumera los formatos admitidos. **Interoperabilidad semántica**: que los datos signifiquen lo mismo para todos.
+@@ appsec
+# Secretos y catálogos
+- Si una clave se sube por error a un repositorio, hay que **revocarla y emitir otra**: borrarla no basta, porque sigue en el historial. **CWE**: clasifica tipos de debilidad. **CVE**: identifica una vulnerabilidad concreta. **CVSS**: puntúa su gravedad.
+@@ infbas
+# Tipos de amenaza
+- **Troyano**: se hace pasar por un programa legítimo. ***Spyware***: recopila información sin permiso. ***Adware***: muestra publicidad no deseada. ***Rootkit***: oculta la presencia de un intruso.
+- ***Phishing***: suplanta a una entidad por correo para robar datos. ***Vishing***: lo mismo, por voz. ***Smishing***: por SMS.
+@@ chain
+# Hyperledger Fabric
+- Un **canal** separa los datos entre grupos de participantes de la misma red.
+@@ cibernac
+# Vacunas
+- **microCLAUDIA** (CCN): protege los equipos frente a código dañino mediante vacunas.
+@@ access
+# Tipos de consulta
+- **De selección**: muestra registros sin modificarlos. **De acción**: los cambia (crear tabla, anexar, actualizar o eliminar).
+@@ bpmn
+# Tareas
+- **Tarea de usuario**: la hace una persona con ayuda de un sistema. **Subproceso**: agrupa actividades en una sola que puede desplegarse.
+@@ atenc
+# Situaciones de riesgo
+- Ante una **amenaza física**, lo primero es protegerse y avisar a seguridad. Después se comunica al responsable y se deja constancia.
+@@ eco
+# Mercado eléctrico
+- **OMIE**: casa la oferta y la demanda del mercado eléctrico diario. **Red Eléctrica**: opera el sistema.
+@@ win
+# Atajos que se confunden
+- **Windows + R**: cuadro Ejecutar. **Windows + W**: widgets. **Windows + E**: Explorador. **Windows + I**: Configuración. **Windows + L**: bloquear. **Windows + V**: historial del portapapeles.
+@@ word
+# Más opciones
+- Ficha **Inicio**: fuente, párrafo e **interlineado**. **Inspector de documento**: busca datos ocultos e información personal antes de compartir.
+@@ excel
+# Más funciones y errores
+- **PROMEDIO**: media aritmética. `#¿NOMBRE?`: no se reconoce un texto de la fórmula. `#N/D`: no se encuentra el valor buscado. `#¡REF!`: la referencia ya no existe.
+- `=DIAS(fecha_final;fecha_inicial)`: **primero la final**. Con 02/02/2024 en A2 y 11/02/2024 en A3, `=DIAS(A2;A3)` da **−9**.
+@@ II.15
+# Arranque y riesgos positivos
+- ***Kick-off***: reunión de lanzamiento del proyecto. **MVP** o producto mínimo viable: la versión mínima que permite validar una idea.
+- Riesgo **positivo** (oportunidad): se puede **explotar** (asegurar que ocurra), **mejorar**, **compartir** o **aceptar**.
+@@ II.14
+# Quién registra
+- La **OEPM** es la Oficina Española de Patentes y Marcas: patentes, marcas y diseños. Los programas y las obras van al Registro de la Propiedad Intelectual.
+@@ II.16
+# Descripción de archivos
+- **ISAD(G)**: norma internacional general de descripción archivística. **TF-IDF**: pondera la frecuencia de un término en el documento y su rareza en la colección.
+@@ IV.12
+# Pedir un certificado
+- **CSR** (*Certificate Signing Request*): solicitud que se envía a la autoridad de certificación, con la clave pública y los datos del titular. La clave privada **no** se envía.
+@@ II.2
+# Espera activa
+- ***Busy waiting***: comprobar repetidamente una condición mientras se consume CPU. La alternativa es bloquear el proceso hasta que ocurra el suceso.
+@@ II.17
+# Modelos más pequeños
+- **Destilación**: entrenar un modelo pequeño para que imite a uno grande.
+@@ II.3
+# Clausuras
+- ***Closure***: función que recuerda las variables del ámbito donde se creó, aunque se ejecute fuera de él.
+@@ IV.10
+# DSL y fibra
+- **DSLAM**: concentra en la central las líneas DSL. **VDSL2**: recomendación UIT-T **G.993.2**. **FTTN**: fibra hasta un nodo y cobre hasta la casa.
+@@ II.8
+# Difusión de una red
+- La dirección de difusión es la última del bloque: en 192.168.1.0/24, **192.168.1.255**; la de red, la primera, 192.168.1.0.
+@@ I.5
+# Ejes del Pacto de Estado de 2017
+Sus diez ejes son: sensibilización y prevención; respuesta institucional y trabajo en red; asistencia y protección a las víctimas; protección de los menores; **formación** de los distintos agentes; seguimiento estadístico; recomendaciones a otras Administraciones e instituciones; **otras formas de violencia** contra las mujeres; compromiso económico; y seguimiento del pacto.
+El empleo en zonas rurales **no** es uno de ellos.
+@@ II.7
+# Argo CD y Flux
+Los dos aplican GitOps por el modelo *pull* y se ejecutan dentro del clúster. **Argo CD** es una aplicación integrada con panel web. **Flux** es un conjunto de controladores modulares, sin interfaz propia.
+@@ III.12
+# Balanceo ponderado
+En ***Weighted Least Connections*** se elige el servidor con menor cociente **conexiones / peso**. Con A 50/10, B 35/7, C 20/5 y D 2/1, los cocientes son 5, 5, 4 y 2: la petición va a **D**.
+@@ II.13
+# Intrusos en videoconferencias
+En una videoconferencia, la **sala de espera** y la contraseña evitan el ***bombing***, que es la entrada de un intruso.
+@@ pj
+# Detalles de examen
+- Los **veinte vocales** del CGPJ los nombra el Rey por **cinco años** (art. 122.3 CE).
+- La **Sala de lo Penal de la Audiencia Nacional** juzga, entre otros, los delitos cometidos fuera del territorio nacional cuando corresponden a los tribunales españoles.
+@@ ue
+# Presidencia del Tribunal de Justicia
+Los jueces del Tribunal de Justicia eligen entre ellos a su **presidente** por **tres años**, renovables. El mandato de juez es de seis.
+@@ ccaa
+# Seguridad Social
+El Estado tiene competencia exclusiva sobre la **legislación básica y el régimen económico de la Seguridad Social**, aunque las comunidades pueden ejecutar sus servicios (art. 149.1.17.ª CE).
+@@ fpd
+# Regímenes especiales de la Seguridad Social
+Según el artículo 10.2 de la Ley General de la Seguridad Social son especiales los de **autónomos**, trabajadores del **mar**, **funcionarios** civiles y militares, y **estudiantes**. El de **empleados de hogar no** es un régimen especial: es un **sistema especial** dentro del Régimen General.
+@@ fp
+# Principios al cubrir puestos
+- La provisión de puestos sigue los principios de **igualdad, mérito, capacidad y publicidad** (art. 78 del TREBEP).
+- Los puestos de **personal directivo público profesional** se cubren **en todo caso** por **libre designación** y no admiten cobertura provisional (Orden TDF/379/2024).
+@@ age
+# Principios de organización
+La AGE combina la **división funcional** en Departamentos ministeriales con la **gestión territorial integrada** en Delegaciones del Gobierno (art. 55 de la Ley 40/2015).
+@@ infoadm
+# Oficinas de información (RD 208/1996)
+- El **Centro de Información Administrativa** mantiene las bases de datos de la AGE y sostiene un servicio de información **sobre todo telefónico** (art. 6).
+- Para crear un **portal de internet** en la AGE hace falta informe previo **favorable** de la **Comisión Ministerial de Administración Digital** de ese ministerio (art. 6 del RD 203/2021).
+- En los **servicios centrales** hay dos tipos de oficinas: las **centrales**, en la sede de cada ministerio, y las **especializadas o sectoriales**, en organismos y centros que lo justifiquen (art. 8).
+- En el **territorio** ocurre lo mismo: son **centrales** las de las Delegaciones del Gobierno, y **sectoriales** las de los servicios provinciales de los ministerios (art. 9). Las centrales coordinan a las demás.
+- La información **general** se da a cualquiera, sin acreditar legitimación. La **particular**, solo a los interesados o a sus representantes. Orientar **no** incluye interpretar las normas.
+@@ explo
+# Columnas y programas
+- En la vista **Detalles** del Explorador se pueden **agregar columnas** con el botón derecho sobre los encabezados.
+- **Visual Studio** no viene con Windows: hay que instalarlo. Sí vienen Bloc de notas, Paint o la Calculadora.
+@@ I.4
+# Principios y registro de compatibilidades
+- Provisión de puestos: **igualdad, mérito, capacidad y publicidad** (art. 78 del TREBEP). El «conocimiento» no figura entre ellos.
+- Las **compatibilidades** autorizadas se inscriben en los **registros de personal** (art. 18 de la Ley 53/1984).
+@@ I.5
+# Infracciones de la Ley 4/2023
+Obstruir o negarse a la actuación de la **inspección** es infracción **grave** (art. 79).
+@@ I.6
+# Zonas del chip del DNI
+- **Zona pública**: accesible sin PIN. **Zona privada**: con PIN, contiene los certificados de firma. **Zona de seguridad**: accesible para el ciudadano en los puntos de actualización, con los datos de filiación, la imagen de la **fotografía** y la de la firma manuscrita.
+- España Digital 2026 cita entre sus prioridades cuánticas la **sensórica y la metrología**.
+@@ I.7
+# Delegado de protección de datos: plazo
+Su designación, nombramiento o cese se comunica a la autoridad de control en **diez días** (art. 34 de la LO 3/2018).
+@@ I.10
+# Otros servicios comunes
+- **CIRCABC**: espacio de trabajo colaborativo de origen europeo para compartir documentos por grupos.
+- **CoFFEE-MRR**: aplicación común para gestionar los fondos del Mecanismo de Recuperación y Resiliencia.
+@@ I.9
+# Servicios sobre fondos y trabajo en grupo
+- **CoFFEE-MRR**: gestión de los fondos del Mecanismo de Recuperación y Resiliencia. **CIRCABC**: trabajo colaborativo con documentos.
+@@ II.1
+# HDMI
+**HDMI 2.1** llega a **48 Gbps**; HDMI 2.0, a 18 Gbps.
+@@ III.5
+# Reglas del CSV
+Según la RFC 4180, cada registro termina en **CRLF** y los campos con comas, comillas o saltos de línea van entre **comillas dobles**.
+@@ II.13
+# Bases de vulnerabilidades
+**NVD** es la base de datos nacional de vulnerabilidades de Estados Unidos (NIST). Parte de los identificadores **CVE** y añade la puntuación **CVSS**.
+@@ III.11
+# Registro y métodos asíncronos
+- `LogInformation` escribe una traza de nivel información; `LogWarning` y `LogError`, de aviso y de error.
+- Un método asíncrono se declara `async Task`, o `async Task<T>` si devuelve un valor. `async void` se reserva para manejadores de eventos.
+@@ II.2
+# Android por dentro y capas de fabricante
+- **HAL de Hostapd**: la usa Android para el punto de acceso Wi-Fi (compartir conexión). La del **suplicante** sirve para conectarse como cliente.
+- Capas de personalización: **One UI** (Samsung), **HyperOS**, antes MIUI (Xiaomi). PenPoint OS no lo es.
+@@ II.5
+# Funciones y procedimientos que se preguntan
+- `INSTR(cadena, texto)` (Oracle) devuelve la **posición** donde empieza el texto, contando desde 1; 0 si no está.
+- En SQL Server, los procedimientos almacenados son **definidos por el usuario, temporales, de sistema y extendidos**.
+@@ III.9 III.13
+# Tipos de acoplamiento
+De mejor a peor: **datos**, **estampado** (se pasa una estructura), **control**, **externo**, **común** (varios módulos comparten datos **globales**) y **contenido** (uno modifica el interior de otro).
+@@ III.14
+# Otra herramienta de accesibilidad
+**QualWeb** evalúa automáticamente páginas según las WCAG, igual que WAVE, axe o TAW.
+@@ lcsp
+# Programas de ordenador y acuerdo marco
+- Comprar o alquilar programas, y ceder su **derecho de uso en cualquier modalidad** (también en la nube), es contrato de **suministro**. Los programas **a medida** son contrato de **servicios** (art. 16.3 b).
+- Los contratos se perfeccionan con la **formalización**; los **basados en un acuerdo marco**, con la **adjudicación** (art. 36).
+@@ pge
+# Un código presupuestario por dentro
+En **15.01.923M.227.99**: 15 es la sección; 01, el servicio; **923M, el programa**; 227, el concepto; y 99, el subconcepto. Es decir: quién gasta, para qué y en qué.
+@@ conserv
+# Recuperación: modelos
+**Booleano**: el documento cumple o no. **Vectorial**: documentos y consultas son vectores y se ordenan por parecido, así que admite coincidencias **parciales**. **Probabilístico**: estima la probabilidad de que sea relevante, con el teorema de Bayes.
+@@ img
+# Detalles de imagen y texto
+- **Marca de agua digital**: información oculta o visible incrustada en el archivo para probar su origen. ***Kerning***: ajuste del espacio entre letras; si se solapan, dificulta el reconocimiento.
+@@ IV.16
+# Audio y emisión
+- **MP3** (MPEG-1 capa III): compresión **con pérdidas** que descarta lo que el oído no percibe. **RTMP**: protocolo clásico de emisión en directo; hoy se usa sobre todo para enviar la señal al servidor.
+@@ IV.12
+# Otros nombres de criptografía
+- **RC5**: cifrado por bloques con tamaño de bloque, clave y número de vueltas **variables**. **ISO/IEC 7816**: tarjetas inteligentes de contacto; la parte 4 trata los mandatos y los archivos.
+- **SET**: protocolo antiguo de pago con tarjeta que separaba los datos del pedido de los del pago (firma dual). Lo sustituyó 3-D Secure.
+@@ mercado
+# Trámites para empresas
+**Emprende en 3**: plataforma para tramitar por Internet el inicio de una actividad con declaración responsable. **CIRCE**: crea empresas con el documento único electrónico (DUE).
+@@ IV.1
+# Más órdenes de examen
+- Red en Linux: `ip route get 10.30.20.30` dice **por dónde** saldrá el tráfico hacia ese destino; `ss -ltn` lista los puertos TCP **en escucha**. `net.ipv4.conf.all.rp_filter=1` activa el filtro de ruta inversa y frena la suplantación de IP.
+- Versión del sistema: `cat /etc/os-release` o, en Red Hat, `cat /etc/redhat-release`.
+- Windows: `net start`, servicios iniciados; `net user`, usuarios locales; `net localgroup administradores`, miembros de ese grupo; `net accounts`, políticas de contraseñas y cuentas.
+@@ IV.2
+# Más órdenes de examen
+- Oracle: `SELECT * FROM V$VERSION` muestra la versión. `CREATE SEQUENCE s START WITH 1 INCREMENT BY 1` crea una secuencia.
+- MySQL: `SELECT user, host FROM mysql.user` lista los usuarios y desde qué equipos pueden entrar.
+@@ III.7
+# JUnit en dos líneas
+`assertEquals(esperado, real)` comprueba que dos valores coinciden; `assertThrows` comprueba que se lanza una excepción. Los métodos de prueba llevan `@Test`.
+@@ IV.4
+# Ver el historial
+`git log` lista las confirmaciones anteriores; `git log --oneline`, una por línea.
+@@ II.13
+# Tipos de IPS
+De red (**NIPS**), inalámbrico (**WIPS**), de equipo (**HIPS**) y de **análisis del comportamiento de la red** (**NBA**), que detecta flujos de tráfico anómalos.
+@@ I.6
+# Plazos del DNI (RD 255/2025)
+- Validez: **dos años** antes de cumplir 5; **cinco**, de los 5 a los 29; **diez**, de los 30 a los 69; y desde los 70, **más de diez**, con fecha escrita en el documento.
+- Los **certificados electrónicos** del DNI valen **dos años**. No los confundas con el máximo de **cinco** que fija la Ley 6/2020 para cualquier certificado cualificado. Los exámenes anteriores a abril de 2025 pueden dar otra respuesta.
+- Es obligatorio desde los **catorce años**. Se puede renovar en los últimos **180 días**. La versión digital tiene los mismos plazos que la física.
+- El **chip** guarda por separado los certificados y, aparte, la foto, los datos personales y dos huellas.
+@@ IV.1
+# Cortafuegos en Linux y Windows
+- `firewall-cmd --zone=public --list-services` muestra los servicios permitidos. Con `--permanent` el cambio sobrevive al reinicio, y `--add-rich-rule` admite reglas detalladas, como permitir un puerto solo desde una red.
+- `netsh advfirewall firewall add rule name="X" dir=in action=allow protocol=TCP localport=8443` abre ese puerto de entrada en Windows.
+@@ II.7
+# Información de Docker
+`docker info` muestra datos generales de la instalación: contenedores, imágenes, controlador de almacenamiento y versión. `docker inspect` da el detalle de un objeto concreto.
+@@ II.1
+# Unidades pequeñas
+Un ***nibble*** son **4 bits**, es decir, una cifra hexadecimal. Un **byte** son 8.
+@@ II.13
+# APT según el CCN
+Una **amenaza persistente avanzada** es un ataque **selectivo** de ciberespionaje o cibersabotaje, sigiloso y prolongado, respaldado por un país u otra organización con recursos.
+@@ IV.8
+# POLAN
+Una **POLAN** (*Passive Optical LAN*) es una red local de fibra óptica **pasiva**: sustituye los conmutadores intermedios por divisores ópticos sin alimentación.
+@@ age
+# Órganos colegiados del Estado y prescripción: detalles que se preguntan
+Convocatoria con **dos días** de antelación como mínimo. Las autoridades y el personal que son **miembros natos** por su cargo **no pueden abstenerse** en las votaciones (art. 19 de la Ley 40/2015).
+Si no hay suplente designado, ejerce la competencia quien designe el **órgano inmediato superior** (art. 13).
+La **prescripción** de una infracción se interrumpe al iniciarse el procedimiento con conocimiento del interesado, y **vuelve a contar** si el expediente se paraliza más de **un mes** por causa ajena a él (art. 30).
+Presencia equilibrada en órganos superiores y directivos: entre el **40 y el 60 %** de cada sexo por ministerio (art. 55 bis).
+@@ conv
+# Informes previos en la AGE
+El informe del **servicio jurídico**, los demás informes preceptivos y la autorización de **Hacienda** se emiten en un máximo de **siete días hábiles**; pasado el plazo, la tramitación continúa, pero deben estar en el expediente **antes de perfeccionar** el convenio (art. 50 de la Ley 40/2015).
+@@ resp
+# Estado legislador: cuántos años se indemnizan
+Solo los daños de los **cinco años anteriores** a la publicación de la sentencia que declara la ley inconstitucional o contraria al Derecho de la Unión, salvo que la sentencia diga otra cosa (art. 34.1 de la Ley 40/2015).
+@@ age
+# Siglas y forma de creación de cada entidad
+Cada entidad lleva su tipo en el nombre, completo o abreviado (Ley 40/2015):
+- **O.A.**: organismo autónomo. **E.P.E.**: entidad pública empresarial. Las agencias llevan **«Agencia Estatal»**, sin sigla.
+- **A.A.I.**: autoridad administrativa independiente. **S.M.E.**: sociedad mercantil estatal. **C**: consorcio.
+- **F.S.P.**: fundación del sector público. **F.C.P.J.**: fondo carente de personalidad jurídica. **M.P.**: medio propio.
+Cómo se crean:
+- Por **ley**: organismos públicos, fundaciones del sector público estatal y fondos. Los fondos se **extinguen** por norma reglamentaria.
+- Por **acuerdo del Consejo de Ministros**: sociedades mercantiles estatales.
+- Por **convenio**: consorcios; si participa la AGE, hace falta además **autorización por ley** y del Consejo de Ministros.
+Los organismos públicos tienen potestades administrativas, pero **no la expropiatoria** (art. 89). El plan de actuación se desarrolla cada año y se revisa a los **tres años** (art. 85).
+# Territorio, cooperación y conflictos: detalles
+Al **Delegado del Gobierno** ausente lo suple el **subdelegado que él designe** y, en su defecto, el de la provincia donde tenga su sede; en comunidades uniprovinciales sin subdelegado, el **secretario general** (art. 72).
+El **secretario general** de un ministerio **no tiene que ser funcionario**: se exige cualificación y experiencia en puestos de responsabilidad, públicos o privados (art. 64).
+La **Conferencia Sectorial** se reúne al menos **una vez al año** o cuando lo pide **un tercio** de sus miembros; se vota por Administración, no por persona (arts. 149 y 151).
+También puede negarse la colaboración si la información pedida es **confidencial o reservada**; la negativa se motiva (art. 141).
+Conflicto de atribuciones dentro de un ministerio: lo resuelve el **superior jerárquico común** en **diez días**, sin recurso (disposición adicional 11.ª).
+@@ fpd
+# Representación y vacaciones: las cifras completas
+**Juntas de Personal**, representantes según funcionarios (art. 39 del TREBEP):
+- De 50 a 100: **5**. De 101 a 250: **9**. De 251 a 500: **13**.
+- De 501 a 750: **17**. De 751 a 1.000: **21**. Desde 1.001: dos más por cada 1.000 o fracción, con un máximo de **75**.
+**Crédito horario** mensual de cada representante (art. 41):
+- Hasta 100 funcionarios: **15 horas**. De 101 a 250: **20**. De 251 a 500: **30**. De 501 a 750: **35**. Desde 751: **40**.
+El reglamento de la Junta se aprueba por **dos tercios** de sus miembros. En una mesa de negociación, ninguna parte puede superar los **quince** miembros.
+Pueden convocar una **reunión** los sindicatos, los delegados, las juntas, los comités de empresa o el **40 %** del colectivo convocado (art. 46).
+Las **vacaciones no se cambian por dinero**. Solo se compensan si la relación termina por causas ajenas a la voluntad del funcionario (art. 50.3).
+Si las impide un permiso por nacimiento, una incapacidad temporal o un riesgo en el embarazo o la lactancia, se disfrutan después, sin pasar de **dieciocho meses** desde el final del año en que se originaron (art. 50.2).
+Quien cumple una **suspensión provisional** cobra las retribuciones básicas; si no acaba en sanción, se le devuelve la diferencia (art. 98).
+@@ docreg
+# Relación electrónica: reglas del RD 203/2021
+Quien no está obligado puede **optar** por lo electrónico, o dejar de hacerlo, en cualquier momento. Surte efecto desde el **quinto día hábil** siguiente a que el órgano tenga constancia (art. 3.2).
+Si un obligado presenta en papel, se le requiere para corregirlo en **diez días**. En una solicitud, la fecha que cuenta es la de la **subsanación** (art. 14).
+**Notificaciones** (arts. 42 y 43):
+- Las del Estado van **siempre** a la Dirección Electrónica Habilitada única; la sede es complementaria.
+- Si la notificación está en los dos sitios, vale el acceso o el rechazo que ocurra **primero**.
+- La primera se hace **en papel** cuando el procedimiento es de oficio, el destinatario está obligado y no hay datos electrónicos de contacto.
+- Quien sucede a un interesado lo comunica en **quince días hábiles**.
+Las oficinas de asistencia en materia de registros son **órganos administrativos** (art. 40).
+El registro de apoderamientos **no es público**: solo lo consultan quien da el poder y quien lo recibe (art. 33).
+
+@@ lcsp
+# Cifras y plazos que faltaban
+**Duración** (art. 29):
+- Suministros y servicios sucesivos: **5 años** con prórrogas. Más, si hay que recuperar inversiones.
+- Mantenimiento comprado junto con el bien y que solo puede dar el fabricante: hasta la **vida útil** del producto.
+- Concesiones: **40 años** si hay obras y explotación, **25** en servicios y **10** en servicios sanitarios.
+- Prórroga extraordinaria, si el contrato nuevo se retrasa por hechos imprevisibles: hasta **9 meses**. El anuncio debió publicarse al menos **3 meses** antes del fin.
+**De la oferta a la firma** (arts. 150 y 153):
+- La mejor oferta aporta documentos y garantía en **10 días hábiles**. Si no lo hace, penalidad del **3 %** del presupuesto base y se pasa al siguiente.
+- Se adjudica en los **5 días hábiles** posteriores.
+- Con recurso especial posible: esperar **15 días hábiles** y firmar en los 5 días siguientes al requerimiento. Sin él: firmar en **15 días hábiles** como máximo.
+- No se puede declarar desierta una licitación si hay alguna oferta admisible.
+**Modificar sin previsión en el pliego** (art. 205):
+- Prestaciones adicionales o circunstancias imprevisibles: hasta el **50 %** del precio inicial, sumando las anteriores.
+- Cambio no sustancial: no puede pasar del **15 %** en obras ni del **10 %** en el resto.
+**Comité de expertos** (art. 146): al menos **tres** miembros, ajenos al órgano que propone el contrato.
+**Mejoras** (art. 145.7): si las valora un comité de expertos u organismo técnico, pesan como máximo el **2,5 %**.
+**Revisión de precios** (art. 103): solo en obras, armamento, energía o contratos con recuperación de inversión de **5 años** o más. También si materias primas, bienes intermedios y energía superan el **20 %** del presupuesto. Empieza tras ejecutar el **20 %** y pasar **un año**.
+**Cesión** (art. 214): autorización en **dos meses**, con silencio **positivo**, y escritura pública.
+**Colusión** (art. 150.1): en contratos armonizados, los indicios se envían a la autoridad de competencia, que informa en **20 días hábiles**. La licitación se suspende mientras tanto.
+**Recurso especial**: no cabe en la tramitación de emergencia. Tampoco, en general, contra los pliegos si ya presentaste oferta.
+**Menor pagado por caja fija** de hasta **5.000 euros**: no necesita el informe de necesidad.
+**Aplicaciones informáticas** (art. 308.3): el precio puede fijarse por componentes, con unidades de actividad o de tiempo, y las funciones se concretan durante la ejecución dentro de un marco inicial. Así caben los métodos ágiles.
+
+@@ ecom
+# LSSI: detalles que se preguntan
+Prestar servicios de la sociedad de la información **no exige autorización previa** (art. 6).
+**Confirmar un pedido** (art. 28): acuse de recibo en **24 horas** o confirmación por un medio equivalente en cuanto acaba la compra. No hace falta entre empresas que lo pacten ni si el contrato se hizo solo por correo electrónico.
+**Dónde se celebra el contrato** (art. 29): con un consumidor, en su **residencia habitual**. Entre empresas, si no pactan otra cosa, donde esté el **prestador**.
+El contrato electrónico vale en juicio como **prueba documental** (art. 24). Estas reglas no se aplican a los contratos de **familia y sucesiones**.
+**Multas** (art. 39): leves, hasta **30.000 euros**; graves, de 30.001 a **150.000**; muy graves, de 150.001 a **600.000**. Prescriben a los **seis meses**, **dos** y **tres años**.
+La **AEPD** sanciona las infracciones de correo comercial y cookies. El resto, el ministerio de transformación digital.
+Dominios **.es**: los gestiona **Red.es** y se asignan al **primer solicitante** con derecho a ello.
+
+@@ pge
+# La Ley General Presupuestaria, en los detalles
+**Quién autoriza cada modificación** (arts. 61 a 63):
+- **Gobierno**: transferencias entre **secciones** por reorganización administrativa y créditos extraordinarios o suplementos con cargo al **Fondo de Contingencia**.
+- **Ministro de Hacienda**: **ampliaciones**, **incorporaciones**, generaciones por venta de inmovilizado y las transferencias que no puede acordar cada ministerio.
+- **Cada ministro**: transferencias dentro de un programa o entre programas de un mismo **servicio**, sin tocar gastos de personal.
+- **Ley de las Cortes**: extraordinarios y suplementos que se financian con **baja en otros créditos**, los de operaciones financieras y los de obligaciones de años anteriores sin crédito anulado. Antes informa la Dirección General de Presupuestos y dictamina el **Consejo de Estado**.
+**Transferencias prohibidas** (art. 52): de operaciones **financieras** al resto, y de **capital a corrientes**. Al revés sí se puede: de personal a inversiones, por ejemplo. Los límites no rigen en reorganizaciones administrativas ni en traspasos a comunidades autónomas.
+**Qué se incorpora al año siguiente** (art. 58): lo que diga una ley, las generaciones por aportaciones conjuntas o ingresos afectados, y los créditos extraordinarios y suplementos concedidos por norma con rango de ley en el **último mes**.
+**Plurianuales** (art. 47): la ejecución debe empezar en el propio año. Los límites tampoco se aplican a la carga de la **deuda**. La **tramitación anticipada** permite incluso formalizar un contrato que empezará el año siguiente.
+**Sin fiscalización previa** (art. 151): contratos **menores**, gastos periódicos ya fiscalizados al inicio, menores de **5.000 euros** por caja fija, procesos electorales, subvenciones **nominativas**, bases de datos y suscripciones no armonizadas, y contratación de **emergencia**.
+**Discrepancias** (art. 155): si el reparo es de una intervención delegada, resuelve la **IGAE**; si lo pone o lo confirma la IGAE, el **Consejo de Ministros**.
+@@ recursos
+# La jurisdicción contenciosa por dentro
+**Plazos para recurrir** (art. 46 de la Ley 29/1998):
+- Acto expreso o reglamento: **dos meses**. Acto presunto: **seis**, con el matiz ya visto del Tribunal Constitucional.
+- **Inactividad** (art. 29): se reclama la prestación; si pasan **tres meses** sin cumplirla, dos meses para recurrir. Si lo que falta es ejecutar un **acto firme**, se espera **un mes** y va por el procedimiento abreviado.
+- **Lesividad**: dos meses desde el día siguiente a la declaración.
+- **Entre Administraciones** no hay recurso administrativo: requerimiento previo **potestativo** en dos meses, que se entiende rechazado si no se contesta en **uno** (art. 44).
+- **Derechos fundamentales**: **diez días**, y agosto **sí** cuenta (arts. 115 y 128).
+**Qué órgano conoce**:
+- **Tribunal Supremo**: Consejo de Ministros, Comisiones Delegadas y Consejo General del Poder Judicial.
+- **Audiencia Nacional**: ministros y secretarios de Estado, en general; en personal, solo el **nacimiento o la extinción** de la relación de los funcionarios de carrera. También el tribunal central de recursos contractuales.
+- **Juzgados Centrales** (hoy, sección del Tribunal Central de Instancia): el resto de asuntos de personal de ministros y secretarios de Estado, organismos públicos estatales y responsabilidad patrimonial de hasta **30.050 euros**.
+**Abogado**, siempre; **procurador**, obligatorio solo ante órganos colegiados. Un funcionario puede acudir **por sí mismo** en asuntos de personal que no supongan su separación (art. 23).
+**Apelación** (art. 81): no cabe si la cuantía no supera **30.000 euros**, pero sí siempre en derechos fundamentales y en litigios entre Administraciones.
+**Medida cautelar** (art. 130): se concede si ejecutar el acto haría **perder su finalidad** al recurso, tras ponderar los intereses. **Ejecución**: si en **dos meses** desde la comunicación no se cumple la sentencia firme, se puede pedir la ejecución forzosa (art. 104).
+@@ cibernac
+# NIS en España: RDL 12/2018 y RD 43/2021
+**A quién se aplica**: a los **operadores de servicios esenciales** de los sectores de la Ley 8/2011 y a los **proveedores de servicios digitales**, que son tres: **mercados en línea, buscadores y nube**. Quedan fuera las microempresas y pequeñas empresas digitales, y los operadores de telecomunicaciones o de servicios de confianza que no sean críticos.
+**Autoridades competentes** (art. 9):
+- Operadores **críticos**: Secretaría de Estado de Seguridad, por medio del **CNPIC**.
+- Esenciales no críticos: la autoridad de cada **sector**.
+- Servicios digitales: la secretaría de Estado de digitalización.
+- Entidades de la **Ley 40/2015** que no sean operadores críticos: Ministerio de Defensa, por medio del **CCN**.
+**CSIRT de referencia** (art. 11): **CCN-CERT** para el sector público, **INCIBE-CERT** para el resto (junto con el CNPIC si el operador es crítico) y **ESPDEF-CERT** como apoyo en lo que afecta a la Defensa. En casos de especial gravedad coordina el **CCN-CERT**.
+**Punto de contacto único** con la Unión: el Consejo de Seguridad Nacional, a través del **Departamento de Seguridad Nacional**.
+**Obligaciones del operador esencial**: nombrar **responsable de la seguridad de la información** en **tres meses**; enviar la **Declaración de Aplicabilidad** en **seis** y revisarla cada **tres años**; notificar los incidentes de nivel **alto, muy alto o crítico**, por peligrosidad o por impacto.
+**Plazos para notificar** (anexo del RD 43/2021). La inicial es **inmediata** en los tres niveles. Las demás se cuentan desde ella:
+- **Crítico**: intermedia en **24/48 horas**, final en **20 días**.
+- **Muy alto**: intermedia en **72 horas**, final en **40 días**.
+- **Alto**: solo la inicial obligatoria.
+**Peligrosidad**: crítica, la **APT**. Muy alta: distribución o configuración de código dañino, robo, sabotaje e interrupciones. Alta: sistema infectado, denegación de servicio, *phishing*, pérdida de datos. Baja: *spam*, escaneo y *sniffing*.
+**Multas**: leves, amonestación o hasta **100.000 euros**; graves, de 100.001 a **500.000**; muy graves, de 500.001 a **1.000.000**. A una Administración no se la multa: se le ordenan medidas. Notificar **no aumenta** la responsabilidad de quien notifica.
+@@ telecom
+# Detalles de la Ley 11/2022 que se preguntan
+**Títulos para usar el espectro** (art. 88):
+- **Uso común**: ninguno.
+- **Autorización general**: uso especial a través de redes públicas de operadores; basta notificar.
+- **Autorización individual**: radioaficionados y uso privativo para **autoprestación**.
+- **Afectación**: lo mismo, si es una **Administración**.
+- **Concesión**: los demás usos privativos; hay que ser operador.
+Se otorgan en **seis semanas**, salvo licitación. Las concesiones con número limitado duran entre **20 y 40 años**, prórrogas incluidas.
+**Contratos** (art. 67): vigencia máxima de **24 meses**, con **resumen** gratuito antes de firmar. Si se prorrogan, el usuario puede irse cuando quiera con un preaviso máximo de **un mes** y sin coste. Si el operador cambia las condiciones, avisa con **un mes** y el usuario puede resolver gratis. Al irse antes de tiempo con derecho a ello, solo se paga el **terminal subvencionado** que se quede.
+**Portabilidad** (art. 70): **un día hábil** desde la fecha acordada; la dirige el operador **receptor**. Tras dar de baja el contrato, se conserva el derecho al número durante al menos **un mes**.
+**Servicio universal** (arts. 37 y 42): banda ancha y voz en ubicación fija. La **CNMC** calcula el coste neto y gestiona el **Fondo nacional**.
+**Reclamaciones** (art. 78): procedimiento gratuito ante el **Ministerio**, obligatorio para el operador. También Junta Arbitral de Consumo, pero no las dos a la vez.
+
+@@ conv
+# Cifras de la Ley General de Subvenciones
+**Quién concede** (art. 10): ministros, secretarios de Estado y presidentes o directores de organismos. Por encima de **12 millones de euros** hace falta autorización previa del **Consejo de Ministros**, que no equivale a aprobar el gasto.
+**No son subvenciones** (art. 2): prestaciones de la Seguridad Social, clases pasivas, FOGASA, beneficios **fiscales** y de cotización, crédito oficial (salvo que se subvencionen los intereses) y ayudas de emergencia social.
+**Justificar** (art. 30): si las bases no dicen otra cosa, en **tres meses** desde que acaba el plazo para realizar la actividad.
+**Reintegro**:
+- Interés de demora: el **interés legal más un 25 %**, desde el **pago** de la ayuda (arts. 37 y 38).
+- Se inicia siempre **de oficio**. Plazo para resolver: **doce meses**; si se supera, **caduca**. La resolución agota la vía administrativa (art. 42).
+- También hay que devolver lo que supere el **coste** de la actividad, sumadas todas las ayudas.
+**Multas** (arts. 61 a 63):
+- **Leves**: de **75 a 900 euros**; en algunos casos, como no llevar contabilidad, de 150 a 6.000.
+- **Graves**: del **tanto al doble** de lo obtenido o no justificado. Ejemplos: no comunicar otras ayudas o no justificar en plazo.
+- **Muy graves**: del **doble al triple**. Ejemplos: falsear condiciones o no aplicar el dinero al fin previsto.
+Si el perjuicio pasa de **30.000 euros** y hubo **obstrucción** al control o medios **fraudulentos**, puede añadirse la pérdida de ayudas y la prohibición de contratar: hasta **tres años** en las graves (si además el perjuicio supera el **50 %** de la ayuda) y **cinco** en las muy graves.
+
+@@ pge
+# La Ley de Estabilidad, en cifras
+La **LO 2/2012** desarrolla el artículo 135 de la Constitución y se aplica a todas las Administraciones.
+- **Estabilidad** (arts. 3 y 11): equilibrio o superávit **estructural**. Solo el Estado y las comunidades pueden tener déficit estructural excepcional, por catástrofe natural, recesión grave o emergencia extraordinaria, apreciada por la **mayoría absoluta del Congreso**. Con reformas estructurales de largo plazo se admite hasta un **0,4 % del PIB** en el conjunto.
+- **Entidades locales**: siempre equilibrio o superávit.
+- **Regla de gasto** (art. 12): el gasto computable no crece más que la tasa de referencia del **PIB a medio plazo**. No cuentan, entre otros, los intereses de la deuda. Lo que se ingrese por encima de lo previsto va íntegro a reducir deuda.
+- **Límite de deuda** (art. 13): **60 % del PIB**, repartido en **44 %** Administración central, **13 %** comunidades y **3 %** entidades locales. Desde el **95 %** de su límite, una Administración solo puede hacer operaciones de tesorería.
+- **Objetivos** (art. 15): los fija el Consejo de Ministros en el **primer semestre**, para los **tres ejercicios** siguientes. Los votan Congreso y Senado; si el Senado los rechaza, el Congreso puede ratificarlos por **mayoría simple**. Si no salen adelante, el Gobierno presenta otros en **un mes**.
+- **Si se incumple** (art. 21): **plan económico-financiero** para volver a cumplir en el año en curso y el siguiente. El **plan de reequilibrio** es otro: se usa en las situaciones excepcionales.
+- **Superávit** (art. 32): reduce deuda; en la Seguridad Social va antes al **Fondo de Reserva**.
+
+@@ cibernac
+# Seguridad Nacional e infraestructuras críticas
+**Ley 36/2015, de Seguridad Nacional**
+- **Componentes fundamentales** (art. 9): Defensa Nacional, Seguridad Pública y Acción Exterior. La **ciberseguridad** no es un componente, sino un **ámbito de especial interés** (art. 10).
+- **Estrategia de Seguridad Nacional** (arts. 4 y 14): la propone el Presidente, la aprueba el **Consejo de Ministros** por real decreto y se revisa cada **cinco años** o antes si hace falta. Se presenta a las Cortes, en una **Comisión Mixta** Congreso-Senado.
+- **Consejo de Seguridad Nacional** (arts. 17 y 21): lo preside el Presidente del Gobierno, o el **Rey** cuando asiste. Informa al Rey al menos **una vez al año**. El **Departamento de Seguridad Nacional** es su secretaría técnica.
+- **Situación de interés para la Seguridad Nacional** (arts. 23 y 24): la declara el **Presidente del Gobierno** por real decreto y se informa de inmediato al **Congreso**. Usa poderes ordinarios y **nunca suspende derechos fundamentales**. No es un estado de alarma.
+**Ley 8/2011, de infraestructuras críticas**
+- **Estratégica**: sobre ella descansa un servicio esencial. **Crítica**: además es indispensable y **no tiene alternativa** (art. 2). **Crítica europea**: su fallo afectaría gravemente al menos a **dos Estados**.
+- Responsable del sistema: la **Secretaría de Estado de Seguridad**, del Ministerio del Interior, que también lleva el Catálogo Nacional. La asiste el **CNPIC**. La **Comisión Nacional** designa a los operadores críticos, a propuesta del Grupo de Trabajo Interdepartamental.
+- **Cinco planes** (art. 14), con quién los hace:
+- Plan Nacional: Secretaría de Estado de Seguridad.
+- Planes Estratégicos Sectoriales: los elabora el Grupo de Trabajo y los aprueba la Comisión.
+- Plan de Seguridad del Operador: el operador, con su política general.
+- Plan de Protección Específico: el operador, **uno por cada infraestructura crítica**.
+- Plan de Apoyo Operativo: el **cuerpo policial** competente.
+- El operador nombra un **Responsable de Seguridad y Enlace**, con habilitación de director de seguridad, y un **Delegado de Seguridad** por cada infraestructura crítica (arts. 13 y 16).
+
+@@ calid
+# El Real Decreto 951/2005, en los detalles
+- **Se aplica** a la AGE, sus organismos autónomos y las entidades gestoras y servicios comunes de la Seguridad Social (art. 4). Los **premios**, en cambio, están abiertos a todas las administraciones (art. 24).
+- **Carta de servicios**: la elabora el titular del órgano, la aprueba el **Subsecretario** con informe favorable previo y se actualiza al menos cada **tres años**. Si la medida de subsanación es económica, necesita informe favorable de Hacienda (arts. 9 a 11).
+- **Quejas y sugerencias**: respuesta en **20 días hábiles**. El plazo puede suspenderse si se piden aclaraciones, que se dan en **10 días hábiles**. Sin respuesta, se acude a la **Inspección General de Servicios** del departamento (art. 16).
+- **Evaluación** en dos niveles: **autoevaluación** de la propia organización y **evaluación externa** de la Inspección General de Servicios (art. 20).
+- **Reconocimiento** en dos vías: certificación con **sello** de excelencia y **premios** a la calidad e innovación (arts. 22 a 24).
+
+@@ telecom
+# La CNMC, en los detalles
+- El candidato comparece ante el Congreso, que puede **vetarlo** por **mayoría absoluta** en **un mes**. Si calla, se entiende aceptado (art. 15 de la Ley 3/2013).
+- El Consejo se renueva **parcialmente cada dos años**.
+- Cada sala tiene **cinco miembros**. La de Competencia la preside el Presidente de la CNMC; la de Supervisión Regulatoria, el Vicepresidente (art. 18).
+
+@@ ue
+# Dos matices que se preguntan
+- **Cuestión prejudicial**: desde el **1 de octubre de 2024** también la resuelve el **Tribunal General** en materias concretas: IVA, impuestos especiales, aduanas, clasificación arancelaria, compensación a pasajeros y derechos de emisión. Siempre se presenta ante el Tribunal de Justicia, que decide si la traslada.
+- **Tarjeta amarilla y naranja**: con un **tercio** de los votos de los parlamentos nacionales se reexamina el proyecto (un **cuarto** en el espacio de libertad, seguridad y justicia). Con **mayoría simple**, en el procedimiento ordinario, hay además un trámite reforzado que puede acabar en rechazo.
+
+@@ fpd
+# Incompatibilidades y disciplina, en los detalles
+**Ley 53/1984, de incompatibilidades**
+- **Segundo puesto público**: solo en docencia, sanidad, investigación, cargos electivos o por interés público fijado en real decreto. En la universidad, como profesor **asociado** o **sustituto** a tiempo parcial (arts. 3 a 6).
+- **Tope de ingresos** con dos puestos públicos: ni más que un **Director General**, ni más que el puesto principal con un aumento del **30 %** en el grupo A, 35 en el B, 40 en el C, 45 en el D y 50 en el E (art. 7). Usa los grupos antiguos.
+- **Actividad privada**: exige reconocimiento previo, que se resuelve en **dos meses** y **decae al cambiar de puesto** (art. 14).
+- **Siempre prohibido** (art. 12): asuntos en los que se interviene o se ha intervenido en los **dos últimos años**; cargos en empresas contratistas de la Administración; más del **10 %** de su capital.
+- **Nuevo puesto incompatible**: se elige durante el plazo de toma de posesión. Si no se dice nada, se entiende elegido el **nuevo** y se pasa a excedencia voluntaria en el anterior (art. 10).
+- **Libre, sin pedir nada** (art. 19): patrimonio propio, tribunales de selección, creación literaria o técnica, congresos ocasionales y cursos en centros oficiales de formación de funcionarios hasta **75 horas al año**.
+**RD 33/1986, régimen disciplinario en la AGE**
+- **Grave**: incumplir la jornada sin justificación un mínimo de **diez horas al mes**; tercera falta de asistencia en tres meses, con las dos anteriores ya sancionadas; burlar el control horario (art. 7).
+- **Leve**: faltar **un día** sin justificar, incorrección o descuido (art. 8).
+- **Suspensión**: de **tres a seis años** si la falta es muy grave; hasta **tres** si es grave (art. 16).
+- **Plazos del expediente**: pliego de cargos en **un mes**, **diez días** para contestar, un mes de prueba, diez días de vista y otros diez para alegar a la propuesta (arts. 35 a 43).
+- **Quién sanciona**: la separación del servicio, el **Ministro** (art. 61 de la Ley 40/2015); las demás sanciones por faltas graves o muy graves del personal del Departamento, el **Subsecretario** (art. 63). El art. 47 del reglamento de 1986 atribuía la separación al Consejo de Ministros: es anterior a la ley y ya no se aplica en ese punto.
+- **Cuidado con la prescripción**: el reglamento habla de seis años, dos años y un mes, pero se aplica el **TREBEP**, posterior y de rango superior: faltas muy graves, tres años; graves, dos; leves, **seis meses**.
+
+@@ direc
+# Altos cargos e informantes, en cifras
+**Ley 3/2015, del alto cargo**
+- **Idoneidad**: honorabilidad, formación y experiencia. Se acredita con **declaración responsable** (art. 2).
+- **Tras el cese**: durante **dos años** no puede trabajar en empresas afectadas por decisiones en las que participó. Si dirigía un organismo regulador, en ninguna de las supervisadas (art. 15).
+- **Declaraciones** de actividades y de bienes: en **tres meses** desde la toma de posesión y desde el cese (arts. 16 y 17).
+- **Sanción** grave o muy grave: publicación en el BOE y no poder ser alto cargo de **cinco a diez años**. La muy grave añade la **destitución** (art. 26).
+**Ley 2/2023, de protección del informante**
+- **Canal interno obligatorio**: todo el sector público, empresas con **50 o más** trabajadores y partidos, sindicatos y patronales que reciban o gestionen fondos públicos (art. 10).
+- **Plazos** (art. 9): acuse de recibo en **siete días naturales**; respuesta en **tres meses**, ampliables otros tres si es complejo. Se admiten comunicaciones **anónimas**.
+- **Represalias prohibidas**: el acto administrativo que lo sea es **nulo de pleno derecho** (art. 36).
+- **Multas** (art. 65): persona física, hasta **300.000 euros**; persona jurídica, hasta **un millón**.
+- El **canal externo** lo lleva la **Autoridad Independiente de Protección del Informante**.
+
+@@ infoadm
+# El derecho de petición, paso a paso
+Lo regula la **LO 4/2001**. Puede ejercerlo **cualquier persona**, física o jurídica, **sea cual sea su nacionalidad**.
+- Siempre **por escrito**, también electrónico. Las colectivas las firman todos.
+- **Acuse de recibo**: **diez días**. **Subsanación**: **quince días**.
+- **Inadmisión**: motivada y en **45 días hábiles**. Si no llega, se entiende **admitida**.
+- **Respuesta**: **tres meses** desde la presentación (art. 11).
+- No sirve si ya existe un procedimiento específico para lo que se pide.
+- Es un derecho fundamental: cabe el contencioso por el procedimiento especial y, después, el amparo.
+
+@@ ecom
+# La factura al sector público, en plazos
+Ley 25/2013:
+- El proveedor presenta la factura en **treinta días** desde la entrega o el servicio (art. 3).
+- **Obligados a la electrónica** (art. 4): sociedades anónimas y limitadas, entidades extranjeras, sucursales de no residentes, uniones temporales y agrupaciones de interés económico, entre otros. Una **persona física** puede usarla, pero esta ley no la obliga.
+- Una administración puede excluir por reglamento las facturas de **hasta 5.000 euros**.
+- Tras el punto de entrada pasa al **registro contable de facturas**, que depende de la oficina de contabilidad (art. 8).
+- Informe **trimestral** de las facturas con más de **tres meses** sin reconocer la obligación (art. 10).
+- **FACe** recibe facturas a la Administración. **FACeB2B**, las que se cruzan empresas privadas.
+
+@@ fp
+# Reglamentos de ingreso y de situaciones, en cifras
+**RD 364/1995, de ingreso y provisión en la AGE**
+- **Tribunal**: número **impar**, al menos **cinco**, todos funcionarios de carrera con titulación igual o superior. No puede estar quien haya **preparado opositores** en los **cinco años** anteriores (arts. 11 y 13).
+- **Entre ejercicios**: mínimo **72 horas**, máximo **45 días naturales** (art. 16).
+- **Solicitudes**: **veinte días** desde la convocatoria. El reglamento los cuenta naturales; mira siempre lo que diga la tuya.
+- **Lista de admitidos**: en **un mes**, con **diez días hábiles** para subsanar (art. 20).
+- **Toma de posesión tras un concurso**: **tres días hábiles** sin cambio de residencia; **un mes** si lo hay o si es reingreso (art. 48).
+- **Comisión de servicios**: un año, prorrogable otro. Se reserva el puesto y se cobra por el que se desempeña (art. 64).
+**RD 365/1995, de situaciones administrativas**
+- **Servicios especiales**: al terminar, reingreso en **un mes**; si no se pide, excedencia por interés particular (art. 9). Computa para trienios y grado.
+- **Expectativa de destino**: máximo **un año**; después, **excedencia forzosa** (art. 12).
+- **Interés particular**: **cinco años** de servicios inmediatamente anteriores y un mínimo de **dos años** de excedencia. No reserva puesto ni computa (arts. 16 y 19).
+- El reglamento es de 1995: donde el **TREBEP** diga otra cosa, manda el TREBEP.
+
+@@ pj
+# El Tribunal Constitucional, en detalle
+Recuerda que **no forma parte del Poder Judicial**. Datos de su ley, la LO 2/1979:
+- **Presidente**: lo elige el Pleno por votación secreta, para **tres años**, reelegible **una sola vez** (art. 9).
+- **Quórum**: **dos tercios** de los miembros, en Pleno y en Sala (art. 14).
+- Las propuestas de cada órgano incluyen al menos un **40 %** de cada sexo (art. 16).
+- **Requisito**: jurista de reconocida competencia con **más de quince años** de ejercicio.
+- **Cuestión de inconstitucionalidad**: no suspende la **ley**, pero sí el **pleito** en el que se plantea (arts. 30 y 35).
+- Una Sala que quiera apartarse de la doctrina previa lleva el asunto al **Pleno** (art. 13).
+
+@@ fp
+# La reforma de la función pública de la AGE (RDL 6/2023)
+Solo se aplica a la **Administración del Estado**. Desarrolla el TREBEP.
+**Oferta de empleo y acceso**
+- La convocatoria sale el **mismo año natural** que la oferta. Se ejecuta en **dos años** como máximo, y la oposición en **uno**, salvo causa justificada (art. 108).
+- **Promoción interna**: al menos el **30 %** de las plazas de acceso libre. **Discapacidad**: al menos el **10 %**, con un 2 % para discapacidad intelectual.
+- En el concurso-oposición, los méritos solo cuentan si **apruebas la oposición** (art. 114).
+- **Toma de posesión**: **quince días naturales** desde que se publica el nombramiento; **un mes** si cambias de localidad. Interinos y eventuales, al **día siguiente**.
+- **No pueden estar en el tribunal**: altos cargos, cargos políticos, interinos, laborales no fijos ni eventuales (art. 115).
+- **Concurso abierto y permanente**: convocatorias unitarias de Función Pública para cubrir vacantes (art. 111).
+**Evaluación del desempeño**
+- Es **anual** y **obligatoria** para quien está en activo (arts. 116 y 117).
+- Afecta a la retribución variable, la carrera, la provisión de puestos, la continuidad en el puesto y la formación (art. 119).
+- Los **dos primeros años** de cada modelo no tiene consecuencias (art. 120).
+**Carrera horizontal** (art. 122)
+- Voluntaria, con **cuatro tramos** por grupo o subgrupo.
+- **Cinco años** para el primer tramo y **seis** para cada uno de los siguientes. Se paga con el **complemento de carrera**.
+**Personal directivo público profesional** (arts. 123 a 127)
+- Lo son quienes dirigen **subdirecciones generales**. Las subdirecciones adjuntas son puestos **predirectivos**.
+- Hay que ser funcionario de carrera **A1**. Se nombra por **libre designación**, sin cobertura provisional.
+- Solicitudes en **diez días naturales**. Nombramiento de **cinco años** como máximo, **renovable**.
+- El cese se **motiva**. La pérdida de confianza es una causa **excepcional**.
+
+@@ fpd
+# Teletrabajo: dos normas distintas
+**Empleados públicos** (art. 47 bis del TREBEP), funcionarios y laborales:
+- Hace falta **autorización expresa**.
+- Es **voluntario y reversible**, salvo casos excepcionales justificados, y compatible con ir a la oficina.
+- La Administración **da y mantiene los medios** tecnológicos.
+- Mismos derechos y deberes que en presencial.
+**Empresa privada** (Ley 10/2021, de trabajo a distancia):
+- Se aplica si es **regular**: al menos el **30 %** de la jornada en un periodo de **tres meses** (art. 1).
+- Exige un **acuerdo firmado**. Es voluntario para las dos partes y reversible (art. 5).
+- Negarse a teletrabajar **no es causa de despido**.
+- El acuerdo recoge, entre otros puntos, medios, gastos, horario, porcentaje presencial y duración (art. 7).
+
+@@ ccaa
+# El Pleno municipal, en cifras
+Artículo 46 de la Ley 7/1985:
+- **Pleno extraordinario**: lo decide el alcalde o lo pide al menos la **cuarta parte** de los concejales. Cada concejal puede pedir **tres al año** como máximo.
+- Se celebra en **quince días hábiles**. Si el alcalde no convoca, queda convocado solo para el **décimo día hábil** siguiente, a las doce.
+- **Quórum**: un **tercio** de los miembros, nunca menos de **tres**, durante toda la sesión.
+- **Empate**: se vota otra vez y, si sigue, decide el **voto de calidad** del presidente.
+- **A distancia**: solo en situaciones excepcionales, con los miembros en territorio español e identidad acreditada.
+- La **Comisión Especial de Cuentas** existe en **todos** los municipios; la de Sugerencias y Reclamaciones, en los de **gran población** y donde lo acuerde el Pleno o el reglamento orgánico (art. 20).
+@@ mercado
+# Reclamar por la unidad de mercado, paso a paso
+Órganos desde la reforma de 2022: la **Conferencia Sectorial para la Mejora Regulatoria y el Clima de Negocios** sigue la aplicación de la Ley 20/2013 y sustituye al antiguo Consejo para la Unidad de Mercado. La **Secretaría para la Unidad de Mercado** es el órgano técnico que tramita las reclamaciones. Las materias **tributarias** quedan fuera de la ley.
+- **Plazo** (artículo 26): **un mes**; si es una vía de hecho, **veinte días** desde que empezó.
+- **Quién**: cualquier persona física o jurídica, y las organizaciones que representan intereses colectivos.
+- **Cuándo no cabe**: si ya se ha recurrido, si procede el **recurso especial en materia de contratación** o si se aceptó una sanción.
+- **Red de puntos de contacto**: la Secretaría, la CNMC, cada ministerio y la autoridad que designe cada comunidad o ciudad autónoma. Aportan en **cinco días**; la Secretaría informa en **diez**, sin vincular.
+- **Respuesta**: **quince días**. El silencio es **negativo**.
+- **Después**: cinco días para pedir a la **CNMC** que recurra; esta decide en **veinte días** (artículo 27).
+Se consideran **discriminatorios** (artículo 18): exigir domicilio o local en el territorio, haber residido u operado allí un tiempo, estar inscrito en un registro local, que el personal o los socios residan allí, hacer un curso en ese territorio o haber invertido en él.
+@@ calid
+# Evaluación de políticas públicas: quién hace qué
+La Ley 27/2022 se aplica a la **AGE y sus organismos públicos**. El control de la actividad económico-financiera sigue en el **Tribunal de Cuentas** y las revisiones de gasto posteriores, en la **AIReF**.
+- **Evaluación obligatoria**: cada ministerio hace una **previa** y otra **posterior** de las políticas con especial peso presupuestario, económico o social. Si duran **cuatro años o más**, también una **intermedia**.
+- **Informe final**: se publica en **un mes** desde que se recibe, con un resumen en lenguaje claro.
+- **Agencia Estatal de Evaluación de Políticas Públicas**: la ley **autoriza** su creación. Fija metodologías e indicadores, propone el plan estratégico y aprueba los departamentales. Desde el **RDL 43/2026** su adscripción es a la **Secretaría de Estado de Economía y Apoyo a la Empresa**.
+- **Unidad de Coordinación**: un órgano en cada ministerio, enlace con la Agencia.
+@@ fpd
+# Prevención de riesgos: principios y órganos
+**Principios** de la acción preventiva (artículo 15 de la Ley 31/1995), por orden lógico: **evitar** los riesgos; **evaluar** los que no se puedan evitar; combatirlos **en su origen**; adaptar el trabajo a la persona; seguir la evolución técnica; sustituir lo peligroso; **planificar**; anteponer la protección **colectiva** a la individual; y dar instrucciones.
+**Delegados de prevención**: los eligen los representantes del personal **entre ellos mismos**.
+- Hasta **30** trabajadores: el delegado de personal. De **31 a 49**: uno.
+- De **50 a 100**: 2. De **101 a 500**: 3. De **501 a 1.000**: 4.
+- De **1.001 a 2.000**: 5. De **2.001 a 3.000**: 6. De **3.001 a 4.000**: 7. Más de **4.000**: 8.
+**Comité de Seguridad y Salud**: órgano **paritario** en centros de **50 o más** trabajadores. Se reúne cada **trimestre** y siempre que lo pida una de las partes.
+Quedan fuera, por sus particularidades, actividades como policía, seguridad, resguardo aduanero, emergencias de protección civil, Fuerzas Armadas y las militares de la Guardia Civil; la ley inspira su normativa propia.
+@@ fp
+# Reducir la temporalidad: Ley 20/2021
+Objetivo: que la temporalidad estructural quede **por debajo del 8 %**.
+- **Interino por vacante**: máximo **tres años** desde su nombramiento; después la plaza debe cubrirse con funcionario de carrera, salvo que el proceso quede desierto o la convocatoria se publicara dentro de plazo.
+- **Compensación** por incumplir el plazo máximo: **veinte días** de retribuciones fijas por año de servicio, con tope de **doce mensualidades**. No se cobra si el cese es disciplinario o voluntario.
+- **Estabilización**: plazas estructurales ocupadas de forma temporal e ininterrumpida al menos los **tres años anteriores al 31 de diciembre de 2020**. Sistema de concurso-oposición, con un **40 %** para el concurso.
+- **Concurso** excepcional, sin oposición: plazas ocupadas desde antes del **1 de enero de 2016**.
+Los actos o pactos que incumplan los plazos máximos son **nulos de pleno derecho**.
+@@ docreg
+# Archivos de la Administración: clases y acceso
+El **RD 1708/2011** ordena los archivos por el momento de vida del documento.
+- **De oficina o de gestión**: expedientes en trámite o de uso frecuente.
+- **Generales o centrales**: los del ministerio u organismo, cuando el trámite ha terminado.
+- **Intermedio**: el **Archivo General de la Administración**.
+- **Históricos**: conservación permanente; el principal es el **Archivo Histórico Nacional**. En la periferia cumplen ese papel los **Archivos Históricos Provinciales**.
+**Patrimonio Documental** (Ley 16/1985, artículo 49): los documentos públicos de **cualquier época**; los de entidades políticas, sindicales, religiosas, culturales o educativas privadas con más de **40 años**; los de otros particulares con más de **100**.
+Los documentos con datos personales que afecten a la seguridad, el honor o la intimidad se consultan con consentimiento, o pasados **25 años** desde la muerte, si se conoce la fecha, o **50** desde la fecha del documento. La **Comisión Superior Calificadora de Documentos Administrativos** dictamina sobre su utilidad, conservación o eliminación.
+@@ telecom
+# Conservar datos de las comunicaciones: Ley 25/2007
+Los operadores guardan **datos de tráfico y localización**, **nunca el contenido**.
+- **Plazo**: **doce meses** desde la comunicación; por reglamento puede variar entre **seis meses** y **dos años**.
+- **Entrega**: solo con **autorización judicial** previa y a los **agentes facultados**: policía judicial, Vigilancia Aduanera y CNI.
+- **Tiempo de respuesta**: el que diga la resolución; si no lo fija, **siete días naturales**.
+- **Llamadas infructuosas**: se conservan. **No conectadas**: no.
+- **Tarjetas de prepago**: el operador lleva un **libro-registro** con la identidad de quien compra.
+@@ sig
+# Ley 14/2010: cómo se aplica INSPIRE en España
+La **Ley 14/2010** (LISIGE) transpone la Directiva 2007/2/CE. El **Consejo Superior Geográfico** coordina la infraestructura española y es el punto de contacto con la Comisión Europea.
+- **Anexo I**: información geográfica de **referencia** (reúne los anexos I y II de INSPIRE).
+- **Anexo II**: datos temáticos **fundamentales** (anexo III de INSPIRE).
+- **Anexo III**: datos temáticos **generales**.
+Solo alcanza a datos en **formato electrónico**. A las entidades locales les obliga cuando una norma les exige recoger o difundir esos datos.
+@@ ticsoc
+# Medios transversales y contratación TIC (RD 1125/2024)
+- **Medios y servicios transversales**: los declara la **CETIC** a propuesta del Consejo Rector de la Agencia. Su uso es **obligatorio** y **sustituye** a los medios particulares de cada unidad. Antes se llamaban «compartidos».
+- **Catálogo de Medios y Servicios Comunes**: lo elabora la **Agencia Estatal de Administración Digital**.
+- **Informe técnico** sobre la memoria y el pliego de prescripciones técnicas: **cinco días hábiles**, ampliables hasta **quince** por la dirección de la Agencia si el objeto es complejo.
+- **Gasto TIC**: la Agencia informa a la CETIC cada **trimestre**. La CETIC eleva un informe **anual** al Consejo de Ministros.
+@@ telecom
+# Ciberseguridad 5G: obligaciones y plazos
+El **Real Decreto-ley 7/2022** obliga a **operadores**, **suministradores** y **usuarios corporativos** con red 5G privada y derechos de uso del espectro. Lo desarrolla el Esquema Nacional de Seguridad de redes y servicios 5G, **RD 443/2024**.
+- **Análisis de riesgos** del operador: cada **dos años**, y se envía al ministerio.
+- **Elementos críticos**: el **núcleo** de la red, los sistemas de **control y gestión** con sus servicios de apoyo, y la red de acceso en las zonas que se determinen.
+- **Diversificación**: al menos **dos suministradores** distintos en la **red de acceso**. En el núcleo y en la gestión puede haber uno solo. Dos empresas del mismo grupo cuentan como una.
+- **Alto riesgo**: lo declara el **Consejo de Ministros**, con informe del Consejo de Seguridad Nacional y audiencia de **quince días hábiles**. Se miran las garantías técnicas y la exposición a injerencias externas.
+- **Efecto**: sus equipos no pueden estar en elementos críticos ni en estaciones que cubran centrales nucleares, centros de Defensa u otros lugares sensibles. El plazo para sustituirlos nunca baja de **un año**.
+- **Riesgo medio**: el mismo suministrador cuando solo trabaja en redes privadas o en autoprestación.
+- **Ubicación**: los elementos críticos deben estar en **España**, con excepciones si el ministerio puede inspeccionarlos.
+@@ pj
+# Negociar antes de demandar y otros detalles de la justicia
+**Medios adecuados de solución de controversias** (LO 1/2025, artículo 5): en el orden **civil**, como regla general, no se admite la demanda sin haber intentado antes un acuerdo. Sirven la **mediación**, la **conciliación**, la opinión de una persona experta independiente, la oferta vinculante confidencial, la negociación directa entre las partes o sus abogados y el Derecho colaborativo.
+- **No se exige**, entre otros casos, en derechos fundamentales, filiación, apoyos a personas con discapacidad, tutela sumaria de la posesión, juicio cambiario, ejecución ni medidas cautelares previas.
+**Oficina de Justicia en el municipio**: asiste al juez de paz, practica actos de comunicación con los vecinos y colabora con el Registro Civil. Si hay medios técnicos, ofrece también videoconferencias y recoge solicitudes de asistencia jurídica gratuita.
+**Consejo General del Poder Judicial**, detalles que se preguntan:
+- Cada Cámara elige **diez** vocales: **seis** del turno judicial y **cuatro** juristas. Al menos el **40 %** de cada sexo.
+- Un vocal saliente **no** puede repetir en el Consejo siguiente. No puede ser jurista elegido quien en los **cinco años** anteriores haya sido ministro, secretario de Estado, consejero, alcalde, diputado o senador, entre otros.
+- **Presidente**: magistrado del Supremo con requisitos para presidir sala, o jurista con más de **veinticinco años** de ejercicio.
+- **Comisiones**: Permanente, de Calificación, Disciplinaria, de Asuntos Económicos, de Igualdad y de Supervisión y Control de Protección de Datos.
+@@ ecom
+# Accesibilidad de productos y servicios: plazos y excepciones
+El título I de la **Ley 11/2023** se aplica desde el **28 de junio de 2025**.
+- **Transición**: los prestadores pueden seguir usando hasta el **28 de junio de 2030** los productos con los que ya trabajaban. Los contratos anteriores siguen hasta que acaben, con un máximo de **cinco años**.
+- **Terminales de autoservicio** ya instalados: hasta el fin de su vida útil, sin pasar de **diez años** desde que se pusieron en marcha.
+- **Excepciones**: que cumplir obligue a cambiar la **naturaleza básica** del producto o servicio, o que suponga una **carga desproporcionada**. Hay que evaluarlo, documentarlo y guardar el resultado **cinco años**; en los servicios, la evaluación se renueva al menos cada cinco.
+- **Sin excusa económica**: quien recibe financiación ajena para mejorar la accesibilidad no puede alegar carga desproporcionada.
+- **Microempresas**: exentas si prestan **servicios**; si trabajan con **productos**, deben cumplir, aunque con menos papeleo.
+- **Productos**: el fabricante firma la **declaración UE de conformidad** y pone el **marcado CE**.
+@@ age
+# El Consejo de Estado por dentro (LO 3/1980)
+- **Pleno**: Presidente, consejeros **permanentes**, **natos** y **electivos**, y Secretario General, que tiene voz y no voto.
+- **Comisión Permanente**: Presidente, consejeros permanentes y Secretario General.
+- **Comisión de Estudios**: dos consejeros de cada clase, con el Presidente y el Secretario General. Prepara estudios y propuestas legislativas que encarga el Gobierno.
+**Consejeros**:
+- **Permanentes**: tantos como secciones, sin límite de tiempo e **inamovibles**.
+- **Natos**: por el cargo que ocupan, como el Fiscal General o el Gobernador del Banco de España. Los expresidentes del Gobierno lo son con carácter **vitalicio**.
+- **Electivos**: **diez**, por **cuatro años**. Dos deben haber presidido una comunidad autónoma al menos ocho años, y su mandato es de **ocho**.
+- Permanentes y electivos: al menos un **40 %** de cada sexo.
+**Al Pleno** van, por ejemplo, la reforma constitucional, los decretos legislativos y las leyes que desarrollan tratados o derecho europeo. **A la Comisión Permanente**, los reglamentos ejecutivos, la revisión de oficio, los contratos con oposición del contratista y la responsabilidad patrimonial.
+Fórmulas: «**de acuerdo con** el Consejo de Estado» si se sigue el dictamen; «**oído** el Consejo de Estado» si el Gobierno se aparta. Dictamen urgente: **quince días** como máximo.
+Las comunidades **sin órgano consultivo propio** deben pedirle dictamen en los mismos casos que el Estado.
+@@ fpd
+# Viajar por trabajo: indemnizaciones (RD 462/2002)
+Se indemnizan cuatro supuestos: la **comisión de servicio**, el desplazamiento **dentro del municipio**, el **traslado de residencia** y las **asistencias** (tribunales, órganos colegiados, formación). Al personal **laboral** se le aplica su convenio.
+- **Comisión**: cometido especial y ocasional **fuera del municipio** de la residencia oficial. Dura como mucho **un mes** en España y **tres** en el extranjero.
+- **Residencia eventual**: si se prevé pasar de esos límites. Máximo **un año**, prorrogable por otro. La cuantía llega al **80 %** de la dieta entera.
+- **Dieta**: gastos de estancia de cada día, con alojamiento y manutención. **Gastos de viaje**: el transporte.
+- **No da derecho**: la comisión por iniciativa propia ni el trayecto diario de casa al trabajo.
+**Manutención según la hora**:
+- Comisión de un día: el **50 %** si dura al menos cinco horas, empieza antes de las **14:00** y acaba después de las **16:00**.
+- Día de salida: el **100 %** si se sale antes de las 14:00; el **50 %** si se sale entre las 14:00 y las 22:00.
+- Día de regreso: el **50 %** si se vuelve después de las 14:00.
+- Días intermedios: el **100 %**.
+@@ telecom
+# Desplegar redes compartiendo zanjas y conductos (RD 330/2016)
+Sirve para abaratar redes de **alta velocidad**, que aquí significa **30 Mb/s** o más por abonado.
+- **Quién debe compartir**: operadores de gas, electricidad, calefacción, saneamiento y telecomunicaciones; empresas de transporte; y Administraciones con infraestructuras aptas.
+- **Qué se comparte**: tubos, postes, mástiles, torres o conductos. **No** los cables ni la fibra oscura, ni las redes de agua potable.
+- **Acceso**: si en **dos meses** se niega o no hay acuerdo, decide la **CNMC**, en un máximo de cuatro meses.
+- **Información** sobre la infraestructura: dos meses. **Visita al terreno**: un mes.
+- **Obras con dinero público**: hay que atender las peticiones de coordinación si no suponen coste adicional. Sin acuerdo en **un mes**, resuelve la CNMC en dos.
+- **Permisos** para estas obras: plazo máximo de **cuatro meses**.
+No hay obligación de negociar en defensa nacional, seguridad pública o infraestructuras críticas.
+@@ demo
+# Ley de Empleo: quién planifica y a quién se prioriza
+- **Sistema Nacional de Empleo**: el servicio estatal y los servicios de empleo autonómicos.
+- **Conferencia Sectorial de Empleo y Asuntos Laborales**: coordina al Estado y las comunidades; la preside el Ministerio de Trabajo. Acuerda cómo se reparten los fondos.
+- **Planificación**: la **Estrategia Española de Apoyo Activo al Empleo**, de **cuatro años**, y el **Plan Anual**.
+- **Colectivos prioritarios** (artículo 50): jóvenes con baja cualificación, parados de larga duración, personas con discapacidad, mayores de **45 años**, migrantes, víctimas de violencia de género, víctimas de trata y personas en exclusión social, entre otros.
+- Dentro de la discapacidad, tienen **mayores dificultades** las personas con parálisis cerebral, trastorno de la salud mental, discapacidad intelectual o autismo desde el **33 %**, y las que tienen discapacidad física o sensorial desde el **65 %**.
+@@ telecom
+# Telecomunicaciones dentro del edificio: la ICT
+La **infraestructura común de telecomunicaciones** reparte dentro del edificio la radio y televisión, terrestre y por satélite, y permite llegar a la telefonía y la banda ancha de cualquier operador. La regulan el **Real Decreto-ley 1/1998** y el **RD 346/2011**.
+- **Dónde se aplica**: edificios en **propiedad horizontal** y los alquilados por **más de un año**, salvo los de una sola vivienda.
+- **Obra nueva o rehabilitación integral**: sin proyecto de ICT no hay autorización. Lo firma un titulado universitario con competencias en la materia; el Tribunal Supremo anuló en **2012** las menciones del reglamento a títulos concretos.
+- **Edificio ya construido**: basta el acuerdo de **un tercio** de los propietarios que sumen **un tercio** de las cuotas. A quien no quiso no se le cobra, salvo que después la use.
+- **Obligatoria en edificios antiguos** si las antenas pasan de **un tercio** de las viviendas y locales.
+- **Mantenimiento**: la propiedad cuida el tramo entre el **punto de terminación de red** y el **punto de acceso al usuario**; hasta el primero responde el operador.
+- **Baja de un cliente**: el operador retira su cable en **30 días**.
+- **Petición individual**: la comunidad contesta en **quince días**. Si en **tres meses** no instala nada común, el vecino puede hacer su propia instalación.
+@@ atenc
+# Tres formas de escribir para que se entienda
+- **Lectura fácil**: método con pautas de redacción, diseño y **validación** por personas con dificultades de comprensión. Norma **UNE 153101**.
+- **Lenguaje claro**: el lector encuentra lo que necesita, lo entiende y lo usa. Norma **UNE-ISO 24495-1**.
+- **Lenguaje sencillo**: frases cortas, palabras comunes y siglas explicadas, por escrito o de viva voz. Es el **mínimo** cuando no se exige ninguno de los anteriores.
+**Comunicación aumentativa**: complementa el habla. **Alternativa**: la sustituye.
+Otras obligaciones del RD 707/2026: hoja de reclamaciones en lectura fácil en los comercios y servicios; consulta pública y audiencia de las normas con versión en lenguaje sencillo; resoluciones judiciales comprensibles; y señales y avisos del transporte adaptados en un máximo de **quince años**.
+@@ ecom
+# Factura electrónica entre empresas: cómo funciona
+El **RD 238/2026** organiza el intercambio de facturas con dos vías que se pueden combinar: **plataformas privadas** y la **solución pública** gratuita, que gestiona la **Agencia Tributaria** y guarda además una copia de todas.
+- **Vía por defecto**: quien no pacte una plataforma ni publique su punto de entrada recibe en la solución pública.
+- **Copia fiel**: si se emite por otra vía, el sistema envía a la vez una copia en **UBL** a la solución pública.
+- **Formatos**: modelo europeo **EN 16931** en **CII**, **UBL**, **EDIFACT** o **Facturae**. Las plataformas convierten entre ellos.
+- **Firma**: en plataformas privadas, **firma electrónica avanzada**, propia o delegada.
+- **Avisos del destinatario**: aceptación o rechazo, y pago completo con su fecha, en **cuatro días** sin contar sábados, domingos ni festivos nacionales. Si calla, se presume aceptada.
+- **Interconexión**: es gratuita y debe funcionar en **un mes** desde que se pide.
+- **Requisitos de una plataforma**: **ISO/IEC 27001** o equivalente, protocolos **AS2 o AS4**, plan de continuidad y soporte permanente.
+- **Fuera**: las operaciones con **factura simplificada**.
+# Si te cobran algo que no autorizaste
+Reglas del **RDL 19/2018** para tarjetas y cuentas:
+- **Avisar** sin demora y, como máximo, en **trece meses** desde el cargo.
+- **Devolución**: a más tardar al final del **día hábil siguiente**, salvo sospecha razonable de fraude comunicada por escrito al Banco de España.
+- **Lo que puede perder el cliente**: hasta **50 euros** si perdió la tarjeta o se la robaron. Paga todo si actuó con fraude o **negligencia grave**. No paga nada por lo ocurrido **después de avisar**.
+- **Sin autenticación reforzada**: el cliente solo responde si hubo fraude suyo.
+La **autenticación reforzada** se pide al entrar en la cuenta en línea, al iniciar un pago electrónico y en cualquier acción a distancia con riesgo de fraude.
+@@ mercado
+# El emprendedor de responsabilidad limitada, con cifras
+Es una persona física que protege parte de su patrimonio frente a las deudas del negocio (**Ley 14/2013**).
+- **Vivienda habitual**: si vale como máximo **300.000 euros**. En poblaciones de más de un millón de habitantes, el límite se multiplica por **1,5**: 450.000.
+- **Equipo productivo**: protegido hasta el volumen de facturación de los dos últimos ejercicios.
+- **Condición**: inscribirlo y publicarlo en el **Registro Mercantil** y en el de la Propiedad o el de Bienes Muebles.
+- **No protege** ante fraude o negligencia grave declarados por sentencia firme o concurso culpable. Las deudas de **derecho público** tienen régimen propio y pueden alcanzar la vivienda.
+**Punto de Atención al Emprendedor (PAE)**: oficina pública o privada, incluidas notarías y registros mercantiles, o punto virtual. Tramita con **CIRCE** y el **Documento Único Electrónico (DUE)**.
+@@ telecom
+# Servicio universal desde el 1 de enero de 2027
+Lo que cambia con el **RD 1026/2026**:
+- **Velocidad**: 100 Mb/s de bajada y 5 de subida, con una **latencia media** máxima de **690 ms** entre ida y vuelta. Vale cualquier tecnología, también el satélite.
+- **A quién protege**: a los consumidores y también a microempresas, pymes y entidades sin ánimo de lucro.
+- **Plazo de alta**: **30 días naturales** como máximo si no hay operador designado y la empresa ya ofrece el servicio en ese inmueble. Si se retrasa, descuenta una cuota mensual por cada mes o fracción.
+- **Si nadie atiende la solicitud**: se reclama a la Secretaría de Estado de Telecomunicaciones, que resuelve en **un mes**. El silencio es desestimatorio.
+- **Renta baja**: son quienes cobran el **ingreso mínimo vital**. Si la CNMC no considera asequibles las tarifas de un operador, este debe ofrecerles un abono con una rebaja del **25 %** sobre el precio medio.
+- **Sin operador designado**: el Ministerio puede acordarlo, con informe de la CNMC, si el mercado ya presta el servicio en competencia.
+@@ demo
+# Pasar a un empleo más estable
+El artículo **21 bis** del Estatuto de los Trabajadores, añadido en noviembre de 2026, permite pedir a la empresa una vacante para pasar de tiempo parcial a completo o al revés, de temporal a indefinido, o de fijo-discontinuo a indefinido ordinario. Para otros cambios hacia un puesto más previsible hacen falta **seis meses** de antigüedad.
+La empresa contesta por escrito y con motivos en **un mes**, o en **tres** si tiene diez personas o menos. En el sector público se aplica según su propia normativa.
+También se protege la **garantía de indemnidad**: son nulas las represalias por reclamar derechos laborales.
+@@ fpd
+# Permisos nuevos de noviembre de 2026: los detalles que se preguntan
+El **RDL 42/2026** cambió a la vez el Estatuto de los Trabajadores y el TREBEP.
+- **Reparto de las 20 semanas**: **6** obligatorias tras el nacimiento, **11** hasta que el menor cumpla doce meses y **3** hasta que cumpla **ocho años**. En familias monoparentales, 34: 6, 22 y 6.
+- **La semana añadida**, o las dos en monoparentales, vale para nacimientos desde el **26 de noviembre de 2026**, pero solo puede pedirse a partir del **1 de marzo de 2027**.
+- **Duelo**: es el nuevo nombre del permiso por fallecimiento.
+- **Ayuda para morir**: **un día** de permiso para quien haya sido designado acompañante.
+- **Cuidados paliativos**: dan derecho a pedir reducción de jornada para cuidar al cónyuge, la pareja de hecho o un familiar hasta el segundo grado.
+@@ infbas
+# Trabajar con pantallas: lo que exige el RD 488/1997
+- **A quién protege**: a quien usa habitualmente una pantalla durante una parte relevante de su trabajo.
+- **Quedan fuera**: puestos de conducción, sistemas embarcados en transportes, equipos para uso del público, cajas y calculadoras, y **portátiles que no se usen de forma continuada** en un puesto.
+- **Evaluación**: vista, problemas físicos y **carga mental**.
+- **Pausas**: primero se alternan tareas; si no basta, se fijan pausas. El decreto **no marca minutos**: pueden pactarse en convenio.
+- **Vigilancia de la salud**: antes de empezar, después de forma periódica y cuando aparezcan molestias. Si hace falta, revisión oftalmológica y gafas especiales **a cargo de la empresa**.
+- **Equipo**: pantalla orientable e inclinable y sin reflejos, teclado independiente y mate, asiento de altura regulable con respaldo reclinable, y reposapiés para quien lo pida.
+- **Programas**: adaptados a la tarea y fáciles de usar. Ningún control del rendimiento sin informar a la plantilla y consultar a sus representantes.
+@@ age
+# España en el exterior: quién manda en una embajada
+La **Ley 2/2014** separa tres ideas. **Política exterior**: la decide y dirige el Gobierno. **Acción exterior**: lo que hacen fuera los órganos constitucionales y todas las Administraciones, según las directrices del Gobierno. **Servicio exterior**: los órganos y medios que lo ejecutan.
+- **Misión diplomática permanente**: ante uno o varios Estados. **Representación permanente**: ante la Unión Europea u otra organización internacional; es **de observación** si España no es parte.
+- **Se crean y suprimen** por **real decreto** del Consejo de Ministros.
+- **Embajador**: se nombra y cesa por **real decreto**, a propuesta del ministro de Asuntos Exteriores. Suele ser diplomático de carrera, pero el Gobierno puede elegir a otra persona. Lo acredita **el Rey** con cartas credenciales.
+- **Encargado de negocios con cartas de gabinete**: lo designa por orden y lo acredita el **ministro**.
+- **Jefatura**: el embajador representa a toda la Administración del Estado y dirige a todo el personal de la misión. Los órganos técnicos dependen además de su propio ministerio.
+- **Comunidades autónomas**: pueden actuar fuera en lo que es de su competencia, pero no representan al Estado ni celebran tratados.
+@@ cibernac
+# Datos personales en la policía y la justicia penal
+Cuando los datos se tratan para prevenir, investigar o juzgar delitos, o para ejecutar penas, no se aplica el RGPD, sino la **LO 7/2021**, que incorpora la **Directiva (UE) 2016/680**.
+- **Quién la aplica**: Fuerzas y Cuerpos de Seguridad, Administraciones penitenciarias, Vigilancia Aduanera, el servicio de prevención del blanqueo, la comisión contra la financiación del terrorismo, jueces penales y Ministerio Fiscal.
+- **Fuera**: las materias clasificadas, la Defensa Nacional y lo que esas mismas autoridades hagan con otros fines. Esto último vuelve al RGPD.
+- **Conservación**: revisar al menos cada **tres años**; supresión, como regla, a los **veinte años**.
+- **Videocámaras policiales**: si graban un posible delito, el original va al juez en **72 horas**. El resto se destruye en **tres meses**, salvo infracciones graves o muy graves con investigación o procedimiento abierto.
+- **Brechas de seguridad**: a la autoridad de protección de datos en **72 horas**, salvo que sea improbable el riesgo.
+- **Decisiones automatizadas**: prohibidas, salvo que una ley las autorice.
+@@ telecom
+# Seguridad 5G: plazos del RD 443/2024
+- **Auditoría** ordinaria al menos cada **dos años**, y extraordinaria si hay cambios sustanciales. La paga la empresa.
+- **Suministrador calificado de riesgo alto o medio**: presenta su análisis de riesgos en **seis meses** y lo repite cada **dos años**.
+- **Procedimiento para calificarlo**: se decide en **seis meses** desde que empieza.
+- **Antenas que cubren lugares sensibles**: necesitan autorización. Se resuelve en **tres meses** y el silencio es **desestimatorio**. La lista de esos lugares es materia **reservada**.
+- **Elementos críticos en España**: la regla se aplica a las redes 5G **públicas**.
+- **El propio esquema** se revisa al menos cada **cuatro años**.
+@@ fp
+# Convocatoria de noviembre de 2026: antes de pagar varias tasas
+La resolución de 24 de noviembre de 2026 (**BOE del 26**, BOE-A-2026-24839) reúne diez procesos, entre ellos los de informática de **C1** (Técnicos Auxiliares) y **A2** (Gestión de Sistemas).
+- **Los primeros ejercicios, o los únicos, de todos ellos son el mismo día y a la misma hora.** Puedes inscribirte en varios, pero solo examinarte de uno. La tasa no se devuelve por no presentarse.
+- **Tasas de acceso libre**: 11,66 € en C2, 15,57 € en C1 y 23,33 € en A2.
+- **No se puede corregir** después del plazo un error en la identidad, el cuerpo o la forma de acceso.
+- **Pagar no es inscribirse**: hay que firmar, enviar y guardar el justificante.
+- **Requisitos**: se miran el último día del plazo y se mantienen hasta la toma de posesión.
+@@ atenc
+# RD 193/2023: desde cuándo obliga la accesibilidad
+Regula la accesibilidad de los bienes y servicios que se ofrecen al público, sean públicos o privados.
+- **Nuevos**, de titularidad pública o privados concertados con la Administración: desde el **1 de enero de 2025**.
+- **Nuevos**, resto de los privados: desde el **1 de enero de 2029**.
+- **Ya existentes**, públicos o concertados: los ajustes razonables debían estar hechos antes del **1 de enero de 2026**.
+- **Ya existentes**, resto de los privados: antes del **1 de enero de 2030**.
+En el mostrador reconoce la **atención preferente** a quien necesita apoyos intensos y la pide, sin coste añadido. La persona de apoyo también puede entrar y tener esa preferencia. El **perro de asistencia** entra con su usuario. El derecho de admisión no sirve para excluir por discapacidad, salvo un riesgo justificado.
+@@ fuentes
+# Decretos-ley de noviembre de 2026: todos convalidados
+Con las Cortes disueltas por las elecciones del 29 de noviembre, los convalidó la **Diputación Permanente** del Congreso (art. 78 CE).
+- **RDL 35/2026**, familias monoparentales, y **RDL 36/2026**, dependencia: convalidados el **18 de noviembre**.
+- **RDL 37/2026**, retribuciones del sector público; **RDL 39/2026**, transparencia salarial y periodo de prueba; y **RDL 40/2026**, ciencia: convalidados el **26 de noviembre**.
+- **RDL 42/2026**, permisos por nacimiento y fallecimiento, y **RDL 43/2026**, medidas fiscales y aplazamiento de VERI*FACTU: convalidados el **22 de diciembre**.
+@@ infoadm
+# RD 208/1996: qué parte sigue viva
+Regula la información administrativa y la atención al ciudadano, pero no entero.
+- **Vigente**: la información general y particular, las funciones de atención y las oficinas y unidades de información.
+- **Derogado en 2005**: el capítulo III, del libro de quejas y sugerencias. Lo sustituye el **RD 951/2005**.
+- **Derogados en 2011**: los artículos **11 a 13**.
+@@ telecom
+# CNMC: composición y dudas frecuentes
+- **Consejo**: diez miembros, contando presidencia y vicepresidencia. Mandato de **seis años**, sin reelección, con **renovación parcial cada dos años**.
+- **Dos salas de cinco**: Competencia, que preside la Presidencia, y Supervisión Regulatoria, que preside la Vicepresidencia.
+- **Sala válidamente constituida**: quien la preside, el Secretario y al menos **dos consejeros**.
+- **Energía**: sigue siendo competencia de la CNMC. El proyecto para recuperar la **Comisión Nacional de la Energía** no llegó a aprobarse antes de la disolución de las Cortes de octubre de 2026.
+@@ mercado
+# Empresa emergente: cuándo se pierden las ventajas
+Según el artículo 6 de la **Ley 28/2022**, dejan de aplicarse en cualquiera de estos casos:
+- Ya no cumple los requisitos, sobre todo al llegar a los **cinco años**, o **siete** en los sectores previstos.
+- La compra una empresa que **no** es emergente, o se extingue antes.
+- Su volumen de negocio anual **supera los 10 millones de euros**.
+- Su actividad daña de forma significativa el **medio ambiente**.
+- Condenan en firme, por ciertos delitos, a sus administradores o a socios con al menos el **5 %** del capital.
+@@ docreg
+# RD 203/2021: qué ha cambiado desde que se aprobó
+- **Disposición transitoria primera**: anulada por el **Tribunal Supremo** en su sentencia de 30 de mayo de 2022.
+- **Artículos 27.1 y 28.1**: modificados por el **RD 255/2025**, el del DNI.
+- **Norma a la que sustituye**: derogó el RD 1671/2009, que todavía sale en test antiguos.
+@@ direc
+# Grupos de interés: la norma que duró tres semanas
+El **RDL 21/2026**, de 25 de agosto, reguló la transparencia de los **grupos de interés** (*lobbies*) en la Administración del Estado y retocó la **Ley 3/2015**, del alto cargo.
+- Entró en vigor el **27 de agosto**.
+- El Congreso lo **derogó** el **16 de septiembre de 2026**, y el acuerdo salió en el BOE del día 18.
+- **Resultado**: la Ley 3/2015 vuelve a su redacción anterior. Si un apunte dice que reunirse con un grupo no inscrito es una infracción de esa ley, está desfasado.
+**Para el examen**: un decreto-ley se aplica desde que entra en vigor, pero el Congreso debe convalidarlo o derogarlo en **treinta días** (art. 86.2 CE).
+@@ pge
+# El Tribunal de Cuentas por dentro (LO 2/1982)
+- **Pleno**: doce consejeros, uno de ellos Presidente, **y el Fiscal**. Se constituye con **dos tercios** de sus componentes (art. 21).
+- **Presidente**: lo nombra el Rey entre los consejeros, a propuesta del Pleno, por **tres años**. Los consejeros duran **nueve** (arts. 29 y 30).
+- **Consejeros**: más de **quince años** de ejercicio profesional. Cada Cámara designa al menos un **40 %** de cada sexo. Son independientes e inamovibles.
+- **Dos secciones**: Fiscalización, organizada en departamentos, y Enjuiciamiento, organizada en salas.
+- **Principios que comprueba** (art. 9): legalidad, eficiencia, economía y transparencia, además de sostenibilidad ambiental e igualdad de género.
+- **También fiscaliza** a los partidos políticos y sus fundaciones, y las ayudas públicas que reciben particulares.
+- **Responsabilidad contable**: la directa es **solidaria**; la subsidiaria solo se exige si la directa no se puede cobrar (arts. 38 y 43).
+- **Quien obedece una orden ilegal** queda exento si lo advirtió **por escrito** (art. 39).
+**Trampa**: los conflictos sobre sus competencias los resuelve el **Tribunal Constitucional**, no el Supremo (art. 8).
+@@ fuentes
+# Alarma, excepción y sitio: lo que se pregunta (LO 4/1981)
+- **Entran en vigor** en el mismo instante en que se publican en el BOE (art. 2).
+- **Alarma**: la autoridad competente es el Gobierno. Puede **delegar** en el presidente autonómico si solo afecta a su comunidad, y este puede **pedir** la declaración (arts. 5 y 7).
+- **Alarma, medidas** (art. 11): limitar la circulación, requisas temporales, prestaciones personales obligatorias, intervenir industrias y racionar productos. **No** se pueden ocupar domicilios.
+- **Excepción**: detención gubernativa de **diez días** como máximo, comunicada al juez en **24 horas** (art. 16). El Congreso puede cambiar la solicitud del Gobierno.
+- **Excepción**: se pueden suspender publicaciones, pero **nunca** con censura previa (art. 21).
+- **Sitio**: el Gobierno designa la **autoridad militar** que ejecuta las medidas, siempre bajo su dirección. El Congreso puede fijar qué delitos juzga la jurisdicción militar (arts. 33 y 35).
+- **Indemnización**: quien sufra daños que no le sean imputables puede reclamarla. Los actos se pueden recurrir ante los tribunales (art. 3).
+**Para no liarte**: alarma, **dar cuenta** al Congreso; excepción, el Congreso **autoriza** antes; sitio, el Congreso **declara** por mayoría absoluta.
+@@ pge
+# Cuándo se permite el déficit y qué pasa si se incumple (LO 2/2012)
+- **Regla**: ninguna Administración puede tener **déficit estructural**. Las entidades locales deben estar en equilibrio o superávit (art. 11).
+- **Excepciones**: catástrofe natural, recesión económica grave o emergencia extraordinaria. Las aprecia el Congreso por **mayoría absoluta**, solo valen para el Estado y las comunidades, y exigen un **plan de reequilibrio**.
+- **Si se incumple** el objetivo: plan económico-financiero para corregirlo en **un año**.
+- **Responsabilidad**: el Estado no responde de las deudas de comunidades ni entidades locales (art. 8).
+- **Deuda de cada comunidad**: como máximo, el **13 %** de su propio PIB regional (art. 13).
+@@ pj
+# Tribunales de Instancia y error judicial, en detalle (LO 6/1985)
+**Tribunal de Instancia** (art. 84)
+- Hay **uno por partido judicial**, con sede en su capital.
+- Lo básico es una **sección única**, de Civil y de Instrucción. En los partidos que fija la Ley 38/1988 son dos secciones separadas.
+- Una sección puede extender su jurisdicción a **varios partidos**.
+- Su Presidente lo nombra el CGPJ por **cuatro años** (art. 166).
+**Error judicial** (art. 293)
+- Primero hace falta una decisión judicial que lo **reconozca**. Se pide en **tres meses**.
+- Después se reclama el dinero al **Ministerio de Justicia**. El derecho prescribe al **año**.
+- Si lo que falla es el **funcionamiento** de la Justicia, por ejemplo un retraso enorme, se reclama directamente al Ministerio.
+- Nunca se demanda al juez: paga el Estado, que luego puede reclamarle si hubo dolo o culpa grave (art. 296).
+**Tribunal de Conflictos de Jurisdicción** (art. 38): el Presidente del Supremo, dos magistrados de la Sala Tercera y **tres consejeros permanentes de Estado**.
+@@ demo
+# Palabras nuevas de la ley de discapacidad (Ley 4/2026)
+La reforma de octubre de 2026 añadió definiciones al **artículo 2** del RDLeg 1/2013. Son carne de test.
+- **Capacitismo**: valorar a las personas según un estándar de lo que se considera «normal», y ver como menos valiosas a las que no lo cumplen.
+- **Desinstitucionalización**: pasar del cuidado en instituciones a apoyos en la comunidad, según la voluntad de cada persona.
+- **Interseccionalidad**: una misma persona sufre discriminación por varias causas a la vez.
+- **Urgencia vital**: riesgo inminente para la vida o la integridad, cuando no se puede obtener el consentimiento.
+- **Sordoceguera**: discapacidad **específica**, no la simple suma de dos.
+**También cambia**
+- El **internamiento involuntario** por razón de discapacidad queda prohibido, salvo urgencia vital (art. 13 bis).
+- Nadie puede ser obligado a prescindir de sus **productos de apoyo** (art. 7).
+- Tener reconocida la **dependencia** equivale a tener discapacidad, pero **no** a efectos de impuestos (art. 4.2).
+@@ demo
+# Dos leyes que se confunden: igualdad de trato y LGTBI
+La **Ley 15/2022** protege frente a cualquier discriminación. La **Ley 4/2023** es específica de las personas trans y LGTBI, y usa la primera como supletoria.
+**Multas máximas**
+- Ley 15/2022: leves, 10.000 €; graves, 40.000 €; muy graves, **500.000 €**.
+- Ley 4/2023: leves, 2.000 €; graves, 10.000 €; muy graves, **150.000 €**.
+**Prescripción de las infracciones** (leves, graves y muy graves)
+- Ley 15/2022: **un año, tres y cuatro** (art. 51).
+- Ley 4/2023: **nueve meses, dos años y tres** (art. 81).
+**Prescripción de las sanciones** (en el mismo orden)
+- Ley 15/2022: un año, cuatro y cinco.
+- Ley 4/2023: seis meses, un año y dos.
+**La trampa buena**: las **represalias** contra quien denuncia son infracción **grave** en la Ley 15/2022 y **muy grave** en la Ley 4/2023. El acoso discriminatorio es muy grave en las dos.
+@@ demo
+# Ley de igualdad: los rincones que se preguntan (LO 3/2007)
+**Estructura**: un título preliminar y **ocho títulos**. El **V** es el del empleo público, y el capítulo III de ese título, el de la Administración del Estado.
+**Diagnóstico del plan de igualdad de una empresa** (art. 46): nueve materias. Selección y contratación, clasificación, formación, promoción, condiciones de trabajo con **auditoría salarial**, corresponsabilidad, infrarrepresentación femenina, retribuciones y prevención del acoso.
+**Bienes y servicios** (Título VI)
+- Nadie puede preguntar a una clienta si está **embarazada**, salvo para proteger su salud (art. 70).
+- Un seguro no puede costar distinto por el **sexo** (art. 71).
+**Listas electorales antes y ahora**: esta ley pedía un mínimo del **40 %** de cada sexo en cada tramo de cinco puestos. La LO 2/2024 lo sustituyó por listas **cremallera**.
+**Quién hace qué**
+- **Comisión Interministerial de Igualdad**: coordina a los ministerios (art. 76).
+- **Unidades de Igualdad**: una en cada ministerio (art. 77).
+- **Consejo de Participación de la Mujer**: consulta y participación (art. 78).
+@@ I.6
+# Firma y certificados: los plazos que faltaban (Ley 6/2020)
+**Firma quien es persona**: solo una persona física **firma**. Una empresa o un organismo **sella**, o actúa con la firma de quien lo representa.
+**Plazos**
+- **Seis meses** para resolver si un prestador entra en la lista de confianza. Si nadie contesta, se entiende **desestimado** (art. 16).
+- **Un mes** para ampliar la información de un incidente ya notificado (art. 13).
+- **Cinco años**: si el prestador ya identificó en persona al solicitante hace menos, puede ahorrarse repetirlo (art. 7.6).
+- **Antes del 1 de febrero**, informe anual de actividad de los prestadores cualificados (art. 17).
+- **Nueve meses** dura como máximo el procedimiento sancionador; **tres** si es el simplificado (art. 20).
+**Seudónimo**: el certificado puede llevarlo si se ve claramente que lo es. El prestador guarda la identidad real y la revela a jueces y autoridades competentes (arts. 6 y 8).
+@@ telecom
+# Emisiones radioeléctricas: qué queda del RD 1066/2001
+Se sigue citando entero, pero casi todo está **derogado**. Queda la parte **sanitaria**: los límites de exposición (art. 6 y anexo II) y la evaluación del riesgo (art. 7).
+**Dos conceptos que se confunden**
+- **Restricción básica**: el límite ligado al efecto en la salud. No se puede superar.
+- **Nivel de referencia**: un valor fácil de medir en la calle. Superarlo no prueba que se incumpla el límite, pero obliga a comprobarlo.
+**SAR**: potencia que absorbe el cuerpo por kilo, en **W/kg**. De 10 MHz a 10 GHz, donde trabajan el móvil y la wifi: **0,08** de media en todo el cuerpo, **2** en cabeza y tronco y **4** en brazos y piernas.
+@@ I.9
+# Las cinco condiciones de reutilización (RD 1495/2011, art. 7)
+Se aplican siempre, y obligan por el simple hecho de usar los datos:
+- no **desvirtuar** el sentido de la información;
+- **citar** la fuente;
+- decir la **fecha** de la última actualización, si constaba;
+- no dar a entender que la Administración **apoya** o patrocina el uso;
+- **conservar** los metadatos de fecha y de condiciones.
+**Datos personales**: antes de reutilizar un documento que los tenga, hay que **disociarlos** (art. 11).
+**Sanciones** (art. 3.3): las muy graves, el **ministro**; las graves y leves, un órgano con rango mínimo de **director general**. En un organismo, siempre su titular.
+@@ demo
+# Dependencia tras la reforma de 2026: lo que puede caer (Ley 39/2006)
+**Quién entra antes** (art. 14.4), por este orden: **grado**, **tiempo de espera** desde la solicitud y **capacidad económica**.
+**Mientras no hay plaza**: con grado II o III se da otro servicio o ayuda de forma **transitoria**, sin perder el sitio en la lista.
+**Valoración**: la hace siempre la **Administración**. No se puede delegar ni contratar con empresas (art. 28.6).
+**Sin sujeciones**: ni físicas ni con fármacos. Solo en **urgencia vital**, con prescripción médica y consentimiento para ese caso concreto.
+**Cuidador principal**: es colectivo prioritario en las políticas de **empleo** y se incorpora a la Seguridad Social (art. 4 bis).
+**Vivienda habitual**: no cuenta para calcular la capacidad económica (art. 32 bis).
+**Trabajar es compatible** con cobrar la prestación (art. 14.1).
+**Comité Consultivo** (art. 40): **36** miembros. Seis del Estado, seis de las comunidades, seis locales, nueve empresariales y nueve sindicales.
+# Violencia sexual y violencia de género: la ayuda económica no es igual
+**Tope de rentas**
+- Violencia de género (LO 1/2004, art. 27): **75 %** del salario mínimo.
+- Violencia sexual (LO 10/2022, art. 41): el salario mínimo **entero**.
+**Cómo se cobra**
+- Violencia de género: **pago único**.
+- Violencia sexual: pago único **o seis mensualidades**, a elegir. Se puede prorrogar **una vez**.
+**Cuantía, igual en las dos**: 6 meses de subsidio; 12 con discapacidad del 33 %; 18 con personas a cargo; 24 si se suman las dos cosas.
+**Funcionaria víctima**: en las dos leyes, reducción o reordenación de jornada, movilidad de centro y excedencia.
+**Centro de crisis**: atención psicológica, jurídica y social las **24 horas**, gratuita, también para familiares (art. 35).
+@@ fpd
+# Incompatibilidades: lo último (Ley 53/1984)
+**Pensión de jubilación y puesto público**: no se cobran a la vez. La pensión queda **en suspenso** mientras dura el puesto (art. 3.2). Excepción: la jubilación **parcial** de un laboral con un puesto a tiempo parcial.
+**Concejal y funcionario**: se puede ser las dos cosas, pero se cobra **un** sueldo. Con dedicación parcial en el ayuntamiento se cobran los dos, si es fuera de la jornada (art. 5).
+**Cambio de noviembre de 2026** (RDL 40/2026): el personal **investigador** de los organismos públicos puede dar cursos hasta **150 horas** al año, también en centros no oficiales. Para el resto siguen siendo **75** (art. 19).
+
+@@ mercado
+# Unidad de mercado: plazos de la reclamación (art. 26 de la Ley 20/2013)
+- El operador reclama ante la Secretaría para la Unidad de Mercado en **un mes**.
+- La Secretaría emite un informe de valoración en **diez días**. No es vinculante, pero la autoridad debe tenerlo en cuenta.
+- La autoridad decide en **quince días** desde la reclamación. Si calla, se entiende **desestimada**.
+- Después, el operador tiene **cinco días** para pedir a la CNMC que recurra, y la CNMC lo valora en **veinte días** (art. 27).
+**Novedad de noviembre de 2026** (RDL 43/2026): se crea la Secretaría del Régimen 20 y Observatorio de Buenas Prácticas Regulatorias. Es un órgano técnico de cooperación para mejorar y simplificar las normas. Lo dirige la Secretaría para la Unidad de Mercado.
+
+@@ fp
+# Cubrir un puesto sin concurso (RD 364/1995)
+- **Redistribución de efectivos** (art. 59): por necesidades del servicio, a otro puesto **no singularizado** de igual naturaleza, nivel y complemento específico, en el **mismo municipio**. Es definitiva.
+- **Reasignación de efectivos** (art. 60): cuando un plan de empleo suprime el puesto. Tiene tres fases: **seis meses** en el propio ministerio, **tres meses** en otro y, después, **expectativa de destino**.
+- **Adscripción provisional** (art. 63): solo en tres casos. Cese o remoción del puesto, supresión del puesto y reingreso sin reserva.
+- **Remoción** de un puesto ganado por concurso (art. 50): porque cambia su contenido o por rendimiento insuficiente. Se oye a la persona y a la Junta de Personal, **diez días hábiles** cada una.
+**Garantía al cesar**: el puesto provisional no puede bajar **más de dos niveles** del grado personal y es en el mismo municipio.
+**En expectativa de destino** se cobran las retribuciones básicas, el complemento de destino y el **50 %** del específico (RD 365/1995, art. 12).
+**Méritos del concurso** (art. 44): cada uno vale entre el **10 %** y el **40 %** del total. El concurso se resuelve en **dos meses**, salvo que la convocatoria diga otra cosa.
+
+@@ fpd
+# Prevención: riesgo grave y vigilancia de la salud (Ley 31/1995)
+**Riesgo grave e inminente** (art. 21): quien trabaja puede **parar y marcharse** si cree que hay peligro grave e inminente para su vida o su salud. No puede sufrir perjuicio, salvo mala fe o negligencia grave.
+**Paralizar la actividad**: la acuerdan los representantes, por mayoría. Si no da tiempo a reunirlos, la mayoría de los delegados de prevención. La autoridad laboral la confirma o la anula en **24 horas**.
+**Vigilancia de la salud** (art. 22): es **voluntaria**, con excepciones como el peligro para otras personas. La empresa solo recibe la conclusión sobre la **aptitud**, nunca los datos médicos sin consentimiento expreso.
+**Obligaciones de la plantilla** (art. 29): usar bien los equipos, no anular los dispositivos de seguridad, avisar de los riesgos y cooperar. Incumplirlas es falta laboral o disciplinaria.
+
+@@ cibernac
+# Nivel de impacto de un ciberincidente (anexo del RD 43/2021)
+Basta con cumplir **uno** de los criterios. Estos son los más preguntables:
+- **Crítico**: más del **90 %** de los sistemas; servicio parado más de **24 horas** y a más del **50 %** de los usuarios; más de 100 jornadas-persona para resolverlo; afecta a una infraestructura crítica.
+- **Muy alto**: más del **75 %** de los sistemas; más de **8 horas** y del **35 %** de los usuarios; de 30 a 100 jornadas; afecta a un servicio esencial.
+- **Alto**: más del **50 %** de los sistemas; más de **1 hora** y del **10 %** de los usuarios; de 5 a 30 jornadas.
+- **Medio**: más del **20 %** de los sistemas; más del **5 %** de los usuarios; de 1 a 5 jornadas.
+- **Bajo**: menos de 1 jornada.
+**Peligrosidad media**: ingeniería social, intento de acceso con contraseñas, cuenta sin privilegios comprometida, suplantación y sistema vulnerable.
+La Plataforma Nacional de Notificación funciona **todas las horas del año**. La ofrece el CCN-CERT con el INCIBE-CERT y el ESPDEF-CERT.
+
+@@ gobtic
+# Estatuto de la Agencia Estatal de Administración Digital (RD 1118/2024)
+**Órganos de gobierno** (art. 8): son solo dos, la **Presidencia** y el **Consejo Rector**. La **Dirección** es el máximo órgano **ejecutivo**, no un órgano de gobierno.
+- **Presidencia** (art. 9): la persona titular de la Secretaría de Estado de Función Pública. Preside el Consejo Rector y le propone el nombramiento de la Dirección.
+- **Consejo Rector** (art. 10): la Dirección ocupa la vicepresidencia. Hay consejeros de varios ministerios, del **CCN**, de las comunidades autónomas, de las entidades locales (los elige la FEMP) y de los trabajadores. Se reúne al menos **cada tres meses**. En caso de empate decide la Presidencia.
+- **Dirección** (art. 13): tiene rango de **Subsecretaría**. La nombra el Consejo Rector por **cuatro años**, renovables **una vez**.
+- **Comisión de Control** (art. 14): **cuatro** miembros del Consejo Rector sin responsabilidad en la gestión. Se reúne al menos **cada dos meses**. Informa sobre el contrato de gestión y el presupuesto.
+**Red SARA**: ante un ciberataque inminente o un incidente, la Dirección puede ordenar la desconexión de los sistemas afectados **sin autorización previa**. Debe avisar de inmediato al CCN.
+**Contrato de gestión** (art. 20): dura **tres años**. Lo propone el Consejo Rector y lo aprueban por **orden conjunta** los ministerios de Transformación Digital y Función Pública y de Hacienda, en un máximo de tres meses. Si no llegan a tiempo, sigue vigente el anterior.
+**Puestos directivos**: las direcciones, los departamentos y el Gabinete los ocupan funcionarios de carrera del subgrupo **A1**.
+
+@@ calid
+# Qué pasa después de evaluar (Ley 27/2022, art. 23)
+El órgano responsable de la política elabora un **Informe de Resultados** en un máximo de **dos meses** desde que se publica el informe final. Indica qué recomendaciones aplicará y justifica las que descarta. La unidad de coordinación del ministerio hace el seguimiento.
+
+@@ ecom
+# Factura electrónica entre empresas: reglas del art. 2 bis de la Ley 56/2007
+- Emisor y destinatario informan de los **estados** de la factura.
+- Las plataformas deben conectarse entre sí **gratis**.
+- Quien recibe la factura **no puede imponer** al emisor una plataforma concreta.
+- El destinatario puede pedir copia sin coste durante **cuatro años**.
+- Las empresas de servicios de especial trascendencia económica deben ofrecer factura electrónica a sus clientes particulares. No hacerlo se castiga con apercibimiento o multa de hasta **10.000 euros**.
+
+@@ telecom
+# Seguridad 5G: detalles del RDL 7/2022
+- **Elementos críticos** de una red pública 5G: el núcleo de la red, los sistemas de control y gestión con sus servicios de apoyo, y la red de acceso en las zonas que se determinen.
+- Los operadores hacen el **análisis de riesgos cada dos años** y lo envían al Ministerio.
+- Un suministrador calificado de alto riesgo o de riesgo medio entrega su análisis en **seis meses** y lo repite cada dos años.
+- Los usuarios corporativos con red privada 5G lo entregan solo **si se les pide**.
+
+@@ demo
+# Ofertas de empleo transparentes (Ley 3/2023, reforma de noviembre de 2026)
+Las ofertas deben indicar la **retribución inicial** y usar denominaciones neutras en cuanto al género. No se puede preguntar a quien se presenta por su **historial salarial**. La regla se extiende al empleo público según su propia normativa.
+Las políticas activas se planifican con la **Estrategia Española de Apoyo Activo al Empleo**, que dura **cuatro años**, y con un **plan anual**.
+
+@@ ecom
+# Desistimiento de 30 días
+El plazo general es de 14 días naturales. Sube a **30 días naturales** si el contrato se firmó en una **visita no solicitada** al domicilio o en una **excursión organizada** para vender (art. 102 del RDLeg 1/2007).

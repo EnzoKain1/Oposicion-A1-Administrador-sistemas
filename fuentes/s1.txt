@@ -1,0 +1,411 @@
+@@ I.1
+# También cae en el examen
+- El **Título Preliminar** (arts. 1 a 9) incluye también los **partidos políticos** (6), los sindicatos y asociaciones empresariales (7), las Fuerzas Armadas (8), las lenguas (3), la bandera (4) y la capital (5).
+- En el estado de **excepción** y en el de **sitio** pueden suspenderse los derechos de los arts. 17, 18.2 y 18.3, 19, 20.1.a) y d) y 20.5, 21, **28.2 (huelga)** y 37.2. El art. **17.3** (información de derechos y asistencia letrada del detenido) solo puede suspenderse en el estado de **sitio**.
+- La suspensión **individual** (55.2), para investigar bandas armadas o terrorismo, alcanza a los arts. 17.2, 18.2 y 18.3, con intervención judicial y control parlamentario.
+@@ I.4
+# También cae en el examen
+- La **Comisión de Transparencia y Buen Gobierno** (art. 36) la forman el presidente del Consejo, un diputado, un senador y un representante del **Tribunal de Cuentas**, del **Defensor del Pueblo**, de la **AEPD**, de la Secretaría de Estado con competencias en función pública y de la **Autoridad Independiente de Responsabilidad Fiscal** (AIReF).
+- Tienen derecho de acceso **todas las personas**, sin importar nacionalidad, edad o condición, y **sin motivar** la solicitud. Si se motiva, puede tenerse en cuenta al resolver, pero no motivarla nunca justifica por sí solo el rechazo.
+- Deben publicarse **todos** los contratos, con objeto, duración, importe, procedimiento, número de licitadores, adjudicatario y modificaciones; los menores, al menos **trimestralmente**.
+# Publicidad activa: detalles de examen
+Entre la **información de relevancia jurídica** que se publica están las directrices e instrucciones, los anteproyectos, los proyectos de reglamento, las memorias y los documentos que deban **someterse a información pública** durante su tramitación.
+El **incumplimiento reiterado** de las obligaciones de publicidad activa es una infracción **grave** a efectos disciplinarios.
+La **huella normativa** permite seguir el rastro de una norma: quién ha participado, qué se ha aportado y qué ha cambiado hasta su aprobación. Es un compromiso habitual de los planes de Gobierno Abierto.
+La solicitud de una información que está en curso de elaboración o de publicación general se **inadmite** con una resolución motivada.
+# Naturaleza del Consejo de Transparencia
+El Real Decreto **615/2024** aprueba su estatuto. El Consejo de Transparencia y Buen Gobierno es una **autoridad administrativa independiente** de ámbito estatal, y no un organismo autónomo ni una agencia.
+@@ I.5
+# También cae en el examen
+- La **Ley 4/2023** basa la rectificación registral de la mención del sexo en la **libre determinación**: basta la voluntad de la persona, sin informe médico ni psicológico ni tratamientos, desde los **16 años** por sí misma. Entre 14 y 16, asistida por sus representantes; entre 12 y 14, con autorización judicial.
+- En los procedimientos sobre violencia de género se protege la **intimidad de las víctimas**, en especial sus datos, los de sus descendientes y los de quien esté bajo su guarda (art. 63 de la LO 1/2004). El juez puede acordar que las vistas sean a puerta cerrada.
+- La integración de centros y servicios en la red del **Sistema para la Autonomía y Atención a la Dependencia** no altera su titularidad, administración, gestión ni dependencia orgánica.
+- La **Macroencuesta de Violencia contra la Mujer** es la operación estadística que mide su extensión, incluida la que no se denuncia.
+# Quién puede actuar en juicio
+En los litigios sobre **acoso sexual** y acoso por razón de sexo, la **persona acosada** es la única legitimada, según el artículo 12.3 de la Ley Orgánica 3/2007.
+El **Consejo de Participación de las Personas LGTBI** está adscrito al Ministerio de Igualdad.
+# Transparencia retributiva: reforma de noviembre de 2026
+El **Real Decreto-ley 39/2026**, en vigor desde el 19 de noviembre y convalidado el 26, incorpora la Directiva (UE) 2023/970. Modifica el Estatuto de los Trabajadores y el RD 902/2020.
+- **Ofertas de empleo**: deben indicar la retribución inicial. No se puede preguntar por el historial de sueldos. También se aplica al empleo público, según su propia normativa.
+- **Derecho individual de información**: respuesta por escrito, en **dos meses** como máximo, sobre el sueldo propio y las medias por sexo de quienes hacen el mismo trabajo o uno de igual valor.
+- **Justificación en el registro**: con **50** o más personas, si la diferencia entre sexos llega al **25 %**; con **100** o más, basta el **5 %**.
+- **Prescripción**: **tres años** para reclamar por discriminación retributiva, desde que cesa.
+- Son nulas las cláusulas que prohíben revelar la retribución propia.
+@@ I.6
+# También cae en el examen
+- **Plan Avanza 2**, Estrategia 2011-2015, tuvo cinco ejes: infraestructuras, confianza y seguridad, capacitación tecnológica, contenidos y servicios digitales, y desarrollo del sector TIC. Es un antecedente de las agendas posteriores.
+- **STORK**: proyecto europeo piloto para reconocer identidades electrónicas de otros países, entre ellas el DNI electrónico. Preparó el camino de los nodos **eIDAS**.
+- El **Reglamento de Ejecución (UE) 2015/1501** fija el marco de interoperabilidad de eIDAS. Los nodos conservan registro con **identificación del nodo, identificación de los mensajes y fecha y hora**. Conjunto mínimo de datos de una persona física: apellidos, nombre, **fecha de nacimiento** e identificador único. Opcionales: nombre y apellidos de nacimiento, lugar de nacimiento, dirección y género.
+- Normas de la tarjeta del DNIe: **CWA 14890** describe la comunicación entre la aplicación y el dispositivo seguro de creación de firma. En UNIX, Linux y macOS se usa un módulo **PKCS#11**; en Windows, un proveedor criptográfico (CSP o *minidriver*).
+- El **Sistema de Verificación de Datos de Identidad** permite no aportar fotocopia del DNI en procedimientos de la AGE y sus organismos (RD 522/2006). El de residencia es paralelo (RD 523/2006).
+- **eVisor** genera copias en papel con código de verificación a partir de documentos firmados. **Port@firmas** es un componente para integrar la firma electrónica en los flujos de trabajo de una organización. **Apodera** registra las representaciones que otorgan los interesados.
+@@ I.7
+# También cae en el examen
+- Todo tratamiento necesita una **base que lo legitime** (art. 6): consentimiento, contrato, obligación legal, intereses vitales, misión de interés público o poder público, o interés legítimo. El **interés legítimo** no vale para las autoridades públicas en el ejercicio de sus funciones.
+- Un menor puede consentir por sí mismo desde los **14 años** (art. 7 LOPDGDD). Por debajo, consiente quien tenga la patria potestad o tutela.
+- **Bloqueo** (art. 32): al rectificar o suprimir, el responsable **bloquea** los datos: los identifica y reserva, sin tratarlos, solo para jueces, Fiscalía y Administraciones competentes durante los plazos de responsabilidad. Después los destruye.
+- **Transferencias internacionales**: decisión de adecuación, garantías adecuadas (cláusulas tipo, normas corporativas vinculantes) o excepciones. Si derivan de un tratado o convenio en que España sea parte, no exigían autorización de la autoridad.
+- La Subdirección General de **Inspección de Datos** de la AEPD comprueba la legalidad de los tratamientos y puede actuar también mediante **planes de auditoría o inspección de oficio**, sin denuncia previa.
+# Plazos de la Agencia de Protección de Datos, al día
+La Ley Orgánica 3/2018 cambió en 2023. Las **actuaciones previas** de investigación duran como máximo **18 meses**; el procedimiento por posible **infracción**, **12**; y el de **atención de derechos**, **6**. La Agencia comunica en **3 meses** si admite una reclamación. Algunos apuntes antiguos siguen dando 12 y 9 meses.
+@@ I.8
+# También cae en el examen
+- Art. 85 de la Ley 39/2015: en sanciones **solo pecuniarias**, reducción de al menos el **20 %** por reconocer la responsabilidad y otro 20 % por el pago voluntario antes de la resolución. Son **acumulables** y exigen desistir o renunciar a recursos administrativos.
+- Las Administraciones pueden admitir **otros sistemas de firma**, como claves concertadas, que consideren válidos en los términos y condiciones que establezcan.
+# Reserva para personas con discapacidad en la Administración del Estado
+El Estatuto Básico fija para todas las Administraciones un mínimo del **7 %** de las plazas, con al menos un 2 % para discapacidad intelectual. En la **Administración General del Estado** la reserva es desde la oferta de 2024 del **10 %**, que incluye ese 2 %.
+# Incompatibilidades: Ley 53/1984
+**Regla general**: un solo puesto en el sector público y una sola remuneración pública. Además, ninguna actividad, pública o privada, puede impedir el cumplimiento de los deberes ni comprometer la **imparcialidad o la independencia**.
+- **Segundo puesto público**: solo en los casos previstos, como la docencia universitaria a tiempo parcial de profesor **asociado o sustituto**, la función sanitaria o la investigación. Exige **autorización previa y expresa**, por razón de interés público.
+- **Límite de retribución** con dos puestos públicos: no superar la de **director general** ni la del puesto principal incrementada en un **30 %** en el grupo A, **35 %** en el B, **40 %** en el C, 45 % en el D y 50 % en el E. Los trienios solo cuentan en uno.
+- **Actividad privada**: requiere **reconocimiento previo** de compatibilidad. La resolución se dicta en **dos meses** y queda sin efecto al cambiar de puesto.
+- **Prohibiciones**: asuntos en los que se intervenga, se haya intervenido en los **dos últimos años** o se deba intervenir; cargos en empresas contratistas del sector público; y más del **10 %** de su capital.
+- **Complemento específico**: puede reconocerse la actividad privada si no supera el **30 %** de la retribución básica, sin contar la antigüedad.
+- **Actividades exceptuadas**: administrar el patrimonio propio, la creación literaria, artística, científica y técnica, los tribunales de selección, los congresos ocasionales y los cursos de formación de funcionarios que no superen **75 horas al año**. El RDL 40/2026 amplió este límite a **150 horas** para el personal investigador de los organismos públicos de investigación.
+- **Si se accede a un puesto incompatible**, hay que optar dentro del plazo de toma de posesión. Quien no opta se queda en el **nuevo** y pasa a excedencia voluntaria en el anterior.
+> Segundo puesto público se autoriza; actividad privada se reconoce.
+
+@@ I.9
+# También cae en el examen
+- **CCN-STIC 804**, guía de implantación: los procedimientos operativos deben cubrir al menos el **80 %** de las actividades rutinarias y las tareas que se hacen con poca frecuencia pero exigen pasos determinados. **803**, valoración; **806**, plan de adecuación; **807**, criptología; **808**, verificación del cumplimiento; **817**, gestión de ciberincidentes; **824**, informe del estado de seguridad.
+- TLS tiene dos partes: la **negociación** (*handshake*), que autentica y acuerda claves, y el **protocolo de registro** (*record*), que fragmenta, cifra y protege los datos.
+- Los **Órganos de Auditoría Técnica** (OAT) del sector público auditan el ENS sin ser una entidad privada de certificación. Deben garantizar **imparcialidad** e independencia respecto de los sistemas auditados.
+@@ I.10
+# También cae en el examen
+- Los medios y servicios **comunes** declarados según el art. 9 del RD 1125/2024 son de uso **obligatorio y sustitutivo** de los medios particulares de cada unidad.
+- **Red SARA**, **Cl@ve**, **SIR**, **Notific@**, **DEHú**, **Apodera**, **@firma**, **Port@firmas**, **eVisor**, **Inside** y **Archive** forman el núcleo del catálogo: memoriza una frase de cada uno.
+- **Estructura de la AEAD**, según el RD 466/2026, en vigor desde el 13 de junio de 2026. De la Dirección dependen **cinco órganos directivos**: **Administración Digital** (servicios a la ciudadanía y servicios para la gestión); **Prestación de Infraestructuras y Operaciones** (infraestructuras y *cloud*, puesto de trabajo, comunicaciones); **Ciberseguridad** (planificación y operación); **Tecnologías Disruptivas e Integridad de los Datos** (nuevos servicios innovadores; tecnologías disruptivas); y **Secretaría General** (recursos humanos; gestión económica). Hasta entonces, ciberseguridad y tecnologías disruptivas formaban **una sola** dirección.
+- El **Departamento de Calidad y Gestión de la Demanda** depende directamente de la Dirección: gestiona el **catálogo** de medios y servicios comunes, el centro de atención a usuarios y el seguimiento de la **accesibilidad** web (RD 1112/2018). Los puestos directivos y de departamento son para funcionarios del **subgrupo A1**.
+@@ II.1
+# También cae en el examen
+- **SISD**: un flujo de instrucciones y uno de datos, el monoprocesador clásico. **SIMD**: una instrucción sobre muchos datos. **MISD**: casi teórica. **MIMD**: varios procesadores independientes. Dentro de MIMD, clasificación de Johnson: memoria global o distribuida, y comunicación por variables o por mensajes. **DMMP** (memoria distribuida y paso de mensajes) corresponde a los **clústeres**; GMSV, al multiprocesador simétrico; DMSV, a NUMA.
+- **Single System Image** (SSI): el clúster se presenta como un **único** sistema ante quien lo usa o administra.
+- **Productividad** (*throughput*): trabajo útil por unidad de tiempo. **Tiempo de respuesta**: desde la petición hasta el resultado. **Utilización**: porcentaje de tiempo ocupado.
+- **Thunderbolt**, desarrollada por Intel con el nombre inicial de **Light Peak** e incorporada por Apple en 2011: combina PCI Express y DisplayPort. Las versiones 1 y 2 usan conector Mini DisplayPort; desde la 3, **USB-C** y 40 Gb/s; la 5 llega a 80, y 120 en modo asimétrico.
+- **SATA**: revisión 1, 150 MB/s; 2, 300; 3, **600 MB/s** (6 Gb/s brutos).
+- Migrar a la nube es un mantenimiento **adaptativo**: cambia el entorno, no la función. Una aplicación heredada (*legacy*) se migra por fin de soporte (*end of life*), falta de personal que la conozca, incompatibilidad o coste.
+- Definición del **NIST**: cinco características, tres modelos de servicio (**IaaS, PaaS y SaaS**) y cuatro de despliegue (público, privado, comunitario e híbrido).
+# Términos sueltos
+**SOHO** significa oficina pequeña o doméstica (*small office, home office*). **WQHD** es una resolución de 2.560 × 1.440 píxeles. **Lightning** es el conector propio de Apple anterior a su cambio a USB-C.
+# OpenNebula
+**OpenNebula** es una plataforma de código abierto para gestionar nubes privadas, híbridas y en el extremo de la red (*edge*). Nació en España y se desarrolla en la Unión Europea. **OpenStack**, su alternativa más conocida, surgió en Estados Unidos.
+@@ II.2
+# También cae en el examen
+- **Generaciones**: 1.ª, sin sistema operativo; 2.ª, proceso por lotes; **3.ª**, multiprogramación y **tiempo compartido**; 4.ª, ordenador personal, interfaces gráficas y redes.
+- Multiusuario y monotarea **sí** son compatibles: varias personas a la vez, cada una con un único proceso.
+- **Paginación por demanda**: se carga la página cuando se la referencia y produce un fallo de página. **Anticipada**: se cargan también las que se prevé usar.
+- Reemplazo: **FIFO**, la más antigua; **LRU**, la que lleva más tiempo sin usarse; **LFU**, la usada con menor **frecuencia**; **NFU**, aproximación de LRU con contadores; **MRU**, la usada más recientemente; **reloj**, FIFO con segunda oportunidad.
+- Planificación: **SJF**, la de menor duración prevista; **SRTF**, su versión expropiativa; **Round Robin**, cola circular con *quantum*; **HRRN**, prioriza según (espera + servicio) / servicio, y evita la inanición.
+- Llamadas al sistema (*system calls*): interfaz por la que un proceso de usuario pide servicios al núcleo. **IPC**: comunicación entre procesos mediante tuberías, señales, colas de mensajes, memoria compartida, semáforos o *sockets*.
+- **Kernel panic**: el núcleo detiene el sistema al detectar un error interno del que no puede recuperarse. El equivalente en Windows es la **pantalla azul**.
+- **iOS** se describe en cuatro capas: *Core OS*, *Core Services*, *Media* y ***Cocoa Touch***.
+- Ubuntu **LTS**: soporte estándar de **5 años**; sale una cada dos años, en abril de los pares.
+# Administración básica de Windows
+**SYSVOL** es la carpeta compartida de cada controlador de dominio. Contiene las plantillas de las directivas de grupo y los scripts de inicio de sesión, y se replica entre controladores.
+**gpresult /r** muestra las directivas aplicadas a un usuario y a un equipo. **gpupdate /force** las vuelve a aplicar.
+**chkdsk** revisa el sistema de archivos; **sfc /scannow**, los archivos de Windows. **Sysprep** prepara una imagen para clonarla, y elimina el identificador propio del equipo.
+`certmgr.msc` muestra los certificados del usuario y `certlm.msc`, los del equipo.
+# Órdenes que piden los supuestos: Linux
+El supuesto práctico pregunta órdenes exactas. Apréndelas por tareas.
+- **Versión del núcleo**: `uname -r`. Nombre completo del equipo: `hostname -f`.
+- **Servicios con systemd**: `systemctl start` lo arranca ahora, `systemctl enable` hace que arranque con el sistema y `systemctl restart` lo reinicia. `enable --now` hace las dos primeras cosas.
+- **Registros**: `journalctl -u nginx -n 50` muestra las últimas 50 líneas de un servicio, y `tail -f archivo` sigue un registro en vivo.
+- **Red**: `ip addr` muestra las direcciones, `ip route show` la tabla de rutas y `tcpdump -i eth1 -w captura.pcap` guarda el tráfico.
+- **Discos**: `fsck -y` repara un sistema de archivos sin preguntar. Debe estar desmontado.
+- **Permisos**: `chmod u+x guion.sh` da permiso de ejecución solo al propietario.
+- **SELinux**: `sealert` explica por qué se ha bloqueado una acción.
+- **Cortafuegos**: `firewall-cmd --permanent` guarda una regla y `firewall-cmd --reload` la aplica.
+# Órdenes que piden los supuestos: Windows
+- **Red**: `ipconfig /flushdns` vacía la caché de DNS, `arp -d` borra la de ARP y `route print` muestra la tabla de rutas.
+- **Usuarios**: `net user nombre` muestra los datos de una cuenta local.
+- **Cortafuegos**: `netsh advfirewall show currentprofile` muestra el perfil activo, y `netsh advfirewall set currentprofile state on` lo activa.
+- **IIS**: `iisreset` reinicia el servidor web, y `appcmd add backup` guarda una copia de su configuración. `appcmd list backup` enumera las copias.
+- **Directorio Activo**: `repadmin /replsummary` resume la replicación, y `New-ADReplicationSite` crea un sitio.
+- **PowerShell**: `Get-Service | Where-Object Status -eq 'Running'` lista los servicios en marcha.
+> En Linux, `enable` afecta al próximo arranque y `start`, al momento actual.
+# Cómo ejecuta Android las aplicaciones
+El código compilado va en archivos **.dex**. Los ejecutaba la máquina virtual **Dalvik** hasta que **ART** la sustituyó en Android 5.0.
+@@ IV.1
+# También cae en el examen: administrar Linux y UNIX
+- **Permisos especiales**: ***sticky bit***, `chmod +t dir` o 1 delante (1777): en un directorio compartido, solo borra un archivo su dueño, el del directorio o root; ejemplo, `/tmp`. **SUID** (4): ejecuta con la identidad del propietario. **SGID** (2): con la del grupo; en directorios, los archivos nuevos heredan el grupo.
+- **`/etc/passwd`**: usuario, x, **UID**, GID, comentario, carpeta e intérprete. **`/etc/shadow`**: contraseñas cifradas y caducidad. **`/etc/group`**: grupos. El **UID real** de un proceso es el de quien lo lanzó; el **efectivo** decide sus permisos.
+- **cron**: minuto, hora, día del mes, mes, día de la semana y orden. `10 4 1 * * /root/scripts/backup.sh` se ejecuta a las **4:10 del día 1 de cada mes**: el asterisco significa «todos los valores».
+- **Niveles de ejecución** clásicos (SysV en Red Hat): 0, apagar; 1, monousuario; 2, multiusuario sin NFS; 3, multiusuario con texto; 4, libre; **5, multiusuario con entorno gráfico**; 6, reiniciar. En **systemd** se llaman objetivos: `multi-user.target` y `graphical.target`.
+- Órdenes: `du`, espacio que ocupa un directorio; `df`, espacio de los sistemas de archivos; `top`, procesos en directo; `vmstat`, memoria, CPU y E/S (ambas muestran CPU en modo usuario y sistema); `iostat`, discos; `ldd`, bibliotecas que necesita un ejecutable; `lsof`, archivos abiertos; `nice` y `renice`, prioridad; `free`, memoria.
+- **Cuotas de disco**: limitan espacio e inodos por usuario o grupo, con límite blando, que da un periodo de gracia, y duro. Órdenes: `quota`, `edquota`, `quotacheck`, `repquota`.
+- Particiones de un servidor: separar sistema, registros, volcados y datos evita que un registro desbocado llene el disco del sistema.
+- **Planificación de la capacidad**: proceso para prever los recursos que hará falta tener ante la carga futura. Pasos: medir, modelar, pronosticar y decidir.
+- Si un cambio de rendimiento viola una política de seguridad, se resuelve con un **análisis coste-beneficio** y aceptación formal del riesgo, no por decisión del técnico.
+- **Alta disponibilidad**: sistemas críticos con operatividad comprometida en su **ANS**, sin puntos únicos de fallo y con conmutación. **Análisis del valor del dolor** (*pain value analysis*), en ITIL: mide el impacto en el negocio de uno o varios problemas.
+@@ II.3
+# También cae en el examen
+- **Constante**: entidad cuyo valor no puede cambiar el programa. **Variable**: posición con nombre cuyo valor cambia.
+- **Recolector de basura**: libera de forma automática la memoria de objetos sin referencias. Evita punteros colgantes y muchas fugas, no todas; introduce pausas.
+- **PHP** es multiparadigma: imperativo, orientado a objetos, funcional y reflexivo. **Python**, también. **Haskell**, funcional puro; **Prolog**, lógico.
+@@ II.4
+# También cae en el examen
+- ***Data staging area***: zona intermedia donde se extraen, limpian, transforman y preparan los datos **antes** de cargarlos en el almacén. No la consultan los usuarios finales.
+- **ODS**: datos operacionales integrados y casi actuales. **Data mart**: parte del almacén para un área. **Metadatos**: origen, transformación y significado.
+@@ II.5
+# También cae en el examen
+- **Regla del acceso garantizado** (2.ª de Codd): todo dato es accesible con el nombre de la tabla, el de la columna y el valor de la clave primaria.
+- **Dominio**: conjunto de valores posibles de un atributo. **Integridad referencial**: toda clave ajena apunta a una tupla existente o es nula.
+- `ON DELETE`: **RESTRICT / NO ACTION** impide borrar la fila padre y da error; **CASCADE** borra las hijas; **SET NULL** las deja sin referencia; **SET DEFAULT** pone el valor por defecto.
+- **Clave primaria**: una por tabla, única y sin nulos. **Clave única**: puede haber varias y, según el gestor, admite nulos.
+- `GRANT ALTER ON tabla TO ana WITH GRANT OPTION`: Ana puede añadir columnas y conceder ese permiso a otras personas.
+- **Granularidad del bloqueo**: elementos más pequeños (fila) dan **más concurrencia** y **más coste** de gestión; más grandes (tabla), al revés.
+- **Marcas de tiempo**, la menor es la más antigua. ***Wait-die***: la antigua espera; la joven aborta. ***Wound-wait***: la **antigua se apropia** y la joven aborta; si la joven pide, espera. Al reiniciarse conserva su marca, para no sufrir inanición.
+- Componentes de proceso de un gestor: compilador DML, precompilador de DML incorporado, intérprete DDL y **motor de ejecución**; aparte, gestores de almacenamiento, memoria intermedia, transacciones y recuperación.
+- Normalizar, ejemplo: R(A1, A2, A3, A4, A5, A6), clave (A1, A2, A3), con A2→A4 y A5→A6. **2FN**: A4 depende de parte de la clave: sale (A2, A4). **3FN**: A6 depende de un no clave: sale (A5, A6). Resultado: **(A1, A2, A3, A5), (A2, A4), (A5, A6)**.
+- `mysql -u root -p --database=x < 01.sql`: pide la **contraseña**, usa la base `x` y ejecuta el archivo.
+# Buscar imágenes por su contenido
+La técnica **CBIR** (*content-based image retrieval*) busca imágenes por sus características visuales, como los colores, las texturas o las formas. No depende de los metadatos ni de las etiquetas que alguien haya escrito.
+# Más sobre objetos, Oracle y SQL Server
+**OQL** es el lenguaje de consulta de las bases de datos de objetos definido por ODMG, con una sintaxis parecida a la de SQL. **Matisse**, ObjectDB y db4o son ejemplos de gestores de objetos.
+En Oracle, `CREATE USER ana IDENTIFIED BY clave` crea un usuario con contraseña. En RMAN, `LIST SCRIPT NAMES` enumera los guiones guardados.
+En SQL Server, `DBCC CHECKIDENT ('tabla', RESEED, 0)` reinicia el contador de una columna de identidad. `SELECT TOP(10)` con `ORDER BY fecha DESC` devuelve los diez últimos. **Machine Learning Services** ejecuta Python y R dentro del propio gestor; **RevoScaleR** es su paquete de R para transformar datos y crear modelos.
+Un **outrigger** es una dimensión de un almacén de datos enlazada a otra dimensión, y no a la tabla de hechos.
+@@ IV.2
+# También cae en el examen
+- **Paxos** y **Raft**: algoritmos de **consenso** para que varios nodos acuerden un único valor aunque alguno falle. **2PC**: confirmación en dos fases, que bloquea si cae el coordinador.
+- Oracle: `tnsnames.ora` traduce en el cliente el alias de conexión; `listener.ora` configura la escucha en el servidor.
+@@ II.6
+# También cae en el examen
+- **Parent first**: el cargador de clases busca primero en el servidor y las bibliotecas comunes; **parent last**, primero en el módulo web, luego en la aplicación y al final en el sistema. Sirve para que una aplicación lleve su propia versión de una biblioteca.
+- **WS-Security**: cabecera SOAP con firma (XML Signature), cifrado (XML Encryption) y credenciales. Desaconseja la firma ***enveloped***, porque las cabeceras cambian por el camino.
+- Reparto en balanceadores: **conexiones mínimas ponderadas** elige el menor cociente **conexiones / peso**. Ejemplo: A 10/4 = 2,5; B 9/3 = 3; C 5/2 = 2,5; D 2/1 = **2**: gana D.
+@@ II.7
+# También cae en el examen
+- **Registro de imágenes**: se sube con `push` y se baja con `pull`. **Público**, para proyectos abiertos; **privado**, para lo corporativo, con análisis de vulnerabilidades y firma.
+- **etcd**: almacén clave-valor consistente que guarda **todo el estado** del clúster. Se protege con TLS, acceso restringido, cifrado en reposo y copias.
+- `automountServiceAccountToken: false` evita montar en el *pod* el testigo de la cuenta de servicio cuando no se necesita. Se completa con RBAC de mínimo privilegio.
+- La ventaja principal de escalar microservicios es la **granularidad**: se amplía solo el componente con demanda, y no toda la aplicación.
+- Prácticas DevOps: integración y entrega continuas, control de versiones, desarrollo ágil, infraestructura como código, gestión de la configuración y supervisión.
+# Contenedores: verbos de Docker
+- `docker pull` descarga una imagen y `docker run` crea e inicia un contenedor a partir de ella.
+- `docker ps` lista los contenedores en marcha; `docker ps -a`, también los parados.
+- `docker stop` pide que el contenedor termine de forma ordenada; `docker kill` lo corta de inmediato.
+- `docker rm` borra un contenedor y `docker rmi`, una imagen.
+@@ II.8
+# También cae en el examen: subredes resueltas
+- Direcciones útiles: 2^(32 − prefijo) − 2. Un **/28** tiene 16 direcciones y **14 útiles**. En 136.145.9.32/28: red .32, equipos **.33 a .46**, difusión .47.
+- 135.26.41.80/28: red .80, equipos .81 a **.94**, difusión .95. Truco: los /28 empiezan en múltiplos de 16.
+- Tabla rápida: /24, 254; /25, 126; /26, 62; /27, 30; /28, 14; /29, 6; /30, 2.
+- **VLSM**: usar máscaras distintas en la misma red según los equipos de cada subred. Se reparte de **mayor a menor**. **CIDR**: agrupar redes en un prefijo.
+- Privadas (RFC 1918): 10.0.0.0/8, 172.16.0.0/12 y 192.168.0.0/16. Una red como 195.57.72.0 es **pública**: usarla dentro sin tenerla asignada impide llegar a la auténtica. En una red privada /24 caben 254 equipos.
+- **SAP** (*Service Access Point*): punto donde una capa N ofrece servicios a la N + 1. **PDU**: unidad entre capas iguales; **SDU**: datos recibidos de la capa superior.
+- `traceroute` aumenta el **TTL** y recoge los avisos **ICMP** de tiempo excedido; en Linux envía UDP por defecto, y en Windows `tracert`, ICMP. Tabla de rutas: `netstat -r`, `ip route` o `route print`.
+- **6LoWPAN**: IPv6 comprimido sobre IEEE 802.15.4, para dispositivos de bajo consumo.
+@@ IV.13
+# También cae en el examen
+- **Punto neutro** (IXP): infraestructura donde los operadores intercambian tráfico directamente. Reduce coste y latencia. En España, **ESpanix** en Madrid y **CATNIX** en Barcelona.
+- IPv6 en DNS: registro **AAAA** (quad-A). El A6 quedó como experimental y después histórico (RFC 6563, de 2012). Resolución inversa: `ip6.arpa`.
+- ***Pharming***: manipular la resolución DNS o el archivo *hosts* para llevar a una web falsa aunque se escriba bien la dirección.
+- IPsec y TLS pueden usarse **a la vez**: actúan en capas distintas.
+# El saludo de TLS 1.3
+El cliente envía **ClientHello** y el servidor responde con **ServerHello**. En TLS 1.3 basta un viaje de ida y vuelta (**1-RTT**) para empezar a cifrar, frente a los dos de TLS 1.2.
+@@ II.10
+# También cae en el examen
+- El **ransomware** afecta sobre todo a la **disponibilidad** y también a la **integridad**, porque altera los archivos al cifrarlos; si además los roba, a la confidencialidad.
+@@ II.13
+# También cae en el examen
+- **TEMPEST**: obtener información a partir de las **emanaciones electromagnéticas** de los equipos. Se combate con apantallamiento, jaulas de Faraday, zonificación y equipos certificados.
+- ***Botnet***: red de equipos infectados (*zombis*) controlados a distancia. ***Smishing***: engaño por SMS; ***vishing***, por voz; ***quishing***, por código QR. **0-day**: fallo sin parche.
+- **Ryuk**: *ransomware* dirigido a organizaciones, conocido por atacar al SEPE en 2021. Otros nombres: WannaCry (2017), LockBit, Conti.
+- Confidencialidad y autenticidad con clave asimétrica: A firma con su **privada** y cifra con la **pública de B**: Pb(Ka(M)). B abre con su privada y comprueba con la pública de A.
+- **Segregación de funciones**: quien desarrolla no debe pasar a producción ni auditarse a sí mismo; quien administra el sistema no debería administrar la seguridad que lo controla.
+# Plan director de seguridad
+Un **plan director de seguridad** ordena los proyectos que reducen los riesgos hasta un nivel aceptable. INCIBE lo organiza en seis fases: conocer la **situación actual**, conocer la **estrategia** de la organización, **definir** los proyectos, **clasificarlos y priorizarlos**, **aprobar** el plan y **ponerlo en marcha**.
+Se revisa cuando cambian los riesgos, la estrategia o los recursos. No es lo mismo que el plan de continuidad, que solo se ocupa de seguir prestando el servicio tras un incidente.
+@@ II.15
+# También cae en el examen
+- **Duración y esfuerzo**: 10 horas de trabajo a 2 horas diarias son **5 días** de duración. En el Gantt la barra mide **duración**.
+- Plan de gestión de un proyecto: alcance, calendario, presupuesto, recursos, riesgos, calidad y comunicaciones. Los diagramas de diseño **no** forman parte de él.
+- **Minimax**: elegir la opción cuyo peor resultado sea el menos malo; es la base de los juegos de dos contrincantes.
+@@ II.17
+# También cae en el examen
+- ***Chatbot***: programa que conversa usando procesamiento del lenguaje natural. **Minimax**, con **poda alfa-beta**, es el algoritmo clásico para juegos de dos con información completa.
+- ***Naive Bayes***: algoritmo de **clasificación** que aplica el teorema de Bayes y supone independencia entre atributos.
+# Cómo se hablan los agentes
+**KQML** es un lenguaje para que los agentes inteligentes se comuniquen e intercambien conocimiento. Le siguió **FIPA-ACL**, de la organización FIPA. **JADE** no es un lenguaje, sino un entorno en Java para construir agentes.
+En ciencia de datos, el **binning** agrupa valores continuos en intervalos, como pasar de edades a tramos de edad.
+@@ III.1
+# También cae en el examen
+- ***Code and fix***: programar y corregir sin planificar. Rápido al principio y muy caro de mantener.
+- **Cascada**: rígido, exige acabar cada fase antes de la siguiente y el usuario ve el resultado tarde.
+- **Espiral** (Boehm, 1988): cada vuelta fija objetivos, **analiza riesgos**, desarrolla y planifica. Exige experiencia en riesgos; poco operativo en proyectos pequeños.
+- **Ingeniería inversa**: del código a la especificación. **Reestructuración**: mismo nivel, mejor forma. **Reingeniería**: inversa más desarrollo nuevo.
+@@ III.2
+# También cae en el examen: Métrica v3 por dentro
+- Procesos: **PSI**; **EVS, ASI, DSI, CSI, IAS** (desarrollo) y **MSI**. Interfaces: gestión de proyectos, seguridad, aseguramiento de la calidad y gestión de la configuración. La **documentación** es transversal a todas las fases.
+- Participantes, perfiles: **directivo**, **jefe de proyecto** (estima el esfuerzo, elige la estrategia de desarrollo, fija la estructura y el calendario), **consultor** (asesora en lo que tiene conocimiento especializado), **analista** y **programador**.
+- **JRP**: sesiones para implicar a la **alta dirección** y decidir más rápido. **JAD**: diseño conjunto con usuarios.
+- **GPI 1.1**, identificar elementos a desarrollar: en orientación a objetos produce el **catálogo de clases**; en estructurado, el de procesos o funciones.
+- Diagrama de estructura de cuadros: los **parámetros** son flechas junto a la conexión: círculo **vacío**, dato; círculo **relleno**, **control**.
+- **Scrum Master** elimina impedimentos; **Product Owner** ordena la pila; los **Developers** crean el incremento.
+- **CMMI nivel 3, definido**: la organización usa estándares comunes que orientan los proyectos, programas y carteras. Nivel 2, gestionado por proyecto; 4, cuantitativo; 5, optimización.
+@@ III.3
+# También cae en el examen
+- Un requisito debe ser necesario, no ambiguo, completo, singular, viable, **verificable** y trazable (ISO/IEC/IEEE 29148). «Rápido y amigable» **no es verificable**; «menos de 2 segundos en el 95 % de las consultas», sí.
+- **Matriz de trazabilidad**: une cada requisito con su origen, diseño, código y prueba, para saber si se cumple y qué afecta un cambio.
+- ***Brainstorming***: grupo **heterogéneo**, de varios departamentos; primero cantidad y sin crítica, después se filtra.
+- Diccionario de datos en **EBNF**: `=` se compone de; `+` y; `[ ]` opcional o alternativa; **`{ }` iteración**; `( )` agrupación u opcional según variante; `|` alternativa; `* *` comentario.
+@@ III.4
+# También cae en el examen
+- Relación **n:m** entre dos entidades: **tres** tablas. **1:n**: dos, con la clave ajena en el lado n. **1:1**: una o dos, según la participación.
+- Ayuntamiento y comunidad autónoma: 1:n, con el ayuntamiento en el lado **n** y participación **obligatoria**, (1,1).
+- Jerarquías: **total o parcial** (¿todo elemento general está en alguna subentidad?) y **exclusiva o solapada**. Un **subconjunto**, con una sola subentidad, es siempre **parcial y exclusivo**.
+- Atributos en E/R extendido de Métrica: **univaluado o multivaluado**, **obligatorio u opcional**, simple o compuesto, y derivado.
+- Un **objeto de datos** del modelo de datos encapsula solo **datos**; la clase, además, operaciones.
+@@ III.5
+# También cae en el examen
+- **Pila (LIFO)**: I(1), I(2), E()=2, I(3), I(5), I(7), E()=7, E()=5. **Cola (FIFO)**: con las mismas entradas saldrían 1, 2 y 3.
+# Compresión sin pérdida
+**Huffman** asigna códigos cortos a los símbolos frecuentes y largos a los raros. **LZW** construye un diccionario de secuencias repetidas y las sustituye por un índice; lo usa el formato GIF. **LZ77** señala repeticiones anteriores mediante distancia y longitud; combinado con Huffman forma **DEFLATE**, la base de ZIP, gzip y PNG.
+@@ III.6
+# También cae en el examen
+- Generar documentación desde el código: **Doxygen** (varios lenguajes), **Javadoc** (Java), **Sphinx** (Python). Entornos: Eclipse, IntelliJ, Visual Studio, Anjuta (GNOME).
+@@ III.7
+# También cae en el examen
+- **Fallo de regresión**: algo que funcionaba deja de hacerlo, o aparece un error nuevo, tras introducir un cambio o una corrección.
+- **TDD**: rojo, verde y refactorizar. Al refactorizar no cambia el comportamiento y **todas las pruebas deben volver a pasar** antes de darlo por terminado.
+- ***Fuzzing***: caja negra con entradas aleatorias, inválidas o malformadas.
+# Similitud de código e IA en el dispositivo
+Las herramientas de detección de **plagio** en el código, como **MOSS** o **JPlag**, comparan la estructura de los programas y no solo el texto. Por eso detectan copias aunque se hayan cambiado los nombres de las variables.
+En las aplicaciones de Apple, **Core ML** ejecuta modelos de aprendizaje automático en el propio dispositivo, y **Create ML** permite entrenarlos.
+@@ III.13
+# También cae en el examen
+- **McCabe**, complejidad ciclomática: V(G) = aristas − nodos + 2, o decisiones + 1. Con 11 aristas y 9 nodos, 4. Orientación: hasta 10, sencilla; más de 50, casi imposible de probar.
+- **SonarQube** analiza más de 30 lenguajes, entre ellos Java, C#, Python, JavaScript y **PL/SQL**, según la edición.
+@@ III.9
+# También cae en el examen
+- En un diagrama de **comunicación**, si un mensaje a `Calendario` lleva un parámetro de tipo `DescripcionEvento`, entre ambas clases hay una **dependencia**.
+- El **diagrama de despliegue** muestra **nodos** y **conexiones**, y qué componentes se ejecutan en cada uno.
+- Los patrones de **comportamiento** se ocupan de la comunicación entre objetos y el reparto de responsabilidades; los de creación, de instanciar; los estructurales, de componer.
+@@ III.10
+# También cae en el examen
+- Empaquetado: **JAR**, clases y EJB; **WAR**, web; **EAR**, aplicación completa; **RAR**, conector JCA; **SAR**, servicio, formato propio de JBoss. 
+- ***Sandbox***: el código se ejecuta con recursos limitados por la JVM y no alcanza otros del equipo.
+- **JSF** (hoy Jakarta Faces): componentes reutilizables de interfaz en servidor. **JSSE**: TLS en Java. **JDBC**: acceso a bases de datos. **GlassFish**: servidor de aplicaciones libre e implementación de referencia de Java EE.
+- Beans de sesión: los ***stateless*** se comparten desde un conjunto, así que hacen falta **menos** instancias que con ***stateful***, que reservan una por cliente. ***Singleton***: una por aplicación.
+# Java: detalles de los supuestos
+- **LocalDate** guarda una fecha, **LocalTime** una hora y **LocalDateTime** las dos juntas, sin zona horaria.
+- En JUnit 5, `assertThrows` comprueba que un método lanza la excepción esperada.
+- `mvn spring-boot:run` arranca una aplicación Spring Boot con Maven, y la versión del proyecto está en `pom.xml`.
+- `wsimport` genera las clases de un cliente a partir de un WSDL. Dejó de venir en el JDK desde Java 11.
+- Un `int` es un tipo primitivo y no tiene métodos: `numero.equals(5)` no compila.
+@@ III.11
+# También cae en el examen
+- **LINQ** incorpora consultas al lenguaje: *to Objects*, *to XML*, *to SQL* y ***to Entities***, esta última sobre el modelo conceptual de **Entity Framework**.
+- **ASP** clásico admite VBScript y JavaScript (JScript): `<%@ language="javascript" %>`. **ASCX**: control de usuario de Web Forms; **ASPX**: página.
+@@ III.12
+# También cae en el examen
+- **XSS persistente**: el código queda guardado, por ejemplo en un foro, y se ejecuta en cada visita. **Reflejado**: viaja en la petición. **DOM**: lo provoca el propio JavaScript. Defensa: codificar la salida, validar y CSP.
+- **RSS**: canal con elementos (título, enlace, descripción). La extensión **Dublin Core** añade metadatos; `dc:format` indica el tipo de medio, como `text/html`.
+# Angular, PHP y servidor web en una lectura
+En **Angular**, `[(ngModel)]` enlaza en los dos sentidos, `[propiedad]` solo hacia la vista y `(evento)` hacia el código. La tubería `date` da formato a una fecha: `{{ f | date:'dd/MM/yyyy' }}`. Las pruebas unitarias van en archivos `.spec.ts`.
+En **PHP**, `$_SESSION` guarda los datos de la sesión, `$_GET` los de la dirección y `$_POST` los del cuerpo de la petición.
+En **Apache**, cada bloque `<VirtualHost>` atiende un dominio, y así un mismo servidor aloja varios.
+**WSIL** es un documento que enumera los servicios web de un sitio. Es una alternativa sencilla al registro UDDI.
+@@ III.14
+# También cae en el examen
+- Principios actuales de **WCAG 2**: perceptible, operable, comprensible y robusto. **WCAG 1.0** se resumía en dos: asegurar una **transformación** elegante y hacer el contenido **comprensible y navegable**, con 14 pautas y tres prioridades.
+- Normativa histórica que aún aparece: RD 1494/2007 y **UNE 139803**, prioridades 1 y 2, exigibles desde el 31 de diciembre de 2008. Hoy rige el **RD 1112/2018** con la **EN 301 549**.
+- **Lector de pantalla** (NVDA, JAWS, VoiceOver): discapacidad visual. **Magnificador**: baja visión. **Pulsadores** y seguimiento ocular: movilidad. **Subtítulos**: audición.
+- Buena experiencia: navegación **clara e intuitiva**, respuesta visible y prevención de errores.
+# Reglamento de accesibilidad cognitiva: RD 707/2026
+Aprobado el 2 de septiembre de 2026, **en vigor desde el 2 de enero de 2027**. Desarrolla la **Ley 6/2022** y fija mínimos para todo el territorio.
+- **Principios propios**: diseño universal, orientación, seguridad, diversidad de necesidades, autonomía, adaptación y **validación** con personas con dificultades cognitivas.
+- **Información**: fácil de comprender y **sin coste adicional**. Si no se exige lectura fácil ni lenguaje claro, al menos **lenguaje sencillo**.
+- **Definiciones**: **lectura fácil**, pautas de redacción, diseño y validación (**UNE 153101**); **lenguaje claro**, que quien lee encuentre, entienda y use la información (**UNE-ISO 24495-1**); **lenguaje sencillo**, frases cortas, palabras comunes y sin acrónimos; **comunicación aumentativa**, la que complementa el habla; **alternativa**, la que la sustituye.
+- **Administraciones** (art. 10): formularios, solicitudes y guías en **lectura fácil**; apoyos visuales o auditivos en las guías de webs y aplicaciones; personal formado; trámites electrónicos comprensibles, además de cumplir el RD 1112/2018. Pueden usar chat o inteligencia artificial como guía.
+- **A petición**: con discapacidad intelectual acreditada y grado del **33 %** o más, el procedimiento sigue con medidas de accesibilidad desde ese momento, y con acompañante si se quiere.
+- **Empleo público**: la información de las convocatorias tiene versión en lectura fácil.
+> Vigor, 2 de enero de 2027. Formularios de la Administración: lectura fácil.
+# Un producto de privacidad que no es de pruebas
+**OneTrust** gestiona la privacidad, el consentimiento y las cookies. No es una herramienta de pruebas, como Selenium, JMeter o SonarQube.
+# Qué queda del Real Decreto 1494/2007
+El Real Decreto 1112/2018 derogó sus artículos 5, 6 y 7, dedicados a las páginas web. El resto, sobre telecomunicaciones y medios, no quedó derogado por esa norma.
+@@ III.15
+# También cae en el examen
+- **PMML**: lenguaje XML para intercambiar **modelos predictivos** entre herramientas de minería de datos. **ONNX** cumple un papel parecido en redes neuronales.
+- **CART**, **C4.5** y **Naive Bayes** clasifican; **k-medias** y **DBSCAN** agrupan; **Apriori** busca asociaciones.
+@@ IV.5
+# También cae en el examen: RAID con números
+- **RAID 0**: sin redundancia. Con discos de 1 TB y 500 GB se aprovechan 2 × 500 GB = **1 TB**. **RAID 1**: 50 %. **RAID 5**: n − 1 discos; con el mínimo de tres se pierde el **33 %**, el máximo posible. **RAID 6**: n − 2, mínimo cuatro. **RAID 10**: **50 %**.
+- Cuatro discos, máxima capacidad con redundancia: **RAID 5**, 75 % útil.
+- **DAS**: conectado al equipo. **NAS**: acceso a **archivos** por red (NFS, SMB). **SAN**: **red** o arquitectura de almacenamiento a nivel de **bloque** (Fibre Channel, iSCSI).
+- Nombre **iSCSI**: `iqn.aaaa-mm.autoridad:nombre-único`, con el año y mes en que se registró el dominio; por ejemplo, `iqn.2004-05.es.ejemplo:disco1`.
+@@ IV.6
+# También cae en el examen
+- Refrigeración: 50 kW de carga TI con margen del 30 %: 50 × 1,30 = **65 kW**. Casi toda la electricidad consumida acaba en calor.
+@@ IV.7
+# También cae en el examen
+- **Categorías**: 5e, 100 MHz; **6, 250 MHz**; **6A, 500 MHz** y 10GBASE-T a 100 m; 7, 600; 7A, 1.000; 8, 2.000 MHz y 30 m.
+- **Monomodo**: un único camino de luz, sin dispersión modal, más distancia y láser; ventanas de 1310 y 1550 nm. **Multimodo**: varios modos con velocidades distintas que deforman la señal; 850 y 1300 nm.
+- **G.711**: codificación de voz a 64 kb/s con **ley A** (Europa) y **ley µ** (Norteamérica y Japón).
+- La banda de **24,5 a 26,5 GHz** se destinó a acceso radio fijo punto a multipunto (LMDS); hoy la banda de 26 GHz es pionera de 5G.
+@@ IV.10
+# También cae en el examen
+- **xDSL**: RDSI, 128 kb/s; **HDSL**, simétrico de 2 Mb/s con dos o tres pares, para empresas; SDSL, simétrico con un par; **ADSL**, 8 Mb/s; ADSL2, 12; **ADSL2+ (G.992.5)**, **24 Mb/s**; **VDSL2**, 100 o más. Orden de menor a mayor bajada: RDSI, HDSL, ADSL, VDSL.
+- **X.25**: interfaz entre el equipo terminal (DTE) y el de terminación (DCE) en redes de conmutación de **paquetes**, con circuitos virtuales y corrección en cada salto.
+- **MPLS**: **LER**, en el borde, pone y quita etiquetas; **LSR**, en el núcleo, las conmuta; **LSP**, camino. En **GMPLS**, que extiende el control a redes ópticas y TDM, los LSP pueden ser **bidireccionales** con las mismas características en ambos sentidos.
+- **Convergencia**: tiempo hasta que todos los routers tienen una visión coherente tras un cambio. **OSPF**: si cae un enlace, los dos extremos emiten **LSA** nuevos, que se inundan por el área, y cada router recalcula con Dijkstra.
+# Interior de una aplicación Android
+El código compilado se guarda en archivos **.dex**. Los ejecutaba la máquina virtual **Dalvik** hasta que **ART** la sustituyó en Android 5.0.
+@@ IV.11
+# También cae en el examen
+- **ESS**: varios BSS con el mismo SSID unidos por un sistema de distribución; los puntos de acceso vecinos usan **canales distintos** para no interferir. **IBSS**: red ad hoc.
+- **Wi-Fi 7** (802.11be): canales de **320 MHz**, 4096-QAM, operación multienlace (**MLO**), **varias unidades de recursos** (MRU) por equipo y ***preamble puncturing***, que excluye la parte del canal con interferencia sin perder el resto.
+- **DECT** en Europa: **1880-1900 MHz**; en Estados Unidos, 1920-1930.
+@@ IV.12
+# También cae en el examen
+- **PGP**: confianza en red entre usuarios. **S/MIME**: confianza en autoridades de certificación. **Bombas lógicas**: código que se activa con una condición. **ReDoS**, **Slowloris** y **SYN flood** son formas de denegación de servicio.
+# Puertos del acceso remoto
+**RDP** usa el puerto 3389; **SSH**, el 22; **VNC**, el **5900** más el número de pantalla; y Telnet, el 23, sin cifrar. Ninguno debe quedar expuesto directamente a Internet: se accede a través de una VPN o de una pasarela con doble factor.
+@@ IV.14
+# También cae en el examen
+- **MOS**: 5, excelente; **4, buena, con imperfecciones perceptibles pero sonido claro**; 3, aceptable; 2, pobre; 1, mala.
+- ***Jitter***: variación del retardo entre paquetes; se compensa con una memoria intermedia. **PLS**: léxico de pronunciación para VoiceXML y síntesis.
+@@ IV.15
+# También cae en el examen
+- UMTS: **Nodo B**, transmisión radio con el móvil; **RNC**, controla los recursos radio; **MSC**, conmuta voz; **HLR**, datos permanentes del abonado; **VLR**, asociado a un MSC, datos **temporales** de quienes están en su zona; **SGSN y GGSN**, datos.
+- Modelos de propiedad: **BYOD**, del empleado; **COPE**, corporativo con uso personal; **CYOD**, a elegir de una lista; **COBO**, corporativo **solo** para trabajo.
+- **Geofencing**: actuar cuando el dispositivo **entra o sale** de una zona. **OMA DRM**: protección de derechos digitales en móviles.
+- ***Trunking***: red privada de radio en grupo cerrado, con canales compartidos de forma dinámica; norma digital, **TETRA**.
+@@ IV.16
+# También cae en el examen
+- **SRT**: sobre **UDP**, con retransmisión selectiva (**ARQ**), cifrado **AES** y baja latencia en redes inestables. **HLS**: segmentos por HTTP, muy compatible y con más latencia.
+- **HEVC** es H.265 (UIT-T) y MPEG-H Parte 2. **DVB-T** es el sistema de TDT europeo, usado también en **Australia**; ATSC, en Estados Unidos; ISDB-T, en Japón y gran parte de Sudamérica.
+@@ III.8
+# También cae en el examen
+- Estrategias: **directa**, de golpe, barata y arriesgada; **paralela**, ambos sistemas a la vez, segura y cara; **por fases**; **piloto**, primero una sede.
+@@ I.3
+# El Gobierno en funciones
+Un Gobierno en funciones se limita al despacho ordinario, salvo urgencia o interés general acreditados. Su Presidente **no** puede proponer la disolución de las Cámaras, plantear la cuestión de confianza ni proponer un referéndum consultivo. El Gobierno tampoco puede aprobar el proyecto de presupuestos ni presentar proyectos de ley. **Sí** puede aprobar decretos-leyes.
+@@ II.9
+# Eventos y datos en el navegador
+`onmouseover` se dispara al situar el puntero sobre un elemento y `onclick`, al pulsarlo.
+`JSON.parse()` convierte un texto JSON en un objeto y `JSON.stringify()` hace lo contrario.
+En JavaScript, `==` compara tras convertir los tipos: `123 == '123'` es verdadero. `===` exige también el mismo tipo: `123 === '123'` es falso.
+En CSS, `border-radius` redondea las esquinas y `box-shadow` añade una sombra. En HTML, `maxlength` limita los caracteres de un campo.
+@@ IV.4
+# Git: órdenes que se confunden
+- `git fetch` descarga los cambios del servidor sin mezclarlos. `git pull` los descarga y los mezcla.
+- `git cherry-pick` copia un único commit a la rama actual.
+- `git add` prepara un cambio, que queda en estado *staged*, y `git commit` lo guarda.
+- `git reflog` muestra los movimientos recientes de las referencias, y sirve para recuperar un commit que parecía perdido.
+- Una **pull request** es una propuesta para revisar y fusionar una rama. Es una función de plataformas como GitHub, no una orden de Git.
+- Los flujos de **GitHub Actions** se guardan en `.github/workflows`.
+@@ IV.8
+# Configurar un puerto en un conmutador
+En los equipos Cisco, un puerto de usuario se configura con `switchport mode access` y `switchport access vlan 10`. Un enlace entre conmutadores, con `switchport mode trunk`.
+`ip helper-address` reenvía las peticiones DHCP a un servidor que está en otra red.
+Con *port security*, una dirección MAC **sticky** se aprende de forma automática y se puede guardar en la configuración.
+@@ I.2
+# Requisitos del Defensor del Pueblo
+Puede ser elegido cualquier español **mayor de edad** que esté en pleno disfrute de sus derechos civiles y políticos. No necesita ser jurista ni parlamentario.
+@@ II.11
+# Quién dirige una auditoría del ENS
+Según la guía **CCN-STIC 802**, el equipo lo dirige un **auditor jefe**. Debe acreditar formación y experiencia con certificaciones reconocidas, nacionales o internacionales, o demostrar al menos **cuatro años** de experiencia en auditoría de tecnologías de la información.
+La guía **CCN-STIC 809** regula la declaración y la certificación de conformidad.

@@ -1,0 +1,280 @@
+@@ atenc
+# Guía de un turno completo
+**Antes de abrir**: puesto ordenado, equipo encendido, impresos y folletos vigentes, avisos del día, accesos sin obstáculos, bucle magnético comprobado. Un cartel con información caducada produce más quejas que no tener cartel.
+**Durante**: mirar la cola además de a la persona, detectar a quien necesita prioridad (embarazo avanzado, movilidad reducida, urgencia real), avisar de retrasos **antes** de que pregunten y agrupar gestiones.
+**Al cerrar**: nadie se queda sin respuesta por minutos; se atiende a quien ya tiene turno o se le da cita. Documentación recogida, sesión bloqueada, incidencias anotadas.
+Regla de los tres datos al derivar: **unidad, forma de contacto y qué decir allí**.
+# Preguntas frecuentes: contestar sin mandar a otra ventanilla
+- «¿Cuánto tardan?». Plazo máximo legal, qué ocurre si no contestan y cómo consultar el estado. No prometer fecha.
+- «¿Me lo puede hacer usted?». Asistir sí; decidir por la persona, no.
+- «No tengo ordenador». Registro presencial, funcionario habilitado, teléfono y punto con ayuda.
+- «No me llegó la carta». Comprobar intentos y anuncio; explicar cómo personarse y pedir copia.
+- «¿Me conviene recurrir?». Se explican vías, plazos y efectos; el consejo jurídico corresponde a un profesional o al servicio de orientación.
+- «Quiero hablar con el jefe». Ofrecer la vía, tomar nota y, si está disponible, avisar con un resumen.
+# Atención no presencial con ejemplos
+Correo recibido: «Mandé los papeles hace meses y nadie dice nada!!!».
+Respuesta: «Buenos días, Marta: Recibimos su solicitud el 3 de febrero, con número 2026-145. Está en estudio y el plazo termina el 3 de agosto. Puede ver cada paso en la sede, en Mi carpeta. Si falta algún documento se lo pediremos por escrito. Un saludo, Oficina de Atención, 960 000 000». Fecha, estado, plazo, canal y firma; sin entrar en el tono.
+Teléfono, transferencia bien hecha: «Le paso con becas; soy Ana, de información. Le cuento a mi compañera que usted ya presentó el impreso, para que no tenga que repetirlo. Si se corta, el número directo es este».
+Chat: si la conversación se corta, dejar un mensaje con lo resuelto y lo pendiente.
+Redes sociales: contestar en público lo general y pasar a un canal seguro para el caso concreto. Nunca escribir ahí datos de un expediente.
+# Discapacidad: más situaciones resueltas
+- Persona sorda con intérprete: se mira a la **persona sorda**, no al intérprete. Se deja tiempo entre preguntas porque hay traducción.
+- Persona con baja visión: contraste, letra grande, lupa, luz sin reflejos. No todas usan braille.
+- Persona con afasia: comprende, y puede costarle hablar. Preguntas de sí o no, dibujos, tiempo.
+- Persona con ansiedad: explicar pasos y duración, ofrecer un lugar tranquilo.
+- Usuario de silla ante una sala sin acceso: no se le atiende en la calle; se traslada la atención a un espacio digno y se comunica la barrera.
+- Tarjeta de discapacidad: acredita el grado; no se pregunta por el **diagnóstico** si no lo exige el trámite.
+Ayudas técnicas: **SVIsual** (videointerpretación), pictogramas **ARASAAC**, encaminamientos en el suelo, señalización con contraste, lectores de pantalla.
+# Violencia de género en el mostrador
+Si una mujer lo revela o hay indicios: escuchar en privado, creer sin interrogar, no juzgar ni hablar con el agresor, preguntar por el **peligro inmediato** (112) y ofrecer el **016**: gratuito, todas las horas, no deja rastro en la factura, aunque hay que borrar el registro del teléfono. No dar a un tercero datos de localización, aunque diga ser familia.
+# Autoevaluación
+- «La empatía exige dar la razón». **Falso**: es comprender, no conceder.
+- «El tono puede contradecir las palabras». **Verdadero**.
+- «A una persona sorda hay que gritarle». **Falso**.
+- «Una mampara es una barrera física». **Verdadero**.
+- «Se puede dar por teléfono el estado de un expediente si dicen el DNI». **Falso** sin verificación prevista.
+- «Reformular ayuda a comprobar que se ha entendido». **Verdadero**.
+@@ infoadm
+# Red de información, nivel por nivel
+**Punto de Acceso General** y 060: primer nivel, consultas comunes. **Oficina del ministerio u organismo**: segundo nivel, materias propias. **Unidad gestora**: tercer nivel, estado y contenido del expediente. Escalar sin necesidad colapsa a quien resuelve; quedarse sin escalar deja al ciudadano sin respuesta.
+**Red 060**: oficinas de los tres niveles de Administración colaboran mediante convenios. Una **Oficina de Asistencia** estatal registra también escritos para comunidades y ayuntamientos.
+Fuentes que se deben consultar en este orden: **norma publicada**, sede electrónica, instrucción interna y experiencia. Un blog o un asistente de IA no son fuente para informar.
+# Ficha informativa bien hecha
+Trámite: título, a quién va dirigido, requisitos, documentos, plazo de presentación, **plazo de resolución y silencio**, dónde y cómo, tasas, normativa, órgano, recursos y **fecha de actualización**.
+Ejemplo breve: «Duplicado de certificado. Quién: titular o representante. Qué necesita: solicitud y, si la presenta otra persona, autorización. Cuánto tarda: hasta tres meses; si no hay respuesta, consulte el sentido del silencio de su procedimiento. Cuánto cuesta: gratis».
+Error habitual: copiar el artículo entero y no decir qué tiene que **hacer** la persona.
+# Representación y apoderamiento
+Para **formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir y renunciar**, hay que **acreditar** la representación. Para actos de mero trámite se **presume**.
+Formas de acreditarla: documento notarial, **comparecencia** personal o electrónica (*apud acta*), o inscripción en el **Registro Electrónico de Apoderamientos**. Tipos: **general**, para cualquier Administración; para una Administración concreta; o para **trámites** determinados. Validez máxima de **cinco años**, prorrogable.
+Si falta la acreditación, el acto se tiene por realizado si se aporta en **diez días**.
+Ejemplo: un hijo presenta el recurso de su madre sin documento. Se admite y se requiere acreditarlo. Pedir información general por ella no necesita nada.
+# Documentos que no hay que pedir
+Artículo **28**: los interesados tienen derecho a **no aportar** documentos que ya estén en poder de la Administración actuante o hayan sido elaborados por cualquier otra. La Administración puede consultarlos **salvo que el interesado se oponga**; si una norma especial exige consentimiento expreso, como en ciertos datos tributarios, se pide.
+No se exigen **originales**, salvo que la norma lo establezca, ni datos no requeridos. Con copia sirve; si hay dudas de relevancia, se puede requerir cotejo.
+Caso: beca que pide empadronamiento y renta. Se consultan por la **Plataforma de Intermediación** con la autorización que corresponda; no se manda a la persona a otra oficina.
+# Buzones que se confunden
+**Queja** (RD 951/2005), **denuncia** administrativa (comunica un hecho que puede iniciar procedimiento; el denunciante no es interesado por serlo), **canal interno** de la Ley 2/2023 (infracciones graves, con confidencialidad y prohibición de represalias), **reclamación de responsabilidad** (pide indemnización), **reclamación de consumo**, **recurso**, **petición** y **reclamación previa** de Seguridad Social, en **treinta días**.
+Una sola carta puede contener varias. Se califican por su **contenido**, no por el título: el error de denominación de un recurso no impide tramitarlo si se deduce su carácter.
+# Autoevaluación
+- «El silencio en una solicitud de transparencia es positivo». **Falso** según la ley estatal: desestimatorio.
+- «Pedir información pública requiere ser español». **Falso**.
+- «El apoderamiento dura para siempre». **Falso**: máximo de cinco años, prorrogable.
+- «La carta de servicios contiene compromisos». **Verdadero**.
+- «Si alguien titula mal su recurso, se inadmite». **Falso**.
+- «El Defensor del Pueblo cobra una tasa». **Falso**.
+@@ docreg
+# De la ley a la mesa: artículos que se aplican cada día
+- **66**, contenido de la solicitud: nombre y apellidos o representante, **medio electrónico o lugar** para notificaciones, hechos, razones y petición, lugar y fecha, **firma** y órgano con su código. Los modelos específicos obligatorios se usan si existen.
+- **68**, subsanar: **diez días**; ampliables hasta **cinco** más si no es selectivo o de concurrencia competitiva. Si no se atiende, **desistimiento** previa resolución.
+- **69**, declaración responsable. **71**, impulso de oficio y orden riguroso de incoación en asuntos homogéneos. **73**, trámites del interesado en diez días. **75 a 83**, instrucción, prueba, informes, **audiencia** (de diez a quince días) e **información pública** (mínimo veinte).
+- **84**, terminación: resolución, desistimiento, renuncia, **caducidad** e imposibilidad material.
+**Desistir** es dejar este procedimiento y poder empezar otro; **renunciar** es abandonar el derecho, cuando sea posible. **Caducidad** por paralización del interesado: advertencia y **tres meses**.
+# Registro con problemas reales
+- Escrito sin firma: se registra y se requiere subsanación.
+- Archivo ilegible o con virus: se deja constancia y se informa para que lo aporte bien.
+- Quien presenta no quiere mostrar el DNI: el registro puede recoger el escrito; la identificación se exige para actuar electrónicamente mediante funcionario o cuando la norma lo pida.
+- Escrito con insultos: se registra igualmente. El contenido lo valora el órgano.
+- Oferta de una licitación: canal previsto en el pliego, normalmente la **Plataforma de Contratación**; registrarla en general puede dejarla fuera.
+- Documento físico no digitalizable, como una maqueta: resguardo, custodia e identificación en el asiento.
+- Dos escritos en el mismo sobre: **dos asientos**.
+**No se registran** publicidad, documentos informativos ni los que vayan acompañando a otros, según lo que regule cada registro.
+# Seguridad y trazabilidad del expediente
+Permisos por función; cada consulta deja **huella**. Salida de papel: hoja de préstamo con quién, cuándo y devolución. Nada de fotos con el móvil personal. Bandeja de impresora vacía. Un expediente perdido se comunica y se **reconstruye** con copias y registros.
+**Testar**: tapar datos antes de entregar copia. En PDF, dibujar un rectángulo negro **no elimina** el texto: hay que usar la función de censura y comprobar que no se puede copiar.
+Para publicar listas: nombre, apellidos y **cuatro cifras** del DNI según la orientación de la AEPD; nunca el número completo junto al nombre.
+# Formatos y firma
+Formatos frecuentes del catálogo de estándares: **PDF/A**, ODT, OOXML, XML, TIFF, JPEG, PNG, CSV. Firma: **XAdES** (XML), **CAdES** (binarios), **PAdES** (PDF). Niveles: básico, con **sello de tiempo**, y de larga duración con información de validación.
+Firma en PDF: se comprueba en el panel de firmas, no por el dibujo que aparece en la página. Un garabato escaneado **no es firma electrónica avanzada**.
+**Código seguro de verificación**: vincula el documento con el órgano y permite comprobar su integridad accediendo a la sede.
+# Archivo de oficina que funciona
+Señales de que va mal: cajones «varios», copias múltiples, carpetas por persona y no por asunto. Arreglo en cuatro pasos: inventariar, **eliminar copias** autorizadas, aplicar el cuadro y fijar una rutina mensual.
+Signatura de una caja: `02.02/2024/015`: serie, año y número. **Préstamos**: testigo en el lugar del expediente. **Búsqueda**: por serie y fecha antes que por nombre.
+Medidas: un metro lineal de archivo contiene unas **ocho o diez cajas** de unos 10-12 cm. Con 1.200 expedientes de 1,5 cm: 18 metros lineales.
+# Autoevaluación
+- «La copia auténtica tiene la misma validez que el original». **Verdadero**.
+- «Un borrador forma parte del expediente». **Falso**.
+- «El registro electrónico cierra a las 14:00». **Falso**: está disponible siempre.
+- «La diligencia se envía a otra Administración para probar un hecho». **Falso**: para eso está el certificado.
+- «El principio de procedencia mezcla fondos por materias». **Falso**.
+- «Presentar en una oficina consular es válido». **Verdadero**.
+@@ infbas
+# Elegir un equipo leyendo la etiqueta
+«Portátil 14", procesador de 8 núcleos a 4,5 GHz, 16 GB DDR5, SSD NVMe de 512 GB, pantalla 1920 × 1200 a 60 Hz, Wi-Fi 6E, 2 USB-C con carga, HDMI, 1,3 kg, batería de 55 Wh».
+- Para ofimática y videollamadas **sobra**. La memoria y el SSD influyen más que unas décimas de gigahercio.
+- 55 Wh con consumo medio de 7 W: **7,9 horas** teóricas.
+- 512 GB, en Windows, unos **476 GiB**.
+- Wi-Fi 6E añade la banda de **6 GHz**. Hace falta un punto de acceso compatible.
+Comparar por precio sin mirar garantía, reparación, vida útil y consumo sale caro.
+# Interpretar especificaciones de pantalla e impresión
+Densidad: diagonal en píxeles entre pulgadas. Full HD: √(1920² + 1080²) = 2.203; en 24", **92 ppp**; en 15,6", **141**. Por eso la misma resolución se ve más pequeña en el portátil y se sube la escala.
+Foto de 3.000 × 2.000 a 300 ppp: 10 × 6,7 pulgadas, unos **25 × 17 cm**. Agrandarla a 50 cm la deja en 150 ppp: aceptable de lejos.
+Impresora de 30 ppm: 600 páginas, **20 minutos** sin contar el arranque.
+# Programas dañinos y respuesta
+- **Descargador**: trae otros. **Puerta trasera**: acceso oculto. **Rootkit**: se esconde en el sistema. **Bot**: controlado a distancia. **Criptominero**: usa tu equipo. **Registrador de teclas**. **Adware**. **Bulo**: engaña a la persona.
+- **Virus de macro**: en documentos; por eso Office bloquea macros de archivos de Internet.
+Vías: adjuntos, webs, USB, programas ilegales, contraseñas débiles y fallos sin actualizar. **Día cero**: fallo sin parche.
+Reacción ordenada ante ransomware: **no pagar por tu cuenta**, desconectar red, no apagar sin indicación, avisar, anotar mensaje y hora, no conectar copias externas al equipo infectado. Otros equipos: comprobar.
+**Contraseñas en cifras**: ocho letras minúsculas, 26⁸, unas 2 × 10¹¹ combinaciones. Doce, 26¹², 9,5 × 10¹⁶: casi medio millón de veces más. La **longitud** gana.
+# Seguridad de los datos personales en tu puesto
+Dato personal: información sobre una persona **identificada o identificable**; también una matrícula, una IP en muchos casos, o la combinación de cargo y pueblo pequeño. Principios: licitud, **finalidad**, minimización, exactitud, plazo, integridad y responsabilidad proactiva.
+Cuatro gestos: bloquear al levantarse, comprobar destinatario, no sacar datos en USB y destruir papel. Consultar por curiosidad el expediente de un conocido es una **infracción**, aunque no se cuente a nadie.
+# Inteligencia artificial y herramientas nuevas en el puesto
+Un ordenador con **NPU** ejecuta funciones locales: traducción, desenfoque de fondo o resumen. Local no significa autorizado: rige la política del organismo. **Nube**: tus archivos están en equipos de otro; exige contrato, ubicación y permisos. **Sistema operativo**: base; el asistente es una aplicación encima.
+# Autoevaluación
+- «Un SSD se desfragmenta cada semana». **Falso**.
+- «El SAI sustituye a la copia». **Falso**.
+- «1 GiB son 1.024 MiB». **Verdadero**.
+- «Un router une redes distintas». **Verdadero**.
+- «El antivirus actualizado garantiza que no hay infección». **Falso**.
+- «El software de sistema incluye los controladores». **Verdadero**.
+- «El hash permite recuperar la contraseña original». **Falso**.
+@@ win
+# Usuarios, inicio y permisos
+**Configuración, Cuentas**: tu información, opciones de inicio de sesión, correo, **otros usuarios** y copias de seguridad. Añadir una persona crea su **perfil** en `C:\Usuarios\nombre`, con Escritorio, Documentos, Descargas e Imágenes propios.
+Cada cuenta tiene fondo, favoritos y archivos separados. Un administrador puede acceder a los de otro, y deja aviso de permisos. En un **dominio**, usuario y contraseña valen en cualquier equipo unido, y las **directivas** limitan opciones: si un botón aparece en gris con «algunas opciones las administra tu organización», no es un error.
+**Cambiar contraseña**: Ctrl + Alt + Supr. **PIN olvidado**: opción en la pantalla de inicio. **Cerrar la sesión de otra persona** puede perder su trabajo.
+# Audio, vídeo e idioma en el puesto
+Sin sonido: icono de volumen, **dispositivo de salida**, mezclador por aplicación y cable. Micrófono: Sistema, Sonido, Entrada, y **permisos** de privacidad. **Win + G** o Recortes graban pantalla.
+Teclado en otra distribución: la tecla ñ no aparece. **Win + barra espaciadora** vuelve a español. Escribir caracteres: **Win + punto**, Mapa de caracteres, o Alt + código numérico, como Alt + 0128 para €. En teclado español, **AltGr + E** da €, AltGr + 2 da @ y AltGr + 3 da #.
+# Impresoras a fondo
+Estados: en línea, **sin conexión**, en pausa, error de papel. **Cola**: ver, pausar, cancelar, reiniciar. **Preferencias**: doble cara, orientación, calidad, bandeja. **Imprimir en PDF**: impresora virtual «Microsoft Print to PDF».
+**Predeterminada**: la que se usa si no eliges. Windows puede cambiarla por la última usada si se deja que la administre. **Compartida**: otro equipo la ofrece en red; si se apaga, nadie imprime.
+# Actualizar sin sobresaltos
+**Horas activas**: evita reinicios en tu jornada. **Pausar** por semanas. **Opcionales**: controladores y vista previa. Tras instalar, puede aparecer «Actualizar y apagar». Cada versión tiene fin de soporte: sin él, no llegan **parches**.
+Las versiones de Windows 11 se nombran por año y semestre: 24H2, 25H2, 26H2. **Compilación**: número interno que da `winver`.
+# Atajos en frases, para recordar
+- «**L** de *lock*»: Win + L. «**E** de Explorador». «**I** de *settings* con icono»: Win + I. «**V** de pegar, con historial». «**P** de proyectar». «**X** de menú experto». «**R** de *run*». «**D** de *desktop*». «**M** de minimizar». «**A** de acciones». «**N** de notificaciones». «**Z** de zonas de acople». «**H** de hablar». «**K** de conectar pantalla».
+En casa, practica diez al día sin ratón. En el examen aparecen mezclados con los de Word: **Ctrl** suele actuar en el documento y **Win** en el sistema.
+# Autoevaluación
+- «Win + L cierra la sesión». **Falso**: bloquea.
+- «En Windows 11 los iconos de la barra están centrados por defecto». **Verdadero**.
+- «Alt + F4 en el escritorio ofrece apagar». **Verdadero**.
+- «Vaciar la Papelera libera espacio». **Verdadero**.
+- «El botón de opción permite marcar varias». **Falso**: solo una; varias, la casilla.
+- «Suspender consume cero energía». **Falso**.
+- «Extender muestra lo mismo en dos pantallas». **Falso**: eso es duplicar.
+@@ explo
+# Rutas, variables y carpetas especiales
+`%USERPROFILE%` es tu carpeta; `%TEMP%`, temporales; `%APPDATA%`, datos de programas; `%WINDIR%`, Windows. Escribirlas en la barra de direcciones lleva allí. `C:\Archivos de programa` guarda los de 64 bits y `(x86)`, los de 32.
+`..` es la carpeta superior y `.` la actual. Ruta relativa desde `C:\Datos\2026`: `..\2025\acta.docx` apunta a `C:\Datos\2025\acta.docx`.
+**No tocar**: Windows, System32, Archivos de programa. Una limpieza a mano ahí puede dejar el equipo sin arrancar.
+# Línea de órdenes básica
+En el **Terminal** (PowerShell o símbolo del sistema):
+- `cd` cambia de carpeta; `dir` lista; `mkdir` crea; `copy` copia; `move` mueve; `del` borra; `ren` cambia nombre; `tree` muestra el árbol; `type` enseña un texto.
+- `ipconfig /all`, `ping`, `tracert`, `nslookup`, `systeminfo`, `tasklist`, `taskkill /IM programa.exe`, `sfc /scannow`, `chkdsk C:`.
+Ejercicio: `copy *.docx D:\Copia` copia los .docx de la carpeta actual y no los de subcarpetas. `del *.tmp` borra **sin Papelera**.
+# Fechas y propiedades que engañan
+**Creación**, **modificación** y **acceso**. Al copiar un archivo, la copia tiene fecha de creación de **hoy** y conserva la de modificación: puede parecer modificado antes de creado. Para saber la versión buena, mira modificación y contenido.
+**Tamaño** y **tamaño en disco**. **Solo lectura** evita guardar encima, no impide borrar. **Oculto** no es seguro: cualquiera puede mostrarlo. **Desbloquear**: archivos llegados de Internet llevan una marca que limita su apertura; solo se quita si la fuente es fiable.
+**Quitar información personal**: Propiedades, Detalles, Quitar propiedades. Las fotos pueden incluir **ubicación**.
+# Comprimir con criterio
+Un .docx, .jpg o .mp4 ya está comprimido: el ZIP apenas baja su tamaño y sirve para **agrupar**. Un .txt o .bmp baja mucho. **ZIP con contraseña**: Windows abre los protegidos, pero su herramienta no los crea; el envío de la clave va por **otro canal**.
+Ejercicio: 200 MB en textos reducen a 40: **80 %** de ahorro. 200 MB en fotos, a 196.
+# Memorias USB y discos externos
+**BitLocker To Go**: cifra una memoria con contraseña. En la oficina, memorias autorizadas y analizadas. Una memoria **encontrada** no se conecta: se entrega a seguridad.
+Se queda sin espacio al 100 % aunque borres: vacía su papelera u ocultos. «Debe formatear el disco»: no aceptar si hay datos sin copia; puede ser un sistema de archivos dañado o de otro sistema.
+**Asignación de letra**: Administración de discos. **Unidad de red desconectada** (cruz roja): suele reconectar al abrir; si no, revisar VPN o sesión.
+# Autoevaluación
+- «Una biblioteca mueve los archivos a una carpeta única». **Falso**.
+- «F2 cambia el nombre». **Verdadero**.
+- «El asterisco sustituye exactamente un carácter». **Falso**.
+- «Ctrl + Mayús + N crea una carpeta». **Verdadero**.
+- «Cambiar la extensión convierte el archivo». **Falso**.
+- «El Administrador de tareas permite cambiar particiones». **Falso**: Administración de discos.
+- «El Liberador de espacio borra documentos personales por defecto». **Falso**.
+@@ word
+# Preguntas razonadas
+**La tabla de contenido no recoge un capítulo.** El título tiene formato manual, no **estilo Título**. Aplicar estilo y actualizar.
+**Al pegar desde una web se rompe el formato.** Pegar **solo texto**: Ctrl + Mayús + V, u opciones de pegado: mantener origen, combinar o texto.
+**El número de página empieza en 1 en la portada.** Primera página diferente, o sección nueva con numeración propia.
+**Una imagen salta de sitio.** Está **en línea con el texto** o anclada: Opciones de diseño, ajuste cuadrado, fijar posición.
+**Aparece una página en blanco al final.** Marcas de párrafo o salto sobrantes: **Ctrl + Mayús + 8** o el botón ¶ las muestra.
+**El destinatario ve mi nombre en los cambios.** Inspector de documento, y aceptar o rechazar cambios.
+**El texto justificado deja huecos enormes.** Activar **guiones** automáticos o alinear a la izquierda, que además se lee mejor.
+# Combinaciones que diferencian
+Ctrl + N negrita, **Ctrl + K** cursiva, **Ctrl + S** subrayado; **Ctrl + G** guardar; **Ctrl + U** nuevo; **Ctrl + A** abrir; **Ctrl + E** seleccionar todo; **Ctrl + Z** deshacer; **Ctrl + Y** rehacer; **Ctrl + Q** alinear a la izquierda, según versión; **Ctrl + T** centrar; **Ctrl + D** derecha; **Ctrl + J** justificar; **F7** ortografía; **F12** guardar como; **Ctrl + Intro** salto de página; **Mayús + Intro** salto de línea; **Alt + Mayús + flechas** mover párrafo; **Mayús + F3** cambiar mayúsculas.
+Dependen del **idioma** de la aplicación: en inglés, negrita es Ctrl + B y guardar, Ctrl + S. El examen del INAP usa la versión en **español**.
+# Documento accesible y administrativo
+Títulos con estilo, idioma definido, enlaces descriptivos («Consulta las bases», no «pulsa aquí»), tablas con **fila de encabezado** y sin celdas combinadas, texto alternativo, contraste, listas reales. **Revisar, Comprobar accesibilidad** detecta fallos, no todos.
+Caso completo: resolución de 12 páginas con logotipo en el encabezado, «Página X de Y», firma al final y anexo apaisado. Encabezado con imagen, campos PAGE y NUMPAGES, tabla sin bordes para la firma, **sección nueva** horizontal, y exportar a **PDF/A** antes de firmar electrónicamente. Si se firma y después se cambia el documento, la firma queda **invalidada**.
+@@ excel
+# Tres problemas de repaso
+- `=SI(A1>10;SI(A1>20;"C";"B");"A")` con A1 = 20: no es mayor que 20: **B**.
+- `=SUMA(B2:B5)/CONTAR(B2:B5)` equivale a **PROMEDIO** si no hay textos con números.
+- `=BUSCARV("P3";A2:C9;4;FALSO)`: la tabla tiene tres columnas: **#¡REF!**
+@@ access
+# Preguntas razonadas
+**No puedo borrar una persona.** Tiene solicitudes y hay **integridad referencial** sin eliminación en cascada. Es una protección: decide si procede archivar en vez de borrar.
+**Una consulta de suma sale demasiado alta.** Al unir dos relaciones «varios», se **multiplican** filas. Agrupa cada una por separado y después únelas.
+**El formulario no deja escribir.** Consulta de origen no actualizable (con totales), propiedad **Permitir ediciones** en No, o archivo de solo lectura.
+**Un campo numérico no admite 00123.** Los ceros a la izquierda no son parte del número: **Texto corto**.
+**Un criterio `=2026` en un campo fecha no devuelve nada.** Se usa `Año([Fecha])=2026` o un intervalo entre almohadillas.
+**La autonumeración salta del 7 al 9.** Se borró o canceló un registro. No se reutiliza y no pasa nada: no es un contador legal de expedientes.
+**Dos personas editan el mismo registro.** Bloqueo de registro y aviso de conflicto; se elige guardar, copiar o descartar.
+# Prácticas paso a paso
+**Listado de vencidas por unidad**: consulta con SOLICITUDES y UNIDADES, criterio `<Fecha()` en Plazo y `"Pendiente"` en Estado; informe con **grupo** por unidad, orden por plazo, cuenta en el pie de grupo y fecha en el pie de página: `=Ahora()` y `="Página " & [Page] & " de " & [Pages]`.
+**Importar de Excel**: Datos externos, Nuevo origen; primera fila como encabezados, tipos, clave, y guardar los pasos. Si aparece una tabla de **errores de importación**, revisar tipos.
+**Formulario con búsqueda**: cuadro combinado con el asistente, opción de encontrar un registro según el valor elegido.
+**Subir precios un 3 %**: consulta de actualización, `[Precio]*1,03`. Ejecutarla dos veces sube **6,09 %**.
+**Relación varios a varios entre CURSOS y PERSONAS**: tabla MATRICULAS con clave **doble** (IdCurso y NIF) y campos propios, como nota o fecha.
+# Último repaso
+Tabla guarda; consulta pregunta; formulario introduce; informe imprime; macro automatiza; módulo programa. **Vista Hoja de datos**: ver y escribir. Clave principal: sin duplicados ni nulos. Clave externa: puede repetirse. Índice: acelera búsquedas y ralentiza algo la escritura. **F11** muestra u oculta el panel de navegación, **F2** alterna edición, **Mayús + F2** abre el zoom, **Ctrl + '** repite el valor del registro anterior, **Ctrl + ;** inserta la fecha.
+Límites: 255 campos por tabla, 2 GB por archivo. **Copia de seguridad** antes de compactar o de una consulta de acción.
+# Autoevaluación
+- «Un informe sirve para introducir datos». **Falso**.
+- «Una consulta de selección modifica la tabla». **Falso**, aunque se pueden editar sus resultados si es actualizable.
+- «La relación uno a varios une clave principal con clave externa». **Verdadero**.
+- «Moneda evita errores de redondeo». **Verdadero**.
+- «La máscara impide valores fuera de rango». **Falso**: es la regla de validación.
+- «Agrupar por y Cuenta usan la fila Total». **Verdadero**.
+@@ outlook
+# Cinta y vistas, por dónde empezar
+**Archivo**: cuentas, reglas y alertas, respuestas automáticas, opciones, imprimir. **Inicio**: nuevo, eliminar, responder, pasos rápidos, mover, etiquetas, buscar. **Enviar y recibir**: actualizar, trabajar sin conexión, progreso. **Carpeta**: crear, archivar, permisos. **Vista**: panel de lectura, conversación, densidad, organización.
+**Panel de lectura** a la derecha, abajo o desactivado. Vistas de calendario: día, semana laboral, semana, mes y **programación**, que pone varias agendas en paralelo. **Superponer** calendarios los muestra en uno.
+**Buzón compartido**: varias personas responden como `informacion@`. **Lista de distribución**: reparte a sus miembros, sin buzón común. Escribir «en nombre de» muestra a ambos; «enviar como», solo a la titularidad autorizada.
+# Correo que ahorra tiempo a quien lo lee
+Asunto con acción y fecha: «Firma del acta, antes del jueves 12». Primera frase: qué necesitas. Lista si hay varios puntos. Un correo, un asunto. En copia, solo a quien deba saberlo.
+Antes: «Hola, te escribo por lo de ayer, a ver si puedes mirarlo cuando puedas». Después: «Luis, necesito que confirmes el importe de la factura 45 antes de mañana a las 12:00. Está en el enlace».
+Revisar antes de enviar: destinatario que autocompletó Outlook, adjunto puesto, datos personales, tono y copia. El **autocompletar** es la causa más corriente de envíos equivocados.
+# Sincronizar sin perder nada
+Iconos en gris o flechas eternas: revisar conexión, espacio, nombre no permitido (`"*:<>?/\|`), ruta larga o archivo abierto. **Pausar** la sincronización no la elimina. **Copia de seguridad de carpetas**: Escritorio, Documentos e Imágenes pueden guardarse en OneDrive; al desactivarla conviene comprobar dónde quedan los archivos.
+**Compartir** no es **sincronizar**: compartir da permiso; sincronizar trae copia a tu equipo. **Agregar acceso directo a OneDrive** permite ver una biblioteca de equipo sin duplicarla.
+Restaurar una versión: clic derecho, Historial de versiones, abrir y restaurar. La actual pasa a ser una versión más: no se pierde.
+# Reglas de uso en Teams
+Mensaje largo o que otros buscarán: **canal**, con título. Asunto entre dos: chat. Urgente: llamada. Mención a todo el equipo: solo si afecta a todos. **Horas de silencio** y estado protegen la desconexión.
+Documentos: abrir y editar en Teams usa la **misma copia** de SharePoint. Descargar, cambiar y volver a subir crea versiones paralelas.
+Fijar una pestaña con el documento vivo evita la pregunta «¿cuál es el último?». Un canal **archivado** se consulta, pero no se edita.
+# Autoevaluación
+- «IMAP borra del servidor lo que descargas por defecto». **Falso**: eso se asocia a POP3.
+- «Una cita invita a otras personas». **Falso**: es la reunión.
+- «El vínculo de personas específicas funciona para cualquiera». **Falso**.
+- «Una categoría mueve el mensaje de carpeta». **Falso**.
+- «Los archivos de un canal estándar están en SharePoint». **Verdadero**.
+- «CCO oculta a esas personas frente al resto». **Verdadero**.
+- «Liberar espacio borra el archivo de la nube». **Falso**.
+- «Rechazar una reunión la borra de los demás». **Falso**.
+@@ internet
+# Direcciones y redes sin tecnicismos
+**IPv4**: cuatro números de 0 a 255, unos 4.300 millones de combinaciones. **IPv6**: 128 bits, ocho grupos hexadecimales. **Pública**: visible en Internet; **privada**: dentro de tu red; el router traduce con **NAT**. **Fija** o **dinámica**.
+**Ancho de banda**: caudal; **latencia**: retraso. Una videollamada sufre más por latencia y cortes que por falta de megas. Prueba de velocidad: por cable, sin descargas y varias veces.
+**Wi-Fi público**: no hacer gestiones sensibles sin VPN; olvidar la red al salir; cuidado con nombres idénticos al oficial. **Datos del móvil** suelen ser mejor opción.
+# Servicios que caen en el test
+- **Web**: HTTP y HTTPS. **Correo**: SMTP, IMAP, POP3. **Archivos**: FTP, SFTP, nube. **Nombres**: DNS. **Voz**: VoIP. **Acceso remoto**: escritorio remoto, VPN. **Difusión**: *streaming*, pódcast. **Sindicación**: RSS. **Mensajería y redes sociales**. **P2P**: entre iguales.
+**Web 1.0**: lectura. **2.0**: participación. **Semántica**: datos enlazados. **Web profunda**: páginas no indexadas, como tu correo; la mayor parte es normal. **Web oscura**: requiere programas específicos. No son sinónimos.
+**Dominio, alojamiento y sitio**: nombre, lugar donde está y contenido. **Servidor**: equipo o programa que atiende; **cliente**: el que pide.
+# Sede electrónica, de principio a fin
+Buscar el trámite en el portal oficial, leer requisitos, comprobar certificado o Cl@ve, rellenar, adjuntar en formatos admitidos, **revisar**, firmar y guardar el **justificante** con número de registro, fecha y hora. Sin justificante no hay prueba de presentación.
+Fallos: sesión caducada (guardar borrador), adjunto demasiado grande (reducir o dividir), ventana emergente bloqueada (permitirla solo a la sede), navegador antiguo. Si la sede falla el último día, **captura** con hora, incidencia y registro presencial.
+**Certificado de persona física** de la FNMT: solicitar en línea, **acreditar identidad** en oficina, por vídeo o con DNIe, y descargar en el **mismo equipo y navegador**, según el método. Hacer copia de seguridad con clave privada y contraseña.
+# Evaluar una noticia o una respuesta
+**Quién** lo dice, **cuándo**, **para qué**, **con qué prueba** y **quién más** lo confirma. Un titular sin fecha puede ser antiguo. Imagen: búsqueda inversa. Norma: BOE, texto consolidado y fecha de última modificación.
+Tres respuestas de un asistente que hay que frenar: una cita de sentencia sin número, un porcentaje sin fuente y un «actualmente» sin fecha.
+Caso: piden un informe sobre ayudas vigentes. Pregunta al asistente para obtener un **esquema**, busca cada dato en la Base de Datos Nacional de Subvenciones y redacta con enlace y fecha. El asistente ahorra la estructura, no la **verificación**.
+# Autoevaluación
+- «Una cookie es un virus». **Falso**: es un archivo de datos.
+- «`-` excluye palabras en la búsqueda». **Verdadero**.
+- «HTTPS usa el puerto 443». **Verdadero**.
+- «Un buscador y un navegador son lo mismo». **Falso**.
+- «El modo privado borra las descargas del equipo». **Falso**: los archivos descargados quedan.
+- «El phishing busca engañar para obtener datos». **Verdadero**.
+- «Una IA generativa consulta siempre la ley vigente». **Falso**.

@@ -1,48 +1,43 @@
-# Tests GSI A2 — oposición de Gestión de Sistemas e Informática del Estado
+# Oposiciones de informática del Estado: A1, A2, C1 y C2
 
-Aplicación web de estudio para la oposición al Cuerpo de Gestión de Sistemas e Informática de la Administración del Estado (GSI, subgrupo A2). Funciona en el navegador, sin servidor propio ni instalación, y guarda tu progreso en el propio navegador.
+Aplicación web de estudio para cuatro oposiciones de la Administración General del Estado:
+
+- **A1:** Cuerpo Superior de Sistemas y Tecnologías de la Información.
+- **A2:** Gestión de Sistemas e Informática.
+- **C1:** Técnicos Auxiliares de Informática.
+- **C2:** Auxiliar Administrativo.
+
+Funciona en el navegador, sin instalación, y guarda el progreso en ese mismo navegador.
 
 ## Qué incluye
 
-- **1.541 preguntas oficiales** de los exámenes del INAP, organizadas por tema en tests fijos de 30 preguntas (más el resto), y un test aleatorio con todas ellas.
-- **2.880 preguntas de práctica**: 3 tests de 30 preguntas por cada uno de los 32 temas.
-- **Teoría completa de los 58 temas** del programa (bloques I a IV), revisada frente a las preguntas oficiales. Las cifras y los plazos legales del Bloque I se han contrastado con el texto consolidado del BOE.
-- Estadísticas de aciertos y fallos por tema, con repaso de las preguntas falladas.
+- **Teoría:** 58 temas y 57 unidades de ampliación, repartidos según el programa de cada oposición.
+- **Preguntas:** más de 11.000, entre oficiales del INAP y de práctica, con explicación en las de práctica.
+- **Simulacros** con tiempo, repaso de errores y psicotécnicos.
+- **Vídeos narrados**, que también se pueden escuchar en segundo plano.
 
 ## Cómo usarla
 
-La app carga `questions.json` y los ficheros de `temario/` con `fetch`, así que necesita servirse por HTTP; no funciona abriendo `index.html` con doble clic.
+Se abre desde GitHub Pages. En local hay que servirla por HTTP, porque no funciona abriendo `index.html` con doble clic:
 
 ```bash
 python3 -m http.server 8000
 # y abre http://localhost:8000
 ```
 
-También se puede publicar con **GitHub Pages**: en *Settings → Pages*, elige *Deploy from a branch*, la rama `main` y la carpeta `/ (root)`.
-
-El progreso se guarda en el `localStorage` del navegador (clave `gsi-a2-v1`), así que es propio de cada navegador y cada dispositivo.
-
 ## Estructura
 
 | Ruta | Contenido |
 |---|---|
-| `index.html` | La aplicación completa (HTML, CSS y JavaScript en un solo fichero). |
-| `questions.json` | Temas, preguntas oficiales (`of: 1`) y de práctica, e índice del temario. Lo genera `build.py`. |
-| `temario/*.json` | Teoría de cada uno de los 58 temas. La genera `build.py`. |
-| `build.py` | Script que genera `questions.json` y `temario/` a partir de `data/`. |
-| `data/oficial.json` | Preguntas oficiales del INAP, con las respuestas corregidas. |
-| `data/gen/*.txt` | Preguntas de práctica, en formato `pregunta \|\| correcta \|\| mal1 \|\| mal2 \|\| mal3 \|\| explicación`, agrupadas bajo `# N` (número de tema). |
-| `data/full/{tema}[a-z].txt` | Teoría en Markdown por tema y por partes. Las letras finales (`z`) son ampliaciones y profundizaciones. |
-| `videos/` | Vídeos narrados del tema IV.1 (.mp4) y su audio (.mp3) para escucharlos en segundo plano desde la teoría. |
-| `tools/` | Scripts con los que se generaron los vídeos narrados del tema IV.1 (guion, diapositivas y voz con Piper). |
+| `index.html` | La aplicación completa. |
+| `questions.json` | Preguntas e índice del temario del A2. |
+| `temario/*.json` | Teoría de los 58 temas. Es la versión vigente: se edita directamente. |
+| `ampliacion.json` | Unidades de ampliación, preguntas añadidas y programas de A1, C1 y C2. |
+| `videos/` | Vídeos y audios narrados. Los `n-*.mp4` son de las unidades de ampliación. |
+| `fuentes/` | Textos y scripts con los que se generan `index.html` y `ampliacion.json`. Es una copia de referencia: los scripts esperan otra estructura de carpetas. |
+| `build.py`, `data/`, `tools/` | Generador de la primera versión, solo del A2. |
 
-## Regenerar las preguntas y la teoría
-
-```bash
-python3 build.py
-```
-
-Limitaciones del formato de la teoría que entiende `build.py`: encabezados `###` y `####`, listas de dos niveles como máximo (`- ` y `  - `) y sin tablas.
+**No ejecutes `build.py`:** sobrescribiría `questions.json` y `temario/` con textos antiguos, sin las correcciones posteriores.
 
 ## Aviso
 
