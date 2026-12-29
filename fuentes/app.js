@@ -331,7 +331,7 @@ document.addEventListener('keydown',e=>{if(!quiz||quiz.done||e.ctrlKey||e.metaKe
  else if(quiz.exam&&e.key==='ArrowLeft'&&quiz.i){quiz.i--;go()}
  else if(e.key==='Enter'&&!quiz.exam&&it.pick!=null){const b=$('nextq');if(b&&document.activeElement!==b)b.click()}});
 const J=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});
-Promise.all([J('questions.json?v=20261229ad'),J('ampliacion.json?v=20261229ad'),J('oficiales.json?v=20261229ad').catch(()=>({q:[],cx:[],ex:[]}))]).then(([d,x,o])=>{DB=d;NX=x;OF=o;OF.m=new Map(o.q.map(q=>[q.id,q]));
+Promise.all([J('questions.json?v=20261229ae'),J('ampliacion.json?v=20261229ae'),J('oficiales.json?v=20261229ae').catch(()=>({q:[],cx:[],ex:[]}))]).then(([d,x,o])=>{DB=d;NX=x;OF=o;OF.m=new Map(o.q.map(q=>[q.id,q]));
  let ch=0;for(const q of st.imp)if(q.t===99){const o=OVR[qh(q.q)];if(o){q.t=o;ch++}}if(ch)save();
  dedupe();fillExp();for(const q of DB.questions){if(q.of&&(q.t<8?OLDN:OLDT).test(q.q))q.old=1;if(q.id==='xmx7vjqthszyn68')q.t=22;if(q.id==='xmx7vjqqsc0e25'||q.of&&/1553\/2005/.test(q.q))q.old=1}DB.topics.push({id:99,b:0,n:'Sin tema asignado'});build();render();
 }).catch(e=>{console.error(e);app.innerHTML='<div class="empty"><p>No se pudieron cargar las preguntas. Comprueba la conexión y recarga la página.</p></div>'});

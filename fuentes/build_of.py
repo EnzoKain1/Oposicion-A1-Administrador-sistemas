@@ -102,6 +102,27 @@ print('A1 fuera',baj)
 for q in Q.values():
     if LOW.search(q['q']): q.setdefault('old',1)
     if any(re.search(r'\b[abcd]\) (y|o) |respuestas? [abcd]\b|\b[ABCD]\) y |[Oo]pciones? [abcdABCD]\b|anteriores|[Aa]mbas|^[abcd] y [abcd]\b|^La [abcd] y|afirmaciones son|respuestas son',x) for x in q['o']): q['nb']=1
+# ---- C1 y C2 revisadas a mano: (texto de control, 1 norma derogada / 2 desfasada / 0 vale con matiz, nota)
+IVP='El IV Plan de Gobierno Abierto (2020-2024) ya terminó: desde octubre de 2025 se aplica el V Plan (2025-2029).'
+REV={'o-c1-840':('209/2003',1,'Ese artículo 17 lo añadió el RD 209/2003 al RD 772/1999, y se derogó en 2009. La respuesta se mantiene: hoy, según el art. 31.2 de la Ley 39/2015, el registro electrónico admite documentos todos los días del año durante las veinticuatro horas.'),
+'o-c1-949':('1553/2005',1,'El RD 255/2025 derogó el RD 1553/2005. El DNI se rige ahora por ese nuevo real decreto.'),
+'o-c1-281':('documento nacional de identidad',2,'La respuesta era la de la norma anterior. Con el RD 255/2025 (art. 11.3), los certificados del DNI duran dos años.'),
+'o-c1-543':('España Digital 2025',2,'España Digital 2025 se actualizó en 2022 como España Digital 2026.'),
+'o-c1-406':('IV Plan',2,IVP),'o-c2-1449':('Plan de Gobierno Abierto',2,IVP),'o-c2-1560':('Plan de Gobierno Abierto',2,IVP),'o-c2-1327':('IV Plan',2,IVP),
+'o-c2-1990':('Gobierno Abierto',2,'El Tercero era el último en 2017. Después llegaron el IV Plan (2020-2024) y el V (2025-2029).'),
+'o-c1-683':('Port@firmas',2,'La opción habla de una fecha, principios de 2020, que ya pasó.'),
+'o-c1-872':('.NET',2,'Era la respuesta en 2024. La última versión con soporte a largo plazo es .NET 10, de noviembre de 2025.'),
+'o-c1-430':('macOS',2,'Ventura era la más reciente cuando se hizo el examen. Después han salido versiones nuevas.'),
+'o-c2-1515':('Android',2,'Android 14 era la última cuando se hizo el examen. Después han salido versiones nuevas.'),
+'o-c1-1011':('Ley de Dependencia',2,'La Ley 4/2026 cambió la definición desde el 23 de octubre de 2026: habla de situación de dependencia, de cuidados y apoyos, y de actividades de la vida diaria, sin «básicas».'),
+'o-c1-541':('39/2006',0,'La respuesta sigue valiendo, pero desde la Ley 4/2026 el art. 26 dice «actividades de la vida diaria», sin «básicas».'),
+'o-c2-1467':('39/2006',0,'La respuesta sigue valiendo, pero desde la Ley 4/2026 el art. 26 dice «actividades de la vida diaria», sin «básicas».'),
+'o-c2-2055':('HAP/7/2014',1,'La Orden PCM/1383/2021 derogó la Orden HAP/7/2014 en diciembre de 2021.'),
+'o-c2-1745':('1720/2007',1,'La Ley Orgánica 15/1999 y su reglamento ya no rigen la protección de datos: hoy se aplican el RGPD y la Ley Orgánica 3/2018.')}
+for i,(t,o,n) in REV.items():
+    q=Q[i];assert t in q['q'] or any(t in x for x in q['o']),i
+    q['e']=n;q.pop('old',None)
+    if o: q['old']=o
 # ---- explicación: el fragmento de nuestra teoría que responde
 TX={};pl=lambda s:re.sub(r'[*`]','',s)
 def frag(x):
