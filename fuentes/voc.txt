@@ -1090,7 +1090,7 @@ Solo se aplica a la **Administración del Estado**. Desarrolla el TREBEP.
 Artículo 46 de la Ley 7/1985:
 - **Pleno extraordinario**: lo decide el alcalde o lo pide al menos la **cuarta parte** de los concejales. Cada concejal puede pedir **tres al año** como máximo.
 - Se celebra en **quince días hábiles**. Si el alcalde no convoca, queda convocado solo para el **décimo día hábil** siguiente, a las doce.
-- **Quórum**: un **tercio** de los miembros, nunca menos de **tres**, durante toda la sesión.
+- **Quórum**: un **tercio** de los miembros, nunca menos de **tres**, durante toda la sesión. En municipios de hasta **100 residentes** sin concejo abierto, todos los miembros, nunca menos de dos.
 - **Empate**: se vota otra vez y, si sigue, decide el **voto de calidad** del presidente.
 - **A distancia**: solo en situaciones excepcionales, con los miembros en territorio español e identidad acreditada.
 - La **Comisión Especial de Cuentas** existe en **todos** los municipios; la de Sugerencias y Reclamaciones, en los de **gran población** y donde lo acuerde el Pleno o el reglamento orgánico (art. 20).
