@@ -13,8 +13,9 @@ Funciona en el navegador, sin instalación, y guarda el progreso en ese mismo na
 
 - **Teoría:** 58 temas y 57 unidades de ampliación, repartidos según el programa de cada oposición.
 - **Preguntas:** más de 14.000, entre oficiales y de práctica.
-- **Exámenes oficiales:** 35 exámenes completos o por partes: 11 del C1 (2018-2025), 11 del C2 (2017-2026) y 13 del A1 (2013-2022). La mayoría de sus preguntas da la respuesta oficial, todavía sin explicación.
+- **Exámenes oficiales:** 49 exámenes completos o por partes: 14 del A2 (2008-2025; a varios les faltan preguntas), 11 del C1 (2018-2025), 11 del C2 (2017-2026) y 13 del A1 (2013-2022). Las del A2 llevan explicación; la mayoría de las demás solo da la respuesta oficial.
 - **Simulacros** con tiempo, repaso de errores y psicotécnicos.
+- **Copia de seguridad** del progreso, al final de la pantalla Temario, para guardarlo o pasarlo a otro dispositivo.
 - **Vídeos narrados**, que también se pueden escuchar en segundo plano.
 
 ## Cómo usarla

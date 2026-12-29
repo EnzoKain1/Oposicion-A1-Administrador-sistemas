@@ -35,7 +35,17 @@ const fresh=qs=>qs.filter(q=>!q.old);
 /* exámenes oficiales de C1, C2 y A1 */
 let OF={q:[],cx:[],ex:[],m:new Map()},exSel=null;
 const isOf=q=>q.id&&q.id.startsWith('o-');
-const noSc=q=>q.psi||q.sup!=null||isOf(q)&&!q.tp;
+// Exámenes oficiales del A2: se montan con las preguntas del banco, en su orden original. Desde 2019, el número final del id es su posición y las 100 y siguientes son de reserva
+function a2Exams(){const by=new Map();for(const q of DB.questions)if(q.of){OF.m.set(q.id,q);if(!by.has(q.src))by.set(q.src,[]);by.get(q.src).push(q)}
+ const L=[...by].map(([s,qs])=>{const y=+(/20\d\d/.exec(s)||[0])[0],mod=y>=2019,res=q=>mod&&+q.id.slice(13)>=100,n=s.replace(/^GSI /,''),a=qs.filter(q=>!res(q)).map(q=>q.id);
+  return {op:'a2',n:n[0].toUpperCase()+n.slice(1),y,prom:/promoción/i.test(s),miss:mod?Math.max(0,100-a.length):null,p:[{n:'Cuestionario',q:a,r:qs.filter(res).map(q=>q.id),x:0}],s:[]}});
+ OF.ex.push(...L.sort((a,b)=>b.y-a.y))}
+const isCx=q=>q.sup!=null||q.cx!=null&&q.op==='c1';
+const noSc=q=>q.psi||isOf(q)&&!q.tp&&!isCx(q);
+// Supuestos del C1: no salen en los tests por tema, pero sus fallos sí van a Errores
+let SUPA=null;
+const supAll=()=>op!=='c1'?[]:SUPA||(SUPA=NX.sup.flatMap((_,i)=>supQ(i)).concat(OF.q.filter(isCx)));
+const errAll=()=>all().concat(supAll());
 const mq=(q,s)=>isOf(q)?esc(s):md(s);
 const FIJA=/\b[abcd]\) (y|o) |respuestas? [abcd]\b|\b[ABCD]\) y |opciones? [abcd]\b|anteriores|^ambas/i;
 const old1=q=>q.old===2?'. <b>Puede estar desfasada</b>, la norma o el producto han cambiado':q.old?'. <b>Norma ya derogada</b>, solo como referencia':'';
@@ -59,7 +69,7 @@ const all=()=>op==='a2'?DB.questions.concat(st.imp):M[op].all;
 const tname=id=>(DB.topics.find(t=>t.id===id)||{n:'Sin tema'}).n;
 const qname=q=>q.psi||(q.cx!=null?OF.cx[q.cx].n:isOf(q)&&!q.tp?'Psicotécnico':'')||(q.sup!=null?NX.sup[q.sup].n:'')||(op==='a2'?tname(q.t):(M[op].home.get(q.id)||{n:''}).n);
 const rk=id=>op+':'+id,isRd=id=>!!st.rd[rk(id)];
-function errCount(t){return all().filter(q=>st.err[q.id]&&(t==null||q.t===t)).length}
+function errCount(t){return errAll().filter(q=>st.err[q.id]&&(t==null||q.t===t)).length}
 const pct=qs=>{let ok=0,n=0;for(const q of qs){const x=st.stat[q.id];if(x){ok+=x.ok;n+=x.ok+x.ko}}return n?Math.round(ok*100/n):null};
 const topicStats=t=>pct(all().filter(q=>q.t===t));
 const mins=w=>Math.max(1,Math.round((w||0)/150));
@@ -105,7 +115,7 @@ function renderTeoria(){
  app.innerHTML=`<section class="sheet"><h2>${esc(o.t)}</h2><p>${esc(o.s)}</p>
  <div class="dots" role="img" aria-label="${d} de ${ts.length} temas estudiados">${M[op].g.map((g,i)=>`<div>${ts.filter(t=>t.g===i).map(t=>`<i class="${isRd(t.id)?'on':''}"></i>`).join('')}</div>`).join('')}</div>
  <div class="cont">${nx?`<p><b>${d?'Sigue por el tema':'Empieza por el tema'} ${esc(op==='a2'?nx.id:nx.num)}</b>${esc(nx.short)}</p><button class="btn" data-th="${esc(nx.id)}">Leer el tema</button>`:'<p><b>Has estudiado todo el temario</b>Es buen momento para un simulacro.</p>'}</div></section>
- <label class="find">Buscar un tema<input type="search" id="find" value="${esc(filt)}" placeholder="Por ejemplo: ${op==='c2'?'Excel':op==='a1'?'blockchain':op==='c1'?'disparadores':'UML'}" autocomplete="off"></label><div id="tl">${groupList(filt)}</div>`}
+ <label class="find">Buscar un tema<input type="search" id="find" value="${esc(filt)}" placeholder="Por ejemplo: ${op==='c2'?'Excel':op==='a1'?'blockchain':op==='c1'?'disparadores':'UML'}" autocomplete="off"></label><div id="tl">${groupList(filt)}</div>${bkBox()}`}
 /* repaso final: cada pregunta del tema convertida en dato para leer */
 const RX={'IV.9':['lan','snmp'],'II.12':['itil','atenc'],'IV.2':['sgbd'],'II.11':['audi'],'IV.13':['int'],'II.10':['riesgo'],'IV.16':['video'],'II.6':['soa'],'I.10':['eni'],'II.9':['marc'],'IV.8':['wifi']};
 function repQs(t){const X=op==='a2'?RX[t.id]:null,own=op==='a2'?DB.questions.filter(q=>!q.old&&(NX.hm[q.id]?NX.hm[q.id]===t.id:q.t===t.top[0])).concat(X?NX.q.filter(q=>X.includes(q.u)):[]):t.qs;const seen=new Set(),out=[];
@@ -147,6 +157,33 @@ async function speak(b){const id=b.dataset.say,on=say===id;hush();if(on)return;s
  const V=speechSynthesis.getVoices(),v=V.find(x=>/^es[-_]ES/i.test(x.lang))||V.find(x=>/^es/i.test(x.lang));let i=st.sp[id]||0;if(i>=L.length)i=0;
  const nx=()=>{if(say!==id)return;if(i>=L.length){delete st.sp[id];save();return hush()}if(i)st.sp[id]=i;if(i%5===0)save();const a=new SpeechSynthesisUtterance(L[i++]);a.lang='es-ES';if(v)a.voice=v;a.onend=nx;a.onerror=()=>{if(say===id)hush()};speechSynthesis.speak(a)};nx()}
 
+/* ---- copia de seguridad del progreso ---- */
+let bkIn=null;
+const BKD='opo-copia',isO=x=>x&&typeof x==='object'&&!Array.isArray(x);
+const bkSum=s=>`${pl(Object.keys(s.stat).length,'pregunta practicada','preguntas practicadas')}, ${pl(Object.keys(s.err).length,'fallo pendiente','fallos pendientes')} y ${pl(Object.keys(s.rd).length,'tema estudiado','temas estudiados')}`;
+function bkBox(){let d='';try{d=localStorage.getItem(BKD)||''}catch(e){}
+ return `<details class="alt" id="bk"><summary>Copia de seguridad de tu progreso</summary><p class="note">Tu progreso se guarda solo en este navegador. Descarga una copia para no perderlo o para pasarlo a otro dispositivo. Incluye las cuatro oposiciones, las preguntas importadas y los borradores de los supuestos.</p><p class="note" id="bkd">${d?'Última copia en este dispositivo: '+esc(d)+'.':'Todavía no has hecho ninguna copia en este dispositivo.'}</p><div class="bar"><button class="btn" id="bkout">Descargar una copia</button><button class="btn alt" id="bkpick">Restaurar una copia</button><input type="file" id="bkfile" accept="application/json,.json" hidden></div><div id="bkmsg" role="status"></div></details>`}
+function bkOut(){const casos={};try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith('opo-caso-'))casos[k]=JSON.parse(localStorage.getItem(k))}}catch(e){}
+ const now=new Date(),a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify({app:'oposiciones',v:1,fecha:now.toISOString(),op,st,casos})],{type:'application/json'}));
+ a.href=u;a.download=`oposiciones-copia-${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}.json`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),6e4);
+ const f=now.toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'});try{localStorage.setItem(BKD,f)}catch(e){}
+ $('bkd').textContent='Última copia en este dispositivo: '+f+'.';$('bkmsg').innerHTML='<p class="msg">Copia descargada. Guárdala fuera de este dispositivo, por ejemplo en tu correo o en la nube.</p>'}
+// Se queda solo con lo que la app entiende, por si el archivo está tocado o es de otra cosa
+function bkClean(x){if(!isO(x)||x.app!=='oposiciones'||!isO(x.st))throw 0;const s=x.st,N=v=>Math.max(0,Math.floor(+v)||0),flags=o=>Object.fromEntries(Object.keys(isO(o)?o:{}).filter(k=>o[k]).map(k=>[k,1])),r={err:flags(s.err),rd:flags(s.rd),stat:{},sp:{},last:{},imp:[]};
+ for(const [k,v] of Object.entries(isO(s.stat)?s.stat:{}))if(isO(v))r.stat[k]={ok:N(v.ok),ko:N(v.ko)};
+ for(const [k,v] of Object.entries(isO(s.sp)?s.sp:{}))r.sp[k]=N(v);
+ for(const o in OPS)if(isO(s.last)&&typeof s.last[o]==='string')r.last[o]=s.last[o];
+ if(s.dup)r.dup=N(s.dup);
+ for(const q of Array.isArray(s.imp)?s.imp:[])if(isO(q)&&/^[\w-]+$/.test(q.id)&&typeof q.q==='string'&&Array.isArray(q.o)&&q.o.length===4&&[0,1,2,3].includes(q.a)){const y={...q,t:DB.topics.some(t=>t.id===+q.t)?+q.t:99,o:q.o.map(String)};for(const k of['e','src'])if(y[k]!=null)y[k]=String(y[k]);for(const k of['psi','sup','cx'])delete y[k];r.imp.push(y)}
+ const casos={};for(const [k,v] of Object.entries(isO(x.casos)?x.casos:{}))if(/^opo-caso-[\w-]+$/.test(k)&&isO(v)&&Array.isArray(v.a)&&Array.isArray(v.r))casos[k]={a:v.a.map(z=>z==null?'':String(z)),r:v.r.map(N),...(v.end?{end:N(v.end)}:{})};
+ const d=new Date(x.fecha);return {st:r,casos,op:OPS[x.op]?x.op:op,f:isNaN(d)?'':d.toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'})}}
+async function bkRead(f){bkIn=null;const m=$('bkmsg');try{bkIn=bkClean(JSON.parse(await f.text()))}catch(e){m.innerHTML='<p class="msg">Ese archivo no es una copia de esta app. Elige uno que se llame «oposiciones-copia» y acabe en .json.</p>';return}
+ m.innerHTML=`<div class="empty"><p><b>Copia${bkIn.f?' del '+esc(bkIn.f):''}:</b> ${bkSum(bkIn.st)}.</p><p><b>Ahora tienes:</b> ${bkSum(st)}.</p><p>Al restaurarla, la copia sustituye a lo que tienes ahora y no se puede deshacer.</p><div class="bar"><button class="btn" id="bkyes">Sustituir por la copia</button><button class="btn alt" id="bkno">Cancelar</button></div></div>`}
+function bkPut(){const b=bkIn;if(!b)return;const old={};try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k===KEY||k===SIM||k==='opo-actual'||k.startsWith('opo-caso-'))old[k]=localStorage.getItem(k)}
+  for(const k in old)localStorage.removeItem(k);localStorage.setItem(KEY,JSON.stringify(b.st));localStorage.setItem('opo-actual',b.op);for(const k in b.casos)localStorage.setItem(k,JSON.stringify(b.casos[k]))}
+ catch(e){try{for(const k in b.casos)localStorage.removeItem(k);for(const k in old)localStorage.setItem(k,old[k])}catch(_){}$('bkmsg').innerHTML='<p class="msg">No se pudo restaurar: este navegador no deja guardar más datos. Tu progreso sigue como estaba.</p>';return}
+ location.reload()}
+
 /* ---- tests por tema ---- */
 const offOf=t=>DB.questions.filter(q=>q.of&&q.t===t).concat(st.imp.filter(q=>q.t===t));
 function pracOf(t){const qs=DB.questions.filter(q=>!q.of&&q.t===t).sort((a,b)=>+a.id.slice(1)-+b.id.slice(1)),r=[];for(let i=0;i+30<=qs.length;i+=30)r.push(qs.slice(i,i+30));return r}
@@ -170,8 +207,8 @@ function tmNew(t){const sec=(h,s,qs,k)=>qs.length?`<h2>${h}<small>${s}</small></
 
 function renderErrores(){const tot=errCount();
  if(!tot){app.innerHTML=`<div class="empty"><p>No tienes preguntas falladas pendientes en el ${op.toUpperCase()}. Las que falles en los tests aparecerán aquí para repasarlas.</p><button class="btn" data-go="temas">Elegir un test</button></div>`;return}
- const by=new Map();for(const q of all())if(st.err[q.id]){const k=op==='a2'?q.t:(M[op].home.get(q.id)||{}).id;by.set(k,(by.get(k)||0)+1)}
- app.innerHTML=`<h2 style="margin-top:0">${pl(tot,'pregunta','preguntas')} por repasar<small>Cuando aciertas una aquí, sale de la lista</small></h2><div class="bar"><button class="btn" data-start="err">Repasar ${tot>1?'todas':'la pregunta'}</button></div><div class="list">${[...by].map(([k,n])=>row(`data-start="err" data-t="${k}"`,esc(op==='a2'?tname(k):tema(k).n),`${n} por repasar`,'Repasar')).join('')}</div>`}
+ const by=new Map();for(const q of errAll())if(st.err[q.id]){const k=isCx(q)?'sup':op==='a2'?q.t:(M[op].home.get(q.id)||{}).id;by.set(k,(by.get(k)||0)+1)}
+ app.innerHTML=`<h2 style="margin-top:0">${pl(tot,'pregunta','preguntas')} por repasar<small>Cuando aciertas una aquí, sale de la lista</small></h2><div class="bar"><button class="btn" data-start="err">Repasar ${tot>1?'todas':'la pregunta'}</button></div><div class="list">${[...by].map(([k,n])=>row(`data-start="err" data-t="${k}"`,esc(k==='sup'?'Supuestos prácticos':op==='a2'?tname(k):tema(k).n),`${n} por repasar`,'Repasar')).join('')}</div>`}
 
 /* ---- simulacro ---- */
 const poolPart=p=>op==='a2'||!p.g?all():[...new Set(T().filter(t=>p.g.includes(t.g)).flatMap(t=>t.qs))];
@@ -185,6 +222,9 @@ function draw(p,n,used=new Set()){if(p.psi)return psico('mix',n);if(p.sup)return
  return shuf(out)}
 let saved=null;try{saved=JSON.parse(localStorage.getItem(SIM)||'null')}catch(e){}
 const keep=()=>{saved=quiz&&quiz.exam&&!quiz.done?{op,quiz}:null;try{saved?localStorage.setItem(SIM,JSON.stringify(saved)):localStorage.removeItem(SIM)}catch(e){}};
+// Simulacro cuyo tiempo se agotó con la app cerrada o en otra pantalla: se corrige con lo que hubiera contestado
+const late=()=>saved&&saved.quiz&&saved.quiz.end<=Date.now()&&saved.quiz.items.some(x=>x.pick!=null)&&OPS[saved.op]?saved:null;
+function finishLate(){const s=late();if(!s)return;op=s.op;try{localStorage.setItem('opo-actual',op)}catch(e){}view='simulacro';cs=null;exSel=null;thTopic=null;tmSel=null;quiz=s.quiz;quiz.late=1;finish()}
 /* ---- supuestos escritos: enunciado, borrador, solución y rúbrica ---- */
 let cs=null;
 const CK=i=>'opo-caso-'+NX.se[i].op+'-'+plain(NX.se[i].n).replace(/\W+/g,'-');
@@ -204,30 +244,30 @@ function renderCase(){const e=NX.se[cs],v=cGet(cs);
  ${rub(e).map(([n,m],k)=>`<div class="rub"><label for="cr${k}">${n}</label><select id="cr${k}" data-cr="${k}">${Array.from({length:m+1},(_,x)=>`<option ${x===(+v.r[k]||0)?'selected':''}>${x}</option>`).join('')}</select><span>de ${m}</span></div>`).join('')}<p id="cstot" class="cst" aria-live="polite"></p></section></article>`;
  const tot=()=>{const t=cTot(cGet(cs));$('cstot').textContent=`Total: ${t} de ${rMax(e)}. ${t>=rMax(e)/2?'Llegas al aprobado orientativo.':'Faltan '+(rMax(e)/2-t)+' puntos para '+rMax(e)/2+'.'}`};tot();renderCase.tot=tot;
  clearInterval(tick);const clkf=()=>{const x=$('csclk');if(!x||cs==null)return clearInterval(tick);const w=cGet(cs);if(!w.end){x.textContent='';return}const s=Math.round((w.end-Date.now())/1e3);x.textContent=s>0?`Quedan ${Math.floor(s/3600)} h ${Math.floor(s%3600/60)} min`:'Tiempo terminado'};clkf();tick=setInterval(clkf,5000)}
-const PACE={a1:120/130,c1:1.2,c2:1};
+const PACE={a1:120/130,a2:1,c1:1.2,c2:1};
 const exl=()=>OF.ex.map((e,i)=>({e,i})).filter(x=>x.e.op===op);
 const exMin=(e,ps)=>Math.max(5,Math.round(ps.reduce((a,p)=>a+p.q.length,0)*(e.pi?90/62:PACE[op])));
-const exT=e=>(e.op==='c1'?'TAI ':e.op==='c2'?'Auxiliar ':'A1 TIC ')+e.n[0].toLowerCase()+e.n.slice(1);
+const exT=e=>(e.op==='c1'?'TAI ':e.op==='c2'?'Auxiliar ':e.op==='a2'?'GSI ':'A1 TIC ')+e.n[0].toLowerCase()+e.n.slice(1);
 const ofPsi=()=>{const s=new Set(OF.ex.filter(e=>e.op==='c2').flatMap(e=>e.p[0].q));return OF.q.filter(q=>q.op==='c2'&&!q.tp&&s.has(q.id))};
-function examList(){const L=exl();if(!L.length)return '';const r=({e,i})=>{const n=e.p.reduce((a,p)=>a+p.q.length,0)+(e.s[0]?e.s[0].q.length:0),p=pct(e.p.flatMap(p=>p.q).map(id=>OF.m.get(id)));return row(`data-ofx="${i}"`,esc(e.n),pl(n,'pregunta','preguntas')+(e.f?'. '+esc(e.f[0].toUpperCase()+e.f.slice(1)):'')+acc(p),'Abrir',p)};
- const m=L.filter(x=>!x.e.pi&&!/^Estab/.test(x.e.n)),z=L.filter(x=>x.e.pi||/^Estab/.test(x.e.n));
- return `<h2>Exámenes oficiales<small>Los que puso el INAP, con su plantilla de respuestas</small></h2><div class="list">${m.slice(0,4).map(r).join('')}</div>${grp('Exámenes anteriores',pl(m.length-4,'examen','exámenes'),m.slice(4).map(r).join(''))}${z.length?grp(op==='c1'?'Promoción interna':'Estabilización',pl(z.length,'examen','exámenes'),z.map(r).join('')):''}`}
+function examList(){const L=exl();if(!L.length)return '';const r=({e,i})=>{const n=e.p.reduce((a,p)=>a+p.q.length,0)+(e.s[0]?e.s[0].q.length:0),p=pct(e.p.flatMap(p=>p.q).map(id=>OF.m.get(id)));return row(`data-ofx="${i}"`,esc(e.n),pl(n,'pregunta','preguntas')+(e.miss?` de 100`:'')+(e.f?'. '+esc(e.f[0].toUpperCase()+e.f.slice(1)):'')+acc(p),'Abrir',p)};
+ const oth=x=>x.e.pi||x.e.prom||/^Estab/.test(x.e.n),m=L.filter(x=>!oth(x)),z=L.filter(oth);
+ return `<h2>Exámenes oficiales<small>Los que puso el INAP, con su plantilla de respuestas</small></h2><div class="list">${m.slice(0,4).map(r).join('')}</div>${grp('Exámenes anteriores',pl(m.length-4,'examen','exámenes'),m.slice(4).map(r).join(''))}${z.length?grp(op==='c2'?'Estabilización':'Promoción interna',pl(z.length,'examen','exámenes'),z.map(r).join('')):''}`}
 function renderEx(){const e=OF.ex[exSel],i=exSel,R=(k,ps,b)=>{const n=ps.reduce((a,p)=>a+p.q.length,0);return row(`data-ofgo="${k}"`,b,`${pl(n,'pregunta','preguntas')}, ${exMin(e,ps)} minutos`,'Empezar')};
  const falt=e.p.concat(e.s).reduce((a,p)=>a+p.x,0),res=e.p.concat(e.s).map((p,k)=>[p,k]).filter(([p])=>p.r.length);
  const P=e.p.concat(e.s);
  app.innerHTML=`<div class="qtop"><button id="exback">Todos los simulacros</button></div><div class="th"><p class="qtheme">Examen oficial${e.f?'. '+esc(e.f[0].toUpperCase()+e.f.slice(1)):''}</p><h2 class="tht">${esc(exT(e))}</h2></div>
  <h2 style="margin-top:0">Con tiempo<small>Sin corrección hasta el final, al ritmo ${e.pi?'de la promoción interna':'de la convocatoria actual'}</small></h2><div class="list">${e.s.length?e.s.map((s,k)=>R('0,'+(e.p.length+k),[e.p[0],s],'Examen con el '+esc(s.n.split(':')[0].toLowerCase().replace(/ i+$/,x=>x.toUpperCase())+' ('+s.n.split(': ')[1]+')'))).join('')+R('0',[e.p[0]],'Solo la primera parte'):R(P.map((_,k)=>k).join(),P,'Examen completo')}</div>
- <h2>Para practicar<small>Con corrección al momento</small></h2><div class="list">${P.map((p,k)=>row(`data-ofpr="${k}"`,esc(p.n),pl(p.q.length,'pregunta','preguntas'),'Empezar')).join('')}${res.map(([p,k])=>row(`data-ofpr="${k}r"`,'Reserva '+(p.n[0]==='S'?'del ':'de la ')+esc(p.n.split(':')[0].toLowerCase().replace(/ i+$/,x=>x.toUpperCase())),pl(p.r.length,'pregunta','preguntas')+' que no llegaron a contar','Empezar')).join('')}</div>
- <p class="note">${op==='a1'?'Preguntas del examen oficial según la recopilación de Preparatic, que agrupa por temas, quita las repetidas y a veces actualiza un enunciado o corrige la plantilla. Por eso puede haber menos que en el examen real.':'Preguntas y respuestas de la plantilla del INAP'+(e.y===2017?', en este caso la provisional':', la definitiva')+'. '+(falt?`Se ${falt===1?'ha quitado la anulada y su hueco lo ocupa una':'han quitado las anuladas y su hueco lo ocupan las'} de reserva, como en el examen real. `:'')}${e.y<2022?' Es un examen antiguo: algunas normas y versiones de programas han cambiado desde entonces.':''}</p>`}
+ <h2>Para practicar<small>Con corrección al momento</small></h2><div class="list">${P.map((p,k)=>row(`data-ofpr="${k}"`,esc(p.n),pl(p.q.length,'pregunta','preguntas'),'Empezar')).join('')}${res.map(([p,k])=>row(`data-ofpr="${k}r"`,'Reserva '+(/^[SC]/.test(p.n)?'del ':'de la ')+esc(p.n.split(':')[0].toLowerCase().replace(/ i+$/,x=>x.toUpperCase())),pl(p.r.length,'pregunta','preguntas')+' que no llegaron a contar','Empezar')).join('')}</div>
+ <p class="note">${op==='a2'?'Preguntas y respuestas de los exámenes del INAP que ya trae la app, en su orden. '+(e.miss?`A este examen le faltan ${e.miss} de sus 100 preguntas, así que la nota es orientativa. `:e.miss==null?'Puede faltar alguna pregunta del original. ':'')+'El tiempo es de un minuto por pregunta, como en la convocatoria actual.'+(e.y<2022?' Es un examen antiguo: algunas normas y tecnologías han cambiado desde entonces.':''):op==='a1'?'Preguntas del examen oficial según la recopilación de Preparatic, que agrupa por temas, quita las repetidas y a veces actualiza un enunciado o corrige la plantilla. Por eso puede haber menos que en el examen real.':'Preguntas y respuestas de la plantilla del INAP'+(e.y===2017?', en este caso la provisional':', la definitiva')+'. '+(falt?`Se ${falt===1?'ha quitado la anulada y su hueco lo ocupa una':'han quitado las anuladas y su hueco lo ocupan las'} de reserva, como en el examen real. `:'')}${e.y<2022?' Es un examen antiguo: algunas normas y versiones de programas han cambiado desde entonces.':''}</p>`}
 function startOf(k){const e=OF.ex[exSel],P=e.p.concat(e.s),ps=k.split(',').map(x=>P[+x]),items=[];ps.forEach((p,i)=>p.q.forEach(id=>items.push({q:OF.m.get(id),ord:[0,1,2,3],pick:null,p:i})));
  quiz={exam:true,kind:'exam',title:exT(e),items,i:0,done:false,parts:ps.map(p=>({n:p.n})),pen:e.pi?4:3,end:Date.now()+exMin(e,ps)*6e4};keep();go()}
 function pracOf1(k){const e=OF.ex[exSel],p=e.p.concat(e.s)[parseInt(k)],ids=/r$/.test(k)?p.r:p.q;quiz={kind:'ofx',title:exT(e),items:ids.map(id=>({q:OF.m.get(id),ord:[0,1,2,3],pick:null})),i:0,done:false};go()}
 function renderSim(){if(cs!=null&&NX.se[cs].op===op)return renderCase();cs=null;if(exSel!=null&&OF.ex[exSel].op===op)return renderEx();exSel=null;const o=OPS[op],n=o.ex.parts.reduce((a,p)=>a+p.c,0);
- const sv=saved&&saved.op===op&&saved.quiz.end>Date.now()?saved:null;
- app.innerHTML=`${sv?`<section class="sheet"><h2>Tienes un simulacro a medias</h2><p>${sv.quiz.items.filter(x=>x.pick!=null).length} de ${sv.quiz.items.length} contestadas. El tiempo sigue corriendo: quedan ${Math.ceil((sv.quiz.end-Date.now())/6e4)} minutos.</p><button class="btn" id="resume">Continuar</button></section>`:''}
+ const sv=saved&&saved.op===op&&saved.quiz.end>Date.now()?saved:null,sx=late();
+ app.innerHTML=`${sx?`<section class="sheet"><h2>Se acabó el tiempo de un simulacro</h2><p>${esc(sx.quiz.title)}: ${sx.quiz.items.filter(x=>x.pick!=null).length} de ${sx.quiz.items.length} contestadas. Tus respuestas están guardadas.</p><button class="btn" id="latex">Ver la corrección</button></section>`:''}${sv?`<section class="sheet"><h2>Tienes un simulacro a medias</h2><p>${sv.quiz.items.filter(x=>x.pick!=null).length} de ${sv.quiz.items.length} contestadas. El tiempo sigue corriendo: quedan ${Math.ceil((sv.quiz.end-Date.now())/6e4)} minutos.</p><button class="btn" id="resume">Continuar</button></section>`:''}
  <h2 style="margin-top:0">Simulacro de examen<small>Con tiempo, sin corrección hasta el final y con preguntas en blanco</small></h2>
  <p class="note">${esc(o.info)}</p>
- <div class="list">${op==='c1'?Object.entries(SUPN).map(([b,t])=>row(`data-exam="1" data-b="${b}"`,'Examen con supuesto de '+t.split(', ')[1],`100 preguntas, 120 minutos. Supuesto de los ${t.split(', ')[0]}`,'Empezar')).join('')+row('data-exam="1" data-b="no"','Solo la primera parte','80 preguntas, 96 minutos, al ritmo del examen','Empezar'):row('data-exam="1"','Examen completo',`${n} preguntas, ${o.ex.min} minutos`,'Empezar')}${op==='c1'?'':row('data-exam="0.5"','Medio examen',`${o.ex.parts.reduce((a,p)=>a+Math.round(p.c/2),0)} preguntas, ${o.ex.min/2} minutos`,'Empezar')}</div>${op==='a2'?'':examList()}${op==='c1'?`<h2>Supuestos prácticos<small>Preparados para la app, 20 preguntas cada uno, corregidas al momento</small></h2><div class="list">${NX.sup.map((s,i)=>row(`data-start="sup" data-k="${i}"`,esc(s.n),'De los '+SUPN[s.b],'Empezar')).join('')}</div><p class="note">El INAP publica el examen real de la convocatoria anterior y sus respuestas: <a href="https://laadministracionaldia.inap.es/noticia.asp?id=1520923" target="_blank" rel="noopener">ver el aviso oficial</a>.</p>`:''}
+ <div class="list">${op==='c1'?Object.entries(SUPN).map(([b,t])=>row(`data-exam="1" data-b="${b}"`,'Examen con supuesto de '+t.split(', ')[1],`100 preguntas, 120 minutos. Supuesto de los ${t.split(', ')[0]}`,'Empezar')).join('')+row('data-exam="1" data-b="no"','Solo la primera parte','80 preguntas, 96 minutos, al ritmo del examen','Empezar'):row('data-exam="1"','Examen completo',`${n} preguntas, ${o.ex.min} minutos`,'Empezar')}${op==='c1'?'':row('data-exam="0.5"','Medio examen',`${o.ex.parts.reduce((a,p)=>a+Math.round(p.c/2),0)} preguntas, ${o.ex.min/2} minutos`,'Empezar')}</div>${examList()}${op==='c1'?`<h2>Supuestos prácticos<small>Preparados para la app, 20 preguntas cada uno, corregidas al momento</small></h2><div class="list">${NX.sup.map((s,i)=>row(`data-start="sup" data-k="${i}"`,esc(s.n),'De los '+SUPN[s.b],'Empezar')).join('')}</div><p class="note">El INAP publica el examen real de la convocatoria anterior y sus respuestas: <a href="https://laadministracionaldia.inap.es/noticia.asp?id=1520923" target="_blank" rel="noopener">ver el aviso oficial</a>.</p>`:''}
  ${caseList()}
  <h2>Test rápido<small>Preguntas al azar de todo el temario, corregidas al momento</small></h2>
  <div class="seg" role="group" aria-label="Número de preguntas">${[30,50,100].map(n=>`<button data-size="${n}" aria-pressed="${size===n}">${n}</button>`).join('')}</div><button class="btn" data-start="rand">Empezar el test</button>`}
@@ -249,7 +289,7 @@ function start(kind,el){let pool,title;const D=el.dataset;
  else if(kind==='sup'){pool=supQ(+D.k);title=NX.sup[+D.k].n}
  else if(kind==='bloque'){const b=+D.b,ids=new Set(DB.topics.filter(t=>t.b===b).map(t=>t.id));pool=shuf(fair(fresh(all()).filter(q=>ids.has(q.t))).slice(0,30));title='Bloque '+ROM[b-1]}
  else if(kind==='grupo'){pool=draw({g:[+D.b]},30);title=M[op].g[+D.b].n}
- else if(kind==='err'){const t=D.t;pool=shuf(all().filter(q=>st.err[q.id]&&(t==null||(op==='a2'?q.t===+t:(M[op].home.get(q.id)||{}).id===t))));title='Repaso de errores'}
+ else if(kind==='err'){const t=D.t;pool=shuf(all().filter(q=>st.err[q.id]&&(t==null||(op==='a2'?q.t===+t:(M[op].home.get(q.id)||{}).id===t))));if(t==null||t==='sup')pool=pool.concat(supAll().filter(q=>st.err[q.id]));title='Repaso de errores'}
  else{pool=shuf(fair(fresh(all())).slice(0,size));title='Test aleatorio'}
  if(!pool.length)return;quiz={kind:kind==='ofps'?'ofx':kind,title,items:pool.map(item),i:0,done:false};go()}
 function renderQuiz(){if(quiz.done)return renderResult();if(quiz.exam)return renderExam();
@@ -277,7 +317,7 @@ function pick(k){const it=quiz.items[quiz.i];
 const fx=n=>n.toFixed(1).replace('.',',');
 function renderResult(){const I=quiz.items,n=I.length,G=x=>x.pick!=null&&x.ord[x.pick]===x.q.a,ok=I.filter(G).length,bl=I.filter(x=>x.pick==null).length,ko=n-ok-bl,net=(o,k)=>Math.max(0,o-k/(quiz.pen||3));
  const P=quiz.exam?quiz.parts||OPS[op].ex.parts:[];
- app.innerHTML=`<p class="qtheme">${esc(quiz.title)}</p><div class="slab"><div class="big">${fx(net(ok,ko)*10/n)}</div><div><b>${pl(ok,'acierto','aciertos')}, ${pl(ko,'fallo','fallos')}${bl?`, ${bl} en blanco`:''}</b><p>Nota sobre 10 con la penalización del examen: cada fallo resta un ${quiz.pen===4?'cuarto':'tercio'} de acierto.${quiz.kind==='err'?` Quedan ${errCount()} por repasar.`:''}</p></div></div>
+ app.innerHTML=`<p class="qtheme">${esc(quiz.title)}</p>${quiz.late?'<p class="note">El tiempo se acabó antes de que lo entregaras. Se ha corregido con lo que tenías contestado.</p>':''}<div class="slab"><div class="big">${fx(net(ok,ko)*10/n)}</div><div><b>${pl(ok,'acierto','aciertos')}, ${pl(ko,'fallo','fallos')}${bl?`, ${bl} en blanco`:''}</b><p>Nota sobre 10 con la penalización del examen: cada fallo resta un ${quiz.pen===4?'cuarto':'tercio'} de acierto.${quiz.kind==='err'?` Quedan ${errCount()} por repasar.`:''}</p></div></div>
  ${P.some((p,i)=>I.some(y=>y.p===i))?`<table class="parts"><thead><tr><th scope="col">Parte</th><th scope="col">Bien</th><th scope="col">Mal</th><th scope="col">Neto</th></tr></thead><tbody>${P.map((p,i)=>{const x=I.filter(y=>y.p===i);if(!x.length)return '';const o=x.filter(G).length,k=x.filter(y=>y.pick!=null&&!G(y)).length;return `<tr><td>${esc(p.n)}</td><td>${o}</td><td>${k}</td><td>${fx(net(o,k))} de ${x.length}</td></tr>`}).join('')}</tbody></table><p class="note">La nota oficial la calcula el tribunal con su propia fórmula y su corte. Usa esta para comparar tus simulacros.</p>`:''}
  <div class="bar">${quiz.exam?'':'<button class="btn" id="again">Repetir</button>'}<button class="btn ${quiz.exam?'':'alt'}" id="back">Volver</button></div>
  <h2>Revisión</h2><div class="rev">${I.map(x=>{const g=G(x);return `<details class="${g?'ok':x.pick==null?'bl':''}"><summary>${mq(x.q,x.q.q)}</summary><p>${g?'Acertada':x.pick==null?'En blanco':'Marcaste: '+mq(x.q,x.q.o[x.ord[x.pick]])}.<br>Correcta: ${mq(x.q,x.q.o[x.q.a])}${x.q.e?'<br>'+mq(x.q,x.q.e):''}</p></details>`}).join('')}</div>`}
@@ -288,6 +328,7 @@ function renderResult(){const I=quiz.items,n=I.length,G=x=>x.pick!=null&&x.ord[x
 document.querySelector('.ops').addEventListener('click',e=>{const b=e.target.closest('[data-op]');if(b)setOp(b.dataset.op)});
 $('nav').addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(b)setView(b.dataset.v)});
 app.addEventListener('input',e=>{const d=e.target.dataset||{};if(cs!=null&&(d.ca!=null||d.cr!=null)){const v=cGet(cs);if(d.ca!=null)v.a[+d.ca]=e.target.value;else{v.r[+d.cr]=+e.target.value}cSet(cs,v);if(d.cr!=null)renderCase.tot();return}if(e.target.id==='find'){filt=e.target.value;$('tl').innerHTML=groupList(filt)}});
+app.addEventListener('change',e=>{if(e.target.id==='bkfile'&&e.target.files[0]){bkRead(e.target.files[0]);e.target.value=''}});
 app.addEventListener('click',e=>{const C=s=>e.target.closest(s);let b;
  if(b=C('[data-th]')){view='teoria';quiz=null;tmSel=null;thTopic=b.dataset.th;return go()}
  if(b=C('[data-tm]')){view='temas';quiz=null;thTopic=null;tmSel=b.dataset.tm;return go()}
@@ -305,12 +346,17 @@ app.addEventListener('click',e=>{const C=s=>e.target.closest(s);let b;
  if(b=C('[data-j]')){quiz.i=+b.dataset.j;return go()}
  if((b=C('.opt'))&&!b.disabled)return pick(+b.dataset.k);
  const id=e.target.id;
- if(id==='nextq'){if(quiz.i+1<quiz.items.length)quiz.i++;else quiz.done=true;go()}
+ if(id==='bkout')bkOut();
+ else if(id==='bkpick')$('bkfile').click();
+ else if(id==='bkyes')bkPut();
+ else if(id==='bkno'){bkIn=null;$('bkmsg').innerHTML=''}
+ else if(id==='nextq'){if(quiz.i+1<quiz.items.length)quiz.i++;else quiz.done=true;go()}
  else if(id==='nextx'){if(quiz.i+1<quiz.items.length){quiz.i++;keep();go()}else ask()}
  else if(id==='prevx'){quiz.i--;go()}
  else if(id==='endx')ask();
  else if(id==='okx')finish();
  else if(id==='nox')$('ask').innerHTML='';
+ else if(id==='latex')finishLate();
  else if(id==='resume'){quiz=saved.quiz;go()}
  else if(id==='quit'){if(quiz.items.some(x=>x.pick!=null)){quiz.items=quiz.items.filter(x=>x.pick!=null);quiz.done=true}else quiz=null;go()}
  else if(id==='csback'){cs=null;go()}
@@ -322,7 +368,7 @@ app.addEventListener('click',e=>{const C=s=>e.target.closest(s);let b;
  else if(id==='again'){const k=quiz.kind,o=quiz;let qs=o.items.map(x=>x.q);
   if(k==='err'){qs=qs.filter(q=>st.err[q.id]);if(!qs.length)return setView('errores')}
   if(k==='psi')qs=psico(o.psi,20);
-  quiz={kind:k,psi:o.psi,title:o.title,items:(k==='ofx'?qs:shuf(qs)).map(k==='ofx'?q=>({...item(q),ord:[0,1,2,3]}):item),i:0,done:false};go()}
+  quiz={kind:k,psi:o.psi,title:o.title,items:(k==='ofx'||k==='err'?qs:shuf(qs)).map(k==='ofx'?q=>({...item(q),ord:[0,1,2,3]}):item),i:0,done:false};go()}
 /*IMPEV*/
 document.addEventListener('keydown',e=>{if(!quiz||quiz.done||e.ctrlKey||e.metaKey||e.altKey||/TEXTAREA|SELECT|INPUT/.test(e.target.tagName))return;
  const k='abcd1234'.indexOf(e.key.toLowerCase()),it=quiz.items[quiz.i];
@@ -333,5 +379,5 @@ document.addEventListener('keydown',e=>{if(!quiz||quiz.done||e.ctrlKey||e.metaKe
 const J=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});
 Promise.all([J('questions.json?v=20261229ae'),J('ampliacion.json?v=20261229ae'),J('oficiales.json?v=20261229ae').catch(()=>({q:[],cx:[],ex:[]}))]).then(([d,x,o])=>{DB=d;NX=x;OF=o;OF.m=new Map(o.q.map(q=>[q.id,q]));
  let ch=0;for(const q of st.imp)if(q.t===99){const o=OVR[qh(q.q)];if(o){q.t=o;ch++}}if(ch)save();
- dedupe();fillExp();for(const q of DB.questions){if(q.of&&(q.t<8?OLDN:OLDT).test(q.q))q.old=1;if(q.id==='xmx7vjqthszyn68')q.t=22;if(q.id==='xmx7vjqqsc0e25'||q.of&&/1553\/2005/.test(q.q))q.old=1}DB.topics.push({id:99,b:0,n:'Sin tema asignado'});build();render();
+ dedupe();fillExp();for(const q of DB.questions){if(q.of&&(q.t<8?OLDN:OLDT).test(q.q))q.old=1;if(q.id==='xmx7vjqthszyn68')q.t=22;if(q.id==='xmx7vjqqsc0e25'||q.of&&/1553\/2005/.test(q.q))q.old=1}DB.topics.push({id:99,b:0,n:'Sin tema asignado'});a2Exams();build();if(late())finishLate();else render();
 }).catch(e=>{console.error(e);app.innerHTML='<div class="empty"><p>No se pudieron cargar las preguntas. Comprueba la conexión y recarga la página.</p></div>'});
