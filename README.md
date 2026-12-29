@@ -12,7 +12,8 @@ Funciona en el navegador, sin instalación, y guarda el progreso en ese mismo na
 ## Qué incluye
 
 - **Teoría:** 58 temas y 57 unidades de ampliación, repartidos según el programa de cada oposición.
-- **Preguntas:** más de 11.000, entre oficiales del INAP y de práctica, con explicación en las de práctica.
+- **Preguntas:** más de 14.000, entre oficiales y de práctica.
+- **Exámenes oficiales:** 35 exámenes completos o por partes: 11 del C1 (2018-2025), 11 del C2 (2017-2026) y 13 del A1 (2013-2022). La mayoría de sus preguntas da la respuesta oficial, todavía sin explicación.
 - **Simulacros** con tiempo, repaso de errores y psicotécnicos.
 - **Vídeos narrados**, que también se pueden escuchar en segundo plano.
 
@@ -34,6 +35,7 @@ python3 -m http.server 8000
 | `temario/*.json` | Teoría de los 58 temas. Es la versión vigente: se edita directamente. |
 | `ampliacion.json` | Unidades de ampliación, preguntas añadidas y programas de A1, C1 y C2. |
 | `videos/` | Vídeos y audios narrados. Los `n-*.mp4` son de las unidades de ampliación. |
+| `oficiales.json`, `img/` | Exámenes oficiales de C1, C2 y A1, con sus tablas y diagramas. |
 | `fuentes/` | Textos y scripts con los que se generan `index.html` y `ampliacion.json`. Es una copia de referencia: los scripts esperan otra estructura de carpetas. |
 | `build.py`, `data/`, `tools/` | Generador de la primera versión, solo del A2. |
 
@@ -41,4 +43,4 @@ python3 -m http.server 8000
 
 ## Aviso
 
-Material de estudio personal. Las preguntas oficiales proceden de los exámenes publicados por el INAP. La teoría y las preguntas de práctica pueden contener errores o quedar desactualizadas cuando cambie la normativa: ante la duda, consulta el BOE y la convocatoria vigente.
+Material de estudio personal. Las preguntas oficiales proceden de los exámenes publicados por el INAP. Las del C1 y el C2 se tomaron de copias públicas en GitHub (z115666/simulador-tai, Rudedev1/Examenes-GSI-TAI y S16LEPNIR/oposita) y las del A1, de la recopilación de Preparatic, que a veces retoca enunciados o respuestas; solo se usan las preguntas y las respuestas. La teoría y las preguntas de práctica pueden contener errores o quedar desactualizadas cuando cambie la normativa: ante la duda, consulta el BOE y la convocatoria vigente.

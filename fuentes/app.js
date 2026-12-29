@@ -32,6 +32,13 @@ const fair=a=>a.map(q=>[Math.random()*(obv(q)?50:lng(q)>1.15?3:1),q]).sort((x,y)
 const OLDT=/(^|\D)(15\/1999|1720\/2007|11\/2007|59\/2003|1671\/2009|9\/2014)\b/;
 const OLDN=/(^|\D)(15\/1999|1720\/2007|11\/2007|59\/2003|1671\/2009|6\/1997|30\/1992|3\/2010)\b/;
 const fresh=qs=>qs.filter(q=>!q.old);
+/* exámenes oficiales de C1, C2 y A1 */
+let OF={q:[],cx:[],ex:[],m:new Map()},exSel=null;
+const isOf=q=>q.id&&q.id.startsWith('o-');
+const noSc=q=>q.psi||q.sup!=null||isOf(q)&&!q.tp;
+const mq=(q,s)=>isOf(q)?esc(s):md(s);
+const FIJA=/\b[abcd]\) (y|o) |respuestas? [abcd]\b|\b[ABCD]\) y |opciones? [abcd]\b|anteriores|^ambas/i;
+const old1=q=>q.old===2?'. <b>Puede estar desfasada</b>, la norma o el producto han cambiado':q.old?'. <b>Norma ya derogada</b>, solo como referencia':'';
 function build(){
  for(const t of DB.temario)if(NX.sp[t.c]&&!t.sp){t.sp=1;t.w+=NX.sp[t.c].w}
  const g2=[];DB.temario.forEach(t=>{const g=ROM.indexOf(t.c.split('.')[0]);(g2[g]=g2[g]||[]).push(t)});
@@ -42,15 +49,15 @@ function build(){
    w:t.u.reduce((a,u)=>a+NX.u[u].w,0)+t.r.reduce((a,c)=>a+W[c],0)}))};
   const nx=new Set((NX.nx||{})[o]);const seen=new Map(),txt=new Map();const T=q=>{let s=txt.get(q.id);if(s==null)txt.set(q.id,s=plain(q.q+' '+q.o.join(' ')));return s};
   for(const t of M[o].t){const re=t.k&&new RegExp(t.k);
-   t.own=NX.q.filter(q=>t.u.includes(q.u)||q.u===t.qu);
+   t.own=NX.q.filter(q=>t.u.includes(q.u)||q.u===t.qu);t.ofi=OF.q.filter(q=>q.op===o&&q.tp===t.num);
    t.rel=t.top.length?DB.questions.filter(q=>!q.old&&!nx.has(q.id)&&t.top.includes(q.t)&&(!re||re.test(T(q)))):[];
-   t.qs=t.own.concat(t.rel);for(const q of t.qs)if(!seen.has(q.id))seen.set(q.id,{q,t})}
+   t.qs=t.own.concat(t.ofi,t.rel);for(const q of t.qs)if(!seen.has(q.id))seen.set(q.id,{q,t})}
   M[o].all=[...seen.values()].map(x=>x.q);M[o].home=new Map([...seen].map(([k,v])=>[k,v.t]))}
 }
 const T=()=>M[op].t,tema=id=>T().find(t=>t.id===id);
 const all=()=>op==='a2'?DB.questions.concat(st.imp):M[op].all;
 const tname=id=>(DB.topics.find(t=>t.id===id)||{n:'Sin tema'}).n;
-const qname=q=>q.psi||(q.sup!=null?NX.sup[q.sup].n:'')||(op==='a2'?tname(q.t):(M[op].home.get(q.id)||{n:''}).n);
+const qname=q=>q.psi||(q.cx!=null?OF.cx[q.cx].n:isOf(q)&&!q.tp?'Psicotécnico':'')||(q.sup!=null?NX.sup[q.sup].n:'')||(op==='a2'?tname(q.t):(M[op].home.get(q.id)||{n:''}).n);
 const rk=id=>op+':'+id,isRd=id=>!!st.rd[rk(id)];
 function errCount(t){return all().filter(q=>st.err[q.id]&&(t==null||q.t===t)).length}
 const pct=qs=>{let ok=0,n=0;for(const q of qs){const x=st.stat[q.id];if(x){ok+=x.ok;n+=x.ok+x.ko}}return n?Math.round(ok*100/n):null};
@@ -63,7 +70,7 @@ function chrome(){document.body.dataset.op=op;document.body.classList.toggle('bu
  for(const b of document.querySelectorAll('nav button')){const on=b.dataset.v===view;if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');if(b.dataset.only)b.hidden=b.dataset.only!==op}
  const n=errCount(),b=$('nerr');b.hidden=!n;b.textContent=n}
 const go=()=>{hush();render();scrollTo(0,0);app.focus({preventScroll:true})};
-function setView(v){view=v;cs=null;quiz=null;thTopic=null;tmSel=null;filt='';go()}
+function setView(v){view=v;cs=null;exSel=null;quiz=null;thTopic=null;tmSel=null;filt='';go()}
 function setOp(o){op=o;try{localStorage.setItem('opo-actual',o)}catch(e){}
  const b=document.querySelector(`nav button[data-v="${view}"]`);if(b&&b.dataset.only&&b.dataset.only!==o)view='teoria';setView(view)}
 function render(){clearInterval(tick);chrome();
@@ -150,8 +157,8 @@ function renderTemas(){
  if(op==='a2'){
   app.innerHTML=`<h2 style="margin-top:0">Tests por tema<small>Preguntas reales del INAP y tests de práctica de 30</small></h2>`+[1,2,3,4].map(b=>{const x=DB.topics.filter(t=>t.b==b);return grp(DB.blocks[b],pl(x.length,'tema','temas'),x.map(t=>{const p=topicStats(t.id);return row(`data-tm="${t.id}"`,esc(t.n),`${pl(offOf(t.id).length,'pregunta oficial','preguntas oficiales')}, ${pl(pracOf(t.id).length,'test','tests')} de práctica${acc(p)}`,'Abrir',p)}).join('')+row(`data-start="bloque" data-b="${b}"`,'Test de todo el bloque','30 preguntas al azar','Empezar'),b===1)}).join('')+
   (all().some(q=>q.t===99)?grp('Sin tema asignado','',row('data-tm="99"','Preguntas importadas sin tema',pl(offOf(99).length,'pregunta','preguntas'),'Abrir')):'');return}
- app.innerHTML=`<h2 style="margin-top:0">Tests por tema<small>Preguntas propias de cada tema y las del banco del A2 que tratan la misma materia</small></h2>`+M[op].g.map((g,i)=>{const x=T().filter(t=>t.g===i);
-  return grp(g.n,pl(x.length,'tema','temas'),x.map(t=>{const p=pct(t.qs);return row(`data-tm="${t.id}"`,`${t.num}. ${esc(t.short)}`,pl(t.qs.length,'pregunta','preguntas')+acc(p),'Abrir',p)}).join('')+row(`data-start="grupo" data-b="${i}"`,'Test de todo el bloque','30 preguntas al azar','Empezar'),i===0)}).join('')}
+ app.innerHTML=`<h2 style="margin-top:0">Tests por tema<small>Preguntas reales de los exámenes del ${op.toUpperCase()}, propias de cada tema y del banco del A2 sobre la misma materia</small></h2>`+M[op].g.map((g,i)=>{const x=T().filter(t=>t.g===i);
+  return grp(g.n,pl(x.length,'tema','temas'),x.map(t=>{const p=pct(t.qs);return row(`data-tm="${t.id}"`,`${t.num}. ${esc(t.short)}`,pl(t.qs.length,'pregunta','preguntas')+(t.ofi.length?`, ${t.ofi.length} oficiales`:'')+acc(p),'Abrir',p)}).join('')+row(`data-start="grupo" data-b="${i}"`,'Test de todo el bloque','30 preguntas al azar','Empezar'),i===0)}).join('')}
 function tmA2(t){const off=offOf(t),pr=pracOf(t),po=pct(off);
  app.innerHTML=`<div class="qtop"><button id="tmback">Todos los temas</button></div><div class="th"><h2 class="tht">${esc(tname(t))}</h2></div>
  <h2>Test oficial<small>Preguntas reales de los exámenes del INAP (2008-2025)</small></h2>`+(off.length?`<div class="list">${chunk(off).map((qs,k)=>{const p=pct(qs);return row(`data-start="oficial" data-t="${t}" data-k="${k}"`,`Test oficial ${k+1}`,pl(qs.length,'pregunta','preguntas')+acc(p),'Empezar',p)}).join('')}${row(`data-start="oficialr" data-t="${t}"`,'Todas en orden aleatorio',pl(off.length,'pregunta oficial','preguntas oficiales')+acc(po),'Empezar',po)}</div>`:'<p class="note">Todavía no hay preguntas oficiales de este tema.</p>')+
@@ -159,7 +166,7 @@ function tmA2(t){const off=offOf(t),pr=pracOf(t),po=pct(off);
 function tmNew(t){const sec=(h,s,qs,k)=>qs.length?`<h2>${h}<small>${s}</small></h2><div class="list">${chunk(qs).map((x,i)=>{const p=pct(x);return row(`data-start="nt" data-t="${t.id}" data-src="${k}" data-k="${i}"`,`Test ${i+1}`,pl(x.length,'pregunta','preguntas')+acc(p),'Empezar',p)}).join('')}</div>`:'';
  const of=t.rel.filter(q=>q.of),pr=t.rel.filter(q=>!q.of);
  app.innerHTML=`<div class="qtop"><button id="tmback">Todos los temas</button><button data-th="${t.id}">Leer el tema</button></div><div class="th"><p class="qtheme">Tema ${t.num}</p><h2 class="tht">${esc(t.n)}</h2></div>`+
- sec('Preguntas del tema','Preparadas para este temario',t.own,'own')+sec('Preguntas oficiales relacionadas','De exámenes del INAP para el A2 sobre la misma materia',of,'of')+sec('Más práctica','Del banco del A2 sobre la misma materia',pr,'pr')}
+ sec('Han caído en el examen',`Preguntas reales del INAP para el ${op.toUpperCase()}`,t.ofi,'ofi')+sec('Preguntas del tema','Preparadas para este temario',t.own,'own')+sec('Preguntas oficiales relacionadas','De exámenes del INAP para el A2 sobre la misma materia',of,'of')+sec('Más práctica','Del banco del A2 sobre la misma materia',pr,'pr')}
 
 function renderErrores(){const tot=errCount();
  if(!tot){app.innerHTML=`<div class="empty"><p>No tienes preguntas falladas pendientes en el ${op.toUpperCase()}. Las que falles en los tests aparecerán aquí para repasarlas.</p><button class="btn" data-go="temas">Elegir un test</button></div>`;return}
@@ -170,9 +177,9 @@ function renderErrores(){const tot=errCount();
 const poolPart=p=>op==='a2'||!p.g?all():[...new Set(T().filter(t=>p.g.includes(t.g)).flatMap(t=>t.qs))];
 // Reparto equilibrado: una pregunta por tema en cada vuelta
 const supQ=i=>NX.sup[i].q.map(q=>({...q,sup:i}));
-const caso=q=>{if(q.sup==null)return '';const s=NX.sup[q.sup],o=$('caso');return `<details class="hoja" id="caso" style="margin:0 0 18px" ${!o||o.open?'open':''}><summary>Supuesto: ${esc(s.n)}</summary>${s.x.map(b=>b.p?`<p>${md(b.p)}</p>`:`<ul>${li(b.l)}</ul>`).join('')}</details>`};
+const caso=q=>{if(q.sup==null&&q.cx==null)return '';const s=q.cx!=null?OF.cx[q.cx]:NX.sup[q.sup],o=$('caso'),mo=q.cx!=null?esc:md;return `<details class="hoja" id="caso" style="margin:0 0 18px" ${!o||o.open?'open':''}><summary>${q.cx!=null?'':'Supuesto: '}${esc(s.n)}</summary>${s.x.map(b=>b.p?`<p>${mo(b.p)}</p>`:b.i?`<figure class="cximg${b.w>700?' an':''}" tabindex="0"><img src="${b.i}" alt="${esc(b.a)}" width="${b.w}" height="${b.h}" loading="lazy"></figure>`:`<ul>${li(b.l)}</ul>`).join('')}</details>`};
 function draw(p,n,used=new Set()){if(p.psi)return psico('mix',n);if(p.sup)return supQ(shuf(NX.sup.map((s,i)=>i).filter(i=>NX.sup[i].b===p.b))[0]);
- const ts=op==='a2'?DB.topics.filter(t=>t.id!==99).map(t=>fresh(all()).filter(q=>q.t===t.id)):T().filter(t=>p.g.includes(t.g)).map(t=>t.own.length?fair(t.own.concat()).concat(fair(t.rel)):t.qs);
+ const ts=op==='a2'?DB.topics.filter(t=>t.id!==99).map(t=>fresh(all()).filter(q=>q.t===t.id)):T().filter(t=>p.g.includes(t.g)).map(t=>t.own.length?fair(t.own.concat(fresh(t.ofi))).concat(fair(t.rel)):fresh(t.qs));
  const bags=shuf(ts.filter(x=>x.length)).map(x=>op==='a2'?fair(x):[...x]),out=[];let go=true;
  while(out.length<n&&go){go=false;for(const b of bags){let q;while((q=b.shift())&&used.has(q.id));if(q){used.add(q.id);out.push(q);go=true;if(out.length===n)break}}}
  return shuf(out)}
@@ -197,48 +204,67 @@ function renderCase(){const e=NX.se[cs],v=cGet(cs);
  ${rub(e).map(([n,m],k)=>`<div class="rub"><label for="cr${k}">${n}</label><select id="cr${k}" data-cr="${k}">${Array.from({length:m+1},(_,x)=>`<option ${x===(+v.r[k]||0)?'selected':''}>${x}</option>`).join('')}</select><span>de ${m}</span></div>`).join('')}<p id="cstot" class="cst" aria-live="polite"></p></section></article>`;
  const tot=()=>{const t=cTot(cGet(cs));$('cstot').textContent=`Total: ${t} de ${rMax(e)}. ${t>=rMax(e)/2?'Llegas al aprobado orientativo.':'Faltan '+(rMax(e)/2-t)+' puntos para '+rMax(e)/2+'.'}`};tot();renderCase.tot=tot;
  clearInterval(tick);const clkf=()=>{const x=$('csclk');if(!x||cs==null)return clearInterval(tick);const w=cGet(cs);if(!w.end){x.textContent='';return}const s=Math.round((w.end-Date.now())/1e3);x.textContent=s>0?`Quedan ${Math.floor(s/3600)} h ${Math.floor(s%3600/60)} min`:'Tiempo terminado'};clkf();tick=setInterval(clkf,5000)}
-function renderSim(){if(cs!=null&&NX.se[cs].op===op)return renderCase();cs=null;const o=OPS[op],n=o.ex.parts.reduce((a,p)=>a+p.c,0);
+const PACE={a1:120/130,c1:1.2,c2:1};
+const exl=()=>OF.ex.map((e,i)=>({e,i})).filter(x=>x.e.op===op);
+const exMin=(e,ps)=>Math.max(5,Math.round(ps.reduce((a,p)=>a+p.q.length,0)*(e.pi?90/62:PACE[op])));
+const exT=e=>(e.op==='c1'?'TAI ':e.op==='c2'?'Auxiliar ':'A1 TIC ')+e.n[0].toLowerCase()+e.n.slice(1);
+const ofPsi=()=>{const s=new Set(OF.ex.filter(e=>e.op==='c2').flatMap(e=>e.p[0].q));return OF.q.filter(q=>q.op==='c2'&&!q.tp&&s.has(q.id))};
+function examList(){const L=exl();if(!L.length)return '';const r=({e,i})=>{const n=e.p.reduce((a,p)=>a+p.q.length,0)+(e.s[0]?e.s[0].q.length:0),p=pct(e.p.flatMap(p=>p.q).map(id=>OF.m.get(id)));return row(`data-ofx="${i}"`,esc(e.n),pl(n,'pregunta','preguntas')+(e.f?'. '+esc(e.f[0].toUpperCase()+e.f.slice(1)):'')+acc(p),'Abrir',p)};
+ const m=L.filter(x=>!x.e.pi&&!/^Estab/.test(x.e.n)),z=L.filter(x=>x.e.pi||/^Estab/.test(x.e.n));
+ return `<h2>Exámenes oficiales<small>Los que puso el INAP, con su plantilla de respuestas</small></h2><div class="list">${m.slice(0,4).map(r).join('')}</div>${grp('Exámenes anteriores',pl(m.length-4,'examen','exámenes'),m.slice(4).map(r).join(''))}${z.length?grp(op==='c1'?'Promoción interna':'Estabilización',pl(z.length,'examen','exámenes'),z.map(r).join('')):''}`}
+function renderEx(){const e=OF.ex[exSel],i=exSel,R=(k,ps,b)=>{const n=ps.reduce((a,p)=>a+p.q.length,0);return row(`data-ofgo="${k}"`,b,`${pl(n,'pregunta','preguntas')}, ${exMin(e,ps)} minutos`,'Empezar')};
+ const falt=e.p.concat(e.s).reduce((a,p)=>a+p.x,0),res=e.p.concat(e.s).map((p,k)=>[p,k]).filter(([p])=>p.r.length);
+ const P=e.p.concat(e.s);
+ app.innerHTML=`<div class="qtop"><button id="exback">Todos los simulacros</button></div><div class="th"><p class="qtheme">Examen oficial${e.f?'. '+esc(e.f[0].toUpperCase()+e.f.slice(1)):''}</p><h2 class="tht">${esc(exT(e))}</h2></div>
+ <h2 style="margin-top:0">Con tiempo<small>Sin corrección hasta el final, al ritmo ${e.pi?'de la promoción interna':'de la convocatoria actual'}</small></h2><div class="list">${e.s.length?e.s.map((s,k)=>R('0,'+(e.p.length+k),[e.p[0],s],'Examen con el '+esc(s.n.split(':')[0].toLowerCase().replace(/ i+$/,x=>x.toUpperCase())+' ('+s.n.split(': ')[1]+')'))).join('')+R('0',[e.p[0]],'Solo la primera parte'):R(P.map((_,k)=>k).join(),P,'Examen completo')}</div>
+ <h2>Para practicar<small>Con corrección al momento</small></h2><div class="list">${P.map((p,k)=>row(`data-ofpr="${k}"`,esc(p.n),pl(p.q.length,'pregunta','preguntas'),'Empezar')).join('')}${res.map(([p,k])=>row(`data-ofpr="${k}r"`,'Reserva '+(p.n[0]==='S'?'del ':'de la ')+esc(p.n.split(':')[0].toLowerCase().replace(/ i+$/,x=>x.toUpperCase())),pl(p.r.length,'pregunta','preguntas')+' que no llegaron a contar','Empezar')).join('')}</div>
+ <p class="note">${op==='a1'?'Preguntas del examen oficial según la recopilación de Preparatic, que agrupa por temas, quita las repetidas y a veces actualiza un enunciado o corrige la plantilla. Por eso puede haber menos que en el examen real.':'Preguntas y respuestas de la plantilla del INAP'+(e.y===2017?', en este caso la provisional':', la definitiva')+'. '+(falt?`Se ${falt===1?'ha quitado la anulada y su hueco lo ocupa una':'han quitado las anuladas y su hueco lo ocupan las'} de reserva, como en el examen real. `:'')}${e.y<2022?' Es un examen antiguo: algunas normas y versiones de programas han cambiado desde entonces.':''}</p>`}
+function startOf(k){const e=OF.ex[exSel],P=e.p.concat(e.s),ps=k.split(',').map(x=>P[+x]),items=[];ps.forEach((p,i)=>p.q.forEach(id=>items.push({q:OF.m.get(id),ord:[0,1,2,3],pick:null,p:i})));
+ quiz={exam:true,kind:'exam',title:exT(e),items,i:0,done:false,parts:ps.map(p=>({n:p.n})),pen:e.pi?4:3,end:Date.now()+exMin(e,ps)*6e4};keep();go()}
+function pracOf1(k){const e=OF.ex[exSel],p=e.p.concat(e.s)[parseInt(k)],ids=/r$/.test(k)?p.r:p.q;quiz={kind:'ofx',title:exT(e),items:ids.map(id=>({q:OF.m.get(id),ord:[0,1,2,3],pick:null})),i:0,done:false};go()}
+function renderSim(){if(cs!=null&&NX.se[cs].op===op)return renderCase();cs=null;if(exSel!=null&&OF.ex[exSel].op===op)return renderEx();exSel=null;const o=OPS[op],n=o.ex.parts.reduce((a,p)=>a+p.c,0);
  const sv=saved&&saved.op===op&&saved.quiz.end>Date.now()?saved:null;
  app.innerHTML=`${sv?`<section class="sheet"><h2>Tienes un simulacro a medias</h2><p>${sv.quiz.items.filter(x=>x.pick!=null).length} de ${sv.quiz.items.length} contestadas. El tiempo sigue corriendo: quedan ${Math.ceil((sv.quiz.end-Date.now())/6e4)} minutos.</p><button class="btn" id="resume">Continuar</button></section>`:''}
  <h2 style="margin-top:0">Simulacro de examen<small>Con tiempo, sin corrección hasta el final y con preguntas en blanco</small></h2>
  <p class="note">${esc(o.info)}</p>
- <div class="list">${op==='c1'?Object.entries(SUPN).map(([b,t])=>row(`data-exam="1" data-b="${b}"`,'Examen con supuesto de '+t.split(', ')[1],`100 preguntas, 120 minutos. Supuesto de los ${t.split(', ')[0]}`,'Empezar')).join('')+row('data-exam="1" data-b="no"','Solo la primera parte','80 preguntas, 96 minutos, al ritmo del examen','Empezar'):row('data-exam="1"','Examen completo',`${n} preguntas, ${o.ex.min} minutos`,'Empezar')}${op==='c1'?'':row('data-exam="0.5"','Medio examen',`${o.ex.parts.reduce((a,p)=>a+Math.round(p.c/2),0)} preguntas, ${o.ex.min/2} minutos`,'Empezar')}</div>${op==='c1'?`<h2>Supuestos prácticos<small>20 preguntas cada uno, corregidas al momento</small></h2><div class="list">${NX.sup.map((s,i)=>row(`data-start="sup" data-k="${i}"`,esc(s.n),'De los '+SUPN[s.b],'Empezar')).join('')}</div><p class="note">El INAP publica el examen real de la convocatoria anterior y sus respuestas: <a href="https://laadministracionaldia.inap.es/noticia.asp?id=1520923" target="_blank" rel="noopener">ver el aviso oficial</a>.</p>`:''}
+ <div class="list">${op==='c1'?Object.entries(SUPN).map(([b,t])=>row(`data-exam="1" data-b="${b}"`,'Examen con supuesto de '+t.split(', ')[1],`100 preguntas, 120 minutos. Supuesto de los ${t.split(', ')[0]}`,'Empezar')).join('')+row('data-exam="1" data-b="no"','Solo la primera parte','80 preguntas, 96 minutos, al ritmo del examen','Empezar'):row('data-exam="1"','Examen completo',`${n} preguntas, ${o.ex.min} minutos`,'Empezar')}${op==='c1'?'':row('data-exam="0.5"','Medio examen',`${o.ex.parts.reduce((a,p)=>a+Math.round(p.c/2),0)} preguntas, ${o.ex.min/2} minutos`,'Empezar')}</div>${op==='a2'?'':examList()}${op==='c1'?`<h2>Supuestos prácticos<small>Preparados para la app, 20 preguntas cada uno, corregidas al momento</small></h2><div class="list">${NX.sup.map((s,i)=>row(`data-start="sup" data-k="${i}"`,esc(s.n),'De los '+SUPN[s.b],'Empezar')).join('')}</div><p class="note">El INAP publica el examen real de la convocatoria anterior y sus respuestas: <a href="https://laadministracionaldia.inap.es/noticia.asp?id=1520923" target="_blank" rel="noopener">ver el aviso oficial</a>.</p>`:''}
  ${caseList()}
  <h2>Test rápido<small>Preguntas al azar de todo el temario, corregidas al momento</small></h2>
  <div class="seg" role="group" aria-label="Número de preguntas">${[30,50,100].map(n=>`<button data-size="${n}" aria-pressed="${size===n}">${n}</button>`).join('')}</div><button class="btn" data-start="rand">Empezar el test</button>`}
-const item=q=>({q,ord:shuf([0,1,2,3]),pick:null});
+const item=q=>({q,ord:q.nb||q.of&&q.o.some(x=>FIJA.test(x))?[0,1,2,3]:shuf([0,1,2,3]),pick:null});
 function startExam(f,b){const ex0=OPS[op].ex,ex=b==='no'?{min:96,parts:ex0.parts.slice(0,1)}:ex0,items=[],used=new Set();ex.parts.forEach((p,i)=>draw(p.sup?{...p,b}:p,Math.round(p.c*f),used).forEach(q=>items.push({...item(q),p:i})));
  quiz={exam:true,kind:'exam',title:'Simulacro '+op.toUpperCase(),items,i:0,done:false,end:Date.now()+ex.min*f*6e4};keep();go()}
-function finish(){for(const x of quiz.items)if(x.pick!=null&&!x.q.psi&&x.q.sup==null)score(x.q,x.ord[x.pick]===x.q.a);quiz.done=true;keep();save();go()}
+function finish(){for(const x of quiz.items)if(x.pick!=null&&!noSc(x.q))score(x.q,x.ord[x.pick]===x.q.a);quiz.done=true;keep();save();go()}
 
 /*PSICO*/
-function renderPsico(){app.innerHTML=`<h2 style="margin-top:0">Psicotécnicos<small>30 de las 60 preguntas de la primera parte. Se generan al momento, así que nunca se repiten igual</small></h2><div class="list">${row('data-psi="mix"','Test mixto','20 preguntas de todos los tipos','Empezar')}${Object.entries(PSI).map(([k,v])=>row(`data-psi="${k}"`,v.n,v.d,'Empezar')).join('')}</div>`}
+function renderPsico(){app.innerHTML=`<h2 style="margin-top:0">Psicotécnicos<small>30 de las 60 preguntas de la primera parte. Se generan al momento, así que nunca se repiten igual</small></h2><div class="list">${row('data-psi="mix"','Test mixto','20 preguntas de todos los tipos','Empezar')}${Object.entries(PSI).map(([k,v])=>row(`data-psi="${k}"`,v.n,v.d,'Empezar')).join('')}</div><h2>De exámenes oficiales<small>Los que puso el INAP entre 2017 y 2026, con sus tablas</small></h2><div class="list">${Array.from({length:Math.ceil(ofPsi().length/20)},(_,k)=>row(`data-start="ofps" data-k="${k}"`,'Test '+(k+1),pl(Math.min(20,ofPsi().length-k*20),'pregunta','preguntas'),'Empezar')).join('')}</div>`}
 
 /* ---- test ---- */
 function start(kind,el){let pool,title;const D=el.dataset;
  if(kind==='oficial'){const t=+D.t,k=+D.k;pool=(chunk(offOf(t))[k]||[]).slice();title=`${tname(t)}, test oficial ${k+1}`}
  else if(kind==='oficialr'){pool=shuf(offOf(+D.t));title=tname(+D.t)+', oficiales al azar'}
  else if(kind==='prac'){pool=shuf(pracOf(+D.t)[+D.k]||[]);title=`${tname(+D.t)}, test ${+D.k+1}`}
- else if(kind==='nt'){const t=tema(D.t),s=D.src==='own'?t.own:t.rel.filter(q=>D.src==='of'?q.of:!q.of);pool=shuf(chunk(s)[+D.k]||[]);title=t.n}
+ else if(kind==='nt'){const t=tema(D.t),s=D.src==='own'?t.own:D.src==='ofi'?t.ofi:t.rel.filter(q=>D.src==='of'?q.of:!q.of);pool=shuf(chunk(s)[+D.k]||[]);title=t.n}
+ else if(kind==='ofps'){pool=ofPsi().slice(+D.k*20,+D.k*20+20);title='Psicotécnicos de exámenes oficiales'}
  else if(kind==='sup'){pool=supQ(+D.k);title=NX.sup[+D.k].n}
  else if(kind==='bloque'){const b=+D.b,ids=new Set(DB.topics.filter(t=>t.b===b).map(t=>t.id));pool=shuf(fair(fresh(all()).filter(q=>ids.has(q.t))).slice(0,30));title='Bloque '+ROM[b-1]}
  else if(kind==='grupo'){pool=draw({g:[+D.b]},30);title=M[op].g[+D.b].n}
  else if(kind==='err'){const t=D.t;pool=shuf(all().filter(q=>st.err[q.id]&&(t==null||(op==='a2'?q.t===+t:(M[op].home.get(q.id)||{}).id===t))));title='Repaso de errores'}
  else{pool=shuf(fair(fresh(all())).slice(0,size));title='Test aleatorio'}
- if(!pool.length)return;quiz={kind,title,items:pool.map(item),i:0,done:false};go()}
+ if(!pool.length)return;quiz={kind:kind==='ofps'?'ofx':kind,title,items:pool.map(item),i:0,done:false};go()}
 function renderQuiz(){if(quiz.done)return renderResult();if(quiz.exam)return renderExam();
  const it=quiz.items[quiz.i],q=it.q,n=quiz.items.length,ans=it.pick!=null,G=x=>x.ord[x.pick]===x.q.a,A=quiz.items.filter(x=>x.pick!=null),ok=A.filter(G).length;
  app.innerHTML=`<div class="qhead"><div class="qtop"><button id="quit">Terminar</button><span>${quiz.i+1} de ${n}: <span style="color:var(--ok)">${ok} bien</span>, <span style="color:var(--ko)">${A.length-ok} mal</span></span></div>
  <div class="track"><i style="width:${(quiz.i+(ans?1:0))*100/n}%"></i></div></div>
- <p class="qtheme">${esc(qname(q))}${q.src?'. '+esc(q.src):''}${q.old?'. <b>Norma ya derogada</b>, solo como referencia':''}</p>${caso(q)}<p class="qtext">${md(q.q)}</p>
- <div class="opts">${it.ord.map((oi,k)=>{const c=!ans?'':oi===q.a?'ok':k===it.pick?'ko':'dim';return `<button class="opt ${c}" data-k="${k}" ${ans?'disabled':''}><span class="bub">${'ABCD'[k]}</span><span>${md(q.o[oi])}</span></button>`}).join('')}</div>
- ${ans?`<div class="fb ${G(it)?'ok':'ko'}" role="status"><strong>${G(it)?'Correcta':'Incorrecta. La buena es la '+'ABCD'[it.ord.indexOf(q.a)]}</strong>${q.e?md(q.e):'Esta pregunta la importaste tú y aún no tiene explicación.'}</div><div class="next"><button class="btn" id="nextq">${quiz.i+1<n?'Siguiente':'Ver resultado'}</button></div>`:''}`;
+ <p class="qtheme">${esc(qname(q))}${q.src?'. '+esc(q.src):''}${old1(q)}</p>${caso(q)}<p class="qtext">${mq(q,q.q)}</p>
+ <div class="opts">${it.ord.map((oi,k)=>{const c=!ans?'':oi===q.a?'ok':k===it.pick?'ko':'dim';return `<button class="opt ${c}" data-k="${k}" ${ans?'disabled':''}><span class="bub">${'ABCD'[k]}</span><span>${mq(q,q.o[oi])}</span></button>`}).join('')}</div>
+ ${ans?`<div class="fb ${G(it)?'ok':'ko'}" role="status"><strong>${G(it)?'Correcta':'Incorrecta. La buena es la '+'ABCD'[it.ord.indexOf(q.a)]}</strong>${q.e?mq(q,q.e):isOf(q)?(op==='a1'?'Respuesta según las soluciones del examen.':'Es la respuesta de la plantilla oficial del INAP.')+(q.tp?` La materia está en el tema ${q.tp}, «${esc(tema(String(q.tp)).short)}».`:''):'Esta pregunta la importaste tú y aún no tiene explicación.'}</div><div class="next"><button class="btn" id="nextq">${quiz.i+1<n?'Siguiente':'Ver resultado'}</button></div>`:''}`;
  if(ans)$('nextq').focus({preventScroll:true})}
 const clock=()=>{const s=Math.max(0,Math.round((quiz.end-Date.now())/1e3));return `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`};
-function renderExam(){const it=quiz.items[quiz.i],q=it.q,n=quiz.items.length,P=OPS[op].ex.parts,c=quiz.items.filter(x=>x.pick!=null).length,op1=$('hoja')&&$('hoja').open;
+function renderExam(){const it=quiz.items[quiz.i],q=it.q,n=quiz.items.length,P=quiz.parts||OPS[op].ex.parts,c=quiz.items.filter(x=>x.pick!=null).length,op1=$('hoja')&&$('hoja').open;
  app.innerHTML=`<div class="qhead"><div class="qtop"><button id="endx">Entregar</button><span>${quiz.i+1} de ${n}, <b id="clk" style="color:var(--ink)">${clock()}</b></span></div><div class="track"><i style="width:${c*100/n}%"></i></div></div>
- <div id="ask"></div><p class="qtheme">${esc(P[it.p].n)}</p>${caso(q)}<p class="qtext">${md(q.q)}</p>
- <div class="opts">${it.ord.map((oi,k)=>`<button class="opt ${k===it.pick?'sel':''}" data-k="${k}" aria-pressed="${k===it.pick}"><span class="bub">${'ABCD'[k]}</span><span>${md(q.o[oi])}</span></button>`).join('')}</div>
+ <div id="ask"></div><p class="qtheme">${esc(P[it.p].n)}${quiz.parts&&quiz.items.length?old1(q):''}</p>${caso(q)}<p class="qtext">${mq(q,q.q)}</p>
+ <div class="opts">${it.ord.map((oi,k)=>`<button class="opt ${k===it.pick?'sel':''}" data-k="${k}" aria-pressed="${k===it.pick}"><span class="bub">${'ABCD'[k]}</span><span>${mq(q,q.o[oi])}</span></button>`).join('')}</div>
  <div class="next"><button class="btn alt" id="prevx" ${quiz.i?'':'disabled'}>Anterior</button><button class="btn" id="nextx">${quiz.i+1<n?(it.pick==null?'Dejar en blanco':'Siguiente'):'Entregar'}</button></div>
  <details class="hoja" id="hoja" ${op1?'open':''}><summary>Hoja de respuestas: ${c} de ${n} contestadas</summary>${P.map((p,pi)=>!quiz.items.some(x=>x.p===pi)?'':`<p class="note">${esc(p.n)}</p><div class="cells">${quiz.items.map((x,i)=>x.p===pi?`<button data-j="${i}" class="${x.pick!=null?'on':''}" ${i===quiz.i?'aria-current="true"':''} aria-label="Pregunta ${i+1}, ${x.pick!=null?'contestada':'en blanco'}">${i+1}</button>`:'').join('')}</div>`).join('')}</details>`;
  tick=setInterval(()=>{if(!quiz||!quiz.exam||quiz.done)return clearInterval(tick);if(Date.now()>=quiz.end){clearInterval(tick);return finish()}const e=$('clk');if(e)e.textContent=clock()},1000)}
@@ -247,14 +273,14 @@ function score(q,good){const s=st.stat[q.id]||(st.stat[q.id]={ok:0,ko:0});good?s
 function pick(k){const it=quiz.items[quiz.i];
  if(quiz.exam){it.pick=it.pick===k?null:k;keep();const y=scrollY;render();return scrollTo(0,y)}
  if(it.pick!=null)return;it.pick=k;const good=it.ord[k]===it.q.a;
- if(!it.q.psi&&it.q.sup==null){score(it.q,good);if(good&&quiz.kind==='err')delete st.err[it.q.id];save()}render()}
+ if(!noSc(it.q)){score(it.q,good);if(good&&quiz.kind==='err')delete st.err[it.q.id];save()}render()}
 const fx=n=>n.toFixed(1).replace('.',',');
-function renderResult(){const I=quiz.items,n=I.length,G=x=>x.pick!=null&&x.ord[x.pick]===x.q.a,ok=I.filter(G).length,bl=I.filter(x=>x.pick==null).length,ko=n-ok-bl,net=(o,k)=>Math.max(0,o-k/3);
- const P=quiz.exam?OPS[op].ex.parts:[];
- app.innerHTML=`<p class="qtheme">${esc(quiz.title)}</p><div class="slab"><div class="big">${fx(net(ok,ko)*10/n)}</div><div><b>${pl(ok,'acierto','aciertos')}, ${pl(ko,'fallo','fallos')}${bl?`, ${bl} en blanco`:''}</b><p>Nota sobre 10 con la penalización del examen: cada fallo resta un tercio de acierto.${quiz.kind==='err'?` Quedan ${errCount()} por repasar.`:''}</p></div></div>
+function renderResult(){const I=quiz.items,n=I.length,G=x=>x.pick!=null&&x.ord[x.pick]===x.q.a,ok=I.filter(G).length,bl=I.filter(x=>x.pick==null).length,ko=n-ok-bl,net=(o,k)=>Math.max(0,o-k/(quiz.pen||3));
+ const P=quiz.exam?quiz.parts||OPS[op].ex.parts:[];
+ app.innerHTML=`<p class="qtheme">${esc(quiz.title)}</p><div class="slab"><div class="big">${fx(net(ok,ko)*10/n)}</div><div><b>${pl(ok,'acierto','aciertos')}, ${pl(ko,'fallo','fallos')}${bl?`, ${bl} en blanco`:''}</b><p>Nota sobre 10 con la penalización del examen: cada fallo resta un ${quiz.pen===4?'cuarto':'tercio'} de acierto.${quiz.kind==='err'?` Quedan ${errCount()} por repasar.`:''}</p></div></div>
  ${P.some((p,i)=>I.some(y=>y.p===i))?`<table class="parts"><thead><tr><th scope="col">Parte</th><th scope="col">Bien</th><th scope="col">Mal</th><th scope="col">Neto</th></tr></thead><tbody>${P.map((p,i)=>{const x=I.filter(y=>y.p===i);if(!x.length)return '';const o=x.filter(G).length,k=x.filter(y=>y.pick!=null&&!G(y)).length;return `<tr><td>${esc(p.n)}</td><td>${o}</td><td>${k}</td><td>${fx(net(o,k))} de ${x.length}</td></tr>`}).join('')}</tbody></table><p class="note">La nota oficial la calcula el tribunal con su propia fórmula y su corte. Usa esta para comparar tus simulacros.</p>`:''}
  <div class="bar">${quiz.exam?'':'<button class="btn" id="again">Repetir</button>'}<button class="btn ${quiz.exam?'':'alt'}" id="back">Volver</button></div>
- <h2>Revisión</h2><div class="rev">${I.map(x=>{const g=G(x);return `<details class="${g?'ok':x.pick==null?'bl':''}"><summary>${md(x.q.q)}</summary><p>${g?'Acertada':x.pick==null?'En blanco':'Marcaste: '+md(x.q.o[x.ord[x.pick]])}.<br>Correcta: ${md(x.q.o[x.q.a])}${x.q.e?'<br>'+md(x.q.e):''}</p></details>`}).join('')}</div>`}
+ <h2>Revisión</h2><div class="rev">${I.map(x=>{const g=G(x);return `<details class="${g?'ok':x.pick==null?'bl':''}"><summary>${mq(x.q,x.q.q)}</summary><p>${g?'Acertada':x.pick==null?'En blanco':'Marcaste: '+mq(x.q,x.q.o[x.ord[x.pick]])}.<br>Correcta: ${mq(x.q,x.q.o[x.q.a])}${x.q.e?'<br>'+mq(x.q,x.q.e):''}</p></details>`}).join('')}</div>`}
 
 /*IMPORTAR*/
 
@@ -270,6 +296,9 @@ app.addEventListener('click',e=>{const C=s=>e.target.closest(s);let b;
  if(b=C('[data-say]'))return speak(b);
  if(b=C('[data-case]')){cs=+b.dataset.case;return go()}
  if(b=C('[data-start]'))return start(b.dataset.start,b);
+ if(b=C('[data-ofx]')){exSel=+b.dataset.ofx;return go()}
+ if(b=C('[data-ofgo]'))return startOf(b.dataset.ofgo);
+ if(b=C('[data-ofpr]'))return pracOf1(b.dataset.ofpr);
  if(b=C('[data-exam]'))return startExam(+b.dataset.exam,b.dataset.b);
  if(b=C('[data-psi]')){const k=b.dataset.psi;quiz={kind:'psi',psi:k,title:k==='mix'?'Psicotécnicos':PSI[k].n,items:psico(k,20).map(item),i:0,done:false};return go()}
  if(b=C('[data-size]')){size=+b.dataset.size;return render()}
@@ -285,6 +314,7 @@ app.addEventListener('click',e=>{const C=s=>e.target.closest(s);let b;
  else if(id==='resume'){quiz=saved.quiz;go()}
  else if(id==='quit'){if(quiz.items.some(x=>x.pick!=null)){quiz.items=quiz.items.filter(x=>x.pick!=null);quiz.done=true}else quiz=null;go()}
  else if(id==='csback'){cs=null;go()}
+ else if(id==='exback'){exSel=null;go()}
  else if(id==='csgo'){const v=cGet(cs);v.end=Date.now()+cMin(NX.se[cs])*6e4;cSet(cs,v);renderCase()}
  else if(id==='back'){quiz=null;go()}
  else if(id==='tmback'){tmSel=null;go()}
@@ -292,7 +322,7 @@ app.addEventListener('click',e=>{const C=s=>e.target.closest(s);let b;
  else if(id==='again'){const k=quiz.kind,o=quiz;let qs=o.items.map(x=>x.q);
   if(k==='err'){qs=qs.filter(q=>st.err[q.id]);if(!qs.length)return setView('errores')}
   if(k==='psi')qs=psico(o.psi,20);
-  quiz={kind:k,psi:o.psi,title:o.title,items:shuf(qs).map(item),i:0,done:false};go()}
+  quiz={kind:k,psi:o.psi,title:o.title,items:(k==='ofx'?qs:shuf(qs)).map(k==='ofx'?q=>({...item(q),ord:[0,1,2,3]}):item),i:0,done:false};go()}
 /*IMPEV*/
 document.addEventListener('keydown',e=>{if(!quiz||quiz.done||e.ctrlKey||e.metaKey||e.altKey||/TEXTAREA|SELECT|INPUT/.test(e.target.tagName))return;
  const k='abcd1234'.indexOf(e.key.toLowerCase()),it=quiz.items[quiz.i];
@@ -301,7 +331,7 @@ document.addEventListener('keydown',e=>{if(!quiz||quiz.done||e.ctrlKey||e.metaKe
  else if(quiz.exam&&e.key==='ArrowLeft'&&quiz.i){quiz.i--;go()}
  else if(e.key==='Enter'&&!quiz.exam&&it.pick!=null){const b=$('nextq');if(b&&document.activeElement!==b)b.click()}});
 const J=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});
-Promise.all([J('questions.json?v=20261229ab'),J('ampliacion.json?v=20261229ab')]).then(([d,x])=>{DB=d;NX=x;
+Promise.all([J('questions.json?v=20261229ad'),J('ampliacion.json?v=20261229ad'),J('oficiales.json?v=20261229ad').catch(()=>({q:[],cx:[],ex:[]}))]).then(([d,x,o])=>{DB=d;NX=x;OF=o;OF.m=new Map(o.q.map(q=>[q.id,q]));
  let ch=0;for(const q of st.imp)if(q.t===99){const o=OVR[qh(q.q)];if(o){q.t=o;ch++}}if(ch)save();
  dedupe();fillExp();for(const q of DB.questions){if(q.of&&(q.t<8?OLDN:OLDT).test(q.q))q.old=1;if(q.id==='xmx7vjqthszyn68')q.t=22;if(q.id==='xmx7vjqqsc0e25'||q.of&&/1553\/2005/.test(q.q))q.old=1}DB.topics.push({id:99,b:0,n:'Sin tema asignado'});build();render();
 }).catch(e=>{console.error(e);app.innerHTML='<div class="empty"><p>No se pudieron cargar las preguntas. Comprueba la conexión y recarga la página.</p></div>'});

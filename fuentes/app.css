@@ -84,6 +84,8 @@ button.row:hover{background:var(--panel)}
 .track{height:4px;background:var(--rule);border-radius:2px;margin-bottom:22px;overflow:hidden}
 .track i{display:block;height:100%;background:var(--op);transition:width .25s}
 .qtheme{font-size:14px;color:var(--mute);margin:0 0 6px}
+.qtext,.opt>span:last-child{white-space:pre-line}
+.cximg{margin:12px 0;overflow-x:auto}.cximg img{display:block;max-width:100%;height:auto;background:#fff;border:1px solid var(--rule)}.cximg.an img{width:680px;max-width:none}
 .qtext{font-size:clamp(19px,3.4vw,22px);line-height:1.35;font-weight:700;margin:0 0 18px;text-wrap:pretty;overflow-wrap:anywhere}
 .opts{display:grid;gap:10px}
 .opt{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;text-align:left;width:100%;padding:11px 14px;border:1.5px solid var(--rule);border-radius:4px;background:var(--bg);min-height:58px;font-size:16px;line-height:1.4;overflow-wrap:anywhere}
