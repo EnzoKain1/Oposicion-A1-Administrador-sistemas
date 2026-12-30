@@ -115,7 +115,7 @@ function renderTeoria(){
  app.innerHTML=`<section class="sheet"><h2>${esc(o.t)}</h2><p>${esc(o.s)}</p>
  <div class="dots" role="img" aria-label="${d} de ${ts.length} temas estudiados">${M[op].g.map((g,i)=>`<div>${ts.filter(t=>t.g===i).map(t=>`<i class="${isRd(t.id)?'on':''}"></i>`).join('')}</div>`).join('')}</div>
  <div class="cont">${nx?`<p><b>${d?'Sigue por el tema':'Empieza por el tema'} ${esc(op==='a2'?nx.id:nx.num)}</b>${esc(nx.short)}</p><button class="btn" data-th="${esc(nx.id)}">Leer el tema</button>`:'<p><b>Has estudiado todo el temario</b>Es buen momento para un simulacro.</p>'}</div></section>
- <label class="find">Buscar un tema<input type="search" id="find" value="${esc(filt)}" placeholder="Por ejemplo: ${op==='c2'?'Excel':op==='a1'?'blockchain':op==='c1'?'disparadores':'UML'}" autocomplete="off"></label><div id="tl">${groupList(filt)}</div>${bkBox()}`}
+ <label class="find">Buscar un tema<input type="search" id="find" value="${esc(filt)}" placeholder="Por ejemplo: ${op==='c2'?'Excel':op==='a1'?'blockchain':op==='c1'?'disparadores':'UML'}" autocomplete="off"></label><div id="tl">${groupList(filt)}</div>${bkBox()}<p class="legal"><a href="privacidad.html">Privacidad</a><a href="condiciones.html">Condiciones de uso</a></p>`}
 /* repaso final: cada pregunta del tema convertida en dato para leer */
 const RX={'IV.9':['lan','snmp'],'II.12':['itil','atenc'],'IV.2':['sgbd'],'II.11':['audi'],'IV.13':['int'],'II.10':['riesgo'],'IV.16':['video'],'II.6':['soa'],'I.10':['eni'],'II.9':['marc'],'IV.8':['wifi']};
 function repQs(t){const X=op==='a2'?RX[t.id]:null,own=op==='a2'?DB.questions.filter(q=>!q.old&&(NX.hm[q.id]?NX.hm[q.id]===t.id:q.t===t.top[0])).concat(X?NX.q.filter(q=>X.includes(q.u)):[]):t.qs;const seen=new Set(),out=[];

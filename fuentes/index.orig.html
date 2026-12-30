@@ -336,10 +336,10 @@ Explicación: opcional</pre>
 
 let pend=null,pdfReady=null;window.__imp={get pend(){return pend},set pend(v){pend=v},pdfText:f=>pdfText(f)};
 const loadJs=src=>new Promise((ok,ko)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=ko;document.head.appendChild(s)});
-function loadPdf(){if(!pdfReady){const b='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
+function loadPdf(){if(!pdfReady){const b='vendor/pdfjs/';
  pdfReady=loadJs(b+'pdf.min.js').then(()=>loadJs(b+'pdf.worker.min.js')).then(()=>{pdfjsLib.GlobalWorkerOptions.workerSrc=b+'pdf.worker.min.js'})}return pdfReady}
 async function pdfText(file,meta){await loadPdf();
- const doc=await pdfjsLib.getDocument({data:new Uint8Array(await file.arrayBuffer())}).promise;let out=[],date=null;
+ const doc=await pdfjsLib.getDocument({data:new Uint8Array(await file.arrayBuffer()),isEvalSupported:false}).promise;let out=[],date=null;
  try{const m=(await doc.getMetadata()).info.CreationDate||'';const d=m.match(/D:(\d{4})(\d\d)(\d\d)/);if(d)date=new Date(+d[1],d[2]-1,+d[3])}catch(e){}
  for(let p=1;p<=doc.numPages;p++){const c=await(await doc.getPage(p)).getTextContent();
   const it=c.items.filter(i=>i.str!==undefined).map(i=>({s:i.str,x:i.transform[4],y:i.transform[5],w:i.width||0}));
@@ -508,7 +508,8 @@ app.addEventListener('click',e=>{
   if(k==='err'){const ids=new Set(items.map(q=>q.id));const left=all().filter(q=>ids.has(q.id)&&st.err[q.id]);if(!left.length)return setView('errores');quiz={kind:k,title:quiz.title,items:shuf(left).map(q=>({q,ord:shuf([0,1,2,3]),pick:null})),i:0,done:false}}
   else quiz={kind:k,title:quiz.title,items:shuf(items).map(q=>({q,ord:shuf([0,1,2,3]),pick:null})),i:0,done:false};
   render();scrollTo(0,0)}
- else if(id==='doimp'){const r=parseImport(document.getElementById('imptxt').value,+document.getElementById('deft').value);
+ else if(id==='doimp'){if(!document.getElementById('imptxt').value.trim()){document.getElementById('impmsg').textContent='Pega antes las preguntas en el recuadro.';return}
+   const r=parseImport(document.getElementById('imptxt').value,+document.getElementById('deft').value);
   st.imp=st.imp.concat(r.out);save();const m=`${r.out.length} preguntas añadidas.`+(r.bad.length?` ${r.bad.length} no se pudieron leer (revisa que tengan 4 opciones a-d y la línea «Respuesta: x»): ${r.bad.slice(0,3).map(s=>'«'+s+'…»').join(', ')}`:'');
   render();const im=document.getElementById('impmsg');im.closest('details').open=true;im.textContent=m}
  else if(id==='readpaste'){const tq=document.getElementById('tq').value,tk=document.getElementById('tk').value,nm=document.getElementById('fname').value.trim()||'Examen pegado';

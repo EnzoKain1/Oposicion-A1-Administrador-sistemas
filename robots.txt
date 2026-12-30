@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://enzokain1.github.io/Oposicion-A1-Administrador-sistemas/sitemap.xml

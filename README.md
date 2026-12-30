@@ -37,6 +37,8 @@ python3 -m http.server 8000
 | `ampliacion.json` | Unidades de ampliación, preguntas añadidas y programas de A1, C1 y C2. |
 | `videos/` | Vídeos y audios narrados. Los `n-*.mp4` son de las unidades de ampliación. |
 | `oficiales.json`, `img/` | Exámenes oficiales de C1, C2 y A1, con sus tablas y diagramas. |
+| `privacidad.html`, `condiciones.html`, `404.html`, `paginas.css` | Páginas sueltas y su estilo. |
+| `fonts/`, `iconos/`, `vendor/` | Tipografía Archivo (OFL), iconos y pdf.js (Apache 2.0), servidos desde aquí para no depender de terceros. |
 | `fuentes/` | Textos y scripts con los que se generan `index.html` y `ampliacion.json`. Es una copia de referencia: los scripts esperan otra estructura de carpetas. |
 | `build.py`, `data/`, `tools/` | Generador de la primera versión, solo del A2. |
 

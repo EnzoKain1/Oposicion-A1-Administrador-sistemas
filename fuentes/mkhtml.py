@@ -23,10 +23,25 @@ html=f'''<!DOCTYPE html>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Oposiciones">
-<title>Oposiciones A1, A2, C1 y C2</title>
+<title>Tests y temario de oposiciones de informática: GSI, TAI y TIC</title>
+<meta name="description" content="App gratuita para preparar las oposiciones del Estado A1 TIC, A2 GSI, C1 TAI y C2: temario completo, exámenes oficiales del INAP, simulacros con tiempo y vídeos.">
+<link rel="canonical" href="https://enzokain1.github.io/Oposicion-A1-Administrador-sistemas/">
+<link rel="icon" href="iconos/icono.svg" type="image/svg+xml">
+<link rel="icon" href="iconos/icono-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="iconos/icono-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="iconos/icono-180.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://enzokain1.github.io/Oposicion-A1-Administrador-sistemas/">
+<meta property="og:title" content="Tests y temario de oposiciones de informática: GSI, TAI y TIC">
+<meta property="og:description" content="App gratuita para preparar las oposiciones del Estado A1 TIC, A2 GSI, C1 TAI y C2: temario completo, exámenes oficiales del INAP, simulacros con tiempo y vídeos.">
+<meta property="og:image" content="https://enzokain1.github.io/Oposicion-A1-Administrador-sistemas/iconos/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hoja de respuestas con las oposiciones A1, A2, C1 y C2">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="claude:search" content="App de estudio en español para cuatro oposiciones de la Administración del Estado: Cuerpo Superior TIC (A1), Gestión de Sistemas e Informática (A2), Técnicos Auxiliares de Informática (C1) y Auxiliar Administrativo (C2). Tiene temario por temas, vídeos narrados, tests con explicación, repaso de errores, psicotécnicos y simulacros con tiempo. Se parece a una hoja de respuestas de lectura óptica.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 {open('app.css',encoding='utf8').read()}</style>
 </head>
@@ -50,7 +65,7 @@ html=f'''<!DOCTYPE html>
 <button data-v="importar" data-only="a2">{nav['importar']}Importar</button>
 </nav>
 </header>
-<main id="app" tabindex="-1" style="outline:0"><p class="note">Cargando el temario…</p></main>
+<main id="app" tabindex="-1" style="outline:0"><p class="note">Cargando el temario…</p><noscript><p>App gratuita para preparar las oposiciones del Estado A1 TIC, A2 GSI, C1 TAI y C2: temario completo, exámenes oficiales del INAP, simulacros con tiempo y vídeos.</p><p>Necesita JavaScript para funcionar. Actívalo en tu navegador y recarga la página.</p></noscript></main>
 </div>
 {player}<script>
 {{
